@@ -55,7 +55,9 @@ public struct StudyPlan: Sendable {
         func freq(_ w: Word) -> Int { w.freqRank ?? Int.max }
         let byRoot = Dictionary(grouping: words.filter { !$0.isLoose }, by: \.rootId)
         var fams: [(fam: StudyFamily, key: (Int, Int, Int))] = []
-        let rootOrder = roots.map(\.id) + byRoot.keys.filter { id in !roots.contains { $0.id == id } }.sorted()
+        // Content order of the roots (a root id listed twice counts once), then any root id only the words carry.
+        var seen = Set<String>()
+        let rootOrder = (roots.map(\.id) + byRoot.keys.sorted()).filter { seen.insert($0).inserted }
         for (pos, rid) in rootOrder.enumerated() {
             guard let ws = byRoot[rid], !ws.isEmpty else { continue }
             fams.append((fam: StudyFamily(rootId: rid, words: Self.familyOrder(ws)),
