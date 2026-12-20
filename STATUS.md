@@ -1,6 +1,6 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-20 22:15 (TestFlight 0.1.0 (3) internal)_
+_Last updated: 2026-12-21 03:15 (TestFlight 0.1.0 (4) internal)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
@@ -11,7 +11,8 @@ _Last updated: 2026-12-20 22:15 (TestFlight 0.1.0 (3) internal)_
   No App Store review submission, no external testing, no public release.
 
 ## v0.1 contents
-- 497 words / 42 roots / 12 Complete-the-Words paragraphs; tiers by ECDICT frequency (L1 115, L2 96, L3 101, L4 185).
+- Since b4: 8,009 words (3,916 in 411 root families + 4,093 loose words), tiers L1 2000 / L2 1500 / L3 2000 / L4 2509;
+  辣味记巧 (18+, off by default). b1–b3: 497 words / 42 roots / 12 Complete-the-Words paragraphs.
 - Study card, FSRS-5 (Swift port, tests), dynamic daily quota (tests), word-family linkage, root tree, Complete the Words,
   word bank + placement test, curve/stats, settings (baseline, exam date, retention, accent, Sunday review-only, reset,
   credits, ETS disclaimer). SwiftData store, PrivacyInfo.xcprivacy, ITSAppUsesNonExemptEncryption = false.
@@ -48,6 +49,32 @@ _Last updated: 2026-12-20 22:15 (TestFlight 0.1.0 (3) internal)_
   processing VALID, internal IN_BETA_TESTING, in group "Internal" (id 7e598c8b…). External READY_FOR_BETA_SUBMISSION =
   never submitted. Confirmed by testflight-status run 50635258783 (22:1x; first check 50635024777 ran before the build
   was visible).
+- b4 (content-3500 merged: 8,009 words = 3,916 root words in 411 families + 4,093 loose words; L1 2000 / L2 1500 /
+  L3 2000 / L4 2509). Branch b4-content (main 7f44ca3 + content 6d70eda = 416f322). First branch CI run 50646520807 failed:
+  app unresponsive after UI interactions (launch test 724 s, no tab bar, query time-outs, "failed to terminate").
+  Content decode itself is fast (unit test ~1.6 s incl. indexes, off main).
+  Fixes (51ccb05 → 4bb711f → 0392cf8): memoized due/new-word/stats/streak/forecast/today-words in AppModel (cleared on
+  card/revision/setting change and day roll-over); tier counts, affix-by-kind + coverage, vocabulary precomputed off main;
+  root tab grid capped at 40 tiles + 显示更多 (+60) + search field; root-family word list capped at 40; root tab = segmented
+  control above one scroll view per library with a fixed inline title (the segment switch to 前缀/后缀 never reached idle);
+  我的 tab: exam-date DatePicker gets a fixed lower bound (start of today, was `Date()...` new every render) and no-op
+  picker/slider writes are ignored (seeded state with an exam date hung the tab); affix rows / root tiles no longer observe
+  the model; UI tests wait for the tab bar; new testLaunchToTabBarTiming (seeded): launched→tab bar < 5 s, tabs and
+  library segments < 15 s.
+  Measurements (Intel CI simulator): launched→tab bar 2.4–2.9 s; tab taps 3.4–8.4 s and segment taps 6.6–8.8 s (both include
+  XCUITest idle waits); UI suite 587 s vs 1,266 s failing.
+- 02:29 branch CI run 50660325943 on 0392cf8 green (all 7 UI tests). def2920 = timing budget 10 → 15 s [skip ci].
+  main fast-forwarded to def2920; main CI run 50664058430 (workflow_dispatch, since the head commit is [skip ci]) green.
+- 03:0x tag ios-v0.1.0-b4 on def2920; the tag push was skipped ([skip ci] head) → TestFlight run 50666776802 dispatched on
+  the tag, green; **TestFlight 0.1.0 (4)** uploaded 03:05, processing VALID, internal IN_BETA_TESTING, in group
+  "Internal" (id 7e598c8b…). External READY_FOR_BETA_SUBMISSION = never submitted. Confirmed by testflight-status run
+  50667758230 (03:10).
+- Known flake: the Screenshots workflow (single test, separate runner) still hung once at the 前缀 segment switch on
+  0392cf8 (run 50660333229; it passed on 4bb711f run 50657836375 and inside CI runs 50660325943/50664058430). Suspected
+  cause: 40+ blurred shadow layers rendered in software on the GPU-less CI simulator. Candidate fix on branch
+  b5-render-cost (5e03caa: hairline borders on list rows/tiles, card shadow on the background shape only) — not merged.
+  v0.4 screenshots taken from the CI run 50660325943 artifact (same app code as the tag).
+- Lesson: never tag a commit whose message has [skip ci] — tag pushes are skipped too; dispatch the workflow instead.
 - Do NOT implement the rest of /workspace/work/toefl-app/plan-v2-lean.md until confirmed.
 - Repo secrets: all 6 present, workflow permissions read/write (verified in browser 17:3x).
 
