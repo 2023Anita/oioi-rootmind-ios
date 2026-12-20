@@ -61,5 +61,12 @@ Branch: `content-3500` (clone at /workspace/work/toefl-app/content-v02/repo, bas
 ## Resume session 2 — 2026-12-20 evening (CST)
 - B15 (23.txt) +89, 16 new roots; B16 (24.txt) +92, 19 roots; B17 (25.txt) +75, 16 roots; B18 (26.txt) +87 extending 40 families.
   Bank 2,275 after B18 (head 4b7a0b7). rival moved from noroot-03 into new root riv.
+- B19–B25: noroot-04…09 (+~770 no-root), 27.txt (+75 family words). Bank 3,114 at ff17bf6.
 - Helpers: lint.py FILE (example length / headword check), setex.py FILE < word\ten\tzh (replace examples).
 - Spicy in new batches: bolder style (hookup/hangover/toilet/body humour, no explicit acts).
+
+## MILESTONE — core 3,500 reached (2026-12-20 late evening CST)
+- Commit c5930c5 on content-3500: 3,511 words = 1,948 root-family + 1,563 no-root (looseWords); 225 roots.
+  B26–B28: noroot-10/11/12. Tiers by bank position: L1 2,000 / L2 1,500 / L3 11.
+- build_content.py + check_content.py: 0 problems. Spicy 2,944/3,511 (84%).
+- Next: spicy for 12–16.txt (bolder style pass), UK IPA spot-check, then L3/L4 (gre/ielts by frequency).
