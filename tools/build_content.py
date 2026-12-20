@@ -73,6 +73,7 @@ ACCENT_DIFF = {"missile", "fertile", "versatile", "mobile", "immobile", "project
                "introduce", "duplicate"}
 # Hand-checked corrections (noun/verb variant picked wrongly, syllabification quirks, old ECDICT notation).
 IPA_OVERRIDES = {  # session 6 UK spot-check
+    "courteously": {"us": "ˈkɝtiəsli", "uk": "ˈkɜːtiəsli"},
     "ferocious": {"us": "fəˈroʊʃəs"},
     "superficially": {"uk": "ˌsuːpəˈfɪʃəli", "us": "ˌsupɚˈfɪʃəli"},
     "redistribution": {"uk": "ˌriːdɪstrɪˈbjuːʃən"},
@@ -433,6 +434,8 @@ def process_line(line, path, line_no, current, seen, words, us, uk, ec):
                 ipa_us, us_src = syllabify(pick_variant(us[w], pos), uk=False), "CMUdict"
             elif info.get("phonetic"):
                 ipa_us, us_src = ecdict_ipa(info["phonetic"]), "ECDICT"
+            elif "us" in IPA_OVERRIDES.get(w, {}):
+                ipa_us, us_src = IPA_OVERRIDES[w]["us"], "hand"
             else:
                 die(f"no US IPA for {w}")
             if w in uk:
