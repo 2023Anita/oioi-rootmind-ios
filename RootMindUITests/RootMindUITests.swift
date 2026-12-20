@@ -3,9 +3,10 @@ import XCTest
 final class RootMindUITests: XCTestCase {
     override func setUp() { continueAfterFailure = false }
 
-    func launch(seed: Bool, cap: Int? = nil) -> XCUIApplication {
+    func launch(seed: Bool, cap: Int? = nil, spicy: Bool = false) -> XCUIApplication {
         let app = XCUIApplication()
         app.launchArguments = ["-uitest"] + (seed ? ["-uitest-seed"] : []) + (cap.map { ["-uitest-cap", "\($0)"] } ?? [])
+            + (spicy ? ["-uitest-spicy"] : [])
         app.launch()
         // The word bank loads behind a placeholder; every test starts once the tab bar is up.
         XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 30), "tab bar never appeared after launch")
@@ -271,6 +272,41 @@ final class RootMindUITests: XCTestCase {
         XCTAssertTrue(spicy.waitForExistence(timeout: 5))
         if !spicy.isHittable { app.swipeUp() }
         shot(app, "12-card-root-spicy", dir)
+
+        // Second pass with 辣味记巧 on from launch: a revealed card back, then a no-root (loose) word's back.
+        app.terminate()
+        let sp = launch(seed: true, cap: 2, spicy: true)
+        XCTAssertTrue(sp.staticTexts["今日计划"].waitForExistence(timeout: 15))
+        sp.buttons["today.start"].tap()
+        XCTAssertTrue(sp.buttons["session.reveal"].waitForExistence(timeout: 10))
+        sp.buttons["session.reveal"].tap()
+        XCTAssertTrue(sp.buttons["grade.3"].waitForExistence(timeout: 5))
+        spicyShot(sp, "14-card-back-spicy", dir)
+        var k = 0
+        var looseShot = false
+        let fin = sp.buttons["session.finale"]
+        while !looseShot && !fin.exists && k < 60 {
+            if sp.buttons["grade.3"].exists {
+                if sp.staticTexts["card.noRoot"].exists {
+                    spicyShot(sp, "15-card-noroot-spicy", dir)
+                    looseShot = true
+                    break
+                }
+                sp.buttons["grade.3"].tap()
+            } else if sp.buttons["session.reveal"].exists { sp.buttons["session.reveal"].tap() }
+            _ = fin.waitForExistence(timeout: 1)
+            k += 1
+        }
+        XCTAssertTrue(looseShot, "no loose word in the 辣味 pass")
+    }
+
+    /// Scrolls the revealed card until the 辣味记巧 text is on screen (when the word has one), then shoots.
+    private func spicyShot(_ app: XCUIApplication, _ name: String, _ dir: String) {
+        let spicy = app.staticTexts["card.spicy"]
+        var t = 0
+        while spicy.waitForExistence(timeout: 2) && !spicy.isHittable && t < 3 { app.swipeUp(); t += 1 }
+        XCTAssertTrue(spicy.exists, "\(name): 辣味记巧 not shown")
+        shot(app, name, dir)
     }
 
     private func shot(_ app: XCUIApplication, _ name: String, _ dir: String) {

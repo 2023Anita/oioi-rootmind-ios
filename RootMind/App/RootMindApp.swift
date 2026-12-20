@@ -46,6 +46,8 @@ final class AppLoader: ObservableObject {
         let m = AppModel(prepared: prepared, inMemory: uiTest, defaults: defaults)
         if args.contains("-uitest-seed") { DemoSeed.apply(to: m) }
         if uiTest, let i = args.firstIndex(of: "-uitest-cap"), i + 1 < args.count { m.sessionCap = Int(args[i + 1]) }
+        // UI tests / screenshots only: start with 辣味记巧 on (real users keep the default OFF).
+        if uiTest && args.contains("-uitest-spicy") { m.spicyMnemonics = true }
         #if DEBUG
         print("RootMind: content ready in \(Int(Date().timeIntervalSince(t0) * 1000)) ms (\(m.totalWordCount) words)")
         #endif
