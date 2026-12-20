@@ -167,6 +167,7 @@ struct WordBankView: View {
                     .font(.system(size: 22)).foregroundStyle(on ? Theme.coral : Color(hex: 0xC3C8D3))
             }
             .foregroundStyle(Theme.ink)
+            .multilineTextAlignment(.leading)
             .padding(12)
             .background(Color.white, in: RoundedRectangle(cornerRadius: 16))
             .overlay(RoundedRectangle(cornerRadius: 16).strokeBorder(t.level == 2 && on ? Theme.coral : Color.clear, lineWidth: 2))

@@ -466,6 +466,18 @@ def add_meaning(meanings, part):
     meanings.append(part)
 
 
+def canonical_morpheme_meanings(words, affixes):
+    """A word's prefix/suffix block uses the affix's merged spelling of the same sense (在上 → 在…上)."""
+    canon = {}
+    for a in affixes:
+        for m in a["meanings"]:
+            canon[(a["kind"], a["text"], meaning_key(m))] = m
+    for w in words:
+        for m in w["morphemes"]:
+            if m["kind"] in (KIND_PREFIX, KIND_SUFFIX) and m["meaning"] and "（" not in m["meaning"]:
+                m["meaning"] = canon.get((m["kind"], m["text"], meaning_key(m["meaning"])), m["meaning"])
+
+
 def build_affixes(words):
     """One entry per (kind, text): merged meanings, base spelling it varies from, part of speech, its words."""
     groups = {}
@@ -503,6 +515,7 @@ def finish(args, roots, words, seen):
     paragraphs = parse_paragraphs(set(seen))
     fatal_if_errors()
     affixes = build_affixes(words)
+    canonical_morpheme_meanings(words, affixes)
     doc = {
         "schema": "oioi-rootmind/content", "schemaVersion": 1, "contentVersion": args.version,
         "tiers": [
