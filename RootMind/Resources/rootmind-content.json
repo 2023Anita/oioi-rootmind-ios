@@ -1860,11 +1860,10 @@
   {
    "kind": "prefix",
    "text": "in",
-   "meaning": "向内；不；在上；在…上",
+   "meaning": "向内；不；在…上",
    "meanings": [
     "向内",
     "不",
-    "在上",
     "在…上"
    ],
    "variantOf": [],
@@ -2961,15 +2960,13 @@
   {
    "kind": "suffix",
    "text": "ed",
-   "meaning": "…的；词尾",
+   "meaning": "…的",
    "meanings": [
-    "…的",
-    "词尾"
+    "…的"
    ],
    "variantOf": [],
    "wordIds": [
     "unprecedented",
-    "creed",
     "convoluted",
     "dejected"
    ],
@@ -3296,15 +3293,15 @@
   {
    "kind": "suffix",
    "text": "io",
-   "meaning": "词尾",
+   "meaning": "名词",
    "meanings": [
-    "词尾"
+    "名词"
    ],
    "variantOf": [],
    "wordIds": [
     "audio"
    ],
-   "pos": "adj."
+   "pos": "n."
   },
   {
    "kind": "suffix",
@@ -3372,9 +3369,10 @@
   {
    "kind": "suffix",
    "text": "it",
-   "meaning": "词尾",
+   "meaning": "…的；物",
    "meanings": [
-    "词尾"
+    "…的",
+    "物"
    ],
    "variantOf": [],
    "wordIds": [
@@ -3387,7 +3385,7 @@
     "discredit",
     "accredit"
    ],
-   "pos": "n."
+   "pos": "adj./n."
   },
   {
    "kind": "suffix",
@@ -3459,9 +3457,9 @@
   {
    "kind": "suffix",
    "text": "me",
-   "meaning": "名词词尾",
+   "meaning": "名词",
    "meanings": [
-    "名词词尾"
+    "名词"
    ],
    "variantOf": [],
    "wordIds": [
@@ -3569,9 +3567,9 @@
   {
    "kind": "suffix",
    "text": "re",
-   "meaning": "词尾",
+   "meaning": "名词",
    "meanings": [
-    "词尾"
+    "名词"
    ],
    "variantOf": [],
    "wordIds": [
@@ -3700,9 +3698,9 @@
   {
    "kind": "suffix",
    "text": "ute",
-   "meaning": "动词词尾",
+   "meaning": "动词",
    "meanings": [
-    "动词词尾"
+    "动词"
    ],
    "variantOf": [],
    "wordIds": [
@@ -10288,7 +10286,7 @@
     {
      "text": "it",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "…的；物"
     }
    ],
    "derivation": "放下来的东西 → 沉积；存放",
@@ -15206,7 +15204,7 @@
     {
      "text": "it",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "…的；物"
     }
    ],
    "derivation": "听取账目 → 审计",
@@ -15394,7 +15392,7 @@
     {
      "text": "io",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "名词"
     }
    ],
    "derivation": "声音的",
@@ -18456,7 +18454,7 @@
     {
      "text": "ute",
      "kind": "suffix",
-     "meaning": "动词词尾"
+     "meaning": "动词"
     }
    ],
    "derivation": "一起立起来 → 构成",
@@ -18506,7 +18504,7 @@
     {
      "text": "ute",
      "kind": "suffix",
-     "meaning": "动词词尾"
+     "meaning": "动词"
     }
    ],
    "derivation": "立起来 → 设立",
@@ -18557,7 +18555,7 @@
     {
      "text": "ute",
      "kind": "suffix",
-     "meaning": "动词词尾"
+     "meaning": "动词"
     }
    ],
    "derivation": "站到下面替补 → 代替",
@@ -20967,7 +20965,7 @@
     {
      "text": "it",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "…的；物"
     }
    ],
    "derivation": "被相信 → 信用",
@@ -21150,8 +21148,8 @@
     },
     {
      "text": "ed",
-     "kind": "suffix",
-     "meaning": "词尾"
+     "kind": "link",
+     "meaning": null
     }
    ],
    "derivation": "我相信的东西 → 信条",
@@ -21246,7 +21244,7 @@
     {
      "text": "it",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "…的；物"
     }
    ],
    "derivation": "使不被相信",
@@ -21293,7 +21291,7 @@
     {
      "text": "it",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "…的；物"
     }
    ],
    "derivation": "给予信任 → 认可",
@@ -23456,7 +23454,7 @@
     {
      "text": "re",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "名词"
     }
    ],
    "derivation": "种类 → 体裁",
@@ -24725,7 +24723,7 @@
     {
      "text": "it",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "…的；物"
     }
    ],
    "derivation": "折在里面的 → 隐含的",
@@ -24775,7 +24773,7 @@
     {
      "text": "it",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "…的；物"
     }
    ],
    "derivation": "展开在外面的 → 明确的",
@@ -26131,7 +26129,7 @@
     {
      "text": "it",
      "kind": "suffix",
-     "meaning": "词尾"
+     "meaning": "…的；物"
     }
    ],
    "derivation": "呼吸、气息 → 精神",
@@ -26864,7 +26862,7 @@
     {
      "text": "me",
      "kind": "suffix",
-     "meaning": "名词词尾"
+     "meaning": "名词"
     }
    ],
    "derivation": "一卷书 → 卷；体积",

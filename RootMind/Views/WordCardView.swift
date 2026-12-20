@@ -2,10 +2,14 @@ import SwiftUI
 import RootCore
 
 /// The study card body (mockup s2): word, US/UK IPA, morpheme blocks, derivation, mnemonic, academic example.
+/// 先猜后揭: face down, a new word shows only its blocks (guess the meaning from the parts) and a review only the word;
+/// the blocks stay where they are when the card is revealed, and the answer appears beneath them.
 struct WordCardView: View {
     @EnvironmentObject var model: AppModel
     let word: Word
     var revealed: Bool
+    /// Face-down new words show their morpheme blocks as the clue.
+    var isNew: Bool = false
     var onFamily: (() -> Void)?
     /// Tapping a prefix / suffix block opens its affix page (nil = blocks are not tappable).
     var onAffix: ((AffixEntry) -> Void)? = nil
@@ -18,11 +22,28 @@ struct WordCardView: View {
                 .padding(.top, 10)
                 .accessibilityIdentifier("card.word")
             ipaRow
+            if revealed || isNew {
+                MorphemeBlocks(morphemes: word.morphemes, onAffix: revealed ? affixTap : nil)
+                    .padding(.top, 4)
+            }
+            if !revealed && isNew {
+                VStack(spacing: 6) {
+                    Text("🤔 看积木，先猜它的意思").font(.system(size: 15, weight: .semibold)).foregroundStyle(Theme.ink)
+                    Text("把每块的意思连起来说一遍，想好了再揭晓。先猜再看，记得更牢。")
+                        .font(.system(size: 13)).foregroundStyle(Theme.sub).multilineTextAlignment(.center)
+                }
+                .padding(.vertical, 14).padding(.horizontal, 16)
+                .frame(maxWidth: .infinity)
+                .background(Theme.chip, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                .padding(.top, 8)
+                .accessibilityElement(children: .combine)
+                .accessibilityIdentifier("card.guessHint")
+            }
             if revealed {
                 Text("\(word.pos) \(word.meaning)")
-                    .font(.system(size: 16, weight: .medium)).foregroundStyle(Theme.ink)
+                    .font(.system(size: 18, weight: .semibold)).foregroundStyle(Theme.ink)
                     .multilineTextAlignment(.center)
-                MorphemeBlocks(morphemes: word.morphemes, onAffix: affixTap)
+                    .accessibilityIdentifier("card.meaning")
                 HStack(spacing: 6) {
                     Text(word.derivation).font(.system(size: 15)).foregroundStyle(Theme.ink)
                     if let root = model.rootsById[word.rootId], let onFamily {
@@ -80,7 +101,19 @@ struct WordCardView: View {
                 }
             }
             Text(word.mnemonic.text).font(.system(size: 14)).foregroundStyle(Theme.ink).lineSpacing(4)
+            if model.spicyMnemonics, let spicy = word.spicyMnemonic, !spicy.isEmpty {
+                Divider().padding(.vertical, 4)
+                HStack(spacing: 6) {
+                    Text("🌶 辣味记巧").font(.system(size: 12, weight: .bold)).foregroundStyle(Theme.red)
+                    Text("18+").font(.system(size: 10, weight: .bold)).foregroundStyle(Theme.red)
+                        .padding(.horizontal, 5).padding(.vertical, 1)
+                        .overlay(Capsule().strokeBorder(Theme.red.opacity(0.5), lineWidth: 1))
+                }
+                Text(spicy).font(.system(size: 14)).foregroundStyle(Theme.ink).lineSpacing(4)
+                    .accessibilityIdentifier("card.spicy")
+            }
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
         .card()
     }
 

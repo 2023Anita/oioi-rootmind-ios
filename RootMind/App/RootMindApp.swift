@@ -13,6 +13,7 @@ struct RootMindApp: App {
         if uiTest { defaults.removePersistentDomain(forName: "rootmind.uitest") }
         let m = AppModel(inMemory: uiTest, defaults: defaults)
         if args.contains("-uitest-seed") { DemoSeed.apply(to: m) }
+        if uiTest, let i = args.firstIndex(of: "-uitest-cap"), i + 1 < args.count { m.sessionCap = Int(args[i + 1]) }
         _model = StateObject(wrappedValue: m)
     }
 
@@ -38,9 +39,7 @@ struct MainTabView: View {
         TabView(selection: $tab) {
             TodayView().tabItem { Label("今日", systemImage: "circle.circle.fill") }.tag(0)
             RootListView().tabItem { Label("词根", systemImage: "tree") }.tag(1)
-            PracticeView().tabItem { Label("题型", systemImage: "pencil.and.list.clipboard") }.tag(2)
-            CurveView().tabItem { Label("曲线", systemImage: "chart.bar.xaxis") }.tag(3)
-            SettingsView().tabItem { Label("我的", systemImage: "gearshape") }.tag(4)
+            SettingsView().tabItem { Label("我的", systemImage: "person.crop.circle") }.tag(2)
         }
     }
 }

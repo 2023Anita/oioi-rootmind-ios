@@ -25,8 +25,10 @@ final class AppModelTests: XCTestCase {
         XCTAssertEqual(day.recommended, 40)
         let s = StudySession(model: m, kind: .today)
         XCTAssertEqual(s.plannedNew, 40)
-        XCTAssertTrue(s.revealed)
+        XCTAssertFalse(s.revealed) // 先猜后揭: new words start face down too
+        s.revealed = true
         s.answer(.good)
+        XCTAssertFalse(s.revealed) // the next card is face down again
         s.answer(.again)
         XCTAssertEqual(m.today.newLearned, 2)
         XCTAssertEqual(s.queue.count, 41) // the 忘了 card comes back at the end
@@ -95,5 +97,45 @@ final class AppModelTests: XCTestCase {
         let s = StudySession(model: m, kind: .affix(inPrefix.id))
         XCTAssertEqual(s.plannedNew, min(8, inPrefix.wordIds.count))
         XCTAssertTrue(s.queue.allSatisfy { inPrefix.wordIds.contains($0.wordId) })
+    }
+
+    func testSessionCapAndFinaleParagraph() {
+        let m = makeModel()
+        m.sessionCap = 2
+        let s = StudySession(model: m, kind: .today)
+        XCTAssertTrue(s.isToday)
+        XCTAssertEqual(s.queue.count, 2)
+        s.answer(.good)
+        s.answer(.good)
+        XCTAssertTrue(s.isFinished)
+        XCTAssertEqual(s.studiedWords.count, 2)
+        XCTAssertEqual(m.todayWords(), s.studiedWords)
+        let p = m.finaleParagraph(sessionWords: s.studiedWords)
+        XCTAssertNotNil(p)
+        XCTAssertFalse(m.finaleDoneToday)
+        m.markFinaleDone(p!.id)
+        XCTAssertTrue(m.finaleDoneToday)
+        // The paragraph just done is not offered again next time.
+        XCTAssertNotEqual(m.finaleParagraph(sessionWords: s.studiedWords)?.id, p!.id)
+        XCTAssertFalse(StudySession(model: m, kind: .extraNew(1)).isToday)
+    }
+
+    func testSpicyMnemonicsOffByDefaultAndReset() {
+        let m = makeModel()
+        XCTAssertFalse(m.spicyMnemonics)
+        m.spicyMnemonics = true
+        m.resetAll()
+        XCTAssertFalse(m.spicyMnemonics)
+    }
+
+    func testTierProgressAndStreak() {
+        let m = makeModel()
+        let targets = m.content.tiers.map { m.tierProgress($0).target }
+        XCTAssertEqual(targets, [2000, 1500, 2000, 2500])
+        XCTAssertEqual(m.content.tiers.map { m.tierProgress($0).collected }.reduce(0, +), m.content.words.count)
+        XCTAssertEqual(m.targetWordCount, 8000)
+        XCTAssertEqual(m.streak, 0)
+        m.answer(m.content.words[0].id, rating: .good)
+        XCTAssertEqual(m.streak, 1)
     }
 }

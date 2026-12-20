@@ -74,3 +74,57 @@ final class ContentTests: XCTestCase {
         }
     }
 }
+
+final class LeanFlowTests: XCTestCase {
+    func testSpicyMnemonicIsOptional() throws {
+        var c = try ContentTests.bundle()
+        XCTAssertTrue(c.words.allSatisfy { $0.spicyMnemonic == nil }) // none shipped yet
+        // A word that carries the optional field round-trips and validates.
+        c.words[0].spicyMnemonic = "测试用"
+        let data = try JSONEncoder().encode(c)
+        let back = try ContentBundle.decode(data)
+        XCTAssertEqual(back.words[0].spicyMnemonic, "测试用")
+        XCTAssertNil(back.words[1].spicyMnemonic)
+        XCTAssertEqual(ContentValidator.problems(back), [])
+        c.words[0].spicyMnemonic = "  "
+        XCTAssertFalse(ContentValidator.problems(c).isEmpty)
+    }
+
+    func testNoPlaceholderAffixMeanings() throws {
+        let c = try ContentTests.bundle()
+        let lib = AffixLibrary.entries(c)
+        for e in lib {
+            XCTAssertFalse(e.meanings.contains("词尾"), e.id)
+            let keys = e.meanings.map { $0.replacingOccurrences(of: "…", with: "") }
+            XCTAssertEqual(keys.count, Set(keys).count, "\(e.id) \(e.meanings)")
+        }
+        let inPrefix = lib.first { $0.id == "prefix:in" }!
+        XCTAssertTrue(inPrefix.meanings.contains("在…上"))
+        XCTAssertFalse(inPrefix.meanings.contains("在上"))
+        XCTAssertEqual(lib.first { $0.id == "suffix:it" }?.meanings.contains("词尾"), false)
+    }
+
+    func testStreak() {
+        let sc = StudyCalendar()
+        let now = Date(timeIntervalSince1970: 1_800_000_000)
+        let key = { (back: Int) in sc.dayKey(now.addingTimeInterval(-Double(back) * 86400)) }
+        XCTAssertEqual(Planner.streak(activeDays: [], now: now, calendar: sc), 0)
+        XCTAssertEqual(Planner.streak(activeDays: [key(0), key(1), key(2), key(4)], now: now, calendar: sc), 3)
+        // Today not studied yet: the run up to yesterday still counts.
+        XCTAssertEqual(Planner.streak(activeDays: [key(1), key(2)], now: now, calendar: sc), 2)
+        XCTAssertEqual(Planner.streak(activeDays: [key(2), key(3)], now: now, calendar: sc), 0)
+    }
+
+    func testFinaleParagraphPrefersSessionWordsAndAvoidsRecent() throws {
+        let c = try ContentTests.bundle()
+        let paras = c.paragraphs
+        let target = paras[3]
+        let pick = Planner.finaleParagraph(paras, sessionWords: Set(target.targetWordIds), learned: [], recent: [])
+        let sw = Set(target.targetWordIds)
+        XCTAssertEqual(Set(pick?.targetWordIds ?? []).intersection(sw).count, sw.count)
+        let again = Planner.finaleParagraph(paras, sessionWords: Set(target.targetWordIds), learned: [], recent: [target.id])
+        XCTAssertNotEqual(again?.id, target.id)
+        XCTAssertEqual(Planner.finaleParagraph(paras, sessionWords: [], learned: [], recent: [])?.id, paras[0].id)
+        XCTAssertNil(Planner.finaleParagraph([], sessionWords: [], learned: [], recent: []))
+    }
+}

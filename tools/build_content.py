@@ -12,9 +12,11 @@ The generated JSON IS committed, so the iOS build never needs the raw data.
 
 Line format (fields separated by " | "):
   # rootId | forms(comma) | 中文义 | English gloss | origin
-  word | pos | 中文释义 | split | 推导 | 记巧 | subject | example | 例句译文 [| flags]
+  word | pos | 中文释义 | split | 推导 | 记巧 | subject | example | 例句译文 [| flags [| 辣味记巧]]
 split: tokens joined by "+"; [root] marks a root token, ~x a linking letter, token(义) overrides the meaning.
 flags: 谐 = homophone mnemonic (shown as 仅辅助).
+辣味记巧 (optional, 18+, off by default in the app): an 11th field, or a 10th field that is not just flags.
+A leading 🌶 / "辣:" marker is stripped. Emitted as word.spicyMnemonic only when present.
 """
 import argparse, glob, json, os, re, sys
 
@@ -45,9 +47,9 @@ SUFFIX = {
     "acle": "名词", "rum": "名词", "y": "名词", "ing": "形容词", "ed": "…的", "ule": "小", "ula": "小",
     "ulum": "小物", "el": "小", "atile": "能…的", "imen": "名词", "ix": "名词", "us": "名词", "ier": "人",
     "ism": "名词", "ency": "名词", "ern": "形容词", "est": "形容词", "entum": "名词", "esis": "名词",
-    "ar": "…的", "at": "名词", "id": "形容词/名词", "ue": "名词", "it": "词尾", "orium": "场所", "ty": "名词",
-    "on": "名词", "ure": "名词", "io": "词尾", "re": "词尾", "enza": "名词", "ure": "名词", "ate": "动词/形容词",
-    "ics": "学科", "logy": "学说", "ite": "…的；物", "ute": "动词词尾", "ir": "名词",
+    "ar": "…的", "at": "名词", "id": "形容词/名词", "ue": "名词", "it": "…的；物", "orium": "场所", "ty": "名词",
+    "on": "名词", "ure": "名词", "io": "名词", "re": "名词", "enza": "名词", "ure": "名词", "ate": "动词/形容词",
+    "ics": "学科", "logy": "学说", "ite": "…的；物", "ute": "动词", "ir": "名词",
 }
 # Stem extensions: shown grey (no meaning) when they are not the last token.
 STEM_EXT = {"er", "it", "ul", "iv", "il", "et", "at", "abul", "icul", "tu", "ent", "ic", "ist", "ion", "es"}
@@ -266,6 +268,12 @@ def parse_split(spec, root_forms, word, line_no):
             if kind == KIND_SUFFIX and not last and tok in STEM_EXT and meaning is None:
                 morphemes.append({"text": tok, "kind": KIND_LINK, "meaning": None})
                 continue
+            if meaning is not None and GENERIC_ENDING.match(meaning):
+                # "名词词尾" → "名词"; a bare "词尾" carries no sense, so the token is shown grey like a linking letter.
+                if not GENERIC_ENDING.match(meaning).group(1):
+                    morphemes.append({"text": tok, "kind": KIND_LINK, "meaning": None})
+                    continue
+                meaning = GENERIC_ENDING.match(meaning).group(1)
             if meaning is None:
                 table = SUFFIX if kind == KIND_SUFFIX else PREFIX
                 meaning = table.get(tok)
@@ -324,10 +332,10 @@ def process_line(line, path, line_no, current, seen, words, us, uk, ec):
     if True:
         if True:
             parts = [x.strip() for x in line.split(" | ")]
-            if len(parts) not in (9, 10):
+            if len(parts) not in (9, 10, 11):
                 die(f"{os.path.basename(path)} line {line_no}: {len(parts)} fields: {line[:60]}")
             w, pos, zh, split, deriv, mnemonic, subject, example, example_zh = parts[:9]
-            flags = parts[9] if len(parts) == 10 else ""
+            flags, spicy = split_extras(parts[9:])
             if w in seen:
                 die(f"duplicate word {w}")
             seen.add(w)
@@ -372,6 +380,25 @@ def process_line(line, path, line_no, current, seen, words, us, uk, ec):
                 "tags": [t for t in info.get("tag", "").split() if t in ("toefl", "ielts", "gre", "cet6", "cet4")],
                 "packs": [], "sources": {"ipaUS": us_src, "ipaUK": uk_src},
             })
+            if spicy:
+                words[-1]["spicyMnemonic"] = spicy
+
+
+FLAG_CHARS = set("谐")
+
+
+def split_extras(extra):
+    """Optional trailing fields: [flags] or [flags, 辣味记巧] or [辣味记巧] (a 10th field that is not only flags)."""
+    flags, spicy = "", ""
+    if len(extra) == 2:
+        flags, spicy = extra
+    elif len(extra) == 1:
+        if set(extra[0].replace(",", "").replace(" ", "")) <= FLAG_CHARS:
+            flags = extra[0]
+        else:
+            spicy = extra[0]
+    spicy = re.sub(r"^(🌶️?|辣[:：])\s*", "", spicy.strip())
+    return flags, spicy
 
 
 # Assimilated / shortened spellings of a base prefix (a-, ac-, af- … are all ad-). Explicit "（=x）" markers in the
@@ -411,6 +438,34 @@ def suffix_pos(meanings, words_with):
     return "/".join(out) or None
 
 
+GENERIC_ENDING = re.compile(r"^(名词|动词|形容词)?词尾$")
+
+
+def meaning_key(m):
+    """在上 and 在…上 are the same sense: compare without ellipses."""
+    return m.replace("…", "").replace("...", "")
+
+
+def add_meaning(meanings, part):
+    """Adds a sense unless it is already there (ellipsis-insensitive; the 在…上 spelling wins). "名词词尾" → "名词";
+    a bare "词尾" carries no sense and is dropped."""
+    part = part.strip()
+    if not part:
+        return
+    m = GENERIC_ENDING.match(part)
+    if m:
+        if not m.group(1):
+            return
+        part = m.group(1)
+    key = meaning_key(part)
+    for i, old in enumerate(meanings):
+        if meaning_key(old) == key:
+            if "…" in part and "…" not in old:
+                meanings[i] = part
+            return
+    meanings.append(part)
+
+
 def build_affixes(words):
     """One entry per (kind, text): merged meanings, base spelling it varies from, part of speech, its words."""
     groups = {}
@@ -425,9 +480,7 @@ def build_affixes(words):
                     g["variantOf"].append(v)
             clean = VARIANT_RE.sub("", raw).strip()
             for part in re.split(r"[；;/]", clean):
-                part = part.strip()
-                if part and part not in g["meanings"]:
-                    g["meanings"].append(part)
+                add_meaning(g["meanings"], part)
             if w["id"] not in g["wordIds"]:
                 g["wordIds"].append(w["id"])
     rank = {w["id"]: (w["tier"], w["freqRank"] or 10**9, w["id"]) for w in words}

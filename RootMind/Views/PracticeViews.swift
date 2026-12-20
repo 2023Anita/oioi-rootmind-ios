@@ -1,67 +1,12 @@
 import SwiftUI
 import RootCore
 
-struct PracticeView: View {
-    @EnvironmentObject var model: AppModel
-
-    var body: some View {
-        let _ = model.revision
-        let paras = model.content.paragraphs.sorted { learnedCount($0) > learnedCount($1) }
-        NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 10) {
-                    Text("对准 2026 新托福题型").font(.system(size: 13)).foregroundStyle(Theme.sub)
-                    taskRow("Complete the Words", "补全字母 · 每天 1 段", available: true)
-                    taskRow("Listen and Repeat", "跟读打分 · v0.5", available: false)
-                    taskRow("Build a Sentence", "拖拽拼句 · v0.5", available: false)
-                    taskRow("Read in Daily Life", "校园短文 · v1.x", available: false)
-                    Text("Complete the Words · \(paras.count) 段").font(.system(size: 15, weight: .bold)).foregroundStyle(Theme.ink).padding(.top, 8)
-                    ForEach(paras) { p in
-                        NavigationLink(value: p) {
-                            VStack(alignment: .leading, spacing: 4) {
-                                HStack {
-                                    Text(p.title).font(.system(size: 15, weight: .semibold)).foregroundStyle(Theme.ink)
-                                    Spacer()
-                                    Chip(text: p.subject)
-                                }
-                                Text("含你学过的 \(learnedCount(p)) / \(p.targetWordIds.count) 个词库词")
-                                    .font(.system(size: 12)).foregroundStyle(Theme.sub)
-                            }
-                            .card()
-                        }
-                        .buttonStyle(.plain)
-                        .accessibilityIdentifier("para.\(p.id)")
-                    }
-                }
-                .padding(.horizontal, 18).padding(.bottom, 16)
-            }
-            .background(Theme.bg)
-            .navigationTitle("题型")
-            .navigationDestination(for: Paragraph.self) { CompleteWordsView(paragraph: $0) }
-        }
-    }
-
-    private func learnedCount(_ p: Paragraph) -> Int { p.targetWordIds.filter { model.mastery($0) != .unlearned }.count }
-
-    private func taskRow(_ title: String, _ sub: String, available: Bool) -> some View {
-        HStack {
-            VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.system(size: 15, weight: .bold))
-                Text(sub).font(.system(size: 12)).foregroundStyle(Theme.sub)
-            }
-            Spacer()
-            Text(available ? "可练" : "即将推出").font(.system(size: 11, weight: .bold))
-                .foregroundStyle(available ? Theme.deltaFg : Theme.faint)
-        }
-        .foregroundStyle(available ? Theme.ink : Theme.faint)
-        .card()
-    }
-}
-
-/// TOEFL 2026 "Complete the Words" (mockup s4).
+/// TOEFL 2026 "Complete the Words" (mockup s4). Since b3 it is the finale of today's session, not a tab of its own.
 struct CompleteWordsView: View {
     @EnvironmentObject var model: AppModel
     let paragraph: Paragraph
+    /// Shown as 完成今天 once the answers are checked (session finale).
+    var onFinish: (() -> Void)? = nil
     @State private var tokens: [ClozeToken] = []
     @State private var answers: [Int: String] = [:]
     @State private var active: Int?
@@ -84,6 +29,9 @@ struct CompleteWordsView: View {
                         }
                     }
                     Text("Complete the Words").font(.system(size: 24, weight: .bold)).foregroundStyle(Theme.ink)
+                    if onFinish != nil {
+                        Text("今日收尾 · 用刚学的词补全一段：\(paragraph.title)").font(.system(size: 13)).foregroundStyle(Theme.sub)
+                    }
                     Text(checked ? "答对 \(ClozeGenerator.score(tokens, answers: answers)) / \(blanks.count)" : "补全缺失字母 · 本段 \(blanks.count) 空，已填 \(filled)")
                         .font(.system(size: 13)).foregroundStyle(checked ? Theme.coral : Theme.sub)
                         .accessibilityIdentifier("cloze.status")
@@ -94,20 +42,26 @@ struct CompleteWordsView: View {
                     }
                     .card()
                     hintBox(blanks)
-                    HStack(spacing: 10) {
-                        Button(checked ? "重做" : "检查答案") {
-                            if checked { reset() } else { checked = true; focused = false }
-                        }
-                        .buttonStyle(PrimaryButtonStyle())
-                        .accessibilityIdentifier("cloze.check")
-                    }
-                    .padding(.top, 4)
                     if checked {
                         Text("原文：" + paragraph.text).font(.system(size: 12)).foregroundStyle(Theme.sub).lineSpacing(3)
                     }
                 }
                 .padding(.horizontal, 18).padding(.bottom, 20)
             }
+            HStack(spacing: 10) {
+                Button(checked ? "重做" : "检查答案") {
+                    if checked { reset() } else { checked = true; focused = false }
+                }
+                .buttonStyle(PrimaryButtonStyle(color: checked && onFinish != nil ? Theme.ink : Theme.coral))
+                .accessibilityIdentifier("cloze.check")
+                if checked, let onFinish {
+                    Button("完成今天") { onFinish() }
+                        .buttonStyle(PrimaryButtonStyle())
+                        .accessibilityIdentifier("cloze.finish")
+                }
+            }
+            .padding(.horizontal, 18).padding(.vertical, 10)
+            .background(Theme.bg)
             TextField("", text: $input)
                 .keyboardType(.asciiCapable)
                 .textInputAutocapitalization(.never)

@@ -5,6 +5,8 @@ struct TodayView: View {
     @EnvironmentObject var model: AppModel
     @State private var session: StudySession?
     @State private var showPlacement = false
+    @State private var finale: Paragraph?
+    @State private var showRule = false
 
     var body: some View {
         let _ = model.revision
@@ -33,13 +35,9 @@ struct TodayView: View {
                         .accessibilityIdentifier("today.placement")
                     }
                     quotaCard(decision, day: day)
-                    startButton(due: due, newLeft: newLeft)
-                    HStack(spacing: 10) {
-                        mini(title: "到期复习", value: "\(due)", foot: "约 \(model.estimatedMinutes(reviews: due, new: 0)) 分钟")
-                        mini(title: "熟练掌握", value: "\(model.masteredCount)", foot: "/ 本版 \(model.content.words.count) 词")
-                    }
+                    startButton(due: due, newLeft: newLeft, day: day)
+                    statsCard(due: due)
                     baselineCard(decision)
-                    weekCard(today: day)
                 }
                 .padding(.horizontal, 18).padding(.vertical, 8)
             }
@@ -47,7 +45,21 @@ struct TodayView: View {
             .toolbar(.hidden, for: .navigationBar)
         }
         .fullScreenCover(item: $session) { s in StudySessionView(session: s) }
+        .sheet(item: $finale) { p in
+            NavigationStack {
+                CompleteWordsView(paragraph: p, onFinish: { model.markFinaleDone(p.id); finale = nil })
+                    .toolbar { ToolbarItem(placement: .cancellationAction) { Button("关闭") { finale = nil } } }
+            }
+        }
         .sheet(isPresented: $showPlacement) { PlacementTestView() }
+    }
+
+    private func flowText(due: Int, new: Int) -> String {
+        var steps: [String] = []
+        if due > 0 { steps.append("复习 \(due)") }
+        if new > 0 { steps.append("新词 \(new)") }
+        steps.append("补全 1 段")
+        return steps.joined(separator: " → ")
     }
 
     private var headerDate: String {
@@ -78,8 +90,15 @@ struct TodayView: View {
             }
             Text(d.summary + "。")
                 .font(.system(size: 13, weight: .medium)).foregroundStyle(Theme.ink)
-            Text("系统依据：连续 3 天完成 ≥95% 且首次记住 ≥90% → 加 10%；记住率 80–90% → 保持；完成 <70% 或记住 <80% → 减 15%，先巩固。到期复习超过基线 4 倍时当天只复习。每天最多变 20%，范围 \(d.range.lowerBound)–\(d.range.upperBound)。")
-                .font(.system(size: 11.5)).foregroundStyle(Theme.sub).lineSpacing(2)
+            Button { withAnimation { showRule.toggle() } } label: {
+                Label(showRule ? "收起依据" : "为什么是这个数", systemImage: showRule ? "chevron.up" : "info.circle")
+                    .font(.system(size: 12)).foregroundStyle(Theme.sub)
+            }
+            .accessibilityIdentifier("today.rule")
+            if showRule {
+                Text("系统依据：连续 3 天完成 ≥95% 且首次记住 ≥90% → 加 10%；记住率 80–90% → 保持；完成 <70% 或记住 <80% → 减 15%，先巩固。到期复习超过基线 4 倍时当天只复习。每天最多变 20%，范围 \(d.range.lowerBound)–\(d.range.upperBound)。")
+                    .font(.system(size: 11.5)).foregroundStyle(Theme.sub).lineSpacing(2)
+            }
             if day.newLearned > 0 {
                 Text("今天已学 \(day.newLearned) 个新词 · 复习 \(day.reviewsDone) 次").font(.system(size: 12)).foregroundStyle(Theme.sub)
             }
@@ -91,18 +110,6 @@ struct TodayView: View {
         let p = d.vsBaselinePercent
         let arrow = p > 0 ? "↑" : (p < 0 ? "↓" : "")
         return p == 0 ? "基线 \(model.baseline)" : "基线 \(model.baseline) · \(arrow)\(abs(p))%"
-    }
-
-    private func mini(title: String, value: String, foot: String) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(title).font(.system(size: 12)).foregroundStyle(Theme.sub)
-            Text(value).font(.system(size: 26, weight: .semibold, design: .rounded)).foregroundStyle(Theme.ink)
-            Text(foot).font(.system(size: 12)).foregroundStyle(Theme.sub)
-        }
-        .padding(12)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color.white, in: RoundedRectangle(cornerRadius: 16))
-        .shadow(color: Theme.ink.opacity(0.06), radius: 10, y: 2)
     }
 
     private func baselineCard(_ d: QuotaDecision) -> some View {
@@ -126,63 +133,87 @@ struct TodayView: View {
         .card()
     }
 
-    private func weekCard(today: DayRecord) -> some View {
-        let records = model.dayRecords()
-        let byDay = Dictionary(uniqueKeysWithValues: records.map { ($0.day, $0) })
-        let days: [(String, String)] = (0..<7).reversed().map { back in
-            let date = model.now.addingTimeInterval(-Double(back) * 86400)
-            let key = model.calendar.dayKey(date)
-            let f = DateFormatter()
-            f.locale = Locale(identifier: "zh_CN")
-            f.dateFormat = "EEE"
-            return (key, back == 0 ? "今天" : f.string(from: date))
-        }
-        let maxV = max(days.compactMap { byDay[$0.0].map { max($0.recommended, $0.newLearned) } }.max() ?? 1, 1)
-        return VStack(alignment: .leading, spacing: 8) {
-            HStack(spacing: 6) {
-                Text("近 7 天").font(.system(size: 14, weight: .bold))
-                Text("灰=推荐　深=完成").font(.system(size: 12)).foregroundStyle(Theme.sub)
+    /// The old 曲线 tab, folded into one card: streak, mastered, learned, and the 7-day due forecast.
+    private func statsCard(due: Int) -> some View {
+        let forecast = model.forecast(days: 7)
+        let maxV = max(forecast.max() ?? 1, 1)
+        return VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 0) {
+                stat("🔥 连续", "\(model.streak)", "天", id: "stats.streak")
+                stat("熟练掌握", "\(model.masteredCount)", "词", id: "stats.mastered")
+                stat("已学", "\(model.learnedCount)", "/ \(model.content.words.count)", id: "stats.learned")
             }
-            HStack(alignment: .bottom, spacing: 12) {
-                ForEach(days, id: \.0) { key, label in
-                    let r = byDay[key]
-                    VStack(spacing: 4) {
-                        ZStack(alignment: .bottom) {
-                            RoundedRectangle(cornerRadius: 5).fill(Theme.line)
-                                .frame(height: barH(r?.recommended ?? 0, maxV))
-                            RoundedRectangle(cornerRadius: 5).fill(Theme.ink)
-                                .frame(height: barH(min(r?.newLearned ?? 0, max(r?.recommended ?? 0, r?.newLearned ?? 0)), maxV))
-                            if key == today.day {
-                                RoundedRectangle(cornerRadius: 5)
-                                    .strokeBorder(Theme.coral, style: StrokeStyle(lineWidth: 2, dash: [4, 3]))
-                                    .frame(height: barH(max(r?.recommended ?? 0, 1), maxV))
-                            }
-                        }
-                        .frame(height: 64, alignment: .bottom)
-                        Text(label).font(.system(size: 10)).foregroundStyle(Theme.faint)
+            Divider()
+            HStack {
+                Text("未来 7 天到期复习").font(.system(size: 13, weight: .bold))
+                Spacer()
+                Text("今天 \(due) · 约 \(model.estimatedMinutes(reviews: due, new: 0)) 分钟").font(.system(size: 12)).foregroundStyle(Theme.sub)
+            }
+            HStack(alignment: .bottom, spacing: 10) {
+                ForEach(Array(forecast.enumerated()), id: \.offset) { i, n in
+                    VStack(spacing: 3) {
+                        Text("\(n)").font(.system(size: 10, weight: .semibold)).foregroundStyle(Theme.sub)
+                        RoundedRectangle(cornerRadius: 4)
+                            .fill(i == 0 ? Theme.coral : Theme.ink.opacity(0.85))
+                            .frame(height: n == 0 ? 2 : max(CGFloat(n) / CGFloat(maxV) * 44, 4))
+                        Text(dayLabel(i)).font(.system(size: 10)).foregroundStyle(Theme.faint)
                     }
                     .frame(maxWidth: .infinity)
                 }
+            }
+            .frame(height: 76, alignment: .bottom)
+            if model.averageRecall != nil, model.forgettingIfSkipped > 0 {
+                Text("今天不复习，明天预计会忘掉约 \(model.forgettingIfSkipped) 个词").font(.system(size: 12)).foregroundStyle(Theme.red)
             }
         }
         .foregroundStyle(Theme.ink)
         .card()
     }
 
-    private func barH(_ v: Int, _ maxV: Int) -> CGFloat { v <= 0 ? 2 : CGFloat(v) / CGFloat(maxV) * 62 }
+    private func stat(_ title: String, _ value: String, _ unit: String, id: String) -> some View {
+        VStack(alignment: .leading, spacing: 1) {
+            Text(title).font(.system(size: 12)).foregroundStyle(Theme.sub)
+            HStack(alignment: .lastTextBaseline, spacing: 3) {
+                Text(value).font(.system(size: 24, weight: .semibold, design: .rounded)).foregroundStyle(Theme.ink)
+                    .accessibilityIdentifier(id)
+                Text(unit).font(.system(size: 11)).foregroundStyle(Theme.sub)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private func dayLabel(_ i: Int) -> String {
+        if i == 0 { return "今天" }
+        if i == 1 { return "明天" }
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "zh_CN")
+        f.dateFormat = "EEE"
+        return f.string(from: model.now.addingTimeInterval(Double(i) * 86400))
+    }
 
     @ViewBuilder
-    private func startButton(due: Int, newLeft: Int) -> some View {
+    private func startButton(due: Int, newLeft: Int, day: DayRecord) -> some View {
         let available = model.newWordIds(count: newLeft).count
         if due + available > 0 {
-            Button("开始今天 · 约 \(model.estimatedMinutes(reviews: due, new: available)) 分钟") {
-                session = StudySession(model: model, kind: .today)
+            VStack(spacing: 6) {
+                Button("开始今天 · 约 \(model.estimatedMinutes(reviews: due, new: available) + 2) 分钟") {
+                    session = StudySession(model: model, kind: .today)
+                }
+                .buttonStyle(PrimaryButtonStyle())
+                .accessibilityIdentifier("today.start")
+                Text(flowText(due: due, new: available))
+                    .font(.system(size: 12)).foregroundStyle(Theme.sub)
+                    .accessibilityIdentifier("today.flow")
             }
-            .buttonStyle(PrimaryButtonStyle())
-            .accessibilityIdentifier("today.start")
         } else {
             VStack(spacing: 8) {
                 Text("今天的任务完成了 🎉").font(.system(size: 15, weight: .semibold)).foregroundStyle(Theme.ink)
+                if !model.finaleDoneToday, day.newLearned + day.reviewsDone > 0,
+                   let p = model.finaleParagraph(sessionWords: model.todayWords()) {
+                    Button("补全 1 段收尾 · Complete the Words") { finale = p }
+                        .buttonStyle(PrimaryButtonStyle())
+                        .accessibilityIdentifier("today.finale")
+                }
                 Button("再学 5 个新词") { session = StudySession(model: model, kind: .extraNew(5)) }
                     .buttonStyle(PrimaryButtonStyle(color: Theme.ink))
                     .disabled(model.newWordIds(count: 1).isEmpty)

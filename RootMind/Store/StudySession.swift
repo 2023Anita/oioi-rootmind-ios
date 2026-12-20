@@ -2,7 +2,9 @@ import Foundation
 import RootCore
 
 /// One sitting: due reviews first, then today's new words; 忘了 sends the card to the back of the queue, and a lapse
-/// pulls one learned sibling from the same root into the queue (词族联动).
+/// pulls one learned sibling from the same root into the queue (词族联动). Every card starts face down: a new word shows
+/// only its morpheme blocks (先猜后揭 — guess from the parts, then reveal), a review shows only the word.
+/// Today's session ends with one Complete-the-Words paragraph built from the words just studied.
 @MainActor
 final class StudySession: ObservableObject, Identifiable {
     struct Item: Equatable {
@@ -31,8 +33,11 @@ final class StudySession: ObservableObject, Identifiable {
         var items: [Item] = []
         switch kind {
         case .today:
-            items = model.dueReviewIds().map { Item(wordId: $0, isNew: false) }
-            items += model.newWordIds(count: model.remainingNewToday()).map { Item(wordId: $0, isNew: true) }
+            var due = model.dueReviewIds()
+            var newCount = model.remainingNewToday()
+            if let cap = model.sessionCap { due = Array(due.prefix(cap)); newCount = min(newCount, cap) }
+            items = due.map { Item(wordId: $0, isNew: false) }
+            items += model.newWordIds(count: newCount).map { Item(wordId: $0, isNew: true) }
         case .family(let rootId):
             if let root = model.rootsById[rootId] {
                 let learned = model.learnedFamilyIds(root)
@@ -56,8 +61,12 @@ final class StudySession: ObservableObject, Identifiable {
         }
         queue = items
         plannedNew = items.filter(\.isNew).count
-        revealed = items.first?.isNew ?? false
     }
+
+    var isToday: Bool { if case .today = kind { return true } else { return false } }
+
+    /// Words answered in this sitting (feeds the finale paragraph choice).
+    private(set) var studiedWords: Set<String> = []
 
     var current: Item? { index < queue.count ? queue[index] : nil }
     var isFinished: Bool { index >= queue.count }
@@ -66,6 +75,7 @@ final class StudySession: ObservableObject, Identifiable {
     func answer(_ rating: Rating) {
         guard let item = current, let model else { return }
         let lapse = model.answer(item.wordId, rating: rating)
+        studiedWords.insert(item.wordId)
         answered += 1
         if item.isNew && !item.retry { newDone += 1 }
         if rating.isSuccess { good += 1 }
@@ -84,6 +94,6 @@ final class StudySession: ObservableObject, Identifiable {
             }
         }
         index += 1
-        revealed = current?.isNew ?? false
+        revealed = false
     }
 }

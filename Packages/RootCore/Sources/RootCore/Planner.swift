@@ -88,4 +88,34 @@ public enum Planner {
         }
         return Int(total.rounded())
     }
+
+    /// Consecutive study days with any activity, counting back from today (or from yesterday when today has none yet,
+    /// so the streak is not shown as broken before the learner opens the day). Keys are StudyCalendar day keys.
+    public static func streak(activeDays: Set<String>, now: Date, calendar: StudyCalendar) -> Int {
+        var day = calendar.startOfStudyDay(now)
+        if !activeDays.contains(calendar.dayKey(day)) {
+            day = day.addingTimeInterval(-86400)
+        }
+        var n = 0
+        while activeDays.contains(calendar.dayKey(day.addingTimeInterval(3600))) {
+            n += 1
+            day = day.addingTimeInterval(-86400)
+        }
+        return n
+    }
+
+    /// The Complete-the-Words paragraph that closes today's session: most of the words studied in this session, then
+    /// most learned words overall; paragraphs done recently go last. Nil when there are no paragraphs.
+    public static func finaleParagraph(_ paragraphs: [Paragraph], sessionWords: Set<String>, learned: Set<String>,
+                                       recent: [String]) -> Paragraph? {
+        func score(_ p: Paragraph) -> (Int, Int, Int) {
+            let t = Set(p.targetWordIds)
+            let r = recent.lastIndex(of: p.id).map { -($0 + 1) } ?? 0 // `recent` is oldest first: the newest gets the biggest penalty
+            return (r, t.intersection(sessionWords).count, t.intersection(learned).count)
+        }
+        return paragraphs.enumerated().max { a, b in
+            let sa = score(a.element), sb = score(b.element)
+            return sa == sb ? a.offset > b.offset : sa < sb
+        }?.element
+    }
 }

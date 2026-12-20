@@ -12,7 +12,7 @@ struct AffixListView: View {
         VStack(alignment: .leading, spacing: 10) {
             Text(kind == .prefix ? "前缀改方向、加否定：看到前缀，先猜词义的走向。" : "后缀定词性：看词尾就知道是名词、形容词还是动词。")
                 .font(.system(size: 13)).foregroundStyle(Theme.sub)
-            Text("本版 \(entries.count) 个\(kind == .prefix ? "前缀" : "后缀") · 覆盖 \(words) 词 · 按词数排序")
+            Text("已收录 \(entries.count) 个\(kind == .prefix ? "前缀" : "后缀") · 覆盖 \(words) 词 · 按词数排序")
                 .font(.system(size: 13)).foregroundStyle(Theme.sub)
             LazyVStack(spacing: 8) {
                 ForEach(entries) { e in
@@ -146,7 +146,7 @@ struct AffixDetailView: View {
             FlowLayout(spacing: 6, lineSpacing: 6) {
                 ForEach(entry.meanings, id: \.self) { Chip(text: $0) }
             }
-            Text("本版 \(count) 个词含 \(entry.label)，按词频由易到难排列。点词看完整词卡。")
+            Text("已收录 \(count) 个词含 \(entry.label)，按词频由易到难排列。点词看完整词卡。")
                 .font(.system(size: 12.5)).foregroundStyle(Theme.sub)
         }
         .card()

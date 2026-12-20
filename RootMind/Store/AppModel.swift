@@ -35,6 +35,10 @@ final class AppModel: ObservableObject {
     @Published var sundayReviewOnly: Bool { didSet { defaults.set(sundayReviewOnly, forKey: Keys.sunday); recomputeToday() } }
     @Published var selectedTiers: Set<Int> { didSet { defaults.set(selectedTiers.sorted().map(String.init).joined(separator: ","), forKey: Keys.tiers) } }
     @Published var placementDone: Bool { didSet { defaults.set(placementDone, forKey: Keys.placement) } }
+    /// 辣味记巧 (18+): off by default; shown under the normal 记巧 only for words that carry one.
+    @Published var spicyMnemonics: Bool { didSet { defaults.set(spicyMnemonics, forKey: Keys.spicy) } }
+    /// UI tests only (-uitest-cap N): at most N reviews and N new words per session, so the finale is reachable.
+    var sessionCap: Int?
 
     private var records: [String: CardRecord] = [:]
     private(set) var cards: [String: CardSnapshot] = [:]
@@ -42,7 +46,8 @@ final class AppModel: ObservableObject {
     enum Keys {
         static let baseline = "rm.baseline", exam = "rm.examDate", retention = "rm.retention", accent = "rm.accent"
         static let sunday = "rm.sundayReviewOnly", tiers = "rm.tiers", placement = "rm.placementDone"
-        static let all = [baseline, exam, retention, accent, sunday, tiers, placement]
+        static let spicy = "rm.spicyMnemonics", clozeRecent = "rm.clozeRecent", clozeDay = "rm.clozeDay"
+        static let all = [baseline, exam, retention, accent, sunday, tiers, placement, spicy, clozeRecent, clozeDay]
     }
 
     init(inMemory: Bool = false, defaults: UserDefaults = .standard) {
@@ -69,6 +74,7 @@ final class AppModel: ObservableObject {
         let t = (defaults.string(forKey: Keys.tiers) ?? "").split(separator: ",").compactMap { Int($0) }
         selectedTiers = t.isEmpty ? [1, 2, 3, 4] : Set(t)
         placementDone = defaults.bool(forKey: Keys.placement)
+        spicyMnemonics = defaults.bool(forKey: Keys.spicy)
         loadCards()
     }
 
@@ -231,6 +237,7 @@ final class AppModel: ObservableObject {
         sundayReviewOnly = false
         selectedTiers = [1, 2, 3, 4]
         placementDone = false
+        spicyMnemonics = false
         refreshToday()
         revision += 1
     }
@@ -286,4 +293,47 @@ final class AppModel: ObservableObject {
     }
 
     func vocabulary() -> Set<String> { Set(content.words.map(\.id)) }
+
+    // MARK: streak + session finale
+
+    /// Study days with any answer or a new word learned.
+    func activeDays() -> Set<String> {
+        Set(dayRecords().filter { $0.newLearned > 0 || $0.reviewsDone > 0 }.map(\.day))
+    }
+
+    /// Words answered today (for the finale offered on the Today screen after the session was closed early).
+    func todayWords() -> Set<String> {
+        let key = todayKey
+        let logs = (try? context.fetch(FetchDescriptor<ReviewLog>(predicate: #Predicate { $0.day == key }))) ?? []
+        return Set(logs.map(\.wordId))
+    }
+
+    var streak: Int { Planner.streak(activeDays: activeDays(), now: now, calendar: calendar) }
+
+    /// Words already in the bank for a tier vs the tier's own size (L1 2000, L2 1500, L3 2000, L4 2500).
+    func tierProgress(_ t: Tier) -> (collected: Int, target: Int) {
+        let prev = content.tiers.filter { $0.level < t.level }.map(\.cumulative).max() ?? 0
+        return (content.words.filter { $0.tier == t.level }.count, t.cumulative - prev)
+    }
+
+    var targetWordCount: Int { content.tiers.map(\.cumulative).max() ?? content.words.count }
+
+    private var clozeRecent: [String] {
+        get { (defaults.string(forKey: Keys.clozeRecent) ?? "").split(separator: ",").map(String.init) }
+        set { defaults.set(newValue.suffix(6).joined(separator: ","), forKey: Keys.clozeRecent) }
+    }
+
+    /// The Complete-the-Words paragraph that closes today's session (see Planner.finaleParagraph).
+    func finaleParagraph(sessionWords: Set<String>) -> Paragraph? {
+        let learned = Set(cards.filter { !$0.value.known && $0.value.state.phase != .new }.keys)
+        return Planner.finaleParagraph(content.paragraphs, sessionWords: sessionWords, learned: learned, recent: clozeRecent)
+    }
+
+    var finaleDoneToday: Bool { defaults.string(forKey: Keys.clozeDay) == todayKey }
+
+    func markFinaleDone(_ paragraphId: String) {
+        clozeRecent = clozeRecent.filter { $0 != paragraphId } + [paragraphId]
+        defaults.set(todayKey, forKey: Keys.clozeDay)
+        revision += 1
+    }
 }

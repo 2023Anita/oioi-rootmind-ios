@@ -3,33 +3,83 @@ import XCTest
 final class RootMindUITests: XCTestCase {
     override func setUp() { continueAfterFailure = false }
 
-    func launch(seed: Bool) -> XCUIApplication {
+    func launch(seed: Bool, cap: Int? = nil) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-uitest"] + (seed ? ["-uitest-seed"] : [])
+        app.launchArguments = ["-uitest"] + (seed ? ["-uitest-seed"] : []) + (cap.map { ["-uitest-cap", "\($0)"] } ?? [])
         app.launch()
         return app
     }
 
-    func testLaunchShowsTodayAndTabs() {
+    func testLaunchShowsTodayAndThreeTabs() {
         let app = launch(seed: false)
         XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 15))
         XCTAssertTrue(app.staticTexts["today.quota"].exists)
-        for tab in ["词根", "题型", "曲线", "我的"] {
+        XCTAssertTrue(app.staticTexts["stats.streak"].exists)
+        XCTAssertEqual(app.tabBars.buttons.count, 3)
+        XCTAssertFalse(app.tabBars.buttons["题型"].exists)
+        XCTAssertFalse(app.tabBars.buttons["曲线"].exists)
+        for tab in ["词根", "我的"] {
             app.tabBars.buttons[tab].tap()
         }
         XCTAssertTrue(app.navigationBars["我的"].waitForExistence(timeout: 5))
     }
 
-    func testStudyOneNewWord() {
+    /// 先猜后揭: a new word shows only its blocks and a guess prompt; the meaning and grades come after 揭晓.
+    func testGuessThenReveal() {
         let app = launch(seed: false)
         let start = app.buttons["today.start"]
         XCTAssertTrue(start.waitForExistence(timeout: 15))
         start.tap()
+        XCTAssertTrue(app.descendants(matching: .any)["card.guessHint"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.staticTexts["card.meaning"].exists)
+        XCTAssertFalse(app.buttons["grade.3"].exists)
+        app.buttons["session.reveal"].tap()
+        XCTAssertTrue(app.staticTexts["card.meaning"].waitForExistence(timeout: 5))
         let good = app.buttons["grade.3"]
         XCTAssertTrue(good.waitForExistence(timeout: 5))
         good.tap()
+        XCTAssertTrue(app.descendants(matching: .any)["card.guessHint"].waitForExistence(timeout: 5))
         app.buttons["session.close"].tap()
         XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 5))
+    }
+
+    /// Today = one flow: cards, then one Complete-the-Words paragraph as the finale, then back to Today.
+    func testTodayFlowEndsWithCompleteTheWords() {
+        let app = launch(seed: false, cap: 2)
+        let start = app.buttons["today.start"]
+        XCTAssertTrue(start.waitForExistence(timeout: 15))
+        start.tap()
+        let finale = app.buttons["session.finale"]
+        answerUntil(app, finale)
+        finale.tap()
+        XCTAssertTrue(app.staticTexts["cloze.status"].waitForExistence(timeout: 5))
+        app.buttons["cloze.check"].tap()
+        let finish = app.buttons["cloze.finish"]
+        XCTAssertTrue(finish.waitForExistence(timeout: 5))
+        finish.tap()
+        XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 5))
+    }
+
+    func testSpicyToggleDefaultsOff() {
+        let app = launch(seed: false)
+        app.tabBars.buttons["我的"].tap()
+        let sw = app.switches["settings.spicy"]
+        XCTAssertTrue(sw.waitForExistence(timeout: 5))
+        XCTAssertEqual(sw.value as? String, "0")
+        XCTAssertTrue(app.staticTexts["成人向搞笑记忆，18+"].exists)
+        sw.coordinate(withNormalizedOffset: CGVector(dx: 0.93, dy: 0.5)).tap()
+        XCTAssertEqual(sw.value as? String, "1")
+    }
+
+    /// Reveals / grades 记得 until `target` appears (max 30 cards).
+    private func answerUntil(_ app: XCUIApplication, _ target: XCUIElement) {
+        var n = 0
+        while !target.waitForExistence(timeout: 1) && n < 60 {
+            if app.buttons["grade.3"].exists { app.buttons["grade.3"].tap() }
+            else if app.buttons["session.reveal"].exists { app.buttons["session.reveal"].tap() }
+            n += 1
+        }
+        XCTAssertTrue(target.exists)
     }
 
     func testAffixLibraryAndChipTap() {
@@ -67,21 +117,36 @@ final class RootMindUITests: XCTestCase {
     /// Saves App Store-style screenshots when SHOT_DIR is set (CI passes TEST_RUNNER_SHOT_DIR).
     func testCaptureScreenshots() throws {
         let dir = ProcessInfo.processInfo.environment["SHOT_DIR"] ?? ""
-        let app = launch(seed: true)
+        let app = launch(seed: true, cap: 2)
         XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 15))
         shot(app, "1-today", dir)
 
+        // Today flow: up to 2 reviews, then 2 new words (guess → reveal), then the Complete-the-Words finale.
         app.buttons["today.start"].tap()
-        // Advance to a new word with the full card visible (reviews come first and hide the answer).
-        let reveal = app.buttons["session.reveal"]
-        if reveal.waitForExistence(timeout: 3) { reveal.tap() }
+        let hint = app.descendants(matching: .any)["card.guessHint"]
+        answerUntil(app, hint)
+        shot(app, "2-card-front", dir)
+        app.buttons["session.reveal"].tap()
         XCTAssertTrue(app.buttons["grade.3"].waitForExistence(timeout: 5))
-        shot(app, "2-card", dir)
-        app.buttons["session.close"].tap()
+        shot(app, "2b-card-back", dir)
+        let finale = app.buttons["session.finale"]
+        answerUntil(app, finale)
+        shot(app, "10-session-finale", dir)
+        finale.tap()
+        XCTAssertTrue(app.staticTexts["cloze.status"].waitForExistence(timeout: 5))
+        app.typeText("cess")
+        app.typeText("ac")
+        shot(app, "4-complete-the-words", dir)
+        app.buttons["cloze.check"].tap()
+        let finish = app.buttons["cloze.finish"]
+        XCTAssertTrue(finish.waitForExistence(timeout: 5))
+        finish.tap()
+        XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 5))
 
         app.tabBars.buttons["词根"].tap()
         let spect = app.buttons["root.spect"]
         XCTAssertTrue(spect.waitForExistence(timeout: 5))
+        shot(app, "11-root-list", dir)
         spect.tap()
         XCTAssertTrue(app.buttons["tree.review"].waitForExistence(timeout: 5))
         shot(app, "3-tree", dir)
@@ -102,21 +167,12 @@ final class RootMindUITests: XCTestCase {
         XCTAssertTrue(app.buttons["affix.suffix:ion"].waitForExistence(timeout: 5))
         shot(app, "9-suffix-list", dir)
 
-        app.tabBars.buttons["题型"].tap()
-        let para = app.buttons["para.p01"]
-        XCTAssertTrue(para.waitForExistence(timeout: 5))
-        para.tap()
-        XCTAssertTrue(app.staticTexts["cloze.status"].waitForExistence(timeout: 5))
-        app.typeText("cess")
-        app.typeText("ac")
-        shot(app, "4-complete-the-words", dir)
-        // The keyboard covers the tab bar: go back first (this also ends editing).
-        app.navigationBars.buttons.element(boundBy: 0).tap()
-        XCTAssertTrue(para.waitForExistence(timeout: 5))
-
         app.tabBars.buttons["我的"].tap()
+        let sw = app.switches["settings.spicy"]
+        XCTAssertTrue(sw.waitForExistence(timeout: 5))
+        sw.coordinate(withNormalizedOffset: CGVector(dx: 0.93, dy: 0.5)).tap()
+        shot(app, "6-settings-spicy", dir)
         let bank = app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", "选择词库")).firstMatch
-        // The 词库 section sits below the fold of the settings form (lazy list): scroll until it appears.
         var tries = 0
         while !bank.waitForExistence(timeout: 2) && tries < 4 {
             app.swipeUp()
@@ -126,10 +182,6 @@ final class RootMindUITests: XCTestCase {
         bank.tap()
         XCTAssertTrue(app.buttons["tier.2"].waitForExistence(timeout: 5))
         shot(app, "5-wordbank", dir)
-
-        app.tabBars.buttons["曲线"].tap()
-        sleep(1)
-        shot(app, "6-curve", dir)
     }
 
     private func shot(_ app: XCUIApplication, _ name: String, _ dir: String) {

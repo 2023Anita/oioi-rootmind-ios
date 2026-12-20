@@ -7,8 +7,22 @@ struct StudySessionView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var familyRoot: Root?
     @State private var affix: AffixEntry?
+    @State private var finale: Paragraph?
 
     var body: some View {
+        NavigationStack {
+            content
+                .toolbar(.hidden, for: .navigationBar)
+                .navigationDestination(item: $finale) { p in
+                    CompleteWordsView(paragraph: p, onFinish: {
+                        model.markFinaleDone(p.id)
+                        dismiss()
+                    })
+                }
+        }
+    }
+
+    private var content: some View {
         VStack(spacing: 0) {
             header
             if let item = session.current, let word = model.wordsById[item.wordId] {
@@ -21,7 +35,7 @@ struct StudySessionView: View {
                         } else if item.isNew {
                             Chip(text: "🌱 新词")
                         }
-                        WordCardView(word: word, revealed: session.revealed,
+                        WordCardView(word: word, revealed: session.revealed, isNew: item.isNew,
                                      onFamily: { familyRoot = model.rootsById[word.rootId] },
                                      onAffix: { affix = $0 })
                     }
@@ -104,7 +118,7 @@ struct StudySessionView: View {
             .padding(.horizontal, 18).padding(.vertical, 10)
             .background(Theme.bg)
         } else {
-            Button("显示答案") { withAnimation { session.revealed = true } }
+            Button(item.isNew ? "想好了，揭晓" : "显示答案") { withAnimation { session.revealed = true } }
                 .buttonStyle(PrimaryButtonStyle(color: Theme.ink))
                 .padding(.horizontal, 18).padding(.vertical, 10)
                 .accessibilityIdentifier("session.reveal")
@@ -121,8 +135,34 @@ struct StudySessionView: View {
             let d = model.today.decision
             Text("今日推荐 \(d.recommended) 个，已学 \(model.today.newLearned) 个").font(.system(size: 13)).foregroundStyle(Theme.sub)
             Spacer()
-            Button("完成") { dismiss() }.buttonStyle(PrimaryButtonStyle()).padding(18)
-                .accessibilityIdentifier("session.done")
+            if let p = finaleCandidate {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("最后一步 · Complete the Words").font(.system(size: 15, weight: .bold)).foregroundStyle(Theme.ink)
+                    let hits = Set(p.targetWordIds).intersection(session.studiedWords).count
+                    Text(hits > 0 ? "用刚学的 \(hits) 个词补全一段「\(p.title)」，约 2 分钟。"
+                                  : "补全一段「\(p.title)」，约 2 分钟，练练拼写和语境。")
+                        .font(.system(size: 13)).foregroundStyle(Theme.sub)
+                }
+                .card()
+                .padding(.horizontal, 18)
+                Button("补全 1 段，收尾") { finale = p }
+                    .buttonStyle(PrimaryButtonStyle())
+                    .padding(.horizontal, 18)
+                    .accessibilityIdentifier("session.finale")
+                Button("今天先到这") { dismiss() }
+                    .font(.system(size: 15)).foregroundStyle(Theme.sub)
+                    .padding(.bottom, 18)
+                    .accessibilityIdentifier("session.done")
+            } else {
+                Button("完成") { dismiss() }.buttonStyle(PrimaryButtonStyle()).padding(18)
+                    .accessibilityIdentifier("session.done")
+            }
         }
+    }
+
+    /// Today's session closes with one Complete-the-Words paragraph (once per day).
+    private var finaleCandidate: Paragraph? {
+        guard session.isToday, session.answered > 0, !model.finaleDoneToday else { return nil }
+        return model.finaleParagraph(sessionWords: session.studiedWords)
     }
 }

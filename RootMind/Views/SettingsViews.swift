@@ -15,6 +15,20 @@ struct SettingsView: View {
                         .accessibilityIdentifier("settings.wordbank")
                     Button("5 分钟词汇量测试") { showPlacement = true }
                 }
+                Section {
+                    Toggle(isOn: $model.spicyMnemonics) {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("🌶 辣味记巧")
+                            Text("成人向搞笑记忆，18+").font(.caption).foregroundStyle(Theme.sub)
+                        }
+                    }
+                    .tint(Theme.coral)
+                    .accessibilityIdentifier("settings.spicy")
+                } header: {
+                    Text("记巧")
+                } footer: {
+                    Text("打开后，有辣味记巧的词会在正常记巧下面多显示一条。默认关闭。")
+                }
                 Section("学习计划") {
                     Stepper(value: $model.baseline, in: 10...100, step: 5) {
                         VStack(alignment: .leading) {
@@ -80,8 +94,19 @@ struct WordBankView: View {
         let daily = max(model.today.standing, 1)
         ScrollView {
             VStack(alignment: .leading, spacing: 10) {
-                Text("本版已选 \(selected) 词 · 按每天约 \(daily) 个，约 \(Int((Double(model.remainingNewCount) / Double(daily)).rounded(.up))) 天过完")
-                    .font(.system(size: 13)).foregroundStyle(Theme.sub)
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack(alignment: .lastTextBaseline, spacing: 4) {
+                        Text("已收录").font(.system(size: 13)).foregroundStyle(Theme.sub)
+                        Text(model.content.words.count.formatted()).font(.system(size: 26, weight: .heavy, design: .rounded)).foregroundStyle(Theme.ink)
+                            .accessibilityIdentifier("bank.collected")
+                        Text("/ 目标 \(model.targetWordCount.formatted()) 词").font(.system(size: 13)).foregroundStyle(Theme.sub)
+                    }
+                    ProgressView(value: Double(model.content.words.count), total: Double(max(model.targetWordCount, 1)))
+                        .tint(Theme.coral)
+                    Text("词库持续扩充中，新词随更新自动加入。已选 \(selected) 词 · 按每天约 \(daily) 个，约 \(Int((Double(model.remainingNewCount) / Double(daily)).rounded(.up))) 天学完已收录部分。")
+                        .font(.system(size: 12)).foregroundStyle(Theme.sub)
+                }
+                .card()
                 Button { showPlacement = true } label: {
                     Text("🎯 先做 5 分钟词汇量测试：估出你已认识的词，自动跳过、直接从你的水平开始")
                         .font(.system(size: 13)).multilineTextAlignment(.leading)
@@ -92,18 +117,19 @@ struct WordBankView: View {
                 ForEach(model.content.tiers, id: \.level) { tier in
                     tierRow(tier)
                 }
-                Text("学科词包（可多选）").font(.system(size: 14, weight: .bold)).foregroundStyle(Theme.ink).padding(.top, 8)
-                FlowLayout(spacing: 6, lineSpacing: 6) {
-                    ForEach(model.content.packs) { p in
-                        Text("\(p.emoji) \(p.name)")
-                            .font(.system(size: 12.5))
-                            .padding(.horizontal, 10).padding(.vertical, 6)
-                            .background(Color.white, in: Capsule())
-                            .overlay(Capsule().strokeBorder(Color(hex: 0xDFE3EA), lineWidth: 1.5))
-                            .foregroundStyle(p.available ? Theme.ink : Theme.faint)
+                let packs = model.content.packs.filter(\.available)
+                if !packs.isEmpty {
+                    // Subjects are only a filter tag on words; shown once any pack has words.
+                    Text("学科标签").font(.system(size: 14, weight: .bold)).foregroundStyle(Theme.ink).padding(.top, 8)
+                    FlowLayout(spacing: 6, lineSpacing: 6) {
+                        ForEach(packs) { p in
+                            Text("\(p.emoji) \(p.name)").font(.system(size: 12.5))
+                                .padding(.horizontal, 10).padding(.vertical, 6)
+                                .background(Color.white, in: Capsule())
+                                .foregroundStyle(Theme.ink)
+                        }
                     }
                 }
-                Text("学科词包将在 v0.5 起陆续上线；本版只含核心词根词。").font(.system(size: 12)).foregroundStyle(Theme.sub)
                 Text("词频分级依据 ECDICT 词频（COCA/BNC 排名）：前 2000 → L1，2001–3500 → L2，3501–5500 → L3，其余 → L4。")
                     .font(.system(size: 11)).foregroundStyle(Theme.faint)
             }
@@ -115,7 +141,8 @@ struct WordBankView: View {
     }
 
     private func tierRow(_ t: Tier) -> some View {
-        let n = model.content.words.filter { $0.tier == t.level }.count
+        let p = model.tierProgress(t)
+        let lower = (model.content.tiers.filter { $0.level < t.level }.map(\.cumulative).max() ?? 0) + 1
         let on = model.selectedTiers.contains(t.level)
         return Button {
             var s = model.selectedTiers
@@ -126,9 +153,14 @@ struct WordBankView: View {
                 Text("L\(t.level)").font(.system(size: 15, weight: .heavy)).foregroundStyle(.white)
                     .frame(width: 44, height: 44).background(Theme.tierColor(t.level), in: RoundedRectangle(cornerRadius: 12))
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("\(t.name) \(t.cumulative.formatted())\(t.level == 2 ? " · 必背" : "")").font(.system(size: 15, weight: .bold))
-                    Text(t.note).font(.system(size: 11.5)).foregroundStyle(Theme.sub)
-                    Text("本版含 \(n) 词").font(.system(size: 11)).foregroundStyle(Theme.faint)
+                    Text("\(t.name)\(t.level == 2 ? " · 必背" : "")").font(.system(size: 15, weight: .bold))
+                    Text("词频 \(lower.formatted())–\(t.cumulative.formatted()) · \(t.note)").font(.system(size: 11.5)).foregroundStyle(Theme.sub)
+                    HStack(spacing: 6) {
+                        ProgressView(value: Double(min(p.collected, p.target)), total: Double(max(p.target, 1)))
+                            .tint(Theme.tierColor(t.level)).frame(width: 64)
+                        Text("已收录 \(p.collected.formatted()) / 目标 \(p.target.formatted())").font(.system(size: 11)).foregroundStyle(Theme.sub)
+                            .accessibilityIdentifier("tier.\(t.level).progress")
+                    }
                 }
                 Spacer()
                 Image(systemName: on ? "checkmark.circle.fill" : "circle")
@@ -220,7 +252,7 @@ struct PlacementTestView: View {
         return VStack(spacing: 14) {
             Spacer()
             Text("认识 \(known.count) / \(seen)").font(.system(size: 24, weight: .bold)).foregroundStyle(Theme.ink)
-            Text("约占本版词库的 \(pct)%，相当于你已认识约 \(pct * model.content.words.count / 100) 个词。")
+            Text("约占已收录词库的 \(pct)%，相当于你已认识约 \(pct * model.content.words.count / 100) 个词。")
                 .font(.system(size: 14)).foregroundStyle(Theme.sub).multilineTextAlignment(.center)
             Spacer()
             Button(known.isEmpty ? "完成" : "把 \(known.count) 个认识的词标为熟练，跳过新学") {
