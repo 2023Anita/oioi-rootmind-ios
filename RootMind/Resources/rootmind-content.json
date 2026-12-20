@@ -8093,30 +8093,6 @@
   },
   {
    "kind": "prefix",
-   "text": "anni",
-   "meaning": "年",
-   "meanings": [
-    "年"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "anniversary"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "anthropo",
-   "meaning": "人",
-   "meanings": [
-    "人"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "anthropology"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "anti",
    "meaning": "前；在前",
    "meanings": [
@@ -8188,18 +8164,6 @@
   },
   {
    "kind": "prefix",
-   "text": "aque",
-   "meaning": "水",
-   "meanings": [
-    "水"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "aqueduct"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "ar",
    "meaning": "朝向；使",
    "meanings": [
@@ -8214,44 +8178,6 @@
     "arrange",
     "arrival",
     "arrogant"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "archaeo",
-   "meaning": "古",
-   "meanings": [
-    "古"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "archaeological",
-    "archaeology"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "aristo",
-   "meaning": "最好的",
-   "meanings": [
-    "最好的"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "aristocracy"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "arti",
-   "meaning": "技艺",
-   "meanings": [
-    "技艺"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "artificial",
-    "artifact"
    ]
   },
   {
@@ -8329,19 +8255,6 @@
   },
   {
    "kind": "prefix",
-   "text": "atmo",
-   "meaning": "蒸汽",
-   "meanings": [
-    "蒸汽"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "atmosphere",
-    "atmospheric"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "auto",
    "meaning": "自己",
    "meanings": [
@@ -8354,18 +8267,6 @@
     "autonomous",
     "autobiography",
     "autocratic"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "bank",
-   "meaning": "钱庄柜台",
-   "meanings": [
-    "钱庄柜台"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "bankrupt"
    ]
   },
   {
@@ -8400,18 +8301,6 @@
   },
   {
    "kind": "prefix",
-   "text": "biblio",
-   "meaning": "书",
-   "meanings": [
-    "书"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "bibliophile"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "bio",
    "meaning": "生命",
    "meanings": [
@@ -8424,30 +8313,6 @@
     "biography",
     "biologist",
     "autobiography"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "broad",
-   "meaning": "宽广",
-   "meanings": [
-    "宽广"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "broadcast"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "bureau",
-   "meaning": "办公桌",
-   "meanings": [
-    "办公桌"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "bureaucracy"
    ]
   },
   {
@@ -8474,18 +8339,6 @@
    "variantOf": [],
    "wordIds": [
     "centipede"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "chrono",
-   "meaning": "时间",
-   "meanings": [
-    "时间"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "chronology"
    ]
   },
   {
@@ -8809,18 +8662,6 @@
   },
   {
    "kind": "prefix",
-   "text": "coni",
-   "meaning": "球果",
-   "meanings": [
-    "球果"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "conifer"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "contra",
    "meaning": "相反",
    "meanings": [
@@ -8869,18 +8710,6 @@
     "correspondence",
     "correlate",
     "corrupt"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "cosmo",
-   "meaning": "宇宙",
-   "meanings": [
-    "宇宙"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "cosmopolitan"
    ]
   },
   {
@@ -9030,19 +8859,6 @@
     "depreciate",
     "deform",
     "condescend"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "demo",
-   "meaning": "人民",
-   "meanings": [
-    "人民"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "democratic",
-    "democracy"
    ]
   },
   {
@@ -9262,7 +9078,9 @@
    "meanings": [
     "出"
    ],
-   "variantOf": [],
+   "variantOf": [
+    "ex"
+   ],
    "wordIds": [
     "anecdote"
    ]
@@ -9559,30 +9377,6 @@
   },
   {
    "kind": "prefix",
-   "text": "hier",
-   "meaning": "神圣",
-   "meanings": [
-    "神圣"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "hierarchy"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "hom",
-   "meaning": "人",
-   "meanings": [
-    "人"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "homicide"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "homo",
    "meaning": "相同",
    "meanings": [
@@ -9591,18 +9385,6 @@
    "variantOf": [],
    "wordIds": [
     "homogeneous"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "house",
-   "meaning": "房屋",
-   "meanings": [
-    "房屋"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "household"
    ]
   },
   {
@@ -9646,18 +9428,6 @@
     "ignore",
     "ignorance",
     "ignorant"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "ideo",
-   "meaning": "观念",
-   "meanings": [
-    "观念"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "ideology"
    ]
   },
   {
@@ -9999,70 +9769,6 @@
   },
   {
    "kind": "prefix",
-   "text": "juris",
-   "meaning": "法律",
-   "meanings": [
-    "法律"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "jurisdiction"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "just",
-   "meaning": "正当",
-   "meanings": [
-    "正当"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "justification"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "loco",
-   "meaning": "地方",
-   "meanings": [
-    "地方"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "locomotive",
-    "locomotion"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "magni",
-   "meaning": "大",
-   "meanings": [
-    "大"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "magnificent"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "main",
-   "meaning": "手",
-   "meanings": [
-    "手"
-   ],
-   "variantOf": [
-    "manu"
-   ],
-   "wordIds": [
-    "maintain",
-    "maintenance"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "male",
    "meaning": "坏",
    "meanings": [
@@ -10071,55 +9777,6 @@
    "variantOf": [],
    "wordIds": [
     "malevolent"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "manu",
-   "meaning": "手",
-   "meanings": [
-    "手"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "manufacture",
-    "manuscript"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "meteoro",
-   "meaning": "空中之物",
-   "meanings": [
-    "空中之物"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "meteorology"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "method",
-   "meaning": "方法",
-   "meanings": [
-    "方法"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "methodology"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "metro",
-   "meaning": "母",
-   "meanings": [
-    "母"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "metropolitan"
    ]
   },
   {
@@ -10178,25 +9835,14 @@
   },
   {
    "kind": "prefix",
-   "text": "nav",
-   "meaning": "船",
-   "meanings": [
-    "船"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "navigate",
-    "navigation"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "ne",
    "meaning": "不",
    "meanings": [
     "不"
    ],
-   "variantOf": [],
+   "variantOf": [
+    "neg"
+   ],
    "wordIds": [
     "necessity",
     "necessitate"
@@ -10214,18 +9860,6 @@
     "neglect",
     "negligence",
     "negligible"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "nitro",
-   "meaning": "硝石",
-   "meanings": [
-    "硝石"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "nitrogen"
    ]
   },
   {
@@ -10352,18 +9986,6 @@
   },
   {
    "kind": "prefix",
-   "text": "onto",
-   "meaning": "存在",
-   "meanings": [
-    "存在"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "paleontology"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "op",
    "meaning": "对着；朝向",
    "meanings": [
@@ -10421,30 +10043,6 @@
   },
   {
    "kind": "prefix",
-   "text": "oxy",
-   "meaning": "酸",
-   "meanings": [
-    "酸"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "oxygen"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "pale",
-   "meaning": "古",
-   "meanings": [
-    "古"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "paleontology"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "pan",
    "meaning": "全部",
    "meanings": [
@@ -10483,43 +10081,6 @@
     "paragraph",
     "parameter",
     "paralyze"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "parti",
-   "meaning": "部分",
-   "meanings": [
-    "部分"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "participant",
-    "participate"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "patho",
-   "meaning": "病",
-   "meanings": [
-    "病"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "pathogen"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "patri",
-   "meaning": "父",
-   "meanings": [
-    "父"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "patriarchy"
    ]
   },
   {
@@ -10585,18 +10146,6 @@
   },
   {
    "kind": "prefix",
-   "text": "pest",
-   "meaning": "害虫",
-   "meanings": [
-    "害虫"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "pesticide"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "photo",
    "meaning": "光",
    "meanings": [
@@ -10605,32 +10154,6 @@
    "variantOf": [],
    "wordIds": [
     "photograph"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "physio",
-   "meaning": "自然，身体；身体",
-   "meanings": [
-    "自然，身体",
-    "身体"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "physiological",
-    "physiology"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "plat",
-   "meaning": "平",
-   "meanings": [
-    "平"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "platform"
    ]
   },
   {
@@ -10647,19 +10170,6 @@
     "portrait",
     "portray",
     "portrayal"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "pos",
-   "meaning": "能力",
-   "meanings": [
-    "能力"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "possess",
-    "possession"
    ]
   },
   {
@@ -10753,18 +10263,6 @@
   },
   {
    "kind": "prefix",
-   "text": "priv",
-   "meaning": "个人",
-   "meanings": [
-    "个人"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "privilege"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "pro",
    "meaning": "向前；按照；公开",
    "meanings": [
@@ -10838,19 +10336,6 @@
   },
   {
    "kind": "prefix",
-   "text": "proli",
-   "meaning": "后代",
-   "meanings": [
-    "后代"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "proliferation",
-    "proliferate"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "proto",
    "meaning": "最初",
    "meanings": [
@@ -10893,26 +10378,13 @@
   },
   {
    "kind": "prefix",
-   "text": "qual",
-   "meaning": "性质",
-   "meanings": [
-    "性质"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "qualification",
-    "qualify"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "rap",
    "meaning": "回到",
    "meanings": [
     "回到"
    ],
    "variantOf": [
-    "re-ad"
+    "re"
    ],
    "wordIds": [
     "rapport"
@@ -11120,12 +10592,13 @@
   {
    "kind": "prefix",
    "text": "red",
-   "meaning": "回；再",
+   "meaning": "回",
    "meanings": [
-    "回",
-    "再"
+    "回"
    ],
-   "variantOf": [],
+   "variantOf": [
+    "re"
+   ],
    "wordIds": [
     "redundant"
    ]
@@ -11140,30 +10613,6 @@
    "variantOf": [],
    "wordIds": [
     "retrospect"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "sacr",
-   "meaning": "神圣",
-   "meanings": [
-    "神圣"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "sacrifice"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "safe",
-   "meaning": "安全",
-   "meanings": [
-    "安全"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "safeguard"
    ]
   },
   {
@@ -11189,31 +10638,6 @@
   },
   {
    "kind": "prefix",
-   "text": "seismo",
-   "meaning": "地震",
-   "meanings": [
-    "地震"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "seismograph"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "sim",
-   "meaning": "一",
-   "meanings": [
-    "一"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "simplicity",
-    "simplify"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "sou",
    "meaning": "下",
    "meanings": [
@@ -11224,18 +10648,6 @@
    ],
    "wordIds": [
     "souvenir"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "stereo",
-   "meaning": "坚固",
-   "meanings": [
-    "坚固"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "stereotype"
    ]
   },
   {
@@ -11251,7 +10663,8 @@
    "wordIds": [
     "suspect",
     "suspicion",
-    "suspicious"
+    "suspicious",
+    "surrogate"
    ]
   },
   {
@@ -11332,7 +10745,9 @@
    "meanings": [
     "在下"
    ],
-   "variantOf": [],
+   "variantOf": [
+    "sub"
+   ],
    "wordIds": [
     "suggest",
     "suggestion"
@@ -11350,18 +10765,6 @@
    ],
    "wordIds": [
     "summon"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "sun",
-   "meaning": "太阳",
-   "meanings": [
-    "太阳"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "sunset"
    ]
   },
   {
@@ -11405,14 +10808,12 @@
   {
    "kind": "prefix",
    "text": "sur",
-   "meaning": "超过；在下；在上",
+   "meaning": "超过；在上",
    "meanings": [
     "超过",
-    "在下",
     "在上"
    ],
    "variantOf": [
-    "sub",
     "super"
    ],
    "wordIds": [
@@ -11423,7 +10824,6 @@
     "surroundings",
     "surrender",
     "surveyor",
-    "surrogate",
     "surmount"
    ]
   },
@@ -11488,30 +10888,6 @@
     "telephone",
     "telescope",
     "telegraph"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "termino",
-   "meaning": "界限",
-   "meanings": [
-    "界限"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "terminology"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "topo",
-   "meaning": "地方",
-   "meanings": [
-    "地方"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "topography"
    ]
   },
   {
@@ -11662,18 +11038,6 @@
     "upset",
     "uphold",
     "upgrade"
-   ]
-  },
-  {
-   "kind": "prefix",
-   "text": "ver",
-   "meaning": "真实",
-   "meanings": [
-    "真实"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "verdict"
    ]
   },
   {
@@ -11878,32 +11242,6 @@
     "usage",
     "patronage",
     "voyage"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "agne",
-   "meaning": "地名词尾",
-   "meanings": [
-    "地名词尾"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "champagne"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "aign",
-   "meaning": "名词词尾",
-   "meanings": [
-    "名词词尾"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "campaign"
    ],
    "pos": "n."
   },
@@ -12155,19 +11493,6 @@
   },
   {
    "kind": "suffix",
-   "text": "amin",
-   "meaning": "胺",
-   "meanings": [
-    "胺"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "vitamin"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
    "text": "an",
    "meaning": "…的；人",
    "meanings": [
@@ -12240,19 +11565,6 @@
   },
   {
    "kind": "suffix",
-   "text": "angul",
-   "meaning": "角",
-   "meanings": [
-    "角"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "rectangular"
-   ],
-   "pos": "adj."
-  },
-  {
-   "kind": "suffix",
    "text": "ant",
    "meaning": "人；形容词",
    "meanings": [
@@ -12295,19 +11607,6 @@
     "determinant"
    ],
    "pos": "n./adj."
-  },
-  {
-   "kind": "suffix",
-   "text": "anthrop",
-   "meaning": "人",
-   "meanings": [
-    "人"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "philanthropy"
-   ],
-   "pos": "n."
   },
   {
    "kind": "suffix",
@@ -12825,21 +12124,6 @@
   },
   {
    "kind": "suffix",
-   "text": "back",
-   "meaning": "回；向后",
-   "meanings": [
-    "回",
-    "向后"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "setback",
-    "drawback"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
    "text": "ble",
    "meaning": "能…的",
    "meanings": [
@@ -12891,24 +12175,6 @@
   },
   {
    "kind": "suffix",
-   "text": "cip",
-   "meaning": "承担；拿；拿取",
-   "meanings": [
-    "承担",
-    "拿",
-    "拿取"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "principle",
-    "principal",
-    "municipal",
-    "municipality"
-   ],
-   "pos": "adj."
-  },
-  {
-   "kind": "suffix",
    "text": "cle",
    "meaning": "名词（物）",
    "meanings": [
@@ -12949,32 +12215,6 @@
   },
   {
    "kind": "suffix",
-   "text": "down",
-   "meaning": "向下",
-   "meanings": [
-    "向下"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "breakdown"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "ect",
-   "meaning": "分词词尾",
-   "meanings": [
-    "分词词尾"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "resurrect"
-   ],
-   "pos": "v."
-  },
-  {
-   "kind": "suffix",
    "text": "ed",
    "meaning": "…的；词尾",
    "meanings": [
@@ -13007,19 +12247,6 @@
     "dejected"
    ],
    "pos": "adj."
-  },
-  {
-   "kind": "suffix",
-   "text": "edy",
-   "meaning": "歌",
-   "meanings": [
-    "歌"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "comedy"
-   ],
-   "pos": "n."
   },
   {
    "kind": "suffix",
@@ -13507,97 +12734,6 @@
   },
   {
    "kind": "suffix",
-   "text": "euver",
-   "meaning": "做",
-   "meanings": [
-    "做"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "maneuver"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "ev",
-   "meaning": "时代",
-   "meanings": [
-    "时代"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "medieval"
-   ],
-   "pos": "adj."
-  },
-  {
-   "kind": "suffix",
-   "text": "fact",
-   "meaning": "做",
-   "meanings": [
-    "做"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "manufacturer",
-    "satisfaction",
-    "satisfactory",
-    "unsatisfactory"
-   ],
-   "pos": "adj."
-  },
-  {
-   "kind": "suffix",
-   "text": "fest",
-   "meaning": "被触到；打击",
-   "meanings": [
-    "被触到",
-    "打击"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "manifest",
-    "manifestation",
-    "manifesto"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "fic",
-   "meaning": "做",
-   "meanings": [
-    "做"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "significant",
-    "specific",
-    "significance",
-    "certificate",
-    "identification",
-    "specification",
-    "certification",
-    "unification"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "folio",
-   "meaning": "纸页",
-   "meanings": [
-    "纸页"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "portfolio"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
    "text": "ful",
    "meaning": "充满…的",
    "meanings": [
@@ -13628,45 +12764,6 @@
   },
   {
    "kind": "suffix",
-   "text": "gage",
-   "meaning": "抵押",
-   "meanings": [
-    "抵押"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "mortgage"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "graph",
-   "meaning": "写",
-   "meanings": [
-    "写"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "demographic"
-   ],
-   "pos": "adj."
-  },
-  {
-   "kind": "suffix",
-   "text": "graphy",
-   "meaning": "记述",
-   "meanings": [
-    "记述"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "demography"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
    "text": "gy",
    "meaning": "名词",
    "meanings": [
@@ -13675,32 +12772,6 @@
    "variantOf": [],
    "wordIds": [
     "clergy"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "house",
-   "meaning": "房屋",
-   "meanings": [
-    "房屋"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "courthouse"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "hydr",
-   "meaning": "水",
-   "meanings": [
-    "水"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "carbohydrate"
    ],
    "pos": "n."
   },
@@ -13936,19 +13007,6 @@
   },
   {
    "kind": "suffix",
-   "text": "icr",
-   "meaning": "词干",
-   "meanings": [
-    "词干"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "ludicrous"
-   ],
-   "pos": "adj."
-  },
-  {
-   "kind": "suffix",
    "text": "ics",
    "meaning": "学科",
    "meanings": [
@@ -14114,19 +13172,6 @@
     "gratify"
    ],
    "pos": "v."
-  },
-  {
-   "kind": "suffix",
-   "text": "ign",
-   "meaning": "生",
-   "meanings": [
-    "生"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "benign"
-   ],
-   "pos": "adj."
   },
   {
    "kind": "suffix",
@@ -15086,20 +14131,6 @@
   },
   {
    "kind": "suffix",
-   "text": "lat",
-   "meaning": "提出",
-   "meanings": [
-    "提出"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "legislation",
-    "legislature"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
    "text": "le",
    "meaning": "名词词尾；词尾；小",
    "meanings": [
@@ -15135,19 +14166,6 @@
     "harmless"
    ],
    "pos": "adj."
-  },
-  {
-   "kind": "suffix",
-   "text": "libr",
-   "meaning": "天平",
-   "meanings": [
-    "天平"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "equilibrium"
-   ],
-   "pos": "n."
   },
   {
    "kind": "suffix",
@@ -15346,19 +14364,6 @@
    "variantOf": [],
    "wordIds": [
     "testimony"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "naut",
-   "meaning": "水手",
-   "meanings": [
-    "水手"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "astronaut"
    ],
    "pos": "n."
   },
@@ -15635,20 +14640,6 @@
   },
   {
    "kind": "suffix",
-   "text": "oti",
-   "meaning": "闲暇",
-   "meanings": [
-    "闲暇"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "negotiation",
-    "negotiate"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
    "text": "ous",
    "meaning": "形容词",
    "meanings": [
@@ -15701,45 +14692,6 @@
   },
   {
    "kind": "suffix",
-   "text": "pedia",
-   "meaning": "教育",
-   "meanings": [
-    "教育"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "encyclopedia"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "point",
-   "meaning": "点",
-   "meanings": [
-    "点"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "standpoint"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "pul",
-   "meaning": "一把",
-   "meanings": [
-    "一把"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "manipulate"
-   ],
-   "pos": "v."
-  },
-  {
-   "kind": "suffix",
    "text": "que",
    "meaning": "名词词尾",
    "meanings": [
@@ -15774,19 +14726,6 @@
    "variantOf": [],
    "wordIds": [
     "fortress"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "robe",
-   "meaning": "衣服",
-   "meanings": [
-    "衣服"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "wardrobe"
    ],
    "pos": "n."
   },
@@ -15892,33 +14831,6 @@
   },
   {
    "kind": "suffix",
-   "text": "soph",
-   "meaning": "智慧",
-   "meanings": [
-    "智慧"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "philosophy",
-    "philosopher"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "stat",
-   "meaning": "使稳定",
-   "meanings": [
-    "使稳定"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "thermostat"
-   ],
-   "pos": "v."
-  },
-  {
-   "kind": "suffix",
    "text": "ster",
    "meaning": "名词",
    "meanings": [
@@ -15977,21 +14889,6 @@
     "simultaneous"
    ],
    "pos": "adj."
-  },
-  {
-   "kind": "suffix",
-   "text": "tect",
-   "meaning": "建造者",
-   "meanings": [
-    "建造者"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "architecture",
-    "architect",
-    "architectural"
-   ],
-   "pos": "n."
   },
   {
    "kind": "suffix",
@@ -16222,19 +15119,6 @@
   },
   {
    "kind": "suffix",
-   "text": "up",
-   "meaning": "彻底",
-   "meanings": [
-    "彻底"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "breakup"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
    "text": "ure",
    "meaning": "名词",
    "meanings": [
@@ -16324,19 +15208,6 @@
     "substitute"
    ],
    "pos": "v."
-  },
-  {
-   "kind": "suffix",
-   "text": "val",
-   "meaning": "价值",
-   "meanings": [
-    "价值"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "equivalent"
-   ],
-   "pos": "adj."
   },
   {
    "kind": "suffix",
@@ -17544,7 +16415,7 @@
     {
      "text": "rap",
      "kind": "prefix",
-     "meaning": "回到（=re-ad）"
+     "meaning": "回到（=re）"
     },
     {
      "text": "port",
@@ -17552,7 +16423,7 @@
      "meaning": "拿；运"
     }
    ],
-   "derivation": "把心意带回给对方 → 融洽",
+   "derivation": "re-（回）+ad-（朝向）合成 rap-：把心意带回给对方 → 融洽",
    "mnemonic": {
     "text": "你来我往互相带（port）去心意，就融洽了。",
     "homophone": false
@@ -17773,7 +16644,7 @@
    "morphemes": [
     {
      "text": "ver",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "真实"
     },
     {
@@ -17997,7 +16868,7 @@
    "morphemes": [
     {
      "text": "juris",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "法律"
     },
     {
@@ -18532,7 +17403,7 @@
    "morphemes": [
     {
      "text": "aque",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "水"
     },
     {
@@ -20196,7 +19067,7 @@
    "morphemes": [
     {
      "text": "manu",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "手"
     },
     {
@@ -21066,7 +19937,7 @@
    "morphemes": [
     {
      "text": "anni",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "年"
     },
     {
@@ -22642,7 +21513,7 @@
    "morphemes": [
     {
      "text": "coni",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "球果"
     },
     {
@@ -22738,7 +21609,7 @@
    "morphemes": [
     {
      "text": "proli",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "后代"
     },
     {
@@ -24074,7 +22945,7 @@
    "morphemes": [
     {
      "text": "main",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "手"
     },
     {
@@ -25389,7 +24260,7 @@
    "morphemes": [
     {
      "text": "parti",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "部分"
     },
     {
@@ -26135,7 +25006,7 @@
    "morphemes": [
     {
      "text": "bank",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "钱庄柜台"
     },
     {
@@ -27158,7 +26029,7 @@
    "morphemes": [
     {
      "text": "seismo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "地震"
     },
     {
@@ -27201,7 +26072,7 @@
    "morphemes": [
     {
      "text": "topo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "地方"
     },
     {
@@ -27523,7 +26394,7 @@
    "morphemes": [
     {
      "text": "anthropo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "人"
     },
     {
@@ -27567,7 +26438,7 @@
    "morphemes": [
     {
      "text": "archaeo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "古"
     },
     {
@@ -27611,7 +26482,7 @@
    "morphemes": [
     {
      "text": "chrono",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "时间"
     },
     {
@@ -27705,7 +26576,7 @@
    "morphemes": [
     {
      "text": "termino",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "界限"
     },
     {
@@ -27750,7 +26621,7 @@
    "morphemes": [
     {
      "text": "method",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "方法"
     },
     {
@@ -27893,7 +26764,7 @@
    "morphemes": [
     {
      "text": "physio",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "自然，身体"
     },
     {
@@ -27936,7 +26807,7 @@
    "morphemes": [
     {
      "text": "meteoro",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "空中之物"
     },
     {
@@ -27981,12 +26852,12 @@
    "morphemes": [
     {
      "text": "pale",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "古"
     },
     {
      "text": "onto",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "存在"
     },
     {
@@ -29293,7 +28164,7 @@
    "morphemes": [
     {
      "text": "loco",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "地方"
     },
     {
@@ -29572,7 +28443,7 @@
    "morphemes": [
     {
      "text": "manu",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "手"
     },
     {
@@ -29623,7 +28494,7 @@
    "morphemes": [
     {
      "text": "arti",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "技艺"
     },
     {
@@ -30063,7 +28934,7 @@
    "morphemes": [
     {
      "text": "arti",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "技艺"
     },
     {
@@ -30228,7 +29099,7 @@
    "morphemes": [
     {
      "text": "magni",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "大"
     },
     {
@@ -32250,7 +31121,7 @@
    "morphemes": [
     {
      "text": "plat",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "平"
     },
     {
@@ -36307,7 +35178,7 @@
    "morphemes": [
     {
      "text": "oxy",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "酸"
     },
     {
@@ -36397,7 +35268,7 @@
    "morphemes": [
     {
      "text": "patho",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "病"
     },
     {
@@ -40183,7 +39054,7 @@
     },
     {
      "text": "fic",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -40587,7 +39458,7 @@
     },
     {
      "text": "fic",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -42763,7 +41634,7 @@
    "morphemes": [
     {
      "text": "proli",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "后代"
     },
     {
@@ -43601,7 +42472,7 @@
     {
      "text": "ne",
      "kind": "prefix",
-     "meaning": "不"
+     "meaning": "不（=neg）"
     },
     {
      "text": "cess",
@@ -43954,8 +42825,8 @@
    "morphemes": [
     {
      "text": "main",
-     "kind": "prefix",
-     "meaning": "手（=manu）"
+     "kind": "root",
+     "meaning": "手"
     },
     {
      "text": "ten",
@@ -44713,7 +43584,7 @@
    "morphemes": [
     {
      "text": "parti",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "部分"
     },
     {
@@ -45307,7 +44178,7 @@
    "morphemes": [
     {
      "text": "ideo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "观念"
     },
     {
@@ -45601,7 +44472,7 @@
    "morphemes": [
     {
      "text": "archaeo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "古"
     },
     {
@@ -45655,7 +44526,7 @@
    "morphemes": [
     {
      "text": "physio",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "身体"
     },
     {
@@ -46058,7 +44929,7 @@
    "morphemes": [
     {
      "text": "loco",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "地方"
     },
     {
@@ -46490,7 +45361,7 @@
    "morphemes": [
     {
      "text": "nav",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "船"
     },
     {
@@ -46539,7 +45410,7 @@
    "morphemes": [
     {
      "text": "nav",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "船"
     },
     {
@@ -46698,7 +45569,7 @@
     },
     {
      "text": "val",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "价值"
     },
     {
@@ -46755,7 +45626,7 @@
     },
     {
      "text": "libr",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "天平"
     },
     {
@@ -47448,7 +46319,7 @@
    "morphemes": [
     {
      "text": "pos",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "能力"
     },
     {
@@ -47493,7 +46364,7 @@
    "morphemes": [
     {
      "text": "pos",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "能力"
     },
     {
@@ -48270,7 +47141,7 @@
     },
     {
      "text": "fic",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -48327,7 +47198,7 @@
     },
     {
      "text": "fic",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -51191,7 +50062,7 @@
     {
      "text": "sur",
      "kind": "prefix",
-     "meaning": "超过"
+     "meaning": "超过（=super）"
     },
     {
      "text": "viv",
@@ -51242,7 +50113,7 @@
     {
      "text": "sur",
      "kind": "prefix",
-     "meaning": "超过"
+     "meaning": "超过（=super）"
     },
     {
      "text": "viv",
@@ -51293,7 +50164,7 @@
     {
      "text": "sur",
      "kind": "prefix",
-     "meaning": "超过"
+     "meaning": "超过（=super）"
     },
     {
      "text": "viv",
@@ -51538,7 +50409,7 @@
     },
     {
      "text": "amin",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "胺"
     }
    ],
@@ -52571,7 +51442,7 @@
     },
     {
      "text": "lat",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "提出"
     },
     {
@@ -52628,7 +51499,7 @@
     },
     {
      "text": "lat",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "提出"
     },
     {
@@ -52722,7 +51593,7 @@
    "morphemes": [
     {
      "text": "priv",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "个人"
     },
     {
@@ -58019,7 +56890,7 @@
     },
     {
      "text": "cip",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "承担"
     },
     {
@@ -61962,7 +60833,7 @@
     },
     {
      "text": "cip",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "拿"
     },
     {
@@ -62014,7 +60885,7 @@
     },
     {
      "text": "cip",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "拿"
     },
     {
@@ -65028,7 +63899,7 @@
    "morphemes": [
     {
      "text": "pest",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "害虫"
     },
     {
@@ -65078,7 +63949,7 @@
    "morphemes": [
     {
      "text": "hom",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "人"
     },
     {
@@ -66302,7 +65173,7 @@
    "morphemes": [
     {
      "text": "demo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "人民"
     },
     {
@@ -66348,7 +65219,7 @@
    "morphemes": [
     {
      "text": "demo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "人民"
     },
     {
@@ -66397,7 +65268,7 @@
    "morphemes": [
     {
      "text": "bureau",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "办公桌"
     },
     {
@@ -66442,7 +65313,7 @@
    "morphemes": [
     {
      "text": "aristo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "最好的"
     },
     {
@@ -67850,7 +66721,7 @@
     },
     {
      "text": "graph",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "写"
     },
     {
@@ -67896,7 +66767,7 @@
     },
     {
      "text": "graphy",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "记述"
     }
    ],
@@ -68530,7 +67401,7 @@
     {
      "text": "ec",
      "kind": "prefix",
-     "meaning": "出"
+     "meaning": "出（=ex）"
     },
     {
      "text": "dot",
@@ -71214,7 +70085,7 @@
     },
     {
      "text": "pul",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "一把"
     },
     {
@@ -71265,7 +70136,7 @@
     },
     {
      "text": "fact",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -71319,7 +70190,7 @@
     },
     {
      "text": "fest",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "被触到"
     }
    ],
@@ -71364,7 +70235,7 @@
     },
     {
      "text": "fest",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "被触到"
     },
     {
@@ -71413,7 +70284,7 @@
     },
     {
      "text": "euver",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     }
    ],
@@ -72394,7 +71265,7 @@
     },
     {
      "text": "fact",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -72445,7 +71316,7 @@
     },
     {
      "text": "fact",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -73563,7 +72434,7 @@
     },
     {
      "text": "stat",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "使稳定"
     }
    ],
@@ -74071,7 +72942,7 @@
     {
      "text": "red",
      "kind": "prefix",
-     "meaning": "回；再"
+     "meaning": "回（=re）"
     },
     {
      "text": "und",
@@ -76463,7 +75334,7 @@
     },
     {
      "text": "gage",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "抵押"
     }
    ],
@@ -76991,9 +75862,14 @@
    "rootId": "rog",
    "morphemes": [
     {
-     "text": "sur",
+     "text": "su",
      "kind": "prefix",
      "meaning": "在下（=sub）"
+    },
+    {
+     "text": "r",
+     "kind": "link",
+     "meaning": null
     },
     {
      "text": "rog",
@@ -77008,7 +75884,7 @@
    ],
    "derivation": "被请来替补的人",
    "mnemonic": {
-    "text": "被问（rog）来顶替在下面（sur）的人。",
+    "text": "被请求（rog）来在下面（sub→sur-）顶替的人。",
     "homophone": false
    },
    "spicyMnemonic": "下面（sur）被问到的替补 → 代理：你是他的 surrogate 女朋友——在他前任不在的时候。",
@@ -78371,7 +77247,7 @@
     },
     {
      "text": "naut",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "水手"
     }
    ],
@@ -79014,7 +77890,7 @@
     },
     {
      "text": "pedia",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "教育"
     }
    ],
@@ -79242,7 +78118,7 @@
    "morphemes": [
     {
      "text": "metro",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "母"
     },
     {
@@ -79293,7 +78169,7 @@
    "morphemes": [
     {
      "text": "cosmo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "宇宙"
     },
     {
@@ -79599,7 +78475,7 @@
     },
     {
      "text": "soph",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "智慧"
     },
     {
@@ -79654,7 +78530,7 @@
     },
     {
      "text": "soph",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "智慧"
     },
     {
@@ -79704,7 +78580,7 @@
     },
     {
      "text": "anthrop",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "人"
     },
     {
@@ -79747,7 +78623,7 @@
    "morphemes": [
     {
      "text": "biblio",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "书"
     },
     {
@@ -82410,7 +81286,7 @@
     },
     {
      "text": "fic",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -82554,7 +81430,7 @@
     },
     {
      "text": "ev",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "时代"
     },
     {
@@ -84214,7 +83090,7 @@
    "morphemes": [
     {
      "text": "qual",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "性质"
     },
     {
@@ -84269,7 +83145,7 @@
    "morphemes": [
     {
      "text": "qual",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "性质"
     },
     {
@@ -84320,7 +83196,7 @@
    "morphemes": [
     {
      "text": "sacr",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "神圣"
     },
     {
@@ -86469,7 +85345,7 @@
     {
      "text": "sur",
      "kind": "prefix",
-     "meaning": "在上"
+     "meaning": "在上（=super）"
     },
     {
      "text": "vey",
@@ -91588,8 +90464,8 @@
     },
     {
      "text": "aign",
-     "kind": "suffix",
-     "meaning": "名词词尾"
+     "kind": "link",
+     "meaning": null
     }
    ],
    "derivation": "上战场作战 → 运动",
@@ -92393,7 +91269,7 @@
     },
     {
      "text": "oti",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "闲暇"
     },
     {
@@ -92443,7 +91319,7 @@
     },
     {
      "text": "oti",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "闲暇"
     },
     {
@@ -93839,7 +92715,7 @@
     {
      "text": "sur",
      "kind": "prefix",
-     "meaning": "在上"
+     "meaning": "在上（=super）"
     },
     {
      "text": "mount",
@@ -94083,8 +92959,8 @@
     },
     {
      "text": "ect",
-     "kind": "suffix",
-     "meaning": "分词词尾"
+     "kind": "link",
+     "meaning": null
     }
    ],
    "derivation": "再起来",
@@ -98628,7 +97504,7 @@
     {
      "text": "sug",
      "kind": "prefix",
-     "meaning": "在下"
+     "meaning": "在下（=sub）"
     },
     {
      "text": "gest",
@@ -98766,7 +97642,7 @@
     {
      "text": "sug",
      "kind": "prefix",
-     "meaning": "在下"
+     "meaning": "在下（=sub）"
     },
     {
      "text": "gest",
@@ -100346,7 +99222,7 @@
    "morphemes": [
     {
      "text": "hier",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "神圣"
     },
     {
@@ -100494,7 +99370,7 @@
    "morphemes": [
     {
      "text": "patri",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "父"
     },
     {
@@ -101030,8 +99906,8 @@
     },
     {
      "text": "icr",
-     "kind": "suffix",
-     "meaning": "词干"
+     "kind": "link",
+     "meaning": null
     },
     {
      "text": "ous",
@@ -111552,7 +110428,7 @@
     },
     {
      "text": "tect",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "建造者"
     }
    ],
@@ -111599,7 +110475,7 @@
     },
     {
      "text": "tect",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "建造者"
     },
     {
@@ -111650,7 +110526,7 @@
     },
     {
      "text": "tect",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "建造者"
     },
     {
@@ -112285,7 +111161,7 @@
     },
     {
      "text": "fact",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -113506,7 +112382,7 @@
    "morphemes": [
     {
      "text": "sim",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "一"
     },
     {
@@ -113655,7 +112531,7 @@
    "morphemes": [
     {
      "text": "nitro",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "硝石"
     },
     {
@@ -115991,7 +114867,7 @@
     },
     {
      "text": "ign",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "生"
     }
    ],
@@ -116118,7 +114994,7 @@
    "morphemes": [
     {
      "text": "atmo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "蒸汽"
     },
     {
@@ -120666,7 +119542,7 @@
     },
     {
      "text": "hydr",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "水"
     },
     {
@@ -123043,7 +121919,7 @@
    "morphemes": [
     {
      "text": "stereo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "坚固"
     },
     {
@@ -125227,7 +124103,7 @@
     {
      "text": "sur",
      "kind": "prefix",
-     "meaning": "在上"
+     "meaning": "在上（=super）"
     },
     {
      "text": "rend",
@@ -127531,7 +126407,7 @@
     },
     {
      "text": "edy",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "歌"
     }
    ],
@@ -127910,7 +126786,7 @@
     },
     {
      "text": "point",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "点"
     }
    ],
@@ -128088,7 +126964,7 @@
    "morphemes": [
     {
      "text": "sun",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "太阳"
     },
     {
@@ -128691,7 +127567,7 @@
     },
     {
      "text": "down",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "向下"
     }
    ],
@@ -128865,7 +127741,7 @@
    "morphemes": [
     {
      "text": "broad",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "宽广"
     },
     {
@@ -128955,7 +127831,7 @@
    "morphemes": [
     {
      "text": "house",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "房屋"
     },
     {
@@ -131267,7 +130143,7 @@
     },
     {
      "text": "house",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "房屋"
     }
    ],
@@ -135901,7 +134777,7 @@
     },
     {
      "text": "back",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "回"
     }
    ],
@@ -135946,7 +134822,7 @@
     },
     {
      "text": "up",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "彻底"
     }
    ],
@@ -136314,7 +135190,7 @@
     },
     {
      "text": "angul",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "角"
     },
     {
@@ -136814,7 +135690,7 @@
     },
     {
      "text": "fest",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "打击"
     },
     {
@@ -137486,7 +136362,7 @@
     },
     {
      "text": "robe",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "衣服"
     }
    ],
@@ -137570,7 +136446,7 @@
    "morphemes": [
     {
      "text": "safe",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "安全"
     },
     {
@@ -139374,7 +138250,7 @@
     },
     {
      "text": "fic",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -139429,7 +138305,7 @@
     },
     {
      "text": "fic",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -139767,7 +138643,7 @@
     },
     {
      "text": "fic",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "做"
     },
     {
@@ -140152,7 +139028,7 @@
    "morphemes": [
     {
      "text": "sim",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "一"
     },
     {
@@ -141839,7 +140715,7 @@
    "morphemes": [
     {
      "text": "just",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "正当"
     },
     {
@@ -143677,7 +142553,7 @@
     },
     {
      "text": "folio",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "纸页"
     }
    ],
@@ -144817,8 +143693,8 @@
     },
     {
      "text": "agne",
-     "kind": "suffix",
-     "meaning": "地名词尾"
+     "kind": "link",
+     "meaning": null
     }
    ],
    "derivation": "原野地区产的酒",
@@ -147871,7 +146747,7 @@
     },
     {
      "text": "back",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "向后"
     }
    ],
@@ -148288,7 +147164,7 @@
     {
      "text": "ne",
      "kind": "prefix",
-     "meaning": "不"
+     "meaning": "不（=neg）"
     },
     {
      "text": "cess",
@@ -148897,7 +147773,7 @@
    "morphemes": [
     {
      "text": "atmo",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "蒸汽"
     },
     {
@@ -150944,7 +149820,7 @@
     },
     {
      "text": "cip",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "拿取"
     },
     {
