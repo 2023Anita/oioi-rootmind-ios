@@ -3763,19 +3763,304 @@
     "afflict",
     "affliction"
    ]
+  },
+  {
+   "id": "ess",
+   "forms": [
+    "ess",
+    "sent",
+    "sen",
+    "ent",
+    "est"
+   ],
+   "meaning": "存在；是",
+   "gloss": "be",
+   "origin": "拉丁 esse（现在分词 -sens）",
+   "wordIds": [
+    "essence",
+    "essential",
+    "present",
+    "presence",
+    "absent",
+    "absence",
+    "represent",
+    "representative",
+    "representation",
+    "interest",
+    "entity"
+   ]
+  },
+  {
+   "id": "camp",
+   "forms": [
+    "camp",
+    "champ"
+   ],
+   "meaning": "田野；战场",
+   "gloss": "field",
+   "origin": "拉丁 campus",
+   "wordIds": [
+    "campus",
+    "campaign",
+    "champion",
+    "championship",
+    "camp"
+   ]
+  },
+  {
+   "id": "norm",
+   "forms": [
+    "norm"
+   ],
+   "meaning": "规矩；标准",
+   "gloss": "carpenter's square, rule",
+   "origin": "拉丁 norma",
+   "wordIds": [
+    "norm",
+    "normal",
+    "normally",
+    "abnormal",
+    "enormous"
+   ]
+  },
+  {
+   "id": "tect",
+   "forms": [
+    "tect",
+    "teg"
+   ],
+   "meaning": "遮盖",
+   "gloss": "cover",
+   "origin": "拉丁 tegere（过去分词 tectus）",
+   "wordIds": [
+    "protect",
+    "protection",
+    "protective",
+    "detect",
+    "detective",
+    "detection"
+   ]
+  },
+  {
+   "id": "neg",
+   "forms": [
+    "neg",
+    "ny"
+   ],
+   "meaning": "否定",
+   "gloss": "deny, not",
+   "origin": "拉丁 negare / nec-",
+   "wordIds": [
+    "negative",
+    "deny",
+    "negotiate",
+    "negotiation"
+   ]
+  },
+  {
+   "id": "punct",
+   "forms": [
+    "punct",
+    "point",
+    "poin"
+   ],
+   "meaning": "刺；点",
+   "gloss": "prick, point",
+   "origin": "拉丁 pungere（过去分词 punctus）",
+   "wordIds": [
+    "point",
+    "appoint",
+    "appointment",
+    "disappoint",
+    "disappointment",
+    "punctual"
+   ]
+  },
+  {
+   "id": "deb",
+   "forms": [
+    "deb",
+    "du",
+    "deav"
+   ],
+   "meaning": "欠",
+   "gloss": "owe",
+   "origin": "拉丁 debere（< de+habere）",
+   "wordIds": [
+    "debt",
+    "due",
+    "duty",
+    "endeavor"
+   ]
+  },
+  {
+   "id": "clar",
+   "forms": [
+    "clar",
+    "clear"
+   ],
+   "meaning": "清楚；明亮",
+   "gloss": "clear",
+   "origin": "拉丁 clarus",
+   "wordIds": [
+    "clarify",
+    "clarity",
+    "declare",
+    "declaration",
+    "clear"
+   ]
+  },
+  {
+   "id": "it",
+   "forms": [
+    "it",
+    "i"
+   ],
+   "meaning": "走",
+   "gloss": "go",
+   "origin": "拉丁 ire（过去分词 itus）",
+   "wordIds": [
+    "initial",
+    "initially",
+    "initiate",
+    "initiative",
+    "exit",
+    "transition",
+    "circuit",
+    "ambition",
+    "ambitious"
+   ]
+  },
+  {
+   "id": "mount",
+   "forms": [
+    "mount"
+   ],
+   "meaning": "山；登上",
+   "gloss": "mountain, climb",
+   "origin": "拉丁 mons（属格 montis）",
+   "wordIds": [
+    "mount",
+    "mountain",
+    "amount",
+    "paramount",
+    "surmount"
+   ]
+  },
+  {
+   "id": "surg",
+   "forms": [
+    "surg",
+    "sour",
+    "surr"
+   ],
+   "meaning": "升起；涌起",
+   "gloss": "rise",
+   "origin": "拉丁 surgere",
+   "wordIds": [
+    "source",
+    "resource",
+    "surge",
+    "insurgent",
+    "resurrect"
+   ]
+  },
+  {
+   "id": "put",
+   "forms": [
+    "put"
+   ],
+   "meaning": "计算；修剪；思考",
+   "gloss": "reckon, prune",
+   "origin": "拉丁 putare",
+   "wordIds": [
+    "compute",
+    "computer",
+    "dispute",
+    "reputation",
+    "deputy"
+   ]
+  },
+  {
+   "id": "migr",
+   "forms": [
+    "migr"
+   ],
+   "meaning": "迁移",
+   "gloss": "move, wander",
+   "origin": "拉丁 migrare",
+   "wordIds": [
+    "migrate",
+    "migration",
+    "immigrant",
+    "immigration",
+    "emigrate"
+   ]
+  },
+  {
+   "id": "stinct",
+   "forms": [
+    "stinct",
+    "sting",
+    "tinct"
+   ],
+   "meaning": "刺；标记",
+   "gloss": "prick, mark off",
+   "origin": "拉丁 stinguere / -stinguere",
+   "wordIds": [
+    "distinct",
+    "distinction",
+    "distinctive",
+    "distinguish",
+    "instinct",
+    "extinct"
+   ]
+  },
+  {
+   "id": "plain",
+   "forms": [
+    "plain",
+    "plaint"
+   ],
+   "meaning": "捶胸哀诉",
+   "gloss": "beat the breast, lament",
+   "origin": "拉丁 plangere（过去分词 planctus）",
+   "wordIds": [
+    "complain",
+    "complaint",
+    "plaintiff",
+    "plaintive"
+   ]
+  },
+  {
+   "id": "ment",
+   "forms": [
+    "ment",
+    "men"
+   ],
+   "meaning": "心智",
+   "gloss": "mind",
+   "origin": "拉丁 mens（属格 mentis）",
+   "wordIds": [
+    "mental",
+    "mentality",
+    "comment",
+    "mention"
+   ]
   }
  ],
  "affixes": [
   {
    "kind": "prefix",
    "text": "a",
-   "meaning": "朝向；离开；出；到；无",
+   "meaning": "朝向；离开；出；到；无；向",
    "meanings": [
     "朝向",
     "离开",
     "出",
     "到",
-    "无"
+    "无",
+    "向"
    ],
    "variantOf": [
     "ad",
@@ -3783,6 +4068,7 @@
     "ex"
    ],
    "wordIds": [
+    "amount",
     "achieve",
     "avoid",
     "aspect",
@@ -3793,6 +4079,7 @@
     "aspire",
     "ascribe",
     "ascent",
+    "paramount",
     "ascend",
     "apathy",
     "abate"
@@ -3809,9 +4096,12 @@
    "variantOf": [],
    "wordIds": [
     "abuse",
+    "absence",
     "absolute",
+    "absent",
     "abundance",
     "abundant",
+    "abnormal",
     "abound",
     "abrupt",
     "abduct",
@@ -3965,14 +4255,17 @@
   {
    "kind": "prefix",
    "text": "amb",
-   "meaning": "两边",
+   "meaning": "两边；周围",
    "meanings": [
-    "两边"
+    "两边",
+    "周围"
    ],
    "variantOf": [
     "ambi"
    ],
    "wordIds": [
+    "ambition",
+    "ambitious",
     "ambiguous"
    ]
   },
@@ -4067,14 +4360,18 @@
     "appropriate",
     "appeal",
     "apparently",
+    "appoint",
+    "appointment",
     "approve",
     "apparent",
     "approval",
     "applicant",
     "appendix",
+    "disappointment",
     "appetite",
     "apparatus",
-    "apprehension"
+    "apprehension",
+    "disappoint"
    ]
   },
   {
@@ -4343,6 +4640,20 @@
   },
   {
    "kind": "prefix",
+   "text": "circu",
+   "meaning": "环绕",
+   "meanings": [
+    "环绕"
+   ],
+   "variantOf": [
+    "circum"
+   ],
+   "wordIds": [
+    "circuit"
+   ]
+  },
+  {
+   "kind": "prefix",
    "text": "circum",
    "meaning": "环绕",
    "meanings": [
@@ -4408,16 +4719,20 @@
     "community",
     "committee",
     "common",
+    "computer",
     "commission",
     "competition",
     "complete",
     "commercial",
     "communication",
+    "comment",
     "complex",
     "commitment",
     "commit",
     "recommend",
     "component",
+    "complain",
+    "complaint",
     "compete",
     "command",
     "recommendation",
@@ -4449,6 +4764,7 @@
     "comprehend",
     "commend",
     "incompatible",
+    "compute",
     "comprehension",
     "compress",
     "commotion"
@@ -4656,7 +4972,7 @@
   {
    "kind": "prefix",
    "text": "de",
-   "meaning": "离开；向下；反；下；坏；去掉；缺；完全；展开；加强",
+   "meaning": "离开；向下；反；下；坏；去掉；缺；完全；展开；加强；彻底；分出",
    "meanings": [
     "离开",
     "向下",
@@ -4667,7 +4983,9 @@
     "缺",
     "完全",
     "展开",
-    "加强"
+    "加强",
+    "彻底",
+    "分出"
    ],
    "variantOf": [],
    "wordIds": [
@@ -4678,25 +4996,31 @@
     "depend",
     "independent",
     "debate",
+    "deny",
     "deliver",
     "demonstrate",
     "description",
     "definition",
+    "declare",
     "desire",
     "defend",
+    "deputy",
     "definitely",
     "decline",
     "depression",
     "deserve",
     "deposit",
     "deficit",
+    "detect",
     "demonstration",
     "destruction",
     "determination",
     "defensive",
     "departure",
+    "detective",
     "depict",
     "devote",
+    "declaration",
     "decrease",
     "delegate",
     "descend",
@@ -4715,6 +5039,7 @@
     "decay",
     "deprivation",
     "detain",
+    "detection",
     "descendant",
     "devotion",
     "definitive",
@@ -4765,9 +5090,13 @@
    "wordIds": [
     "district",
     "distance",
+    "distinction",
+    "distinguish",
     "diversity",
+    "distinct",
     "distant",
     "diverse",
+    "distinctive",
     "diminish",
     "divert",
     "diversion"
@@ -4814,24 +5143,27 @@
   {
    "kind": "prefix",
    "text": "dis",
-   "meaning": "分开；反；分散；去掉；坏",
+   "meaning": "分开；反；分散；去掉；坏；否定",
    "meanings": [
     "分开",
     "反",
     "分散",
     "去掉",
-    "坏"
+    "坏",
+    "否定"
    ],
    "variantOf": [],
    "wordIds": [
     "distribution",
     "display",
+    "dispute",
     "dismiss",
     "disaster",
     "distribute",
     "discrimination",
     "disposal",
     "disclose",
+    "disappointment",
     "dispose",
     "dissolve",
     "discourage",
@@ -4846,6 +5178,7 @@
     "dissolution",
     "discern",
     "dissent",
+    "disappoint",
     "dispel",
     "indispensable",
     "discredit",
@@ -4886,6 +5219,7 @@
     "estate",
     "emotional",
     "emergency",
+    "enormous",
     "emotion",
     "evaluate",
     "edition",
@@ -4907,6 +5241,7 @@
     "elevation",
     "eruption",
     "evacuate",
+    "emigrate",
     "eject",
     "edict",
     "elucidate"
@@ -4997,6 +5332,7 @@
     "engine",
     "envision",
     "ensemble",
+    "endeavor",
     "encyclopedia",
     "endemic"
    ]
@@ -5072,6 +5408,7 @@
     "execute",
     "explicit",
     "extract",
+    "exit",
     "excessive",
     "exceptional",
     "execution",
@@ -5084,6 +5421,7 @@
     "excise",
     "expressive",
     "exquisite",
+    "extinct",
     "expulsion",
     "expend",
     "exterminate"
@@ -5243,7 +5581,9 @@
     "immediate",
     "implication",
     "imply",
+    "immigrant",
     "implement",
+    "immigration",
     "impressive",
     "import",
     "impress",
@@ -5269,14 +5609,15 @@
   {
    "kind": "prefix",
    "text": "in",
-   "meaning": "向内；不；在上；在…上；无法；无",
+   "meaning": "向内；不；在上；在…上；无法；无；反对",
    "meanings": [
     "向内",
     "不",
     "在上",
     "在…上",
     "无法",
-    "无"
+    "无",
+    "反对"
    ],
    "variantOf": [],
    "wordIds": [
@@ -5289,12 +5630,15 @@
     "injury",
     "insist",
     "intention",
+    "initial",
     "instruction",
     "institute",
+    "initiative",
     "incident",
     "inquiry",
     "incorporate",
     "inspector",
+    "initially",
     "intense",
     "inspire",
     "ingredient",
@@ -5308,8 +5652,10 @@
     "integrate",
     "invent",
     "insect",
+    "initiate",
     "integrity",
     "instruct",
+    "instinct",
     "incidence",
     "inventory",
     "incur",
@@ -5335,6 +5681,7 @@
     "inaudible",
     "inclination",
     "infer",
+    "insurgent",
     "indifferent",
     "intrusion",
     "indifference",
@@ -5412,6 +5759,7 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "interest",
     "interview",
     "intervention",
     "interaction",
@@ -5782,6 +6130,18 @@
   },
   {
    "kind": "prefix",
+   "text": "par",
+   "meaning": "通过",
+   "meanings": [
+    "通过"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "paramount"
+   ]
+  },
+  {
+   "kind": "prefix",
    "text": "para",
    "meaning": "旁边",
    "meanings": [
@@ -5964,10 +6324,15 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "represent",
+    "present",
     "previous",
     "prevent",
+    "presence",
     "prefer",
+    "representative",
     "predict",
+    "representation",
     "premise",
     "preserve",
     "presumably",
@@ -6024,12 +6389,14 @@
     "process",
     "product",
     "project",
+    "protect",
     "provision",
     "professor",
     "profit",
     "procedure",
     "proposal",
     "professional",
+    "protection",
     "proportion",
     "propose",
     "promote",
@@ -6044,6 +6411,7 @@
     "productive",
     "prohibit",
     "progressive",
+    "protective",
     "reproduce",
     "proclaim",
     "projection",
@@ -6156,7 +6524,9 @@
     "receive",
     "record",
     "reduce",
+    "represent",
     "refer",
+    "resource",
     "recognize",
     "responsibility",
     "remove",
@@ -6173,6 +6543,7 @@
     "religion",
     "relief",
     "retain",
+    "representative",
     "respect",
     "reject",
     "reduction",
@@ -6181,6 +6552,7 @@
     "revenue",
     "rely",
     "request",
+    "representation",
     "revolution",
     "resolution",
     "resolve",
@@ -6188,6 +6560,7 @@
     "recommendation",
     "resistance",
     "restriction",
+    "reputation",
     "recession",
     "resist",
     "reserve",
@@ -6252,6 +6625,7 @@
     "irresponsible",
     "retort",
     "recur",
+    "resurrect",
     "refund",
     "repel",
     "revoke",
@@ -6487,7 +6861,8 @@
     "survive",
     "survival",
     "survivor",
-    "surrogate"
+    "surrogate",
+    "surmount"
    ]
   },
   {
@@ -6619,6 +6994,7 @@
     "transfer",
     "transaction",
     "transform",
+    "transition",
     "transmission",
     "transmit",
     "transparent",
@@ -6838,6 +7214,19 @@
   },
   {
    "kind": "suffix",
+   "text": "aign",
+   "meaning": "名词词尾",
+   "meanings": [
+    "名词词尾"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "campaign"
+   ],
+   "pos": "n."
+  },
+  {
+   "kind": "suffix",
    "text": "ain",
    "meaning": "名词",
    "meanings": [
@@ -6845,6 +7234,7 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "mountain",
     "domain"
    ],
    "pos": "n."
@@ -6866,6 +7256,7 @@
     "federal",
     "capital",
     "legal",
+    "normal",
     "generally",
     "proposal",
     "original",
@@ -6873,10 +7264,12 @@
     "professional",
     "eventually",
     "critical",
+    "normally",
     "annual",
     "regional",
     "technical",
     "usual",
+    "mental",
     "emotional",
     "liberal",
     "vital",
@@ -6931,6 +7324,8 @@
     "archaeological",
     "fictional",
     "communal",
+    "mentality",
+    "abnormal",
     "analytical",
     "temporal",
     "accidental",
@@ -6946,7 +7341,8 @@
     "cyclical",
     "immortality",
     "geothermal",
-    "equivocal"
+    "equivocal",
+    "punctual"
    ],
    "pos": "adj."
   },
@@ -7032,6 +7428,7 @@
     "participant",
     "relevant",
     "tenant",
+    "immigrant",
     "assistant",
     "dominant",
     "merchant",
@@ -7162,6 +7559,7 @@
     "graduate",
     "evaluate",
     "adequate",
+    "negotiate",
     "advocate",
     "communicate",
     "accurate",
@@ -7176,6 +7574,7 @@
     "integrate",
     "regulate",
     "accommodate",
+    "initiate",
     "motivate",
     "facilitate",
     "mandate",
@@ -7206,6 +7605,7 @@
     "subordinate",
     "collaborate",
     "navigate",
+    "migrate",
     "discriminate",
     "replicate",
     "mediate",
@@ -7221,6 +7621,7 @@
     "surrogate",
     "duplicate",
     "aggravate",
+    "emigrate",
     "magnate",
     "interrogate",
     "saturate",
@@ -7272,12 +7673,16 @@
     "publication",
     "variation",
     "foundation",
+    "representation",
     "observation",
+    "negotiation",
     "corporation",
     "formation",
     "obligation",
     "recommendation",
+    "reputation",
     "qualification",
+    "immigration",
     "equation",
     "demonstration",
     "cooperation",
@@ -7288,6 +7693,7 @@
     "innovation",
     "discrimination",
     "orientation",
+    "declaration",
     "identification",
     "illustration",
     "specification",
@@ -7299,6 +7705,7 @@
     "collaboration",
     "revelation",
     "donation",
+    "migration",
     "relaxation",
     "aspiration",
     "rehabilitation",
@@ -7336,6 +7743,9 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "negative",
+    "representative",
+    "initiative",
     "cooperative",
     "innovative",
     "provocative",
@@ -7397,8 +7807,12 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "source",
+    "resource",
     "circumstance",
-    "distance"
+    "presence",
+    "distance",
+    "absence"
    ],
    "pos": "n."
   },
@@ -7443,6 +7857,19 @@
     "bankruptcy"
    ],
    "pos": "n."
+  },
+  {
+   "kind": "suffix",
+   "text": "ect",
+   "meaning": "分词词尾",
+   "meanings": [
+    "分词词尾"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "resurrect"
+   ],
+   "pos": "v."
   },
   {
    "kind": "suffix",
@@ -7514,6 +7941,7 @@
     "intelligence",
     "sequence",
     "preference",
+    "essence",
     "residence",
     "incidence",
     "correspondence",
@@ -7617,6 +8045,7 @@
     "prevalent",
     "impatient",
     "affluent",
+    "insurgent",
     "gradient",
     "indifferent",
     "stringent",
@@ -7676,6 +8105,7 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "computer",
     "consumer",
     "employer",
     "voter",
@@ -7937,7 +8367,10 @@
    "wordIds": [
     "financial",
     "commercial",
+    "essential",
+    "initial",
     "substantial",
+    "initially",
     "residential",
     "judicial",
     "controversial",
@@ -8139,6 +8572,19 @@
   },
   {
    "kind": "suffix",
+   "text": "iff",
+   "meaning": "人",
+   "meanings": [
+    "人"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "plaintiff"
+   ],
+   "pos": "n."
+  },
+  {
+   "kind": "suffix",
    "text": "ific",
    "meaning": "做",
    "meanings": [
@@ -8164,6 +8610,7 @@
     "specify",
     "testify",
     "modify",
+    "clarify",
     "signify",
     "magnify",
     "gratify"
@@ -8335,6 +8782,7 @@
     "mission",
     "contribution",
     "vision",
+    "protection",
     "proportion",
     "legislation",
     "religion",
@@ -8351,8 +8799,10 @@
     "motion",
     "fashion",
     "revolution",
+    "distinction",
     "perception",
     "intervention",
+    "champion",
     "convention",
     "resolution",
     "exception",
@@ -8363,6 +8813,7 @@
     "emotion",
     "portion",
     "profession",
+    "transition",
     "restriction",
     "recession",
     "passion",
@@ -8385,6 +8836,7 @@
     "attraction",
     "junction",
     "conversion",
+    "ambition",
     "inspection",
     "suspicion",
     "conception",
@@ -8414,6 +8866,7 @@
     "obsession",
     "intersection",
     "disposition",
+    "detection",
     "distortion",
     "devotion",
     "excursion",
@@ -8515,6 +8968,7 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "distinguish",
     "accomplish",
     "vanish",
     "diminish",
@@ -8682,6 +9136,7 @@
     "necessity",
     "integrity",
     "flexibility",
+    "entity",
     "gravity",
     "popularity",
     "similarity",
@@ -8691,8 +9146,10 @@
     "curiosity",
     "validity",
     "continuity",
+    "clarity",
     "locality",
     "nationality",
+    "mentality",
     "immunity",
     "visibility",
     "ingenuity",
@@ -8739,8 +9196,10 @@
     "respectively",
     "impressive",
     "defensive",
+    "detective",
     "collective",
     "offensive",
+    "distinctive",
     "cognitive",
     "exclusive",
     "motive",
@@ -8750,6 +9209,7 @@
     "productive",
     "progressive",
     "primitive",
+    "protective",
     "passive",
     "prospective",
     "consecutive",
@@ -8767,7 +9227,8 @@
     "adhesive",
     "repulsive",
     "introspective",
-    "unobtrusive"
+    "unobtrusive",
+    "plaintive"
    ],
    "pos": "adj."
   },
@@ -8912,11 +9373,13 @@
     "generally",
     "immediately",
     "eventually",
+    "normally",
     "apparently",
     "properly",
     "definitely",
     "originally",
     "occasionally",
+    "initially",
     "respectively",
     "considerably",
     "consistently",
@@ -8961,6 +9424,7 @@
     "requirement",
     "assessment",
     "commitment",
+    "appointment",
     "achievement",
     "fundamental",
     "implement",
@@ -8969,6 +9433,7 @@
     "adjustment",
     "assignment",
     "fragment",
+    "disappointment",
     "sentiment",
     "monument",
     "documentary",
@@ -9146,6 +9611,7 @@
     "contractor",
     "donor",
     "predecessor",
+    "endeavor",
     "conductor",
     "receptor",
     "proprietor",
@@ -9199,6 +9665,20 @@
   },
   {
    "kind": "suffix",
+   "text": "oti",
+   "meaning": "闲暇",
+   "meanings": [
+    "闲暇"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "negotiation",
+    "negotiate"
+   ],
+   "pos": "n."
+  },
+  {
+   "kind": "suffix",
    "text": "ous",
    "meaning": "形容词",
    "meanings": [
@@ -9209,12 +9689,14 @@
     "various",
     "previous",
     "obvious",
+    "enormous",
     "conscious",
     "consciousness",
     "curious",
     "generous",
     "simultaneously",
     "indigenous",
+    "ambitious",
     "anonymous",
     "unconscious",
     "disastrous",
@@ -9336,6 +9818,7 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "championship",
     "citizenship"
    ],
    "pos": "n."
@@ -9390,6 +9873,8 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "comment",
+    "debt",
     "constraint",
     "catalyst",
     "abort"
@@ -9439,6 +9924,19 @@
   },
   {
    "kind": "suffix",
+   "text": "tion",
+   "meaning": "名词",
+   "meanings": [
+    "名词"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "mention"
+   ],
+   "pos": "n."
+  },
+  {
+   "kind": "suffix",
    "text": "tle",
    "meaning": "名词",
    "meanings": [
@@ -9460,6 +9958,7 @@
    "variantOf": [],
    "wordIds": [
     "property",
+    "duty",
     "plenty",
     "faculty",
     "liberty",
@@ -9616,6 +10115,7 @@
    "variantOf": [],
    "wordIds": [
     "status",
+    "campus",
     "consensus",
     "apparatus",
     "impetus",
@@ -9667,6 +10167,7 @@
     "assembly",
     "jury",
     "treaty",
+    "deputy",
     "inquiry",
     "philosophy",
     "controversy",
@@ -11833,7 +12334,7 @@
    "ipaUS": "ˈækwəˌdʌkt",
    "ipaUK": "ˈækwɪdʌkt",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 20964,
    "tags": [
     "gre"
@@ -14462,7 +14963,7 @@
    "ipaUS": "ˈɪntroʊˌvɝt",
    "ipaUK": "ˈɪntrəʊvɜːt",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 26529,
    "tags": [],
    "packs": [],
@@ -14914,7 +15415,7 @@
    "ipaUS": "proʊˈtrækt",
    "ipaUK": "prəʊˈtrækt",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 35855,
    "tags": [
     "toefl",
@@ -20459,7 +20960,7 @@
    "ipaUS": "ˈsaɪzməˌgræf",
    "ipaUK": "ˈsaɪzməgrɑːf",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 32181,
    "tags": [
     "toefl"
@@ -21237,7 +21738,7 @@
    "ipaUS": "ˌmitiɚˈɑlədʒi",
    "ipaUK": "ˌmiːtɪəˈrɒlədʒi",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 23122,
    "tags": [
     "toefl",
@@ -21287,7 +21788,7 @@
    "ipaUS": "ˌpeɪliənˈtɑlədʒi",
    "ipaUK": "ˌpælɪɒnˈtɒlədʒi",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 22667,
    "tags": [
     "gre"
@@ -22599,7 +23100,7 @@
    "ipaUS": "ˌloʊkəˈmoʊʃən",
    "ipaUK": "ˌləʊkəˈməʊʃən",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 22712,
    "tags": [
     "toefl",
@@ -25360,7 +25861,7 @@
    "ipaUS": "ˌdiˈfɔrm",
    "ipaUK": "dɪˈfɔːm",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 23023,
    "tags": [
     "cet6",
@@ -27546,7 +28047,7 @@
    "ipaUS": "ˈkrɛdʒələs",
    "ipaUK": "ˈkredjʊləs",
    "accentDiffers": true,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 29990,
    "tags": [
     "toefl",
@@ -28506,7 +29007,7 @@
    "ipaUS": "səˈklud",
    "ipaUK": "sɪˈkluːd",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 29397,
    "tags": [
     "toefl",
@@ -28756,7 +29257,7 @@
    "ipaUS": "rɪˈklus",
    "ipaUK": "rɪˈkluːs",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 21060,
    "tags": [
     "toefl",
@@ -29369,7 +29870,7 @@
    "ipaUS": "dɪˈstɛnd",
    "ipaUK": "dɪˈstend",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 28761,
    "tags": [
     "toefl",
@@ -32834,7 +33335,7 @@
    "ipaUS": "pɚˈspaɪr",
    "ipaUK": "pəˈspaɪə",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 22564,
    "tags": [
     "toefl",
@@ -47139,7 +47640,7 @@
    "ipaUS": "rɪˈfrækʃən",
    "ipaUK": "rɪˈfrækʃən",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 24651,
    "tags": [
     "toefl",
@@ -56382,7 +56883,7 @@
    "ipaUS": "ˌkɑndɪˈsɛnd",
    "ipaUK": "ˌkɒndɪˈsend",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 28540,
    "tags": [
     "gre"
@@ -60632,7 +61133,7 @@
    "ipaUS": "dɪˈmɑgrəfi",
    "ipaUK": "diːˈmɒgrəfi",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 21130,
    "tags": [
     "cet6",
@@ -60782,7 +61283,7 @@
    "ipaUS": "dəˈmɛstəˌkeɪt",
    "ipaUK": "dəʊˈmestɪkeɪt",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 26128,
    "tags": [
     "toefl",
@@ -65037,7 +65538,7 @@
    "ipaUS": "ˈsɛntɪˌpid",
    "ipaUK": "ˈsentɪpiːd",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 38565,
    "tags": [],
    "packs": [],
@@ -69926,7 +70427,7 @@
    "ipaUS": "əbˈstrus",
    "ipaUK": "æbˈstruːs",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 29894,
    "tags": [
     "toefl",
@@ -71327,7 +71828,7 @@
    "ipaUS": "ˈpɛrəˌskoʊp",
    "ipaUK": "ˈperɪskəʊp",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 26344,
    "tags": [
     "ielts",
@@ -72486,7 +72987,7 @@
    "ipaUS": "ˈbɪblɪəʊfaɪl",
    "ipaUK": "ˈbɪblɪəʊfaɪl",
    "accentDiffers": false,
-   "tier": 1,
+   "tier": 2,
    "freqRank": 38047,
    "tags": [
     "gre"
@@ -83698,6 +84199,4289 @@
    "sources": {
     "ipaUS": "CMUdict",
     "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "essence",
+   "word": "essence",
+   "pos": "n.",
+   "meaning": "本质；精华",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "ess",
+     "kind": "root",
+     "meaning": "存在；是"
+    },
+    {
+     "text": "ence",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "存在本身 → 本质",
+   "mnemonic": {
+    "text": "一个东西“之所以是（esse）它”的部分。",
+    "homophone": false
+   },
+   "spicyMnemonic": "本质：他的本质（essence）就是“嘴上说不要，身体很诚实”——尤其是对夜宵。",
+   "example": {
+    "en": "Rose oil captures the essence of the flower in only a few drops of liquid.",
+    "zh": "玫瑰精油只用几滴液体就留住了花的精华。",
+    "subject": "化学"
+   },
+   "ipaUS": "ˈɛsəns",
+   "ipaUK": "ˈesəns",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3468,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "essential",
+   "word": "essential",
+   "pos": "adj./n.",
+   "meaning": "必不可少的；要素",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "ess",
+     "kind": "root",
+     "meaning": "存在；是"
+    },
+    {
+     "text": "ent",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ial",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "属于本质的",
+   "mnemonic": {
+    "text": "少了它就“不是（esse）它”了。",
+    "homophone": false
+   },
+   "spicyMnemonic": "必需的：约会包里的 essential——口红、充电宝、一个随时“家里有事”的借口。",
+   "example": {
+    "en": "Sunlight, water and carbon dioxide are essential for photosynthesis in green plants.",
+    "zh": "阳光、水和二氧化碳是绿色植物光合作用必不可少的。",
+    "subject": "生物"
+   },
+   "ipaUS": "ɛˈsɛnʃəl",
+   "ipaUK": "ɪˈsenʃəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1155,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "present",
+   "word": "present",
+   "pos": "adj./v./n.",
+   "meaning": "在场的；呈现；礼物",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "pre",
+     "kind": "prefix",
+     "meaning": "预先"
+    },
+    {
+     "text": "sent",
+     "kind": "root",
+     "meaning": "存在；是"
+    }
+   ],
+   "derivation": "在前面存在 → 在场",
+   "mnemonic": {
+    "text": "在（esse）你面前（pre）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "礼物：他说要给你一个 present，然后关灯了……原来是夜光星星贴纸。",
+   "example": {
+    "en": "Each student must present a short report on a local river to the class.",
+    "zh": "每个学生都要向全班介绍一份关于本地河流的简短报告。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˈprɛzənt",
+   "ipaUK": "ˈprezənt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 678,
+   "tags": [
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "presence",
+   "word": "presence",
+   "pos": "n.",
+   "meaning": "出席；存在",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "pre",
+     "kind": "prefix",
+     "meaning": "预先"
+    },
+    {
+     "text": "sen",
+     "kind": "root",
+     "meaning": "存在；是"
+    },
+    {
+     "text": "ce",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "在面前",
+   "mnemonic": {
+    "text": "present 的名词。",
+    "homophone": false
+   },
+   "spicyMnemonic": "存在感：前任在派对上的 presence 太强，你只好对着冰块假装很忙。",
+   "example": {
+    "en": "The presence of certain insects is a sign that a stream is clean and healthy.",
+    "zh": "某些昆虫的存在表明一条溪流清洁健康。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈprɛzəns",
+   "ipaUK": "ˈprezəns",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1219,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "absent",
+   "word": "absent",
+   "pos": "adj.",
+   "meaning": "缺席的",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "ab",
+     "kind": "prefix",
+     "meaning": "离开"
+    },
+    {
+     "text": "sent",
+     "kind": "root",
+     "meaning": "存在；是"
+    }
+   ],
+   "derivation": "离开而不在",
+   "mnemonic": {
+    "text": "不在（esse）这里，跑开（ab）了。",
+    "homophone": false
+   },
+   "spicyMnemonic": "缺席的：周一早会他人在，魂 absent——还留在昨晚的酒吧里。",
+   "example": {
+    "en": "Students who are absent for more than two weeks must repeat the course.",
+    "zh": "缺席超过两周的学生必须重修这门课。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˈæbsənt",
+   "ipaUK": "ˈæbsənt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 4300,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "absence",
+   "word": "absence",
+   "pos": "n.",
+   "meaning": "缺席；缺乏",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "ab",
+     "kind": "prefix",
+     "meaning": "离开"
+    },
+    {
+     "text": "sen",
+     "kind": "root",
+     "meaning": "存在；是"
+    },
+    {
+     "text": "ce",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "absent 的名词",
+   "mnemonic": {
+    "text": "不在。",
+    "homophone": false
+   },
+   "spicyMnemonic": "缺乏：长期缺乏（absence）夜生活之后，你看见外卖小哥都觉得他眉清目秀。",
+   "example": {
+    "en": "In the absence of wolves, the deer population grew too large for the forest.",
+    "zh": "由于没有狼，鹿的数量增长到森林无法承受。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˈæbsəns",
+   "ipaUK": "ˈæbsəns",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1585,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "represent",
+   "word": "represent",
+   "pos": "v.",
+   "meaning": "代表；表现",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "pre",
+     "kind": "prefix",
+     "meaning": "预先"
+    },
+    {
+     "text": "sent",
+     "kind": "root",
+     "meaning": "存在；是"
+    }
+   ],
+   "derivation": "再次呈现 → 代表",
+   "mnemonic": {
+    "text": "把不在场的东西再（re）呈现（present）出来。",
+    "homophone": false
+   },
+   "spicyMnemonic": "代表：你代表（represent）宿舍去联谊，回来时代表的只有你自己——和一个电话号码。",
+   "example": {
+    "en": "In many early European paintings, a white lamb was used to represent innocence and peace.",
+    "zh": "在许多早期欧洲绘画中，白色的羔羊被用来代表纯洁与和平。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "ˌrɛprɪˈzɛnt",
+   "ipaUK": "ˌreprɪˈzent",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 645,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "representative",
+   "word": "representative",
+   "pos": "n./adj.",
+   "meaning": "代表；有代表性的",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "pre",
+     "kind": "prefix",
+     "meaning": "预先"
+    },
+    {
+     "text": "sent",
+     "kind": "root",
+     "meaning": "存在；是"
+    },
+    {
+     "text": "ative",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "represent 的形容词/名词",
+   "mnemonic": {
+    "text": "能代表的人或物。",
+    "homophone": false
+   },
+   "spicyMnemonic": "代表：相亲会上他自称“优质男性代表”，然后点了一份儿童套餐。",
+   "example": {
+    "en": "The survey used a representative sample of two thousand adults from every region.",
+    "zh": "这项调查使用了来自各地区的两千名成人的代表性样本。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˌrɛprəˈzɛntətɪv",
+   "ipaUK": "ˌreprɪˈzentətɪv",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1470,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "representation",
+   "word": "representation",
+   "pos": "n.",
+   "meaning": "表现；代表",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "pre",
+     "kind": "prefix",
+     "meaning": "预先"
+    },
+    {
+     "text": "sent",
+     "kind": "root",
+     "meaning": "存在；是"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "represent 的名词",
+   "mnemonic": {
+    "text": "再呈现。",
+    "homophone": false
+   },
+   "spicyMnemonic": "表现：你朋友圈的 representation——健身、读书、早睡；现实——瘫、刷、熬。",
+   "example": {
+    "en": "Small towns complained that they had little representation in the national parliament.",
+    "zh": "小城镇抱怨它们在国家议会里几乎没有代表。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˌrɛprəzɛnˈteɪʃən",
+   "ipaUK": "ˌreprɪzenˈteɪʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1828,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "interest",
+   "word": "interest",
+   "pos": "n./v.",
+   "meaning": "兴趣；利息；使感兴趣",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "inter",
+     "kind": "prefix",
+     "meaning": "之间"
+    },
+    {
+     "text": "est",
+     "kind": "root",
+     "meaning": "存在；是"
+    }
+   ],
+   "derivation": "处在其间 → 与己相关",
+   "mnemonic": {
+    "text": "在（esse）两者之间（inter）——和你有关系，你就有兴趣。",
+    "homophone": false
+   },
+   "spicyMnemonic": "兴趣：他对你的“兴趣”（interest）在你说“我刚分手”那秒涨了三倍。",
+   "example": {
+    "en": "Central banks raised interest rates several times last year to slow the rapid growth of borrowing.",
+    "zh": "去年各国央行数次加息，以减缓借贷的快速增长。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈɪntrəst",
+   "ipaUK": "ˈɪntrɪst",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 231,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "entity",
+   "word": "entity",
+   "pos": "n.",
+   "meaning": "实体",
+   "rootId": "ess",
+   "morphemes": [
+    {
+     "text": "ent",
+     "kind": "root",
+     "meaning": "存在；是"
+    },
+    {
+     "text": "ity",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "存在的东西",
+   "mnemonic": {
+    "text": "一个“存在着（ens）”的东西。",
+    "homophone": false
+   },
+   "spicyMnemonic": "实体：你们的感情终于从“暧昧”升级成了一个独立 entity——共用一个外卖账号。",
+   "example": {
+    "en": "After the merger, the two banks operated as a single legal entity.",
+    "zh": "合并后，两家银行作为单一法律实体运营。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈɛntəti",
+   "ipaUK": "ˈentɪti",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3875,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "campus",
+   "word": "campus",
+   "pos": "n.",
+   "meaning": "校园",
+   "rootId": "camp",
+   "morphemes": [
+    {
+     "text": "camp",
+     "kind": "root",
+     "meaning": "田野；战场"
+    },
+    {
+     "text": "us",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "场地 → 校园",
+   "mnemonic": {
+    "text": "大学那片田野（campus）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "校园：campus 里的小树林，白天是“生态区”，晚上是“情侣区”。",
+   "example": {
+    "en": "Most first-year students live on campus in shared rooms near the library.",
+    "zh": "大多数一年级学生住在校园里靠近图书馆的合住宿舍。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˈkæmpəs",
+   "ipaUK": "ˈkæmpəs",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2059,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "campaign",
+   "word": "campaign",
+   "pos": "n./v.",
+   "meaning": "运动；战役；竞选",
+   "rootId": "camp",
+   "morphemes": [
+    {
+     "text": "camp",
+     "kind": "root",
+     "meaning": "田野；战场"
+    },
+    {
+     "text": "aign",
+     "kind": "suffix",
+     "meaning": "名词词尾"
+    }
+   ],
+   "derivation": "上战场作战 → 运动",
+   "mnemonic": {
+    "text": "军队开赴田野（campus）打仗。",
+    "homophone": false
+   },
+   "spicyMnemonic": "运动：你为了追她发起了一场 campaign——早餐、奶茶、深夜接送；结果她嫁给了外卖小哥。",
+   "example": {
+    "en": "The government launched a national campaign to persuade people to stop smoking.",
+    "zh": "政府发起全国性运动，劝说人们戒烟。",
+    "subject": "政治"
+   },
+   "ipaUS": "kæmˈpeɪn",
+   "ipaUK": "kæmˈpeɪn",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 640,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "champion",
+   "word": "champion",
+   "pos": "n./v.",
+   "meaning": "冠军；捍卫者；拥护",
+   "rootId": "camp",
+   "morphemes": [
+    {
+     "text": "champ",
+     "kind": "root",
+     "meaning": "田野；战场"
+    },
+    {
+     "text": "ion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "在场上战斗的人",
+   "mnemonic": {
+    "text": "田野（campus）里打赢的斗士。",
+    "homophone": false
+   },
+   "spicyMnemonic": "冠军：他是喝酒 champion，也是第二天抱着马桶说“再也不喝了”的 champion。",
+   "example": {
+    "en": "She became a champion of public education and helped found three schools for girls.",
+    "zh": "她成为公共教育的捍卫者，帮助创办了三所女子学校。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈtʃæmpiən",
+   "ipaUK": "ˈtʃæmpɪən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1938,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "championship",
+   "word": "championship",
+   "pos": "n.",
+   "meaning": "锦标赛；冠军地位",
+   "rootId": "camp",
+   "morphemes": [
+    {
+     "text": "champ",
+     "kind": "root",
+     "meaning": "田野；战场"
+    },
+    {
+     "text": "ion",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ship",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "champion 的名词",
+   "mnemonic": {
+    "text": "争冠军的比赛。",
+    "homophone": false
+   },
+   "spicyMnemonic": "锦标赛：宿舍熬夜 championship，冠军奖品是第二天早八的黑眼圈。",
+   "example": {
+    "en": "The university team won its first national championship after ten years of trying.",
+    "zh": "该大学队经过十年努力赢得了第一个全国锦标赛冠军。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˈtʃæmpiənˌʃɪp",
+   "ipaUK": "ˈtʃæmpɪənˌʃɪp",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1874,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "camp",
+   "word": "camp",
+   "pos": "n./v.",
+   "meaning": "营地；露营",
+   "rootId": "camp",
+   "morphemes": [
+    {
+     "text": "camp",
+     "kind": "root",
+     "meaning": "田野；战场"
+    }
+   ],
+   "derivation": "野外驻扎处",
+   "mnemonic": {
+    "text": "在田野（campus）里扎营。",
+    "homophone": false
+   },
+   "spicyMnemonic": "露营：露营（camp）的浪漫在于星空，现实在于蚊子专咬大腿内侧。",
+   "example": {
+    "en": "Archaeologists found the remains of a hunting camp used about twelve thousand years ago.",
+    "zh": "考古学家发现了一处大约一万二千年前使用的狩猎营地遗迹。",
+    "subject": "考古"
+   },
+   "ipaUS": "ˈkæmp",
+   "ipaUK": "ˈkæmp",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1188,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "norm",
+   "word": "norm",
+   "pos": "n.",
+   "meaning": "规范；常态",
+   "rootId": "norm",
+   "morphemes": [
+    {
+     "text": "norm",
+     "kind": "root",
+     "meaning": "规矩；标准"
+    }
+   ],
+   "derivation": "木匠的直角尺 → 标准",
+   "mnemonic": {
+    "text": "拿尺（norma）量出来的“正常”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "常态：加班到半夜成了 norm，你的另一半已经开始和外卖员称兄道弟了。",
+   "example": {
+    "en": "In many cultures, it is the norm for several generations to live in one house.",
+    "zh": "在许多文化中，几代人同住一个屋檐下是常态。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈnɔrm",
+   "ipaUK": "ˈnɔːm",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3387,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "normal",
+   "word": "normal",
+   "pos": "adj.",
+   "meaning": "正常的",
+   "rootId": "norm",
+   "morphemes": [
+    {
+     "text": "norm",
+     "kind": "root",
+     "meaning": "规矩；标准"
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "合乎标准的",
+   "mnemonic": {
+    "text": "符合尺子（norma）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "正常的：第一次约会就聊到“我前任”的人，不 normal。",
+   "example": {
+    "en": "A normal heart rate for a resting adult is between sixty and one hundred beats per minute.",
+    "zh": "成人静息时的正常心率是每分钟六十到一百次。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˈnɔrməl",
+   "ipaUK": "ˈnɔːməl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 811,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "normally",
+   "word": "normally",
+   "pos": "adv.",
+   "meaning": "通常；正常地",
+   "rootId": "norm",
+   "morphemes": [
+    {
+     "text": "norm",
+     "kind": "root",
+     "meaning": "规矩；标准"
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    },
+    {
+     "text": "ly",
+     "kind": "suffix",
+     "meaning": "副词"
+    }
+   ],
+   "derivation": "normal 的副词",
+   "mnemonic": {
+    "text": "照常。",
+    "homophone": false
+   },
+   "spicyMnemonic": "通常：他 normally 十点睡，遇见你之后，凌晨三点还在问“睡了吗”。",
+   "example": {
+    "en": "Bears normally sleep through the coldest months and live on stored body fat.",
+    "zh": "熊通常在最冷的几个月里冬眠，靠储存的脂肪生活。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈnɔrməli",
+   "ipaUK": "ˈnɔːmli",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1195,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "abnormal",
+   "word": "abnormal",
+   "pos": "adj.",
+   "meaning": "反常的",
+   "rootId": "norm",
+   "morphemes": [
+    {
+     "text": "ab",
+     "kind": "prefix",
+     "meaning": "离开"
+    },
+    {
+     "text": "norm",
+     "kind": "root",
+     "meaning": "规矩；标准"
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "偏离标准的",
+   "mnemonic": {
+    "text": "离开（ab）尺子（norma）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "反常的：男朋友突然主动洗碗——abnormal，他一定刷了你的卡。",
+   "example": {
+    "en": "Doctors ordered more tests after the scan showed an abnormal growth in the lung.",
+    "zh": "扫描显示肺部有异常增生后，医生安排了更多检查。",
+    "subject": "医学"
+   },
+   "ipaUS": "æbˈnɔrməl",
+   "ipaUK": "æbˈnɔːməl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 6548,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "enormous",
+   "word": "enormous",
+   "pos": "adj.",
+   "meaning": "巨大的",
+   "rootId": "norm",
+   "morphemes": [
+    {
+     "text": "e",
+     "kind": "prefix",
+     "meaning": "向外"
+    },
+    {
+     "text": "norm",
+     "kind": "root",
+     "meaning": "规矩；标准"
+    },
+    {
+     "text": "ous",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "超出标准 → 巨大",
+   "mnemonic": {
+    "text": "大到超出（e）尺子（norma）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "巨大的：宿醉后的头痛 enormous，昨晚的勇气却很渺小。",
+   "example": {
+    "en": "The sun is enormous compared with the Earth, but it is only a medium-sized star.",
+    "zh": "太阳与地球相比极其巨大，但它只是一颗中等大小的恒星。",
+    "subject": "天文"
+   },
+   "ipaUS": "ɪˈnɔrməs",
+   "ipaUK": "ɪˈnɔːməs",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1994,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "protect",
+   "word": "protect",
+   "pos": "v.",
+   "meaning": "保护",
+   "rootId": "tect",
+   "morphemes": [
+    {
+     "text": "pro",
+     "kind": "prefix",
+     "meaning": "向前"
+    },
+    {
+     "text": "tect",
+     "kind": "root",
+     "meaning": "遮盖"
+    }
+   ],
+   "derivation": "在前面遮挡",
+   "mnemonic": {
+    "text": "挡（tegere）在前面（pro）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "保护：出门前记得 protect 好自己——防晒、防骗、防前任。",
+   "example": {
+    "en": "Mangrove forests protect coastal villages from storm waves and slow the erosion of the shoreline.",
+    "zh": "红树林保护沿海村庄免受风暴潮侵袭，并减缓海岸线的侵蚀。",
+    "subject": "环境"
+   },
+   "ipaUS": "prəˈtɛkt",
+   "ipaUK": "prəˈtekt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 749,
+   "tags": [
+    "cet4",
+    "cet6"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "protection",
+   "word": "protection",
+   "pos": "n.",
+   "meaning": "保护",
+   "rootId": "tect",
+   "morphemes": [
+    {
+     "text": "pro",
+     "kind": "prefix",
+     "meaning": "向前"
+    },
+    {
+     "text": "tect",
+     "kind": "root",
+     "meaning": "遮盖"
+    },
+    {
+     "text": "ion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "protect 的名词",
+   "mnemonic": {
+    "text": "挡在前面的东西。",
+    "homophone": false
+   },
+   "spicyMnemonic": "保护：安全措施（protection）这件事，从不该靠“应该没事吧”。",
+   "example": {
+    "en": "Vaccines give young children long-term protection against several dangerous diseases such as measles.",
+    "zh": "疫苗为幼儿提供长期保护，使其免受麻疹等几种危险疾病的侵害。",
+    "subject": "医学"
+   },
+   "ipaUS": "prəˈtɛkʃən",
+   "ipaUK": "prəˈtekʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1220,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "protective",
+   "word": "protective",
+   "pos": "adj.",
+   "meaning": "保护的",
+   "rootId": "tect",
+   "morphemes": [
+    {
+     "text": "pro",
+     "kind": "prefix",
+     "meaning": "向前"
+    },
+    {
+     "text": "tect",
+     "kind": "root",
+     "meaning": "遮盖"
+    },
+    {
+     "text": "ive",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "protect 的形容词",
+   "mnemonic": {
+    "text": "起遮挡作用的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "保护的：他对你的手机特别 protective——密码换了三次，可见里面风景很多。",
+   "example": {
+    "en": "Turtles pull their heads inside their protective shells whenever a predator comes too near.",
+    "zh": "每当捕食者靠得太近，海龟就把头缩进它们的保护壳里。",
+    "subject": "生物"
+   },
+   "ipaUS": "prəˈtɛktɪv",
+   "ipaUK": "prəˈtektɪv",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 4114,
+   "tags": [
+    "cet4",
+    "cet6"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "detect",
+   "word": "detect",
+   "pos": "v.",
+   "meaning": "察觉；探测",
+   "rootId": "tect",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "去掉"
+    },
+    {
+     "text": "tect",
+     "kind": "root",
+     "meaning": "遮盖"
+    }
+   ],
+   "derivation": "揭开遮盖 → 发现",
+   "mnemonic": {
+    "text": "把盖子（tegere）拿掉（de）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "察觉：你妈能 detect 出你身上残留的一丝酒味，比警犬还准。",
+   "example": {
+    "en": "Modern instruments can detect very small earthquakes on the other side of the world.",
+    "zh": "现代仪器能探测到世界另一端非常微小的地震。",
+    "subject": "物理"
+   },
+   "ipaUS": "dɪˈtɛkt",
+   "ipaUK": "dɪˈtekt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2502,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "detective",
+   "word": "detective",
+   "pos": "n./adj.",
+   "meaning": "侦探；侦探的",
+   "rootId": "tect",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "去掉"
+    },
+    {
+     "text": "tect",
+     "kind": "root",
+     "meaning": "遮盖"
+    },
+    {
+     "text": "ive",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "揭盖子的人",
+   "mnemonic": {
+    "text": "专门掀开（de）遮盖（tegere）的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "侦探：女朋友查你手机时是 detective，查完你的解释时是法官。",
+   "example": {
+    "en": "Early detective stories helped ordinary readers imagine how science could be used to solve crimes.",
+    "zh": "早期侦探小说帮助普通读者想象如何用科学破案。",
+    "subject": "历史"
+   },
+   "ipaUS": "dɪˈtɛktɪv",
+   "ipaUK": "dɪˈtektɪv",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2906,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "detection",
+   "word": "detection",
+   "pos": "n.",
+   "meaning": "察觉；探测",
+   "rootId": "tect",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "去掉"
+    },
+    {
+     "text": "tect",
+     "kind": "root",
+     "meaning": "遮盖"
+    },
+    {
+     "text": "ion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "detect 的名词",
+   "mnemonic": {
+    "text": "揭开发现。",
+    "homophone": false
+   },
+   "spicyMnemonic": "探测：你的“装睡 detection”系统失灵——她一摸你耳朵，你就笑了。",
+   "example": {
+    "en": "Early detection of cancer greatly improves the chances that a patient will survive the disease.",
+    "zh": "癌症的早期发现大大提高了患者战胜疾病的几率。",
+    "subject": "医学"
+   },
+   "ipaUS": "dɪˈtɛkʃən",
+   "ipaUK": "dɪˈtekʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 6133,
+   "tags": [
+    "cet4",
+    "cet6",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "negative",
+   "word": "negative",
+   "pos": "adj./n.",
+   "meaning": "否定的；消极的；阴性",
+   "rootId": "neg",
+   "morphemes": [
+    {
+     "text": "neg",
+     "kind": "root",
+     "meaning": "否定"
+    },
+    {
+     "text": "ative",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "说“不”的",
+   "mnemonic": {
+    "text": "说不（negare）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "阴性：看到验孕棒是 negative，你们俩同时说出了“谢天谢地”——还击了个掌。",
+   "example": {
+    "en": "The patient was relieved when the test result for the virus came back negative.",
+    "zh": "病毒检测结果呈阴性，病人松了一口气。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˈnɛgətɪv",
+   "ipaUK": "ˈnegətɪv",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1470,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "deny",
+   "word": "deny",
+   "pos": "v.",
+   "meaning": "否认；拒绝给予",
+   "rootId": "neg",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "彻底"
+    },
+    {
+     "text": "ny",
+     "kind": "root",
+     "meaning": "否定"
+    }
+   ],
+   "derivation": "彻底说不",
+   "mnemonic": {
+    "text": "把“不（negare）”说到底（de）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "否认：领口有口红印，他坚决 deny——“是我自己蹭的。”",
+   "example": {
+    "en": "The company continued to deny that its factory had polluted the river.",
+    "zh": "该公司一直否认其工厂污染了河流。",
+    "subject": "历史"
+   },
+   "ipaUS": "dɪˈnaɪ",
+   "ipaUK": "dɪˈnaɪ",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1258,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "negotiate",
+   "word": "negotiate",
+   "pos": "v.",
+   "meaning": "谈判；协商",
+   "rootId": "neg",
+   "morphemes": [
+    {
+     "text": "neg",
+     "kind": "root",
+     "meaning": "否定"
+    },
+    {
+     "text": "oti",
+     "kind": "suffix",
+     "meaning": "闲暇"
+    },
+    {
+     "text": "ate",
+     "kind": "suffix",
+     "meaning": "动词/形容词"
+    }
+   ],
+   "derivation": "不得闲 → 做生意 → 谈判",
+   "mnemonic": {
+    "text": "neg（不）+otium（闲暇）：忙着做买卖。",
+    "homophone": false
+   },
+   "spicyMnemonic": "谈判：谁睡床靠墙那边，你们 negotiate 了一整晚，最后都没睡。",
+   "example": {
+    "en": "The two countries spent three years trying to negotiate a new trade agreement.",
+    "zh": "两国花了三年时间试图谈判一项新的贸易协定。",
+    "subject": "经济"
+   },
+   "ipaUS": "nəˈgoʊʃiˌeɪt",
+   "ipaUK": "nɪˈgəʊʃɪˌeɪt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2541,
+   "tags": [
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "negotiation",
+   "word": "negotiation",
+   "pos": "n.",
+   "meaning": "谈判",
+   "rootId": "neg",
+   "morphemes": [
+    {
+     "text": "neg",
+     "kind": "root",
+     "meaning": "否定"
+    },
+    {
+     "text": "oti",
+     "kind": "suffix",
+     "meaning": "闲暇"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "negotiate 的名词",
+   "mnemonic": {
+    "text": "不得闲地谈。",
+    "homophone": false
+   },
+   "spicyMnemonic": "谈判：分手后的“谁拿猫” negotiation，比离婚还惨烈。",
+   "example": {
+    "en": "After months of negotiation, workers and owners finally agreed on a new contract.",
+    "zh": "经过数月谈判，工人和业主终于就新合同达成一致。",
+    "subject": "政治"
+   },
+   "ipaUS": "nɪˌgoʊʃiˈeɪʃən",
+   "ipaUK": "nɪˌgəʊʃɪˈeɪʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1901,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "point",
+   "word": "point",
+   "pos": "n./v.",
+   "meaning": "点；要点；指",
+   "rootId": "punct",
+   "morphemes": [
+    {
+     "text": "point",
+     "kind": "root",
+     "meaning": "刺；点"
+    }
+   ],
+   "derivation": "刺一下留下的点",
+   "mnemonic": {
+    "text": "针尖刺（pungere）出的一点。",
+    "homophone": false
+   },
+   "spicyMnemonic": "要点：你讲了半小时前任，他问：“所以 point 是什么？”——point 是你还没放下。",
+   "example": {
+    "en": "The two lines on the graph meet at a single point near the center.",
+    "zh": "图上两条线在靠近中心的一点相交。",
+    "subject": "数学"
+   },
+   "ipaUS": "ˈpɔɪnt",
+   "ipaUK": "ˈpɔɪnt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 176,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "appoint",
+   "word": "appoint",
+   "pos": "v.",
+   "meaning": "任命；约定",
+   "rootId": "punct",
+   "morphemes": [
+    {
+     "text": "ap",
+     "kind": "prefix",
+     "meaning": "朝向"
+    },
+    {
+     "text": "point",
+     "kind": "root",
+     "meaning": "刺；点"
+    }
+   ],
+   "derivation": "点到某人",
+   "mnemonic": {
+    "text": "用手指点（point）向（ad）某人：就你了。",
+    "homophone": false
+   },
+   "spicyMnemonic": "任命：你被室友 appoint 为“深夜点外卖负责人”，没有工资，只有体重。",
+   "example": {
+    "en": "The president will appoint a new judge to the court next month.",
+    "zh": "总统将于下月任命一名新法官进入法院。",
+    "subject": "政治"
+   },
+   "ipaUS": "əˈpɔɪnt",
+   "ipaUK": "əˈpɔɪnt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1272,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "appointment",
+   "word": "appointment",
+   "pos": "n.",
+   "meaning": "约会；预约；任命",
+   "rootId": "punct",
+   "morphemes": [
+    {
+     "text": "ap",
+     "kind": "prefix",
+     "meaning": "朝向"
+    },
+    {
+     "text": "point",
+     "kind": "root",
+     "meaning": "刺；点"
+    },
+    {
+     "text": "ment",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "appoint 的名词",
+   "mnemonic": {
+    "text": "点定的时间。",
+    "homophone": false
+   },
+   "spicyMnemonic": "约会：他手机里的“牙医 appointment”每周三晚上九点，牙医可真敬业。",
+   "example": {
+    "en": "Patients usually need an appointment to see a specialist at the city hospital.",
+    "zh": "病人通常需要预约才能在市医院看专科医生。",
+    "subject": "医学"
+   },
+   "ipaUS": "əˈpɔɪntmənt",
+   "ipaUK": "əˈpɔɪntmənt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1558,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "disappoint",
+   "word": "disappoint",
+   "pos": "v.",
+   "meaning": "使失望",
+   "rootId": "punct",
+   "morphemes": [
+    {
+     "text": "dis",
+     "kind": "prefix",
+     "meaning": "否定"
+    },
+    {
+     "text": "ap",
+     "kind": "prefix",
+     "meaning": "朝向"
+    },
+    {
+     "text": "point",
+     "kind": "root",
+     "meaning": "刺；点"
+    }
+   ],
+   "derivation": "撤销任命 → 失望",
+   "mnemonic": {
+    "text": "原本点（point）了你，又取消（dis）了。",
+    "homophone": false
+   },
+   "spicyMnemonic": "使失望：照片上八块腹肌，见面后是一块——没有 disappoint，只是合并了。",
+   "example": {
+    "en": "The results of the first field experiment did not disappoint the researchers who had planned it for years.",
+    "zh": "第一次田间实验的结果没有让筹划多年的研究人员失望。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˌdɪsəˈpɔɪnt",
+   "ipaUK": "ˌdɪsəˈpɒɪnt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 8204,
+   "tags": [
+    "cet4",
+    "cet6"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "disappointment",
+   "word": "disappointment",
+   "pos": "n.",
+   "meaning": "失望",
+   "rootId": "punct",
+   "morphemes": [
+    {
+     "text": "dis",
+     "kind": "prefix",
+     "meaning": "否定"
+    },
+    {
+     "text": "ap",
+     "kind": "prefix",
+     "meaning": "朝向"
+    },
+    {
+     "text": "point",
+     "kind": "root",
+     "meaning": "刺；点"
+    },
+    {
+     "text": "ment",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "disappoint 的名词",
+   "mnemonic": {
+    "text": "落空的感觉。",
+    "homophone": false
+   },
+   "spicyMnemonic": "失望：拆开快递发现是你自己网购的袜子——成年人的 disappointment 就这么朴素。",
+   "example": {
+    "en": "Children who learn to handle small disappointment often cope better with stress later.",
+    "zh": "学会应对小失望的孩子日后往往更能应对压力。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˌdɪsəˈpɔɪntmənt",
+   "ipaUK": "ˌdɪsəˈpɔɪntmənt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3927,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "punctual",
+   "word": "punctual",
+   "pos": "adj.",
+   "meaning": "准时的",
+   "rootId": "punct",
+   "morphemes": [
+    {
+     "text": "punct",
+     "kind": "root",
+     "meaning": "刺；点"
+    },
+    {
+     "text": "u",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "准确到点上",
+   "mnemonic": {
+    "text": "正好刺（punctus）在那一点。",
+    "homophone": false
+   },
+   "spicyMnemonic": "准时的：他什么都不 punctual，只有发工资那天他准时出现在火锅店。",
+   "example": {
+    "en": "In some cultures, being punctual for a business meeting is a basic sign of respect.",
+    "zh": "在一些文化中，商务会议准时到达是基本的礼貌。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈpʌŋktʃuəl",
+   "ipaUK": "ˈpəŋktʃʊəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 20448,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "debt",
+   "word": "debt",
+   "pos": "n.",
+   "meaning": "债务",
+   "rootId": "deb",
+   "morphemes": [
+    {
+     "text": "deb",
+     "kind": "root",
+     "meaning": "欠"
+    },
+    {
+     "text": "t",
+     "kind": "suffix",
+     "meaning": "词尾"
+    }
+   ],
+   "derivation": "欠下的",
+   "mnemonic": {
+    "text": "欠（debere）别人的东西；b 不发音。",
+    "homophone": false
+   },
+   "spicyMnemonic": "债务：信用卡 debt 是成年人的另一种“欠吻”——越拖越还不起。",
+   "example": {
+    "en": "Many students leave university with a large debt that takes years to repay.",
+    "zh": "许多学生毕业时背负大笔债务，需要多年才能还清。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈdɛt",
+   "ipaUK": "ˈdet",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1320,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "due",
+   "word": "due",
+   "pos": "adj./n.",
+   "meaning": "到期的；应得的",
+   "rootId": "deb",
+   "morphemes": [
+    {
+     "text": "du",
+     "kind": "root",
+     "meaning": "欠"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "欠着的 → 应付的",
+   "mnemonic": {
+    "text": "欠（debere）的，到时候该还了。",
+    "homophone": false
+   },
+   "spicyMnemonic": "到期的：房租 due，信用卡 due，你的爱情也 due 了——他说“我们冷静一下”。",
+   "example": {
+    "en": "The next visit of the comet is due in about seventy-five years.",
+    "zh": "这颗彗星预计约七十五年后再次到来。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˈdu",
+   "ipaUK": "ˈdjuː",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1280,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "duty",
+   "word": "duty",
+   "pos": "n.",
+   "meaning": "责任；义务；关税",
+   "rootId": "deb",
+   "morphemes": [
+    {
+     "text": "du",
+     "kind": "root",
+     "meaning": "欠"
+    },
+    {
+     "text": "ty",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "应尽之事",
+   "mnemonic": {
+    "text": "欠（debere）别人该做的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "责任：周末陪她逛街是你的 duty，拎包是你的命运。",
+   "example": {
+    "en": "In the past, many children felt it was their duty to care for their aging parents.",
+    "zh": "过去许多子女觉得赡养年迈的父母是自己的责任。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈduti",
+   "ipaUK": "ˈdjuːti",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 846,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "endeavor",
+   "word": "endeavor",
+   "pos": "n./v.",
+   "meaning": "努力",
+   "rootId": "deb",
+   "morphemes": [
+    {
+     "text": "en",
+     "kind": "prefix",
+     "meaning": "使"
+    },
+    {
+     "text": "deav",
+     "kind": "root",
+     "meaning": "欠"
+    },
+    {
+     "text": "or",
+     "kind": "suffix",
+     "meaning": "人/物"
+    }
+   ],
+   "derivation": "尽应尽之力",
+   "mnemonic": {
+    "text": "古法语 devoir（< debere 应当）：尽本分去做。",
+    "homophone": false
+   },
+   "spicyMnemonic": "努力：每天早起化妆是一项伟大的 endeavor，只为让同事以为你天生丽质。",
+   "example": {
+    "en": "Scientific research is a long endeavor that often involves many failures before any real success.",
+    "zh": "科学研究是一项漫长的努力，在真正成功之前往往要经历许多失败。",
+    "subject": "教育"
+   },
+   "ipaUS": "ɪnˈdɛvɚ",
+   "ipaUK": "ɪnˈdevə",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5892,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "clarify",
+   "word": "clarify",
+   "pos": "v.",
+   "meaning": "澄清；阐明",
+   "rootId": "clar",
+   "morphemes": [
+    {
+     "text": "clar",
+     "kind": "root",
+     "meaning": "清楚；明亮"
+    },
+    {
+     "text": "ify",
+     "kind": "suffix",
+     "meaning": "使…"
+    }
+   ],
+   "derivation": "使清楚",
+   "mnemonic": {
+    "text": "把事弄清（clarus）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "澄清：第二天早上你得 clarify 一下——昨晚抱着他喊“妈”，只是太困了。",
+   "example": {
+    "en": "The teacher used a simple diagram to clarify how the heart pumps blood.",
+    "zh": "老师用一张简单的示意图阐明了心脏如何泵血。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˈklɛrəˌfaɪ",
+   "ipaUK": "ˈklærɪˌfaɪ",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 4552,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "clarity",
+   "word": "clarity",
+   "pos": "n.",
+   "meaning": "清晰",
+   "rootId": "clar",
+   "morphemes": [
+    {
+     "text": "clar",
+     "kind": "root",
+     "meaning": "清楚；明亮"
+    },
+    {
+     "text": "ity",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "清楚的状态",
+   "mnemonic": {
+    "text": "清（clarus）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "清晰：分手三个月后你终于有了 clarity——他不是忙，他是不爱。",
+   "example": {
+    "en": "Good scientific writing values clarity far more than long sentences or complex vocabulary.",
+    "zh": "好的科学写作重视清晰，远胜过长句或复杂的词汇。",
+    "subject": "语言"
+   },
+   "ipaUS": "ˈklɛrəti",
+   "ipaUK": "ˈklærɪti",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5359,
+   "tags": [
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "declare",
+   "word": "declare",
+   "pos": "v.",
+   "meaning": "宣布；申报",
+   "rootId": "clar",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "彻底"
+    },
+    {
+     "text": "clar",
+     "kind": "root",
+     "meaning": "清楚；明亮"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "彻底说清楚",
+   "mnemonic": {
+    "text": "说得完全（de）清楚（clarus）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "宣布：喝到第五杯，他站上椅子 declare 了对你的爱——然后摔了下来。",
+   "example": {
+    "en": "The colonies chose to declare independence after years of conflict over taxes.",
+    "zh": "在因税收冲突多年后，殖民地选择宣布独立。",
+    "subject": "历史"
+   },
+   "ipaUS": "dɪˈklɛr",
+   "ipaUK": "dɪˈkleə",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1534,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "declaration",
+   "word": "declaration",
+   "pos": "n.",
+   "meaning": "宣言；声明；申报",
+   "rootId": "clar",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "彻底"
+    },
+    {
+     "text": "clar",
+     "kind": "root",
+     "meaning": "清楚；明亮"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "declare 的名词",
+   "mnemonic": {
+    "text": "公开说清楚。",
+    "homophone": false
+   },
+   "spicyMnemonic": "声明：凌晨两点的爱情 declaration，第二天醒来都要撤回。",
+   "example": {
+    "en": "The declaration promised equal rights to all citizens regardless of their birth.",
+    "zh": "这份宣言承诺所有公民不论出身一律享有平等权利。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˌdɛklɚˈeɪʃən",
+   "ipaUK": "ˌdekləˈreɪʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3227,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "clear",
+   "word": "clear",
+   "pos": "adj./v.",
+   "meaning": "清楚的；清除",
+   "rootId": "clar",
+   "morphemes": [
+    {
+     "text": "clear",
+     "kind": "root",
+     "meaning": "清楚；明亮"
+    }
+   ],
+   "derivation": "明亮",
+   "mnemonic": {
+    "text": "拉丁 clarus 经古法语成 cler。",
+    "homophone": false
+   },
+   "spicyMnemonic": "清楚的：他的意图很 clear——问你“家里有人吗”时，眼神就说明一切。",
+   "example": {
+    "en": "On a clear day, you can see the mountains from the top of the tower.",
+    "zh": "天气晴朗时，从塔顶可以看到群山。",
+    "subject": "地理"
+   },
+   "ipaUS": "ˈklɪr",
+   "ipaUK": "ˈklɪə",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 390,
+   "tags": [
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "initial",
+   "word": "initial",
+   "pos": "adj./n.",
+   "meaning": "最初的；首字母",
+   "rootId": "it",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "it",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "ial",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "走进去 → 开头",
+   "mnemonic": {
+    "text": "刚走（ire）进（in）门的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "最初的：最初（initial）你只想“加个微信”，后来想“吃个饭”，再后来想“别走了”。",
+   "example": {
+    "en": "The initial speed of the rocket was low, but it increased quickly.",
+    "zh": "火箭的初速度不高，但增长很快。",
+    "subject": "物理"
+   },
+   "ipaUS": "ˌɪˈnɪʃəl",
+   "ipaUK": "ɪˈnɪʃəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1525,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "initially",
+   "word": "initially",
+   "pos": "adv.",
+   "meaning": "起初",
+   "rootId": "it",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "it",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "ial",
+     "kind": "suffix",
+     "meaning": "形容词"
+    },
+    {
+     "text": "ly",
+     "kind": "suffix",
+     "meaning": "副词"
+    }
+   ],
+   "derivation": "initial 的副词",
+   "mnemonic": {
+    "text": "一开始。",
+    "homophone": false
+   },
+   "spicyMnemonic": "起初：initially 你说“就喝一杯”，后来连回家的路都喝没了。",
+   "example": {
+    "en": "The disease was initially mistaken for a common cold because the early symptoms were so mild.",
+    "zh": "由于早期症状很轻，这种病起初被误认为是普通感冒。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˌɪˈnɪʃəli",
+   "ipaUK": "ɪˈnɪʃəli",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2289,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "initiate",
+   "word": "initiate",
+   "pos": "v.",
+   "meaning": "发起；开始",
+   "rootId": "it",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "it",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "i",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ate",
+     "kind": "suffix",
+     "meaning": "动词/形容词"
+    }
+   ],
+   "derivation": "让…走进去",
+   "mnemonic": {
+    "text": "引人进（in）门（ire）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "发起：谁先 initiate 第一个吻？你们都在等，结果电影散场了。",
+   "example": {
+    "en": "Young people often initiate changes in language that older speakers later accept.",
+    "zh": "年轻人常常发起语言上的变化，之后被年长者接受。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˌɪˈnɪʃiˌeɪt",
+   "ipaUK": "ɪˈnɪʃɪˌeɪt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3422,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "initiative",
+   "word": "initiative",
+   "pos": "n.",
+   "meaning": "主动性；倡议",
+   "rootId": "it",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "it",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "i",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ative",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "起头的能力",
+   "mnemonic": {
+    "text": "先迈步（ire）的劲儿。",
+    "homophone": false
+   },
+   "spicyMnemonic": "主动：你在感情里没有 initiative，于是你的暗恋对象被一个敢说“走，喝一杯”的人带走了。",
+   "example": {
+    "en": "The city's reading initiative gives free books to every child under five.",
+    "zh": "该市的阅读倡议为每个五岁以下儿童赠送免费图书。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˌɪˈnɪʃətɪv",
+   "ipaUK": "ɪˈnɪʃətɪv",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1688,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "exit",
+   "word": "exit",
+   "pos": "n./v.",
+   "meaning": "出口；退出",
+   "rootId": "it",
+   "morphemes": [
+    {
+     "text": "ex",
+     "kind": "prefix",
+     "meaning": "向外"
+    },
+    {
+     "text": "it",
+     "kind": "root",
+     "meaning": "走"
+    }
+   ],
+   "derivation": "走出去",
+   "mnemonic": {
+    "text": "向外（ex）走（ire）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "退出：约会对象开始讲他的币圈投资，你优雅地寻找 exit——借口：猫生病了。",
+   "example": {
+    "en": "In an emergency, passengers should leave by the nearest exit without stopping for luggage.",
+    "zh": "紧急情况下，乘客应从最近的出口离开，不要停下拿行李。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈɛgzɪt",
+   "ipaUK": "ˈegzɪt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3798,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "transition",
+   "word": "transition",
+   "pos": "n./v.",
+   "meaning": "过渡；转变",
+   "rootId": "it",
+   "morphemes": [
+    {
+     "text": "trans",
+     "kind": "prefix",
+     "meaning": "穿过"
+    },
+    {
+     "text": "it",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "ion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "走过去",
+   "mnemonic": {
+    "text": "穿过（trans）走（ire）到另一边。",
+    "homophone": false
+   },
+   "spicyMnemonic": "过渡：从“朋友”到“恋人”的 transition，只需要一杯酒和一次“我送你回家”。",
+   "example": {
+    "en": "The transition from hunting to farming took thousands of years in most regions.",
+    "zh": "在大多数地区，从狩猎到农耕的过渡经历了数千年。",
+    "subject": "历史"
+   },
+   "ipaUS": "trænˈzɪʃən",
+   "ipaUK": "trænˈzɪʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2212,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "circuit",
+   "word": "circuit",
+   "pos": "n.",
+   "meaning": "电路；环行",
+   "rootId": "it",
+   "morphemes": [
+    {
+     "text": "circu",
+     "kind": "prefix",
+     "meaning": "环绕（=circum）"
+    },
+    {
+     "text": "it",
+     "kind": "root",
+     "meaning": "走"
+    }
+   ],
+   "derivation": "绕一圈走",
+   "mnemonic": {
+    "text": "环绕（circum）而走（ire）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "电路：他俩眼神一对上，电路（circuit）短路，全场灯都暗了。",
+   "example": {
+    "en": "When the switch is closed, the circuit is complete and the lamp lights up.",
+    "zh": "开关闭合时电路接通，灯就亮了。",
+    "subject": "物理"
+   },
+   "ipaUS": "ˈsɝkət",
+   "ipaUK": "ˈsɜːkɪt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2539,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "ambition",
+   "word": "ambition",
+   "pos": "n.",
+   "meaning": "抱负；野心",
+   "rootId": "it",
+   "morphemes": [
+    {
+     "text": "amb",
+     "kind": "prefix",
+     "meaning": "周围"
+    },
+    {
+     "text": "it",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "ion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "四处走 → 拉票 → 野心",
+   "mnemonic": {
+    "text": "罗马候选人四处（amb）走（ire）拉票。",
+    "homophone": false
+   },
+   "spicyMnemonic": "野心：你的 ambition 是年底脱单，现在离年底只剩三天，备选人只有楼下保安。",
+   "example": {
+    "en": "His ambition was to become the first doctor in his small farming village.",
+    "zh": "他的抱负是成为他那个小农村里的第一位医生。",
+    "subject": "历史"
+   },
+   "ipaUS": "æmˈbɪʃən",
+   "ipaUK": "æmˈbɪʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3185,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "ambitious",
+   "word": "ambitious",
+   "pos": "adj.",
+   "meaning": "雄心勃勃的",
+   "rootId": "it",
+   "morphemes": [
+    {
+     "text": "amb",
+     "kind": "prefix",
+     "meaning": "周围"
+    },
+    {
+     "text": "it",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "i",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ous",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "ambition 的形容词",
+   "mnemonic": {
+    "text": "野心很大的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "雄心勃勃的：第一次约会就订了酒店——太 ambitious 了，兄弟。",
+   "example": {
+    "en": "The government announced an ambitious plan to build ten new railways in five years.",
+    "zh": "政府宣布了一项雄心勃勃的计划，五年内修建十条新铁路。",
+    "subject": "经济"
+   },
+   "ipaUS": "æmˈbɪʃəs",
+   "ipaUK": "æmˈbɪʃəs",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 4287,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "mount",
+   "word": "mount",
+   "pos": "v./n.",
+   "meaning": "登上；增加；山",
+   "rootId": "mount",
+   "morphemes": [
+    {
+     "text": "mount",
+     "kind": "root",
+     "meaning": "山；登上"
+    }
+   ],
+   "derivation": "登山",
+   "mnemonic": {
+    "text": "爬上山（mons）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "增加：每次她说“随便”，你的焦虑就 mount 一级。",
+   "example": {
+    "en": "Pressure began to mount on the government as food prices kept rising.",
+    "zh": "随着食品价格持续上涨，政府面临的压力越来越大。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈmaʊnt",
+   "ipaUK": "ˈmaʊnt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2596,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "mountain",
+   "word": "mountain",
+   "pos": "n.",
+   "meaning": "山",
+   "rootId": "mount",
+   "morphemes": [
+    {
+     "text": "mount",
+     "kind": "root",
+     "meaning": "山；登上"
+    },
+    {
+     "text": "ain",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "山",
+   "mnemonic": {
+    "text": "山（mons）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "山：分手后她的脏衣服堆成了 mountain，你的回忆也是。",
+   "example": {
+    "en": "The mountain was formed when two plates of the Earth's crust pushed against each other.",
+    "zh": "这座山是地壳两大板块相互挤压时形成的。",
+    "subject": "地质"
+   },
+   "ipaUS": "ˈmaʊntən",
+   "ipaUK": "ˈmaʊntɪn",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1240,
+   "tags": [
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "amount",
+   "word": "amount",
+   "pos": "n./v.",
+   "meaning": "数量；总计",
+   "rootId": "mount",
+   "morphemes": [
+    {
+     "text": "a",
+     "kind": "prefix",
+     "meaning": "朝向"
+    },
+    {
+     "text": "mount",
+     "kind": "root",
+     "meaning": "山；登上"
+    }
+   ],
+   "derivation": "往上堆到山顶 → 总数",
+   "mnemonic": {
+    "text": "向（ad）山（mons）上堆 → 加总。",
+    "homophone": false
+   },
+   "spicyMnemonic": "数量：你喝的酒的 amount 和第二天后悔的程度成正比。",
+   "example": {
+    "en": "The amount of plastic in the oceans has increased sharply since the 1950s.",
+    "zh": "自二十世纪五十年代以来，海洋中的塑料数量急剧增加。",
+    "subject": "环境"
+   },
+   "ipaUS": "əˈmaʊnt",
+   "ipaUK": "əˈmaʊnt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 584,
+   "tags": [
+    "cet4",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "paramount",
+   "word": "paramount",
+   "pos": "adj.",
+   "meaning": "至高无上的",
+   "rootId": "mount",
+   "morphemes": [
+    {
+     "text": "par",
+     "kind": "prefix",
+     "meaning": "通过"
+    },
+    {
+     "text": "a",
+     "kind": "prefix",
+     "meaning": "向（=ad）"
+    },
+    {
+     "text": "mount",
+     "kind": "root",
+     "meaning": "山；登上"
+    }
+   ],
+   "derivation": "到了山顶上",
+   "mnemonic": {
+    "text": "古法语 par amont“到上面”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "至高无上的：在她心里，她的猫 paramount，你排在第二——和猫粮并列。",
+   "example": {
+    "en": "In a busy hospital, patient safety must remain paramount in every decision that staff members make.",
+    "zh": "在繁忙的医院里，员工所作的每项决定都必须把患者安全放在首位。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˈpɛrəˌmaʊnt",
+   "ipaUK": "ˈpærəmaʊnt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 8681,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "surmount",
+   "word": "surmount",
+   "pos": "v.",
+   "meaning": "克服；登上",
+   "rootId": "mount",
+   "morphemes": [
+    {
+     "text": "sur",
+     "kind": "prefix",
+     "meaning": "在上"
+    },
+    {
+     "text": "mount",
+     "kind": "root",
+     "meaning": "山；登上"
+    }
+   ],
+   "derivation": "登到上面",
+   "mnemonic": {
+    "text": "从上面（sur）越过山。",
+    "homophone": false
+   },
+   "spicyMnemonic": "克服：你 surmount 了社恐，主动搭讪——结果对方是你表妹。",
+   "example": {
+    "en": "Early settlers had to surmount many difficulties to cross the western mountains.",
+    "zh": "早期移民必须克服重重困难才能翻越西部群山。",
+    "subject": "历史"
+   },
+   "ipaUS": "sɚˈmaʊnt",
+   "ipaUK": "sɜːˈmaʊnt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 11982,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "source",
+   "word": "source",
+   "pos": "n.",
+   "meaning": "源头；来源",
+   "rootId": "surg",
+   "morphemes": [
+    {
+     "text": "sour",
+     "kind": "root",
+     "meaning": "升起；涌起"
+    },
+    {
+     "text": "ce",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "涌出之处",
+   "mnemonic": {
+    "text": "水涌起（surgere）的地方。",
+    "homophone": false
+   },
+   "spicyMnemonic": "来源：他那句情话的 source——一个叫“撩妹一百句”的公众号。",
+   "example": {
+    "en": "The source of the river is a small lake high in the mountains.",
+    "zh": "这条河的源头是高山上的一个小湖。",
+    "subject": "地理"
+   },
+   "ipaUS": "ˈsɔrs",
+   "ipaUK": "ˈsɔːs",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 597,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "resource",
+   "word": "resource",
+   "pos": "n.",
+   "meaning": "资源；办法",
+   "rootId": "surg",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "sour",
+     "kind": "root",
+     "meaning": "升起；涌起"
+    },
+    {
+     "text": "ce",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "再涌起的东西",
+   "mnemonic": {
+    "text": "能再次（re）涌出（surgere）的储备。",
+    "homophone": false
+   },
+   "spicyMnemonic": "资源：你的人脉 resource 里唯一能借钱的，是你妈。",
+   "example": {
+    "en": "Fresh water is a limited resource in many dry parts of the world.",
+    "zh": "在世界许多干旱地区，淡水是有限的资源。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˈrisɔrs",
+   "ipaUK": "rɪˈsɔːs",
+   "accentDiffers": true,
+   "tier": 1,
+   "freqRank": 769,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "surge",
+   "word": "surge",
+   "pos": "n./v.",
+   "meaning": "激增；涌起",
+   "rootId": "surg",
+   "morphemes": [
+    {
+     "text": "surg",
+     "kind": "root",
+     "meaning": "升起；涌起"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "涌起",
+   "mnemonic": {
+    "text": "浪涌起（surgere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "激增：他发来“在吗”的那一刻，你的心率 surge 到了一百八。",
+   "example": {
+    "en": "Online sales saw a sudden surge during the holiday season, and many warehouses ran out of space.",
+    "zh": "节假日期间网上销售突然激增，许多仓库都没有空间了。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈsɝdʒ",
+   "ipaUK": "ˈsɜːdʒ",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5029,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "insurgent",
+   "word": "insurgent",
+   "pos": "n./adj.",
+   "meaning": "叛乱者；起义的",
+   "rootId": "surg",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "反对"
+    },
+    {
+     "text": "surg",
+     "kind": "root",
+     "meaning": "升起；涌起"
+    },
+    {
+     "text": "ent",
+     "kind": "suffix",
+     "meaning": "形容词/名词"
+    }
+   ],
+   "derivation": "起来反抗的人",
+   "mnemonic": {
+    "text": "起身（surgere）反对（in）的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "叛乱者：减肥第七天，你的胃成了 insurgent，凌晨一点带你冲进了便利店。",
+   "example": {
+    "en": "The insurgent forces controlled several mountain villages for nearly two years before the peace agreement.",
+    "zh": "在和平协议达成前，叛乱武装控制了几个山村近两年之久。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˌɪnˈsɝdʒənt",
+   "ipaUK": "ɪnˈsɜːdʒənt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 7294,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "resurrect",
+   "word": "resurrect",
+   "pos": "v.",
+   "meaning": "使复活；复兴",
+   "rootId": "surg",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "surr",
+     "kind": "root",
+     "meaning": "升起；涌起"
+    },
+    {
+     "text": "ect",
+     "kind": "suffix",
+     "meaning": "分词词尾"
+    }
+   ],
+   "derivation": "再起来",
+   "mnemonic": {
+    "text": "再（re）站起来（surgere 的变体 resurgere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "复活：前任在你生日那天 resurrect 了，发来一句“生日快乐”——像诈尸。",
+   "example": {
+    "en": "The museum hopes its new exhibition will resurrect public interest in the forgotten painter.",
+    "zh": "博物馆希望新展览能重新唤起公众对这位被遗忘画家的兴趣。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "ˌrɛzɚˈɛkt",
+   "ipaUK": "ˌrezəˈrekt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 10572,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "compute",
+   "word": "compute",
+   "pos": "v.",
+   "meaning": "计算",
+   "rootId": "put",
+   "morphemes": [
+    {
+     "text": "com",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "put",
+     "kind": "root",
+     "meaning": "计算；修剪；思考"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "一起算",
+   "mnemonic": {
+    "text": "合起来（com）算（putare）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "计算：她 compute 出你上个月在游戏里花的钱后，冷冷地说：“那我的包呢？”",
+   "example": {
+    "en": "Early mechanical machines could compute simple sums much faster than any human clerk in the office.",
+    "zh": "早期机械计算机计算简单加法的速度远超办公室里的任何人工职员。",
+    "subject": "数学"
+   },
+   "ipaUS": "kəmˈpjut",
+   "ipaUK": "kəmˈpjuːt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 7824,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "computer",
+   "word": "computer",
+   "pos": "n.",
+   "meaning": "计算机",
+   "rootId": "put",
+   "morphemes": [
+    {
+     "text": "com",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "put",
+     "kind": "root",
+     "meaning": "计算；修剪；思考"
+    },
+    {
+     "text": "er",
+     "kind": "suffix",
+     "meaning": "人/物"
+    }
+   ],
+   "derivation": "计算者",
+   "mnemonic": {
+    "text": "算东西的机器（最早指算账的人）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "计算机：你电脑（computer）里那个叫“学习资料”的文件夹，内容和学习毫无关系。",
+   "example": {
+    "en": "The first electronic computer filled an entire room and used thousands of glass tubes.",
+    "zh": "第一台电子计算机占满了整个房间，用了数千根真空管。",
+    "subject": "物理"
+   },
+   "ipaUS": "kəmˈpjutɚ",
+   "ipaUK": "kəmˈpjuːtə",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 580,
+   "tags": [
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "dispute",
+   "word": "dispute",
+   "pos": "n./v.",
+   "meaning": "争论；争端",
+   "rootId": "put",
+   "morphemes": [
+    {
+     "text": "dis",
+     "kind": "prefix",
+     "meaning": "分开"
+    },
+    {
+     "text": "put",
+     "kind": "root",
+     "meaning": "计算；修剪；思考"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "各算各的 → 争论",
+   "mnemonic": {
+    "text": "意见分开（dis）地算（putare）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "争论：情侣间最激烈的 dispute——空调到底开二十六度还是二十度。",
+   "example": {
+    "en": "The two countries have a long dispute over the small islands between them.",
+    "zh": "两国对它们之间的小岛长期存在争端。",
+    "subject": "政治"
+   },
+   "ipaUS": "dɪˈspjut",
+   "ipaUK": "dɪˈspjuːt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2066,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "reputation",
+   "word": "reputation",
+   "pos": "n.",
+   "meaning": "名声",
+   "rootId": "put",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "put",
+     "kind": "root",
+     "meaning": "计算；修剪；思考"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "别人反复的估量",
+   "mnemonic": {
+    "text": "大家一再（re）掂量（putare）你。",
+    "homophone": false
+   },
+   "spicyMnemonic": "名声：他在酒吧圈的 reputation——“微信加满，从不回复”。",
+   "example": {
+    "en": "The small restaurant built its reputation slowly through good food and fair prices.",
+    "zh": "这家小餐馆凭借好味道和公道价格慢慢建立了名声。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˌrɛpjəˈteɪʃən",
+   "ipaUK": "ˌrepjʊˈteɪʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2235,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "deputy",
+   "word": "deputy",
+   "pos": "n.",
+   "meaning": "副手；代理人",
+   "rootId": "put",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "分出"
+    },
+    {
+     "text": "put",
+     "kind": "root",
+     "meaning": "计算；修剪；思考"
+    },
+    {
+     "text": "y",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "被指派的人",
+   "mnemonic": {
+    "text": "被分派（deputare）去办事的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "副手：你是她的 deputy 男友——正牌出差时负责陪逛街。",
+   "example": {
+    "en": "The deputy mayor took charge of the city while the mayor was abroad.",
+    "zh": "市长出国期间，副市长主持全市工作。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˈdɛpjəti",
+   "ipaUK": "ˈdepjʊti",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1827,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "migrate",
+   "word": "migrate",
+   "pos": "v.",
+   "meaning": "迁移；迁徙",
+   "rootId": "migr",
+   "morphemes": [
+    {
+     "text": "migr",
+     "kind": "root",
+     "meaning": "迁移"
+    },
+    {
+     "text": "ate",
+     "kind": "suffix",
+     "meaning": "动词/形容词"
+    }
+   ],
+   "derivation": "迁移",
+   "mnemonic": {
+    "text": "搬走（migrare）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "迁徙：每到深夜，你的手就从被子里 migrate 到了他的那半边床。",
+   "example": {
+    "en": "Many birds migrate south each autumn to find warmer weather and more food.",
+    "zh": "许多鸟每年秋天向南迁徙，寻找更温暖的天气和更多食物。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈmaɪˌgreɪt",
+   "ipaUK": "maɪˈgreɪt",
+   "accentDiffers": true,
+   "tier": 1,
+   "freqRank": 6504,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "migration",
+   "word": "migration",
+   "pos": "n.",
+   "meaning": "迁移；迁徙",
+   "rootId": "migr",
+   "morphemes": [
+    {
+     "text": "migr",
+     "kind": "root",
+     "meaning": "迁移"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "migrate 的名词",
+   "mnemonic": {
+    "text": "搬迁。",
+    "homophone": false
+   },
+   "spicyMnemonic": "迁徙：每年春节，你的衣柜都发生一次大 migration——从你家到他家。",
+   "example": {
+    "en": "The migration of early humans out of Africa happened in several waves.",
+    "zh": "早期人类走出非洲的迁徙分几波发生。",
+    "subject": "人类学"
+   },
+   "ipaUS": "maɪˈgreɪʃən",
+   "ipaUK": "maɪˈgreɪʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 4509,
+   "tags": [
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "immigrant",
+   "word": "immigrant",
+   "pos": "n.",
+   "meaning": "移民（外来）",
+   "rootId": "migr",
+   "morphemes": [
+    {
+     "text": "im",
+     "kind": "prefix",
+     "meaning": "向内（=in）"
+    },
+    {
+     "text": "migr",
+     "kind": "root",
+     "meaning": "迁移"
+    },
+    {
+     "text": "ant",
+     "kind": "suffix",
+     "meaning": "人/形容词"
+    }
+   ],
+   "derivation": "迁入的人",
+   "mnemonic": {
+    "text": "搬（migrare）进来（in）的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "移民：你家冰箱里来了个 immigrant——他的啤酒，已经占了三层。",
+   "example": {
+    "en": "Many immigrant families opened small shops and restaurants in the city center.",
+    "zh": "许多移民家庭在市中心开了小商店和餐馆。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈɪməgrənt",
+   "ipaUK": "ˈɪmɪgrənt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2069,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "immigration",
+   "word": "immigration",
+   "pos": "n.",
+   "meaning": "移民（迁入）",
+   "rootId": "migr",
+   "morphemes": [
+    {
+     "text": "im",
+     "kind": "prefix",
+     "meaning": "向内（=in）"
+    },
+    {
+     "text": "migr",
+     "kind": "root",
+     "meaning": "迁移"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "immigrant 的名词",
+   "mnemonic": {
+    "text": "迁入。",
+    "homophone": false
+   },
+   "spicyMnemonic": "移民：他的牙刷完成了对你浴室的 immigration，接着是拖鞋、游戏机和他本人。",
+   "example": {
+    "en": "Immigration from southern Europe grew rapidly in the late nineteenth century as farming jobs disappeared.",
+    "zh": "十九世纪后期，随着农业工作消失，来自南欧的移民迅速增加。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˌɪməˈgreɪʃən",
+   "ipaUK": "ˌɪmɪˈgreɪʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2431,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "emigrate",
+   "word": "emigrate",
+   "pos": "v.",
+   "meaning": "移居国外",
+   "rootId": "migr",
+   "morphemes": [
+    {
+     "text": "e",
+     "kind": "prefix",
+     "meaning": "向外"
+    },
+    {
+     "text": "migr",
+     "kind": "root",
+     "meaning": "迁移"
+    },
+    {
+     "text": "ate",
+     "kind": "suffix",
+     "meaning": "动词/形容词"
+    }
+   ],
+   "derivation": "迁出",
+   "mnemonic": {
+    "text": "向外（e）搬（migrare）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "移居国外：被七大姑八大姨催婚到第十次，你认真考虑 emigrate。",
+   "example": {
+    "en": "Thousands of farmers chose to emigrate after several years of poor harvests.",
+    "zh": "连续几年歉收后，成千上万的农民选择移居国外。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈɛməˌgreɪt",
+   "ipaUK": "ˈemɪgreɪt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 9478,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "distinct",
+   "word": "distinct",
+   "pos": "adj.",
+   "meaning": "明显的；截然不同的",
+   "rootId": "stinct",
+   "morphemes": [
+    {
+     "text": "di",
+     "kind": "prefix",
+     "meaning": "分开（=dis）"
+    },
+    {
+     "text": "stinct",
+     "kind": "root",
+     "meaning": "刺；标记"
+    }
+   ],
+   "derivation": "刺上标记分开",
+   "mnemonic": {
+    "text": "用尖点刺出记号把两样分开（dis）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "明显的：他身上有一股 distinct 的香水味——不是你的牌子。",
+   "example": {
+    "en": "Chinese and Japanese are distinct languages, although they share many written characters.",
+    "zh": "汉语和日语是截然不同的语言，尽管它们共用许多汉字。",
+    "subject": "语言"
+   },
+   "ipaUS": "dɪˈstɪŋkt",
+   "ipaUK": "dɪˈstɪŋkt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2609,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "distinction",
+   "word": "distinction",
+   "pos": "n.",
+   "meaning": "区别；荣誉",
+   "rootId": "stinct",
+   "morphemes": [
+    {
+     "text": "di",
+     "kind": "prefix",
+     "meaning": "分开（=dis）"
+    },
+    {
+     "text": "stinct",
+     "kind": "root",
+     "meaning": "刺；标记"
+    },
+    {
+     "text": "ion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "distinct 的名词",
+   "mnemonic": {
+    "text": "分开的标记 → 区别；与众不同 → 优异。",
+    "homophone": false
+   },
+   "spicyMnemonic": "区别：“朋友”和“炮友”的 distinction，就在于第二天早上谁买早餐。",
+   "example": {
+    "en": "She graduated with distinction after writing an excellent thesis on rice farming.",
+    "zh": "她以一篇关于水稻种植的优秀论文优等毕业。",
+    "subject": "教育"
+   },
+   "ipaUS": "dɪˈstɪŋkʃən",
+   "ipaUK": "dɪˈstɪŋkʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1865,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "distinctive",
+   "word": "distinctive",
+   "pos": "adj.",
+   "meaning": "有特色的",
+   "rootId": "stinct",
+   "morphemes": [
+    {
+     "text": "di",
+     "kind": "prefix",
+     "meaning": "分开（=dis）"
+    },
+    {
+     "text": "stinct",
+     "kind": "root",
+     "meaning": "刺；标记"
+    },
+    {
+     "text": "ive",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "能区分的",
+   "mnemonic": {
+    "text": "一眼就分得出来的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "有特色的：他的打呼声很 distinctive——像拖拉机在吵架。",
+   "example": {
+    "en": "The bird is easy to recognize in the field because of its distinctive red crown and long tail.",
+    "zh": "这种鸟有独特的红色头冠和长尾巴，在野外很容易辨认。",
+    "subject": "生物"
+   },
+   "ipaUS": "dɪˈstɪŋktɪv",
+   "ipaUK": "dɪˈstɪŋktɪv",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3287,
+   "tags": [
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "distinguish",
+   "word": "distinguish",
+   "pos": "v.",
+   "meaning": "区分；使杰出",
+   "rootId": "stinct",
+   "morphemes": [
+    {
+     "text": "di",
+     "kind": "prefix",
+     "meaning": "分开（=dis）"
+    },
+    {
+     "text": "sting",
+     "kind": "root",
+     "meaning": "刺；标记"
+    },
+    {
+     "text": "u",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ish",
+     "kind": "suffix",
+     "meaning": "使…"
+    }
+   ],
+   "derivation": "刺记号分开",
+   "mnemonic": {
+    "text": "刺（stinguere）上记号分开（dis）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "区分：你喝多了以后分不清（distinguish）“前任”和“前台”，都抱着哭。",
+   "example": {
+    "en": "Babies can distinguish their mother's voice from other voices within days of birth.",
+    "zh": "婴儿出生几天就能把母亲的声音和其他声音区分开。",
+    "subject": "心理"
+   },
+   "ipaUS": "dɪˈstɪŋgwɪʃ",
+   "ipaUK": "dɪˈstɪŋgwɪʃ",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2265,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "instinct",
+   "word": "instinct",
+   "pos": "n.",
+   "meaning": "本能",
+   "rootId": "stinct",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "stinct",
+     "kind": "root",
+     "meaning": "刺；标记"
+    }
+   ],
+   "derivation": "内在的刺激",
+   "mnemonic": {
+    "text": "心里被刺（stinguere）一下就动起来。",
+    "homophone": false
+   },
+   "spicyMnemonic": "本能：看到烧烤摊，你的 instinct 比你的减肥计划跑得快。",
+   "example": {
+    "en": "Sea turtles move toward the ocean by instinct as soon as they hatch.",
+    "zh": "海龟一孵化就凭本能爬向大海。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈɪnstɪŋkt",
+   "ipaUK": "ˈɪnstɪŋkt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3843,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "extinct",
+   "word": "extinct",
+   "pos": "adj.",
+   "meaning": "灭绝的；熄灭的",
+   "rootId": "stinct",
+   "morphemes": [
+    {
+     "text": "ex",
+     "kind": "prefix",
+     "meaning": "向外"
+    },
+    {
+     "text": "tinct",
+     "kind": "root",
+     "meaning": "刺；标记"
+    }
+   ],
+   "derivation": "熄掉",
+   "mnemonic": {
+    "text": "ex+stinguere 掐灭，s 并入 x：把火彻底（ex）掐灭。",
+    "homophone": false
+   },
+   "spicyMnemonic": "灭绝的：结婚五年，你们的夜生活已经 extinct——只剩追剧。",
+   "example": {
+    "en": "The dodo became extinct less than a century after sailors first reached its island.",
+    "zh": "渡渡鸟在水手首次登上它所在岛屿后不到一百年就灭绝了。",
+    "subject": "生物"
+   },
+   "ipaUS": "ɪkˈstɪŋkt",
+   "ipaUK": "ɪkˈstɪŋkt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 9357,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "complain",
+   "word": "complain",
+   "pos": "v.",
+   "meaning": "抱怨",
+   "rootId": "plain",
+   "morphemes": [
+    {
+     "text": "com",
+     "kind": "prefix",
+     "meaning": "加强"
+    },
+    {
+     "text": "plain",
+     "kind": "root",
+     "meaning": "捶胸哀诉"
+    }
+   ],
+   "derivation": "捶胸诉苦",
+   "mnemonic": {
+    "text": "使劲（com）捶胸（plangere）哭诉。",
+    "homophone": false
+   },
+   "spicyMnemonic": "抱怨：她 complain 你从不主动，你主动了，她又 complain 你太急。",
+   "example": {
+    "en": "Residents living near the new airport often complain that the planes are too noisy at night.",
+    "zh": "住在新机场附近的居民常常抱怨夜间飞机太吵。",
+    "subject": "社会"
+   },
+   "ipaUS": "kəmˈpleɪn",
+   "ipaUK": "kəmˈpleɪn",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1859,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "complaint",
+   "word": "complaint",
+   "pos": "n.",
+   "meaning": "抱怨；投诉",
+   "rootId": "plain",
+   "morphemes": [
+    {
+     "text": "com",
+     "kind": "prefix",
+     "meaning": "加强"
+    },
+    {
+     "text": "plaint",
+     "kind": "root",
+     "meaning": "捶胸哀诉"
+    }
+   ],
+   "derivation": "complain 的名词",
+   "mnemonic": {
+    "text": "诉苦。",
+    "homophone": false
+   },
+   "spicyMnemonic": "投诉：隔壁邻居投诉（complaint）你们晚上“太吵”，你们在拼乐高，信吗？",
+   "example": {
+    "en": "The airline received thousands of complaints after it canceled hundreds of flights.",
+    "zh": "该航空公司取消数百个航班后收到了数千条投诉。",
+    "subject": "经济"
+   },
+   "ipaUS": "kəmˈpleɪnt",
+   "ipaUK": "kəmˈpleɪnt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1996,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "plaintiff",
+   "word": "plaintiff",
+   "pos": "n.",
+   "meaning": "原告",
+   "rootId": "plain",
+   "morphemes": [
+    {
+     "text": "plaint",
+     "kind": "root",
+     "meaning": "捶胸哀诉"
+    },
+    {
+     "text": "iff",
+     "kind": "suffix",
+     "meaning": "人"
+    }
+   ],
+   "derivation": "诉苦的人",
+   "mnemonic": {
+    "text": "古法语 plaintif“哀诉者”→ 去法庭告状的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "原告：你在家庭法庭上是 plaintiff，控诉他“把湿毛巾扔床上”第一百次。",
+   "example": {
+    "en": "The plaintiff argued in court that smoke from the nearby factory had damaged her crops.",
+    "zh": "原告在法庭上称，附近工厂的烟雾损害了她的庄稼。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˈpleɪntəf",
+   "ipaUK": "ˈpleɪntɪf",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2277,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "plaintive",
+   "word": "plaintive",
+   "pos": "adj.",
+   "meaning": "哀怨的",
+   "rootId": "plain",
+   "morphemes": [
+    {
+     "text": "plaint",
+     "kind": "root",
+     "meaning": "捶胸哀诉"
+    },
+    {
+     "text": "ive",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "哀诉的",
+   "mnemonic": {
+    "text": "带哭诉腔的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "哀怨的：凌晨一点的 plaintive 语音：“你还在生气吗……我买了你最爱的炸鸡。”",
+   "example": {
+    "en": "The young seal gave a plaintive cry when it lost sight of its mother.",
+    "zh": "小海豹看不见妈妈时发出哀怨的叫声。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈpleɪntɪv",
+   "ipaUK": "ˈpleɪntɪv",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 19048,
+   "tags": [
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "mental",
+   "word": "mental",
+   "pos": "adj.",
+   "meaning": "精神的；智力的",
+   "rootId": "ment",
+   "morphemes": [
+    {
+     "text": "ment",
+     "kind": "root",
+     "meaning": "心智"
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "心的",
+   "mnemonic": {
+    "text": "心智（mens）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "精神的：周一早上的 mental 状态：人在工位，魂在被窝，心在昨晚那个酒吧。",
+   "example": {
+    "en": "Regular exercise is good for both physical and mental health, according to many long-term studies.",
+    "zh": "许多长期研究表明，规律运动对身心健康都有好处。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˈmɛntəl",
+   "ipaUK": "ˈmentəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1584,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "mentality",
+   "word": "mentality",
+   "pos": "n.",
+   "meaning": "心态",
+   "rootId": "ment",
+   "morphemes": [
+    {
+     "text": "ment",
+     "kind": "root",
+     "meaning": "心智"
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    },
+    {
+     "text": "ity",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "心理状态",
+   "mnemonic": {
+    "text": "心（mens）的样子。",
+    "homophone": false
+   },
+   "spicyMnemonic": "心态：“反正明天再减肥”的 mentality，已经伴你走过了七个春秋和二十斤。",
+   "example": {
+    "en": "The war created a survival mentality that shaped the habits of a whole generation.",
+    "zh": "战争造就了一种求生心态，影响了整整一代人的习惯。",
+    "subject": "社会"
+   },
+   "ipaUS": "mɛnˈtæləti",
+   "ipaUK": "menˈtælɪti",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 6544,
+   "tags": [
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "comment",
+   "word": "comment",
+   "pos": "n./v.",
+   "meaning": "评论",
+   "rootId": "ment",
+   "morphemes": [
+    {
+     "text": "com",
+     "kind": "prefix",
+     "meaning": "加强"
+    },
+    {
+     "text": "men",
+     "kind": "root",
+     "meaning": "心智"
+    },
+    {
+     "text": "t",
+     "kind": "suffix",
+     "meaning": "词尾"
+    }
+   ],
+   "derivation": "用心想出来的话",
+   "mnemonic": {
+    "text": "拉丁 commentum“构想”，与 mens 同源。",
+    "homophone": false
+   },
+   "spicyMnemonic": "评论：你发了张自拍，前任的 comment 只有一个字：“胖。”",
+   "example": {
+    "en": "The minister refused to comment on the report until she had read it carefully.",
+    "zh": "部长拒绝对报告发表评论，直到她仔细读完。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈkɑmɛnt",
+   "ipaUK": "ˈkɒment",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1279,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "mention",
+   "word": "mention",
+   "pos": "v./n.",
+   "meaning": "提到",
+   "rootId": "ment",
+   "morphemes": [
+    {
+     "text": "men",
+     "kind": "root",
+     "meaning": "心智"
+    },
+    {
+     "text": "tion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "唤起心里的念头",
+   "mnemonic": {
+    "text": "让人心里（mens）想起。",
+    "homophone": false
+   },
+   "spicyMnemonic": "提到：你千万别在饭桌上 mention“结婚”二字，否则亲戚们的话题就停不下来了。",
+   "example": {
+    "en": "Ancient Chinese texts mention a giant star that appeared in the sky in 1054.",
+    "zh": "中国古代文献提到了一颗于1054年出现在天空中的巨星。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈmɛnʃən",
+   "ipaUK": "ˈmenʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 902,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
    }
   }
  ],
@@ -97625,6 +102409,7 @@
     "disrupt",
     "diverse",
     "persist",
+    "protect",
     "reduce",
     "shelter",
     "support"
@@ -97643,6 +102428,7 @@
     "fluctuate",
     "intervene",
     "market",
+    "protect",
     "reduce",
     "reflect"
    ]
@@ -97714,6 +102500,7 @@
    "text": "Every autumn, millions of birds leave their summer homes and travel thousands of kilometers to warmer regions. Such long journeys require birds to expend huge amounts of energy, so many species eat heavily before they depart. Scientists once could only speculate about how birds find their way. Recent experiments suggest that birds perceive the Earth's magnetic field and also use the sun and stars as guides, which helps explain their incredible accuracy.",
    "targetWordIds": [
     "accuracy",
+    "amount",
     "depart",
     "expend",
     "incredible",
@@ -97750,6 +102537,7 @@
    "targetWordIds": [
     "carve",
     "compress",
+    "enormous",
     "extend",
     "layer",
     "pile",
@@ -97767,8 +102555,10 @@
     "criticism",
     "debate",
     "encourage",
+    "essential",
     "informal",
     "merchant",
+    "negotiate",
     "political",
     "politics",
     "public",
@@ -97785,6 +102575,7 @@
     "avoid",
     "bounce",
     "complete",
+    "detect",
     "distance",
     "echo",
     "evolve",
@@ -97830,6 +102621,7 @@
     "critic",
     "include",
     "mood",
+    "point",
     "release",
     "report",
     "transport",
@@ -97857,6 +102649,7 @@
    "subject": "环境",
    "text": "Plants that live in deserts face a constant shortage of water. Many have developed special features that help them survive. Cacti store water in thick stems and have spines instead of broad leaves, which reduces the amount of moisture lost to the hot air. Some desert shrubs send roots more than twenty meters underground to reach hidden water. Other plants avoid drought entirely: their seeds remain dormant in the soil for years and germinate only after a heavy rain.",
    "targetWordIds": [
+    "amount",
     "avoid",
     "constant",
     "reduce",
@@ -97871,12 +102664,14 @@
    "subject": "地质",
    "text": "Some islands are formed not by the movement of continents but by volcanoes rising from the ocean floor. In certain places, hot material from deep within the Earth rises toward the surface and melts through the crust. Each eruption adds a new layer, and this gradual process builds a mountain until it finally emerges above the water. Because the plate above the hot spot keeps moving, a chain of islands forms, providing clear evidence of the plate's direction and speed over millions of years.",
    "targetWordIds": [
+    "clear",
     "continent",
     "emerge",
     "eruption",
     "evidence",
     "gradual",
     "layer",
+    "mountain",
     "process",
     "provide",
     "spot"
@@ -97898,6 +102693,7 @@
     "object",
     "record",
     "region",
+    "represent",
     "shift",
     "track"
    ]
@@ -97912,6 +102708,7 @@
     "blend",
     "insect",
     "launch",
+    "mountain",
     "prey",
     "resemble",
     "slope",
@@ -97965,6 +102762,8 @@
     "drift",
     "echo",
     "evidence",
+    "mountain",
+    "point",
     "provide",
     "record",
     "reveal"
@@ -97991,6 +102790,7 @@
    "targetWordIds": [
     "aggressive",
     "benefit",
+    "camp",
     "debate",
     "descend",
     "domesticate",
@@ -98030,6 +102830,7 @@
    "targetWordIds": [
     "colony",
     "complex",
+    "computer",
     "contain",
     "defend",
     "design",
@@ -98095,6 +102896,7 @@
     "figure",
     "import",
     "insect",
+    "mountain",
     "painting",
     "pigment",
     "portable",
@@ -98127,10 +102929,13 @@
    "subject": "天文",
    "text": "About sixty-six million years ago, an asteroid roughly ten kilometers wide struck the Earth near what is now Mexico. The impact released an enormous amount of energy and threw dust and gas high into the atmosphere. Sunlight was blocked for months, plants died, and food chains collapsed. Around three quarters of all species, including the large dinosaurs, became extinct. Evidence for this event includes a thin layer of rare metal found in rocks around the world.",
    "targetWordIds": [
+    "amount",
     "asteroid",
     "block",
+    "enormous",
     "event",
     "evidence",
+    "extinct",
     "found",
     "include",
     "layer",
@@ -98149,9 +102954,11 @@
     "conflict",
     "determine",
     "exceed",
+    "negotiate",
     "principle",
     "priority",
-    "resident"
+    "resident",
+    "source"
    ]
   },
   {
@@ -98197,6 +103004,7 @@
     "capture",
     "conduct",
     "factor",
+    "point",
     "produce",
     "satisfy",
     "social",
@@ -98262,6 +103070,7 @@
     "depend",
     "flood",
     "include",
+    "mountain",
     "region",
     "release",
     "vital"
