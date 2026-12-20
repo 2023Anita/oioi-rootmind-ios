@@ -148,3 +148,13 @@ Head 93c368c on content-3500 (pushed; main untouched). Both validators pass (bui
 - NEXT: continue sel/next2_remaining.txt (855) — first pull out family words (many: respectful-type derivatives fit
   existing roots), then no-root. Next files: 41.txt, noroot-24.txt. After that ≈2,100 more to 8,000 → extend next2
   beyond 1,600 (same filter). Lesson (3rd time): examples ≥15 words when drafting; lint before build.
+
+## Session 6 — 2026-12-20 late night (CST) — in progress
+- ALL commits now carry "[skip ci]" (user 21:59: pushes to content-3500 were triggering macOS CI and competing with main's b3 build).
+- From sel/next2_remaining.txt: family words → 41.txt (+78), 42.txt (+74), 43.txt (+78) (new small forms: fus found, cede cest,
+  estim esteem, punct poign, angl angul, nutr nour, frag fring, sal sil, mens meas, tract treat, caut cav, strict strait,
+  bon boun, utter ut, techn tech, vast waste, phan phat, lax leash; one-off compound elements as root tokens [not][with][still]…).
+  Then no-root: noroot-24 (+95), noroot-25 (+95), noroot-26 (+95).
+- Dropped from next2 (sel/skipped_next2.txt): obituary, dependant, cripple, tuberculosis, malaria, coma, caste, pagan.
+- Helpers: ../rem.py (prunes next2_remaining against the built JSON), ../affixdiff.sh REF (shows affixes new vs a commit;
+  keep one-off elements out of the prefix/suffix list).
