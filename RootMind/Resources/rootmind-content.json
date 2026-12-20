@@ -10280,18 +10280,6 @@
   },
   {
    "kind": "prefix",
-   "text": "not",
-   "meaning": "不",
-   "meanings": [
-    "不"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "notwithstanding"
-   ]
-  },
-  {
-   "kind": "prefix",
    "text": "o",
    "meaning": "对着",
    "meanings": [
@@ -11529,19 +11517,17 @@
   {
    "kind": "prefix",
    "text": "with",
-   "meaning": "向后；对抗；对着",
+   "meaning": "向后；对抗",
    "meanings": [
     "向后",
-    "对抗",
-    "对着"
+    "对抗"
    ],
    "variantOf": [],
    "wordIds": [
     "withdraw",
     "withdrawal",
     "withhold",
-    "withstand",
-    "notwithstanding"
+    "withstand"
    ]
   },
   {
@@ -12696,19 +12682,6 @@
   },
   {
    "kind": "suffix",
-   "text": "avit",
-   "meaning": "他已…",
-   "meanings": [
-    "他已…"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "affidavit"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
    "text": "ble",
    "meaning": "能…的",
    "meanings": [
@@ -13342,19 +13315,6 @@
   },
   {
    "kind": "suffix",
-   "text": "fi",
-   "meaning": "使",
-   "meanings": [
-    "使"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "justifiable"
-   ],
-   "pos": "v."
-  },
-  {
-   "kind": "suffix",
    "text": "ful",
    "meaning": "充满…的",
    "meanings": [
@@ -13931,19 +13891,6 @@
     "submarine"
    ],
    "pos": "adj./n."
-  },
-  {
-   "kind": "suffix",
-   "text": "iner",
-   "meaning": "路程",
-   "meanings": [
-    "路程"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "itinerary"
-   ],
-   "pos": "n."
   },
   {
    "kind": "suffix",
@@ -15536,19 +15483,6 @@
   },
   {
    "kind": "suffix",
-   "text": "sh",
-   "meaning": "词尾",
-   "meanings": [
-    "词尾"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "perish"
-   ],
-   "pos": "v."
-  },
-  {
-   "kind": "suffix",
    "text": "ship",
    "meaning": "名词",
    "meanings": [
@@ -15585,19 +15519,6 @@
    "variantOf": [],
    "wordIds": [
     "monster"
-   ],
-   "pos": "n."
-  },
-  {
-   "kind": "suffix",
-   "text": "still",
-   "meaning": "静止",
-   "meanings": [
-    "静止"
-   ],
-   "variantOf": [],
-   "wordIds": [
-    "standstill"
    ],
    "pos": "n."
   },
@@ -158613,12 +158534,12 @@
    "morphemes": [
     {
      "text": "not",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "不"
     },
     {
      "text": "with",
-     "kind": "prefix",
+     "kind": "root",
      "meaning": "对着"
     },
     {
@@ -158672,7 +158593,7 @@
     },
     {
      "text": "still",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "静止"
     }
    ],
@@ -159995,14 +159916,9 @@
    "rootId": "it",
    "morphemes": [
     {
-     "text": "it",
+     "text": "itiner",
      "kind": "root",
-     "meaning": "走"
-    },
-    {
-     "text": "iner",
-     "kind": "suffix",
-     "meaning": "路程"
+     "meaning": "旅程"
     },
     {
      "text": "ary",
@@ -160056,8 +159972,8 @@
     },
     {
      "text": "sh",
-     "kind": "suffix",
-     "meaning": "词尾"
+     "kind": "link",
+     "meaning": null
     }
    ],
    "derivation": "走过头 → 灭亡",
@@ -160813,8 +160729,8 @@
     },
     {
      "text": "avit",
-     "kind": "suffix",
-     "meaning": "他已…"
+     "kind": "link",
+     "meaning": null
     }
    ],
    "derivation": "“他已立誓保证”",
@@ -161340,7 +161256,7 @@
     },
     {
      "text": "fi",
-     "kind": "suffix",
+     "kind": "root",
      "meaning": "使"
     },
     {
