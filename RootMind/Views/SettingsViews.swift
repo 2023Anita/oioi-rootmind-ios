@@ -38,14 +38,28 @@ struct SettingsView: View {
                     }
                     .accessibilityIdentifier("settings.baseline")
                     Toggle("设置考试日期", isOn: Binding(get: { model.examDate != nil },
-                                                    set: { model.examDate = $0 ? (model.examDate ?? Calendar.current.date(byAdding: .day, value: 90, to: Date())) : nil }))
+                                                    set: { on in
+                                                        guard on != (model.examDate != nil) else { return }
+                                                        model.examDate = on ? Calendar.current.date(byAdding: .day, value: 90, to: Date()) : nil
+                                                    }))
                     if let exam = model.examDate {
-                        DatePicker("考试日期", selection: Binding(get: { exam }, set: { model.examDate = $0 }), in: Date()..., displayedComponents: .date)
+                        // Fixed lower bound (start of today) and no-op writes ignored: a `Date()...` range is new on every
+                        // render, and a picker echoing its value back into a @Published property re-renders the whole app.
+                        DatePicker("考试日期",
+                                   selection: Binding(get: { exam }, set: { d in
+                                       guard let old = model.examDate, !Calendar.current.isDate(old, inSameDayAs: d) else { return }
+                                       model.examDate = d
+                                   }),
+                                   in: Calendar.current.startOfDay(for: model.now)...,
+                                   displayedComponents: .date)
                             .environment(\.locale, Locale(identifier: "zh_CN"))
                     }
                     VStack(alignment: .leading) {
                         Text("目标记住率：\(Int((model.targetRetention * 100).rounded()))%")
-                        Slider(value: $model.targetRetention, in: 0.85...0.95, step: 0.01)
+                        Slider(value: Binding(get: { model.targetRetention }, set: { v in
+                            let r = (v * 100).rounded() / 100
+                            if abs(r - model.targetRetention) > 0.001 { model.targetRetention = r }
+                        }), in: 0.85...0.95, step: 0.01)
                         Text("越高复习越频繁；默认 90%").font(.caption).foregroundStyle(Theme.sub)
                     }
                     Toggle("周日只复习（不学新词）", isOn: $model.sundayReviewOnly)

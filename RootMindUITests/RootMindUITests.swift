@@ -18,7 +18,8 @@ final class RootMindUITests: XCTestCase {
     /// must be up within 5 s of the app being launched; tabs and library segments must answer well inside 10 s.
     func testLaunchToTabBarTiming() {
         let app = XCUIApplication()
-        app.launchArguments = ["-uitest"]
+        // Seeded progress + exam date: the state in which the 我的 tab hung (exam-date picker, Shots run 50657836375).
+        app.launchArguments = ["-uitest", "-uitest-seed"]
         let t0 = Date()
         app.launch()
         let t1 = Date()

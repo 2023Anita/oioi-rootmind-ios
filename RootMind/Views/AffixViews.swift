@@ -11,6 +11,7 @@ struct AffixListView: View {
     static let initialCount = 40
 
     var body: some View {
+        let _ = model.revision
         let entries = model.affixesByKind[kind] ?? []
         let words = model.affixCoverage[kind] ?? 0
         VStack(alignment: .leading, spacing: 10) {
@@ -21,7 +22,10 @@ struct AffixListView: View {
             // eager VStack: a LazyVStack nested in the tab ScrollView intermittently hung UI-test snapshots (CI, 2026-12-20)
             VStack(spacing: 8) {
                 ForEach(showAll ? entries : Array(entries.prefix(Self.initialCount))) { e in
-                    NavigationLink(value: e) { AffixRow(entry: e).accessibilityElement(children: .combine) }
+                    NavigationLink(value: e) {
+                        AffixRow(entry: e, learned: e.wordIds.reduce(0) { $0 + (model.mastery($1) == .unlearned ? 0 : 1) })
+                            .accessibilityElement(children: .combine)
+                    }
                         .buttonStyle(.plain)
                         .accessibilityIdentifier("affix.\(e.id)")
                 }
@@ -55,12 +59,13 @@ private func variantNote(_ e: AffixEntry) -> String? {
     return "同 " + e.variantOf.map { e.kind == .suffix ? "-\($0)" : "\($0)-" }.joined(separator: " / ")
 }
 
+/// Plain row (no model observation): the list passes the learned count, so one model change re-renders one list, not
+/// 40 separately observing rows.
 struct AffixRow: View {
-    @EnvironmentObject var model: AppModel
     let entry: AffixEntry
+    let learned: Int
 
     var body: some View {
-        let learned = entry.wordIds.filter { model.mastery($0) != .unlearned }.count
         HStack(spacing: 12) {
             AffixChip(entry: entry)
                 .frame(minWidth: 64, alignment: .leading)

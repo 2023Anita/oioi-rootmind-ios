@@ -117,7 +117,7 @@ struct RootListView: View {
 
     private func tileLink(_ root: Root) -> some View {
         NavigationLink(value: root) {
-            RootTile(root: root).accessibilityElement(children: .combine)
+            RootTile(root: root, progress: model.rootProgress(root)).accessibilityElement(children: .combine)
         }
         .buttonStyle(.plain)
         .frame(maxWidth: .infinity)
@@ -125,12 +125,13 @@ struct RootListView: View {
     }
 }
 
+/// Plain tile (no model observation); the grid passes the family progress.
 struct RootTile: View {
-    @EnvironmentObject var model: AppModel
     let root: Root
+    let progress: (mastered: Int, learning: Int, total: Int)
 
     var body: some View {
-        let p = model.rootProgress(root)
+        let p = progress
         VStack(alignment: .leading, spacing: 6) {
             HStack(alignment: .firstTextBaseline) {
                 Text(root.id).font(.system(size: 20, weight: .heavy)).foregroundStyle(Theme.root)
