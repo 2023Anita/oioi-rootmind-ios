@@ -82,6 +82,15 @@ IPA_OVERRIDES = {
     "audible": {"us": "ˈɔdəbəl"}, "addict": {"uk": "ˈædɪkt"}, "module": {"uk": "ˈmɒdjuːl"},
     "pendulum": {"uk": "ˈpendjələm"}, "credulous": {"uk": "ˈkredjʊləs"}, "excursion": {"uk": "ɪkˈskɜːʃən"},
     "version": {"uk": "ˈvɜːʃən"}, "projectile": {"uk": "prəˈdʒektaɪl"}, "process": {"uk": "ˈprəʊses"},
+    # content-3500 spot-check (2026-12-20): CMUdict compounds with two primary stresses, ECDICT oddities
+    "formulate": {"uk": "ˈfɔːmjʊleɪt"}, "navigation": {"us": "ˌnævəˈɡeɪʃən"}, "duration": {"us": "dʊˈreɪʃən"},
+    "regeneration": {"us": "riˌdʒɛnəˈreɪʃən"}, "somewhat": {"us": "ˈsʌmˌwʌt"}, "widespread": {"us": "ˌwaɪdˈsprɛd"},
+    "thereby": {"us": "ˌðɛrˈbaɪ"}, "downtown": {"us": "ˌdaʊnˈtaʊn"}, "worldwide": {"us": "ˌwɝldˈwaɪd"},
+    "nationwide": {"us": "ˌneɪʃənˈwaɪd"}, "realization": {"us": "ˌriələˈzeɪʃən"},
+    "postwar": {"us": "ˌpoʊstˈwɔr", "uk": "ˌpəʊstˈwɔː"}, "homemade": {"us": "ˌhoʊmˈmeɪd", "uk": "ˌhəʊmˈmeɪd"},
+    "underestimate": {"us": "ˌʌndɚˈɛstəˌmeɪt"}, "postgraduate": {"us": "ˌpoʊstˈɡrædʒuət", "uk": "ˌpəʊstˈɡrædʒuət"},
+    "contender": {"uk": "kənˈtendə"}, "millionaire": {"uk": "ˌmɪljəˈneə"},
+    "traverse": {"us": "trəˈvɝs", "uk": "trəˈvɜːs"}, "efficacy": {"us": "ˈɛfɪkəsi"}, "illiterate": {"us": "ɪˈlɪtɚət"},
 }
 EXAMPLE_MIN, EXAMPLE_MAX = 12, 25
 MIN_FAMILY = 4  # a root family needs at least this many words (was 5 in v0.1; some genuine TOEFL families have 4)
