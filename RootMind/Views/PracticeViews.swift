@@ -120,6 +120,7 @@ struct CompleteWordsView: View {
         }
         .background(Theme.bg)
         .navigationBarTitleDisplayMode(.inline)
+        .onDisappear { focused = false }
         .onAppear {
             if tokens.isEmpty {
                 tokens = ClozeGenerator.make(paragraph.text, vocab: model.vocabulary())

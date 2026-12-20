@@ -62,6 +62,9 @@ final class RootMindUITests: XCTestCase {
         app.typeText("cess")
         app.typeText("ac")
         shot(app, "4-complete-the-words", dir)
+        // The keyboard covers the tab bar: go back first (this also ends editing).
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(para.waitForExistence(timeout: 5))
 
         app.tabBars.buttons["我的"].tap()
         let bank = app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", "选择词库")).firstMatch
