@@ -123,7 +123,7 @@ final class StudyOrderTests: XCTestCase {
         let t0 = Date()
         let plan = StudyPlan(c)
         XCTAssertLessThan(Date().timeIntervalSince(t0), 3)
-        XCTAssertEqual(plan.families.count, c.roots.filter { !$0.wordIds.isEmpty }.count)
+        XCTAssertEqual(plan.families.count, Set(c.roots.filter { !$0.wordIds.isEmpty }.map(\.id)).count)
         XCTAssertEqual(plan.tierOrder.count, c.allWords.count)
         XCTAssertEqual(Set(plan.tierOrder.map(\.id)).count, c.allWords.count)
         let first = plan.families[0]
