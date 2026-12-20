@@ -82,3 +82,23 @@ Branch: `content-3500` (clone at /workspace/work/toefl-app/content-v02/repo, bas
   jargon to skip). After that: ECDICT gre/ielts by frequency (regenerate with select.py pick({'gre','ielts'}, ...)).
 - Lesson: write examples at 15–20 words up front; run ../lint.py FILE before build to catch <12-word examples.
 - Next file names: 28.txt (root families), noroot-14.txt.
+## Session 3 — 2026-12-20 night (CST)
+Head 93c368c on content-3500 (pushed; main untouched). Both validators pass (build_content + check_content, 0 problems).
+- Bank 3,848 = 2,496 root-family + 1,352 no-root; roots 403 (was 225). Tiers L1 2,000 / L2 1,500 / L3 348.
+- Priority 1 (root coverage): no-root 1,691 → 1,230 on the old 3,639 words (−461; 46% → 34%). Now 1,352/3,848 (35%) incl. new L3 words.
+  - tools/build_content.py MIN_FAMILY 4 → 2; tools/check_content.py family minimum 4 → 2 (app's Swift validator has no minimum).
+  - 28.txt (250 moved, ~70 new small roots: prox, imit, real, milit, mar, tut, empt, bon, sphere, tempt, pact, phan, limin, vast, virt, journ, calc, sol, sacr, caut, nutr, typ…),
+    29.txt (132: quant, evit, minere, count, rend, sure, front, cell, person, charact, estim + OE families draw/stand/set/come/see/look/lie/go/break/cast/hold/fold/load/whelm),
+    30.txt (79: bind/bond/band/bundle, strike/stroke, summ, pred, range, entr, can/chann, chord, arcus, carr, wit, ton, chart, court, ward…),
+    31.txt (29 moved so L3 newcomers have families).
+  - Tooling: ../morph/apply_moves.py MOVES OUTFILE (moves lines "word | split | 推导 [| 记巧]" out of noroot files; headers copied).
+  - Honesty notes: kept out on purpose — perform (folk), religious (re+ligare disputed; NB `religion` already sits in lig with 一说),
+    authority (h is a false spelling), issue/system/official (opaque), consult/counsel (uncertain), adj+ly pairs.
+  - Remaining no-root = mostly Germanic monosyllables and opaque loans; a further pass would give low value.
+- Priority 2 (spicy bolder pass, morpheme-based): rewritten 05–11.txt (306) + 17–20.txt (323) = 632 lines (s07–s10).
+  Still milder: 21–22.txt (148), noroot-01–11 (1,004 left there) and the 490 words moved into 28–31 from those files.
+- Priority 3 (L3): +58 in root families (32.txt) + 151 no-root (noroot-14.txt). TOEFL-tag candidates finished
+  (skipped names/jargon/Brit variants: democrat solicitor catholic harry ken ford wright touchdown pitcher congress(ional/man)
+  cowboy cassette rap modem wan aluminium manoeuvre butt hazel dime rancher announcer badger mince hamlet lust).
+  Next list: sel/next_gre_ielts.tsv (1,200 ECDICT gre/ielts by frequency, not yet hand-filtered; contains basics like case/program/type).
+- Next file names: 33.txt (root families), noroot-15.txt.
