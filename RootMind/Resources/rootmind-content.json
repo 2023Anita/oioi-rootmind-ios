@@ -76824,6 +76824,455 @@
     "produce",
     "vocabulary"
    ]
+  },
+  {
+   "id": "p13",
+   "title": "Why Glaciers Move",
+   "subject": "地质",
+   "text": "A glacier may look solid and still, but it is constantly moving. As snow builds up year after year, its weight compresses the lower layers into dense ice. Under enormous pressure, this ice begins to flow slowly downhill, like very thick honey. Rocks frozen into the base act like sandpaper and can carve deep valleys. When the climate warms, a glacier may retreat, leaving behind piles of sediment that reveal how far it once extended across the landscape.",
+   "targetWordIds": [
+    "carve",
+    "compress",
+    "extend",
+    "pile",
+    "pressure",
+    "sediment"
+   ]
+  },
+  {
+   "id": "p14",
+   "title": "The Rise of Coffeehouses",
+   "subject": "历史",
+   "text": "In the seventeenth century, coffeehouses spread rapidly across European cities. For the price of a single cup, customers could sit for hours, read newspapers, and debate politics with strangers. Merchants used these spaces to negotiate deals, and some famous insurance companies began as informal meetings of traders. Authorities sometimes viewed the coffeehouses with suspicion, fearing that they encouraged criticism of the government. Nonetheless, they became an essential part of public life and helped circulate new scientific and political ideas.",
+   "targetWordIds": [
+    "criticism",
+    "encourage",
+    "informal",
+    "public",
+    "scientific",
+    "suspicion"
+   ]
+  },
+  {
+   "id": "p15",
+   "title": "How Bats Find Food",
+   "subject": "生物",
+   "text": "Most bats hunt at night, when few other predators are active. To locate insects in complete darkness, many species rely on echolocation. A bat produces short, high-pitched calls and listens to the echoes that bounce back from nearby objects. By comparing the timing of these echoes, it can estimate the distance, size, and direction of its prey with remarkable precision. Some moths have evolved the ability to detect these calls and quickly dive toward the ground to avoid being caught.",
+   "targetWordIds": [
+    "avoid",
+    "bounce",
+    "complete",
+    "evolve",
+    "insect",
+    "locate",
+    "object",
+    "pitch",
+    "precision",
+    "produce",
+    "rely",
+    "species"
+   ]
+  },
+  {
+   "id": "p16",
+   "title": "Supply Chains",
+   "subject": "经济",
+   "text": "A modern product rarely comes from a single place. The parts of a smartphone, for example, may be manufactured in a dozen countries before they are assembled in a factory far from where the phone is sold. This global network of suppliers allows companies to reduce costs, but it also makes them vulnerable. When a flood or a strike disrupts one link in the chain, production can halt around the world. Many firms now try to diversify their suppliers to limit such risks.",
+   "targetWordIds": [
+    "assemble",
+    "disrupt",
+    "factory",
+    "flood",
+    "halt",
+    "manufacture",
+    "modern",
+    "product",
+    "reduce"
+   ]
+  },
+  {
+   "id": "p17",
+   "title": "Sleep and the Teenage Brain",
+   "subject": "心理",
+   "text": "Research suggests that teenagers need more sleep than adults, yet many get far less. During adolescence, the body releases the hormone that triggers sleepiness later in the evening, so teenagers naturally tend to stay up late. Early school start times therefore conflict with their internal clocks. Studies of schools that moved their first class to a later hour report several benefits, including better attendance, improved mood, and higher grades. Critics, however, point out that changing schedules can create problems for families and transport systems.",
+   "targetWordIds": [
+    "create",
+    "critic",
+    "include",
+    "report",
+    "transport"
+   ]
+  },
+  {
+   "id": "p18",
+   "title": "The Printing Press",
+   "subject": "历史",
+   "text": "Before the printing press, every book had to be copied by hand, a laborious process that made books rare and expensive. Around 1450, a German craftsman developed a system of movable metal type that could produce hundreds of identical pages in a single day. Within fifty years, printing shops had appeared in more than two hundred European cities. The new technology helped standardize spelling, encouraged literacy, and allowed scientific discoveries to be shared and verified far more quickly than before.",
+   "targetWordIds": [
+    "encourage",
+    "laborious",
+    "process",
+    "produce",
+    "scientific"
+   ]
+  },
+  {
+   "id": "p19",
+   "title": "Desert Plants",
+   "subject": "环境",
+   "text": "Plants that live in deserts face a constant shortage of water. Many have developed special features that help them survive. Cacti store water in thick stems and have spines instead of broad leaves, which reduces the amount of moisture lost to the hot air. Some desert shrubs send roots more than twenty meters underground to reach hidden water. Other plants avoid drought entirely: their seeds remain dormant in the soil for years and germinate only after a heavy rain.",
+   "targetWordIds": [
+    "avoid",
+    "constant",
+    "reduce",
+    "spin",
+    "survive"
+   ]
+  },
+  {
+   "id": "p20",
+   "title": "Volcanic Islands",
+   "subject": "地质",
+   "text": "Some islands are formed not by the movement of continents but by volcanoes rising from the ocean floor. In certain places, hot material from deep within the Earth rises toward the surface and melts through the crust. Each eruption adds a new layer, and this gradual process builds a mountain until it finally emerges above the water. Because the plate above the hot spot keeps moving, a chain of islands forms, providing clear evidence of the plate's direction and speed over millions of years.",
+   "targetWordIds": [
+    "continent",
+    "emerge",
+    "eruption",
+    "evidence",
+    "gradual",
+    "process",
+    "provide"
+   ]
+  },
+  {
+   "id": "p21",
+   "title": "Early Writing Systems",
+   "subject": "语言",
+   "text": "The earliest writing systems did not begin as a way to record stories or poems. In ancient Mesopotamia, clerks used small clay tokens and later marks pressed into tablets to keep track of grain, sheep, and taxes. Over time, these symbols became more abstract and began to represent sounds as well as objects. This shift allowed people to write names, laws, and eventually literature. Scholars believe that writing was invented independently in several regions, including Egypt, China, and Central America.",
+   "targetWordIds": [
+    "abstract",
+    "include",
+    "invent",
+    "object",
+    "record",
+    "region"
+   ]
+  },
+  {
+   "id": "p22",
+   "title": "Animal Camouflage",
+   "subject": "生物",
+   "text": "Many animals avoid predators by blending into their surroundings. Some insects resemble leaves or twigs so closely that birds fly past without noticing them. Other species can change color: an octopus, for instance, can alter the pattern of its skin in less than a second to match rocks or sand. Camouflage also helps predators. A snow leopard's pale, spotted coat makes it almost invisible against the mountain slopes, allowing it to approach its prey before launching a sudden attack.",
+   "targetWordIds": [
+    "avoid",
+    "blend",
+    "insect",
+    "resemble",
+    "slope",
+    "species"
+   ]
+  },
+  {
+   "id": "p23",
+   "title": "The Placebo Effect",
+   "subject": "医学",
+   "text": "In medical research, some patients improve even when they receive a treatment with no active ingredient, such as a sugar pill. This phenomenon is called the placebo effect. It appears to depend partly on expectation: when people believe a treatment will work, the brain may release chemicals that relieve pain or reduce stress. For this reason, researchers compare new drugs with a placebo in carefully designed trials. Only if the drug performs significantly better can scientists conclude that it is truly effective.",
+   "targetWordIds": [
+    "conclude",
+    "depend",
+    "effect",
+    "ingredient",
+    "patient",
+    "pill",
+    "receive",
+    "reduce",
+    "relieve"
+   ]
+  },
+  {
+   "id": "p24",
+   "title": "Urban Heat Islands",
+   "subject": "环境",
+   "text": "Cities are often several degrees warmer than the surrounding countryside, a pattern known as the urban heat island. Dark roofs and roads absorb sunlight during the day and release heat slowly at night. Buildings also block the wind, and air conditioners and vehicles add even more heat. The effect can be dangerous during summer heat waves, especially for elderly residents. Planting trees, installing reflective roofs, and creating green spaces are among the strategies that urban planners use to reduce temperatures.",
+   "targetWordIds": [
+    "create",
+    "effect",
+    "reduce",
+    "resident",
+    "roof"
+   ]
+  },
+  {
+   "id": "p25",
+   "title": "Mapping the Ocean Floor",
+   "subject": "地理",
+   "text": "For centuries, sailors measured the depth of the ocean by lowering a weighted rope until it touched the bottom. The method was slow and could record only one point at a time. In the twentieth century, ships began using sound waves instead. By measuring how long an echo took to return, scientists could construct detailed maps of the sea floor. These maps revealed huge mountain ranges and deep trenches, providing crucial evidence for the theory that the continents slowly drift across the planet.",
+   "targetWordIds": [
+    "construct",
+    "continent",
+    "drift",
+    "evidence",
+    "provide",
+    "record"
+   ]
+  },
+  {
+   "id": "p26",
+   "title": "Child Language Acquisition",
+   "subject": "语言",
+   "text": "Children around the world acquire language in a remarkably similar sequence. Infants first babble, producing sounds that resemble syllables. Around their first birthday, most say single words, and by the age of two they begin to combine words into short phrases. Interestingly, children often make errors such as saying goed instead of went. These mistakes show that they are not simply imitating adults; instead, they are discovering grammatical rules and applying them, sometimes too broadly, to new words.",
+   "targetWordIds": [
+    "acquire",
+    "apply",
+    "produce",
+    "resemble",
+    "sequence"
+   ]
+  },
+  {
+   "id": "p27",
+   "title": "The Domestication of Dogs",
+   "subject": "考古",
+   "text": "Dogs were the first animals to be domesticated, but scientists still debate exactly when and where it happened. Genetic evidence suggests that dogs descended from an ancient population of wolves at least fifteen thousand years ago. One popular hypothesis proposes that wolves began to scavenge near human camps, where the least aggressive animals found it easier to obtain food. Over many generations, these wolves became tamer and more dependent on people, eventually forming a close partnership that benefited both species.",
+   "targetWordIds": [
+    "aggressive",
+    "descend",
+    "domesticate",
+    "evidence",
+    "found",
+    "genetic",
+    "obtain",
+    "propose",
+    "species"
+   ]
+  },
+  {
+   "id": "p28",
+   "title": "Renewable Energy Storage",
+   "subject": "物理",
+   "text": "Solar panels and wind turbines produce electricity only when the sun shines or the wind blows. To provide a reliable supply, power companies need ways to store surplus energy for later use. Large batteries are one option, but they remain expensive. Another method pumps water uphill into a reservoir when electricity is cheap; later, the water flows back down through turbines to generate power. Engineers are also experimenting with compressed air and heat stored in molten salt.",
+   "targetWordIds": [
+    "compress",
+    "generate",
+    "produce",
+    "provide",
+    "pump",
+    "reliable",
+    "reservoir"
+   ]
+  },
+  {
+   "id": "p29",
+   "title": "Social Insects",
+   "subject": "生物",
+   "text": "Ants, bees, and termites live in highly organized colonies that may contain millions of members. Each individual performs a specific role. Workers gather food, maintain the nest, and care for the young, while soldiers defend the colony against intruders. Only the queen reproduces. Remarkably, no single insect directs the group. Instead, complex behavior emerges from simple interactions, such as chemical signals left along a trail. Scientists study these systems to design better computer programs and traffic networks.",
+   "targetWordIds": [
+    "colony",
+    "complex",
+    "contain",
+    "emerge",
+    "insect",
+    "interaction",
+    "maintain",
+    "reproduce",
+    "signal",
+    "specific"
+   ]
+  },
+  {
+   "id": "p30",
+   "title": "The Industrial City",
+   "subject": "历史",
+   "text": "During the nineteenth century, factories drew millions of rural workers into rapidly expanding cities. Housing could not keep pace with the population, so families often crowded into small, poorly built apartments. Polluted water spread diseases such as cholera, and smoke from coal fires darkened the sky. These conditions eventually prompted major reforms. Governments constructed sewers, provided clean water, and introduced regulations on working hours and building safety, laying the foundation for modern public health systems.",
+   "targetWordIds": [
+    "construct",
+    "crowd",
+    "factory",
+    "foundation",
+    "introduce",
+    "modern",
+    "pace",
+    "provide",
+    "public",
+    "reform",
+    "regulation"
+   ]
+  },
+  {
+   "id": "p31",
+   "title": "Tree Rings and Climate",
+   "subject": "环境",
+   "text": "Each year, a tree adds a new layer of wood beneath its bark, forming a ring that can be seen when the trunk is cut. In wet years the ring is usually wide, while in dry years it is narrow. By comparing the patterns of rings in many trees, scientists can construct a record of rainfall that extends back thousands of years. This evidence helps researchers understand past droughts and evaluate whether current changes in climate are unusual.",
+   "targetWordIds": [
+    "construct",
+    "current",
+    "evaluate",
+    "evidence",
+    "extend",
+    "record",
+    "trunk"
+   ]
+  },
+  {
+   "id": "p32",
+   "title": "Color in Painting",
+   "subject": "艺术史",
+   "text": "For much of history, painters depended on pigments made from minerals, plants, and even insects. Some colors were extremely costly. A brilliant blue, for example, was produced by grinding a rare stone imported from distant mountains, so artists often reserved it for the most important figures in a painting. In the nineteenth century, chemists created synthetic pigments that were cheaper and more stable. The new colors were sold in portable tubes, which encouraged painters to work outdoors.",
+   "targetWordIds": [
+    "create",
+    "depend",
+    "encourage",
+    "import",
+    "insect",
+    "portable",
+    "produce",
+    "reserve",
+    "stable",
+    "tube"
+   ]
+  },
+  {
+   "id": "p33",
+   "title": "Memory and Testing",
+   "subject": "教育",
+   "text": "Many students review by reading their notes again and again, but psychologists have found that simple repetition is surprisingly ineffective. A more powerful strategy is retrieval practice: trying to recall information without looking at it. Each attempt strengthens memory and helps learners assess gaps in their comprehension. In one experiment, students who took short practice tests could retain far more a week later than those who spent the same time rereading, and spacing the tests over several days produced even better results.",
+   "targetWordIds": [
+    "assess",
+    "comprehension",
+    "found",
+    "produce",
+    "psychologist",
+    "repetition",
+    "retain"
+   ]
+  },
+  {
+   "id": "p34",
+   "title": "Asteroids and Extinction",
+   "subject": "天文",
+   "text": "About sixty-six million years ago, an asteroid roughly ten kilometers wide struck the Earth near what is now Mexico. The impact released an enormous amount of energy and threw dust and gas high into the atmosphere. Sunlight was blocked for months, plants died, and food chains collapsed. Around three quarters of all species, including the large dinosaurs, became extinct. Evidence for this event includes a thin layer of rare metal found in rocks around the world.",
+   "targetWordIds": [
+    "event",
+    "evidence",
+    "found",
+    "include",
+    "species"
+   ]
+  },
+  {
+   "id": "p35",
+   "title": "Water Rights in the West",
+   "subject": "政治",
+   "text": "In the dry western United States, water has long been a source of conflict. Early settlers established a principle that the first person to use water from a river had priority over later users. As cities and farms expanded, demand quickly exceeded supply. Today, several states share the same rivers, and complex agreements determine how much each may take. During severe droughts, these agreements are tested, and officials must negotiate cuts that affect millions of residents and farmers.",
+   "targetWordIds": [
+    "affect",
+    "complex",
+    "exceed",
+    "principle",
+    "priority",
+    "resident"
+   ]
+  },
+  {
+   "id": "p36",
+   "title": "Coral Spawning",
+   "subject": "生物",
+   "text": "On a few nights each year, entire coral reefs release billions of eggs and sperm into the water at the same time. This synchronized event appears to be triggered by a combination of factors, including water temperature, the length of the day, and the phase of the moon. Spawning together increases the chance that eggs will be fertilized and overwhelms predators that feed on them. Scientists monitor these events closely because warming oceans may disrupt the timing.",
+   "targetWordIds": [
+    "disrupt",
+    "event",
+    "factor",
+    "include",
+    "increase",
+    "monitor"
+   ]
+  },
+  {
+   "id": "p37",
+   "title": "Ancient Roads",
+   "subject": "考古",
+   "text": "The Roman Empire constructed more than eighty thousand kilometers of paved roads. Engineers dug a trench, filled it with layers of stone and gravel, and covered the surface with tightly fitted blocks. Roads were slightly curved so that rainwater would drain to the sides. This network allowed soldiers to move quickly and helped merchants transport goods across distant provinces. Some sections remain in use today, demonstrating the remarkable durability of Roman construction methods.",
+   "targetWordIds": [
+    "construct",
+    "construction",
+    "demonstrate",
+    "drain",
+    "section",
+    "transport"
+   ]
+  },
+  {
+   "id": "p38",
+   "title": "Measuring Happiness",
+   "subject": "心理",
+   "text": "Economists traditionally measured a country's progress by the total value of goods and services it produced. However, some researchers argue that income alone does not capture well-being. They conduct surveys asking people how satisfied they are with their lives, and they compare the results across nations. These studies show that wealth matters up to a point, but beyond a certain level, factors such as health, social connections, and trust in institutions become more important for overall happiness.",
+   "targetWordIds": [
+    "capture",
+    "conduct",
+    "factor",
+    "produce",
+    "satisfy",
+    "social"
+   ]
+  },
+  {
+   "id": "p39",
+   "title": "Pollination",
+   "subject": "农业",
+   "text": "Most flowering plants depend on animals to carry pollen from one flower to another. Bees are the best known pollinators, but butterflies, birds, and even bats also perform this vital role. In return, the animals usually receive nectar, a sugary liquid produced by the flower. Roughly one third of the food crops eaten by humans require pollination. For this reason, the recent decline in bee populations has caused serious concern among farmers and scientists, who are investigating possible causes.",
+   "targetWordIds": [
+    "decline",
+    "depend",
+    "produce",
+    "receive",
+    "require",
+    "vital"
+   ]
+  },
+  {
+   "id": "p40",
+   "title": "The Speed of Light",
+   "subject": "物理",
+   "text": "For most of history, people assumed that light traveled instantly. In the seventeenth century, an astronomer studying the moons of Jupiter noticed that their eclipses occurred slightly later when Jupiter was farther from Earth. He correctly concluded that light needed time to cross the extra distance. Later experiments produced more precise measurements, showing that light travels about three hundred thousand kilometers per second. Today, this value serves as a fundamental constant in physics and helps define the length of a meter.",
+   "targetWordIds": [
+    "assume",
+    "conclude",
+    "constant",
+    "fundamental",
+    "precise",
+    "produce"
+   ]
+  },
+  {
+   "id": "p41",
+   "title": "Language Death",
+   "subject": "语言",
+   "text": "Linguists estimate that about seven thousand languages are spoken today, but nearly half may disappear by the end of the century. A language is usually endangered when children stop learning it at home, often because a more dominant language offers better economic opportunities. When the last fluent speakers die, a unique way of describing the world is lost. Some communities are working to revive their languages through school programs, dictionaries, and recordings of elders telling traditional stories.",
+   "targetWordIds": [
+    "community",
+    "describe",
+    "dictionary",
+    "dominant",
+    "fluent",
+    "offer",
+    "opportunity",
+    "revive"
+   ]
+  },
+  {
+   "id": "p42",
+   "title": "Monsoon Rains",
+   "subject": "地理",
+   "text": "In South Asia, the monsoon brings most of the year's rain in just a few months. During summer, the land heats up faster than the ocean, and moist air flows inland from the sea. As this air rises over mountains, it cools and releases heavy rain across the region. Agricultural production depends on this vital season, so a delayed or weak monsoon can have serious consequences, including food shortages. Too much rain, however, can flood villages and destroy entire harvests.",
+   "targetWordIds": [
+    "agricultural",
+    "consequence",
+    "depend",
+    "flood",
+    "include",
+    "region",
+    "vital"
+   ]
   }
  ],
  "credits": [
