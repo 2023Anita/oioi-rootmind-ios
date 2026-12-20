@@ -103,7 +103,7 @@ struct RootTreeView: View {
             VStack(alignment: .leading, spacing: 10) {
                 Text("学 1 个词根，解锁 \(words.count) 个托福词 · 来源：\(root.origin)").font(.system(size: 13)).foregroundStyle(Theme.sub)
                 tree(shown)
-                    .frame(height: 470)
+                    .frame(height: 520)
                 legend
                 if allowSession {
                     Button(buttonTitle) {
@@ -139,19 +139,91 @@ struct RootTreeView: View {
         .sheet(item: $detail) { WordDetailSheet(word: $0) }
     }
 
-    private func positions(_ n: Int, in size: CGSize) -> [CGPoint] {
+    /// Radial start positions, then a few hundred relaxation passes that push overlapping node boxes apart, keep them
+    /// off the central root circle and inside the canvas. Node sizes are estimated from the label text.
+    private func positions(_ words: [Word], in size: CGSize) -> [CGPoint] {
+        let n = words.count
+        guard n > 0, size.width > 0, size.height > 0 else { return [] }
         let c = CGPoint(x: size.width / 2, y: size.height / 2)
-        return (0..<n).map { i in
-            let angle = -Double.pi / 2 + Double(i) / Double(max(n, 1)) * 2 * Double.pi
-            let rx = size.width / 2 - 52, ry = size.height / 2 - 30
-            let wobble = (n > 8 && i % 2 == 1) ? 0.78 : 1.0
+        let sizes: [CGSize] = words.map { nodeSize($0) }
+        var pts: [CGPoint] = (0..<n).map { i in
+            let angle = -Double.pi / 2 + Double(i) / Double(n) * 2 * Double.pi
+            let rx = Double(size.width / 2 - 58), ry = Double(size.height / 2 - 30)
+            let wobble = (n > 8 && i % 2 == 1) ? 0.72 : 1.0
             return CGPoint(x: c.x + CGFloat(cos(angle) * rx * wobble), y: c.y + CGFloat(sin(angle) * ry * wobble))
         }
+        let gap: CGFloat = 6
+        let hub: CGFloat = 59 + 8
+        for _ in 0..<400 {
+            var moved = false
+            for i in 0..<n {
+                for j in (i + 1)..<n {
+                    let dx = pts[j].x - pts[i].x, dy = pts[j].y - pts[i].y
+                    let ox = (sizes[i].width + sizes[j].width) / 2 + gap - abs(dx)
+                    let oy = (sizes[i].height + sizes[j].height) / 2 + gap - abs(dy)
+                    guard ox > 0, oy > 0 else { continue }
+                    moved = true
+                    if ox < oy {
+                        let s: CGFloat = dx >= 0 ? 1 : -1
+                        pts[i].x -= s * ox / 2; pts[j].x += s * ox / 2
+                    } else {
+                        let s: CGFloat = dy >= 0 ? 1 : -1
+                        pts[i].y -= s * oy / 2; pts[j].y += s * oy / 2
+                    }
+                }
+            }
+            for i in 0..<n {
+                // keep the box off the root circle: nearest point of the box to the centre must be >= hub away
+                let hw = sizes[i].width / 2, hh = sizes[i].height / 2
+                let nx = min(max(c.x, pts[i].x - hw), pts[i].x + hw)
+                let ny = min(max(c.y, pts[i].y - hh), pts[i].y + hh)
+                let vx = nx - c.x, vy = ny - c.y
+                let d = (vx * vx + vy * vy).squareRoot()
+                if d < hub {
+                    moved = true
+                    var ux = pts[i].x - c.x, uy = pts[i].y - c.y
+                    let l = max((ux * ux + uy * uy).squareRoot(), 0.001)
+                    ux /= l; uy /= l
+                    pts[i].x += ux * (hub - d + 1); pts[i].y += uy * (hub - d + 1)
+                }
+                pts[i].x = min(max(pts[i].x, hw + 2), size.width - hw - 2)
+                // no room beside the circle (narrow canvas): slide vertically away from it instead
+                let nx2 = min(max(c.x, pts[i].x - hw), pts[i].x + hw)
+                let ny2 = min(max(c.y, pts[i].y - hh), pts[i].y + hh)
+                let d2 = ((nx2 - c.x) * (nx2 - c.x) + (ny2 - c.y) * (ny2 - c.y)).squareRoot()
+                if d2 < hub {
+                    moved = true
+                    pts[i].y += (pts[i].y >= c.y ? 1 : -1) * (hub - d2 + 1)
+                }
+                pts[i].y = min(max(pts[i].y, hh + 2), size.height - hh - 2)
+            }
+            if !moved { break }
+        }
+        return pts
+    }
+
+    private func nodeNote(_ w: Word) -> String {
+        let m = model.mastery(w.id)
+        let pre = w.morphemes.first { $0.kind == .prefix }
+        return m == .unlearned ? "未学 · \(short(w.meaning))"
+            : (pre.map { "\($0.text) \(short($0.meaning ?? "")) · \(short(w.meaning))" } ?? short(w.meaning))
+    }
+
+    /// Rough rendered size of a node: bold 13.5 pt word over a 10 pt note, 9 pt side padding, capped at 120 pt wide.
+    private func nodeSize(_ w: Word) -> CGSize {
+        func width(_ s: String, latin: CGFloat, cjk: CGFloat) -> CGFloat {
+            s.unicodeScalars.reduce(0) { $0 + ($1.value > 0x2E80 ? cjk : latin) }
+        }
+        let wordW = width(w.word, latin: 8.4, cjk: 13.5)
+        let noteW = width(nodeNote(w), latin: 5.6, cjk: 10)
+        return CGSize(width: min(120, max(wordW, noteW) + 22), height: 50)
     }
 
     private func tree(_ words: [Word]) -> some View {
         GeometryReader { g in
-            let pts = positions(words.count, in: g.size)
+            // three 120-pt columns do not fit on the narrowest phones; show 10 nodes there so none overlap
+            let nodes: [Word] = g.size.width < 350 ? Array(words.prefix(10)) : words
+            let pts = positions(nodes, in: g.size)
             let c = CGPoint(x: g.size.width / 2, y: g.size.height / 2)
             ZStack {
                 Path { p in
@@ -167,7 +239,7 @@ struct RootTreeView: View {
                 .frame(width: 118, height: 118)
                 .background(Circle().fill(Theme.root).shadow(color: Theme.root.opacity(0.4), radius: 12, y: 6))
                 .position(c)
-                ForEach(Array(words.enumerated()), id: \.offset) { i, w in
+                ForEach(Array(nodes.enumerated()), id: \.offset) { i, w in
                     node(w).position(pts[i])
                         .onTapGesture { detail = w }
                 }
@@ -177,9 +249,7 @@ struct RootTreeView: View {
 
     private func node(_ w: Word) -> some View {
         let m = model.mastery(w.id)
-        let pre = w.morphemes.first { $0.kind == .prefix }
-        let note: String = m == .unlearned ? "未学 · \(short(w.meaning))"
-            : (pre.map { "\($0.text) \(short($0.meaning ?? "")) · \(short(w.meaning))" } ?? short(w.meaning))
+        let note = nodeNote(w)
         return VStack(spacing: 1) {
             Text(w.word).font(.system(size: 13.5, weight: .bold))
             Text(note).font(.system(size: 10)).foregroundStyle(Theme.sub).lineLimit(1)
@@ -195,7 +265,10 @@ struct RootTreeView: View {
         .frame(maxWidth: 120)
     }
 
-    private func short(_ s: String) -> String {
+    private func short(_ raw: String) -> String {
+        // drop "（=ad）" variant markers before cutting, so a note never ends in a half bracket
+        let s = raw.replacingOccurrences(of: "[（(]\\s*=\\s*[a-z-]+\\s*[)）]", with: "", options: .regularExpression)
+            .trimmingCharacters(in: .whitespaces)
         let first = s.split(whereSeparator: { "；;，,".contains($0) }).first.map(String.init) ?? s
         return first.count > 6 ? String(first.prefix(6)) : first
     }
