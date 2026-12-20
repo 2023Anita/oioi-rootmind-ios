@@ -11,11 +11,50 @@ public struct ContentBundle: Codable, Sendable {
     public var roots: [Root]
     public var affixes: [Affix]
     public var words: [Word]
+    /// Words without a reliable root split (rootId "", no morphemes). Optional: absent in content ≤ 0.1.0-b3.
+    /// They take part in study, FSRS, quota and tier counts, but not in root trees or affix libraries.
+    public var looseWords: [Word]
     public var paragraphs: [Paragraph]
     public var credits: [Credit]
 
     public static func decode(_ data: Data) throws -> ContentBundle {
         try JSONDecoder().decode(ContentBundle.self, from: data)
+    }
+
+    enum CodingKeys: String, CodingKey {
+        case schema, schemaVersion, contentVersion, tiers, packs, roots, affixes, words, looseWords, paragraphs, credits
+    }
+
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        schema = try c.decode(String.self, forKey: .schema)
+        schemaVersion = try c.decode(Int.self, forKey: .schemaVersion)
+        contentVersion = try c.decode(String.self, forKey: .contentVersion)
+        tiers = try c.decode([Tier].self, forKey: .tiers)
+        packs = try c.decodeIfPresent([Pack].self, forKey: .packs) ?? []
+        roots = try c.decode([Root].self, forKey: .roots)
+        affixes = try c.decodeIfPresent([Affix].self, forKey: .affixes) ?? []
+        words = try c.decode([Word].self, forKey: .words)
+        looseWords = try c.decodeIfPresent([Word].self, forKey: .looseWords) ?? []
+        paragraphs = try c.decodeIfPresent([Paragraph].self, forKey: .paragraphs) ?? []
+        credits = try c.decodeIfPresent([Credit].self, forKey: .credits) ?? []
+    }
+
+    /// Root words and loose words together (root words first).
+    public var allWords: [Word] { words + looseWords }
+
+    /// New-word order: root words keep their families together in content order; loose words (most frequent first)
+    /// are spread evenly between them, so a day mixes a few stand-alone words into the families.
+    public var studyOrder: [Word] {
+        guard !looseWords.isEmpty else { return words }
+        let loose = looseWords.enumerated().sorted {
+            let a = $0.element.freqRank ?? Int.max, b = $1.element.freqRank ?? Int.max
+            return a == b ? $0.offset < $1.offset : a < b
+        }.map(\.element)
+        let n = Double(max(words.count, 1)), m = Double(loose.count)
+        var keyed: [(Double, Int, Word)] = words.enumerated().map { (Double($0.offset) / n, 0, $0.element) }
+        keyed += loose.enumerated().map { ((Double($0.offset) + 0.5) / m, 1, $0.element) }
+        return keyed.sorted { $0.0 == $1.0 ? $0.1 < $1.1 : $0.0 < $1.0 }.map(\.2)
     }
 }
 
@@ -81,6 +120,8 @@ public struct Example: Codable, Sendable, Hashable {
 }
 
 public struct Word: Codable, Sendable, Hashable, Identifiable {
+    /// True for a loose word (no root split): shown without morpheme blocks and outside root trees.
+    public var isLoose: Bool { rootId.isEmpty || morphemes.isEmpty }
     public var id: String
     public var word: String
     public var pos: String
@@ -127,6 +168,15 @@ public enum ContentValidator {
         let rootIds = Set(c.roots.map(\.id))
         let tierLevels = Set(c.tiers.map(\.level))
         let packIds = Set(c.packs.map(\.id))
+        for w in c.looseWords {
+            if !ids.insert(w.id).inserted { p.append("duplicate word \(w.id)") }
+            if !w.rootId.isEmpty || !w.morphemes.isEmpty { p.append("\(w.id): loose word with a root split") }
+            if !w.example.en.lowercased().contains(w.word.lowercased()) { p.append("\(w.id): example lacks the word") }
+            if w.example.zh.isEmpty || w.meaning.isEmpty || w.mnemonic.text.isEmpty { p.append("\(w.id): empty field") }
+            if let sp = w.spicyMnemonic, sp.trimmingCharacters(in: .whitespaces).isEmpty { p.append("\(w.id): empty spicy mnemonic") }
+            if w.ipaUS.isEmpty || w.ipaUK.isEmpty { p.append("\(w.id): missing IPA") }
+            if !tierLevels.contains(w.tier) { p.append("\(w.id): tier \(w.tier)") }
+        }
         for w in c.words {
             if !ids.insert(w.id).inserted { p.append("duplicate word \(w.id)") }
             if !rootIds.contains(w.rootId) { p.append("\(w.id): unknown root \(w.rootId)") }
@@ -169,6 +219,6 @@ public enum ContentValidator {
 
 public extension ContentBundle {
     func word(_ id: String) -> Word? { wordIndex[id] }
-    var wordIndex: [String: Word] { Dictionary(uniqueKeysWithValues: words.map { ($0.id, $0) }) }
+    var wordIndex: [String: Word] { Dictionary(allWords.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a }) }
     func root(_ id: String) -> Root? { roots.first { $0.id == id } }
 }

@@ -128,3 +128,57 @@ final class LeanFlowTests: XCTestCase {
         XCTAssertNil(Planner.finaleParagraph([], sessionWords: [], learned: [], recent: []))
     }
 }
+
+final class LooseWordsTests: XCTestCase {
+    static let sample = """
+    {"id": "tough", "word": "tough", "pos": "adj.", "meaning": "艰难的；坚韧的；强硬的", "rootId": "", "morphemes": [],
+     "derivation": "", "mnemonic": {"text": "搭配记：a tough decision 艰难决定。", "homophone": false},
+     "spicyMnemonic": "嚼不动的牛排和嚼不动的老板，都叫 tough。",
+     "example": {"en": "Lichens are tough organisms that can survive on bare rock.", "zh": "地衣是坚韧的生物，能在裸岩上生存。", "subject": "生物"},
+     "ipaUS": "ˈtʌf", "ipaUK": "ˈtʌf", "accentDiffers": false, "tier": 1, "freqRank": 1012,
+     "tags": ["cet4", "toefl"], "packs": [], "sources": {"ipaUS": "CMUdict", "ipaUK": "Britfone"}}
+    """
+
+    /// The content-3500 format adds a top-level `looseWords` list; the v0.1 format has none. Both decode.
+    func testDecoderAcceptsBothFormats() throws {
+        let old = try ContentTests.bundle()
+        XCTAssertTrue(old.looseWords.isEmpty)
+        XCTAssertEqual(old.studyOrder.map(\.id), old.words.map(\.id))
+
+        let url = URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+            .deletingLastPathComponent().deletingLastPathComponent()
+            .appendingPathComponent("RootMind/Resources/rootmind-content.json")
+        var json = try JSONSerialization.jsonObject(with: Data(contentsOf: url)) as! [String: Any]
+        let loose = try JSONSerialization.jsonObject(with: Data(Self.sample.utf8))
+        json["looseWords"] = [loose]
+        let c = try ContentBundle.decode(JSONSerialization.data(withJSONObject: json))
+        XCTAssertEqual(c.looseWords.count, 1)
+        let tough = c.looseWords[0]
+        XCTAssertTrue(tough.isLoose)
+        XCTAssertFalse(c.words[0].isLoose)
+        XCTAssertEqual(tough.spicyMnemonic, "嚼不动的牛排和嚼不动的老板，都叫 tough。")
+        XCTAssertEqual(ContentValidator.problems(c), [])
+        XCTAssertEqual(c.allWords.count, old.words.count + 1)
+        XCTAssertEqual(c.word("tough")?.tier, 1)
+        // Spread into the new-word order (not appended after every root word), never in a root family.
+        let order = c.studyOrder.map(\.id)
+        XCTAssertEqual(order.count, c.allWords.count)
+        let pos = order.firstIndex(of: "tough")!
+        XCTAssertGreaterThan(pos, 0)
+        XCTAssertLessThan(pos, order.count - 1)
+        XCTAssertFalse(c.roots.contains { $0.wordIds.contains("tough") })
+        XCTAssertTrue(AffixLibrary.entries(c).allSatisfy { !$0.wordIds.contains("tough") })
+        // A planner run over the merged order hands it out like any other new word.
+        let fresh = Planner.newWords(order: c.studyOrder, cards: [:], tiers: [1, 2, 3, 4], count: order.count)
+        XCTAssertTrue(fresh.contains("tough"))
+
+        // Duplicate ids across the two lists and a loose word carrying a split are caught.
+        var dup = c
+        dup.looseWords[0].id = c.words[0].id
+        XCTAssertFalse(ContentValidator.problems(dup).isEmpty)
+        var split = c
+        split.looseWords[0].rootId = "spect"
+        XCTAssertFalse(ContentValidator.problems(split).isEmpty)
+    }
+}

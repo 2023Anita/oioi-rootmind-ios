@@ -97,11 +97,11 @@ struct WordBankView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(alignment: .lastTextBaseline, spacing: 4) {
                         Text("已收录").font(.system(size: 13)).foregroundStyle(Theme.sub)
-                        Text(model.content.words.count.formatted()).font(.system(size: 26, weight: .heavy, design: .rounded)).foregroundStyle(Theme.ink)
+                        Text(model.totalWordCount.formatted()).font(.system(size: 26, weight: .heavy, design: .rounded)).foregroundStyle(Theme.ink)
                             .accessibilityIdentifier("bank.collected")
                         Text("/ 目标 \(model.targetWordCount.formatted()) 词").font(.system(size: 13)).foregroundStyle(Theme.sub)
                     }
-                    ProgressView(value: Double(model.content.words.count), total: Double(max(model.targetWordCount, 1)))
+                    ProgressView(value: Double(model.totalWordCount), total: Double(max(model.targetWordCount, 1)))
                         .tint(Theme.coral)
                     Text("词库持续扩充中，新词随更新自动加入。已选 \(selected) 词 · 按每天约 \(daily) 个，约 \(Int((Double(model.remainingNewCount) / Double(daily)).rounded(.up))) 天学完已收录部分。")
                         .font(.system(size: 12)).foregroundStyle(Theme.sub)
@@ -252,7 +252,7 @@ struct PlacementTestView: View {
         return VStack(spacing: 14) {
             Spacer()
             Text("认识 \(known.count) / \(seen)").font(.system(size: 24, weight: .bold)).foregroundStyle(Theme.ink)
-            Text("约占已收录词库的 \(pct)%，相当于你已认识约 \(pct * model.content.words.count / 100) 个词。")
+            Text("约占已收录词库的 \(pct)%，相当于你已认识约 \(pct * model.totalWordCount / 100) 个词。")
                 .font(.system(size: 14)).foregroundStyle(Theme.sub).multilineTextAlignment(.center)
             Spacer()
             Button(known.isEmpty ? "完成" : "把 \(known.count) 个认识的词标为熟练，跳过新学") {
@@ -270,7 +270,7 @@ struct PlacementTestView: View {
         let quota = [1: 14, 2: 10, 3: 8, 4: 8]
         var out: [Word] = []
         for (tier, n) in quota.sorted(by: { $0.key < $1.key }) {
-            let pool = model.content.words.filter { $0.tier == tier && model.mastery($0.id) == .unlearned }.shuffled(using: &rng)
+            let pool = model.studyOrder.filter { $0.tier == tier && model.mastery($0.id) == .unlearned }.shuffled(using: &rng)
             out += pool.prefix(n)
         }
         return out.shuffled(using: &rng)

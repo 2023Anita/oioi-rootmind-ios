@@ -141,7 +141,7 @@ struct TodayView: View {
             HStack(spacing: 0) {
                 stat("🔥 连续", "\(model.streak)", "天", id: "stats.streak")
                 stat("熟练掌握", "\(model.masteredCount)", "词", id: "stats.mastered")
-                stat("已学", "\(model.learnedCount)", "/ \(model.content.words.count)", id: "stats.learned")
+                stat("已学", "\(model.learnedCount)", "/ \(model.totalWordCount)", id: "stats.learned")
             }
             Divider()
             HStack {

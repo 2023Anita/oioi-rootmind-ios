@@ -16,6 +16,8 @@ enum Accent: String, CaseIterable, Identifiable {
 final class AppModel: ObservableObject {
     let content: ContentBundle
     let wordsById: [String: Word]
+    /// Root words and loose words, in new-word order (see ContentBundle.studyOrder).
+    let studyOrder: [Word]
     let rootsById: [String: Root]
     /// Deduplicated prefix / suffix libraries (RootCore.AffixLibrary), prefixes first, biggest families first.
     let affixes: [AffixEntry]
@@ -54,7 +56,8 @@ final class AppModel: ObservableObject {
         let url = Bundle.main.url(forResource: "rootmind-content", withExtension: "json")!
         // The bundled JSON is validated by RootCore's tests; a decode failure here is a build defect.
         content = try! ContentBundle.decode(Data(contentsOf: url))
-        wordsById = Dictionary(uniqueKeysWithValues: content.words.map { ($0.id, $0) })
+        wordsById = Dictionary(content.allWords.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        studyOrder = content.studyOrder
         rootsById = Dictionary(uniqueKeysWithValues: content.roots.map { ($0.id, $0) })
         affixes = AffixLibrary.entries(content)
         affixesById = Dictionary(uniqueKeysWithValues: affixes.map { ($0.id, $0) })
@@ -148,7 +151,7 @@ final class AppModel: ObservableObject {
     func remainingNewToday() -> Int { max(today.recommended - today.newLearned, 0) }
 
     func newWordIds(count: Int) -> [String] {
-        Planner.newWords(order: content.words, cards: cards, tiers: selectedTiers, count: count)
+        Planner.newWords(order: studyOrder, cards: cards, tiers: selectedTiers, count: count)
     }
 
     func estimatedMinutes(reviews: Int, new: Int) -> Int {
@@ -246,9 +249,9 @@ final class AppModel: ObservableObject {
 
     var learnedCount: Int { cards.values.filter { $0.known || $0.state.phase != .new }.count }
     var masteredCount: Int { cards.values.filter { Planner.mastery($0) == .mastered }.count }
-    var selectedWordCount: Int { content.words.filter { selectedTiers.contains($0.tier) }.count }
+    var selectedWordCount: Int { studyOrder.filter { selectedTiers.contains($0.tier) }.count }
     var remainingNewCount: Int {
-        content.words.filter { selectedTiers.contains($0.tier) && (cards[$0.id] == nil || cards[$0.id]!.state.phase == .new && !cards[$0.id]!.known) }.count
+        studyOrder.filter { selectedTiers.contains($0.tier) && (cards[$0.id] == nil || cards[$0.id]!.state.phase == .new && !cards[$0.id]!.known) }.count
     }
 
     func forecast(days: Int = 7) -> [Int] { Planner.forecast(cards, now: now, days: days, calendar: calendar) }
@@ -292,7 +295,10 @@ final class AppModel: ObservableObject {
         return affixesById["\(m.kind.rawValue):\(m.text)"]
     }
 
-    func vocabulary() -> Set<String> { Set(content.words.map(\.id)) }
+    func vocabulary() -> Set<String> { Set(wordsById.keys) }
+
+    /// Every word in the bank (root words + loose words).
+    var totalWordCount: Int { wordsById.count }
 
     // MARK: streak + session finale
 
@@ -313,10 +319,10 @@ final class AppModel: ObservableObject {
     /// Words already in the bank for a tier vs the tier's own size (L1 2000, L2 1500, L3 2000, L4 2500).
     func tierProgress(_ t: Tier) -> (collected: Int, target: Int) {
         let prev = content.tiers.filter { $0.level < t.level }.map(\.cumulative).max() ?? 0
-        return (content.words.filter { $0.tier == t.level }.count, t.cumulative - prev)
+        return (studyOrder.filter { $0.tier == t.level }.count, t.cumulative - prev)
     }
 
-    var targetWordCount: Int { content.tiers.map(\.cumulative).max() ?? content.words.count }
+    var targetWordCount: Int { content.tiers.map(\.cumulative).max() ?? totalWordCount }
 
     private var clozeRecent: [String] {
         get { (defaults.string(forKey: Keys.clozeRecent) ?? "").split(separator: ",").map(String.init) }

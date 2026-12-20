@@ -22,15 +22,22 @@ struct WordCardView: View {
                 .padding(.top, 10)
                 .accessibilityIdentifier("card.word")
             ipaRow
-            if revealed || isNew {
+            if (revealed || isNew) && !word.isLoose {
                 MorphemeBlocks(morphemes: word.morphemes, onAffix: revealed ? affixTap : nil)
                     .padding(.top, 4)
             }
             if !revealed && isNew {
                 VStack(spacing: 6) {
-                    Text("🤔 看积木，先猜它的意思").font(.system(size: 15, weight: .semibold)).foregroundStyle(Theme.ink)
-                    Text("把每块的意思连起来说一遍，想好了再揭晓。先猜再看，记得更牢。")
-                        .font(.system(size: 13)).foregroundStyle(Theme.sub).multilineTextAlignment(.center)
+                    if word.isLoose {
+                        // No reliable root split: the clue is the sentence it lives in.
+                        Text("🤔 读例句，从语境猜它的意思").font(.system(size: 15, weight: .semibold)).foregroundStyle(Theme.ink)
+                        Text(highlighted(word.example.en, word.word))
+                            .font(.system(size: 14)).foregroundStyle(Theme.ink).multilineTextAlignment(.center).lineSpacing(3)
+                    } else {
+                        Text("🤔 看积木，先猜它的意思").font(.system(size: 15, weight: .semibold)).foregroundStyle(Theme.ink)
+                        Text("把每块的意思连起来说一遍，想好了再揭晓。先猜再看，记得更牢。")
+                            .font(.system(size: 13)).foregroundStyle(Theme.sub).multilineTextAlignment(.center)
+                    }
                 }
                 .padding(.vertical, 14).padding(.horizontal, 16)
                 .frame(maxWidth: .infinity)
@@ -44,6 +51,7 @@ struct WordCardView: View {
                     .font(.system(size: 18, weight: .semibold)).foregroundStyle(Theme.ink)
                     .multilineTextAlignment(.center)
                     .accessibilityIdentifier("card.meaning")
+                if !word.derivation.isEmpty || model.rootsById[word.rootId] != nil {
                 HStack(spacing: 6) {
                     Text(word.derivation).font(.system(size: 15)).foregroundStyle(Theme.ink)
                     if let root = model.rootsById[word.rootId], let onFamily {
@@ -53,6 +61,7 @@ struct WordCardView: View {
                     }
                 }
                 .multilineTextAlignment(.center)
+                }
                 mnemonicCard
                 exampleCard
             }
