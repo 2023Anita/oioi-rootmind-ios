@@ -1,0 +1,144 @@
+import Foundation
+
+/// Bundled word bank (RootMind/Resources/rootmind-content.json, schema oioi-rootmind/content v1).
+/// The schema already carries tiers L1–L4 and subject packs so later versions only add data.
+public struct ContentBundle: Codable, Sendable {
+    public var schema: String
+    public var schemaVersion: Int
+    public var contentVersion: String
+    public var tiers: [Tier]
+    public var packs: [Pack]
+    public var roots: [Root]
+    public var affixes: [Affix]
+    public var words: [Word]
+    public var paragraphs: [Paragraph]
+    public var credits: [Credit]
+
+    public static func decode(_ data: Data) throws -> ContentBundle {
+        try JSONDecoder().decode(ContentBundle.self, from: data)
+    }
+}
+
+public struct Tier: Codable, Sendable, Hashable {
+    public var level: Int
+    public var name: String
+    public var cumulative: Int
+    public var note: String
+}
+
+public struct Pack: Codable, Sendable, Hashable, Identifiable {
+    public var id: String
+    public var name: String
+    public var emoji: String
+    public var available: Bool
+}
+
+public struct Root: Codable, Sendable, Hashable, Identifiable {
+    public var id: String
+    public var forms: [String]
+    public var meaning: String
+    public var gloss: String
+    public var origin: String
+    public var wordIds: [String]
+}
+
+public struct Affix: Codable, Sendable, Hashable {
+    public var kind: String
+    public var text: String
+    public var meaning: String
+}
+
+public struct Morpheme: Codable, Sendable, Hashable {
+    public enum Kind: String, Codable, Sendable { case prefix, root, suffix, link }
+    public var text: String
+    public var kind: Kind
+    public var meaning: String?
+}
+
+public struct Mnemonic: Codable, Sendable, Hashable {
+    public var text: String
+    /// 谐音 mnemonics are shown as "仅辅助".
+    public var homophone: Bool
+}
+
+public struct Example: Codable, Sendable, Hashable {
+    public var en: String
+    public var zh: String
+    public var subject: String
+}
+
+public struct Word: Codable, Sendable, Hashable, Identifiable {
+    public var id: String
+    public var word: String
+    public var pos: String
+    public var meaning: String
+    public var rootId: String
+    public var morphemes: [Morpheme]
+    public var derivation: String
+    public var mnemonic: Mnemonic
+    public var example: Example
+    public var ipaUS: String
+    public var ipaUK: String
+    public var accentDiffers: Bool
+    public var tier: Int
+    public var freqRank: Int?
+    public var tags: [String]
+    public var packs: [String]
+    public var sources: [String: String]
+}
+
+public struct Paragraph: Codable, Sendable, Hashable, Identifiable {
+    public var id: String
+    public var title: String
+    public var subject: String
+    public var text: String
+    public var targetWordIds: [String]
+}
+
+public struct Credit: Codable, Sendable, Hashable {
+    public var name: String
+    public var author: String
+    public var license: String
+    public var url: String
+    public var use: String
+}
+
+public enum ContentValidator {
+    /// Every problem found; empty means the bundle is usable.
+    public static func problems(_ c: ContentBundle) -> [String] {
+        var p: [String] = []
+        if c.schema != "oioi-rootmind/content" { p.append("schema \(c.schema)") }
+        var ids = Set<String>()
+        let rootIds = Set(c.roots.map(\.id))
+        let tierLevels = Set(c.tiers.map(\.level))
+        let packIds = Set(c.packs.map(\.id))
+        for w in c.words {
+            if !ids.insert(w.id).inserted { p.append("duplicate word \(w.id)") }
+            if !rootIds.contains(w.rootId) { p.append("\(w.id): unknown root \(w.rootId)") }
+            if w.morphemes.map(\.text).joined() != w.word { p.append("\(w.id): morphemes do not spell the word") }
+            if !w.morphemes.contains(where: { $0.kind == .root }) { p.append("\(w.id): no root morpheme") }
+            for m in w.morphemes where m.kind != .link && (m.meaning ?? "").isEmpty { p.append("\(w.id): '\(m.text)' has no meaning") }
+            if !w.example.en.lowercased().contains(w.word.lowercased()) { p.append("\(w.id): example lacks the word") }
+            if w.example.zh.isEmpty || w.meaning.isEmpty || w.mnemonic.text.isEmpty { p.append("\(w.id): empty field") }
+            if w.ipaUS.isEmpty || w.ipaUK.isEmpty { p.append("\(w.id): missing IPA") }
+            if !tierLevels.contains(w.tier) { p.append("\(w.id): tier \(w.tier)") }
+            for pk in w.packs where !packIds.contains(pk) { p.append("\(w.id): pack \(pk)") }
+        }
+        for r in c.roots {
+            for wid in r.wordIds where !ids.contains(wid) { p.append("root \(r.id): unknown word \(wid)") }
+            let actual = c.words.filter { $0.rootId == r.id }.map(\.id)
+            if actual != r.wordIds { p.append("root \(r.id): wordIds out of sync") }
+        }
+        for para in c.paragraphs {
+            for wid in para.targetWordIds where !ids.contains(wid) { p.append("paragraph \(para.id): unknown word \(wid)") }
+            if ClozeGenerator.blanks(ClozeGenerator.make(para.text)).count < 8 { p.append("paragraph \(para.id): fewer than 8 blanks") }
+        }
+        return p
+    }
+}
+
+public extension ContentBundle {
+    func word(_ id: String) -> Word? { wordIndex[id] }
+    var wordIndex: [String: Word] { Dictionary(uniqueKeysWithValues: words.map { ($0.id, $0) }) }
+    func root(_ id: String) -> Root? { roots.first { $0.id == id } }
+}

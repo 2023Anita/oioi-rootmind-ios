@@ -1,0 +1,60 @@
+# Captures simulator screenshots of the real app (synthetic demo progress, -uitest-seed) and commits them to the
+# `screenshots` branch so they can be fetched without artifact downloads. Never touches main.
+name: Screenshots
+
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: "macOS runner label"
+        required: false
+        default: "macos-26-intel"
+
+permissions:
+  contents: write
+
+jobs:
+  shots:
+    runs-on: ${{ inputs.runner || 'macos-26-intel' }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Install XcodeGen
+        run: |
+          curl -fsSL -o /tmp/xcodegen.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip \
+            && unzip -q -o /tmp/xcodegen.zip -d /tmp/xg && sudo cp -R /tmp/xg/xcodegen/* /usr/local/ \
+            && xcodegen --version || brew install xcodegen
+      - run: xcodegen generate
+      - name: Boot simulator
+        id: sim
+        run: |
+          U=$(python3 tools/pick_sim.py)
+          echo "udid=$U" >> "$GITHUB_OUTPUT"
+          xcrun simctl boot "$U" || true
+          xcrun simctl bootstatus "$U" -b
+          xcrun simctl status_bar "$U" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 || true
+      - name: Capture
+        env:
+          TEST_RUNNER_SHOT_DIR: ${{ github.workspace }}/build/shots
+        run: |
+          set -o pipefail
+          mkdir -p build/shots
+          xcodebuild test -project RootMind.xcodeproj -scheme RootMind -configuration Debug \
+            -destination "id=${{ steps.sim.outputs.udid }}" -derivedDataPath build/DerivedData \
+            -only-testing:RootMindUITests/RootMindUITests/testCaptureScreenshots \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tail -n 40
+          ls -la build/shots
+      - name: Commit to screenshots branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp -R build/shots /tmp/shots
+          git checkout --orphan screenshots
+          git rm -rf . > /dev/null
+          cp /tmp/shots/*.png .
+          git add *.png
+          git commit -m "Screenshots from ${GITHUB_SHA::7}"
+          git push -f origin screenshots

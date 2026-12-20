@@ -1,0 +1,86 @@
+import XCTest
+
+final class RootMindUITests: XCTestCase {
+    override func setUp() { continueAfterFailure = false }
+
+    func launch(seed: Bool) -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchArguments = ["-uitest"] + (seed ? ["-uitest-seed"] : [])
+        app.launch()
+        return app
+    }
+
+    func testLaunchShowsTodayAndTabs() {
+        let app = launch(seed: false)
+        XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 15))
+        XCTAssertTrue(app.staticTexts["today.quota"].exists)
+        for tab in ["词根", "题型", "曲线", "我的"] {
+            app.tabBars.buttons[tab].tap()
+        }
+        XCTAssertTrue(app.staticTexts["致谢与许可"].waitForExistence(timeout: 5) || app.buttons["致谢与许可"].exists)
+    }
+
+    func testStudyOneNewWord() {
+        let app = launch(seed: false)
+        let start = app.buttons["today.start"]
+        XCTAssertTrue(start.waitForExistence(timeout: 15))
+        start.tap()
+        let good = app.buttons["grade.3"]
+        XCTAssertTrue(good.waitForExistence(timeout: 5))
+        good.tap()
+        app.buttons["session.close"].tap()
+        XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 5))
+    }
+
+    /// Saves App Store-style screenshots when SHOT_DIR is set (CI passes TEST_RUNNER_SHOT_DIR).
+    func testCaptureScreenshots() throws {
+        let dir = ProcessInfo.processInfo.environment["SHOT_DIR"] ?? ""
+        let app = launch(seed: true)
+        XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 15))
+        shot(app, "1-today", dir)
+
+        app.buttons["today.start"].tap()
+        // Advance to a new word with the full card visible (reviews come first and hide the answer).
+        let reveal = app.buttons["session.reveal"]
+        if reveal.waitForExistence(timeout: 3) { reveal.tap() }
+        XCTAssertTrue(app.buttons["grade.3"].waitForExistence(timeout: 5))
+        shot(app, "2-card", dir)
+        app.buttons["session.close"].tap()
+
+        app.tabBars.buttons["词根"].tap()
+        let spect = app.buttons["root.spect"]
+        XCTAssertTrue(spect.waitForExistence(timeout: 5))
+        spect.tap()
+        XCTAssertTrue(app.buttons["tree.review"].waitForExistence(timeout: 5))
+        shot(app, "3-tree", dir)
+
+        app.tabBars.buttons["题型"].tap()
+        let para = app.buttons["para.p01"]
+        XCTAssertTrue(para.waitForExistence(timeout: 5))
+        para.tap()
+        XCTAssertTrue(app.staticTexts["cloze.status"].waitForExistence(timeout: 5))
+        app.typeText("cess")
+        app.typeText("ac")
+        shot(app, "4-complete-the-words", dir)
+
+        app.tabBars.buttons["我的"].tap()
+        app.buttons["settings.wordbank"].tap()
+        XCTAssertTrue(app.buttons["tier.2"].waitForExistence(timeout: 5))
+        shot(app, "5-wordbank", dir)
+
+        app.tabBars.buttons["曲线"].tap()
+        sleep(1)
+        shot(app, "6-curve", dir)
+    }
+
+    private func shot(_ app: XCUIApplication, _ name: String, _ dir: String) {
+        let s = XCUIScreen.main.screenshot()
+        let a = XCTAttachment(screenshot: s)
+        a.name = name
+        a.lifetime = .keepAlways
+        add(a)
+        guard !dir.isEmpty else { return }
+        try? FileManager.default.createDirectory(atPath: dir, withIntermediateDirectories: true)
+        try? s.pngRepresentation.write(to: URL(fileURLWithPath: dir).appendingPathComponent(name + ".png"))
+    }
+}

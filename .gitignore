@@ -1,0 +1,13 @@
+build/
+*.xcodeproj/
+DerivedData/
+.build/
+.swiftpm/
+Packages/RootCore/.build/
+fastlane/report.xml
+fastlane/README.md
+*.mobileprovision
+*.p12
+*.p8
+.DS_Store
+__pycache__/

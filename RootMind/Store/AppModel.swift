@@ -1,0 +1,275 @@
+import Foundation
+import SwiftData
+import SwiftUI
+import RootCore
+
+enum Accent: String, CaseIterable, Identifiable {
+    case us, uk
+    var id: String { rawValue }
+    var label: String { self == .us ? "美音" : "英音" }
+    var flag: String { self == .us ? "🇺🇸" : "🇬🇧" }
+    var voice: String { self == .us ? "en-US" : "en-GB" }
+}
+
+/// App state: the bundled content, the learner's records (SwiftData) and settings (UserDefaults).
+@MainActor
+final class AppModel: ObservableObject {
+    let content: ContentBundle
+    let wordsById: [String: Word]
+    let rootsById: [String: Root]
+    let container: ModelContainer
+    var context: ModelContext { container.mainContext }
+    let calendar = StudyCalendar()
+    private let defaults: UserDefaults
+    /// Fixed clock for UI tests / screenshots (nil = real time).
+    var clock: () -> Date = { Date() }
+
+    @Published private(set) var revision = 0
+    @Published var baseline: Int { didSet { defaults.set(baseline, forKey: Keys.baseline); recomputeToday() } }
+    @Published var examDate: Date? { didSet { defaults.set(examDate?.timeIntervalSince1970 ?? 0, forKey: Keys.exam) } }
+    @Published var targetRetention: Double { didSet { defaults.set(targetRetention, forKey: Keys.retention) } }
+    @Published var accent: Accent { didSet { defaults.set(accent.rawValue, forKey: Keys.accent) } }
+    @Published var sundayReviewOnly: Bool { didSet { defaults.set(sundayReviewOnly, forKey: Keys.sunday); recomputeToday() } }
+    @Published var selectedTiers: Set<Int> { didSet { defaults.set(selectedTiers.sorted().map(String.init).joined(separator: ","), forKey: Keys.tiers) } }
+    @Published var placementDone: Bool { didSet { defaults.set(placementDone, forKey: Keys.placement) } }
+
+    private var records: [String: CardRecord] = [:]
+    private(set) var cards: [String: CardSnapshot] = [:]
+
+    enum Keys {
+        static let baseline = "rm.baseline", exam = "rm.examDate", retention = "rm.retention", accent = "rm.accent"
+        static let sunday = "rm.sundayReviewOnly", tiers = "rm.tiers", placement = "rm.placementDone"
+        static let all = [baseline, exam, retention, accent, sunday, tiers, placement]
+    }
+
+    init(inMemory: Bool = false, defaults: UserDefaults = .standard) {
+        let url = Bundle.main.url(forResource: "rootmind-content", withExtension: "json")!
+        // The bundled JSON is validated by RootCore's tests; a decode failure here is a build defect.
+        content = try! ContentBundle.decode(Data(contentsOf: url))
+        wordsById = Dictionary(uniqueKeysWithValues: content.words.map { ($0.id, $0) })
+        rootsById = Dictionary(uniqueKeysWithValues: content.roots.map { ($0.id, $0) })
+        let schema = Schema([CardRecord.self, DayRecord.self, ReviewLog.self])
+        let config = ModelConfiguration("RootMind", schema: schema, isStoredInMemoryOnly: inMemory)
+        container = try! ModelContainer(for: schema, configurations: [config])
+        self.defaults = defaults
+        let b = defaults.integer(forKey: Keys.baseline)
+        baseline = b == 0 ? 40 : min(max(b, 10), 100)
+        let e = defaults.double(forKey: Keys.exam)
+        examDate = e > 0 ? Date(timeIntervalSince1970: e) : nil
+        let r = defaults.double(forKey: Keys.retention)
+        targetRetention = r == 0 ? 0.9 : min(max(r, 0.85), 0.95)
+        accent = Accent(rawValue: defaults.string(forKey: Keys.accent) ?? "") ?? .us
+        sundayReviewOnly = defaults.bool(forKey: Keys.sunday)
+        let t = (defaults.string(forKey: Keys.tiers) ?? "").split(separator: ",").compactMap { Int($0) }
+        selectedTiers = t.isEmpty ? [1, 2, 3, 4] : Set(t)
+        placementDone = defaults.bool(forKey: Keys.placement)
+        loadCards()
+    }
+
+    var fsrs: FSRS { FSRS(desiredRetention: targetRetention) }
+    var now: Date { clock() }
+    var todayKey: String { calendar.dayKey(now) }
+
+    // MARK: records
+
+    func reloadForSeed() {
+        loadCards()
+        revision += 1
+    }
+
+    private func loadCards() {
+        let all = (try? context.fetch(FetchDescriptor<CardRecord>())) ?? []
+        records = Dictionary(all.map { ($0.wordId, $0) }, uniquingKeysWith: { a, _ in a })
+        cards = records.mapValues(\.snapshot)
+    }
+
+    private func save() {
+        try? context.save()
+        revision += 1
+    }
+
+    func dayRecords() -> [DayRecord] {
+        (try? context.fetch(FetchDescriptor<DayRecord>(sortBy: [SortDescriptor(\.day)]))) ?? []
+    }
+
+    func dayRecord(_ key: String) -> DayRecord? {
+        var d = FetchDescriptor<DayRecord>(predicate: #Predicate { $0.day == key })
+        d.fetchLimit = 1
+        return try? context.fetch(d).first
+    }
+
+    // MARK: today
+
+    /// Makes sure today's quota decision exists (the daily 04:00 recompute, done lazily on first open).
+    @discardableResult
+    func refreshToday() -> DayRecord {
+        let key = todayKey
+        if let r = dayRecord(key) { return r }
+        let r = DayRecord(day: key, baseline: baseline)
+        context.insert(r)
+        decide(into: r)
+        // No @Published change here: this can run while a view body is being evaluated.
+        try? context.save()
+        return r
+    }
+
+    func recomputeToday() {
+        guard let r = dayRecord(todayKey) else { return }
+        decide(into: r)
+        save()
+    }
+
+    private func decide(into r: DayRecord) {
+        let history = dayRecords().filter { $0.day < r.day }.map(\.stat)
+        let due = dueReviewIds().count
+        let d = QuotaEngine.decide(QuotaInput(baseline: baseline, history: history, dueToday: due,
+                                              isSunday: calendar.isSunday(now), sundayReviewOnly: sundayReviewOnly))
+        r.apply(d, baseline: baseline, dueAtStart: due)
+    }
+
+    var today: DayRecord { refreshToday() }
+
+    func dueReviewIds() -> [String] {
+        Planner.dueReviews(cards, before: calendar.endOfStudyDay(now), now: now, fsrs: fsrs)
+    }
+
+    func remainingNewToday() -> Int { max(today.recommended - today.newLearned, 0) }
+
+    func newWordIds(count: Int) -> [String] {
+        Planner.newWords(order: content.words, cards: cards, tiers: selectedTiers, count: count)
+    }
+
+    func estimatedMinutes(reviews: Int, new: Int) -> Int {
+        let secs = Double(reviews) * 8 + Double(new) * 35
+        return secs == 0 ? 0 : max(1, Int((secs / 60).rounded(.up)))
+    }
+
+    // MARK: answering
+
+    func previews(for wordId: String) -> [Rating: String] {
+        let state = cards[wordId]?.state ?? .fresh(now: now)
+        let p = fsrs.previewAll(state, now: now)
+        var out: [Rating: String] = [:]
+        for r in Rating.allCases { out[r] = IntervalFormatter.label(from: now, to: p[r]!.due) }
+        return out
+    }
+
+    /// Records one answer. Returns true when it was a lapse of an already-learned word.
+    @discardableResult
+    func answer(_ wordId: String, rating: Rating) -> Bool {
+        let t = now
+        let key = calendar.dayKey(t)
+        let day = refreshToday()
+        let record: CardRecord
+        if let r = records[wordId] {
+            record = r
+        } else {
+            record = CardRecord(wordId: wordId, state: .fresh(now: t))
+            context.insert(record)
+            records[wordId] = record
+        }
+        let before = record.state
+        let wasNew = before.phase == .new
+        if wasNew {
+            day.newLearned += 1
+        } else if record.lastSeenDay != key && (before.phase == .review || before.phase == .relearning) {
+            day.firstTryTotal += 1
+            if rating.isSuccess { day.firstTryGood += 1 }
+        }
+        if !wasNew { day.reviewsDone += 1 }
+        record.state = fsrs.schedule(before, rating: rating, now: t)
+        record.lastSeenDay = key
+        cards[wordId] = record.snapshot
+        context.insert(ReviewLog(wordId: wordId, date: t, day: key, rating: rating.rawValue, wasNew: wasNew))
+        save()
+        return rating == .again && before.phase == .review
+    }
+
+    func familySibling(of wordId: String, excluding: Set<String>) -> String? {
+        guard let w = wordsById[wordId], let root = rootsById[w.rootId] else { return nil }
+        return Planner.familySibling(of: wordId, root: root, cards: cards, excluding: excluding, now: now, fsrs: fsrs)
+    }
+
+    func mastery(_ wordId: String) -> Mastery { Planner.mastery(cards[wordId]) }
+
+    func markKnown(_ ids: [String]) {
+        let t = now
+        for id in ids where records[id] == nil {
+            var s = MemoryState.fresh(now: t)
+            s.phase = .review
+            s.stability = 60
+            s.difficulty = 3
+            s.lastReview = t
+            s.due = t.addingTimeInterval(60 * 86400)
+            let r = CardRecord(wordId: id, state: s, known: true)
+            context.insert(r)
+            records[id] = r
+            cards[id] = r.snapshot
+        }
+        placementDone = true
+        save()
+    }
+
+    func resetAll() {
+        try? context.delete(model: CardRecord.self)
+        try? context.delete(model: DayRecord.self)
+        try? context.delete(model: ReviewLog.self)
+        try? context.save()
+        for k in Keys.all { defaults.removeObject(forKey: k) }
+        records = [:]
+        cards = [:]
+        baseline = 40
+        examDate = nil
+        targetRetention = 0.9
+        accent = .us
+        sundayReviewOnly = false
+        selectedTiers = [1, 2, 3, 4]
+        placementDone = false
+        refreshToday()
+        revision += 1
+    }
+
+    // MARK: stats
+
+    var learnedCount: Int { cards.values.filter { $0.known || $0.state.phase != .new }.count }
+    var masteredCount: Int { cards.values.filter { Planner.mastery($0) == .mastered }.count }
+    var selectedWordCount: Int { content.words.filter { selectedTiers.contains($0.tier) }.count }
+    var remainingNewCount: Int {
+        content.words.filter { selectedTiers.contains($0.tier) && (cards[$0.id] == nil || cards[$0.id]!.state.phase == .new && !cards[$0.id]!.known) }.count
+    }
+
+    func forecast(days: Int = 7) -> [Int] { Planner.forecast(cards, now: now, days: days, calendar: calendar) }
+
+    var averageRecall: Double? {
+        let learned = cards.values.filter { !$0.known && $0.state.phase != .new }
+        guard !learned.isEmpty else { return nil }
+        return learned.map { Planner.recall($0.state, now: now, fsrs: fsrs) }.reduce(0, +) / Double(learned.count)
+    }
+
+    var forgettingIfSkipped: Int { Planner.expectedForgettingIfSkipped(cards, now: now, fsrs: fsrs) }
+
+    var daysToExam: Int? { examDate.flatMap { calendar.daysUntil($0, from: now) } }
+
+    func rootProgress(_ root: Root) -> (mastered: Int, learning: Int, total: Int) {
+        var m = 0, l = 0
+        for id in root.wordIds {
+            switch mastery(id) {
+            case .mastered: m += 1
+            case .learning: l += 1
+            case .unlearned: break
+            }
+        }
+        return (m, l, root.wordIds.count)
+    }
+
+    func learnedFamilyIds(_ root: Root) -> [String] {
+        let due = Set(dueReviewIds())
+        let learned = root.wordIds.filter { id in
+            guard let c = cards[id] else { return false }
+            return !c.known && c.state.phase != .new
+        }
+        return learned.filter { due.contains($0) } + learned.filter { !due.contains($0) }
+    }
+
+    func vocabulary() -> Set<String> { Set(content.words.map(\.id)) }
+}

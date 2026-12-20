@@ -1,0 +1,103 @@
+# OiOi 根记 · RootMind — XcodeGen project definition
+# Generate: brew install xcodegen && xcodegen generate     (the .xcodeproj is not committed)
+# Same structure as the user's other OiOi apps: XcodeGen + local Swift package for pure logic (tested on Linux too) + fastlane.
+name: RootMind
+
+options:
+  bundleIdPrefix: com.oioiacademy
+  developmentLanguage: zh-Hans
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+packages:
+  RootCore:
+    path: Packages/RootCore
+
+settings:
+  base:
+    MARKETING_VERSION: 0.1.0
+    CURRENT_PROJECT_VERSION: 1
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: Q363G77A3C
+    CODE_SIGN_STYLE: Automatic
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
+  configs:
+    Release:
+      SWIFT_COMPILATION_MODE: wholemodule
+
+targets:
+  RootMind:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: RootMind
+      - path: Config/PrivacyInfo.xcprivacy
+        buildPhase: resources
+    dependencies:
+      - package: RootCore
+        product: RootCore
+    settings:
+      base:
+        PRODUCT_NAME: RootMind
+        PRODUCT_BUNDLE_IDENTIFIER: com.oioiacademy.rootmind
+        INFOPLIST_FILE: Config/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_PREVIEWS: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+
+  RootMindTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: RootMindTests
+    dependencies:
+      - target: RootMind
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.oioiacademy.rootmind.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+
+  RootMindUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: RootMindUITests
+    dependencies:
+      - target: RootMind
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.oioiacademy.rootmind.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        TEST_TARGET_NAME: RootMind
+
+schemes:
+  RootMind:
+    build:
+      targets:
+        RootMind: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: false
+      targets:
+        - RootMindTests
+        - RootMindUITests
+    archive:
+      config: Release

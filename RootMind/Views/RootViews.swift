@@ -1,0 +1,196 @@
+import SwiftUI
+import RootCore
+
+struct RootListView: View {
+    @EnvironmentObject var model: AppModel
+
+    var body: some View {
+        let _ = model.revision
+        let started = model.content.roots.filter { let p = model.rootProgress($0); return p.mastered + p.learning > 0 }.count
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 10) {
+                    Text("学一个根，记一族词。").font(.system(size: 13)).foregroundStyle(Theme.sub)
+                    Text("已开始 \(started) / \(model.content.roots.count) 个词根 · 本版 \(model.content.words.count) 词")
+                        .font(.system(size: 13)).foregroundStyle(Theme.sub)
+                    LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
+                        ForEach(model.content.roots) { root in
+                            NavigationLink(value: root) { RootTile(root: root) }
+                                .buttonStyle(.plain)
+                                .accessibilityIdentifier("root.\(root.id)")
+                        }
+                    }
+                }
+                .padding(.horizontal, 18).padding(.bottom, 16)
+            }
+            .background(Theme.bg)
+            .navigationTitle("词根")
+            .navigationDestination(for: Root.self) { RootTreeView(root: $0) }
+        }
+    }
+}
+
+struct RootTile: View {
+    @EnvironmentObject var model: AppModel
+    let root: Root
+
+    var body: some View {
+        let p = model.rootProgress(root)
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(root.id).font(.system(size: 20, weight: .heavy)).foregroundStyle(Theme.root)
+                Spacer()
+                Text("\(p.mastered + p.learning)/\(p.total)").font(.system(size: 12)).foregroundStyle(Theme.sub)
+            }
+            Text(root.meaning + " · " + root.gloss).font(.system(size: 13, weight: .medium)).foregroundStyle(Theme.ink).lineLimit(1)
+            Text(root.forms.joined(separator: " / ")).font(.system(size: 11)).foregroundStyle(Theme.sub).lineLimit(1)
+            GeometryReader { g in
+                HStack(spacing: 0) {
+                    Rectangle().fill(Theme.green).frame(width: g.size.width * CGFloat(p.mastered) / CGFloat(max(p.total, 1)))
+                    Rectangle().fill(Theme.amber).frame(width: g.size.width * CGFloat(p.learning) / CGFloat(max(p.total, 1)))
+                    Rectangle().fill(Theme.line)
+                }
+                .clipShape(Capsule())
+            }
+            .frame(height: 6)
+        }
+        .padding(12)
+        .background(Color.white, in: RoundedRectangle(cornerRadius: 16))
+        .shadow(color: Theme.ink.opacity(0.06), radius: 8, y: 2)
+    }
+}
+
+/// Word-family tree (mockup s3).
+struct RootTreeView: View {
+    @EnvironmentObject var model: AppModel
+    let root: Root
+    var allowSession = true
+    @State private var session: StudySession?
+    @State private var detail: Word?
+
+    var body: some View {
+        let _ = model.revision
+        let words = root.wordIds.compactMap { model.wordsById[$0] }
+        let shown = Array(words.prefix(12))
+        let learned = model.learnedFamilyIds(root)
+        let dueCount = Set(model.dueReviewIds()).intersection(root.wordIds).count
+        ScrollView {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("学 1 个词根，解锁 \(words.count) 个托福词 · 来源：\(root.origin)").font(.system(size: 13)).foregroundStyle(Theme.sub)
+                tree(shown)
+                    .frame(height: 470)
+                legend
+                if allowSession {
+                    Button(learned.isEmpty ? "先学这一族（\(min(8, words.filter { model.mastery($0.id) == .unlearned }.count)) 个新词）"
+                                           : "这一族一起复习（\(dueCount) 个到期 · 共 \(learned.count) 个已学）") {
+                        session = StudySession(model: model, kind: .family(root.id))
+                    }
+                    .buttonStyle(PrimaryButtonStyle())
+                    .accessibilityIdentifier("tree.review")
+                }
+                Text("全部 \(words.count) 词").font(.system(size: 14, weight: .bold)).foregroundStyle(Theme.ink).padding(.top, 6)
+                VStack(spacing: 0) {
+                    ForEach(words) { w in
+                        Button { detail = w } label: {
+                            HStack {
+                                Circle().fill(Theme.color(for: model.mastery(w.id))).frame(width: 8, height: 8)
+                                Text(w.word).font(.system(size: 15, weight: .semibold)).foregroundStyle(Theme.ink)
+                                Text(w.pos + " " + w.meaning).font(.system(size: 13)).foregroundStyle(Theme.sub).lineLimit(1)
+                                Spacer()
+                                Image(systemName: "chevron.right").font(.system(size: 11)).foregroundStyle(Theme.faint)
+                            }
+                            .padding(.vertical, 10).padding(.horizontal, 12)
+                        }
+                        Divider().padding(.leading, 12)
+                    }
+                }
+                .background(Color.white, in: RoundedRectangle(cornerRadius: 14))
+            }
+            .padding(.horizontal, 18).padding(.bottom, 20)
+        }
+        .background(Theme.bg)
+        .navigationTitle("词族树 · \(root.id)")
+        .navigationBarTitleDisplayMode(.inline)
+        .fullScreenCover(item: $session) { StudySessionView(session: $0) }
+        .sheet(item: $detail) { WordDetailSheet(word: $0) }
+    }
+
+    private func positions(_ n: Int, in size: CGSize) -> [CGPoint] {
+        let c = CGPoint(x: size.width / 2, y: size.height / 2)
+        return (0..<n).map { i in
+            let angle = -Double.pi / 2 + Double(i) / Double(max(n, 1)) * 2 * Double.pi
+            let rx = size.width / 2 - 52, ry = size.height / 2 - 30
+            let wobble = (n > 8 && i % 2 == 1) ? 0.78 : 1.0
+            return CGPoint(x: c.x + CGFloat(cos(angle) * rx * wobble), y: c.y + CGFloat(sin(angle) * ry * wobble))
+        }
+    }
+
+    private func tree(_ words: [Word]) -> some View {
+        GeometryReader { g in
+            let pts = positions(words.count, in: g.size)
+            let c = CGPoint(x: g.size.width / 2, y: g.size.height / 2)
+            ZStack {
+                Path { p in
+                    for pt in pts { p.move(to: c); p.addLine(to: pt) }
+                }
+                .stroke(Color(hex: 0xE2C9B4), lineWidth: 2)
+                VStack(spacing: 2) {
+                    Text(root.id).font(.system(size: 26, weight: .heavy))
+                    Text(root.meaning).font(.system(size: 13))
+                    Text(root.gloss).font(.system(size: 11)).opacity(0.9)
+                }
+                .foregroundStyle(.white)
+                .frame(width: 118, height: 118)
+                .background(Circle().fill(Theme.root).shadow(color: Theme.root.opacity(0.4), radius: 12, y: 6))
+                .position(c)
+                ForEach(Array(words.enumerated()), id: \.offset) { i, w in
+                    node(w).position(pts[i])
+                        .onTapGesture { detail = w }
+                }
+            }
+        }
+    }
+
+    private func node(_ w: Word) -> some View {
+        let m = model.mastery(w.id)
+        let pre = w.morphemes.first { $0.kind == .prefix }
+        let note: String = m == .unlearned ? "未学 · \(short(w.meaning))"
+            : (pre.map { "\($0.text) \(short($0.meaning ?? "")) · \(short(w.meaning))" } ?? short(w.meaning))
+        return VStack(spacing: 1) {
+            Text(w.word).font(.system(size: 13.5, weight: .bold))
+            Text(note).font(.system(size: 10)).foregroundStyle(Theme.sub).lineLimit(1)
+        }
+        .foregroundStyle(m == .unlearned ? Theme.faint : Theme.ink)
+        .padding(.horizontal, 9).padding(.vertical, 6)
+        .background(Color.white, in: RoundedRectangle(cornerRadius: 12))
+        .overlay(
+            RoundedRectangle(cornerRadius: 12)
+                .strokeBorder(Theme.color(for: m), style: StrokeStyle(lineWidth: 2, dash: m == .unlearned ? [4, 3] : []))
+        )
+        .shadow(color: Theme.ink.opacity(0.08), radius: 6, y: 2)
+        .frame(maxWidth: 120)
+    }
+
+    private func short(_ s: String) -> String {
+        let first = s.split(whereSeparator: { "；;，,".contains($0) }).first.map(String.init) ?? s
+        return first.count > 6 ? String(first.prefix(6)) : first
+    }
+
+    private var legend: some View {
+        HStack(spacing: 14) {
+            legendItem(Theme.green, "熟练", dashed: false)
+            legendItem(Theme.amber, "学习中", dashed: false)
+            legendItem(Theme.faint, "未学", dashed: true)
+        }
+        .frame(maxWidth: .infinity)
+    }
+
+    private func legendItem(_ c: Color, _ t: String, dashed: Bool) -> some View {
+        HStack(spacing: 4) {
+            RoundedRectangle(cornerRadius: 3)
+                .strokeBorder(c, style: StrokeStyle(lineWidth: dashed ? 1 : 5, dash: dashed ? [2, 2] : []))
+                .frame(width: 10, height: 10)
+            Text(t).font(.system(size: 11)).foregroundStyle(Theme.sub)
+        }
+    }
+}

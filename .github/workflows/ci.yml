@@ -1,0 +1,92 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+    tags-ignore: ["ios-v*"]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: "macOS runner label (macos-26-intel or macos-26)"
+        required: false
+        default: "macos-26-intel"
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild word bank from sources and compare with the committed JSON
+        run: |
+          sh tools/fetch_data.sh build/data
+          cp RootMind/Resources/rootmind-content.json /tmp/committed.json
+          python3 tools/build_content.py --data build/data
+          cmp RootMind/Resources/rootmind-content.json /tmp/committed.json && echo "content JSON up to date"
+
+  core-linux:
+    runs-on: ubuntu-latest
+    container: swift:6.1
+    steps:
+      - uses: actions/checkout@v4
+      - name: RootCore tests (FSRS, quota, Complete the Words, content validation)
+        working-directory: Packages/RootCore
+        run: swift test
+
+  ios:
+    runs-on: ${{ inputs.runner || 'macos-26-intel' }}
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Install XcodeGen (release zip)
+        run: |
+          curl -fsSL -o /tmp/xcodegen.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip \
+            && unzip -q -o /tmp/xcodegen.zip -d /tmp/xg && sudo cp -R /tmp/xg/xcodegen/* /usr/local/ \
+            && xcodegen --version || brew install xcodegen
+      - name: Generate project
+        run: xcodegen generate
+      - name: Pick + boot simulator
+        id: sim
+        run: |
+          U=$(python3 tools/pick_sim.py)
+          echo "udid=$U" >> "$GITHUB_OUTPUT"
+          xcrun simctl boot "$U" || true
+          xcrun simctl bootstatus "$U" -b
+      - name: Build + unit tests + UI tests (simulator, no signing)
+        env:
+          TEST_RUNNER_SHOT_DIR: ${{ github.workspace }}/build/shots
+        run: |
+          set -o pipefail
+          mkdir -p build/logs build/shots
+          xcodebuild -version
+          xcodebuild test \
+            -project RootMind.xcodeproj -scheme RootMind -configuration Debug \
+            -destination "id=${{ steps.sim.outputs.udid }}" \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            2>&1 | tee build/logs/xcodebuild.log | grep -E "error:|warning: unre|Test Case .*(passed|failed)|Executed|\*\* " || true
+          grep -q "\*\* TEST SUCCEEDED \*\*" build/logs/xcodebuild.log
+      - name: Show compiler / test errors
+        if: failure()
+        run: grep -E "error:|failed|XCTAssert" build/logs/xcodebuild.log | head -n 150 || true
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: build/shots/
+          if-no-files-found: ignore
+      - name: Upload logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-logs
+          path: build/logs/
+          if-no-files-found: ignore
