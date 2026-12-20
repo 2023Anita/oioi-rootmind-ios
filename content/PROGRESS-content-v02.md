@@ -125,3 +125,26 @@ Head 93c368c on content-3500 (pushed; main untouched). Both validators pass (bui
   After that the 1,200-word list is exhausted → regenerate the next list from ECDICT (gre/ielts/cet6 by frequency) to
   continue toward 8,000 (≈3,200 more after the 425). Next file names: 38.txt, noroot-18.txt.
 - Lesson (again): write English examples at 15–20 words; when padding a short example, pad the English AND the 中文 together.
+
+## Session 5 — 2026-12-20 night (CST)
+- Affix-table clean-up (commit 5a70ede): compound / combining elements that had leaked into the prefix or suffix list
+  are now root tokens `[x](义)` (just, juris, ver, aque, anni, manu, main, coni, proli, parti, bank, seismo, topo,
+  anthropo, archaeo, chrono, termino, method, physio, meteoro, pale, onto, loco, arti, magni, plat, oxy, patho, nitro,
+  ideo, nav, pos, priv, pest, hom, demo, bureau, aristo, metro, cosmo, biblio, qual, sacr, hier, patri, sim, atmo,
+  stereo, sun, broad, house, safe; suffix side fic, fact, fest, tect, lat, cip, graph(y), pul, euver, stat, gage, naut,
+  pedia, soph, anthrop, ev, oti, libr, val, edy, point, down, up, back, angul, folio, robe, hydr, amin, ign).
+  ect/icr/aign/agne → grey link letters. ne- → variant of neg- (Latin negative particle ne-/nec-/neg-); sur- = super-
+  everywhere (surrogate re-split su(b)+~r+[rog]); sug/red/rap/ec now carry their base (sub/re/re/ex).
+  Affix list: prefixes 154 → 129 (now 132 after genuine semi-, ambi-, mis- arrived), suffixes 180 → 177.
+  Kept as prefixes on purpose: standard combining-form prefixes (auto bio geo tele micro photo hydro psycho eco aero
+  astro, number prefixes uni bi tri du multi mill cent hemi pan proto, bene male equi homo hetero pen).
+- 425 filtered candidates DONE: 38.txt (+11 family words), noroot-18…22 (+414).
+- New candidate list: sel/next2.tsv (1,600 ECDICT gre/ielts/cet6 by min(frq,bnc), excluding bank + the old reviewed
+  list) → hand/rule-filtered sel/next2_filtered.txt (1,077: dropped basics, UK spellings, names/religion/sex/violence
+  terms, simple -ly adverbs) → sel/next2_remaining.txt = what is still to write (855 after this session).
+  Written from it: 39.txt (+67 family), 40.txt (+66 family), noroot-23 (+87).
+- STATUS end of session 5: head = `git log -1` on content-3500 (pushed; main untouched). Bank 5,018 = 2,938 root-family
+  + 2,080 no-root; roots 406. Tiers L1 2,000 / L2 1,500 / L3 1,518 / L4 0. Spicy 5,018/5,018. Validators 0 problems.
+- NEXT: continue sel/next2_remaining.txt (855) — first pull out family words (many: respectful-type derivatives fit
+  existing roots), then no-root. Next files: 41.txt, noroot-24.txt. After that ≈2,100 more to 8,000 → extend next2
+  beyond 1,600 (same filter). Lesson (3rd time): examples ≥15 words when drafting; lint before build.
