@@ -42,10 +42,23 @@ public struct Root: Codable, Sendable, Hashable, Identifiable {
     public var wordIds: [String]
 }
 
+/// A prefix or suffix. Since content 0.1.0-b2 the bundle carries one entry per (kind, text) with merged meanings,
+/// the base spelling it is a variant of (a-, ac-, af- → ad-), the part of speech a suffix forms, and its words.
+/// The extra fields are optional so an older, un-merged list still decodes; `AffixLibrary` merges either form.
 public struct Affix: Codable, Sendable, Hashable {
     public var kind: String
     public var text: String
     public var meaning: String
+    public var meanings: [String]?
+    public var variantOf: [String]?
+    public var pos: String?
+    public var wordIds: [String]?
+
+    public init(kind: String, text: String, meaning: String, meanings: [String]? = nil, variantOf: [String]? = nil,
+                pos: String? = nil, wordIds: [String]? = nil) {
+        self.kind = kind; self.text = text; self.meaning = meaning
+        self.meanings = meanings; self.variantOf = variantOf; self.pos = pos; self.wordIds = wordIds
+    }
 }
 
 public struct Morpheme: Codable, Sendable, Hashable {
@@ -128,6 +141,20 @@ public enum ContentValidator {
             for wid in r.wordIds where !ids.contains(wid) { p.append("root \(r.id): unknown word \(wid)") }
             let actual = c.words.filter { $0.rootId == r.id }.map(\.id)
             if actual != r.wordIds { p.append("root \(r.id): wordIds out of sync") }
+        }
+        var affixKeys = Set<String>()
+        for a in c.affixes where !affixKeys.insert("\(a.kind):\(a.text)").inserted { p.append("duplicate affix \(a.kind) \(a.text)") }
+        let library = AffixLibrary.entries(c)
+        for e in library where e.wordIds.isEmpty { p.append("affix \(e.id): no words") }
+        for a in c.affixes {
+            if let ids = a.wordIds, let e = library.first(where: { $0.id == "\(a.kind):\(a.text)" }), ids != e.wordIds {
+                p.append("affix \(a.kind) \(a.text): wordIds out of sync")
+            }
+        }
+        for w in c.words {
+            for m in w.morphemes where m.kind == .prefix || m.kind == .suffix {
+                if !affixKeys.contains("\(m.kind.rawValue):\(m.text)") { p.append("\(w.id): affix \(m.text) not in the affix list") }
+            }
         }
         for para in c.paragraphs {
             for wid in para.targetWordIds where !ids.contains(wid) { p.append("paragraph \(para.id): unknown word \(wid)") }

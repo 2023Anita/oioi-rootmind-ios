@@ -374,11 +374,82 @@ def process_line(line, path, line_no, current, seen, words, us, uk, ec):
             })
 
 
+# Assimilated / shortened spellings of a base prefix (a-, ac-, af- … are all ad-). Explicit "（=x）" markers in the
+# morpheme meanings are honoured as well; this map fills in the common cases the splits do not mark.
+VARIANT_OF = {
+    "a": "ad", "ac": "ad", "af": "ad", "ag": "ad", "al": "ad", "an": "ad", "ap": "ad", "ar": "ad", "as": "ad", "at": "ad",
+    "abs": "ab", "col": "com", "cor": "com", "con": "com", "co": "com", "im": "in", "il": "in", "ir": "in",
+    "di": "dis", "dif": "dis", "e": "ex", "ef": "ex", "oc": "ob", "of": "ob", "op": "ob", "o": "ob",
+    "su": "sub", "suc": "sub", "suf": "sub", "sup": "sub", "sus": "sub", "sou": "sub",
+    "tra": "trans", "tran": "trans", "contro": "contra", "pur": "pro",
+}
+VARIANT_RE = re.compile(r"[（(]\s*=\s*([a-z-]+)\s*[)）]")
+POS_NOUN_WORDS = ("名词", "人", "物", "小", "学科", "场所")
+
+
+def suffix_pos(meanings, words_with):
+    """Part of speech a suffix forms: from its meanings (名词 → n., …的 → adj., 使… → v.), else from its words."""
+    out = []
+    for m in meanings:
+        for part in re.split(r"[/；;，,]", m):
+            part = part.strip()
+            tag = None
+            if "形容词" in part or part.endswith("的"):
+                tag = "adj."
+            elif "动词" in part or part.startswith("使"):
+                tag = "v."
+            elif any(k in part for k in POS_NOUN_WORDS):
+                tag = "n."
+            if tag and tag not in out:
+                out.append(tag)
+    if not out and words_with:
+        counts = {}
+        for w in words_with:
+            first = w["pos"].split("/")[0].split("&")[0].strip()
+            counts[first] = counts.get(first, 0) + 1
+        out = [max(sorted(counts), key=lambda k: counts[k])]
+    return "/".join(out) or None
+
+
+def build_affixes(words):
+    """One entry per (kind, text): merged meanings, base spelling it varies from, part of speech, its words."""
+    groups = {}
+    for w in words:
+        for m in w["morphemes"]:
+            if m["kind"] not in (KIND_PREFIX, KIND_SUFFIX):
+                continue
+            g = groups.setdefault((m["kind"], m["text"]), {"meanings": [], "variantOf": [], "wordIds": []})
+            raw = m["meaning"] or ""
+            for v in VARIANT_RE.findall(raw):
+                if v not in g["variantOf"]:
+                    g["variantOf"].append(v)
+            clean = VARIANT_RE.sub("", raw).strip()
+            for part in re.split(r"[；;/]", clean):
+                part = part.strip()
+                if part and part not in g["meanings"]:
+                    g["meanings"].append(part)
+            if w["id"] not in g["wordIds"]:
+                g["wordIds"].append(w["id"])
+    rank = {w["id"]: (w["tier"], w["freqRank"] or 10**9, w["id"]) for w in words}
+    byid = {w["id"]: w for w in words}
+    out = []
+    for (kind, text), g in sorted(groups.items()):
+        base = VARIANT_OF.get(text) if kind == KIND_PREFIX else None
+        if base and base != text and base not in g["variantOf"]:
+            g["variantOf"].append(base)
+        ids = sorted(g["wordIds"], key=lambda i: rank[i])
+        e = {"kind": kind, "text": text, "meaning": "；".join(g["meanings"]), "meanings": g["meanings"],
+             "variantOf": g["variantOf"], "wordIds": ids}
+        if kind == KIND_SUFFIX:
+            e["pos"] = suffix_pos(g["meanings"], [byid[i] for i in ids])
+        out.append(e)
+    return out
+
+
 def finish(args, roots, words, seen):
     paragraphs = parse_paragraphs(set(seen))
     fatal_if_errors()
-    affixes = sorted({(m["kind"], m["text"], m["meaning"]) for w in words for m in w["morphemes"]
-                      if m["kind"] in (KIND_PREFIX, KIND_SUFFIX)})
+    affixes = build_affixes(words)
     doc = {
         "schema": "oioi-rootmind/content", "schemaVersion": 1, "contentVersion": args.version,
         "tiers": [
@@ -398,7 +469,7 @@ def finish(args, roots, words, seen):
             {"id": "usuk", "name": "英美差异", "emoji": "🇬🇧🇺🇸", "available": False},
         ],
         "roots": roots,
-        "affixes": [{"kind": k, "text": t, "meaning": m} for k, t, m in affixes],
+        "affixes": affixes,
         "words": words,
         "paragraphs": paragraphs,
         "credits": CREDITS,

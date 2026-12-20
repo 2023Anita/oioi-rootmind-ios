@@ -12,7 +12,7 @@ final class StudySession: ObservableObject, Identifiable {
         var retry: Bool = false
     }
 
-    enum Kind { case today, family(String), extraNew(Int) }
+    enum Kind { case today, family(String), affix(String), extraNew(Int) }
 
     let id = UUID()
     let kind: Kind
@@ -38,6 +38,15 @@ final class StudySession: ObservableObject, Identifiable {
                 let learned = model.learnedFamilyIds(root)
                 if learned.isEmpty {
                     items = root.wordIds.filter { model.mastery($0) == .unlearned }.prefix(8).map { Item(wordId: $0, isNew: true) }
+                } else {
+                    items = learned.map { Item(wordId: $0, isNew: false) }
+                }
+            }
+        case .affix(let affixId):
+            if let entry = model.affixesById[affixId] {
+                let learned = model.learnedIds(entry.wordIds)
+                if learned.isEmpty {
+                    items = entry.wordIds.filter { model.mastery($0) == .unlearned }.prefix(8).map { Item(wordId: $0, isNew: true) }
                 } else {
                     items = learned.map { Item(wordId: $0, isNew: false) }
                 }

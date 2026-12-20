@@ -1,31 +1,53 @@
 import SwiftUI
 import RootCore
 
+/// 词根 tab: segmented 词根 / 前缀 / 后缀 libraries.
 struct RootListView: View {
+    enum Library: String, CaseIterable, Identifiable {
+        case roots = "词根", prefixes = "前缀", suffixes = "后缀"
+        var id: String { rawValue }
+    }
+
     @EnvironmentObject var model: AppModel
+    @State private var library: Library = .roots
 
     var body: some View {
         let _ = model.revision
-        let started = model.content.roots.filter { let p = model.rootProgress($0); return p.mastered + p.learning > 0 }.count
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 10) {
-                    Text("学一个根，记一族词。").font(.system(size: 13)).foregroundStyle(Theme.sub)
-                    Text("已开始 \(started) / \(model.content.roots.count) 个词根 · 本版 \(model.content.words.count) 词")
-                        .font(.system(size: 13)).foregroundStyle(Theme.sub)
-                    LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
-                        ForEach(model.content.roots) { root in
-                            NavigationLink(value: root) { RootTile(root: root) }
-                                .buttonStyle(.plain)
-                                .accessibilityIdentifier("root.\(root.id)")
-                        }
+                    Picker("词库", selection: $library) {
+                        ForEach(Library.allCases) { Text($0.rawValue).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
+                    .accessibilityIdentifier("lib.segment")
+                    switch library {
+                    case .roots: rootGrid
+                    case .prefixes: AffixListView(kind: .prefix)
+                    case .suffixes: AffixListView(kind: .suffix)
                     }
                 }
                 .padding(.horizontal, 18).padding(.bottom, 16)
             }
             .background(Theme.bg)
-            .navigationTitle("词根")
+            .navigationTitle(library == .roots ? "词根" : library.rawValue)
             .navigationDestination(for: Root.self) { RootTreeView(root: $0) }
+            .navigationDestination(for: AffixEntry.self) { AffixDetailView(entry: $0) }
+        }
+    }
+
+    @ViewBuilder
+    private var rootGrid: some View {
+        let started = model.content.roots.filter { let p = model.rootProgress($0); return p.mastered + p.learning > 0 }.count
+        Text("学一个根，记一族词。").font(.system(size: 13)).foregroundStyle(Theme.sub)
+        Text("已开始 \(started) / \(model.content.roots.count) 个词根 · 本版 \(model.content.words.count) 词")
+            .font(.system(size: 13)).foregroundStyle(Theme.sub)
+        LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
+            ForEach(model.content.roots) { root in
+                NavigationLink(value: root) { RootTile(root: root) }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("root.\(root.id)")
+            }
         }
     }
 }

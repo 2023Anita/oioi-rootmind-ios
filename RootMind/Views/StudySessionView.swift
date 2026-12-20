@@ -6,6 +6,7 @@ struct StudySessionView: View {
     @ObservedObject var session: StudySession
     @Environment(\.dismiss) private var dismiss
     @State private var familyRoot: Root?
+    @State private var affix: AffixEntry?
 
     var body: some View {
         VStack(spacing: 0) {
@@ -20,9 +21,9 @@ struct StudySessionView: View {
                         } else if item.isNew {
                             Chip(text: "🌱 新词")
                         }
-                        WordCardView(word: word, revealed: session.revealed) {
-                            familyRoot = model.rootsById[word.rootId]
-                        }
+                        WordCardView(word: word, revealed: session.revealed,
+                                     onFamily: { familyRoot = model.rootsById[word.rootId] },
+                                     onAffix: { affix = $0 })
                     }
                     .padding(.horizontal, 18).padding(.bottom, 20)
                 }
@@ -35,6 +36,11 @@ struct StudySessionView: View {
         .background(Theme.bg.ignoresSafeArea())
         .sheet(item: $familyRoot) { root in
             NavigationStack { RootTreeView(root: root, allowSession: false) }
+        }
+        .sheet(item: $affix) { entry in
+            // Small sheet: meaning, part of speech (suffixes) and the same-affix words; drag up for the full list.
+            NavigationStack { AffixDetailView(entry: entry, allowSession: false) }
+                .presentationDetents([.medium, .large])
         }
         .onAppear(perform: autoSpeak)
         .onChange(of: session.index) { _, _ in autoSpeak() }

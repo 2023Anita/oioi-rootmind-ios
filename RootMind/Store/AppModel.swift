@@ -17,6 +17,9 @@ final class AppModel: ObservableObject {
     let content: ContentBundle
     let wordsById: [String: Word]
     let rootsById: [String: Root]
+    /// Deduplicated prefix / suffix libraries (RootCore.AffixLibrary), prefixes first, biggest families first.
+    let affixes: [AffixEntry]
+    let affixesById: [String: AffixEntry]
     let container: ModelContainer
     var context: ModelContext { container.mainContext }
     let calendar = StudyCalendar()
@@ -48,6 +51,8 @@ final class AppModel: ObservableObject {
         content = try! ContentBundle.decode(Data(contentsOf: url))
         wordsById = Dictionary(uniqueKeysWithValues: content.words.map { ($0.id, $0) })
         rootsById = Dictionary(uniqueKeysWithValues: content.roots.map { ($0.id, $0) })
+        affixes = AffixLibrary.entries(content)
+        affixesById = Dictionary(uniqueKeysWithValues: affixes.map { ($0.id, $0) })
         try? FileManager.default.createDirectory(at: URL.applicationSupportDirectory, withIntermediateDirectories: true)
         let schema = Schema([CardRecord.self, DayRecord.self, ReviewLog.self])
         let config = ModelConfiguration("RootMind", schema: schema, isStoredInMemoryOnly: inMemory)
@@ -263,13 +268,21 @@ final class AppModel: ObservableObject {
         return (m, l, root.wordIds.count)
     }
 
-    func learnedFamilyIds(_ root: Root) -> [String] {
+    func learnedFamilyIds(_ root: Root) -> [String] { learnedIds(root.wordIds) }
+
+    /// Learned (not placement-skipped) words among `ids`, due ones first.
+    func learnedIds(_ ids: [String]) -> [String] {
         let due = Set(dueReviewIds())
-        let learned = root.wordIds.filter { id in
+        let learned = ids.filter { id in
             guard let c = cards[id] else { return false }
             return !c.known && c.state.phase != .new
         }
         return learned.filter { due.contains($0) } + learned.filter { !due.contains($0) }
+    }
+
+    func affix(for m: Morpheme) -> AffixEntry? {
+        guard m.kind == .prefix || m.kind == .suffix else { return nil }
+        return affixesById["\(m.kind.rawValue):\(m.text)"]
     }
 
     func vocabulary() -> Set<String> { Set(content.words.map(\.id)) }

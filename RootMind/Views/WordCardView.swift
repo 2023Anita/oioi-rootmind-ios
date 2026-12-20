@@ -7,6 +7,8 @@ struct WordCardView: View {
     let word: Word
     var revealed: Bool
     var onFamily: (() -> Void)?
+    /// Tapping a prefix / suffix block opens its affix page (nil = blocks are not tappable).
+    var onAffix: ((AffixEntry) -> Void)? = nil
 
     var body: some View {
         VStack(spacing: 12) {
@@ -20,7 +22,7 @@ struct WordCardView: View {
                 Text("\(word.pos) \(word.meaning)")
                     .font(.system(size: 16, weight: .medium)).foregroundStyle(Theme.ink)
                     .multilineTextAlignment(.center)
-                MorphemeBlocks(morphemes: word.morphemes)
+                MorphemeBlocks(morphemes: word.morphemes, onAffix: affixTap)
                 HStack(spacing: 6) {
                     Text(word.derivation).font(.system(size: 15)).foregroundStyle(Theme.ink)
                     if let root = model.rootsById[word.rootId], let onFamily {
@@ -35,6 +37,13 @@ struct WordCardView: View {
             }
         }
         .frame(maxWidth: .infinity)
+    }
+
+    private var affixTap: ((Morpheme) -> Void)? {
+        guard let onAffix else { return nil }
+        return { m in
+            if let e = model.affix(for: m) { onAffix(e) }
+        }
     }
 
     private var ipaRow: some View {
@@ -104,28 +113,41 @@ struct WordCardView: View {
 struct MorphemeBlocks: View {
     let morphemes: [Morpheme]
     var compact = false
+    var onAffix: ((Morpheme) -> Void)? = nil
 
     var body: some View {
         FlowLayout(spacing: 6, lineSpacing: 6) {
             ForEach(Array(morphemes.enumerated()), id: \.offset) { _, m in
-                if m.kind == .link {
-                    Text(m.text)
-                        .font(.system(size: compact ? 14 : 18, weight: .semibold))
-                        .foregroundStyle(Theme.sub)
-                        .padding(.horizontal, 2).padding(.vertical, compact ? 4 : 10)
+                if let onAffix, m.kind == .prefix || m.kind == .suffix {
+                    Button { onAffix(m) } label: { block(m) }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("chip.\(m.kind.rawValue).\(m.text)")
+                        .accessibilityLabel("\(m.kind == .prefix ? "前缀" : "后缀") \(m.text)，\(m.meaning ?? "")")
                 } else {
-                    VStack(spacing: 1) {
-                        Text(m.text).font(.system(size: compact ? 15 : 22, weight: .bold))
-                        Text(m.meaning ?? "").font(.system(size: compact ? 10 : 12)).lineLimit(1)
-                    }
-                    .foregroundStyle(.white)
-                    .padding(.horizontal, compact ? 8 : 14).padding(.vertical, compact ? 4 : 8)
-                    .background(Theme.color(for: m.kind), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                    block(m)
                 }
             }
         }
         .fixedSize(horizontal: false, vertical: true)
-        .accessibilityElement(children: .combine)
+        .accessibilityElement(children: onAffix == nil ? .combine : .contain)
+    }
+
+    @ViewBuilder
+    private func block(_ m: Morpheme) -> some View {
+        if m.kind == .link {
+            Text(m.text)
+                .font(.system(size: compact ? 14 : 18, weight: .semibold))
+                .foregroundStyle(Theme.sub)
+                .padding(.horizontal, 2).padding(.vertical, compact ? 4 : 10)
+        } else {
+            VStack(spacing: 1) {
+                Text(m.text).font(.system(size: compact ? 15 : 22, weight: .bold))
+                Text(m.meaning ?? "").font(.system(size: compact ? 10 : 12)).lineLimit(1)
+            }
+            .foregroundStyle(.white)
+            .padding(.horizontal, compact ? 8 : 14).padding(.vertical, compact ? 4 : 8)
+            .background(Theme.color(for: m.kind), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+        }
     }
 }
 
@@ -133,13 +155,15 @@ struct MorphemeBlocks: View {
 struct WordDetailSheet: View {
     @EnvironmentObject var model: AppModel
     let word: Word
+    @State private var affix: AffixEntry?
 
     var body: some View {
         NavigationStack {
             ScrollView {
-                WordCardView(word: word, revealed: true, onFamily: nil).padding(18)
+                WordCardView(word: word, revealed: true, onFamily: nil, onAffix: { affix = $0 }).padding(18)
             }
             .background(Theme.bg)
+            .navigationDestination(item: $affix) { AffixDetailView(entry: $0, allowSession: false) }
             .navigationTitle(model.rootsById[word.rootId].map { "词根 \($0.id) · \($0.meaning)" } ?? "")
             .navigationBarTitleDisplayMode(.inline)
         }

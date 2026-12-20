@@ -32,6 +32,38 @@ final class RootMindUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 5))
     }
 
+    func testAffixLibraryAndChipTap() {
+        let app = launch(seed: false)
+        app.tabBars.buttons["词根"].tap()
+        let seg = app.segmentedControls.buttons["后缀"]
+        XCTAssertTrue(seg.waitForExistence(timeout: 15))
+        seg.tap()
+        let ion = app.buttons["affix.suffix:ion"]
+        XCTAssertTrue(ion.waitForExistence(timeout: 5))
+        ion.tap()
+        XCTAssertTrue(app.buttons["affix.review"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["构成 名词 n."].exists)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+
+        // Study card: tapping a prefix / suffix block opens its affix page.
+        app.tabBars.buttons["今日"].tap()
+        let start = app.buttons["today.start"]
+        XCTAssertTrue(start.waitForExistence(timeout: 5))
+        start.tap()
+        let chip = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "chip.")).firstMatch
+        var tries = 0
+        while !chip.waitForExistence(timeout: 2) && tries < 8 {
+            let good = app.buttons["grade.3"]
+            if good.exists { good.tap() } else if app.buttons["session.reveal"].exists { app.buttons["session.reveal"].tap() }
+            tries += 1
+        }
+        XCTAssertTrue(chip.exists)
+        chip.tap()
+        let title = app.navigationBars.matching(NSPredicate(format: "identifier CONTAINS %@", " · ")).firstMatch
+        XCTAssertTrue(title.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["affix.review"].exists) // no nested session from inside a session
+    }
+
     /// Saves App Store-style screenshots when SHOT_DIR is set (CI passes TEST_RUNNER_SHOT_DIR).
     func testCaptureScreenshots() throws {
         let dir = ProcessInfo.processInfo.environment["SHOT_DIR"] ?? ""
@@ -53,6 +85,22 @@ final class RootMindUITests: XCTestCase {
         spect.tap()
         XCTAssertTrue(app.buttons["tree.review"].waitForExistence(timeout: 5))
         shot(app, "3-tree", dir)
+
+        // Prefix / suffix libraries (词根 tab → segmented control).
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        let prefixSeg = app.segmentedControls.buttons["前缀"]
+        XCTAssertTrue(prefixSeg.waitForExistence(timeout: 5))
+        prefixSeg.tap()
+        let inPrefix = app.buttons["affix.prefix:in"]
+        XCTAssertTrue(inPrefix.waitForExistence(timeout: 5))
+        shot(app, "7-prefix-list", dir)
+        inPrefix.tap()
+        XCTAssertTrue(app.buttons["affix.review"].waitForExistence(timeout: 5))
+        shot(app, "8-prefix-detail", dir)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.segmentedControls.buttons["后缀"].tap()
+        XCTAssertTrue(app.buttons["affix.suffix:ion"].waitForExistence(timeout: 5))
+        shot(app, "9-suffix-list", dir)
 
         app.tabBars.buttons["题型"].tap()
         let para = app.buttons["para.p01"]

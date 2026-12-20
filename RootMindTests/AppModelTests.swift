@@ -83,4 +83,17 @@ final class AppModelTests: XCTestCase {
         XCTAssertEqual(m.baseline, 40)
         XCTAssertEqual(m.today.newLearned, 0)
     }
+
+    func testAffixLibraryAndAffixSession() {
+        let m = makeModel()
+        let a = m.affixes.filter { $0.kind == .prefix && $0.text == "a" }
+        XCTAssertEqual(a.count, 1)
+        let inPrefix = m.affixesById["prefix:in"]!
+        let inspect = m.wordsById["inspect"]!
+        XCTAssertEqual(m.affix(for: inspect.morphemes[0])?.id, "prefix:in")
+        XCTAssertNil(m.affix(for: inspect.morphemes[1])) // the root block is not an affix
+        let s = StudySession(model: m, kind: .affix(inPrefix.id))
+        XCTAssertEqual(s.plannedNew, min(8, inPrefix.wordIds.count))
+        XCTAssertTrue(s.queue.allSatisfy { inPrefix.wordIds.contains($0.wordId) })
+    }
 }
