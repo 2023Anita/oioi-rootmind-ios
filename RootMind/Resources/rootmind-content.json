@@ -133,7 +133,15 @@
     "respectable",
     "respectful",
     "respite",
-    "auspices"
+    "auspices",
+    "retrospective",
+    "prospectus",
+    "prospector",
+    "irrespective",
+    "disrespect",
+    "disrespectful",
+    "despicable",
+    "spectral"
    ]
   },
   {
@@ -594,7 +602,13 @@
     "exceedingly",
     "inaccessible",
     "microprocessor",
-    "ancestry"
+    "ancestry",
+    "ancestral",
+    "accede",
+    "cessation",
+    "antecedent",
+    "secede",
+    "cede"
    ]
   },
   {
@@ -708,7 +722,17 @@
     "receptive",
     "inception",
     "deceptive",
-    "caption"
+    "caption",
+    "misconception",
+    "captivity",
+    "perceptive",
+    "inconceivable",
+    "perceptual",
+    "susceptibility",
+    "precept",
+    "captivate",
+    "receptacle",
+    "incipient"
    ]
   },
   {
@@ -1171,7 +1195,16 @@
     "substantiate",
     "overstate",
     "stationery",
-    "ecstatic"
+    "ecstatic",
+    "irresistible",
+    "coexist",
+    "superstition",
+    "superstitious",
+    "destitute",
+    "restitution",
+    "reconstitute",
+    "subsist",
+    "institutionalize"
    ]
   },
   {
@@ -1822,7 +1855,12 @@
     "deserve",
     "reservation",
     "observer",
-    "conservatory"
+    "conservatory",
+    "conservatism",
+    "conservationist",
+    "observance",
+    "disservice",
+    "preservative"
    ]
   },
   {
@@ -2656,7 +2694,12 @@
     "enterprise",
     "imprisonment",
     "imprison",
-    "apprehensive"
+    "apprehensive",
+    "incomprehensible",
+    "comprehensible",
+    "apprehend",
+    "reprehensible",
+    "reprisal"
    ]
   },
   {
@@ -2702,7 +2745,9 @@
     "probation",
     "probability",
     "disapproval",
-    "waterproof"
+    "waterproof",
+    "improbable",
+    "disprove"
    ]
   },
   {
@@ -2959,7 +3004,8 @@
     "corps",
     "corpse",
     "corpus",
-    "corporal"
+    "corporal",
+    "incorporation"
    ]
   },
   {
@@ -3570,7 +3616,8 @@
     "void",
     "unavoidable",
     "devoid",
-    "vanity"
+    "vanity",
+    "avoidance"
    ]
   },
   {
@@ -4123,7 +4170,9 @@
     "catalyst",
     "analytical",
     "analyst",
-    "paralysis"
+    "paralysis",
+    "psychoanalysis",
+    "analytic"
    ]
   },
   {
@@ -4320,7 +4369,9 @@
     "confession",
     "profession",
     "professional",
-    "professor"
+    "professor",
+    "profess",
+    "professionalism"
    ]
   },
   {
@@ -4741,7 +4792,8 @@
     "declare",
     "declaration",
     "clear",
-    "clearance"
+    "clearance",
+    "clarification"
    ]
   },
   {
@@ -4914,7 +4966,9 @@
     "praise",
     "depreciate",
     "appraisal",
-    "appraise"
+    "appraise",
+    "depreciation",
+    "appreciable"
    ]
   },
   {
@@ -5296,7 +5350,12 @@
     "parenthesis",
     "theme",
     "hypothetical",
-    "synthesize"
+    "synthesize",
+    "hypothesize",
+    "synthesizer",
+    "antithesis",
+    "epithet",
+    "photosynthesis"
    ]
   },
   {
@@ -5984,7 +6043,9 @@
    "wordIds": [
     "calculate",
     "calculation",
-    "calcium"
+    "calcium",
+    "calculator",
+    "calculus"
    ]
   },
   {
@@ -7077,7 +7138,9 @@
    "wordIds": [
     "personality",
     "personnel",
-    "interpersonal"
+    "interpersonal",
+    "impersonal",
+    "personification"
    ]
   },
   {
@@ -8271,6 +8334,7 @@
     "ascribe",
     "ascent",
     "paramount",
+    "avoidance",
     "ascend",
     "unavoidable",
     "agreeable",
@@ -8374,6 +8438,7 @@
     "acquaint",
     "inaccessible",
     "acclaim",
+    "accede",
     "accredit"
    ]
   },
@@ -8564,6 +8629,7 @@
     "anonymous",
     "anonymity",
     "anecdote",
+    "ancestral",
     "ancestry",
     "anarchy"
    ]
@@ -8583,7 +8649,21 @@
     "analyze",
     "analogy",
     "analytical",
-    "analogous"
+    "analogous",
+    "psychoanalysis",
+    "analytic"
+   ]
+  },
+  {
+   "kind": "prefix",
+   "text": "ante",
+   "meaning": "在前",
+   "meanings": [
+    "在前"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "antecedent"
    ]
   },
   {
@@ -8602,7 +8682,8 @@
     "anticipate",
     "anticipation",
     "antisocial",
-    "antidote"
+    "antidote",
+    "antithesis"
    ]
   },
   {
@@ -8651,7 +8732,9 @@
     "appetizer",
     "approximate",
     "apprehensive",
-    "appraise"
+    "appraise",
+    "apprehend",
+    "appreciable"
    ]
   },
   {
@@ -8897,9 +8980,10 @@
   {
    "kind": "prefix",
    "text": "co",
-   "meaning": "一起",
+   "meaning": "一起；共同",
    "meanings": [
-    "一起"
+    "一起",
+    "共同"
    ],
    "variantOf": [
     "com",
@@ -8917,7 +9001,8 @@
     "coincidence",
     "coefficient",
     "coordination",
-    "cohesion"
+    "cohesion",
+    "coexist"
    ]
   },
   {
@@ -9045,8 +9130,10 @@
     "incompetent",
     "compress",
     "complexion",
+    "incomprehensible",
     "compulsion",
-    "commotion"
+    "commotion",
+    "comprehensible"
    ]
   },
   {
@@ -9191,7 +9278,9 @@
     "congestion",
     "conformity",
     "conservatory",
+    "conservatism",
     "concur",
+    "misconception",
     "containment",
     "conspire",
     "conclusive",
@@ -9207,10 +9296,13 @@
     "consign",
     "condone",
     "concise",
+    "inconceivable",
     "converse",
     "contagious",
+    "conservationist",
     "confluence",
     "conjecture",
+    "reconstitute",
     "convoluted",
     "condescend"
    ]
@@ -9410,6 +9502,7 @@
     "denomination",
     "defer",
     "derivative",
+    "depreciation",
     "depress",
     "deflect",
     "defiance",
@@ -9429,6 +9522,8 @@
     "deviate",
     "devolve",
     "derivation",
+    "despicable",
+    "destitute",
     "derogatory",
     "delude",
     "dejected",
@@ -9579,8 +9674,12 @@
     "discernible",
     "disband",
     "dissect",
+    "disprove",
+    "disrespect",
+    "disservice",
     "dissenter",
     "dissection",
+    "disrespectful",
     "distend"
    ]
   },
@@ -9815,13 +9914,15 @@
   {
    "kind": "prefix",
    "text": "epi",
-   "meaning": "在…之上",
+   "meaning": "在…之上；在上",
    "meanings": [
-    "在…之上"
+    "在…之上",
+    "在上"
    ],
    "variantOf": [],
    "wordIds": [
-    "epidemic"
+    "epidemic",
+    "epithet"
    ]
   },
   {
@@ -9915,6 +10016,7 @@
     "expansive",
     "extinct",
     "exceedingly",
+    "coexist",
     "excavate",
     "expulsion",
     "exemplary",
@@ -10046,6 +10148,7 @@
    "wordIds": [
     "hypothesis",
     "hypothetical",
+    "hypothesize",
     "hypocrisy",
     "hypothermia"
    ]
@@ -10133,7 +10236,9 @@
     "impending",
     "improvise",
     "impede",
+    "impersonal",
     "impart",
+    "improbable",
     "imprint",
     "impediment",
     "impartial",
@@ -10299,6 +10404,7 @@
     "indicative",
     "infirmary",
     "inadvertently",
+    "incorporation",
     "inscribe",
     "infusion",
     "insolvency",
@@ -10306,6 +10412,7 @@
     "ingenious",
     "insistent",
     "intrude",
+    "incomprehensible",
     "reinstate",
     "ingenuity",
     "involuntary",
@@ -10318,8 +10425,10 @@
     "innumerable",
     "inconvenient",
     "inaccessible",
+    "institutionalize",
     "infinity",
     "incite",
+    "inconceivable",
     "incense",
     "incline",
     "influenza",
@@ -10330,6 +10439,7 @@
     "induct",
     "insoluble",
     "insatiable",
+    "incipient",
     "invert",
     "inflection",
     "infirm"
@@ -10441,7 +10551,9 @@
     "irrelevant",
     "irregular",
     "irresponsible",
+    "irresistible",
     "irregularity",
+    "irrespective",
     "irrevocable"
    ]
   },
@@ -10533,6 +10645,7 @@
    "variantOf": [],
    "wordIds": [
     "misunderstand",
+    "misconception",
     "mischief",
     "misuse"
    ]
@@ -10662,6 +10775,7 @@
     "obstruct",
     "obliterate",
     "obtainable",
+    "observance",
     "unobtrusive"
    ]
   },
@@ -10885,7 +10999,9 @@
     "pertinent",
     "permissible",
     "perjury",
+    "perceptive",
     "pervade",
+    "perceptual",
     "pertain",
     "persecute",
     "perpendicular",
@@ -10915,7 +11031,8 @@
    ],
    "variantOf": [],
    "wordIds": [
-    "photograph"
+    "photograph",
+    "photosynthesis"
    ]
   },
   {
@@ -11032,7 +11149,9 @@
     "prerequisite",
     "predictive",
     "pretext",
-    "predictability"
+    "precept",
+    "predictability",
+    "preservative"
    ]
   },
   {
@@ -11103,6 +11222,7 @@
     "prominence",
     "pronunciation",
     "prosper",
+    "professionalism",
     "improvise",
     "proxy",
     "pronoun",
@@ -11111,15 +11231,18 @@
     "proficiency",
     "disproportionate",
     "projector",
+    "profess",
     "proclamation",
     "propulsion",
     "propensity",
     "microprocessor",
     "counterproductive",
     "protrude",
+    "prospectus",
     "proverb",
     "unproductive",
     "projectile",
+    "prospector",
     "protract"
    ]
   },
@@ -11146,7 +11269,8 @@
    "wordIds": [
     "psychological",
     "psychology",
-    "psychologist"
+    "psychologist",
+    "psychoanalysis"
    ]
   },
   {
@@ -11372,6 +11496,7 @@
     "rejoin",
     "replica",
     "renovate",
+    "irresistible",
     "recourse",
     "refinery",
     "recur",
@@ -11404,11 +11529,19 @@
     "repress",
     "relapse",
     "retract",
+    "irrespective",
     "retainer",
+    "disrespect",
     "regenerate",
+    "reprisal",
+    "restitution",
+    "reconstitute",
     "repulsive",
+    "disrespectful",
     "retinue",
     "respiration",
+    "reprehensible",
+    "receptacle",
     "irrevocable",
     "recluse",
     "refraction"
@@ -11438,7 +11571,8 @@
    ],
    "variantOf": [],
    "wordIds": [
-    "retrospect"
+    "retrospect",
+    "retrospective"
    ]
   },
   {
@@ -11462,6 +11596,7 @@
     "seduce",
     "secretive",
     "seclusion",
+    "secede",
     "seclude"
    ]
   },
@@ -11548,7 +11683,8 @@
     "submerge",
     "subversive",
     "substantiate",
-    "subvert"
+    "subvert",
+    "subsist"
    ]
   },
   {
@@ -11656,7 +11792,9 @@
     "supersede",
     "supernova",
     "superficially",
-    "superfluous"
+    "superstition",
+    "superfluous",
+    "superstitious"
    ]
   },
   {
@@ -11697,6 +11835,7 @@
     "suspend",
     "suspension",
     "susceptible",
+    "susceptibility",
     "sustenance"
    ]
   },
@@ -11735,7 +11874,9 @@
     "synthesis",
     "synthetic",
     "synonym",
-    "synthesize"
+    "synthesize",
+    "synthesizer",
+    "photosynthesis"
    ]
   },
   {
@@ -12009,14 +12150,18 @@
     "unavoidable",
     "agreeable",
     "disposable",
+    "improbable",
     "adjustable",
     "innumerable",
+    "inconceivable",
     "measurable",
     "justifiable",
     "obtainable",
     "adaptable",
     "sociable",
     "insatiable",
+    "appreciable",
+    "despicable",
     "irrevocable"
    ],
    "pos": "adj."
@@ -12075,7 +12220,8 @@
    "wordIds": [
     "miracle",
     "spectacle",
-    "tentacle"
+    "tentacle",
+    "receptacle"
    ],
    "pos": "n."
   },
@@ -12375,7 +12521,10 @@
     "municipality",
     "generalization",
     "intentional",
+    "professionalism",
+    "impersonal",
     "intellectually",
+    "ancestral",
     "phenomenal",
     "multilateral",
     "unilateral",
@@ -12398,14 +12547,18 @@
     "radial",
     "antisocial",
     "impartial",
+    "institutionalize",
     "habitual",
     "superficially",
     "penalize",
     "immortal",
+    "perceptual",
     "symmetrical",
+    "spectral",
     "cyclical",
     "immortality",
     "naturalistic",
+    "reprisal",
     "sectional",
     "geothermal",
     "asymmetrical",
@@ -12486,8 +12639,10 @@
     "endurance",
     "ordinance",
     "accordance",
+    "avoidance",
     "defiance",
     "ordnance",
+    "observance",
     "sustenance"
    ],
    "pos": "n."
@@ -12870,6 +13025,7 @@
     "proliferate",
     "illiterate",
     "animate",
+    "captivate",
     "inundate",
     "inanimate",
     "regenerate",
@@ -13054,6 +13210,9 @@
     "consolidation",
     "agitation",
     "generalization",
+    "clarification",
+    "incorporation",
+    "depreciation",
     "dissertation",
     "assimilation",
     "authorization",
@@ -13065,8 +13224,10 @@
     "proclamation",
     "ratification",
     "urbanization",
+    "cessation",
     "derivation",
     "vindication",
+    "personification",
     "respiration"
    ],
    "pos": "n."
@@ -13540,6 +13701,8 @@
     "intermittent",
     "deficient",
     "nascent",
+    "incipient",
+    "antecedent",
     "malevolent",
     "sentient"
    ],
@@ -13651,6 +13814,7 @@
     "stockholder",
     "retainer",
     "dissenter",
+    "synthesizer",
     "beholder"
    ],
    "pos": "n./v."
@@ -13813,7 +13977,8 @@
     "respectful",
     "plentiful",
     "wasteful",
-    "resentful"
+    "resentful",
+    "disrespectful"
    ],
    "pos": "adj."
   },
@@ -13942,11 +14107,15 @@
     "incompatible",
     "irresponsible",
     "negligible",
+    "irresistible",
+    "incomprehensible",
     "permissible",
     "convertible",
     "audible",
     "inaccessible",
-    "discernible"
+    "discernible",
+    "comprehensible",
+    "reprehensible"
    ],
    "pos": "adj."
   },
@@ -14021,6 +14190,7 @@
     "majestic",
     "emphatic",
     "endemic",
+    "analytic",
     "phonetic",
     "pandemic",
     "naturalistic",
@@ -14070,7 +14240,8 @@
     "injustice",
     "noticeable",
     "novice",
-    "malpractice"
+    "malpractice",
+    "disservice"
    ],
    "pos": "n."
   },
@@ -14633,6 +14804,7 @@
     "caption",
     "digestion",
     "infusion",
+    "misconception",
     "complexion",
     "compulsion",
     "traction",
@@ -14651,10 +14823,12 @@
     "delusion",
     "allusion",
     "evasion",
+    "superstition",
     "commotion",
     "corrosion",
     "abstention",
     "affliction",
+    "restitution",
     "dissection",
     "inflection",
     "seclusion",
@@ -14732,8 +14906,11 @@
     "diagnosis",
     "thesis",
     "synthesis",
+    "psychoanalysis",
     "paralysis",
-    "parenthesis"
+    "antithesis",
+    "parenthesis",
+    "photosynthesis"
    ],
    "pos": "n."
   },
@@ -14815,6 +14992,8 @@
     "skepticism",
     "feminism",
     "patriotism",
+    "professionalism",
+    "conservatism",
     "microorganism"
    ],
    "pos": "n."
@@ -14852,7 +15031,8 @@
     "linguist",
     "colonist",
     "naturalist",
-    "ecologist"
+    "ecologist",
+    "conservationist"
    ],
    "pos": "n."
   },
@@ -15071,6 +15251,7 @@
     "irregularity",
     "ingenuity",
     "regularity",
+    "captivity",
     "fidelity",
     "parity",
     "propensity",
@@ -15078,6 +15259,7 @@
     "relativity",
     "animosity",
     "immortality",
+    "susceptibility",
     "predictability"
    ],
    "pos": "n."
@@ -15189,6 +15371,7 @@
     "affective",
     "instinctive",
     "intuitive",
+    "retrospective",
     "expansive",
     "captive",
     "attentive",
@@ -15202,6 +15385,7 @@
     "conducive",
     "apprehensive",
     "subversive",
+    "perceptive",
     "assertive",
     "repressive",
     "secretive",
@@ -15209,9 +15393,11 @@
     "exhaustive",
     "counterproductive",
     "adhesive",
+    "irrespective",
     "unproductive",
     "repulsive",
     "corrosive",
+    "preservative",
     "introspective",
     "unobtrusive",
     "plaintive"
@@ -15259,12 +15445,14 @@
     "categorize",
     "memorize",
     "visualize",
+    "hypothesize",
     "publicize",
     "revitalize",
     "generalize",
     "privatize",
     "synthesize",
     "sympathize",
+    "institutionalize",
     "penalize"
    ],
    "pos": "v."
@@ -15803,6 +15991,7 @@
     "inventor",
     "doctorate",
     "semiconductor",
+    "calculator",
     "tenor",
     "precursor",
     "rigor",
@@ -15811,7 +16000,8 @@
     "microprocessor",
     "inhibitor",
     "victorious",
-    "clamor"
+    "clamor",
+    "prospector"
    ],
    "pos": "n."
   },
@@ -15936,6 +16126,7 @@
     "heterogeneous",
     "populous",
     "superfluous",
+    "superstitious",
     "credulous"
    ],
    "pos": "adj."
@@ -16453,7 +16644,9 @@
     "radius",
     "corpus",
     "genus",
-    "locus"
+    "locus",
+    "prospectus",
+    "calculus"
    ],
    "pos": "n."
   },
@@ -16470,7 +16663,9 @@
     "institute",
     "constitute",
     "statute",
-    "substitute"
+    "substitute",
+    "reconstitute",
+    "destitute"
    ],
    "pos": "v."
   },
@@ -58458,7 +58653,7 @@
    "ipaUS": "ˈsɪnəˌnɪm",
    "ipaUK": "ˈsɪnənɪm",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10840,
    "tags": [
     "toefl",
@@ -162047,7 +162242,7 @@
    "ipaUS": "ˈreɪdiəl",
    "ipaUK": "ˈreɪdɪəl",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10826,
    "tags": [
     "cet6"
@@ -168885,7 +169080,7 @@
    "ipaUS": "səˈpinə",
    "ipaUK": "səbˈpiːnə",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10846,
    "tags": [
     "gre"
@@ -168928,7 +169123,7 @@
    "ipaUS": "dɪˈvaʊt",
    "ipaUK": "dɪˈvaʊt",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10858,
    "tags": [
     "toefl",
@@ -168967,7 +169162,7 @@
    "ipaUS": "ˈliʃ",
    "ipaUK": "ˈliːʃ",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10882,
    "tags": [
     "toefl",
@@ -172605,6 +172800,3129 @@
    "tier": 4,
    "freqRank": 10964,
    "tags": [],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "irresistible",
+   "word": "irresistible",
+   "pos": "adj.",
+   "meaning": "无法抗拒的",
+   "rootId": "sist",
+   "morphemes": [
+    {
+     "text": "ir",
+     "kind": "prefix",
+     "meaning": "不（=in）"
+    },
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "sist",
+     "kind": "root",
+     "meaning": "站立"
+    },
+    {
+     "text": "ible",
+     "kind": "suffix",
+     "meaning": "能…的"
+    }
+   ],
+   "derivation": "站着顶不住的",
+   "mnemonic": {
+    "text": "resist（拉丁 resistere“站住抵抗”：re- + sistere）前加 in-“不”+ -ible。",
+    "homophone": false
+   },
+   "spicyMnemonic": "顶不住（ir+re+sist）：他说你的笑容 irresistible，其实他说的是你手里那盒炸鸡。",
+   "example": {
+    "en": "The smell of fresh coffee in the morning is irresistible to many office workers.",
+    "zh": "清晨新鲜咖啡的香气让许多上班族无法抗拒。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˌɪrɪˈzɪstəbəl",
+   "ipaUK": "ˌɪrɪˈzɪstəbl",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 8738,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "coexist",
+   "word": "coexist",
+   "pos": "v.",
+   "meaning": "共存",
+   "rootId": "sist",
+   "morphemes": [
+    {
+     "text": "co",
+     "kind": "prefix",
+     "meaning": "共同（=con）"
+    },
+    {
+     "text": "ex",
+     "kind": "prefix",
+     "meaning": "向外"
+    },
+    {
+     "text": "ist",
+     "kind": "root",
+     "meaning": "站立"
+    }
+   ],
+   "derivation": "一起站出来（存在）",
+   "mnemonic": {
+    "text": "co-“共同”+ exist（拉丁 exsistere：ex- + sistere“站”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "共存（co+ex+ist）：你和他的游戏机在家中 coexist——前提是它不在你追剧时响。",
+   "example": {
+    "en": "Lions and hyenas coexist on the same plains but often fight over food.",
+    "zh": "狮子和鬣狗在同一片草原上共存，但常为食物争斗。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˌkoʊəgˈzɪst",
+   "ipaUK": "ˌkəʊɪgˈzɪst",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 9957,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "superstition",
+   "word": "superstition",
+   "pos": "n.",
+   "meaning": "迷信",
+   "rootId": "sist",
+   "morphemes": [
+    {
+     "text": "super",
+     "kind": "prefix",
+     "meaning": "在上"
+    },
+    {
+     "text": "stit",
+     "kind": "root",
+     "meaning": "站立"
+    },
+    {
+     "text": "ion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "站在（理性）之上的东西",
+   "mnemonic": {
+    "text": "拉丁 superstitio（superstare“站在上面”：super- + stare）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "站在上面（super+stit）：他有个 superstition——穿红袜子打游戏必赢，袜子已三周没洗。",
+   "example": {
+    "en": "According to an old superstition, breaking a mirror brings seven years of bad luck.",
+    "zh": "根据一个古老的迷信说法，打碎镜子会带来七年厄运。",
+    "subject": "人类学"
+   },
+   "ipaUS": "ˌsupɚˈstɪʃən",
+   "ipaUK": "ˌsjuːpəˈstɪʃən",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 11572,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "superstitious",
+   "word": "superstitious",
+   "pos": "adj.",
+   "meaning": "迷信的",
+   "rootId": "sist",
+   "morphemes": [
+    {
+     "text": "super",
+     "kind": "prefix",
+     "meaning": "在上"
+    },
+    {
+     "text": "stit",
+     "kind": "root",
+     "meaning": "站立"
+    },
+    {
+     "text": "i",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ous",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "信“凌驾理性之物”的",
+   "mnemonic": {
+    "text": "superstition + -ious。",
+    "homophone": false
+   },
+   "spicyMnemonic": "迷信（super+stit）：考试前他 superstitious 到不洗头，说怕“洗掉知识”。",
+   "example": {
+    "en": "Some superstitious sailors still refuse to start a long voyage on a Friday or on the thirteenth.",
+    "zh": "一些迷信的水手至今仍拒绝在星期五或十三号开始远航。",
+    "subject": "人类学"
+   },
+   "ipaUS": "ˌsupɚˈstɪʃəs",
+   "ipaUK": "ˌsjuːpəˈstɪʃəs",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14286,
+   "tags": [],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "destitute",
+   "word": "destitute",
+   "pos": "adj.",
+   "meaning": "赤贫的",
+   "rootId": "sist",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "向下；离开"
+    },
+    {
+     "text": "stit",
+     "kind": "root",
+     "meaning": "站立"
+    },
+    {
+     "text": "ute",
+     "kind": "suffix",
+     "meaning": "动词词尾"
+    }
+   ],
+   "derivation": "被放下不管的",
+   "mnemonic": {
+    "text": "拉丁 destitutus“被抛弃的”（destituere：de- + statuere“放置”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "被丢下（de+stit）：月底他自称 destitute，晚上却点了份豪华外卖。",
+   "example": {
+    "en": "The charity provides food and shelter for destitute families who have lost their homes.",
+    "zh": "这家慈善机构为失去家园的赤贫家庭提供食物和住所。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈdɛstəˌtut",
+   "ipaUK": "ˈdestɪtjuːt",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 16544,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "restitution",
+   "word": "restitution",
+   "pos": "n.",
+   "meaning": "归还；赔偿",
+   "rootId": "sist",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "stit",
+     "kind": "root",
+     "meaning": "站立"
+    },
+    {
+     "text": "ut",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "重新立起来 → 恢复原状",
+   "mnemonic": {
+    "text": "拉丁 restitutio（restituere：re- + statuere“立”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "恢复原状（re+stit）：他吃了你的蛋糕，restitution 是买两块——还得是你最喜欢的那家。",
+   "example": {
+    "en": "The court ordered the company to pay restitution to the families who had lost money.",
+    "zh": "法院责令该公司向损失钱财的家庭作出赔偿。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˌrɛstɪˈtuʃən",
+   "ipaUK": "ˌrestɪˈtjuːʃən",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 15053,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "reconstitute",
+   "word": "reconstitute",
+   "pos": "v.",
+   "meaning": "重组；（加水）还原",
+   "rootId": "sist",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "con",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "stit",
+     "kind": "root",
+     "meaning": "站立"
+    },
+    {
+     "text": "ute",
+     "kind": "suffix",
+     "meaning": "动词词尾"
+    }
+   ],
+   "derivation": "重新建立起来",
+   "mnemonic": {
+    "text": "re-“再”+ constitute（拉丁 constituere：con- + statuere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "重新建立（re+con+stit）：每次吵完架，你们的关系都要靠一顿火锅 reconstitute。",
+   "example": {
+    "en": "Dried milk can be reconstituted by adding the correct amount of warm water.",
+    "zh": "奶粉加入适量温水就能还原成牛奶。",
+    "subject": "化学"
+   },
+   "ipaUS": "riˈkɑnstəˌtut",
+   "ipaUK": "ˌriːˈkɒnstɪtjuːt",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 15147,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "subsist",
+   "word": "subsist",
+   "pos": "v.",
+   "meaning": "维持生活",
+   "rootId": "sist",
+   "morphemes": [
+    {
+     "text": "sub",
+     "kind": "prefix",
+     "meaning": "在下"
+    },
+    {
+     "text": "sist",
+     "kind": "root",
+     "meaning": "站立"
+    }
+   ],
+   "derivation": "在下面撑住",
+   "mnemonic": {
+    "text": "拉丁 subsistere“支撑、维持”：sub- + sistere。",
+    "homophone": false
+   },
+   "spicyMnemonic": "撑住（sub+sist）：他月底只能 subsist on 泡面——直到你“顺路”带了份烧烤。",
+   "example": {
+    "en": "Many families in the dry region subsist on small crops of corn and beans.",
+    "zh": "干旱地区的许多家庭靠少量玉米和豆子维持生活。",
+    "subject": "农业"
+   },
+   "ipaUS": "səbˈsɪst",
+   "ipaUK": "səbˈsɪst",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 17205,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "institutionalize",
+   "word": "institutionalize",
+   "pos": "v.",
+   "meaning": "使制度化",
+   "rootId": "sist",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "stit",
+     "kind": "root",
+     "meaning": "站立"
+    },
+    {
+     "text": "ut",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ion",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    },
+    {
+     "text": "ize",
+     "kind": "suffix",
+     "meaning": "使…化"
+    }
+   ],
+   "derivation": "立成制度",
+   "mnemonic": {
+    "text": "institution（拉丁 instituere“设立”：in- + statuere）+ -alize。",
+    "homophone": false
+   },
+   "spicyMnemonic": "立成制度（in+stit）：你们把“周五火锅夜”institutionalize 了，雷打不动。",
+   "example": {
+    "en": "The country has institutionalized free health checks for every child under six.",
+    "zh": "该国已把六岁以下儿童免费体检制度化。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˌɪnstɪˈtuʃənəˌlaɪz",
+   "ipaUK": "ˌɪnstɪˈtjuːʃənəlaɪz",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 11149,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "profess",
+   "word": "profess",
+   "pos": "v.",
+   "meaning": "声称；公开表明",
+   "rootId": "fess",
+   "morphemes": [
+    {
+     "text": "pro",
+     "kind": "prefix",
+     "meaning": "向前"
+    },
+    {
+     "text": "fess",
+     "kind": "root",
+     "meaning": "承认；说"
+    }
+   ],
+   "derivation": "当众承认",
+   "mnemonic": {
+    "text": "拉丁 professus（profiteri：pro-“公开”+ fateri“承认”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "公开承认（pro+fess）：他在你朋友面前 profess 爱意，转头就问你“她们走了没”。",
+   "example": {
+    "en": "The politician professed great love for the city, but he rarely visited it.",
+    "zh": "那位政客声称深爱这座城市，却很少到访。",
+    "subject": "政治"
+   },
+   "ipaUS": "prəˈfɛs",
+   "ipaUK": "prəˈfes",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 10336,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "professionalism",
+   "word": "professionalism",
+   "pos": "n.",
+   "meaning": "专业精神",
+   "rootId": "fess",
+   "morphemes": [
+    {
+     "text": "pro",
+     "kind": "prefix",
+     "meaning": "向前"
+    },
+    {
+     "text": "fess",
+     "kind": "root",
+     "meaning": "承认；说"
+    },
+    {
+     "text": "ion",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    },
+    {
+     "text": "ism",
+     "kind": "suffix",
+     "meaning": "主义；名词"
+    }
+   ],
+   "derivation": "职业的态度",
+   "mnemonic": {
+    "text": "professional（profession“宣誓入行”，profiteri）+ -ism。",
+    "homophone": false
+   },
+   "spicyMnemonic": "专业（pro+fess）：他打游戏的 professionalism 令人佩服——戴耳机、开直播、骂队友。",
+   "example": {
+    "en": "The hotel staff handled the angry guests with great professionalism and patience.",
+    "zh": "酒店员工以高度的专业精神和耐心应对愤怒的客人。",
+    "subject": "经济"
+   },
+   "ipaUS": "prəˈfɛʃənəˌlɪzəm",
+   "ipaUK": "prəˈfeʃənəˌlɪzəm",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 8752,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "impersonal",
+   "word": "impersonal",
+   "pos": "adj.",
+   "meaning": "冷淡的；非个人的",
+   "rootId": "person",
+   "morphemes": [
+    {
+     "text": "im",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "person",
+     "kind": "root",
+     "meaning": "人；面具"
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "不涉及个人的",
+   "mnemonic": {
+    "text": "im-“不”+ personal（拉丁 persona“面具、人”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "不（im）带个人（person）：他的生日祝福 impersonal 到像群发——“祝你生日快乐，工作顺利”。",
+   "example": {
+    "en": "Some patients complain that large city hospitals feel cold and impersonal compared with small clinics.",
+    "zh": "一些病人抱怨，与小诊所相比，城市大医院让人感觉冷冰冰、没有人情味。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˌɪmˈpɝsənəl",
+   "ipaUK": "ɪmˈpɜːsənəl",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 8797,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "personification",
+   "word": "personification",
+   "pos": "n.",
+   "meaning": "化身；拟人",
+   "rootId": "person",
+   "morphemes": [
+    {
+     "text": "person",
+     "kind": "root",
+     "meaning": "人；面具"
+    },
+    {
+     "text": "i",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "fic",
+     "kind": "root",
+     "meaning": "使"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "使成为人",
+   "mnemonic": {
+    "text": "personify（法语 personnifier）+ -cation。",
+    "homophone": false
+   },
+   "spicyMnemonic": "使成人（person+fic）：他是“懒”的 personification——遥控器在一米外，他喊你递。",
+   "example": {
+    "en": "In the poem, the wind is a personification of the angry gods.",
+    "zh": "在这首诗中，风是愤怒众神的拟人化身。",
+    "subject": "语言"
+   },
+   "ipaUS": "pɚˌsɑnəfəˈkeɪʃən",
+   "ipaUK": "pɜːˌsɒnɪfɪˈkeɪʃən",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 17240,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "hypothesize",
+   "word": "hypothesize",
+   "pos": "v.",
+   "meaning": "假设",
+   "rootId": "thes",
+   "morphemes": [
+    {
+     "text": "hypo",
+     "kind": "prefix",
+     "meaning": "在下"
+    },
+    {
+     "text": "thes",
+     "kind": "root",
+     "meaning": "放置"
+    },
+    {
+     "text": "ize",
+     "kind": "suffix",
+     "meaning": "使…化"
+    }
+   ],
+   "derivation": "放在下面作基础",
+   "mnemonic": {
+    "text": "hypothesis（希腊 hypo-“在下”+ thesis“放置”）+ -ize。",
+    "homophone": false
+   },
+   "spicyMnemonic": "放在下面（hypo+thes）：你 hypothesize 他不回消息是在打游戏——看了一眼战绩，成立。",
+   "example": {
+    "en": "Scientists hypothesized that the strange radio signal came from a distant star in another galaxy.",
+    "zh": "科学家们假设那个奇怪的无线电信号来自另一个星系中的一颗遥远恒星。",
+    "subject": "物理"
+   },
+   "ipaUS": "haɪˈpɑθəˌsaɪz",
+   "ipaUK": "haɪˈpɒθɪsaɪz",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 8799,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "synthesizer",
+   "word": "synthesizer",
+   "pos": "n.",
+   "meaning": "合成器",
+   "rootId": "thes",
+   "morphemes": [
+    {
+     "text": "syn",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "thes",
+     "kind": "root",
+     "meaning": "放置"
+    },
+    {
+     "text": "iz",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "er",
+     "kind": "suffix",
+     "meaning": "人/物"
+    }
+   ],
+   "derivation": "把声音放到一起的机器",
+   "mnemonic": {
+    "text": "synthesize（希腊 synthesis“放在一起”）+ -er。",
+    "homophone": false
+   },
+   "spicyMnemonic": "放到一起（syn+thes）：他买了台 synthesizer，邻居给物业买了台投诉电话。",
+   "example": {
+    "en": "The band used an electronic synthesizer to create strange sounds like wind and rain.",
+    "zh": "乐队用电子合成器制造出风雨般的奇特声音。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "ˈsɪnθəˌsaɪzɚ",
+   "ipaUK": "ˈsɪnθɪsaɪzə",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 16622,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "antithesis",
+   "word": "antithesis",
+   "pos": "n.",
+   "meaning": "对立面；对照",
+   "rootId": "thes",
+   "morphemes": [
+    {
+     "text": "anti",
+     "kind": "prefix",
+     "meaning": "反"
+    },
+    {
+     "text": "thes",
+     "kind": "root",
+     "meaning": "放置"
+    },
+    {
+     "text": "is",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "反着放",
+   "mnemonic": {
+    "text": "希腊 antithesis：anti-“相对”+ tithenai“放”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "反着放（anti+thes）：他是浪漫的 antithesis——情人节送了你一把拖把。",
+   "example": {
+    "en": "His quiet, careful style is the antithesis of his brother's loud confidence.",
+    "zh": "他安静谨慎的作风与他哥哥张扬的自信截然相反。",
+    "subject": "语言"
+   },
+   "ipaUS": "ænˈtɪθəsəs",
+   "ipaUK": "ænˈtɪθɪsɪs",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 15063,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "epithet",
+   "word": "epithet",
+   "pos": "n.",
+   "meaning": "绰号；称号",
+   "rootId": "thes",
+   "morphemes": [
+    {
+     "text": "epi",
+     "kind": "prefix",
+     "meaning": "在上"
+    },
+    {
+     "text": "thet",
+     "kind": "root",
+     "meaning": "放置"
+    }
+   ],
+   "derivation": "加上去的称呼",
+   "mnemonic": {
+    "text": "希腊 epitheton“附加的”：epi-“在上”+ tithenai“放”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "加上去（epi+thet）：他在闺蜜群里的 epithet 是“那个土豆”——因为他圆。",
+   "example": {
+    "en": "The king earned the epithet \"the Great\" after he doubled the size of his empire.",
+    "zh": "国王在把帝国疆域扩大一倍后赢得了“大帝”的称号。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈɛpəˌθɛt",
+   "ipaUK": "ˈepɪθet",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14731,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "photosynthesis",
+   "word": "photosynthesis",
+   "pos": "n.",
+   "meaning": "光合作用",
+   "rootId": "thes",
+   "morphemes": [
+    {
+     "text": "photo",
+     "kind": "prefix",
+     "meaning": "光"
+    },
+    {
+     "text": "syn",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "thes",
+     "kind": "root",
+     "meaning": "放置"
+    },
+    {
+     "text": "is",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "用光把东西放在一起",
+   "mnemonic": {
+    "text": "希腊 phos, photos“光”+ synthesis“合成”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "用光合成（photo+syn+thes）：他晒着太阳躺一下午，自称在 photosynthesis。",
+   "example": {
+    "en": "Through photosynthesis, green plants turn sunlight, water and carbon dioxide into sugar and oxygen.",
+    "zh": "通过光合作用，绿色植物把阳光、水和二氧化碳转化为糖和氧气。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˌfoʊtoʊˈsɪnθəsɪs",
+   "ipaUK": "ˌfəʊtəʊˈsɪnθəsɪs",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 17561,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "retrospective",
+   "word": "retrospective",
+   "pos": "adj./n.",
+   "meaning": "回顾的；回顾展",
+   "rootId": "spect",
+   "morphemes": [
+    {
+     "text": "retro",
+     "kind": "prefix",
+     "meaning": "向后"
+    },
+    {
+     "text": "spect",
+     "kind": "root",
+     "meaning": "看"
+    },
+    {
+     "text": "ive",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "往回看的",
+   "mnemonic": {
+    "text": "拉丁 retrospicere“回顾”：retro-“向后”+ specere“看”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "往回看（retro+spect）：分手后你办了个 retrospective——翻完他所有朋友圈，然后哭着拉黑。",
+   "example": {
+    "en": "The museum is holding a retrospective of the painter's work from the last fifty years.",
+    "zh": "博物馆正在举办这位画家过去五十年作品的回顾展。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "ˌrɛtrəˈspɛktɪv",
+   "ipaUK": "ˌretrəˈspektɪv",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 8807,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "prospectus",
+   "word": "prospectus",
+   "pos": "n.",
+   "meaning": "招股说明书；简章",
+   "rootId": "spect",
+   "morphemes": [
+    {
+     "text": "pro",
+     "kind": "prefix",
+     "meaning": "向前"
+    },
+    {
+     "text": "spect",
+     "kind": "root",
+     "meaning": "看"
+    },
+    {
+     "text": "us",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "向前看的介绍",
+   "mnemonic": {
+    "text": "拉丁 prospectus“展望”（prospicere：pro- + specere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "向前看（pro+spect）：他给你画了份人生 prospectus——三年买房五年买车，现在第六年了。",
+   "example": {
+    "en": "Investors should read the company's prospectus carefully before they decide to buy any of its shares.",
+    "zh": "投资者在决定购买公司股份之前应仔细阅读其招股说明书。",
+    "subject": "经济"
+   },
+   "ipaUS": "prəˈspɛktəs",
+   "ipaUK": "prəˈspektəs",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 12668,
+   "tags": [
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "prospector",
+   "word": "prospector",
+   "pos": "n.",
+   "meaning": "勘探者；淘金者",
+   "rootId": "spect",
+   "morphemes": [
+    {
+     "text": "pro",
+     "kind": "prefix",
+     "meaning": "向前"
+    },
+    {
+     "text": "spect",
+     "kind": "root",
+     "meaning": "看"
+    },
+    {
+     "text": "or",
+     "kind": "suffix",
+     "meaning": "人/物"
+    }
+   ],
+   "derivation": "向前看（找矿）的人",
+   "mnemonic": {
+    "text": "prospect（拉丁 prospectus）+ -or。",
+    "homophone": false
+   },
+   "spicyMnemonic": "找矿（pro+spect）的人：他是相亲角的 prospector，专挑有房的。",
+   "example": {
+    "en": "Thousands of hopeful prospectors rushed to California after gold was discovered there in 1848.",
+    "zh": "1848 年在加利福尼亚发现黄金后，成千上万满怀希望的淘金者蜂拥而至。",
+    "subject": "地质"
+   },
+   "ipaUS": "ˈprɔˌspɛktɚ",
+   "ipaUK": "ˈprɒspektə",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 17974,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "irrespective",
+   "word": "irrespective",
+   "pos": "adj.",
+   "meaning": "不考虑的；不管",
+   "rootId": "spect",
+   "morphemes": [
+    {
+     "text": "ir",
+     "kind": "prefix",
+     "meaning": "不（=in）"
+    },
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "spect",
+     "kind": "root",
+     "meaning": "看"
+    },
+    {
+     "text": "ive",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "不回头看的 → 不顾",
+   "mnemonic": {
+    "text": "in-“不”+ respective（拉丁 respicere“回顾”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "不顾（ir+re+spect）：irrespective of 天气，他每周五都要吃火锅。",
+   "example": {
+    "en": "All students can join the club, irrespective of their age or grades.",
+    "zh": "所有学生都可以加入俱乐部，不论年龄或成绩。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˌɪrəˈspɛktɪv",
+   "ipaUK": "ɪrɪˈspektɪv",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14501,
+   "tags": [
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "disrespect",
+   "word": "disrespect",
+   "pos": "n./v.",
+   "meaning": "无礼；不尊重",
+   "rootId": "spect",
+   "morphemes": [
+    {
+     "text": "dis",
+     "kind": "prefix",
+     "meaning": "分开"
+    },
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "spect",
+     "kind": "root",
+     "meaning": "看"
+    }
+   ],
+   "derivation": "不回头看 → 不尊敬",
+   "mnemonic": {
+    "text": "dis-“不”+ respect（拉丁 respicere“回头看、重视”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "不尊重（dis+re+spect）：他把你精心拍的照片设成了表情包——严重 disrespect。",
+   "example": {
+    "en": "The students showed disrespect by talking loudly while the guest was speaking.",
+    "zh": "嘉宾讲话时学生们大声交谈，显得很不尊重。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˌdɪsrɪˈspɛkt",
+   "ipaUK": "ˌdɪsrɪˈspekt",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14671,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "disrespectful",
+   "word": "disrespectful",
+   "pos": "adj.",
+   "meaning": "无礼的",
+   "rootId": "spect",
+   "morphemes": [
+    {
+     "text": "dis",
+     "kind": "prefix",
+     "meaning": "分开"
+    },
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "spect",
+     "kind": "root",
+     "meaning": "看"
+    },
+    {
+     "text": "ful",
+     "kind": "suffix",
+     "meaning": "充满…的"
+    }
+   ],
+   "derivation": "不尊敬的",
+   "mnemonic": {
+    "text": "disrespect + -ful。",
+    "homophone": false
+   },
+   "spicyMnemonic": "无礼（dis+re+spect）：你说话时他在刷视频，这种 disrespectful 行为将被判罚洗碗。",
+   "example": {
+    "en": "It is considered disrespectful to use your phone while someone is talking to you.",
+    "zh": "别人跟你说话时玩手机被认为是不礼貌的。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˌdɪsrɪˈspɛktfəl",
+   "ipaUK": "ˌdɪsrɪˈspektfʊl",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 16085,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "despicable",
+   "word": "despicable",
+   "pos": "adj.",
+   "meaning": "卑鄙的",
+   "rootId": "spect",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "向下；离开"
+    },
+    {
+     "text": "spic",
+     "kind": "root",
+     "meaning": "看"
+    },
+    {
+     "text": "able",
+     "kind": "suffix",
+     "meaning": "能…的"
+    }
+   ],
+   "derivation": "该往下看的 → 可鄙",
+   "mnemonic": {
+    "text": "晚期拉丁 despicabilis（despicere“俯视、鄙视”：de- + specere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "往下看（de+spic）：他偷吃你最后一块巧克力还嫁祸给猫——despicable。",
+   "example": {
+    "en": "Stealing money that had been collected for a children's hospital is a truly despicable crime.",
+    "zh": "偷窃为儿童医院募集的善款，是一种真正卑鄙的罪行。",
+    "subject": "社会"
+   },
+   "ipaUS": "dɪˈspɪkəbəl",
+   "ipaUK": "ˈdespɪkəbl",
+   "accentDiffers": true,
+   "tier": 4,
+   "freqRank": 16350,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "spectral",
+   "word": "spectral",
+   "pos": "adj.",
+   "meaning": "鬼魂般的；光谱的",
+   "rootId": "spect",
+   "morphemes": [
+    {
+     "text": "spect",
+     "kind": "root",
+     "meaning": "看"
+    },
+    {
+     "text": "r",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "看得见的幽影",
+   "mnemonic": {
+    "text": "spectre/specter“幽灵”（拉丁 spectrum“影像”，specere）+ -al。",
+    "homophone": false
+   },
+   "spicyMnemonic": "幽灵般（spect）：熬夜三天，他在走廊里飘过，样子很 spectral。",
+   "example": {
+    "en": "Astronomers use spectral analysis of light to find out what stars are made of.",
+    "zh": "天文学家利用光谱分析来找出恒星由什么组成。",
+    "subject": "物理"
+   },
+   "ipaUS": "ˈspɛktrəl",
+   "ipaUK": "ˈspektrəl",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 12007,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "avoidance",
+   "word": "avoidance",
+   "pos": "n.",
+   "meaning": "回避；避免",
+   "rootId": "vac",
+   "morphemes": [
+    {
+     "text": "a",
+     "kind": "prefix",
+     "meaning": "朝向"
+    },
+    {
+     "text": "void",
+     "kind": "root",
+     "meaning": "空"
+    },
+    {
+     "text": "ance",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "使空出 → 躲开",
+   "mnemonic": {
+    "text": "avoid（古法语 esvuidier“使空”，拉丁 vacuus）+ -ance。",
+    "homophone": false
+   },
+   "spicyMnemonic": "躲开（a+void）：他对“结婚”话题的 avoidance 堪称艺术——一提就肚子疼。",
+   "example": {
+    "en": "Avoidance of difficult conversations often makes small problems in a relationship grow much worse.",
+    "zh": "回避艰难的谈话往往会让关系中的小问题变得严重得多。",
+    "subject": "心理"
+   },
+   "ipaUS": "əˈvɔɪdəns",
+   "ipaUK": "əˈvɒɪdəns",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 8834,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "calculator",
+   "word": "calculator",
+   "pos": "n.",
+   "meaning": "计算器",
+   "rootId": "calc",
+   "morphemes": [
+    {
+     "text": "calcul",
+     "kind": "root",
+     "meaning": "石子；石灰"
+    },
+    {
+     "text": "at",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "or",
+     "kind": "suffix",
+     "meaning": "人/物"
+    }
+   ],
+   "derivation": "用小石子算数的工具",
+   "mnemonic": {
+    "text": "calculate（拉丁 calculus“小石子”，用于计数）+ -or。",
+    "homophone": false
+   },
+   "spicyMnemonic": "小石子算（calcul）：他算 AA 账时比 calculator 还精确——连你多喝的一口汤都算进去了。",
+   "example": {
+    "en": "Students may use a calculator in the second part of the math exam.",
+    "zh": "学生在数学考试第二部分可以使用计算器。",
+    "subject": "数学"
+   },
+   "ipaUS": "ˈkælkjəˌleɪtɚ",
+   "ipaUK": "ˈkælkjʊˌleɪtə",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 8848,
+   "tags": [
+    "cet4",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "calculus",
+   "word": "calculus",
+   "pos": "n.",
+   "meaning": "微积分；结石",
+   "rootId": "calc",
+   "morphemes": [
+    {
+     "text": "calcul",
+     "kind": "root",
+     "meaning": "石子；石灰"
+    },
+    {
+     "text": "us",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "小石子 → 计算",
+   "mnemonic": {
+    "text": "拉丁 calculus“小石子”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "小石子（calcul）：你们的感情比 calculus 还复杂——求导三次还是不知道他爱不爱你。",
+   "example": {
+    "en": "Calculus helps engineers describe how things change, such as the speed of a falling object.",
+    "zh": "微积分帮助工程师描述事物如何变化，例如下落物体的速度。",
+    "subject": "数学"
+   },
+   "ipaUS": "ˈkælkjələs",
+   "ipaUK": "ˈkælkjʊləs",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 12738,
+   "tags": [
+    "cet6",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "clarification",
+   "word": "clarification",
+   "pos": "n.",
+   "meaning": "澄清；说明",
+   "rootId": "clar",
+   "morphemes": [
+    {
+     "text": "clar",
+     "kind": "root",
+     "meaning": "清楚；明亮"
+    },
+    {
+     "text": "i",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "fic",
+     "kind": "root",
+     "meaning": "使"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "使清楚",
+   "mnemonic": {
+    "text": "clarify（拉丁 clarificare：clarus“清楚”+ facere）+ -ation。",
+    "homophone": false
+   },
+   "spicyMnemonic": "使清楚（clar+fic）：他说“我和她只是朋友”，你要求 clarification——哪种朋友？",
+   "example": {
+    "en": "If you are not sure about the question, ask the teacher for clarification.",
+    "zh": "如果你对问题不确定，请老师澄清一下。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˌklɛrəfəˈkeɪʃən",
+   "ipaUK": "ˌklærɪfɪˈkeɪʃən",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 8909,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "ancestral",
+   "word": "ancestral",
+   "pos": "adj.",
+   "meaning": "祖先的",
+   "rootId": "cede",
+   "morphemes": [
+    {
+     "text": "an",
+     "kind": "prefix",
+     "meaning": "在前（=ante）"
+    },
+    {
+     "text": "cest",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "r",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "走在前面的人的",
+   "mnemonic": {
+    "text": "ancestor（拉丁 antecessor：ante- + cedere“走”）+ -al。",
+    "homophone": false
+   },
+   "spicyMnemonic": "先人（an+cest）的：过年回 ancestral 老家，你被七大姑八大姨轮番盘问。",
+   "example": {
+    "en": "The family still lives in its ancestral village, where their grandparents were born.",
+    "zh": "这家人仍住在祖辈出生的老家村子里。",
+    "subject": "人类学"
+   },
+   "ipaUS": "ænˈsɛstrəl",
+   "ipaUK": "ænˈsestrəl",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 8966,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "accede",
+   "word": "accede",
+   "pos": "v.",
+   "meaning": "同意；就任",
+   "rootId": "cede",
+   "morphemes": [
+    {
+     "text": "ac",
+     "kind": "prefix",
+     "meaning": "向（=ad）"
+    },
+    {
+     "text": "cede",
+     "kind": "root",
+     "meaning": "走"
+    }
+   ],
+   "derivation": "走向（要求）→ 同意",
+   "mnemonic": {
+    "text": "拉丁 accedere“走近、同意”：ad- + cedere。",
+    "homophone": false
+   },
+   "spicyMnemonic": "走向（ac+cede）：你哭了三分钟，他就 accede 了——同意陪你看那部爱情片。",
+   "example": {
+    "en": "After weeks of protests, the government finally acceded to the workers' demands for better safety.",
+    "zh": "经过数周抗议，政府最终同意了工人们改善安全条件的要求。",
+    "subject": "政治"
+   },
+   "ipaUS": "ækˈsid",
+   "ipaUK": "ækˈsiːd",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14526,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "cessation",
+   "word": "cessation",
+   "pos": "n.",
+   "meaning": "停止",
+   "rootId": "cede",
+   "morphemes": [
+    {
+     "text": "cess",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "走开 → 停止",
+   "mnemonic": {
+    "text": "拉丁 cessatio（cessare“停止”，cedere 的反复形式）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "停止（cess）：你宣布对他的零食供应实行 cessation，直到他洗完碗。",
+   "example": {
+    "en": "Both sides agreed to an immediate cessation of fighting along the border.",
+    "zh": "双方同意在边境沿线立即停火。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˌsɛˈseɪʃən",
+   "ipaUK": "seˈseɪʃən",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14248,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "antecedent",
+   "word": "antecedent",
+   "pos": "n./adj.",
+   "meaning": "先例；前身；先行的",
+   "rootId": "cede",
+   "morphemes": [
+    {
+     "text": "ante",
+     "kind": "prefix",
+     "meaning": "在前"
+    },
+    {
+     "text": "ced",
+     "kind": "root",
+     "meaning": "走"
+    },
+    {
+     "text": "ent",
+     "kind": "suffix",
+     "meaning": "形容词/名词"
+    }
+   ],
+   "derivation": "走在前面的",
+   "mnemonic": {
+    "text": "拉丁 antecedens（antecedere：ante- + cedere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "走在前（ante+ced）：他的情话都有 antecedent——全是从短视频里学的。",
+   "example": {
+    "en": "The simple counting boards of ancient times were antecedents of the modern calculator.",
+    "zh": "古代简单的算盘是现代计算器的前身。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˌænˈtɛsədənt",
+   "ipaUK": "ˌæntɪˈsiːdnt",
+   "accentDiffers": true,
+   "tier": 4,
+   "freqRank": 16104,
+   "tags": [
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "secede",
+   "word": "secede",
+   "pos": "v.",
+   "meaning": "退出；脱离",
+   "rootId": "cede",
+   "morphemes": [
+    {
+     "text": "se",
+     "kind": "prefix",
+     "meaning": "分开"
+    },
+    {
+     "text": "cede",
+     "kind": "root",
+     "meaning": "走"
+    }
+   ],
+   "derivation": "走到一边",
+   "mnemonic": {
+    "text": "拉丁 secedere：se-“分开”+ cedere“走”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "走开（se+cede）：你想从家族群 secede，被你妈拉了回来，还被设成了管理员。",
+   "example": {
+    "en": "The southern states tried to secede from the union, which led to a long war.",
+    "zh": "南方各州试图脱离联邦，引发了一场漫长的战争。",
+    "subject": "政治"
+   },
+   "ipaUS": "sɪˈsid",
+   "ipaUK": "sɪˈsiːd",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 17631,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "cede",
+   "word": "cede",
+   "pos": "v.",
+   "meaning": "割让；让给",
+   "rootId": "cede",
+   "morphemes": [
+    {
+     "text": "cede",
+     "kind": "root",
+     "meaning": "走"
+    }
+   ],
+   "derivation": "退让",
+   "mnemonic": {
+    "text": "拉丁 cedere“让步、走开”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "退让（cede）：争了半小时，他终于 cede 了遥控器——因为他要去上厕所。",
+   "example": {
+    "en": "After losing the war, the country was forced to cede part of its territory.",
+    "zh": "战败后，该国被迫割让部分领土。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈsid",
+   "ipaUK": "siːd",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 12221,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "conservatism",
+   "word": "conservatism",
+   "pos": "n.",
+   "meaning": "保守主义",
+   "rootId": "serv",
+   "morphemes": [
+    {
+     "text": "con",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "serv",
+     "kind": "root",
+     "meaning": "服务；保持"
+    },
+    {
+     "text": "at",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ism",
+     "kind": "suffix",
+     "meaning": "主义；名词"
+    }
+   ],
+   "derivation": "保持原样的主张",
+   "mnemonic": {
+    "text": "conservative（拉丁 conservare“保存”）+ -ism。",
+    "homophone": false
+   },
+   "spicyMnemonic": "保守（con+serv）：他的穿衣 conservatism——十年只穿格子衬衫。",
+   "example": {
+    "en": "The town's conservatism made it slow to accept new ideas and new people.",
+    "zh": "这个小镇的保守风气使它很难接受新思想和外来人。",
+    "subject": "政治"
+   },
+   "ipaUS": "kənˈsɝvəˌtɪzəm",
+   "ipaUK": "kənˈsɜːvətɪzəm",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 9076,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "conservationist",
+   "word": "conservationist",
+   "pos": "n.",
+   "meaning": "自然资源保护者",
+   "rootId": "serv",
+   "morphemes": [
+    {
+     "text": "con",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "serv",
+     "kind": "root",
+     "meaning": "服务；保持"
+    },
+    {
+     "text": "at",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ion",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ist",
+     "kind": "suffix",
+     "meaning": "人"
+    }
+   ],
+   "derivation": "保护自然的人",
+   "mnemonic": {
+    "text": "conservation（拉丁 conservare“保存”）+ -ist。",
+    "homophone": false
+   },
+   "spicyMnemonic": "保护（con+serv）者：他是零食 conservationist——藏得好好的，一口不分给你。",
+   "example": {
+    "en": "Conservationists are working to protect the last forests where the rare birds live.",
+    "zh": "环保人士正在努力保护珍稀鸟类栖息的最后几片森林。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˌkɑnsɚˈveɪʃənɪst",
+   "ipaUK": "ˌkənsəˈveɪʃənɪst",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 11943,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "observance",
+   "word": "observance",
+   "pos": "n.",
+   "meaning": "遵守；仪式",
+   "rootId": "serv",
+   "morphemes": [
+    {
+     "text": "ob",
+     "kind": "prefix",
+     "meaning": "对着"
+    },
+    {
+     "text": "serv",
+     "kind": "root",
+     "meaning": "服务；保持"
+    },
+    {
+     "text": "ance",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "守护在旁 → 遵守",
+   "mnemonic": {
+    "text": "拉丁 observare“留意、遵守”（ob- + servare“看守”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "遵守（ob+serv）：他对“十二点前睡觉”规定的 observance 为零。",
+   "example": {
+    "en": "Strict observance of the old rules is required from everyone who takes part in the ceremony.",
+    "zh": "参加仪式的每个人都必须严格遵守古老的规矩。",
+    "subject": "人类学"
+   },
+   "ipaUS": "əbˈzɝvəns",
+   "ipaUK": "əbˈzɜːvəns",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 12033,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "disservice",
+   "word": "disservice",
+   "pos": "n.",
+   "meaning": "帮倒忙；伤害",
+   "rootId": "serv",
+   "morphemes": [
+    {
+     "text": "dis",
+     "kind": "prefix",
+     "meaning": "分开"
+    },
+    {
+     "text": "serv",
+     "kind": "root",
+     "meaning": "服务；保持"
+    },
+    {
+     "text": "ice",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "坏的服务",
+   "mnemonic": {
+    "text": "dis-“相反”+ service（拉丁 servitium，servire“服务”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "帮倒忙（dis+serv）：他帮你“整理”衣柜，是一场 disservice——你的衣服再也找不到了。",
+   "example": {
+    "en": "Doing children's homework for them is a disservice because they never learn.",
+    "zh": "替孩子写作业是帮倒忙，因为他们永远学不会。",
+    "subject": "教育"
+   },
+   "ipaUS": "dɪˈsɝvəs",
+   "ipaUK": "dɪsˈsɜːvɪs",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 15185,
+   "tags": [
+    "cet6"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "preservative",
+   "word": "preservative",
+   "pos": "n./adj.",
+   "meaning": "防腐剂",
+   "rootId": "serv",
+   "morphemes": [
+    {
+     "text": "pre",
+     "kind": "prefix",
+     "meaning": "预先"
+    },
+    {
+     "text": "serv",
+     "kind": "root",
+     "meaning": "服务；保持"
+    },
+    {
+     "text": "at",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ive",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "预先保护的东西",
+   "mnemonic": {
+    "text": "preserve（中世纪拉丁 praeservare：prae- + servare）+ -ative。",
+    "homophone": false
+   },
+   "spicyMnemonic": "防腐（pre+serv）：他说你的美貌像加了 preservative——十年不变，其实是滤镜。",
+   "example": {
+    "en": "Many packaged foods contain preservatives so that they can stay on shelves for months.",
+    "zh": "许多包装食品含有防腐剂，可以在货架上存放数月。",
+    "subject": "化学"
+   },
+   "ipaUS": "priˈzɝvətɪv",
+   "ipaUK": "prɪˈzɜːvətɪv",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 17163,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "incorporation",
+   "word": "incorporation",
+   "pos": "n.",
+   "meaning": "合并；吸收；（公司）注册",
+   "rootId": "corp",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "corpor",
+     "kind": "root",
+     "meaning": "身体"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "并入一个身体",
+   "mnemonic": {
+    "text": "incorporate（拉丁 incorporare：in- + corpus“身体”）+ -ion。",
+    "homophone": false
+   },
+   "spicyMnemonic": "并入身体（in+corpor）：你的零食被他完全 incorporation——进了他的肚子。",
+   "example": {
+    "en": "The incorporation of new irrigation technology helped the small farm double its rice production.",
+    "zh": "引入新的灌溉技术帮助这家小农场的稻米产量翻了一番。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˌɪnˌkɔrpɚˈeɪʃən",
+   "ipaUK": "ɪnˌkɔːpəˈreɪʃən",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 9153,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "depreciation",
+   "word": "depreciation",
+   "pos": "n.",
+   "meaning": "贬值；折旧",
+   "rootId": "preci",
+   "morphemes": [
+    {
+     "text": "de",
+     "kind": "prefix",
+     "meaning": "向下；离开"
+    },
+    {
+     "text": "preci",
+     "kind": "root",
+     "meaning": "价格；价值"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "价格往下走",
+   "mnemonic": {
+    "text": "depreciate（拉丁 depretiare：de- + pretium“价格”）+ -ion。",
+    "homophone": false
+   },
+   "spicyMnemonic": "贬值（de+preci）：恋爱三年，他的甜言蜜语严重 depreciation——从“宝贝”变成“喂”。",
+   "example": {
+    "en": "A new car usually suffers rapid depreciation in value during its first two years on the road.",
+    "zh": "新车上路的头两年通常会迅速贬值。",
+    "subject": "经济"
+   },
+   "ipaUS": "dɪˌpriʃiˈeɪʃən",
+   "ipaUK": "dɪˌpriːʃɪˈeɪʃən",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 9213,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "appreciable",
+   "word": "appreciable",
+   "pos": "adj.",
+   "meaning": "可观的；明显的",
+   "rootId": "preci",
+   "morphemes": [
+    {
+     "text": "ap",
+     "kind": "prefix",
+     "meaning": "朝向"
+    },
+    {
+     "text": "preci",
+     "kind": "root",
+     "meaning": "价格；价值"
+    },
+    {
+     "text": "able",
+     "kind": "suffix",
+     "meaning": "能…的"
+    }
+   ],
+   "derivation": "能估出价值的",
+   "mnemonic": {
+    "text": "appreciate（拉丁 appretiare“估价”）+ -able。",
+    "homophone": false
+   },
+   "spicyMnemonic": "明显（ap+preci）：他健身三个月，变化 appreciable——胖了五斤。",
+   "example": {
+    "en": "There has been an appreciable rise in house prices since the new railway opened.",
+    "zh": "自新铁路开通以来，房价有了明显上涨。",
+    "subject": "经济"
+   },
+   "ipaUS": "əˈpriʃəbəl",
+   "ipaUK": "əˈpriːʃɪəbl",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 15307,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "psychoanalysis",
+   "word": "psychoanalysis",
+   "pos": "n.",
+   "meaning": "精神分析",
+   "rootId": "lys",
+   "morphemes": [
+    {
+     "text": "psycho",
+     "kind": "prefix",
+     "meaning": "心灵"
+    },
+    {
+     "text": "ana",
+     "kind": "prefix",
+     "meaning": "按照"
+    },
+    {
+     "text": "lys",
+     "kind": "root",
+     "meaning": "松开；分解"
+    },
+    {
+     "text": "is",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "把心灵拆开分析",
+   "mnemonic": {
+    "text": "德语 Psychoanalyse：希腊 psyche“心灵”+ analysis“分解”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "拆开心灵（psycho+ana+lys）：你对他一个“嗯”字做了半小时 psychoanalysis。",
+   "example": {
+    "en": "Psychoanalysis encourages patients to talk freely about their dreams, fears and childhood memories.",
+    "zh": "精神分析鼓励患者自由地谈论他们的梦、恐惧和童年记忆。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˌsaɪkoʊəˈnæləsəs",
+   "ipaUK": "ˌsaɪkəʊəˈnæləsɪs",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 9325,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "analytic",
+   "word": "analytic",
+   "pos": "adj.",
+   "meaning": "分析的",
+   "rootId": "lys",
+   "morphemes": [
+    {
+     "text": "ana",
+     "kind": "prefix",
+     "meaning": "按照"
+    },
+    {
+     "text": "lyt",
+     "kind": "root",
+     "meaning": "松开；分解"
+    },
+    {
+     "text": "ic",
+     "kind": "suffix",
+     "meaning": "…的"
+    }
+   ],
+   "derivation": "分解的",
+   "mnemonic": {
+    "text": "希腊 analytikos（analyein“拆开”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "分解（ana+lyt）：吵架时他突然很 analytic——“我们来逐条梳理你生气的原因”，你更气了。",
+   "example": {
+    "en": "The job requires strong analytic skills and experience with large sets of data.",
+    "zh": "这份工作要求很强的分析能力和处理大型数据的经验。",
+    "subject": "数学"
+   },
+   "ipaUS": "ˌænəˈlɪtɪk",
+   "ipaUK": "ˌænəˈlɪtɪk",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 12062,
+   "tags": [
+    "cet6"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "misconception",
+   "word": "misconception",
+   "pos": "n.",
+   "meaning": "误解",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "mis",
+     "kind": "prefix",
+     "meaning": "错"
+    },
+    {
+     "text": "con",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "cept",
+     "kind": "root",
+     "meaning": "拿；抓"
+    },
+    {
+     "text": "ion",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "错误地抓住（想法）",
+   "mnemonic": {
+    "text": "mis-“错”+ conception（拉丁 concipere“抓住、构想”：con- + capere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "错误理解（mis+con+cept）：他有个 misconception——以为你说“随便”就是真随便。",
+   "example": {
+    "en": "It is a common misconception that goldfish can only remember things for three seconds.",
+    "zh": "金鱼只有三秒记忆是一种常见的误解。",
+    "subject": "教育"
+   },
+   "ipaUS": "mɪskənˈsɛpʃən",
+   "ipaUK": "ˌmɪskənˈsepʃən",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 9434,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "captivity",
+   "word": "captivity",
+   "pos": "n.",
+   "meaning": "囚禁；圈养",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "capt",
+     "kind": "root",
+     "meaning": "拿；抓"
+    },
+    {
+     "text": "iv",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ity",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "被抓住的状态",
+   "mnemonic": {
+    "text": "captive（拉丁 captivus“被俘的”，capere）+ -ity。",
+    "homophone": false
+   },
+   "spicyMnemonic": "被抓（capt）：周末他在你的 captivity 中——陪逛街、拎包、拍照，不得逃跑。",
+   "example": {
+    "en": "Animals born in captivity often find it difficult to survive in the wild.",
+    "zh": "圈养出生的动物往往难以在野外生存。",
+    "subject": "生物"
+   },
+   "ipaUS": "kæpˈtɪvəti",
+   "ipaUK": "kæpˈtɪvɪti",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 10112,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "perceptive",
+   "word": "perceptive",
+   "pos": "adj.",
+   "meaning": "有洞察力的",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "per",
+     "kind": "prefix",
+     "meaning": "穿过；完全"
+    },
+    {
+     "text": "cept",
+     "kind": "root",
+     "meaning": "拿；抓"
+    },
+    {
+     "text": "ive",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "彻底抓住的",
+   "mnemonic": {
+    "text": "perceive（拉丁 percipere：per- + capere）+ -tive。",
+    "homophone": false
+   },
+   "spicyMnemonic": "彻底抓住（per+cept）：你很 perceptive——他一换手机壳，你就知道他买了新手机。",
+   "example": {
+    "en": "The perceptive teacher noticed that the quiet student was having problems at home.",
+    "zh": "那位敏锐的老师注意到那个安静的学生家里有困难。",
+    "subject": "心理"
+   },
+   "ipaUS": "pɚˈsɛptɪv",
+   "ipaUK": "pəˈseptɪv",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 11302,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "inconceivable",
+   "word": "inconceivable",
+   "pos": "adj.",
+   "meaning": "不可思议的",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "con",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "ceiv",
+     "kind": "root",
+     "meaning": "拿；抓"
+    },
+    {
+     "text": "able",
+     "kind": "suffix",
+     "meaning": "能…的"
+    }
+   ],
+   "derivation": "无法在心里抓住的",
+   "mnemonic": {
+    "text": "in-“不”+ conceivable（拉丁 concipere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "想不到（in+con+ceiv）：他主动洗碗——这事 inconceivable，你拍了照留证。",
+   "example": {
+    "en": "A hundred years ago, flying to the moon seemed inconceivable to most people.",
+    "zh": "一百年前，飞上月球对大多数人来说似乎是不可想象的。",
+    "subject": "物理"
+   },
+   "ipaUS": "ˌɪnkənˈsivəbəl",
+   "ipaUK": "ˌɪnkənˈsiːvəbl",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 11355,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "perceptual",
+   "word": "perceptual",
+   "pos": "adj.",
+   "meaning": "知觉的",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "per",
+     "kind": "prefix",
+     "meaning": "穿过；完全"
+    },
+    {
+     "text": "cept",
+     "kind": "root",
+     "meaning": "拿；抓"
+    },
+    {
+     "text": "u",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "感知的",
+   "mnemonic": {
+    "text": "percept（拉丁 perceptum）+ -ual。",
+    "homophone": false
+   },
+   "spicyMnemonic": "感知（per+cept）：他的 perceptual 能力奇特——能听见三公里外的外卖铃声，听不见你叫他。",
+   "example": {
+    "en": "Optical illusions show how our perceptual system can be tricked by simple patterns.",
+    "zh": "视错觉显示了我们的知觉系统如何被简单图案欺骗。",
+    "subject": "心理"
+   },
+   "ipaUS": "pɚˈsɛptʃəwəl",
+   "ipaUK": "pəˈseptʃʊəl",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 11718,
+   "tags": [],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "susceptibility",
+   "word": "susceptibility",
+   "pos": "n.",
+   "meaning": "易感性",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "sus",
+     "kind": "prefix",
+     "meaning": "在下"
+    },
+    {
+     "text": "cept",
+     "kind": "root",
+     "meaning": "拿；抓"
+    },
+    {
+     "text": "ibil",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ity",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "从下面承受",
+   "mnemonic": {
+    "text": "susceptible（晚期拉丁 susceptibilis，suscipere：sub- + capere）+ -ity。",
+    "homophone": false
+   },
+   "spicyMnemonic": "易受（sus+cept）：他对甜言蜜语的 susceptibility 极高——你说“老公好棒”，他就去洗碗了。",
+   "example": {
+    "en": "Doctors say that a lack of sleep increases a person's susceptibility to colds and flu.",
+    "zh": "医生说，缺乏睡眠会增加人对感冒和流感的易感性。",
+    "subject": "医学"
+   },
+   "ipaUS": "səˌsɛptəˈbɪləti",
+   "ipaUK": "səˌseptəˈbɪlɪti",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 13978,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "precept",
+   "word": "precept",
+   "pos": "n.",
+   "meaning": "箴言；规则",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "pre",
+     "kind": "prefix",
+     "meaning": "预先"
+    },
+    {
+     "text": "cept",
+     "kind": "root",
+     "meaning": "拿；抓"
+    }
+   ],
+   "derivation": "预先拿出来的教导",
+   "mnemonic": {
+    "text": "拉丁 praeceptum“教导”（praecipere：prae- + capere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "箴言（pre+cept）：他的人生 precept——能躺着绝不坐着。",
+   "example": {
+    "en": "The school is guided by the simple precept that every child can learn.",
+    "zh": "这所学校遵循一个简单的准则：每个孩子都能学会。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈpriˌsɛpt",
+   "ipaUK": "ˈpriːsept",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 13906,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "captivate",
+   "word": "captivate",
+   "pos": "v.",
+   "meaning": "迷住",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "capt",
+     "kind": "root",
+     "meaning": "拿；抓"
+    },
+    {
+     "text": "iv",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ate",
+     "kind": "suffix",
+     "meaning": "动词/形容词"
+    }
+   ],
+   "derivation": "俘获（心）",
+   "mnemonic": {
+    "text": "晚期拉丁 captivare“俘虏”（captivus）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "俘获（capt）：他用一首走调的歌 captivate 了你——你被他的勇气感动了。",
+   "example": {
+    "en": "The young pianist managed to captivate the whole audience with her beautiful and moving performance.",
+    "zh": "那位年轻钢琴家以优美动人的演奏迷住了全场观众。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "ˈkæptɪˌveɪt",
+   "ipaUK": "ˈkæptɪveɪt",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 12641,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "receptacle",
+   "word": "receptacle",
+   "pos": "n.",
+   "meaning": "容器",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "cept",
+     "kind": "root",
+     "meaning": "拿；抓"
+    },
+    {
+     "text": "acle",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "接收的东西",
+   "mnemonic": {
+    "text": "拉丁 receptaculum（recipere“接收”：re- + capere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "接收（re+cept）：他是你家剩菜的 receptacle——什么都能装下。",
+   "example": {
+    "en": "Please put used batteries in the special receptacle near the front door.",
+    "zh": "请把用过的电池放进前门附近的专用容器里。",
+    "subject": "环境"
+   },
+   "ipaUS": "rəˈsɛptəkəl",
+   "ipaUK": "rɪˈseptəkl",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 18066,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "incipient",
+   "word": "incipient",
+   "pos": "adj.",
+   "meaning": "初期的",
+   "rootId": "cept",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "cip",
+     "kind": "root",
+     "meaning": "拿；抓"
+    },
+    {
+     "text": "i",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ent",
+     "kind": "suffix",
+     "meaning": "形容词/名词"
+    }
+   ],
+   "derivation": "开始拿起的",
+   "mnemonic": {
+    "text": "拉丁 incipiens（incipere“开始”：in- + capere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "初期（in+cip）：他的啤酒肚还处于 incipient 阶段，你决定扼杀在摇篮里。",
+   "example": {
+    "en": "Doctors can treat the disease more easily if they find it at an incipient stage.",
+    "zh": "如果在初期发现这种病，医生就能更容易地治疗。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˌɪnˈsɪpiənt",
+   "ipaUK": "ɪnˈsɪpɪənt",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14874,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "improbable",
+   "word": "improbable",
+   "pos": "adj.",
+   "meaning": "不大可能的",
+   "rootId": "prob",
+   "morphemes": [
+    {
+     "text": "im",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "prob",
+     "kind": "root",
+     "meaning": "检验；证明"
+    },
+    {
+     "text": "able",
+     "kind": "suffix",
+     "meaning": "能…的"
+    }
+   ],
+   "derivation": "难以证明的",
+   "mnemonic": {
+    "text": "拉丁 improbabilis：in-“不”+ probabilis（probare“证明”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "不大可能（im+prob）：他主动收拾房间——improbable，但今天发生了，因为他妈要来。",
+   "example": {
+    "en": "It seems highly improbable that life exists on such a hot planet.",
+    "zh": "在如此炎热的星球上存在生命似乎极不可能。",
+    "subject": "物理"
+   },
+   "ipaUS": "ˌɪmˈprɑbəbəl",
+   "ipaUK": "ɪmˈprɒbəbl",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 9661,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "disprove",
+   "word": "disprove",
+   "pos": "v.",
+   "meaning": "证明…是错的",
+   "rootId": "prob",
+   "morphemes": [
+    {
+     "text": "dis",
+     "kind": "prefix",
+     "meaning": "分开"
+    },
+    {
+     "text": "prov",
+     "kind": "root",
+     "meaning": "检验；证明"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "证明不成立",
+   "mnemonic": {
+    "text": "古法语 desprover：des-“相反”+ prover（拉丁 probare）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "证伪（dis+prov）：他说自己“从不吃醋”，你和男同事说了句话就 disprove 了这句话。",
+   "example": {
+    "en": "Galileo's experiments helped disprove the old idea that heavy objects fall faster.",
+    "zh": "伽利略的实验帮助证明了重物下落更快的旧观念是错误的。",
+    "subject": "物理"
+   },
+   "ipaUS": "dɪˈspruv",
+   "ipaUK": "dɪˈspruːv",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14282,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "incomprehensible",
+   "word": "incomprehensible",
+   "pos": "adj.",
+   "meaning": "无法理解的",
+   "rootId": "prehend",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "向内"
+    },
+    {
+     "text": "com",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "prehens",
+     "kind": "root",
+     "meaning": "抓住"
+    },
+    {
+     "text": "ible",
+     "kind": "suffix",
+     "meaning": "能…的"
+    }
+   ],
+   "derivation": "无法完全抓住的",
+   "mnemonic": {
+    "text": "in-“不”+ comprehensible（拉丁 comprehendere：com- + prehendere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "抓不住（in+com+prehens）：他的游戏术语对你完全 incomprehensible——“我刚五杀了！”“哦。”",
+   "example": {
+    "en": "The instructions were written in technical language that was incomprehensible to most users.",
+    "zh": "说明书用的是大多数用户无法理解的专业术语。",
+    "subject": "语言"
+   },
+   "ipaUS": "ˌɪŋˌkɑmprəˈhɛnsɪbəl",
+   "ipaUK": "ɪnˌkɒmprɪˈhensəbl",
+   "accentDiffers": false,
+   "tier": 3,
+   "freqRank": 9686,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "comprehensible",
+   "word": "comprehensible",
+   "pos": "adj.",
+   "meaning": "可理解的",
+   "rootId": "prehend",
+   "morphemes": [
+    {
+     "text": "com",
+     "kind": "prefix",
+     "meaning": "一起"
+    },
+    {
+     "text": "prehens",
+     "kind": "root",
+     "meaning": "抓住"
+    },
+    {
+     "text": "ible",
+     "kind": "suffix",
+     "meaning": "能…的"
+    }
+   ],
+   "derivation": "能完全抓住的",
+   "mnemonic": {
+    "text": "拉丁 comprehensibilis（comprehendere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "能理解（com+prehens）：女生的“我没事”，终于在他三十岁时变得 comprehensible。",
+   "example": {
+    "en": "The teacher made the difficult theory comprehensible to her students by using simple everyday examples.",
+    "zh": "老师用简单的日常例子让学生们理解了这个艰深的理论。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˌkɑmpriˈhɛnsəbəl",
+   "ipaUK": "ˌkɒmprɪˈhensɪbl",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14092,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "apprehend",
+   "word": "apprehend",
+   "pos": "v.",
+   "meaning": "逮捕；理解",
+   "rootId": "prehend",
+   "morphemes": [
+    {
+     "text": "ap",
+     "kind": "prefix",
+     "meaning": "朝向"
+    },
+    {
+     "text": "prehend",
+     "kind": "root",
+     "meaning": "抓住"
+    }
+   ],
+   "derivation": "抓住",
+   "mnemonic": {
+    "text": "拉丁 apprehendere：ad- + prehendere“抓”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "抓住（ap+prehend）：你在冰箱前 apprehend 了半夜偷吃的他，嘴角还有奶油。",
+   "example": {
+    "en": "Police managed to apprehend the thief only two streets away from the jewelry shop he had robbed.",
+    "zh": "警方在离被抢珠宝店仅两条街的地方抓住了那个小偷。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˌæprɪˈhɛnd",
+   "ipaUK": "ˌæprɪˈhend",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 11622,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "reprehensible",
+   "word": "reprehensible",
+   "pos": "adj.",
+   "meaning": "应受谴责的",
+   "rootId": "prehend",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "prehens",
+     "kind": "root",
+     "meaning": "抓住"
+    },
+    {
+     "text": "ible",
+     "kind": "suffix",
+     "meaning": "能…的"
+    }
+   ],
+   "derivation": "该被抓回来的",
+   "mnemonic": {
+    "text": "晚期拉丁 reprehensibilis（reprehendere“责备”：re- + prehendere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "该抓回（re+prehens）：吃了你的外卖还说没吃——reprehensible。",
+   "example": {
+    "en": "Lying to patients about their illness is reprehensible behavior for a doctor.",
+    "zh": "对病人隐瞒病情、说谎是医生应受谴责的行为。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˌrɛprɪˈhɛnsəbəl",
+   "ipaUK": "ˌreprɪˈhensəbl",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 17850,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "reprisal",
+   "word": "reprisal",
+   "pos": "n.",
+   "meaning": "报复",
+   "rootId": "prehend",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "pris",
+     "kind": "root",
+     "meaning": "抓住"
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "抓回来",
+   "mnemonic": {
+    "text": "古法语 reprisaille（意大利语 ripresaglia，riprendere“夺回”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "夺回（re+pris）：他偷吃你的薯片，你的 reprisal 是喝光他的可乐。",
+   "example": {
+    "en": "The frightened villagers feared reprisals from the army if they helped the escaped prisoners.",
+    "zh": "受惊的村民们担心，如果帮助逃犯会遭到军队的报复。",
+    "subject": "历史"
+   },
+   "ipaUS": "riˈpraɪzəl",
+   "ipaUK": "rɪˈpraɪzl",
+   "accentDiffers": false,
+   "tier": 4,
+   "freqRank": 14937,
+   "tags": [
+    "gre"
+   ],
    "packs": [],
    "sources": {
     "ipaUS": "CMUdict",
@@ -258408,7 +261726,7 @@
    "ipaUS": "dəˈbɑkəl",
    "ipaUK": "deɪˈbɑːkl",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10825,
    "tags": [
     "gre"
@@ -258440,7 +261758,7 @@
    "ipaUS": "ˈblɛr",
    "ipaUK": "ˈbleə",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10830,
    "tags": [
     "gre"
@@ -258472,7 +261790,7 @@
    "ipaUS": "ˈdʒoʊlt",
    "ipaUK": "ˈdʒəʊlt",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10838,
    "tags": [
     "toefl",
@@ -258506,7 +261824,7 @@
    "ipaUS": "ˈɑrdənt",
    "ipaUK": "ˈɑːdnt",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10839,
    "tags": [
     "toefl",
@@ -258540,7 +261858,7 @@
    "ipaUS": "ˈraɪtʃəs",
    "ipaUK": "ˈraɪtʃəs",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10845,
    "tags": [
     "ielts"
@@ -258572,7 +261890,7 @@
    "ipaUS": "ˈsɪstɚn",
    "ipaUK": "ˈsɪstən",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10852,
    "tags": [
     "gre"
@@ -258604,7 +261922,7 @@
    "ipaUS": "ˌmɛtəˈbɑlɪk",
    "ipaUK": "ˌmetəˈbɒlɪk",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10858,
    "tags": [
     "cet6",
@@ -258637,7 +261955,7 @@
    "ipaUS": "ˈreɪv",
    "ipaUK": "ˈreɪv",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10860,
    "tags": [
     "ielts",
@@ -258670,7 +261988,7 @@
    "ipaUS": "ˈfrɛskoʊ",
    "ipaUK": "ˈfreskəʊ",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10861,
    "tags": [
     "toefl",
@@ -258703,7 +262021,7 @@
    "ipaUS": "ˈgrɪməs",
    "ipaUK": "grɪˈmeɪs",
    "accentDiffers": true,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10865,
    "tags": [
     "gre"
@@ -258735,7 +262053,7 @@
    "ipaUS": "nɛˈreɪʃən",
    "ipaUK": "nəˈreɪʃən",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10868,
    "tags": [
     "cet6",
@@ -258768,7 +262086,7 @@
    "ipaUS": "ˈstraɪf",
    "ipaUK": "straɪf",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10875,
    "tags": [
     "cet6",
@@ -258802,7 +262120,7 @@
    "ipaUS": "ˈæmpləˌtud",
    "ipaUK": "ˈæmplɪˌtjuːd",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10877,
    "tags": [
     "cet6",
@@ -258835,7 +262153,7 @@
    "ipaUS": "ˈbɝoʊ",
    "ipaUK": "ˈbʌrəʊ",
    "accentDiffers": false,
-   "tier": 3,
+   "tier": 4,
    "freqRank": 10878,
    "tags": [
     "toefl",
