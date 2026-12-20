@@ -1,6 +1,6 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-20 (v0.1 build in progress)_
+_Last updated: 2026-12-20 19:00 (TestFlight 0.1.0 (2) internal)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
@@ -33,8 +33,14 @@ _Last updated: 2026-12-20 (v0.1 build in progress)_
   meanings, variantOf e.g. a-/ac-/af- → ad-, suffix POS, wordIds) in tools/build_content.py; RootCore AffixLibrary
   (dedupe, word lookup, sense) + AffixTests + validator checks; 词根 tab segmented 词根/前缀/后缀, AffixListView,
   AffixDetailView (复习这组 = StudySession .affix); study-card prefix/suffix chip → medium sheet. UI test
-  testAffixLibraryAndChipTap + screenshots 7-prefix-list / 8-prefix-detail / 9-suffix-list. Pushed to main for CI;
-  NOT yet tagged. Next: CI green → Screenshots run → tag ios-v0.1.0-b2 → TestFlight Internal.
+  testAffixLibraryAndChipTap + screenshots 7-prefix-list / 8-prefix-detail / 9-suffix-list. Pushed to main as dc27caf.
+- 18:45 CI run 50612877250 on dc27caf fully green first try (content, core-linux, ios build+unit+UI tests incl.
+  testAffixLibraryAndChipTap). Screenshots run 50613215246 green (screenshots branch 81f97c6); 7/8/9 + 2-card reviewed
+  visually, no layout bugs (shots in /workspace/work/toefl-app/v01-shots/). Content nits seen: -it meaning shown as
+  "词尾" (not a real sense), in- lists both 在上 and 在…上.
+- 18:48 tag ios-v0.1.0-b2 on dc27caf → TestFlight run 50615340305 green; **TestFlight 0.1.0 (2)** uploaded 18:54,
+  processing VALID, internal IN_BETA_TESTING, in group "Internal" (id 7e598c8b…, access to all builds). External
+  READY_FOR_BETA_SUBMISSION = never submitted. Confirmed by testflight-status run 50616249599 (18:58).
 - Do NOT implement the rest of /workspace/work/toefl-app/plan-v2-lean.md until confirmed.
 - Repo secrets: all 6 present, workflow permissions read/write (verified in browser 17:3x).
 
