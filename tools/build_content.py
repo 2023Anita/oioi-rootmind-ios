@@ -75,6 +75,48 @@ ACCENT_DIFF = {"missile", "fertile", "versatile", "mobile", "immobile", "project
                "introduce", "duplicate"}
 # Hand-checked corrections (noun/verb variant picked wrongly, syllabification quirks, old ECDICT notation).
 IPA_OVERRIDES = {  # session 6 UK spot-check
+    # session 7 UK spot-check (scripted scan of 1,435 new words)
+    "alternation": {"us": "ˌɔltɚˈneɪʃən"},
+    "utilitarian": {"uk": "ˌjuːtɪlɪˈteəriən"},
+    "egalitarian": {"uk": "ɪˌgælɪˈteəriən"},
+    "misrepresentation": {"uk": "ˌmɪsreprɪzenˈteɪʃən"},
+    "misrepresent": {"uk": "ˌmɪsreprɪˈzent"},
+    "gregarious": {"uk": "grɪˈgeəriəs"},
+    "uncommitted": {"uk": "ˌʌnkəˈmɪtɪd"},
+    "inversely": {"uk": "ɪnˈvɜːsli"},
+    "disfigure": {"uk": "dɪsˈfɪgə"},
+    "unobstructed": {"uk": "ˌʌnəbˈstrʌktɪd"},
+    "undifferentiated": {"uk": "ˌʌndɪfəˈrenʃieɪtɪd"},
+    "uncooperative": {"uk": "ˌʌnkəʊˈɒpərətɪv"},
+    "airtight": {"uk": "ˈeətaɪt"},
+    "barbarian": {"uk": "bɑːˈbeəriən"},
+    "agrarian": {"uk": "əˈgreəriən"},
+    "glitch": {"uk": "glɪtʃ"},
+    "skewer": {"uk": "ˈskjuːə"},
+    "dilution": {"uk": "daɪˈluːʃən"},
+    "childcare": {"uk": "ˈtʃaɪldkeə"},
+    "painkiller": {"uk": "ˈpeɪnkɪlə"},
+    "sarcastic": {"uk": "sɑːˈkæstɪk"},
+    "untold": {"uk": "ʌnˈtəʊld"},
+    "fanfare": {"uk": "ˈfænfeə"},
+    "cardiologist": {"uk": "ˌkɑːdiˈɒlədʒɪst"},
+    "jeweler": {"uk": "ˈdʒuːələ"},
+    "lipid": {"uk": "ˈlɪpɪd"},
+    "grueling": {"uk": "ˈgruːəlɪŋ"},
+    "forebear": {"uk": "ˈfɔːbeə"},
+    "virulent": {"uk": "ˈvɪrələnt"},
+    "subdivide": {"uk": "ˌsʌbdɪˈvaɪd"},
+    "hummingbird": {"uk": "ˈhʌmɪŋbɜːd"},
+    "omelet": {"uk": "ˈɒmlət"},
+    "lenient": {"uk": "ˈliːniənt"},
+    "carelessly": {"uk": "ˈkeələsli"},
+    "zenith": {"uk": "ˈzenɪθ"},
+    "unassuming": {"uk": "ˌʌnəˈsjuːmɪŋ"},
+    "reschedule": {"uk": "ˌriːˈʃedjuːl"},
+    "anaerobic": {"uk": "ˌæneəˈrəʊbɪk"},
+    "sporadically": {"uk": "spəˈrædɪkli"},
+    "lackluster": {"uk": "ˈlæklʌstə"},
+    "courteously": {"us": "ˈkɝtiəsli", "uk": "ˈkɜːtiəsli"},
     "ferocious": {"us": "fəˈroʊʃəs"},
     "superficially": {"uk": "ˌsuːpəˈfɪʃəli", "us": "ˌsupɚˈfɪʃəli"},
     "redistribution": {"uk": "ˌriːdɪstrɪˈbjuːʃən"},
@@ -446,6 +488,8 @@ def process_line(line, path, line_no, current, seen, words, us, uk, ec):
                 ipa_us, us_src = syllabify(pick_variant(us[w], pos), uk=False), "CMUdict"
             elif info.get("phonetic"):
                 ipa_us, us_src = ecdict_ipa(info["phonetic"]), "ECDICT"
+            elif "us" in IPA_OVERRIDES.get(w, {}):
+                ipa_us, us_src = IPA_OVERRIDES[w]["us"], "hand"
             else:
                 die(f"no US IPA for {w}")
             if w in uk:

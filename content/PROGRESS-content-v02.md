@@ -174,3 +174,21 @@ Head 93c368c on content-3500 (pushed; main untouched). Both validators pass (bui
   `python3 rem.py sel/next3_remaining.txt`). Most remaining top words are no-root; still pull genuine family words into 50.txt+
   when they appear (e.g. repetitive/pet were already written as no-root — fine). Next files: 50.txt, noroot-34.txt.
   Keep dropping as you go: slurs/vulgar double meanings (prick dropped), sex/body, religion-specific, tragic/death terms.
+
+## Session 7 — 2026-12-20/21 night (CST) — 8,000 REACHED
+- Bank 8,009 = 3,916 root-family + 4,093 no-root (looseWords); roots 411 (+5: greg, err, verg, son, fix).
+  Tiers L1 2,000 / L2 1,500 / L3 2,000 / L4 2,509. Spicy 8,009/8,009. build_content + check_content: 0 problems.
+- Files: 50–55.txt (+~330 family words, pulled first from next3 by a root-form scan), noroot-34…47 (~1,105).
+  All commits [skip ci]; main untouched.
+- Dropped as unfit (sel/skipped_next3.txt; prune with `python3 drop.py`): bombardment calamity arson concussion.
+- Builder change (tools/build_content.py): a word with no CMUdict/ECDICT US IPA may take a hand US value from
+  IPA_OVERRIDES (needed for "courteously").
+- UK IPA spot-check of the 1,435 session-7 words: scripted scan (rhotic marks, r-codas, double primary stress,
+  ECDICT junk chars є ε ^ \\ "-" variants) → 40 UK overrides + 1 US (alternation); 40-word random eyeball OK.
+- Whole-bank QA (8,009): duplicates 0; headword missing from example 0; empty fields 0; spicy without headword 0
+  (fixed regulatory, representative); root-family spicy glosses not naming a real morpheme or its meaning: 15 → 0
+  (re-tied due/duty/initial*/exit/union/unity/unique/unit/reliability/reunion/regulatory/representative).
+  Example length: 479 examples outside 12–25 words, ALL in legacy v0.1 files 01–11.txt (exempt by LEGACY_FILES;
+  mostly 8–11 words). Every file from 12.txt on is within 12–25. Optional follow-up: lengthen the 479 legacy examples.
+- Remaining candidates: sel/next3_remaining.txt (964, not needed for 8,000).
+- Lesson (5th time): drafts keep landing at 10–11 words — write 15+ word examples or run ../lint.py before build.
