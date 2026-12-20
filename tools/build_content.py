@@ -93,7 +93,7 @@ IPA_OVERRIDES = {
     "traverse": {"us": "trəˈvɝs", "uk": "trəˈvɜːs"}, "efficacy": {"us": "ˈɛfɪkəsi"}, "illiterate": {"us": "ɪˈlɪtɚət"},
 }
 EXAMPLE_MIN, EXAMPLE_MAX = 12, 25
-MIN_FAMILY = 4  # a root family needs at least this many words (was 5 in v0.1; some genuine TOEFL families have 4)
+MIN_FAMILY = 2  # a root family needs at least this many words (v0.1: 5; 4 until session 3; 2–3 allowed when the root is also seen in common words named in 记巧)
 # v0.1 files (01–11) predate the 12–25-word example rule.
 LEGACY_FILES = {f"{i:02d}.txt" for i in range(1, 12)}
 SUBJECTS = {"生物", "地质", "天文", "心理", "艺术史", "经济", "历史", "社会", "环境", "物理", "化学", "考古",
