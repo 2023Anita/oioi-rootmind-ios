@@ -1,6 +1,6 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-20 19:00 (TestFlight 0.1.0 (2) internal)_
+_Last updated: 2026-12-20 22:15 (TestFlight 0.1.0 (3) internal)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
@@ -41,6 +41,13 @@ _Last updated: 2026-12-20 19:00 (TestFlight 0.1.0 (2) internal)_
 - 18:48 tag ios-v0.1.0-b2 on dc27caf → TestFlight run 50615340305 green; **TestFlight 0.1.0 (2)** uploaded 18:54,
   processing VALID, internal IN_BETA_TESTING, in group "Internal" (id 7e598c8b…, access to all builds). External
   READY_FOR_BETA_SUBMISSION = never submitted. Confirmed by testflight-status run 50616249599 (18:58).
+- b3 (UI polish): tier rows left-aligned; morpheme blocks use merged affix sense (db07bc3); root tree relaxation
+  layout, no overlapping nodes, taller canvas (5147045); prefix/suffix lists use eager VStack to stop UI-snapshot hangs
+  (c2f5d28). Main CI run 50632019891 on c2f5d28 green.
+- 22:00 tag ios-v0.1.0-b3 on c2f5d28 → TestFlight run 50634564437 green; **TestFlight 0.1.0 (3)** uploaded 22:04/22:05,
+  processing VALID, internal IN_BETA_TESTING, in group "Internal" (id 7e598c8b…). External READY_FOR_BETA_SUBMISSION =
+  never submitted. Confirmed by testflight-status run 50635258783 (22:1x; first check 50635024777 ran before the build
+  was visible).
 - Do NOT implement the rest of /workspace/work/toefl-app/plan-v2-lean.md until confirmed.
 - Repo secrets: all 6 present, workflow permissions read/write (verified in browser 17:3x).
 
