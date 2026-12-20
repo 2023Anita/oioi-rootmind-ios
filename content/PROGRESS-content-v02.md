@@ -1,0 +1,59 @@
+# RootMind content v0.2 — progress log
+
+Branch: `content-3500` (clone at /workspace/work/toefl-app/content-v02/repo, based on main dc27caf). Never pushed to main.
+
+## Plan
+- Goal 1 (milestone): core bank ≈ 3,500 (existing 497 + ~3,000 new), tiers by position in the frequency-sorted bank
+  (L1 ≤2000, L2 ≤3500, L3 ≤5500, L4 rest). Then goal 2: L3/L4 to ~8,000.
+- Candidates: ECDICT `toefl` tag, minus `zk` (middle-school basics), minus pure inflections / British variants,
+  ranked by min(frq, bnc) → `sel/core.tsv` (3,003). Proper nouns / names / sports & US-politics jargon skipped by hand.
+- Tool changes on the branch (tools/, not app code): `#+ rootId` continuation headers; `content/words/noroot*.txt` →
+  JSON `looseWords` (ignored by the current app decoder → app keeps working; app needs `rootId` optional + loading
+  `looseWords` to show them); tier by bank position; example 12–25 words enforced for new files; tools/check_content.py
+  (offline mirror of ContentValidator + extra checks).
+- Generation: written by Hark directly (no external LLM — ModelScope token returns 401, OpenRouter free pools 429).
+  Each batch: write → build+check → self-review pass (etymology real / TOEFL sense / example 12–25 natural / dups) → commit.
+
+## Batches
+- B1 (12.txt): +117 words into existing roots (spect, port, dict, duc, ject, mit, vert, tract, struct, fer, pos, cede, tain, cept, press, rupt, vis, graph, log, voc, mov). Reviewed: removed 'pose' (pausare, not ponere → no-root), opportunity re-glossed as port 'harbour'. Build+check pass. Total 614.
+- B2 (13.txt): +115 words, 14 new roots. Review removed province (folk etym.), spontaneous (sponte ≠ spondere), exaggerate (agger), agriculture (ager) → later families/no-root. Total 729.
+- B3 (14.txt): +133 words, 14 new roots. Review: allege removed (aleger/litigare), dialect re-glossed (Greek legein 'speak'). Total 729.
+- B4 (15.txt): +127 words, 15 roots. Review: rigid/rigorous removed (rigere ≠ regere); republic/bankruptcy compound elements turned into root tokens so they don't pollute the prefix list. Total 975.
+- B5 (16.txt): +119 words, 15 roots. Review: kingdom removed (Germanic -dom ≠ domus); agriculture/agricultural under cult with [agri] as a second root token.
+- Spicy (user request 18:49): optional 11th column 辣味记巧 → JSON `spicyMnemonic` (app ignores until toggle exists). s01: 210 written for v0.1 files 01–04.
+- B6 (17.txt): +102 words w/ spicy inline. Review: dup manuscript removed; anecdote noted as Greek cognate; manifest 2nd element hedged.
+
+## How to continue (for any later run)
+- Remaining core candidates: regenerate with the snippet in select.py / `sel/remaining.txt` (words in sel/core.tsv not yet in the JSON).
+  Skip names/US-politics/sports jargon (harry, ken, wright, ford, catholic, democrat, congressional, touchdown, pitcher, solicitor…).
+- New files: content/words/NN.txt (next = 18). Roots: `# id | forms | 中文 | gloss | origin`; extend an existing family with `#+ id`.
+  No-root words: content/words/noroot-NN.txt, split and 推导 EMPTY. Line = 9 fields [+ flags [+ 辣味记巧]].
+- Examples must be 12–25 words (aim 14–20) and contain the headword string exactly (use base form, not 'specifies').
+- Words parked for no-root / other families: later_noroot.txt.
+- Gate: ./commit.sh "msg" (build + check, commits only if both pass). Spicy back-fill: tools/merge_spicy.py spicy/sNN.txt.
+- Spicy back-fill still missing for batches 1–5 (12.txt–16.txt).
+- B7 (noroot-01.txt): +120 no-root words with spicy. Total root+loose 1291.
+- B8 (18.txt): +118 words, spicy inline. Review removed threat (Germanic) and deliberate (libra ≠ liber).
+- B9 (noroot-02.txt): +118 no-root words with spicy.
+- Paragraphs: +30 (p13–p42), original, academic topics; builder checks 60–120 words and ≥4 bank words each.
+- B10 (19.txt): +71 words, Greek-root families, spicy inline. Builder: root family minimum 5 → 4 (genuine small families).
+- B11 (20.txt): +80 words, 13 roots, spicy inline.
+- B12 (21.txt): +88 words extending existing families; builder: '#+ id | f1,f2' adds spellings.
+- B13 (noroot-03.txt): +~160 no-root words with spicy. Policy: 'no-root' = no transparent English split (incl. monomorphemic Latin/Greek loans); etymology mentioned in 记巧 when it helps.
+- B14 (22.txt): ~+115 words, 18 roots. Review: incentive (incinere) & optimal (optimus) removed; consider/desire marked 一说 (sidus etymology uncertain).
+
+## Interim status — 2026-12-20 ~20:00 CST (session stopped before the 3,500 milestone)
+- Branch content-3500 pushed to origin (last commit see `git log -1`); main untouched.
+- Bank: 1,932 words = 1,535 root-family words + 397 no-root (looseWords); 1,435 new vs v0.1's 497.
+- Roots 174 (v0.1: 42); affix list 154 prefixes / 155 suffixes (auto-built from splits; includes some compound
+  elements such as agri-, bene-, sacr- given as prefixes with explicit meanings).
+- Paragraphs 42 (v0.1: 12; +30 original, 70–100 words each).
+- 辣味记巧: 1,365 / 1,932 (71%) — all v0.1 words, every word from batch 6 on; batches 1–5 (12–16.txt) still missing.
+- Tiers: by position in the frequency-sorted bank → currently all 1,932 are L1 (L2 starts at #2,001).
+- IPA: US 1,929 CMUdict / 3 ECDICT; UK 1,637 Britfone / 293 ECDICT-normalised (spot-check pending); 49 flagged 英美不同.
+- Validation: tools/build_content.py + tools/check_content.py pass (0 problems). Swift RootCore tests not run locally
+  (no Swift toolchain) — CI on the branch will run them.
+- Still to do for the 3,500 milestone: ~1,570 words (remaining core candidates: regenerate list as in "How to continue").
+  Then L3/L4 to 8,000 (candidate list beyond the toefl tag: gre/ielts/AWL by frequency).
+- App follow-ups (not done, app code untouched): decode `looseWords` (rootId "" / empty morphemes) and optional
+  `spicyMnemonic`; 辣味记巧 toggle (default off, 18+).
