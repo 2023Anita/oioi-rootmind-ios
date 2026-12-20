@@ -63,8 +63,13 @@ struct CardStyle: ViewModifier {
         content
             .padding(.horizontal, 16).padding(.vertical, 14)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color.white, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-            .shadow(color: Theme.ink.opacity(0.06), radius: 10, y: 2)
+            // Shadow on the background shape only, not on the composited content (text, controls): far cheaper to
+            // render, which matters on the GPU-less CI simulator.
+            .background(
+                RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .fill(Color.white)
+                    .shadow(color: Theme.ink.opacity(0.06), radius: 10, y: 2)
+            )
     }
 }
 

@@ -151,8 +151,9 @@ struct RootTile: View {
             .frame(height: 6)
         }
         .padding(12)
+        // Grid tiles: hairline border instead of a blurred shadow (see AffixRow).
         .background(Color.white, in: RoundedRectangle(cornerRadius: 16))
-        .shadow(color: Theme.ink.opacity(0.06), radius: 8, y: 2)
+        .overlay(RoundedRectangle(cornerRadius: 16).strokeBorder(Theme.line, lineWidth: 1))
     }
 }
 
