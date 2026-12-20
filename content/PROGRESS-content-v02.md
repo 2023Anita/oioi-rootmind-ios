@@ -70,3 +70,15 @@ Branch: `content-3500` (clone at /workspace/work/toefl-app/content-v02/repo, bas
   B26–B28: noroot-10/11/12. Tiers by bank position: L1 2,000 / L2 1,500 / L3 11.
 - build_content.py + check_content.py: 0 problems. Spicy 2,944/3,511 (84%).
 - Next: spicy for 12–16.txt (bolder style pass), UK IPA spot-check, then L3/L4 (gre/ielts by frequency).
+
+## Session 2 wrap-up — 2026-12-20 late night CST
+- Head: see `git log -1` on content-3500 (pushed). Bank 3,639 = 1,948 root-family + 1,691 no-root; roots 225.
+  Tiers: L1 2,000 / L2 1,500 / L3 139.
+- Spicy: 3,639/3,639 (100%). 12–16.txt filled (s04, s05: 567 words) in the bolder style; style pass rewrote
+  v0.1 files 01–04 (s06, 191 words). Older batches 17–22 / noroot-01–03 / 05–11.txt still carry the milder style.
+- IPA: 453 UK fallbacks from ECDICT spot-checked (scripted scan for rhotic vowels, r-codas, stray symbols, double
+  primary stress + 60-word random eyeball); 20 hand overrides added to IPA_OVERRIDES in tools/build_content.py.
+- L3/L4: noroot-13 (+125) started L3. Remaining toefl-tag candidates: 236 in sel/remaining.txt (some names /
+  jargon to skip). After that: ECDICT gre/ielts by frequency (regenerate with select.py pick({'gre','ielts'}, ...)).
+- Lesson: write examples at 15–20 words up front; run ../lint.py FILE before build to catch <12-word examples.
+- Next file names: 28.txt (root families), noroot-14.txt.
