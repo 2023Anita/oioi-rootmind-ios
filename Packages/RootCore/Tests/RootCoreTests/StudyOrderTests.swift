@@ -95,7 +95,8 @@ final class StudyOrderTests: XCTestCase {
         let day1 = Planner.newWords(mode: .byTier, plan: plan, cards: [:], tiers: [1, 2, 3, 4], count: l1, dayKey: "d")
         XCTAssertTrue(day1.allSatisfy { tier[$0] == 1 }, "\(day1)")
         // Families stay together inside L1: spect's L1 words are contiguous among root words.
-        let rootOnly = day1.filter { !$0.isEmpty && words.first { w in w.id == $0 }!.rootId != "" }
+        let rootIds = Set(words.filter { !$0.rootId.isEmpty }.map(\.id))
+        let rootOnly = day1.filter { rootIds.contains($0) }
         XCTAssertEqual(Array(rootOnly.prefix(4)), ["aspect", "respect", "inspect", "inspection"])
         let next = Planner.newWords(mode: .byTier, plan: plan, cards: learned(day1), tiers: [1, 2, 3, 4], count: 3, dayKey: "d")
         XCTAssertTrue(next.allSatisfy { tier[$0] == 2 }, "\(next)")
