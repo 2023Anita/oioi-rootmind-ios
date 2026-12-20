@@ -65,7 +65,13 @@ final class RootMindUITests: XCTestCase {
 
         app.tabBars.buttons["我的"].tap()
         let bank = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "选择词库")).firstMatch
-        XCTAssertTrue(bank.waitForExistence(timeout: 5))
+        // The 词库 section sits below the fold of the settings form (lazy list): scroll until it appears.
+        var tries = 0
+        while !bank.waitForExistence(timeout: 2) && tries < 4 {
+            app.swipeUp()
+            tries += 1
+        }
+        XCTAssertTrue(bank.exists)
         bank.tap()
         XCTAssertTrue(app.buttons["tier.2"].waitForExistence(timeout: 5))
         shot(app, "5-wordbank", dir)
