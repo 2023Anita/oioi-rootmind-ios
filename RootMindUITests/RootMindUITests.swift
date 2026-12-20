@@ -64,7 +64,7 @@ final class RootMindUITests: XCTestCase {
         shot(app, "4-complete-the-words", dir)
 
         app.tabBars.buttons["我的"].tap()
-        let bank = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "选择词库")).firstMatch
+        let bank = app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", "选择词库")).firstMatch
         // The 词库 section sits below the fold of the settings form (lazy list): scroll until it appears.
         var tries = 0
         while !bank.waitForExistence(timeout: 2) && tries < 4 {

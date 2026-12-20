@@ -10,6 +10,11 @@ struct SettingsView: View {
         let range = QuotaEngine.range(baseline: model.baseline)
         NavigationStack {
             Form {
+                Section("词库") {
+                    NavigationLink("选择词库（已选 \(model.selectedWordCount) 词）") { WordBankView() }
+                        .accessibilityIdentifier("settings.wordbank")
+                    Button("5 分钟词汇量测试") { showPlacement = true }
+                }
                 Section("学习计划") {
                     Stepper(value: $model.baseline, in: 10...100, step: 5) {
                         VStack(alignment: .leading) {
@@ -39,11 +44,6 @@ struct SettingsView: View {
                     Button("试听 schedule") { Speech.shared.speak("schedule", accent: model.accent) }
                     Text("发音来自 iOS 离线语音；可在 设置 › 辅助功能 › 朗读内容 › 声音 里下载增强版英语语音。")
                         .font(.caption).foregroundStyle(Theme.sub)
-                }
-                Section("词库") {
-                    NavigationLink("选择词库（已选 \(model.selectedWordCount) 词）") { WordBankView() }
-                        .accessibilityIdentifier("settings.wordbank")
-                    Button("5 分钟词汇量测试") { showPlacement = true }
                 }
                 Section("数据") {
                     Text("所有学习记录只存在这台 iPhone 上：无账号、不联网、不追踪。").font(.caption).foregroundStyle(Theme.sub)
