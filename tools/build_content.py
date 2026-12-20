@@ -12,7 +12,7 @@ The generated JSON IS committed, so the iOS build never needs the raw data.
 
 Line format (fields separated by " | "):
   # rootId | forms(comma) | 中文义 | English gloss | origin
-  #+ rootId                 (continue an existing root family in a later file)
+  #+ rootId [| f1,f2]       (continue an existing root family in a later file, optionally adding spellings)
   content/words/noroot*.txt: same word line with EMPTY split and 推导 → "looseWords" (no genuine morphology)
   word | pos | 中文释义 | split | 推导 | 记巧 | subject | example | 例句译文 [| flags [| 辣味记巧]]
   辣味记巧 (optional, 18+, shown only behind an app toggle) → JSON "spicyMnemonic"; flags may be empty.
@@ -51,7 +51,7 @@ SUFFIX = {
     "ar": "…的", "at": "名词", "id": "形容词/名词", "ue": "名词", "it": "词尾", "orium": "场所", "ty": "名词",
     "on": "名词", "ure": "名词", "io": "词尾", "re": "词尾", "enza": "名词", "ure": "名词", "ate": "动词/形容词",
     "ics": "学科", "logy": "学说", "ite": "…的；物", "ute": "动词词尾", "ir": "名词",
-    "ly": "副词", "ium": "名词", "itude": "名词", "il": "…的", "one": "名词词尾", "an": "…的；人", "th": "名词", "ety": "名词", "ensil": "名词（物）", "ish": "使…", "izen": "人", "acy": "名词", "age": "名词", "s": "词尾", "se": "词尾", "ony": "名词", "ain": "名词", "is": "名词", "ition": "名词", "ister": "人", "ster": "名词", "ry": "名词；场所", "ably": "副词", "ibly": "副词", "ious": "形容词", "ee": "被…者", "ize": "使…化", "ise": "使…化", "ness": "名词", "ful": "充满…的",
+    "ly": "副词", "ium": "名词", "ce": "名词", "cle": "名词（物）", "le": "词尾", "itude": "名词", "il": "…的", "one": "名词词尾", "an": "…的；人", "th": "名词", "ety": "名词", "ensil": "名词（物）", "ish": "使…", "izen": "人", "acy": "名词", "age": "名词", "s": "词尾", "se": "词尾", "ony": "名词", "ain": "名词", "is": "名词", "ition": "名词", "ister": "人", "ster": "名词", "ry": "名词；场所", "ably": "副词", "ibly": "副词", "ious": "形容词", "ee": "被…者", "ize": "使…化", "ise": "使…化", "ness": "名词", "ful": "充满…的",
     "less": "无…的", "ward": "向…", "ance": "名词", "ancy": "名词", "ence": "名词", "ism": "主义；名词", "ual": "形容词",
     "ative": "形容词", "itive": "形容词", "ory": "…的；场所", "cy": "名词", "ia": "名词", "ian": "人/形容词",
     "ery": "名词；场所", "ship": "名词", "hood": "名词", "dom": "名词", "en": "使…", "ency": "名词", "ure": "名词",
@@ -330,10 +330,15 @@ def build(args):
                 continue
             if line.startswith("#+"):
                 # "#+ rootId" continues an already declared root family (new words in a later file).
-                rid = line[2:].strip()
+                rid, _, extra = line[2:].partition("|")
+                rid = rid.strip()
                 current = next((r for r in roots if r["id"] == rid), None)
                 if current is None:
                     ERRORS.append(f"line {line_no}: '#+ {rid}' names an undeclared root")
+                else:  # "#+ rootId | f1,f2" adds spelling variants of the root
+                    for f in (x.strip() for x in extra.split(",")):
+                        if f and f not in current["forms"]:
+                            current["forms"].append(f)
                 continue
             if line.startswith("#"):
                 rid, forms, zh, en, origin = [x.strip() for x in line[1:].split("|")]
