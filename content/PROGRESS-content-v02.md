@@ -82,6 +82,7 @@ Branch: `content-3500` (clone at /workspace/work/toefl-app/content-v02/repo, bas
   jargon to skip). After that: ECDICT gre/ielts by frequency (regenerate with select.py pick({'gre','ielts'}, ...)).
 - Lesson: write examples at 15–20 words up front; run ../lint.py FILE before build to catch <12-word examples.
 - Next file names: 28.txt (root families), noroot-14.txt.
+
 ## Session 3 — 2026-12-20 night (CST)
 Head 93c368c on content-3500 (pushed; main untouched). Both validators pass (build_content + check_content, 0 problems).
 - Bank 3,848 = 2,496 root-family + 1,352 no-root; roots 403 (was 225). Tiers L1 2,000 / L2 1,500 / L3 348.
@@ -102,3 +103,15 @@ Head 93c368c on content-3500 (pushed; main untouched). Both validators pass (bui
   cowboy cassette rap modem wan aluminium manoeuvre butt hazel dime rancher announcer badger mince hamlet lust).
   Next list: sel/next_gre_ielts.tsv (1,200 ECDICT gre/ielts by frequency, not yet hand-filtered; contains basics like case/program/type).
 - Next file names: 33.txt (root families), noroot-15.txt.
+
+## Session 4 — 2026-12-20 late night (CST)
+- Priority 1 DONE: morpheme-based bolder 辣味记巧 for the 490 words in 28–31.txt (s11–s14), 21–22.txt (148, s15),
+  noroot-01–11 (1,004, s16–s20; no-root jokes tied to meaning or a sound hook 音近…). All spicy now in the bold style.
+  `religion` 推导 now starts with 一说. Checked: every spicy line contains its headword.
+- Priority 2 (L3/L4 from sel/next_gre_ielts.tsv, hand-filtered): dropped zk-level basics (case, program, power, view, type,
+  color, skin, stuff…), names/places (york, sydney), UK spellings (defence, licence, fibre, tyre, mould, storey, plough,
+  sulphur, cosy, pretence, enquire…; US forms used where useful), UK legal/politics jargon (exchequer, barrister, magistrate,
+  vicar, tenancy, writ, chancellor…), and topics unfit for jokes (suicide, abortion, cocaine, massacre, atrocity,
+  assassination, religion-specific nouns such as mosque/pastor/prophet/crusade/bible).
+  - 33.txt (+71) and 34.txt (+73) family words; new root aug (author/augment/auction). Subjects must be in SUBJECTS
+    (map 法律→政治, 健康→医学, 科技/科学→物理, 商业/管理→经济, 艺术→艺术史, 文学→语言, 城市/交通/新闻/哲学→社会).
