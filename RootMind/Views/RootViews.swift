@@ -10,6 +10,13 @@ struct RootListView: View {
 
     @EnvironmentObject var model: AppModel
     @State private var library: Library = .roots
+    /// Since content-3500 the bank has 400+ roots. The grid shows the first `rootLimit` (content order: the most
+    /// productive families first) and grows on request; search reaches any root. A long grid — lazy or not — kept the
+    /// main thread and the accessibility snapshot busy enough to stall UI tests (CI run 50646520807, 411 tiles).
+    @State private var rootLimit = RootListView.initialRoots
+    @State private var query = ""
+    static let initialRoots = 40
+    static let pageSize = 60
 
     var body: some View {
         let _ = model.revision
@@ -29,6 +36,7 @@ struct RootListView: View {
                 }
                 .padding(.horizontal, 18).padding(.bottom, 16)
             }
+            .scrollDismissesKeyboard(.immediately)
             .background(Theme.bg)
             .navigationTitle(library == .roots ? "词根" : library.rawValue)
             .navigationDestination(for: Root.self) { RootTreeView(root: $0) }
@@ -36,19 +44,69 @@ struct RootListView: View {
         }
     }
 
+    private func matches(_ roots: [Root]) -> [Root] {
+        let q = query.trimmingCharacters(in: .whitespaces).lowercased()
+        guard !q.isEmpty else { return roots }
+        return roots.filter { r in
+            r.id.lowercased().contains(q) || r.forms.contains { $0.lowercased().contains(q) }
+                || r.meaning.contains(q) || r.gloss.lowercased().contains(q)
+        }
+    }
+
     @ViewBuilder
     private var rootGrid: some View {
-        let started = model.content.roots.filter { let p = model.rootProgress($0); return p.mastered + p.learning > 0 }.count
+        let all = model.content.roots
+        let found = matches(all)
+        let shown = Array(found.prefix(rootLimit))
         Text("学一个根，记一族词。").font(.system(size: 13)).foregroundStyle(Theme.sub)
-        Text("已开始 \(started) / \(model.content.roots.count) 个词根 · 已收录 \(model.totalWordCount) 词")
+        Text("已开始 \(model.startedRootCount) / \(all.count) 个词根 · 已收录 \(model.totalWordCount) 词")
             .font(.system(size: 13)).foregroundStyle(Theme.sub)
-        LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
-            ForEach(model.content.roots) { root in
-                NavigationLink(value: root) { RootTile(root: root) }
-                    .buttonStyle(.plain)
-                    .accessibilityIdentifier("root.\(root.id)")
+        HStack(spacing: 6) {
+            Image(systemName: "magnifyingglass").foregroundStyle(Theme.faint)
+            TextField("搜词根、变体或含义（如 spect / 看）", text: $query)
+                .textInputAutocapitalization(.never)
+                .autocorrectionDisabled()
+                .font(.system(size: 14))
+                .accessibilityIdentifier("root.search")
+            if !query.isEmpty {
+                Button { query = "" } label: { Image(systemName: "xmark.circle.fill").foregroundStyle(Theme.faint) }
+                    .accessibilityLabel("清除")
             }
         }
+        .padding(.horizontal, 12).padding(.vertical, 9)
+        .background(Color.white, in: RoundedRectangle(cornerRadius: 12))
+        if found.isEmpty {
+            Text("没有找到「\(query)」").font(.system(size: 13)).foregroundStyle(Theme.sub).padding(.vertical, 8)
+        }
+        // Two columns of a capped list: eager rows are cheap at this size and keep UI-test snapshots fast.
+        VStack(spacing: 10) {
+            ForEach(Array(stride(from: 0, to: shown.count, by: 2)), id: \.self) { i in
+                HStack(alignment: .top, spacing: 10) {
+                    tileLink(shown[i])
+                    if i + 1 < shown.count {
+                        tileLink(shown[i + 1])
+                    } else {
+                        Color.clear.frame(maxWidth: .infinity, maxHeight: 1)
+                    }
+                }
+            }
+        }
+        if found.count > shown.count {
+            Button("显示更多词根（还有 \(found.count - shown.count) 个）") { rootLimit += Self.pageSize }
+                .font(.system(size: 13, weight: .semibold)).foregroundStyle(Theme.coral)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 8)
+                .accessibilityIdentifier("root.more")
+        }
+    }
+
+    private func tileLink(_ root: Root) -> some View {
+        NavigationLink(value: root) {
+            RootTile(root: root).accessibilityElement(children: .combine)
+        }
+        .buttonStyle(.plain)
+        .frame(maxWidth: .infinity)
+        .accessibilityIdentifier("root.\(root.id)")
     }
 }
 
@@ -89,6 +147,9 @@ struct RootTreeView: View {
     var allowSession = true
     @State private var session: StudySession?
     @State private var detail: Word?
+    /// Big families (fac / sist: 77 words) list the first 40, the rest on request.
+    @State private var showAllWords = false
+    static let initialWords = 40
 
     var body: some View {
         let _ = model.revision
@@ -114,7 +175,7 @@ struct RootTreeView: View {
                 }
                 Text("全部 \(words.count) 词").font(.system(size: 14, weight: .bold)).foregroundStyle(Theme.ink).padding(.top, 6)
                 VStack(spacing: 0) {
-                    ForEach(words) { w in
+                    ForEach(showAllWords ? words : Array(words.prefix(Self.initialWords))) { w in
                         Button { detail = w } label: {
                             HStack {
                                 Circle().fill(Theme.color(for: model.mastery(w.id))).frame(width: 8, height: 8)
@@ -124,8 +185,15 @@ struct RootTreeView: View {
                                 Image(systemName: "chevron.right").font(.system(size: 11)).foregroundStyle(Theme.faint)
                             }
                             .padding(.vertical, 10).padding(.horizontal, 12)
+                            .accessibilityElement(children: .combine)
                         }
                         Divider().padding(.leading, 12)
+                    }
+                    if !showAllWords && words.count > Self.initialWords {
+                        Button("显示全部 \(words.count) 词") { showAllWords = true }
+                            .font(.system(size: 13, weight: .semibold)).foregroundStyle(Theme.coral)
+                            .padding(.vertical, 12)
+                            .accessibilityIdentifier("tree.showAll")
                     }
                 }
                 .background(Color.white, in: RoundedRectangle(cornerRadius: 14))

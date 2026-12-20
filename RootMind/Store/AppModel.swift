@@ -20,6 +20,13 @@ struct PreparedContent: Sendable {
     let rootsById: [String: Root]
     let affixes: [AffixEntry]
     let affixesById: [String: AffixEntry]
+    /// Words per tier level (the bank is static, so the word-bank page never walks 8,000 words on the main thread).
+    let tierWordCounts: [Int: Int]
+    /// Every word id (Complete the Words vocabulary).
+    let vocabulary: Set<String>
+    /// Prefix / suffix lists and how many distinct words each kind covers (前缀 / 后缀 headers).
+    let affixesByKind: [Morpheme.Kind: [AffixEntry]]
+    let affixCoverage: [Morpheme.Kind: Int]
 
     init(content: ContentBundle) {
         self.content = content
@@ -28,6 +35,14 @@ struct PreparedContent: Sendable {
         rootsById = Dictionary(content.roots.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
         affixes = AffixLibrary.entries(content)
         affixesById = Dictionary(affixes.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        var counts: [Int: Int] = [:]
+        for w in studyOrder { counts[w.tier, default: 0] += 1 }
+        tierWordCounts = counts
+        vocabulary = Set(wordsById.keys)
+        var byKind: [Morpheme.Kind: [AffixEntry]] = [:]
+        for e in affixes { byKind[e.kind, default: []].append(e) }
+        affixesByKind = byKind
+        affixCoverage = byKind.mapValues { Set($0.flatMap(\.wordIds)).count }
     }
 
     static func loadBundled() -> PreparedContent {
@@ -48,6 +63,10 @@ final class AppModel: ObservableObject {
     /// Deduplicated prefix / suffix libraries (RootCore.AffixLibrary), prefixes first, biggest families first.
     let affixes: [AffixEntry]
     let affixesById: [String: AffixEntry]
+    let tierWordCounts: [Int: Int]
+    let affixesByKind: [Morpheme.Kind: [AffixEntry]]
+    let affixCoverage: [Morpheme.Kind: Int]
+    private let vocabularySet: Set<String>
     let container: ModelContainer
     var context: ModelContext { container.mainContext }
     let calendar = StudyCalendar()
@@ -55,13 +74,13 @@ final class AppModel: ObservableObject {
     /// Fixed clock for UI tests / screenshots (nil = real time).
     var clock: () -> Date = { Date() }
 
-    @Published private(set) var revision = 0
+    @Published private(set) var revision = 0 { didSet { memo = Memo() } }
     @Published var baseline: Int { didSet { defaults.set(baseline, forKey: Keys.baseline); recomputeToday() } }
     @Published var examDate: Date? { didSet { defaults.set(examDate?.timeIntervalSince1970 ?? 0, forKey: Keys.exam) } }
-    @Published var targetRetention: Double { didSet { defaults.set(targetRetention, forKey: Keys.retention) } }
+    @Published var targetRetention: Double { didSet { memo = Memo(); defaults.set(targetRetention, forKey: Keys.retention) } }
     @Published var accent: Accent { didSet { defaults.set(accent.rawValue, forKey: Keys.accent) } }
     @Published var sundayReviewOnly: Bool { didSet { defaults.set(sundayReviewOnly, forKey: Keys.sunday); recomputeToday() } }
-    @Published var selectedTiers: Set<Int> { didSet { defaults.set(selectedTiers.sorted().map(String.init).joined(separator: ","), forKey: Keys.tiers) } }
+    @Published var selectedTiers: Set<Int> { didSet { memo = Memo(); defaults.set(selectedTiers.sorted().map(String.init).joined(separator: ","), forKey: Keys.tiers) } }
     @Published var placementDone: Bool { didSet { defaults.set(placementDone, forKey: Keys.placement) } }
     /// 辣味记巧 (18+): off by default; shown under the normal 记巧 only for words that carry one.
     @Published var spicyMnemonics: Bool { didSet { defaults.set(spicyMnemonics, forKey: Keys.spicy) } }
@@ -69,7 +88,32 @@ final class AppModel: ObservableObject {
     var sessionCap: Int?
 
     private var records: [String: CardRecord] = [:]
-    private(set) var cards: [String: CardSnapshot] = [:]
+    private(set) var cards: [String: CardSnapshot] = [:] { didSet { memo = Memo() } }
+
+    /// Derived values the Today / 词根 / 我的 screens read on every render. Computed at most once per change of the
+    /// learner's records or settings (and per study day), never per view-body evaluation: with an 8,000-word bank the
+    /// repeated sorts and scans kept the main thread busy enough after launch to stall UI-test snapshots.
+    private struct Memo {
+        var day = ""
+        var due: [String]?
+        var newIds: [Int: [String]] = [:]
+        var forecast: [Int]?
+        var streak: Int?
+        var learned: Int?
+        var mastered: Int?
+        var averageRecall: Double??
+        var forgetting: Int?
+        var remainingNew: Int?
+        var startedRoots: Int?
+        var todayWords: Set<String>?
+    }
+    private var memo = Memo()
+
+    /// Clears the memo when the study day has rolled over.
+    private func memoForToday() {
+        let key = todayKey
+        if memo.day != key { memo = Memo(); memo.day = key }
+    }
 
     enum Keys {
         static let baseline = "rm.baseline", exam = "rm.examDate", retention = "rm.retention", accent = "rm.accent"
@@ -90,6 +134,10 @@ final class AppModel: ObservableObject {
         rootsById = prepared.rootsById
         affixes = prepared.affixes
         affixesById = prepared.affixesById
+        tierWordCounts = prepared.tierWordCounts
+        affixesByKind = prepared.affixesByKind
+        affixCoverage = prepared.affixCoverage
+        vocabularySet = prepared.vocabulary
         try? FileManager.default.createDirectory(at: URL.applicationSupportDirectory, withIntermediateDirectories: true)
         let schema = Schema([CardRecord.self, DayRecord.self, ReviewLog.self])
         let config = ModelConfiguration("RootMind", schema: schema, isStoredInMemoryOnly: inMemory)
@@ -174,13 +222,23 @@ final class AppModel: ObservableObject {
     var today: DayRecord { refreshToday() }
 
     func dueReviewIds() -> [String] {
-        Planner.dueReviews(cards, before: calendar.endOfStudyDay(now), now: now, fsrs: fsrs)
+        memoForToday()
+        if let d = memo.due { return d }
+        let d = Planner.dueReviews(cards, before: calendar.endOfStudyDay(now), now: now, fsrs: fsrs)
+        memo.due = d
+        return d
     }
+
+    var dueCount: Int { dueReviewIds().count }
 
     func remainingNewToday() -> Int { max(today.recommended - today.newLearned, 0) }
 
     func newWordIds(count: Int) -> [String] {
-        Planner.newWords(order: studyOrder, cards: cards, tiers: selectedTiers, count: count)
+        memoForToday()
+        if let ids = memo.newIds[count] { return ids }
+        let ids = Planner.newWords(order: studyOrder, cards: cards, tiers: selectedTiers, count: count)
+        memo.newIds[count] = ids
+        return ids
     }
 
     func estimatedMinutes(reviews: Int, new: Int) -> Int {
@@ -276,22 +334,76 @@ final class AppModel: ObservableObject {
 
     // MARK: stats
 
-    var learnedCount: Int { cards.values.filter { $0.known || $0.state.phase != .new }.count }
-    var masteredCount: Int { cards.values.filter { Planner.mastery($0) == .mastered }.count }
-    var selectedWordCount: Int { studyOrder.filter { selectedTiers.contains($0.tier) }.count }
-    var remainingNewCount: Int {
-        studyOrder.filter { selectedTiers.contains($0.tier) && (cards[$0.id] == nil || cards[$0.id]!.state.phase == .new && !cards[$0.id]!.known) }.count
+    var learnedCount: Int {
+        memoForToday()
+        if let v = memo.learned { return v }
+        let v = cards.values.filter { $0.known || $0.state.phase != .new }.count
+        memo.learned = v
+        return v
     }
 
-    func forecast(days: Int = 7) -> [Int] { Planner.forecast(cards, now: now, days: days, calendar: calendar) }
+    var masteredCount: Int {
+        memoForToday()
+        if let v = memo.mastered { return v }
+        let v = cards.values.filter { Planner.mastery($0) == .mastered }.count
+        memo.mastered = v
+        return v
+    }
+
+    var selectedWordCount: Int { selectedTiers.reduce(0) { $0 + (tierWordCounts[$1] ?? 0) } }
+
+    /// Selected-tier words not yet learned or marked known: the selected count minus the (few) cards that are taken,
+    /// so this scans the learner's cards rather than the whole bank.
+    var remainingNewCount: Int {
+        memoForToday()
+        if let v = memo.remainingNew { return v }
+        var taken = 0
+        for (id, c) in cards where c.known || c.state.phase != .new {
+            if let w = wordsById[id], selectedTiers.contains(w.tier) { taken += 1 }
+        }
+        let v = max(selectedWordCount - taken, 0)
+        memo.remainingNew = v
+        return v
+    }
+
+    func forecast(days: Int = 7) -> [Int] {
+        guard days == 7 else { return Planner.forecast(cards, now: now, days: days, calendar: calendar) }
+        memoForToday()
+        if let f = memo.forecast { return f }
+        let f = Planner.forecast(cards, now: now, days: days, calendar: calendar)
+        memo.forecast = f
+        return f
+    }
 
     var averageRecall: Double? {
+        memoForToday()
+        if let v = memo.averageRecall { return v }
         let learned = cards.values.filter { !$0.known && $0.state.phase != .new }
-        guard !learned.isEmpty else { return nil }
-        return learned.map { Planner.recall($0.state, now: now, fsrs: fsrs) }.reduce(0, +) / Double(learned.count)
+        let v: Double? = learned.isEmpty ? nil
+            : learned.map { Planner.recall($0.state, now: now, fsrs: fsrs) }.reduce(0, +) / Double(learned.count)
+        memo.averageRecall = .some(v)
+        return v
     }
 
-    var forgettingIfSkipped: Int { Planner.expectedForgettingIfSkipped(cards, now: now, fsrs: fsrs) }
+    var forgettingIfSkipped: Int {
+        memoForToday()
+        if let v = memo.forgetting { return v }
+        let v = Planner.expectedForgettingIfSkipped(cards, now: now, fsrs: fsrs)
+        memo.forgetting = v
+        return v
+    }
+
+    /// Roots with at least one learned / known word (词根 tab header).
+    var startedRootCount: Int {
+        memoForToday()
+        if let v = memo.startedRoots { return v }
+        var roots = Set<String>()
+        for (id, c) in cards where Planner.mastery(c) != .unlearned {
+            if let w = wordsById[id], !w.rootId.isEmpty { roots.insert(w.rootId) }
+        }
+        memo.startedRoots = roots.count
+        return roots.count
+    }
 
     var daysToExam: Int? { examDate.flatMap { calendar.daysUntil($0, from: now) } }
 
@@ -324,7 +436,7 @@ final class AppModel: ObservableObject {
         return affixesById["\(m.kind.rawValue):\(m.text)"]
     }
 
-    func vocabulary() -> Set<String> { Set(wordsById.keys) }
+    func vocabulary() -> Set<String> { vocabularySet }
 
     /// Every word in the bank (root words + loose words).
     var totalWordCount: Int { wordsById.count }
@@ -338,17 +450,27 @@ final class AppModel: ObservableObject {
 
     /// Words answered today (for the finale offered on the Today screen after the session was closed early).
     func todayWords() -> Set<String> {
+        memoForToday()
+        if let v = memo.todayWords { return v }
         let key = todayKey
         let logs = (try? context.fetch(FetchDescriptor<ReviewLog>(predicate: #Predicate { $0.day == key }))) ?? []
-        return Set(logs.map(\.wordId))
+        let v = Set(logs.map(\.wordId))
+        memo.todayWords = v
+        return v
     }
 
-    var streak: Int { Planner.streak(activeDays: activeDays(), now: now, calendar: calendar) }
+    var streak: Int {
+        memoForToday()
+        if let v = memo.streak { return v }
+        let v = Planner.streak(activeDays: activeDays(), now: now, calendar: calendar)
+        memo.streak = v
+        return v
+    }
 
     /// Words already in the bank for a tier vs the tier's own size (L1 2000, L2 1500, L3 2000, L4 2500).
     func tierProgress(_ t: Tier) -> (collected: Int, target: Int) {
         let prev = content.tiers.filter { $0.level < t.level }.map(\.cumulative).max() ?? 0
-        return (studyOrder.filter { $0.tier == t.level }.count, t.cumulative - prev)
+        return (tierWordCounts[t.level] ?? 0, t.cumulative - prev)
     }
 
     var targetWordCount: Int { content.tiers.map(\.cumulative).max() ?? totalWordCount }

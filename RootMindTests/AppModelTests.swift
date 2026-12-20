@@ -157,4 +157,39 @@ final class AppModelTests: XCTestCase {
         m.answer(m.content.words[0].id, rating: .good)
         XCTAssertEqual(m.streak, 1)
     }
+
+    /// Derived counts are memoized (Today / 词根 / 我的 read them every render); they must match a full scan and
+    /// follow answers and tier changes.
+    func testMemoizedStatsMatchFullScan() {
+        let m = makeModel()
+        func scanRemaining() -> Int {
+            m.studyOrder.filter { w in
+                guard m.selectedTiers.contains(w.tier) else { return false }
+                guard let c = m.cards[w.id] else { return true }
+                return c.state.phase == .new && !c.known
+            }.count
+        }
+        XCTAssertEqual(m.selectedWordCount, m.totalWordCount)
+        XCTAssertEqual(m.remainingNewCount, scanRemaining())
+        XCTAssertEqual(m.startedRootCount, 0)
+        let first = m.newWordIds(count: 3)
+        XCTAssertEqual(first.count, 3)
+        m.answer(first[0], rating: .good)
+        XCTAssertFalse(m.newWordIds(count: 3).contains(first[0]))
+        XCTAssertEqual(m.learnedCount, 1)
+        XCTAssertEqual(m.remainingNewCount, scanRemaining())
+        m.selectedTiers = [2]
+        XCTAssertEqual(m.selectedWordCount, m.studyOrder.filter { $0.tier == 2 }.count)
+        XCTAssertEqual(m.remainingNewCount, scanRemaining())
+        XCTAssertTrue(m.newWordIds(count: 5).allSatisfy { m.wordsById[$0]?.tier == 2 })
+        m.selectedTiers = [1, 2, 3, 4]
+        let rootWord = m.content.words[0]
+        m.answer(rootWord.id, rating: .good)
+        XCTAssertGreaterThanOrEqual(m.startedRootCount, 1)
+        XCTAssertEqual(m.forecast().reduce(0, +), m.learnedCount)
+        m.resetAll()
+        XCTAssertEqual(m.learnedCount, 0)
+        XCTAssertEqual(m.dueReviewIds(), [])
+        XCTAssertEqual(m.remainingNewCount, m.totalWordCount)
+    }
 }

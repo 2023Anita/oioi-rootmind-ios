@@ -7,7 +7,37 @@ final class RootMindUITests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = ["-uitest"] + (seed ? ["-uitest-seed"] : []) + (cap.map { ["-uitest-cap", "\($0)"] } ?? [])
         app.launch()
+        // The word bank loads behind a placeholder; every test starts once the tab bar is up.
+        XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 30), "tab bar never appeared after launch")
         return app
+    }
+
+    private func ms(_ a: Date, _ b: Date) -> Int { Int(b.timeIntervalSince(a) * 1000) }
+
+    /// Guards the 8,000-word launch regression (CI run 50646520807: no tab bar, UI queries timing out): the tab bar
+    /// must be up within 5 s of the app being launched, and each tab must answer within 5 s.
+    func testLaunchToTabBarTiming() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-uitest"]
+        let t0 = Date()
+        app.launch()
+        let t1 = Date()
+        XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 30))
+        let t2 = Date()
+        app.tabBars.buttons["词根"].tap()
+        XCTAssertTrue(app.buttons["root.spect"].waitForExistence(timeout: 15))
+        let t3 = Date()
+        app.tabBars.buttons["我的"].tap()
+        XCTAssertTrue(app.switches["settings.spicy"].waitForExistence(timeout: 15))
+        let t4 = Date()
+        app.tabBars.buttons["今日"].tap()
+        XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 15))
+        let t5 = Date()
+        print("RootMind-timing: launch() \(ms(t0, t1)) ms · launched→tab bar \(ms(t1, t2)) ms · 词根 \(ms(t2, t3)) ms · 我的 \(ms(t3, t4)) ms · 今日 \(ms(t4, t5)) ms")
+        XCTAssertLessThan(t2.timeIntervalSince(t1), 5, "launched→tab bar")
+        XCTAssertLessThan(t3.timeIntervalSince(t2), 5, "词根 tab")
+        XCTAssertLessThan(t4.timeIntervalSince(t3), 5, "我的 tab")
+        XCTAssertLessThan(t5.timeIntervalSince(t4), 5, "今日 tab")
     }
 
     func testLaunchShowsTodayAndThreeTabs() {

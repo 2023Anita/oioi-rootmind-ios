@@ -11,8 +11,8 @@ struct AffixListView: View {
     static let initialCount = 40
 
     var body: some View {
-        let entries = model.affixes.filter { $0.kind == kind }
-        let words = Set(entries.flatMap(\.wordIds)).count
+        let entries = model.affixesByKind[kind] ?? []
+        let words = model.affixCoverage[kind] ?? 0
         VStack(alignment: .leading, spacing: 10) {
             Text(kind == .prefix ? "前缀改方向、加否定：看到前缀，先猜词义的走向。" : "后缀定词性：看词尾就知道是名词、形容词还是动词。")
                 .font(.system(size: 13)).foregroundStyle(Theme.sub)

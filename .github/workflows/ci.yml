@@ -74,7 +74,7 @@ jobs:
             -destination "id=${{ steps.sim.outputs.udid }}" \
             -derivedDataPath build/DerivedData \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
-            2>&1 | tee build/logs/xcodebuild.log | grep -E "error:|warning: unre|Test Case .*(passed|failed)|Executed|\*\* " || true
+            2>&1 | tee build/logs/xcodebuild.log | grep -E "error:|warning: unre|Test Case .*(passed|failed)|RootMind-timing|Executed|\*\* " || true
           grep -q "\*\* TEST SUCCEEDED \*\*" build/logs/xcodebuild.log
       - name: Show compiler / test errors
         if: failure()

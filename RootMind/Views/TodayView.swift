@@ -62,11 +62,22 @@ struct TodayView: View {
         return steps.joined(separator: " → ")
     }
 
-    private var headerDate: String {
+    private static let headerFormatter: DateFormatter = {
         let f = DateFormatter()
         f.locale = Locale(identifier: "zh_CN")
         f.dateFormat = "M月d日 EEE"
-        var s = f.string(from: model.now)
+        return f
+    }()
+
+    private static let weekdayFormatter: DateFormatter = {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "zh_CN")
+        f.dateFormat = "EEE"
+        return f
+    }()
+
+    private var headerDate: String {
+        var s = Self.headerFormatter.string(from: model.now)
         if let d = model.daysToExam { s += " · 距考试 \(d) 天" }
         return s
     }
@@ -185,10 +196,7 @@ struct TodayView: View {
     private func dayLabel(_ i: Int) -> String {
         if i == 0 { return "今天" }
         if i == 1 { return "明天" }
-        let f = DateFormatter()
-        f.locale = Locale(identifier: "zh_CN")
-        f.dateFormat = "EEE"
-        return f.string(from: model.now.addingTimeInterval(Double(i) * 86400))
+        return Self.weekdayFormatter.string(from: model.now.addingTimeInterval(Double(i) * 86400))
     }
 
     @ViewBuilder
