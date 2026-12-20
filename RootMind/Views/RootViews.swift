@@ -21,24 +21,39 @@ struct RootListView: View {
     var body: some View {
         let _ = model.revision
         NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 10) {
-                    Picker("词库", selection: $library) {
-                        ForEach(Library.allCases) { Text($0.rawValue).tag($0) }
-                    }
-                    .pickerStyle(.segmented)
-                    .accessibilityIdentifier("lib.segment")
-                    switch library {
-                    case .roots: rootGrid
-                    case .prefixes: AffixListView(kind: .prefix)
-                    case .suffixes: AffixListView(kind: .suffix)
-                    }
+            // The segmented control sits above the list, and each library has its own scroll view with a fixed inline
+            // title. Swapping a 400-tile grid for a list inside ONE scroll view while the large title changed with it
+            // left the main thread busy for minutes on CI (UI tests: "event loop idle notification not received").
+            VStack(spacing: 0) {
+                Picker("词库", selection: $library) {
+                    ForEach(Library.allCases) { Text($0.rawValue).tag($0) }
                 }
-                .padding(.horizontal, 18).padding(.bottom, 16)
+                .pickerStyle(.segmented)
+                .accessibilityIdentifier("lib.segment")
+                .padding(.horizontal, 18).padding(.top, 6).padding(.bottom, 8)
+                switch library {
+                case .roots:
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: 10) { rootGrid }
+                            .padding(.horizontal, 18).padding(.bottom, 16)
+                    }
+                    .scrollDismissesKeyboard(.immediately)
+                    .id(Library.roots)
+                case .prefixes:
+                    ScrollView {
+                        AffixListView(kind: .prefix).padding(.horizontal, 18).padding(.bottom, 16)
+                    }
+                    .id(Library.prefixes)
+                case .suffixes:
+                    ScrollView {
+                        AffixListView(kind: .suffix).padding(.horizontal, 18).padding(.bottom, 16)
+                    }
+                    .id(Library.suffixes)
+                }
             }
-            .scrollDismissesKeyboard(.immediately)
             .background(Theme.bg)
-            .navigationTitle(library == .roots ? "词根" : library.rawValue)
+            .navigationTitle("词根")
+            .navigationBarTitleDisplayMode(.inline)
             .navigationDestination(for: Root.self) { RootTreeView(root: $0) }
             .navigationDestination(for: AffixEntry.self) { AffixDetailView(entry: $0) }
         }

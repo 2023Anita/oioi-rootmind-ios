@@ -15,7 +15,7 @@ final class RootMindUITests: XCTestCase {
     private func ms(_ a: Date, _ b: Date) -> Int { Int(b.timeIntervalSince(a) * 1000) }
 
     /// Guards the 8,000-word launch regression (CI run 50646520807: no tab bar, UI queries timing out): the tab bar
-    /// must be up within 5 s of the app being launched, and each tab must answer within 5 s.
+    /// must be up within 5 s of the app being launched; tabs and library segments must answer well inside 10 s.
     func testLaunchToTabBarTiming() {
         let app = XCUIApplication()
         app.launchArguments = ["-uitest"]
@@ -35,9 +35,28 @@ final class RootMindUITests: XCTestCase {
         let t5 = Date()
         print("RootMind-timing: launch() \(ms(t0, t1)) ms · launched→tab bar \(ms(t1, t2)) ms · 词根 \(ms(t2, t3)) ms · 我的 \(ms(t3, t4)) ms · 今日 \(ms(t4, t5)) ms")
         XCTAssertLessThan(t2.timeIntervalSince(t1), 5, "launched→tab bar")
-        XCTAssertLessThan(t3.timeIntervalSince(t2), 5, "词根 tab")
-        XCTAssertLessThan(t4.timeIntervalSince(t3), 5, "我的 tab")
-        XCTAssertLessThan(t5.timeIntervalSince(t4), 5, "今日 tab")
+        // A tab tap includes XCUITest's own idle waits (≈3–4 s per tap on the Intel CI simulator, even for 今日), so
+        // tabs get 10 s: enough to catch a hang, not flaky on a slow runner.
+        XCTAssertLessThan(t3.timeIntervalSince(t2), 10, "词根 tab")
+        XCTAssertLessThan(t4.timeIntervalSince(t3), 10, "我的 tab")
+        XCTAssertLessThan(t5.timeIntervalSince(t4), 10, "今日 tab")
+        // The segment switch that used to hang the app (CI runs 50646520807 / 50652158787: idle never reached after
+        // tapping 后缀 / 前缀).
+        app.tabBars.buttons["词根"].tap()
+        let t6 = Date()
+        app.segmentedControls.buttons["后缀"].tap()
+        XCTAssertTrue(app.buttons["affix.suffix:ion"].waitForExistence(timeout: 15))
+        let t7 = Date()
+        app.segmentedControls.buttons["前缀"].tap()
+        XCTAssertTrue(app.buttons["affix.prefix:in"].waitForExistence(timeout: 15))
+        let t8 = Date()
+        app.segmentedControls.buttons["词根"].tap()
+        XCTAssertTrue(app.buttons["root.spect"].waitForExistence(timeout: 15))
+        let t9 = Date()
+        print("RootMind-timing: 后缀 \(ms(t6, t7)) ms · 前缀 \(ms(t7, t8)) ms · back to 词根 \(ms(t8, t9)) ms")
+        XCTAssertLessThan(t7.timeIntervalSince(t6), 10, "后缀 segment")
+        XCTAssertLessThan(t8.timeIntervalSince(t7), 10, "前缀 segment")
+        XCTAssertLessThan(t9.timeIntervalSince(t8), 10, "词根 segment")
     }
 
     func testLaunchShowsTodayAndThreeTabs() {

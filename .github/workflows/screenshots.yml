@@ -48,8 +48,15 @@ jobs:
           xcodebuild test -project RootMind.xcodeproj -scheme RootMind -configuration Debug \
             -destination "id=${{ steps.sim.outputs.udid }}" -derivedDataPath build/DerivedData \
             -only-testing:RootMindUITests/RootMindUITests/testCaptureScreenshots \
-            CODE_SIGNING_ALLOWED=NO 2>&1 | tail -n 40
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build/shots-xcodebuild.log | tail -n 40
           ls -la build/shots
+      - name: Upload log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shots-xcodebuild-log
+          path: build/shots-xcodebuild.log
+          if-no-files-found: ignore
       - name: Commit to screenshots branch
         run: |
           git config user.name "github-actions[bot]"
