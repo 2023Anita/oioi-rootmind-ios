@@ -34,7 +34,7 @@ final class AffixTests: XCTestCase {
         XCTAssertEqual(lib.count, keys.count)
         let a = lib.filter { $0.kind == .prefix && $0.text == "a" }
         XCTAssertEqual(a.count, 1)
-        XCTAssertEqual(a.first?.variantOf, ["ad"])
+        XCTAssertEqual(a.first?.variantOf.first, "ad") // content-3500 also marks a- as a form of ab- / ex- (avert, amend)
         XCTAssertGreaterThan(lib.filter { $0.kind == .prefix }.count, 50)
         XCTAssertGreaterThan(lib.filter { $0.kind == .suffix }.count, 30)
     }
