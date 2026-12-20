@@ -115,3 +115,13 @@ Head 93c368c on content-3500 (pushed; main untouched). Both validators pass (bui
   assassination, religion-specific nouns such as mosque/pastor/prophet/crusade/bible).
   - 33.txt (+71) and 34.txt (+73) family words; new root aug (author/augment/auction). Subjects must be in SUBJECTS
     (map 法律→政治, 健康→医学, 科技/科学→物理, 商业/管理→经济, 艺术→艺术史, 文学→语言, 城市/交通/新闻/哲学→社会).
+  - Later in session 4: 35.txt (+57), 36.txt (+65), 37.txt (+44; new roots centr, vest), noroot-15 (+71), noroot-16 (+79),
+    noroot-17 (+78). All with bold spicy inline.
+- STATUS at end of session 4: head = `git log -1` on content-3500 (pushed; main untouched). Bank 4,375 =
+  2,795 root-family + 1,580 no-root; roots 406. Tiers L1 2,000 / L2 1,500 / L3 875 / L4 0. Spicy 4,375/4,375.
+  build_content + check_content: 0 problems.
+- NEXT: sel/next_gre_ielts_filtered_remaining.txt = 425 hand-kept candidates still to write (mostly no-root; a few have
+  roots: breakthrough→break, envy→vis(invidia), redeem→empt, naive→nat, affiliation/meditation are NOT in existing roots).
+  After that the 1,200-word list is exhausted → regenerate the next list from ECDICT (gre/ielts/cet6 by frequency) to
+  continue toward 8,000 (≈3,200 more after the 425). Next file names: 38.txt, noroot-18.txt.
+- Lesson (again): write English examples at 15–20 words; when padding a short example, pad the English AND the 中文 together.
