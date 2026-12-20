@@ -105,7 +105,8 @@ struct FlowLayout: Layout {
         var x: CGFloat = 0, y: CGFloat = 0, lineH: CGFloat = 0, widest: CGFloat = 0
         for v in subviews {
             let s = v.sizeThatFits(.unspecified)
-            if x > 0 && x + s.width > maxW {
+            // 1-pt tolerance: the parent may round the proposed width down by a fraction of a point; that must not wrap a line.
+            if x > 0 && x + s.width > maxW + 1 {
                 y += lineH + lineSpacing
                 x = 0
                 lineH = 0
@@ -121,7 +122,7 @@ struct FlowLayout: Layout {
         var x = bounds.minX, y = bounds.minY, lineH: CGFloat = 0
         for v in subviews {
             let s = v.sizeThatFits(.unspecified)
-            if x > bounds.minX && x + s.width > bounds.maxX {
+            if x > bounds.minX && x + s.width > bounds.maxX + 1 {
                 y += lineH + lineSpacing
                 x = bounds.minX
                 lineH = 0

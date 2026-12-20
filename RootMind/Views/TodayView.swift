@@ -33,13 +33,13 @@ struct TodayView: View {
                         .accessibilityIdentifier("today.placement")
                     }
                     quotaCard(decision, day: day)
+                    startButton(due: due, newLeft: newLeft)
                     HStack(spacing: 10) {
                         mini(title: "到期复习", value: "\(due)", foot: "约 \(model.estimatedMinutes(reviews: due, new: 0)) 分钟")
                         mini(title: "熟练掌握", value: "\(model.masteredCount)", foot: "/ 本版 \(model.content.words.count) 词")
                     }
                     baselineCard(decision)
                     weekCard(today: day)
-                    startButton(due: due, newLeft: newLeft)
                 }
                 .padding(.horizontal, 18).padding(.vertical, 8)
             }

@@ -17,7 +17,13 @@ _Last updated: 2026-12-20 (v0.1 build in progress)_
   credits, ETS disclaimer). SwiftData store, PrivacyInfo.xcprivacy, ITSAppUsesNonExemptEncryption = false.
 
 ## Build / release log
-- (filled in as CI runs)
+- 5c47451…5028575: first CI iterations (test arg order, UI selectors, SwiftData App Support dir, settings scroll, back button).
+- 17:33 Screenshots run 50606291472 on 5028575 green → screenshots branch. Visual review found: morpheme chips on the
+  study card wrap and overlap the formula line (FlowLayout rounding), keyboard "slide to type" tip covering the
+  Complete-the-Words shot, start button hidden under the floating tab bar. Fixed next commit (1-pt tolerance in
+  FlowLayout, start button moved under the quota card, simulator keyboard tip disabled in CI/screenshot workflows).
+- 17:42 CI run 50606284088 on 5028575 fully green (content, core-linux, ios build+unit+UI tests).
+- Repo secrets: all 6 present, workflow permissions read/write (verified in browser 17:3x).
 
 ## Known gaps / next
 - Listen and Repeat, Build a Sentence, Read in Daily Life: not in v0.1 (shown as 即将推出).

@@ -35,6 +35,9 @@ jobs:
           echo "udid=$U" >> "$GITHUB_OUTPUT"
           xcrun simctl boot "$U" || true
           xcrun simctl bootstatus "$U" -b
+          # Skip the one-time "slide to type" keyboard tip that covers the screen on first text entry.
+          xcrun simctl spawn "$U" defaults write com.apple.keyboard.preferences DidShowContinuousPathIntroduction -bool true || true
+          xcrun simctl spawn "$U" defaults write com.apple.keyboard.preferences DidShowGestureKeyboardIntroduction -bool true || true
           xcrun simctl status_bar "$U" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 || true
       - name: Capture
         env:
