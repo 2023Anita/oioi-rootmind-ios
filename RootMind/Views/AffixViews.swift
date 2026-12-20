@@ -92,8 +92,10 @@ struct AffixRow: View {
             Image(systemName: "chevron.right").font(.system(size: 11)).foregroundStyle(Theme.faint)
         }
         .padding(.horizontal, 12).padding(.vertical, 10)
+        // List rows: hairline border instead of a blurred shadow (40+ blurred layers made the segment switch crawl
+        // on the GPU-less CI simulator; Screenshots run 50660333229).
         .background(Color.white, in: RoundedRectangle(cornerRadius: 14))
-        .shadow(color: Theme.ink.opacity(0.05), radius: 6, y: 2)
+        .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.line, lineWidth: 1))
     }
 }
 
