@@ -51,7 +51,7 @@ SUFFIX = {
     "ar": "…的", "at": "名词", "id": "形容词/名词", "ue": "名词", "it": "词尾", "orium": "场所", "ty": "名词",
     "on": "名词", "ure": "名词", "io": "词尾", "re": "词尾", "enza": "名词", "ure": "名词", "ate": "动词/形容词",
     "ics": "学科", "logy": "学说", "ite": "…的；物", "ute": "动词词尾", "ir": "名词",
-    "ly": "副词", "il": "…的", "th": "名词", "ety": "名词", "ensil": "名词（物）", "ish": "使…", "izen": "人", "acy": "名词", "age": "名词", "s": "词尾", "se": "词尾", "ony": "名词", "ain": "名词", "is": "名词", "ition": "名词", "ister": "人", "ster": "名词", "ry": "名词；场所", "ably": "副词", "ibly": "副词", "ious": "形容词", "ee": "被…者", "ize": "使…化", "ise": "使…化", "ness": "名词", "ful": "充满…的",
+    "ly": "副词", "ium": "名词", "il": "…的", "one": "名词词尾", "an": "…的；人", "th": "名词", "ety": "名词", "ensil": "名词（物）", "ish": "使…", "izen": "人", "acy": "名词", "age": "名词", "s": "词尾", "se": "词尾", "ony": "名词", "ain": "名词", "is": "名词", "ition": "名词", "ister": "人", "ster": "名词", "ry": "名词；场所", "ably": "副词", "ibly": "副词", "ious": "形容词", "ee": "被…者", "ize": "使…化", "ise": "使…化", "ness": "名词", "ful": "充满…的",
     "less": "无…的", "ward": "向…", "ance": "名词", "ancy": "名词", "ence": "名词", "ism": "主义；名词", "ual": "形容词",
     "ative": "形容词", "itive": "形容词", "ory": "…的；场所", "cy": "名词", "ia": "名词", "ian": "人/形容词",
     "ery": "名词；场所", "ship": "名词", "hood": "名词", "dom": "名词", "en": "使…", "ency": "名词", "ure": "名词",
@@ -63,7 +63,7 @@ SUFFIX = {
 # Stem extensions: shown grey (no meaning) when they are not the last token.
 STEM_EXT = {"er", "it", "ul", "iv", "il", "et", "at", "abul", "icul", "tu", "ent", "ic", "ist", "ion", "es",
             "i", "u", "o", "acul", "abil", "ibil", "un", "til", "t", "ur", "is", "in", "an", "ar", "ul", "ific",
-            "itim", "anc", "im", "str", "estr", "e", "r", "iz", "ab", "ens", "ic", "at", "ul", "itud", "ific", "id"}
+            "itim", "anc", "im", "str", "estr", "e", "r", "iz", "os", "log", "ab", "ens", "ic", "at", "ul", "itud", "ific", "id"}
 KIND_PREFIX, KIND_ROOT, KIND_SUFFIX, KIND_LINK = "prefix", "root", "suffix", "link"
 
 # Words whose US and UK pronunciations differ in a way a learner hears (beyond rhoticity / vowel quality).
@@ -84,6 +84,7 @@ IPA_OVERRIDES = {
     "version": {"uk": "ˈvɜːʃən"}, "projectile": {"uk": "prəˈdʒektaɪl"}, "process": {"uk": "ˈprəʊses"},
 }
 EXAMPLE_MIN, EXAMPLE_MAX = 12, 25
+MIN_FAMILY = 4  # a root family needs at least this many words (was 5 in v0.1; some genuine TOEFL families have 4)
 # v0.1 files (01–11) predate the 12–25-word example rule.
 LEGACY_FILES = {f"{i:02d}.txt" for i in range(1, 12)}
 SUBJECTS = {"生物", "地质", "天文", "心理", "艺术史", "经济", "历史", "社会", "环境", "物理", "化学", "考古",
@@ -349,7 +350,7 @@ def build(args):
     fatal_if_errors()
     for r in roots:
         r["wordIds"] = [w["id"] for w in words if w["rootId"] == r["id"]]
-        if len(r["wordIds"]) < 5:
+        if len(r["wordIds"]) < MIN_FAMILY:
             ERRORS.append(f"root {r['id']} has only {len(r['wordIds'])} words")
     fatal_if_errors()
     assign_tiers(words + loose)

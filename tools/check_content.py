@@ -44,7 +44,7 @@ for w in loose:
 for r in c["roots"]:
     actual = [w["id"] for w in c["words"] if w["rootId"] == r["id"]]
     if actual != r["wordIds"]: p.append(f"root {r['id']}: wordIds out of sync")
-    if len(actual) < 5: p.append(f"root {r['id']}: only {len(actual)} words")
+    if len(actual) < 4: p.append(f"root {r['id']}: only {len(actual)} words")
 for para in c["paragraphs"]:
     for wid in para["targetWordIds"]:
         if wid not in ids: p.append(f"paragraph {para['id']}: unknown word {wid}")

@@ -2951,18 +2951,204 @@
     "abstruse",
     "unobtrusive"
    ]
+  },
+  {
+   "id": "ann",
+   "forms": [
+    "ann",
+    "enn"
+   ],
+   "meaning": "年",
+   "gloss": "year",
+   "origin": "拉丁 annus",
+   "wordIds": [
+    "annual",
+    "annually",
+    "millennium",
+    "perennial",
+    "biennial"
+   ]
+  },
+  {
+   "id": "anim",
+   "forms": [
+    "anim"
+   ],
+   "meaning": "生命；心灵",
+   "gloss": "life, mind",
+   "origin": "拉丁 anima / animus",
+   "wordIds": [
+    "animate",
+    "animation",
+    "unanimous",
+    "animosity",
+    "inanimate"
+   ]
+  },
+  {
+   "id": "nomy",
+   "forms": [
+    "nom",
+    "nomy"
+   ],
+   "meaning": "法则；管理",
+   "gloss": "law, management",
+   "origin": "希腊 nomos",
+   "wordIds": [
+    "economy",
+    "economic",
+    "economics",
+    "economical",
+    "astronomy",
+    "astronomer",
+    "astronomical",
+    "autonomy",
+    "autonomous"
+   ]
+  },
+  {
+   "id": "astr",
+   "forms": [
+    "astr",
+    "aster"
+   ],
+   "meaning": "星",
+   "gloss": "star",
+   "origin": "希腊 astron",
+   "wordIds": [
+    "asteroid",
+    "disaster",
+    "disastrous",
+    "astronaut"
+   ]
+  },
+  {
+   "id": "scope",
+   "forms": [
+    "scop",
+    "scope"
+   ],
+   "meaning": "看；观察",
+   "gloss": "look at",
+   "origin": "希腊 skopein",
+   "wordIds": [
+    "telescope",
+    "microscope",
+    "scope",
+    "microscopic",
+    "periscope"
+   ]
+  },
+  {
+   "id": "path",
+   "forms": [
+    "path",
+    "pathy"
+   ],
+   "meaning": "感情；疾病",
+   "gloss": "feeling, suffering",
+   "origin": "希腊 pathos",
+   "wordIds": [
+    "sympathy",
+    "sympathetic",
+    "empathy",
+    "apathy",
+    "pathology"
+   ]
+  },
+  {
+   "id": "cycl",
+   "forms": [
+    "cycl",
+    "cycle"
+   ],
+   "meaning": "圆；循环",
+   "gloss": "circle, wheel",
+   "origin": "希腊 kyklos",
+   "wordIds": [
+    "cycle",
+    "recycle",
+    "cyclone",
+    "encyclopedia",
+    "cyclical"
+   ]
+  },
+  {
+   "id": "polit",
+   "forms": [
+    "polit",
+    "polis",
+    "polic"
+   ],
+   "meaning": "城邦；公民",
+   "gloss": "city, citizen",
+   "origin": "希腊 polis",
+   "wordIds": [
+    "politics",
+    "political",
+    "policy",
+    "metropolitan",
+    "cosmopolitan",
+    "police"
+   ]
+  },
+  {
+   "id": "techn",
+   "forms": [
+    "techn"
+   ],
+   "meaning": "技艺",
+   "gloss": "art, skill",
+   "origin": "希腊 techne",
+   "wordIds": [
+    "technical",
+    "technique",
+    "technology",
+    "technological"
+   ]
+  },
+  {
+   "id": "phil",
+   "forms": [
+    "phil"
+   ],
+   "meaning": "爱",
+   "gloss": "love",
+   "origin": "希腊 philos",
+   "wordIds": [
+    "philosophy",
+    "philosopher",
+    "philanthropy",
+    "bibliophile"
+   ]
+  },
+  {
+   "id": "phon",
+   "forms": [
+    "phon"
+   ],
+   "meaning": "声音",
+   "gloss": "sound",
+   "origin": "希腊 phone",
+   "wordIds": [
+    "symphony",
+    "phonetic",
+    "microphone",
+    "telephone"
+   ]
   }
  ],
  "affixes": [
   {
    "kind": "prefix",
    "text": "a",
-   "meaning": "朝向；离开；出；到",
+   "meaning": "朝向；离开；出；到；无",
    "meanings": [
     "朝向",
     "离开",
     "出",
-    "到"
+    "到",
+    "无"
    ],
    "variantOf": [
     "ad",
@@ -2980,7 +3166,8 @@
     "aspire",
     "ascribe",
     "ascent",
-    "ascend"
+    "ascend",
+    "apathy"
    ]
   },
   {
@@ -3344,6 +3531,20 @@
   },
   {
    "kind": "prefix",
+   "text": "astro",
+   "meaning": "星",
+   "meanings": [
+    "星"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "astronomer",
+    "astronomy",
+    "astronomical"
+   ]
+  },
+  {
+   "kind": "prefix",
    "text": "at",
    "meaning": "朝向",
    "meanings": [
@@ -3371,6 +3572,8 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "autonomy",
+    "autonomous",
     "autobiography",
     "autocratic"
    ]
@@ -3397,6 +3600,30 @@
    "variantOf": [],
    "wordIds": [
     "beneficial"
+   ]
+  },
+  {
+   "kind": "prefix",
+   "text": "bi",
+   "meaning": "二",
+   "meanings": [
+    "二"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "biennial"
+   ]
+  },
+  {
+   "kind": "prefix",
+   "text": "biblio",
+   "meaning": "书",
+   "meanings": [
+    "书"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "bibliophile"
    ]
   },
   {
@@ -3713,6 +3940,18 @@
   },
   {
    "kind": "prefix",
+   "text": "cosmo",
+   "meaning": "宇宙",
+   "meanings": [
+    "宇宙"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "cosmopolitan"
+   ]
+  },
+  {
+   "kind": "prefix",
    "text": "counter",
    "meaning": "相对",
    "meanings": [
@@ -3861,17 +4100,19 @@
   {
    "kind": "prefix",
    "text": "dis",
-   "meaning": "分开；反；分散；去掉",
+   "meaning": "分开；反；分散；去掉；坏",
    "meanings": [
     "分开",
     "反",
     "分散",
-    "去掉"
+    "去掉",
+    "坏"
    ],
    "variantOf": [],
    "wordIds": [
     "distribution",
     "dismiss",
+    "disaster",
     "distribute",
     "disposal",
     "disclose",
@@ -3879,6 +4120,7 @@
     "dissolve",
     "discourage",
     "distract",
+    "disastrous",
     "disrupt",
     "distort",
     "disposition",
@@ -3972,8 +4214,12 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "economic",
+    "economy",
+    "economics",
     "ecological",
-    "ecology"
+    "ecology",
+    "economical"
    ]
   },
   {
@@ -3993,6 +4239,20 @@
   },
   {
    "kind": "prefix",
+   "text": "em",
+   "meaning": "进入",
+   "meanings": [
+    "进入"
+   ],
+   "variantOf": [
+    "en"
+   ],
+   "wordIds": [
+    "empathy"
+   ]
+  },
+  {
+   "kind": "prefix",
    "text": "en",
    "meaning": "使；在内",
    "meanings": [
@@ -4004,6 +4264,7 @@
     "encourage",
     "envision",
     "ensemble",
+    "encyclopedia",
     "endemic"
    ]
   },
@@ -4250,13 +4511,14 @@
   {
    "kind": "prefix",
    "text": "in",
-   "meaning": "向内；不；在上；在…上；无法",
+   "meaning": "向内；不；在上；在…上；无法；无",
    "meanings": [
     "向内",
     "不",
     "在上",
     "在…上",
-    "无法"
+    "无法",
+    "无"
    ],
    "variantOf": [],
    "wordIds": [
@@ -4330,6 +4592,7 @@
     "incline",
     "influenza",
     "inundate",
+    "inanimate",
     "insoluble",
     "insatiable",
     "invert",
@@ -4518,6 +4781,44 @@
    "variantOf": [],
    "wordIds": [
     "methodology"
+   ]
+  },
+  {
+   "kind": "prefix",
+   "text": "metro",
+   "meaning": "母",
+   "meanings": [
+    "母"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "metropolitan"
+   ]
+  },
+  {
+   "kind": "prefix",
+   "text": "micro",
+   "meaning": "小",
+   "meanings": [
+    "小"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "microphone",
+    "microscope",
+    "microscopic"
+   ]
+  },
+  {
+   "kind": "prefix",
+   "text": "mill",
+   "meaning": "千",
+   "meanings": [
+    "千"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "millennium"
    ]
   },
   {
@@ -4750,13 +5051,14 @@
   {
    "kind": "prefix",
    "text": "per",
-   "meaning": "穿过；完全；通过；彻底；始终",
+   "meaning": "穿过；完全；通过；彻底；始终；贯穿",
    "meanings": [
     "穿过",
     "完全",
     "通过",
     "彻底",
-    "始终"
+    "始终",
+    "贯穿"
    ],
    "variantOf": [],
    "wordIds": [
@@ -4768,6 +5070,7 @@
     "permission",
     "persist",
     "perpetual",
+    "perennial",
     "pertain",
     "persecute",
     "perpendicular",
@@ -4784,7 +5087,8 @@
    ],
    "variantOf": [],
    "wordIds": [
-    "perimeter"
+    "perimeter",
+    "periscope"
    ]
   },
   {
@@ -5106,6 +5410,7 @@
     "renaissance",
     "recreation",
     "residue",
+    "recycle",
     "reproductive",
     "receptor",
     "recreational",
@@ -5364,12 +5669,16 @@
   {
    "kind": "prefix",
    "text": "sym",
-   "meaning": "相同",
+   "meaning": "相同；共同",
    "meanings": [
-    "相同"
+    "相同",
+    "共同"
    ],
    "variantOf": [],
    "wordIds": [
+    "sympathy",
+    "sympathetic",
+    "symphony",
     "symmetry"
    ]
   },
@@ -5394,6 +5703,8 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "telephone",
+    "telescope",
     "telegraph"
    ]
   },
@@ -5477,15 +5788,19 @@
   {
    "kind": "prefix",
    "text": "un",
-   "meaning": "不",
+   "meaning": "不；一",
    "meanings": [
-    "不"
+    "不",
+    "一"
    ],
-   "variantOf": [],
+   "variantOf": [
+    "uni"
+   ],
    "wordIds": [
     "unprecedented",
     "unconscious",
     "unpredictable",
+    "unanimous",
     "unobtrusive"
    ]
   },
@@ -5687,6 +6002,7 @@
    "wordIds": [
     "local",
     "social",
+    "political",
     "actually",
     "federal",
     "capital",
@@ -5694,7 +6010,9 @@
     "proposal",
     "cultural",
     "critical",
+    "annual",
     "regional",
+    "technical",
     "usual",
     "emotional",
     "liberal",
@@ -5718,11 +6036,13 @@
     "mortality",
     "artificial",
     "capitalism",
+    "technological",
     "casual",
     "locally",
     "vertical",
     "casualty",
     "exceptional",
+    "annually",
     "equality",
     "minimal",
     "manual",
@@ -5742,12 +6062,15 @@
     "communal",
     "temporal",
     "accidental",
+    "astronomical",
     "thermal",
     "pedal",
     "physiological",
     "perpetual",
+    "economical",
     "mortal",
     "immortal",
+    "cyclical",
     "immortality",
     "geothermal",
     "equivocal"
@@ -5766,6 +6089,21 @@
     "vitamin"
    ],
    "pos": "n."
+  },
+  {
+   "kind": "suffix",
+   "text": "an",
+   "meaning": "…的；人",
+   "meanings": [
+    "…的",
+    "人"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "metropolitan",
+    "cosmopolitan"
+   ],
+   "pos": "adj./n."
   },
   {
    "kind": "suffix",
@@ -5831,6 +6169,19 @@
     "arrogant"
    ],
    "pos": "n./adj."
+  },
+  {
+   "kind": "suffix",
+   "text": "anthrop",
+   "meaning": "人",
+   "meanings": [
+    "人"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "philanthropy"
+   ],
+   "pos": "n."
   },
   {
    "kind": "suffix",
@@ -5980,7 +6331,9 @@
     "saturate",
     "fluctuate",
     "proliferate",
+    "animate",
     "inundate",
+    "inanimate",
     "regenerate",
     "elucidate",
     "modulate",
@@ -6052,6 +6405,7 @@
     "inclination",
     "navigation",
     "renovation",
+    "animation",
     "degradation",
     "vocation",
     "respiration"
@@ -6376,6 +6730,8 @@
     "container",
     "receiver",
     "merger",
+    "astronomer",
+    "philosopher",
     "promoter",
     "porter",
     "lever"
@@ -6595,7 +6951,9 @@
     "confidential",
     "specialized",
     "credential",
-    "cordial"
+    "perennial",
+    "cordial",
+    "biennial"
    ],
    "pos": "adj."
   },
@@ -6652,6 +7010,7 @@
    "variantOf": [],
    "wordIds": [
     "public",
+    "economic",
     "democratic",
     "critic",
     "domestic",
@@ -6661,13 +7020,16 @@
     "logic",
     "civic",
     "dynamic",
+    "sympathetic",
     "demographic",
     "epidemic",
     "static",
     "graphic",
     "geographic",
+    "microscopic",
     "metric",
     "endemic",
+    "phonetic",
     "pandemic",
     "autocratic",
     "aerodynamic"
@@ -6712,7 +7074,9 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "politics",
     "statistics",
+    "economics",
     "dynamics"
    ],
    "pos": "n."
@@ -7066,6 +7430,7 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "technique",
     "critique"
    ],
    "pos": "n."
@@ -7278,6 +7643,7 @@
     "nationality",
     "immunity",
     "visibility",
+    "animosity",
     "immortality"
    ],
    "pos": "n."
@@ -7291,7 +7657,8 @@
    ],
    "variantOf": [],
    "wordIds": [
-    "equilibrium"
+    "equilibrium",
+    "millennium"
    ],
    "pos": "n."
   },
@@ -7462,7 +7829,9 @@
    ],
    "variantOf": [],
    "wordIds": [
-    "sociology"
+    "technology",
+    "sociology",
+    "pathology"
    ],
    "pos": "n."
   },
@@ -7483,6 +7852,7 @@
     "simultaneously",
     "separately",
     "locally",
+    "annually",
     "partially",
     "predominantly",
     "profoundly",
@@ -7565,6 +7935,19 @@
   },
   {
    "kind": "suffix",
+   "text": "naut",
+   "meaning": "水手",
+   "meanings": [
+    "水手"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "astronaut"
+   ],
+   "pos": "n."
+  },
+  {
+   "kind": "suffix",
    "text": "ness",
    "meaning": "名词",
    "meanings": [
@@ -7591,6 +7974,19 @@
   },
   {
    "kind": "suffix",
+   "text": "oid",
+   "meaning": "像…的",
+   "meanings": [
+    "像…的"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "asteroid"
+   ],
+   "pos": "adj."
+  },
+  {
+   "kind": "suffix",
    "text": "oir",
    "meaning": "场所",
    "meanings": [
@@ -7614,6 +8010,19 @@
     "colonial",
     "imprisonment",
     "tendon"
+   ],
+   "pos": "n."
+  },
+  {
+   "kind": "suffix",
+   "text": "one",
+   "meaning": "名词词尾",
+   "meanings": [
+    "名词词尾"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "cyclone"
    ],
    "pos": "n."
   },
@@ -7721,9 +8130,12 @@
     "indigenous",
     "anonymous",
     "unconscious",
+    "disastrous",
+    "autonomous",
     "conspicuous",
     "consciously",
     "simultaneous",
+    "unanimous",
     "homogeneous",
     "ingenious",
     "luminous",
@@ -7733,6 +8145,19 @@
     "credulous"
    ],
    "pos": "adj."
+  },
+  {
+   "kind": "suffix",
+   "text": "pedia",
+   "meaning": "教育",
+   "meanings": [
+    "教育"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "encyclopedia"
+   ],
+   "pos": "n."
   },
   {
    "kind": "suffix",
@@ -7825,6 +8250,20 @@
    "variantOf": [],
    "wordIds": [
     "citizenship"
+   ],
+   "pos": "n."
+  },
+  {
+   "kind": "suffix",
+   "text": "soph",
+   "meaning": "智慧",
+   "meanings": [
+    "智慧"
+   ],
+   "variantOf": [],
+   "wordIds": [
+    "philosophy",
+    "philosopher"
    ],
    "pos": "n."
   },
@@ -8100,23 +8539,27 @@
    ],
    "variantOf": [],
    "wordIds": [
+    "policy",
     "injury",
     "vary",
     "assembly",
     "jury",
     "inquiry",
+    "philosophy",
     "controversy",
     "subsidy",
     "geography",
     "biography",
     "apology",
     "analogy",
+    "symphony",
     "symmetry",
     "autobiography",
     "levy",
     "geometry",
     "hypocrisy",
-    "topography"
+    "topography",
+    "philanthropy"
    ],
    "pos": "n."
   }
@@ -68423,6 +68866,2710 @@
     "ipaUS": "CMUdict",
     "ipaUK": "ECDICT"
    }
+  },
+  {
+   "id": "annual",
+   "word": "annual",
+   "pos": "adj.",
+   "meaning": "每年的；年度的",
+   "rootId": "ann",
+   "morphemes": [
+    {
+     "text": "ann",
+     "kind": "root",
+     "meaning": "年"
+    },
+    {
+     "text": "u",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "一年一次的",
+   "mnemonic": {
+    "text": "每年（ann）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "一年一次：公司 annual 体检，是你一年中唯一一次被迫早睡的理由。",
+   "example": {
+    "en": "The annual migration of wildebeest across the plains involves more than a million animals.",
+    "zh": "角马每年穿越草原的迁徙涉及一百多万头动物。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈænjuəl",
+   "ipaUK": "ˈænjʊəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1215,
+   "tags": [
+    "cet4",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "annually",
+   "word": "annually",
+   "pos": "adv.",
+   "meaning": "每年",
+   "rootId": "ann",
+   "morphemes": [
+    {
+     "text": "ann",
+     "kind": "root",
+     "meaning": "年"
+    },
+    {
+     "text": "u",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    },
+    {
+     "text": "ly",
+     "kind": "suffix",
+     "meaning": "副词"
+    }
+   ],
+   "derivation": "annual 的副词",
+   "mnemonic": {
+    "text": "年年。",
+    "homophone": false
+   },
+   "spicyMnemonic": "每年：你的减肥计划 annually 重启，每次都坚持到元宵节。",
+   "example": {
+    "en": "The river floods annually, depositing fresh soil on the farmland along its banks.",
+    "zh": "这条河每年泛滥，在两岸农田上留下新鲜的泥土。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˈænjuəli",
+   "ipaUK": "ˈænjʊəli",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 4025,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "millennium",
+   "word": "millennium",
+   "pos": "n.",
+   "meaning": "千年",
+   "rootId": "ann",
+   "morphemes": [
+    {
+     "text": "mill",
+     "kind": "prefix",
+     "meaning": "千"
+    },
+    {
+     "text": "enn",
+     "kind": "root",
+     "meaning": "年"
+    },
+    {
+     "text": "ium",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "一千年",
+   "mnemonic": {
+    "text": "一千（mill）年（enn）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "一千年：等他回你消息，感觉过了一个 millennium。",
+   "example": {
+    "en": "Rice farming spread across southern China during the fifth millennium BCE, long before the first cities appeared.",
+    "zh": "稻作农业在公元前五千纪传遍中国南方，远早于第一批城市出现。",
+    "subject": "历史"
+   },
+   "ipaUS": "məˈlɛniəm",
+   "ipaUK": "mɪˈlenɪəm",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5666,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "perennial",
+   "word": "perennial",
+   "pos": "adj./n.",
+   "meaning": "多年生的；长期的",
+   "rootId": "ann",
+   "morphemes": [
+    {
+     "text": "per",
+     "kind": "prefix",
+     "meaning": "贯穿"
+    },
+    {
+     "text": "enn",
+     "kind": "root",
+     "meaning": "年"
+    },
+    {
+     "text": "ial",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "贯穿多年的",
+   "mnemonic": {
+    "text": "一年（enn）又一年贯穿（per）下去。",
+    "homophone": false
+   },
+   "spicyMnemonic": "多年生的：你的单身是 perennial 品种，年年复发。",
+   "example": {
+    "en": "Perennial plants such as asparagus produce crops for many years without being replanted.",
+    "zh": "芦笋等多年生植物无需重新种植就能连续多年收获。",
+    "subject": "农业"
+   },
+   "ipaUS": "pɚˈɛniəl",
+   "ipaUK": "pəˈrenɪəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 8869,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "biennial",
+   "word": "biennial",
+   "pos": "adj.",
+   "meaning": "两年一次的",
+   "rootId": "ann",
+   "morphemes": [
+    {
+     "text": "bi",
+     "kind": "prefix",
+     "meaning": "二"
+    },
+    {
+     "text": "enn",
+     "kind": "root",
+     "meaning": "年"
+    },
+    {
+     "text": "ial",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "两年一次",
+   "mnemonic": {
+    "text": "每两（bi）年（enn）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "两年一次：你家装修是 biennial 的——每两年你妈就想换一次窗帘。",
+   "example": {
+    "en": "The city hosts a biennial art exhibition that attracts artists from around the world.",
+    "zh": "这座城市每两年举办一次艺术展，吸引世界各地的艺术家。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "baɪˈɛniəl",
+   "ipaUK": "baɪˈenɪəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 20512,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "animate",
+   "word": "animate",
+   "pos": "v./adj.",
+   "meaning": "使有生气；有生命的",
+   "rootId": "anim",
+   "morphemes": [
+    {
+     "text": "anim",
+     "kind": "root",
+     "meaning": "生命；心灵"
+    },
+    {
+     "text": "ate",
+     "kind": "suffix",
+     "meaning": "动词/形容词"
+    }
+   ],
+   "derivation": "赋予生命",
+   "mnemonic": {
+    "text": "给它生命（anim）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "赋予生命：一杯冰美式 animate 了周一早上的你。",
+   "example": {
+    "en": "Early filmmakers learned to animate drawings by photographing them one frame at a time.",
+    "zh": "早期电影人学会了一帧一帧地拍摄图画，让它们动起来。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "ˈænəˌmeɪt",
+   "ipaUK": "ˈænɪmeɪt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 12412,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "animation",
+   "word": "animation",
+   "pos": "n.",
+   "meaning": "动画；活力",
+   "rootId": "anim",
+   "morphemes": [
+    {
+     "text": "anim",
+     "kind": "root",
+     "meaning": "生命；心灵"
+    },
+    {
+     "text": "ation",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "animate 的名词",
+   "mnemonic": {
+    "text": "使活起来。",
+    "homophone": false
+   },
+   "spicyMnemonic": "动画：他讲话毫无 animation，像 AI 在读稿。",
+   "example": {
+    "en": "The teacher used a short animation to show how blood moves through the heart.",
+    "zh": "老师用一段短动画展示血液如何流过心脏。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˌænəˈmeɪʃən",
+   "ipaUK": "ˌænɪˈmeɪʃən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 7572,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "unanimous",
+   "word": "unanimous",
+   "pos": "adj.",
+   "meaning": "一致同意的",
+   "rootId": "anim",
+   "morphemes": [
+    {
+     "text": "un",
+     "kind": "prefix",
+     "meaning": "一（=uni）"
+    },
+    {
+     "text": "anim",
+     "kind": "root",
+     "meaning": "生命；心灵"
+    },
+    {
+     "text": "ous",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "一条心的",
+   "mnemonic": {
+    "text": "大家只有一（un）个心思（anim）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "一条心：吃火锅还是烤肉？全组 unanimous——都要。",
+   "example": {
+    "en": "The committee reached a unanimous decision to protect the forest from logging.",
+    "zh": "委员会一致决定保护这片森林免遭砍伐。",
+    "subject": "政治"
+   },
+   "ipaUS": "juˈnænəməs",
+   "ipaUK": "juːˈnænɪməs",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 8721,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "animosity",
+   "word": "animosity",
+   "pos": "n.",
+   "meaning": "敌意",
+   "rootId": "anim",
+   "morphemes": [
+    {
+     "text": "anim",
+     "kind": "root",
+     "meaning": "生命；心灵"
+    },
+    {
+     "text": "os",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ity",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "心气太盛 → 仇恨",
+   "mnemonic": {
+    "text": "心里（anim）憋着一股劲。",
+    "homophone": false
+   },
+   "spicyMnemonic": "敌意：你和抢你车位的邻居之间，有着深深的 animosity。",
+   "example": {
+    "en": "Old animosity between the two cities made it hard for them to cooperate against floods.",
+    "zh": "两城之间的宿怨使它们难以合作抗洪。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˌænəˈmɑsəti",
+   "ipaUK": "ˌænɪˈmɒsɪti",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 11656,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "inanimate",
+   "word": "inanimate",
+   "pos": "adj.",
+   "meaning": "无生命的",
+   "rootId": "anim",
+   "morphemes": [
+    {
+     "text": "in",
+     "kind": "prefix",
+     "meaning": "无"
+    },
+    {
+     "text": "anim",
+     "kind": "root",
+     "meaning": "生命；心灵"
+    },
+    {
+     "text": "ate",
+     "kind": "suffix",
+     "meaning": "动词/形容词"
+    }
+   ],
+   "derivation": "没有生命的",
+   "mnemonic": {
+    "text": "没（in）有生命（anim）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "无生命的：周末躺在沙发上的你，和一件 inanimate 家具没有区别。",
+   "example": {
+    "en": "Young children often treat inanimate objects, such as toys, as if they had feelings.",
+    "zh": "小孩子常把玩具等无生命的物体当作有感情的来对待。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˌɪˈnænəmət",
+   "ipaUK": "ɪnˈænɪmət",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 14461,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "economy",
+   "word": "economy",
+   "pos": "n.",
+   "meaning": "经济；节约",
+   "rootId": "nomy",
+   "morphemes": [
+    {
+     "text": "eco",
+     "kind": "prefix",
+     "meaning": "家"
+    },
+    {
+     "text": "nomy",
+     "kind": "root",
+     "meaning": "法则；管理"
+    }
+   ],
+   "derivation": "管家之法 → 经济",
+   "mnemonic": {
+    "text": "管理家（eco）务的法则（nomy）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "管家之法：你家的 economy 由你妈掌控，你的零花钱靠“乞讨”。",
+   "example": {
+    "en": "The economy of the region depended almost entirely on fishing and shipbuilding.",
+    "zh": "该地区的经济几乎完全依赖捕鱼和造船。",
+    "subject": "经济"
+   },
+   "ipaUS": "ɪˈkɑnəmi",
+   "ipaUK": "ɪˈkɒnəmi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 645,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "economic",
+   "word": "economic",
+   "pos": "adj.",
+   "meaning": "经济的",
+   "rootId": "nomy",
+   "morphemes": [
+    {
+     "text": "eco",
+     "kind": "prefix",
+     "meaning": "家"
+    },
+    {
+     "text": "nom",
+     "kind": "root",
+     "meaning": "法则；管理"
+    },
+    {
+     "text": "ic",
+     "kind": "suffix",
+     "meaning": "…的"
+    }
+   ],
+   "derivation": "economy 的形容词",
+   "mnemonic": {
+    "text": "管家务的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "经济的：他说约会要 economic 一点——结果请你吃了沙县小吃。",
+   "example": {
+    "en": "The new railway brought rapid economic growth to the small towns along its route.",
+    "zh": "新铁路给沿线小镇带来了快速的经济增长。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˌɛkəˈnɑmɪk",
+   "ipaUK": "ˌiːkəˈnɒmɪk",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 402,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "economics",
+   "word": "economics",
+   "pos": "n.",
+   "meaning": "经济学",
+   "rootId": "nomy",
+   "morphemes": [
+    {
+     "text": "eco",
+     "kind": "prefix",
+     "meaning": "家"
+    },
+    {
+     "text": "nom",
+     "kind": "root",
+     "meaning": "法则；管理"
+    },
+    {
+     "text": "ics",
+     "kind": "suffix",
+     "meaning": "学科"
+    }
+   ],
+   "derivation": "管家的学问",
+   "mnemonic": {
+    "text": "研究管理资源的学科。",
+    "homophone": false
+   },
+   "spicyMnemonic": "经济学：学了 economics，你终于知道为什么你永远买不起房。",
+   "example": {
+    "en": "Economics studies how people and governments make choices when their resources are limited.",
+    "zh": "经济学研究个人和政府在资源有限时如何作出选择。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˌɛkəˈnɑmɪks",
+   "ipaUK": "ˌiːkəˈnɒmɪks",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2785,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "economical",
+   "word": "economical",
+   "pos": "adj.",
+   "meaning": "节约的；经济的",
+   "rootId": "nomy",
+   "morphemes": [
+    {
+     "text": "eco",
+     "kind": "prefix",
+     "meaning": "家"
+    },
+    {
+     "text": "nom",
+     "kind": "root",
+     "meaning": "法则；管理"
+    },
+    {
+     "text": "ic",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "省钱的",
+   "mnemonic": {
+    "text": "会管家（economy）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "节约的：你的 economical 生活方式——蹭公司的空调、蹭同事的零食。",
+   "example": {
+    "en": "Small cars are more economical because they use less fuel per kilometer.",
+    "zh": "小汽车更省钱，因为每公里耗油更少。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˌɛkəˈnɑmɪkəl",
+   "ipaUK": "ˌiːkəˈnɒmɪkəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 8485,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "astronomy",
+   "word": "astronomy",
+   "pos": "n.",
+   "meaning": "天文学",
+   "rootId": "nomy",
+   "morphemes": [
+    {
+     "text": "astro",
+     "kind": "prefix",
+     "meaning": "星"
+    },
+    {
+     "text": "nomy",
+     "kind": "root",
+     "meaning": "法则；管理"
+    }
+   ],
+   "derivation": "星星的法则",
+   "mnemonic": {
+    "text": "研究星（astro）的规律（nomy）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "星星的法则：你学 astronomy 是为了在约会时指着夜空装深沉。",
+   "example": {
+    "en": "Ancient astronomy helped farmers decide when to plant and harvest their crops.",
+    "zh": "古代天文学帮助农民决定何时播种和收割。",
+    "subject": "天文"
+   },
+   "ipaUS": "əˈstrɑnəmi",
+   "ipaUK": "əˈstrɒnəmi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 6469,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "astronomer",
+   "word": "astronomer",
+   "pos": "n.",
+   "meaning": "天文学家",
+   "rootId": "nomy",
+   "morphemes": [
+    {
+     "text": "astro",
+     "kind": "prefix",
+     "meaning": "星"
+    },
+    {
+     "text": "nom",
+     "kind": "root",
+     "meaning": "法则；管理"
+    },
+    {
+     "text": "er",
+     "kind": "suffix",
+     "meaning": "人/物"
+    }
+   ],
+   "derivation": "研究星星的人",
+   "mnemonic": {
+    "text": "研究天文（astronomy）的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "天文学家：深夜不睡盯着天空的人，要么是 astronomer，要么是失恋者。",
+   "example": {
+    "en": "The astronomer spent years recording the positions of stars from a mountain observatory.",
+    "zh": "这位天文学家多年在山顶天文台记录恒星的位置。",
+    "subject": "天文"
+   },
+   "ipaUS": "əˈstrɑnəmɚ",
+   "ipaUK": "əˈstrɒnəmə",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3744,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "astronomical",
+   "word": "astronomical",
+   "pos": "adj.",
+   "meaning": "天文的；天文数字的",
+   "rootId": "nomy",
+   "morphemes": [
+    {
+     "text": "astro",
+     "kind": "prefix",
+     "meaning": "星"
+    },
+    {
+     "text": "nom",
+     "kind": "root",
+     "meaning": "法则；管理"
+    },
+    {
+     "text": "ic",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "astronomy 的形容词",
+   "mnemonic": {
+    "text": "大得像星际距离的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "天文数字：一线城市的房价 astronomical，你只能抬头看看星星。",
+   "example": {
+    "en": "The cost of building the new tunnel turned out to be astronomical.",
+    "zh": "修建新隧道的费用结果是个天文数字。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˌæstrəˈnɑmɪkəl",
+   "ipaUK": "ˌæstrəˈnɒmɪkl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 7059,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "autonomy",
+   "word": "autonomy",
+   "pos": "n.",
+   "meaning": "自治；自主权",
+   "rootId": "nomy",
+   "morphemes": [
+    {
+     "text": "auto",
+     "kind": "prefix",
+     "meaning": "自己"
+    },
+    {
+     "text": "nomy",
+     "kind": "root",
+     "meaning": "法则；管理"
+    }
+   ],
+   "derivation": "自己立法",
+   "mnemonic": {
+    "text": "自己（auto）给自己定规矩（nomy）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "自己立法：搬出家住后，你获得了对作息的完全 autonomy——凌晨四点睡也没人管。",
+   "example": {
+    "en": "The region was granted autonomy over its schools, police, and local taxes.",
+    "zh": "该地区获得了对其学校、警察和地方税收的自治权。",
+    "subject": "政治"
+   },
+   "ipaUS": "ɔˈtɑnəmi",
+   "ipaUK": "ɔːˈtɒnəmi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3908,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "autonomous",
+   "word": "autonomous",
+   "pos": "adj.",
+   "meaning": "自治的；自主的",
+   "rootId": "nomy",
+   "morphemes": [
+    {
+     "text": "auto",
+     "kind": "prefix",
+     "meaning": "自己"
+    },
+    {
+     "text": "nom",
+     "kind": "root",
+     "meaning": "法则；管理"
+    },
+    {
+     "text": "ous",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "自己管理的",
+   "mnemonic": {
+    "text": "自己（auto）定规矩（nom）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "自主的：你家扫地机器人 autonomous 到把你的袜子吞了。",
+   "example": {
+    "en": "Small autonomous robots now explore the deep sea floor without direct control from scientists.",
+    "zh": "小型自主机器人如今在没有科学家直接操控的情况下探索深海海底。",
+    "subject": "物理"
+   },
+   "ipaUS": "ɔˈtɑnəməs",
+   "ipaUK": "ɔːˈtɒnəməs",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5495,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "asteroid",
+   "word": "asteroid",
+   "pos": "n.",
+   "meaning": "小行星",
+   "rootId": "astr",
+   "morphemes": [
+    {
+     "text": "aster",
+     "kind": "root",
+     "meaning": "星"
+    },
+    {
+     "text": "oid",
+     "kind": "suffix",
+     "meaning": "像…的"
+    }
+   ],
+   "derivation": "像星星的东西",
+   "mnemonic": {
+    "text": "看起来像星（aster）的小天体。",
+    "homophone": false
+   },
+   "spicyMnemonic": "像星的：你在相亲市场上不是明星，是一颗 asteroid——小，还到处乱撞。",
+   "example": {
+    "en": "An asteroid about ten kilometers wide struck the Earth sixty-six million years ago.",
+    "zh": "大约六千六百万年前，一颗约十公里宽的小行星撞击了地球。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˈæstɚˌɔɪd",
+   "ipaUK": "ˈæstəˌrɔɪd",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 6181,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "disaster",
+   "word": "disaster",
+   "pos": "n.",
+   "meaning": "灾难",
+   "rootId": "astr",
+   "morphemes": [
+    {
+     "text": "dis",
+     "kind": "prefix",
+     "meaning": "坏"
+    },
+    {
+     "text": "aster",
+     "kind": "root",
+     "meaning": "星"
+    }
+   ],
+   "derivation": "坏星象 → 灾难",
+   "mnemonic": {
+    "text": "古人认为星（aster）位不吉（dis）带来灾祸。",
+    "homophone": false
+   },
+   "spicyMnemonic": "坏星象：你第一次下厨请客，厨房成了 disaster 现场。",
+   "example": {
+    "en": "The flood was the worst natural disaster the region had seen in a century.",
+    "zh": "那场洪水是该地区一个世纪以来最严重的自然灾害。",
+    "subject": "环境"
+   },
+   "ipaUS": "dɪˈzæstɚ",
+   "ipaUK": "dɪˈzɑːstə",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2321,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "disastrous",
+   "word": "disastrous",
+   "pos": "adj.",
+   "meaning": "灾难性的",
+   "rootId": "astr",
+   "morphemes": [
+    {
+     "text": "dis",
+     "kind": "prefix",
+     "meaning": "坏"
+    },
+    {
+     "text": "astr",
+     "kind": "root",
+     "meaning": "星"
+    },
+    {
+     "text": "ous",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "disaster 的形容词",
+   "mnemonic": {
+    "text": "星象坏透了的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "灾难性的：发错群的那条吐槽消息，后果 disastrous。",
+   "example": {
+    "en": "Two years of drought had disastrous effects on farmers across the plains.",
+    "zh": "连续两年干旱对整个平原的农民造成了灾难性的影响。",
+    "subject": "农业"
+   },
+   "ipaUS": "dɪˈzæstrəs",
+   "ipaUK": "dɪˈzɑːstrəs",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5261,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "astronaut",
+   "word": "astronaut",
+   "pos": "n.",
+   "meaning": "宇航员",
+   "rootId": "astr",
+   "morphemes": [
+    {
+     "text": "astr",
+     "kind": "root",
+     "meaning": "星"
+    },
+    {
+     "text": "o",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "naut",
+     "kind": "suffix",
+     "meaning": "水手"
+    }
+   ],
+   "derivation": "星际水手",
+   "mnemonic": {
+    "text": "在群星（astr）间航行的水手（naut）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "星际水手：失重的 astronaut 像你周日下午——飘在沙发上，没有任何引力能把你拉起来。",
+   "example": {
+    "en": "The astronaut spent six months aboard the space station studying how muscles weaken in space.",
+    "zh": "这名宇航员在空间站上待了六个月，研究肌肉在太空中如何变弱。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˈæstrəˌnɑt",
+   "ipaUK": "ˈæstrənɔːt",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5656,
+   "tags": [
+    "cet4",
+    "cet6"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "telescope",
+   "word": "telescope",
+   "pos": "n.",
+   "meaning": "望远镜",
+   "rootId": "scope",
+   "morphemes": [
+    {
+     "text": "tele",
+     "kind": "prefix",
+     "meaning": "远"
+    },
+    {
+     "text": "scope",
+     "kind": "root",
+     "meaning": "看；观察"
+    }
+   ],
+   "derivation": "看远处的工具",
+   "mnemonic": {
+    "text": "看（scope）远（tele）处。",
+    "homophone": false
+   },
+   "spicyMnemonic": "看远处：你用 telescope 观察对面楼——不，你只是在看星星。",
+   "example": {
+    "en": "Galileo's telescope revealed mountains on the moon and four moons orbiting Jupiter.",
+    "zh": "伽利略的望远镜揭示了月球上的山脉和环绕木星运行的四颗卫星。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˈtɛləˌskoʊp",
+   "ipaUK": "ˈtelɪˌskəʊp",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2759,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "microscope",
+   "word": "microscope",
+   "pos": "n.",
+   "meaning": "显微镜",
+   "rootId": "scope",
+   "morphemes": [
+    {
+     "text": "micro",
+     "kind": "prefix",
+     "meaning": "小"
+    },
+    {
+     "text": "scope",
+     "kind": "root",
+     "meaning": "看；观察"
+    }
+   ],
+   "derivation": "看微小东西的工具",
+   "mnemonic": {
+    "text": "看（scope）极小（micro）的东西。",
+    "homophone": false
+   },
+   "spicyMnemonic": "看微小的：你妈检查你房间的卫生，堪比 microscope。",
+   "example": {
+    "en": "Under the microscope, a single drop of pond water is full of moving organisms.",
+    "zh": "在显微镜下，一滴池塘水里满是游动的生物。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈmaɪkrəˌskoʊp",
+   "ipaUK": "ˈmaɪkrəʊskəʊp",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 7274,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "scope",
+   "word": "scope",
+   "pos": "n.",
+   "meaning": "范围；视野",
+   "rootId": "scope",
+   "morphemes": [
+    {
+     "text": "scope",
+     "kind": "root",
+     "meaning": "看；观察"
+    }
+   ],
+   "derivation": "看得到的范围",
+   "mnemonic": {
+    "text": "目光（scope）所及。",
+    "homophone": false
+   },
+   "spicyMnemonic": "范围：你的择偶 scope 太窄——要求对方会做饭、不打游戏、还要帅。",
+   "example": {
+    "en": "The scope of the study was limited to children between the ages of six and ten.",
+    "zh": "这项研究的范围仅限于六至十岁的儿童。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˈskoʊp",
+   "ipaUK": "ˈskəʊp",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2487,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "microscopic",
+   "word": "microscopic",
+   "pos": "adj.",
+   "meaning": "微观的；极小的",
+   "rootId": "scope",
+   "morphemes": [
+    {
+     "text": "micro",
+     "kind": "prefix",
+     "meaning": "小"
+    },
+    {
+     "text": "scop",
+     "kind": "root",
+     "meaning": "看；观察"
+    },
+    {
+     "text": "ic",
+     "kind": "suffix",
+     "meaning": "…的"
+    }
+   ],
+   "derivation": "要用显微镜看的",
+   "mnemonic": {
+    "text": "小到要用显微镜（microscope）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "极小的：老板给的加薪幅度 microscopic，要用显微镜才能看到。",
+   "example": {
+    "en": "Microscopic algae floating in the ocean produce much of the oxygen in the Earth's atmosphere.",
+    "zh": "漂浮在海洋中的微小藻类产生了地球大气中的大部分氧气。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˌmaɪkrəˈskɑpɪk",
+   "ipaUK": "maɪkrəˈskɒpɪk",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 9581,
+   "tags": [
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "periscope",
+   "word": "periscope",
+   "pos": "n.",
+   "meaning": "潜望镜",
+   "rootId": "scope",
+   "morphemes": [
+    {
+     "text": "peri",
+     "kind": "prefix",
+     "meaning": "周围"
+    },
+    {
+     "text": "scope",
+     "kind": "root",
+     "meaning": "看；观察"
+    }
+   ],
+   "derivation": "四处看的工具",
+   "mnemonic": {
+    "text": "环顾（peri）四周看（scope）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "四处看：在公司摸鱼时，你的余光就是 periscope，随时监测老板动向。",
+   "example": {
+    "en": "A periscope uses two mirrors to let sailors see above the water while the submarine stays hidden.",
+    "zh": "潜望镜利用两面镜子，让潜艇藏在水下时水手也能看到水面以上。",
+    "subject": "物理"
+   },
+   "ipaUS": "ˈpɛrəˌskoʊp",
+   "ipaUK": "ˈperɪskəʊp",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 26344,
+   "tags": [
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "sympathy",
+   "word": "sympathy",
+   "pos": "n.",
+   "meaning": "同情；赞同",
+   "rootId": "path",
+   "morphemes": [
+    {
+     "text": "sym",
+     "kind": "prefix",
+     "meaning": "共同"
+    },
+    {
+     "text": "pathy",
+     "kind": "root",
+     "meaning": "感情；疾病"
+    }
+   ],
+   "derivation": "共同的感受",
+   "mnemonic": {
+    "text": "和你一起（sym）感受（pathy）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "共同感受：你分手后，同事们的 sympathy 体现在把你的工作分走了一半——不是，是分给了你。",
+   "example": {
+    "en": "The workers' strike won wide public sympathy after reports of unsafe factories.",
+    "zh": "关于工厂不安全的报道传出后，工人的罢工赢得了公众的广泛同情。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈsɪmpəθi",
+   "ipaUK": "ˈsɪmpəθi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3089,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "sympathetic",
+   "word": "sympathetic",
+   "pos": "adj.",
+   "meaning": "同情的；赞同的",
+   "rootId": "path",
+   "morphemes": [
+    {
+     "text": "sym",
+     "kind": "prefix",
+     "meaning": "共同"
+    },
+    {
+     "text": "path",
+     "kind": "root",
+     "meaning": "感情；疾病"
+    },
+    {
+     "text": "et",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ic",
+     "kind": "suffix",
+     "meaning": "…的"
+    }
+   ],
+   "derivation": "sympathy 的形容词",
+   "mnemonic": {
+    "text": "感同身受的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "同情的：闺蜜听你哭诉三小时，sympathetic 地点头，其实在看手机。",
+   "example": {
+    "en": "Patients recover faster when they feel their doctors are sympathetic to their worries.",
+    "zh": "当病人感到医生能体谅他们的担忧时，恢复得更快。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˌsɪmpəˈθɛtɪk",
+   "ipaUK": "ˌsɪmpəˈθetɪk",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 4279,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "empathy",
+   "word": "empathy",
+   "pos": "n.",
+   "meaning": "共情",
+   "rootId": "path",
+   "morphemes": [
+    {
+     "text": "em",
+     "kind": "prefix",
+     "meaning": "进入（=en）"
+    },
+    {
+     "text": "pathy",
+     "kind": "root",
+     "meaning": "感情；疾病"
+    }
+   ],
+   "derivation": "进入别人的感受",
+   "mnemonic": {
+    "text": "走进（em）别人的感受（pathy）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "共情：他毫无 empathy，你哭着说丢了工作，他问“那晚饭吃什么”。",
+   "example": {
+    "en": "Some studies suggest that reading novels helps children develop empathy for people unlike themselves.",
+    "zh": "一些研究表明，阅读小说有助于孩子培养对与自己不同的人的共情。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˈɛmpəθi",
+   "ipaUK": "ˈempæθɪk",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 7585,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "apathy",
+   "word": "apathy",
+   "pos": "n.",
+   "meaning": "冷漠",
+   "rootId": "path",
+   "morphemes": [
+    {
+     "text": "a",
+     "kind": "prefix",
+     "meaning": "无"
+    },
+    {
+     "text": "pathy",
+     "kind": "root",
+     "meaning": "感情；疾病"
+    }
+   ],
+   "derivation": "没有感情",
+   "mnemonic": {
+    "text": "没有（a）感受（pathy）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "冷漠：你对老板 PPT 的 apathy，全写在脸上。",
+   "example": {
+    "en": "Voter apathy was blamed for the low turnout in the local election.",
+    "zh": "低投票率被归咎于选民的冷漠。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˈæpəθi",
+   "ipaUK": "ˈæpəθi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 11596,
+   "tags": [],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "pathology",
+   "word": "pathology",
+   "pos": "n.",
+   "meaning": "病理学",
+   "rootId": "path",
+   "morphemes": [
+    {
+     "text": "path",
+     "kind": "root",
+     "meaning": "感情；疾病"
+    },
+    {
+     "text": "o",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "logy",
+     "kind": "suffix",
+     "meaning": "学说"
+    }
+   ],
+   "derivation": "疾病的学问",
+   "mnemonic": {
+    "text": "研究病（path）的学问。",
+    "homophone": false
+   },
+   "spicyMnemonic": "病理学：你室友对“我有病吗”的研究，比 pathology 还深入——全靠百度。",
+   "example": {
+    "en": "Pathology labs examine tissue samples to determine whether a growth is cancerous.",
+    "zh": "病理实验室检查组织样本，以确定肿块是否为恶性。",
+    "subject": "医学"
+   },
+   "ipaUS": "pəˈθɑlədʒi",
+   "ipaUK": "pəˈθɒlədʒi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 10141,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "cycle",
+   "word": "cycle",
+   "pos": "n./v.",
+   "meaning": "循环；周期",
+   "rootId": "cycl",
+   "morphemes": [
+    {
+     "text": "cycle",
+     "kind": "root",
+     "meaning": "圆；循环"
+    }
+   ],
+   "derivation": "圆圈 → 循环",
+   "mnemonic": {
+    "text": "转一圈（cycle）又回来。",
+    "homophone": false
+   },
+   "spicyMnemonic": "循环：你的恋爱 cycle：心动、暧昧、被拒、emo、再心动。",
+   "example": {
+    "en": "The life cycle of a butterfly includes egg, caterpillar, pupa, and adult stages.",
+    "zh": "蝴蝶的生命周期包括卵、毛虫、蛹和成虫阶段。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈsaɪkəl",
+   "ipaUK": "ˈsaɪkəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2200,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "recycle",
+   "word": "recycle",
+   "pos": "v.",
+   "meaning": "回收利用",
+   "rootId": "cycl",
+   "morphemes": [
+    {
+     "text": "re",
+     "kind": "prefix",
+     "meaning": "回；再"
+    },
+    {
+     "text": "cycle",
+     "kind": "root",
+     "meaning": "圆；循环"
+    }
+   ],
+   "derivation": "再循环",
+   "mnemonic": {
+    "text": "再（re）转一圈（cycle）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "再循环：你把前任送的礼物 recycle 给了新对象——高手。",
+   "example": {
+    "en": "Many cities now recycle more than half of the paper and glass that residents throw away.",
+    "zh": "许多城市现在回收居民丢弃的一半以上的纸张和玻璃。",
+    "subject": "环境"
+   },
+   "ipaUS": "riˈsaɪkəl",
+   "ipaUK": "ˌriːˈsaɪkl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5806,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "cyclone",
+   "word": "cyclone",
+   "pos": "n.",
+   "meaning": "气旋；飓风",
+   "rootId": "cycl",
+   "morphemes": [
+    {
+     "text": "cycl",
+     "kind": "root",
+     "meaning": "圆；循环"
+    },
+    {
+     "text": "one",
+     "kind": "suffix",
+     "meaning": "名词词尾"
+    }
+   ],
+   "derivation": "打转的风",
+   "mnemonic": {
+    "text": "绕圈（cycl）旋转的风暴。",
+    "homophone": false
+   },
+   "spicyMnemonic": "打转的风：你妈发现你偷偷辞职时，家里刮起了一场 cyclone。",
+   "example": {
+    "en": "The cyclone destroyed thousands of homes along the coast of the bay.",
+    "zh": "这场气旋摧毁了海湾沿岸数千座房屋。",
+    "subject": "地理"
+   },
+   "ipaUS": "sɪˈkloʊn",
+   "ipaUK": "ˈsaɪkləʊn",
+   "accentDiffers": true,
+   "tier": 1,
+   "freqRank": 17926,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "encyclopedia",
+   "word": "encyclopedia",
+   "pos": "n.",
+   "meaning": "百科全书",
+   "rootId": "cycl",
+   "morphemes": [
+    {
+     "text": "en",
+     "kind": "prefix",
+     "meaning": "在内"
+    },
+    {
+     "text": "cycl",
+     "kind": "root",
+     "meaning": "圆；循环"
+    },
+    {
+     "text": "o",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "pedia",
+     "kind": "suffix",
+     "meaning": "教育"
+    }
+   ],
+   "derivation": "全面一圈的教育",
+   "mnemonic": {
+    "text": "一整圈（cycl）的学问（pedia）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "百科全书：你男朋友是游戏 encyclopedia，但记不住你的生日。",
+   "example": {
+    "en": "The first modern encyclopedia tried to collect all human knowledge in one set of books.",
+    "zh": "第一部现代百科全书试图把人类所有知识收进一套书中。",
+    "subject": "教育"
+   },
+   "ipaUS": "ɪnˌsaɪkləˈpidiə",
+   "ipaUK": "enˌsaɪkləʊˈpiːdɪə",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 10470,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "cyclical",
+   "word": "cyclical",
+   "pos": "adj.",
+   "meaning": "循环的；周期的",
+   "rootId": "cycl",
+   "morphemes": [
+    {
+     "text": "cycl",
+     "kind": "root",
+     "meaning": "圆；循环"
+    },
+    {
+     "text": "ic",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "cycle 的形容词",
+   "mnemonic": {
+    "text": "一圈圈来的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "周期性的：你的 emo 是 cyclical 的——每周日晚上准时发作。",
+   "example": {
+    "en": "Many industries are cyclical, growing quickly in good years and shrinking during recessions.",
+    "zh": "许多行业是周期性的，景气年份迅速增长，衰退期则萎缩。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈsaɪklɪkəl",
+   "ipaUK": "ˈsɪklɪkel",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 12518,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "politics",
+   "word": "politics",
+   "pos": "n.",
+   "meaning": "政治",
+   "rootId": "polit",
+   "morphemes": [
+    {
+     "text": "polit",
+     "kind": "root",
+     "meaning": "城邦；公民"
+    },
+    {
+     "text": "ics",
+     "kind": "suffix",
+     "meaning": "学科"
+    }
+   ],
+   "derivation": "城邦事务之学",
+   "mnemonic": {
+    "text": "管理城邦（polis）的事。",
+    "homophone": false
+   },
+   "spicyMnemonic": "政治：办公室 politics——谁和谁一起吃午饭，比 KPI 还重要。",
+   "example": {
+    "en": "Women were excluded from politics in ancient Athens and could not hold office.",
+    "zh": "在古代雅典，女性被排除在政治之外，不能担任公职。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˈpɑləˌtɪks",
+   "ipaUK": "ˈpɒlɪˌtɪks",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 951,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "political",
+   "word": "political",
+   "pos": "adj.",
+   "meaning": "政治的",
+   "rootId": "polit",
+   "morphemes": [
+    {
+     "text": "polit",
+     "kind": "root",
+     "meaning": "城邦；公民"
+    },
+    {
+     "text": "ic",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "politics 的形容词",
+   "mnemonic": {
+    "text": "城邦事务的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "政治的：家族群里聊 political 话题，三分钟后就有人退群。",
+   "example": {
+    "en": "The new political party drew most of its support from industrial workers.",
+    "zh": "这个新政党的支持者大多来自产业工人。",
+    "subject": "历史"
+   },
+   "ipaUS": "pəˈlɪtəkəl",
+   "ipaUK": "pəˈlɪtɪkəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 277,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "policy",
+   "word": "policy",
+   "pos": "n.",
+   "meaning": "政策",
+   "rootId": "polit",
+   "morphemes": [
+    {
+     "text": "polic",
+     "kind": "root",
+     "meaning": "城邦；公民"
+    },
+    {
+     "text": "y",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "城邦的治理方式",
+   "mnemonic": {
+    "text": "管理城邦（polis）的办法。",
+    "homophone": false
+   },
+   "spicyMnemonic": "政策：你家的 policy——谁做饭谁不洗碗，于是没人做饭。",
+   "example": {
+    "en": "The government introduced a policy to plant one billion trees within ten years.",
+    "zh": "政府出台了一项十年内种植十亿棵树的政策。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˈpɑləsi",
+   "ipaUK": "ˈpɒlɪsi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 250,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "metropolitan",
+   "word": "metropolitan",
+   "pos": "adj.",
+   "meaning": "大都市的",
+   "rootId": "polit",
+   "morphemes": [
+    {
+     "text": "metro",
+     "kind": "prefix",
+     "meaning": "母"
+    },
+    {
+     "text": "polit",
+     "kind": "root",
+     "meaning": "城邦；公民"
+    },
+    {
+     "text": "an",
+     "kind": "suffix",
+     "meaning": "…的；人"
+    }
+   ],
+   "derivation": "母城的 → 大都市的",
+   "mnemonic": {
+    "text": "古希腊的“母（metro）城（polis）”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "大都市的：你在 metropolitan 区上班，通勤时间比上班时间还长。",
+   "example": {
+    "en": "The metropolitan area includes the city and more than forty surrounding towns.",
+    "zh": "这个大都市区包括市区和周边四十多个城镇。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˌmɛtrəˈpɑlətən",
+   "ipaUK": "ˌmetrəˈpɒlɪtən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3962,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "cosmopolitan",
+   "word": "cosmopolitan",
+   "pos": "adj.",
+   "meaning": "世界性的；见多识广的",
+   "rootId": "polit",
+   "morphemes": [
+    {
+     "text": "cosmo",
+     "kind": "prefix",
+     "meaning": "宇宙"
+    },
+    {
+     "text": "polit",
+     "kind": "root",
+     "meaning": "城邦；公民"
+    },
+    {
+     "text": "an",
+     "kind": "suffix",
+     "meaning": "…的；人"
+    }
+   ],
+   "derivation": "世界公民的",
+   "mnemonic": {
+    "text": "以整个世界（cosmo）为城邦的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "见多识广的：他自称 cosmopolitan，其实只去过泰国和你家楼下的泰国餐厅。",
+   "example": {
+    "en": "The port became a cosmopolitan city where merchants from many countries lived side by side.",
+    "zh": "这个港口成了一座国际化城市，来自多国的商人比邻而居。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˌkɑzməˈpɑlətən",
+   "ipaUK": "ˌkɒzməˈpɒlɪtən",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 12655,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "police",
+   "word": "police",
+   "pos": "n.",
+   "meaning": "警察",
+   "rootId": "polit",
+   "morphemes": [
+    {
+     "text": "polic",
+     "kind": "root",
+     "meaning": "城邦；公民"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "维持城邦秩序的人",
+   "mnemonic": {
+    "text": "管城邦（polis）治安的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "警察：你妈是你房间的 police，查卫生、查手机、查对象。",
+   "example": {
+    "en": "The city hired more police officers to patrol the streets at night.",
+    "zh": "这座城市雇用了更多警察在夜间巡逻街道。",
+    "subject": "社会"
+   },
+   "ipaUS": "pəˈlis",
+   "ipaUK": "pəˈliːs",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 328,
+   "tags": [
+    "cet4",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "technical",
+   "word": "technical",
+   "pos": "adj.",
+   "meaning": "技术的",
+   "rootId": "techn",
+   "morphemes": [
+    {
+     "text": "techn",
+     "kind": "root",
+     "meaning": "技艺"
+    },
+    {
+     "text": "ic",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "技艺的",
+   "mnemonic": {
+    "text": "讲技艺（techn）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "技术的：他说分手是“technical 原因”——其实是他劈腿被抓。",
+   "example": {
+    "en": "A technical problem with the engine delayed the launch for three days.",
+    "zh": "发动机的一个技术问题使发射推迟了三天。",
+    "subject": "物理"
+   },
+   "ipaUS": "ˈtɛknɪkəl",
+   "ipaUK": "ˈteknɪkəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1394,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "technique",
+   "word": "technique",
+   "pos": "n.",
+   "meaning": "技巧；技术",
+   "rootId": "techn",
+   "morphemes": [
+    {
+     "text": "techn",
+     "kind": "root",
+     "meaning": "技艺"
+    },
+    {
+     "text": "ique",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "技艺的方法",
+   "mnemonic": {
+    "text": "做事的手艺（techn）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "技巧：他的撩妹 technique 只有一招——“多喝热水”。",
+   "example": {
+    "en": "The painter developed a technique of applying paint with a knife instead of a brush.",
+    "zh": "这位画家发展出一种用刮刀而非画笔上色的技法。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "tɛkˈnik",
+   "ipaUK": "tekˈniːk",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 949,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "technology",
+   "word": "technology",
+   "pos": "n.",
+   "meaning": "技术；科技",
+   "rootId": "techn",
+   "morphemes": [
+    {
+     "text": "techn",
+     "kind": "root",
+     "meaning": "技艺"
+    },
+    {
+     "text": "o",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "logy",
+     "kind": "suffix",
+     "meaning": "学说"
+    }
+   ],
+   "derivation": "技艺之学",
+   "mnemonic": {
+    "text": "关于技艺（techn）的学问。",
+    "homophone": false
+   },
+   "spicyMnemonic": "科技：technology 让你随时联系到任何人——除了欠你钱的那位。",
+   "example": {
+    "en": "New technology allows farmers to measure the water in their soil from a phone.",
+    "zh": "新技术让农民能用手机测量土壤中的水分。",
+    "subject": "农业"
+   },
+   "ipaUS": "tɛkˈnɑlədʒi",
+   "ipaUK": "tekˈnɒlədʒi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 585,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "technological",
+   "word": "technological",
+   "pos": "adj.",
+   "meaning": "技术的",
+   "rootId": "techn",
+   "morphemes": [
+    {
+     "text": "techn",
+     "kind": "root",
+     "meaning": "技艺"
+    },
+    {
+     "text": "o",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "log",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ic",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "al",
+     "kind": "suffix",
+     "meaning": "形容词"
+    }
+   ],
+   "derivation": "technology 的形容词",
+   "mnemonic": {
+    "text": "科技的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "技术的：你爸面对智能手机的 technological 挑战——字体调到最大还看不清。",
+   "example": {
+    "en": "The steam engine was the most important technological advance of the eighteenth century.",
+    "zh": "蒸汽机是十八世纪最重要的技术进步。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˌtɛknəˈlɑdʒɪkəl",
+   "ipaUK": "ˌteknəˈlɒdʒɪkəl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 3771,
+   "tags": [],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "philosophy",
+   "word": "philosophy",
+   "pos": "n.",
+   "meaning": "哲学",
+   "rootId": "phil",
+   "morphemes": [
+    {
+     "text": "phil",
+     "kind": "root",
+     "meaning": "爱"
+    },
+    {
+     "text": "o",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "soph",
+     "kind": "suffix",
+     "meaning": "智慧"
+    },
+    {
+     "text": "y",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "爱智慧",
+   "mnemonic": {
+    "text": "爱（phil）智慧（soph）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "爱智慧：凌晨三点的 philosophy：“我是谁？我为什么还不睡？”",
+   "example": {
+    "en": "Ancient Greek philosophy asked questions about knowledge, justice, and the nature of the universe.",
+    "zh": "古希腊哲学探讨关于知识、正义和宇宙本质的问题。",
+    "subject": "教育"
+   },
+   "ipaUS": "fəˈlɑsəfi",
+   "ipaUK": "fɪˈlɒsəfi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 2252,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "philosopher",
+   "word": "philosopher",
+   "pos": "n.",
+   "meaning": "哲学家",
+   "rootId": "phil",
+   "morphemes": [
+    {
+     "text": "phil",
+     "kind": "root",
+     "meaning": "爱"
+    },
+    {
+     "text": "o",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "soph",
+     "kind": "suffix",
+     "meaning": "智慧"
+    },
+    {
+     "text": "er",
+     "kind": "suffix",
+     "meaning": "人/物"
+    }
+   ],
+   "derivation": "爱智慧的人",
+   "mnemonic": {
+    "text": "爱（phil）智慧（soph）的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "哲学家：喝醉后的他是 philosopher，酒醒后是 nobody。",
+   "example": {
+    "en": "The Greek philosopher argued that people should question everything they are taught, even by teachers.",
+    "zh": "这位希腊哲学家主张，人们应该质疑所学的一切，哪怕是老师教的。",
+    "subject": "历史"
+   },
+   "ipaUS": "fəˈlɑsəfɚ",
+   "ipaUK": "fɪˈlɒsəfə",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 4797,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "philanthropy",
+   "word": "philanthropy",
+   "pos": "n.",
+   "meaning": "慈善",
+   "rootId": "phil",
+   "morphemes": [
+    {
+     "text": "phil",
+     "kind": "root",
+     "meaning": "爱"
+    },
+    {
+     "text": "anthrop",
+     "kind": "suffix",
+     "meaning": "人"
+    },
+    {
+     "text": "y",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "爱人类",
+   "mnemonic": {
+    "text": "爱（phil）人（anthrop）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "爱人类：你给流浪猫买罐头的 philanthropy，比给自己买菜还舍得。",
+   "example": {
+    "en": "Wealthy industrialists used philanthropy to build public libraries, universities, and concert halls in many cities.",
+    "zh": "富有的实业家通过慈善事业在许多城市修建公共图书馆、大学和音乐厅。",
+    "subject": "社会"
+   },
+   "ipaUS": "fɪˈlænθrəpi",
+   "ipaUK": "fɪˈlænθrəpi",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 13533,
+   "tags": [
+    "cet6"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "bibliophile",
+   "word": "bibliophile",
+   "pos": "n.",
+   "meaning": "爱书的人",
+   "rootId": "phil",
+   "morphemes": [
+    {
+     "text": "biblio",
+     "kind": "prefix",
+     "meaning": "书"
+    },
+    {
+     "text": "phil",
+     "kind": "root",
+     "meaning": "爱"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "爱书的人",
+   "mnemonic": {
+    "text": "爱（phil）书（biblio）的人。",
+    "homophone": false
+   },
+   "spicyMnemonic": "爱书人：你是伪 bibliophile——书买了一书柜，只拆了塑封。",
+   "example": {
+    "en": "The king was a passionate bibliophile who collected thousands of rare manuscripts from across the empire.",
+    "zh": "这位国王是个狂热的爱书人，从帝国各地收集了数千份珍稀手稿。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈbɪblɪəʊfaɪl",
+   "ipaUK": "ˈbɪblɪəʊfaɪl",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 38047,
+   "tags": [
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "ECDICT",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "symphony",
+   "word": "symphony",
+   "pos": "n.",
+   "meaning": "交响乐",
+   "rootId": "phon",
+   "morphemes": [
+    {
+     "text": "sym",
+     "kind": "prefix",
+     "meaning": "共同"
+    },
+    {
+     "text": "phon",
+     "kind": "root",
+     "meaning": "声音"
+    },
+    {
+     "text": "y",
+     "kind": "suffix",
+     "meaning": "名词"
+    }
+   ],
+   "derivation": "一起发声",
+   "mnemonic": {
+    "text": "许多乐器一起（sym）发声（phon）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "一起发声：你室友打呼、磨牙、说梦话，夜夜奏响一部 symphony。",
+   "example": {
+    "en": "Beethoven composed his ninth symphony after he had become almost completely deaf.",
+    "zh": "贝多芬在几乎全聋之后创作了他的第九交响曲。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "ˈsɪmfəni",
+   "ipaUK": "ˈsɪmfəni",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5817,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "phonetic",
+   "word": "phonetic",
+   "pos": "adj.",
+   "meaning": "语音的",
+   "rootId": "phon",
+   "morphemes": [
+    {
+     "text": "phon",
+     "kind": "root",
+     "meaning": "声音"
+    },
+    {
+     "text": "et",
+     "kind": "link",
+     "meaning": null
+    },
+    {
+     "text": "ic",
+     "kind": "suffix",
+     "meaning": "…的"
+    }
+   ],
+   "derivation": "声音的",
+   "mnemonic": {
+    "text": "关于语音（phon）的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "语音的：你的英语 phonetic 水平——“three”永远读成“森”。",
+   "example": {
+    "en": "The phonetic alphabet gives one symbol for each sound in a language.",
+    "zh": "音标为一种语言中的每个音提供一个符号。",
+    "subject": "语言"
+   },
+   "ipaUS": "fəˈnɛtɪk",
+   "ipaUK": "fəˈnetɪk",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 13135,
+   "tags": [
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "microphone",
+   "word": "microphone",
+   "pos": "n.",
+   "meaning": "麦克风",
+   "rootId": "phon",
+   "morphemes": [
+    {
+     "text": "micro",
+     "kind": "prefix",
+     "meaning": "小"
+    },
+    {
+     "text": "phon",
+     "kind": "root",
+     "meaning": "声音"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "放大小声音的装置",
+   "mnemonic": {
+    "text": "把细小（micro）声音（phon）放大。",
+    "homophone": false
+   },
+   "spicyMnemonic": "麦克风：KTV 里抢 microphone 的那位，往往唱得最难听。",
+   "example": {
+    "en": "A microphone converts sound waves into electrical signals that can be recorded or sent over long distances.",
+    "zh": "麦克风把声波转换成可以录制或远距离传输的电信号。",
+    "subject": "物理"
+   },
+   "ipaUS": "ˈmaɪkrəˌfoʊn",
+   "ipaUK": "ˈmaɪkrəˌfəʊn",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 5577,
+   "tags": [
+    "cet4",
+    "cet6",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "telephone",
+   "word": "telephone",
+   "pos": "n.",
+   "meaning": "电话",
+   "rootId": "phon",
+   "morphemes": [
+    {
+     "text": "tele",
+     "kind": "prefix",
+     "meaning": "远"
+    },
+    {
+     "text": "phon",
+     "kind": "root",
+     "meaning": "声音"
+    },
+    {
+     "text": "e",
+     "kind": "link",
+     "meaning": null
+    }
+   ],
+   "derivation": "远方的声音",
+   "mnemonic": {
+    "text": "把声音（phon）传到远方（tele）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "远方的声音：你妈的 telephone 永远在你最尴尬的时候打来。",
+   "example": {
+    "en": "The telephone allowed businesses to communicate instantly with partners in distant cities.",
+    "zh": "电话使企业能与远方城市的合作伙伴即时沟通。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈtɛləˌfoʊn",
+   "ipaUK": "ˈtelɪˌfəʊn",
+   "accentDiffers": false,
+   "tier": 1,
+   "freqRank": 1327,
+   "tags": [
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
   }
  ],
  "looseWords": [
@@ -76663,6 +79810,7 @@
    "subject": "天文",
    "text": "Astronomers cannot visit distant stars, so they depend on light. When starlight passes through a prism, it produces a spectrum of colors. Dark lines in this spectrum reveal which elements the star contains. In this way, scientists can infer the temperature and composition of objects that are trillions of kilometers away. The method was conceived in the nineteenth century, and modern telescopes with high resolution have made it far more accurate.",
    "targetWordIds": [
+    "astronomer",
     "conceive",
     "contain",
     "depend",
@@ -76671,7 +79819,8 @@
     "object",
     "produce",
     "resolution",
-    "spectrum"
+    "spectrum",
+    "telescope"
    ]
   },
   {
@@ -76730,6 +79879,7 @@
     "anticipate",
     "commodity",
     "consumer",
+    "economy",
     "fluctuate",
     "intervene",
     "reduce",
@@ -76848,6 +79998,8 @@
     "criticism",
     "encourage",
     "informal",
+    "political",
+    "politics",
     "public",
     "scientific",
     "suspicion"
@@ -76913,7 +80065,8 @@
     "laborious",
     "process",
     "produce",
-    "scientific"
+    "scientific",
+    "technology"
    ]
   },
   {
@@ -77152,6 +80305,7 @@
    "subject": "天文",
    "text": "About sixty-six million years ago, an asteroid roughly ten kilometers wide struck the Earth near what is now Mexico. The impact released an enormous amount of energy and threw dust and gas high into the atmosphere. Sunlight was blocked for months, plants died, and food chains collapsed. Around three quarters of all species, including the large dinosaurs, became extinct. Evidence for this event includes a thin layer of rare metal found in rocks around the world.",
    "targetWordIds": [
+    "asteroid",
     "event",
     "evidence",
     "found",
@@ -77236,6 +80390,7 @@
    "text": "For most of history, people assumed that light traveled instantly. In the seventeenth century, an astronomer studying the moons of Jupiter noticed that their eclipses occurred slightly later when Jupiter was farther from Earth. He correctly concluded that light needed time to cross the extra distance. Later experiments produced more precise measurements, showing that light travels about three hundred thousand kilometers per second. Today, this value serves as a fundamental constant in physics and helps define the length of a meter.",
    "targetWordIds": [
     "assume",
+    "astronomer",
     "conclude",
     "constant",
     "fundamental",
@@ -77253,6 +80408,7 @@
     "describe",
     "dictionary",
     "dominant",
+    "economic",
     "fluent",
     "offer",
     "opportunity",
