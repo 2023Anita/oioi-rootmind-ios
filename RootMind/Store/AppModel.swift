@@ -27,6 +27,8 @@ struct PreparedContent: Sendable {
     /// Prefix / suffix lists and how many distinct words each kind covers (前缀 / 后缀 headers).
     let affixesByKind: [Morpheme.Kind: [AffixEntry]]
     let affixCoverage: [Morpheme.Kind: Int]
+    /// 学习顺序 orders (按词根 families, 按级别 order, 乱序 pool), built once off the main thread.
+    let studyPlan: StudyPlan
 
     init(content: ContentBundle) {
         self.content = content
@@ -43,6 +45,7 @@ struct PreparedContent: Sendable {
         for e in affixes { byKind[e.kind, default: []].append(e) }
         affixesByKind = byKind
         affixCoverage = byKind.mapValues { Set($0.flatMap(\.wordIds)).count }
+        studyPlan = StudyPlan(content)
     }
 
     static func loadBundled() -> PreparedContent {
@@ -66,6 +69,7 @@ final class AppModel: ObservableObject {
     let tierWordCounts: [Int: Int]
     let affixesByKind: [Morpheme.Kind: [AffixEntry]]
     let affixCoverage: [Morpheme.Kind: Int]
+    let studyPlan: StudyPlan
     private let vocabularySet: Set<String>
     let container: ModelContainer
     var context: ModelContext { container.mainContext }
@@ -84,6 +88,14 @@ final class AppModel: ObservableObject {
     @Published var placementDone: Bool { didSet { defaults.set(placementDone, forKey: Keys.placement) } }
     /// 辣味记巧 (18+): off by default; shown under the normal 记巧 only for words that carry one.
     @Published var spicyMnemonics: Bool { didSet { defaults.set(spicyMnemonics, forKey: Keys.spicy) } }
+    /// 学习顺序 (default 按词根).
+    @Published var studyOrderMode: StudyOrderMode {
+        didSet { guard studyOrderMode != oldValue else { return }; memo = Memo(); defaults.set(studyOrderMode.rawValue, forKey: Keys.order) }
+    }
+    /// 「从这个根开始背」: the root family 按词根 takes next (nil = plan order).
+    @Published var pinnedRoot: String? {
+        didSet { guard pinnedRoot != oldValue else { return }; memo = Memo(); defaults.set(pinnedRoot, forKey: Keys.pinnedRoot) }
+    }
     /// UI tests only (-uitest-cap N): at most N reviews and N new words per session, so the finale is reachable.
     var sessionCap: Int?
 
@@ -96,7 +108,9 @@ final class AppModel: ObservableObject {
     private struct Memo {
         var day = ""
         var due: [String]?
-        var newIds: [Int: [String]] = [:]
+        /// Keyed by study order + count (the memo is also cleared when the order or the pinned root changes).
+        var newIds: [String: [String]] = [:]
+        var family: FamilyProgress??
         var forecast: [Int]?
         var streak: Int?
         var learned: Int?
@@ -119,7 +133,8 @@ final class AppModel: ObservableObject {
         static let baseline = "rm.baseline", exam = "rm.examDate", retention = "rm.retention", accent = "rm.accent"
         static let sunday = "rm.sundayReviewOnly", tiers = "rm.tiers", placement = "rm.placementDone"
         static let spicy = "rm.spicyMnemonics", clozeRecent = "rm.clozeRecent", clozeDay = "rm.clozeDay"
-        static let all = [baseline, exam, retention, accent, sunday, tiers, placement, spicy, clozeRecent, clozeDay]
+        static let order = "rm.studyOrder", pinnedRoot = "rm.pinnedRoot"
+        static let all = [baseline, exam, retention, accent, sunday, tiers, placement, spicy, clozeRecent, clozeDay, order, pinnedRoot]
     }
 
     /// Synchronous load (unit tests). The app itself prepares the content off the main thread (AppLoader).
@@ -137,6 +152,7 @@ final class AppModel: ObservableObject {
         tierWordCounts = prepared.tierWordCounts
         affixesByKind = prepared.affixesByKind
         affixCoverage = prepared.affixCoverage
+        studyPlan = prepared.studyPlan
         vocabularySet = prepared.vocabulary
         try? FileManager.default.createDirectory(at: URL.applicationSupportDirectory, withIntermediateDirectories: true)
         let schema = Schema([CardRecord.self, DayRecord.self, ReviewLog.self])
@@ -155,6 +171,8 @@ final class AppModel: ObservableObject {
         selectedTiers = t.isEmpty ? [1, 2, 3, 4] : Set(t)
         placementDone = defaults.bool(forKey: Keys.placement)
         spicyMnemonics = defaults.bool(forKey: Keys.spicy)
+        studyOrderMode = StudyOrderMode(rawValue: defaults.string(forKey: Keys.order) ?? "") ?? .byRoot
+        pinnedRoot = defaults.string(forKey: Keys.pinnedRoot)
         loadCards()
     }
 
@@ -235,10 +253,28 @@ final class AppModel: ObservableObject {
 
     func newWordIds(count: Int) -> [String] {
         memoForToday()
-        if let ids = memo.newIds[count] { return ids }
-        let ids = Planner.newWords(order: studyOrder, cards: cards, tiers: selectedTiers, count: count)
-        memo.newIds[count] = ids
+        let key = "\(studyOrderMode.rawValue):\(count)"
+        if let ids = memo.newIds[key] { return ids }
+        let ids = Planner.newWords(mode: studyOrderMode, plan: studyPlan, cards: cards, tiers: selectedTiers, count: count,
+                                   dayKey: todayKey, pinnedRoot: pinnedRoot)
+        memo.newIds[key] = ids
         return ids
+    }
+
+    /// 按词根 only: the family being worked through and its progress in the selected tiers (Today's 当前词根).
+    var currentFamily: FamilyProgress? {
+        guard studyOrderMode == .byRoot else { return nil }
+        memoForToday()
+        if let f = memo.family { return f }
+        let f = Planner.currentFamily(plan: studyPlan, cards: cards, tiers: selectedTiers, pinnedRoot: pinnedRoot)
+        memo.family = .some(f)
+        return f
+    }
+
+    /// 「从这个根开始背」: switch to 按词根 (if needed) and take this family next.
+    func startWithRoot(_ rootId: String) {
+        studyOrderMode = .byRoot
+        pinnedRoot = rootId
     }
 
     func estimatedMinutes(reviews: Int, new: Int) -> Int {
@@ -328,6 +364,8 @@ final class AppModel: ObservableObject {
         selectedTiers = [1, 2, 3, 4]
         placementDone = false
         spicyMnemonics = false
+        studyOrderMode = .byRoot
+        pinnedRoot = nil
         refreshToday()
         revision += 1
     }

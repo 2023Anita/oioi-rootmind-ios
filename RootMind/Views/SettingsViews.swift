@@ -14,6 +14,14 @@ struct SettingsView: View {
                     NavigationLink("选择词库（已选 \(model.selectedWordCount) 词）") { WordBankView() }
                         .accessibilityIdentifier("settings.wordbank")
                     Button("5 分钟词汇量测试") { showPlacement = true }
+                    NavigationLink { StudyOrderView() } label: {
+                        HStack {
+                            Text("学习顺序")
+                            Spacer()
+                            Text(model.studyOrderMode.label).foregroundStyle(Theme.sub)
+                        }
+                    }
+                    .accessibilityIdentifier("settings.order")
                 }
                 Section {
                     Toggle(isOn: $model.spicyMnemonics) {
@@ -324,5 +332,53 @@ struct CreditsView: View {
         }
         .font(.system(size: 13))
         .navigationTitle("致谢与许可")
+    }
+}
+
+/// 学习顺序: 按词根 (default) / 按级别 / 乱序. Reached from 我的 and from Today's 学习顺序 row.
+struct StudyOrderView: View {
+    @EnvironmentObject var model: AppModel
+
+    var body: some View {
+        List {
+            Section {
+                ForEach(StudyOrderMode.allCases) { mode in
+                    Button {
+                        if model.studyOrderMode != mode { model.studyOrderMode = mode }
+                    } label: {
+                        HStack(alignment: .top, spacing: 10) {
+                            VStack(alignment: .leading, spacing: 3) {
+                                Text(mode.label + (mode == .byRoot ? "（默认）" : ""))
+                                    .font(.system(size: 16, weight: .semibold)).foregroundStyle(Theme.ink)
+                                Text(mode.detail).font(.system(size: 13)).foregroundStyle(Theme.sub)
+                            }
+                            Spacer()
+                            if model.studyOrderMode == mode {
+                                Image(systemName: "checkmark").font(.system(size: 15, weight: .bold)).foregroundStyle(Theme.coral)
+                            }
+                        }
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityAddTraits(model.studyOrderMode == mode ? .isSelected : [])
+                    .accessibilityIdentifier("order.\(mode.rawValue)")
+                }
+            } footer: {
+                Text("只影响新词的顺序；复习永远按记忆曲线安排。只在已选级别里出词。")
+            }
+            if model.studyOrderMode == .byRoot, let fam = model.currentFamily, let root = model.rootsById[fam.rootId] {
+                Section("当前词根") {
+                    HStack {
+                        Text(root.forms.first ?? root.id).font(.system(size: 16, weight: .bold))
+                        Text(root.meaning).foregroundStyle(Theme.sub)
+                        Spacer()
+                        Text("\(fam.learned)/\(fam.total)").font(.system(size: 15, weight: .bold, design: .rounded))
+                    }
+                    Text("想换词根：在「词根」里打开任意词根，点「从这个根开始背」。").font(.caption).foregroundStyle(Theme.sub)
+                }
+            }
+        }
+        .navigationTitle("学习顺序")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }

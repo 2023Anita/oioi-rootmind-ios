@@ -189,6 +189,11 @@ struct RootTreeView: View {
                     }
                     .buttonStyle(PrimaryButtonStyle())
                     .accessibilityIdentifier("tree.review")
+                    let isNext = model.studyOrderMode == .byRoot && model.currentFamily?.rootId == root.id
+                    Button(isNext ? "✓ 按词根顺序正在背这个根" : "从这个根开始背") { model.startWithRoot(root.id) }
+                        .buttonStyle(PrimaryButtonStyle(color: Theme.ink))
+                        .disabled(isNext || unlearned == 0)
+                        .accessibilityIdentifier("tree.startHere")
                 }
                 Text("全部 \(words.count) 词").font(.system(size: 14, weight: .bold)).foregroundStyle(Theme.ink).padding(.top, 6)
                 VStack(spacing: 0) {

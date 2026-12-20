@@ -7,6 +7,7 @@ struct TodayView: View {
     @State private var showPlacement = false
     @State private var finale: Paragraph?
     @State private var showRule = false
+    @State private var showOrder = false
 
     var body: some View {
         let _ = model.revision
@@ -36,6 +37,7 @@ struct TodayView: View {
                     }
                     quotaCard(decision, day: day)
                     startButton(due: due, newLeft: newLeft, day: day)
+                    orderRow
                     statsCard(due: due)
                     baselineCard(decision)
                 }
@@ -52,6 +54,42 @@ struct TodayView: View {
             }
         }
         .sheet(isPresented: $showPlacement) { PlacementTestView() }
+        .sheet(isPresented: $showOrder) {
+            NavigationStack {
+                StudyOrderView()
+                    .toolbar { ToolbarItem(placement: .confirmationAction) { Button("完成") { showOrder = false } } }
+            }
+            .presentationDetents([.medium, .large])
+        }
+    }
+
+    /// 学习顺序 shortcut, with the root family 按词根 is working through (e.g. spect 3/15).
+    private var orderRow: some View {
+        Button { showOrder = true } label: {
+            VStack(alignment: .leading, spacing: 8) {
+                HStack {
+                    Text("学习顺序").font(.system(size: 13)).foregroundStyle(Theme.sub)
+                    Spacer()
+                    Text(model.studyOrderMode.label).font(.system(size: 13, weight: .semibold)).foregroundStyle(Theme.coral)
+                    Image(systemName: "chevron.right").font(.system(size: 12, weight: .semibold)).foregroundStyle(Theme.faint)
+                }
+                if let fam = model.currentFamily, let root = model.rootsById[fam.rootId] {
+                    HStack(spacing: 8) {
+                        Text("🌱 当前词根").font(.system(size: 13)).foregroundStyle(Theme.sub)
+                        Text(root.forms.first ?? root.id).font(.system(size: 15, weight: .bold)).foregroundStyle(Theme.ink)
+                        Text(root.meaning).font(.system(size: 13)).foregroundStyle(Theme.sub).lineLimit(1)
+                        Spacer()
+                        Text("\(fam.learned)/\(fam.total)").font(.system(size: 15, weight: .bold, design: .rounded))
+                            .foregroundStyle(Theme.ink)
+                    }
+                    ProgressView(value: Double(fam.learned), total: Double(max(fam.total, 1))).tint(Theme.root)
+                }
+            }
+            .card()
+        }
+        .buttonStyle(.plain)
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("today.order")
     }
 
     private func flowText(due: Int, new: Int) -> String {

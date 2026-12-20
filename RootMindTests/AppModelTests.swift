@@ -192,4 +192,40 @@ final class AppModelTests: XCTestCase {
         XCTAssertEqual(m.dueReviewIds(), [])
         XCTAssertEqual(m.remainingNewCount, m.totalWordCount)
     }
+
+    /// 学习顺序: default 按词根, persisted, memo keyed by mode, 「从这个根开始背」 takes the root next.
+    func testStudyOrderModesAndStartWithRoot() {
+        let suite = "rootmind.tests.\(UUID().uuidString)"
+        let defaults = UserDefaults(suiteName: suite)!
+        let m = AppModel(prepared: Self.prepared, inMemory: true, defaults: defaults)
+        XCTAssertEqual(m.studyOrderMode, .byRoot)
+        let byRoot = m.newWordIds(count: 10)
+        XCTAssertEqual(byRoot.count, 10)
+        // 按词根: the day opens inside one family; one loose word in the 5th slot.
+        let fam = m.currentFamily
+        XCTAssertNotNil(fam)
+        XCTAssertEqual(m.wordsById[byRoot[0]]?.rootId, fam?.rootId)
+        XCTAssertEqual(byRoot.filter { m.wordsById[$0]!.isLoose }.count, 2)
+        XCTAssertTrue(m.wordsById[byRoot[4]]!.isLoose)
+        m.studyOrderMode = .shuffled
+        let shuffled = m.newWordIds(count: 10)
+        XCTAssertNotEqual(shuffled, byRoot)
+        XCTAssertEqual(m.newWordIds(count: 10), shuffled)
+        XCTAssertNil(m.currentFamily)
+        m.studyOrderMode = .byTier
+        XCTAssertTrue(m.newWordIds(count: 50).allSatisfy { m.wordsById[$0]?.tier == 1 })
+        // Persisted across launches.
+        let again = AppModel(prepared: Self.prepared, inMemory: true, defaults: defaults)
+        XCTAssertEqual(again.studyOrderMode, .byTier)
+        // 从这个根开始背: back to 按词根 with that family next.
+        let target = m.content.roots.first { r in r.id != fam?.rootId && r.wordIds.count >= 3 }!
+        m.startWithRoot(target.id)
+        XCTAssertEqual(m.studyOrderMode, .byRoot)
+        XCTAssertEqual(m.currentFamily?.rootId, target.id)
+        XCTAssertEqual(m.wordsById[m.newWordIds(count: 3)[0]]?.rootId, target.id)
+        m.resetAll()
+        XCTAssertEqual(m.studyOrderMode, .byRoot)
+        XCTAssertNil(m.pinnedRoot)
+        defaults.removePersistentDomain(forName: suite)
+    }
 }

@@ -172,6 +172,20 @@ final class RootMindUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 15))
         shot(app, "1-today", dir)
 
+        // 学习顺序: Today's row shows the root family 按词根 is on (seeded: a started family), and opens the setting.
+        let order = app.buttons["today.order"]
+        XCTAssertTrue(order.waitForExistence(timeout: 5))
+        if !order.isHittable { app.swipeUp() }
+        XCTAssertTrue(order.label.contains("当前词根"), order.label)
+        shot(app, "16-today-root-progress", dir)
+        order.tap()
+        XCTAssertTrue(app.buttons["order.byRoot"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["order.byRoot"].isSelected)
+        shot(app, "17-study-order", dir)
+        app.buttons["完成"].tap()
+        XCTAssertTrue(app.buttons["today.start"].waitForExistence(timeout: 5))
+        if !app.buttons["today.start"].isHittable { app.swipeDown() }
+
         // Today flow: up to 2 reviews, then 2 new words (guess → reveal), then the Complete-the-Words finale.
         app.buttons["today.start"].tap()
         let hint = app.descendants(matching: .any)["card.guessHint"]
