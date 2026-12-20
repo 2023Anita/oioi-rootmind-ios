@@ -65,7 +65,7 @@ final class QuotaTests: XCTestCase {
         let d = decide([day(1), day(2), day(3)], b: 100)
         XCTAssertEqual(d.range, 80...130)
         XCTAssertEqual(d.recommended, 88)
-        let d2 = decide([day(1, standing: 100), day(2, standing: 100), day(3, standing: 100, good: 50)], b: 100)
+        let d2 = decide([day(1, standing: 100), day(2, standing: 100), day(3, good: 50, standing: 100)], b: 100)
         XCTAssertGreaterThanOrEqual(Double(d2.recommended), 100 * 0.8)
     }
 

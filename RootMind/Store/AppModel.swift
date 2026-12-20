@@ -48,6 +48,7 @@ final class AppModel: ObservableObject {
         content = try! ContentBundle.decode(Data(contentsOf: url))
         wordsById = Dictionary(uniqueKeysWithValues: content.words.map { ($0.id, $0) })
         rootsById = Dictionary(uniqueKeysWithValues: content.roots.map { ($0.id, $0) })
+        try? FileManager.default.createDirectory(at: URL.applicationSupportDirectory, withIntermediateDirectories: true)
         let schema = Schema([CardRecord.self, DayRecord.self, ReviewLog.self])
         let config = ModelConfiguration("RootMind", schema: schema, isStoredInMemoryOnly: inMemory)
         container = try! ModelContainer(for: schema, configurations: [config])

@@ -17,7 +17,7 @@ final class RootMindUITests: XCTestCase {
         for tab in ["词根", "题型", "曲线", "我的"] {
             app.tabBars.buttons[tab].tap()
         }
-        XCTAssertTrue(app.staticTexts["致谢与许可"].waitForExistence(timeout: 5) || app.buttons["致谢与许可"].exists)
+        XCTAssertTrue(app.navigationBars["我的"].waitForExistence(timeout: 5))
     }
 
     func testStudyOneNewWord() {
@@ -64,7 +64,9 @@ final class RootMindUITests: XCTestCase {
         shot(app, "4-complete-the-words", dir)
 
         app.tabBars.buttons["我的"].tap()
-        app.buttons["settings.wordbank"].tap()
+        let bank = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "选择词库")).firstMatch
+        XCTAssertTrue(bank.waitForExistence(timeout: 5))
+        bank.tap()
         XCTAssertTrue(app.buttons["tier.2"].waitForExistence(timeout: 5))
         shot(app, "5-wordbank", dir)
 

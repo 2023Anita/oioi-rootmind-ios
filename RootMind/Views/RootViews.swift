@@ -74,6 +74,9 @@ struct RootTreeView: View {
         let shown = Array(words.prefix(12))
         let learned = model.learnedFamilyIds(root)
         let dueCount = Set(model.dueReviewIds()).intersection(root.wordIds).count
+        let unlearned = min(8, words.filter { model.mastery($0.id) == .unlearned }.count)
+        let buttonTitle: String = learned.isEmpty ? "先学这一族（\(unlearned) 个新词）"
+            : "这一族一起复习（\(dueCount) 个到期 · 共 \(learned.count) 个已学）"
         ScrollView {
             VStack(alignment: .leading, spacing: 10) {
                 Text("学 1 个词根，解锁 \(words.count) 个托福词 · 来源：\(root.origin)").font(.system(size: 13)).foregroundStyle(Theme.sub)
@@ -81,8 +84,7 @@ struct RootTreeView: View {
                     .frame(height: 470)
                 legend
                 if allowSession {
-                    Button(learned.isEmpty ? "先学这一族（\(min(8, words.filter { model.mastery($0.id) == .unlearned }.count)) 个新词）"
-                                           : "这一族一起复习（\(dueCount) 个到期 · 共 \(learned.count) 个已学）") {
+                    Button(buttonTitle) {
                         session = StudySession(model: model, kind: .family(root.id))
                     }
                     .buttonStyle(PrimaryButtonStyle())
