@@ -16430,7 +16430,7 @@
    "ipaUS": "ˈɪntroʊˌvɝt",
    "ipaUK": "ˈɪntrəʊvɜːt",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 26529,
    "tags": [],
    "packs": [],
@@ -16882,7 +16882,7 @@
    "ipaUS": "proʊˈtrækt",
    "ipaUK": "prəʊˈtrækt",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 35855,
    "tags": [
     "toefl",
@@ -22427,7 +22427,7 @@
    "ipaUS": "ˈsaɪzməˌgræf",
    "ipaUK": "ˈsaɪzməgrɑːf",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 32181,
    "tags": [
     "toefl"
@@ -29514,7 +29514,7 @@
    "ipaUS": "ˈkrɛdʒələs",
    "ipaUK": "ˈkredjʊləs",
    "accentDiffers": true,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 29990,
    "tags": [
     "toefl",
@@ -30474,7 +30474,7 @@
    "ipaUS": "səˈklud",
    "ipaUK": "sɪˈkluːd",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 29397,
    "tags": [
     "toefl",
@@ -31337,7 +31337,7 @@
    "ipaUS": "dɪˈstɛnd",
    "ipaUK": "dɪˈstend",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 28761,
    "tags": [
     "toefl",
@@ -58350,7 +58350,7 @@
    "ipaUS": "ˌkɑndɪˈsɛnd",
    "ipaUK": "ˌkɒndɪˈsend",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 28540,
    "tags": [
     "gre"
@@ -67005,7 +67005,7 @@
    "ipaUS": "ˈsɛntɪˌpid",
    "ipaUK": "ˈsentɪpiːd",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 38565,
    "tags": [],
    "packs": [],
@@ -71894,7 +71894,7 @@
    "ipaUS": "əbˈstrus",
    "ipaUK": "æbˈstruːs",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 29894,
    "tags": [
     "toefl",
@@ -74454,7 +74454,7 @@
    "ipaUS": "ˈbɪblɪəʊfaɪl",
    "ipaUK": "ˈbɪblɪəʊfaɪl",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 38047,
    "tags": [
     "gre"
@@ -95904,7 +95904,7 @@
    "ipaUS": "vəˈbəʊs",
    "ipaUK": "vəˈbəʊs",
    "accentDiffers": false,
-   "tier": 2,
+   "tier": 3,
    "freqRank": 33693,
    "tags": [
     "gre"
@@ -154562,6 +154562,5036 @@
     "ipaUS": "CMUdict",
     "ipaUK": "Britfone"
    }
+  },
+  {
+   "id": "remnant",
+   "word": "remnant",
+   "pos": "n.",
+   "meaning": "残余；遗迹",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 remenant（remain 同源）：留下来的部分。",
+    "homophone": false
+   },
+   "spicyMnemonic": "残余：分手后他留下的 remnant：一只袜子、半瓶洗发水和你的心碎。",
+   "example": {
+    "en": "Small remnants of the ancient forest still survive in the hills above the town.",
+    "zh": "古老森林的一小片残余仍保存在小镇上方的山丘上。",
+    "subject": "地理"
+   },
+   "ipaUS": "ˈrɛmnənt",
+   "ipaUK": "ˈremnənt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6394,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "unsatisfactory",
+   "word": "unsatisfactory",
+   "pos": "adj.",
+   "meaning": "令人不满意的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "un + satisfactory（令人满意的）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "令人不满意的：他的道歉 unsatisfactory——没有红包，也没有炸鸡。",
+   "example": {
+    "en": "Students whose work is unsatisfactory must meet their teacher to discuss how to improve.",
+    "zh": "作业不合格的学生必须与老师面谈，讨论如何改进。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˌʌnsətɪˈsfæktɚi",
+   "ipaUK": "ˌʌnsətɪˈsfæktəri",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6399,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "cuisine",
+   "word": "cuisine",
+   "pos": "n.",
+   "meaning": "烹饪；菜肴",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "法语 cuisine“厨房”（拉丁 coquina）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "菜肴：他擅长的 cuisine 只有一种——泡面加蛋。",
+   "example": {
+    "en": "The cuisine of the region uses a lot of rice, fresh fish and hot peppers.",
+    "zh": "该地区的菜肴大量使用米饭、鲜鱼和辣椒。",
+    "subject": "人类学"
+   },
+   "ipaUS": "kwɪˈzin",
+   "ipaUK": "kwɪˈziːn",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6403,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "imminent",
+   "word": "imminent",
+   "pos": "adj.",
+   "meaning": "即将发生的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 imminere“悬在头上”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "即将发生的：她沉默三分钟，你知道一场风暴 imminent。",
+   "example": {
+    "en": "Scientists warned that an eruption of the volcano was imminent and told people to leave.",
+    "zh": "科学家警告火山即将喷发，要求人们撤离。",
+    "subject": "地质"
+   },
+   "ipaUS": "ˈɪmənənt",
+   "ipaUK": "ˈɪmɪnənt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6410,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "underestimate",
+   "word": "underestimate",
+   "pos": "v.",
+   "meaning": "低估",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "under + estimate。",
+    "homophone": false
+   },
+   "spicyMnemonic": "低估：你 underestimate 了他的饭量——他一个人吃完了你们俩的火锅。",
+   "example": {
+    "en": "Many people underestimate how much money they will need when they retire.",
+    "zh": "许多人低估了自己退休时需要多少钱。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈʌndɚˈɛstəˌmeɪt",
+   "ipaUK": "ˌʌndərˈestɪmeɪt",
+   "accentDiffers": true,
+   "tier": 2,
+   "freqRank": 6410,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "devastate",
+   "word": "devastate",
+   "pos": "v.",
+   "meaning": "摧毁；使极度悲伤",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 devastare“使荒芜”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "使极度悲伤：他那句“我们还是做朋友吧”devastate 了你整整一个月。",
+   "example": {
+    "en": "A plague of locusts can devastate the crops of an entire region within days.",
+    "zh": "一场蝗灾能在几天内摧毁整个地区的庄稼。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈdɛvəˌsteɪt",
+   "ipaUK": "ˈdevəsteɪt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6414,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "undo",
+   "word": "undo",
+   "pos": "v.",
+   "meaning": "解开；撤销",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "un + do。",
+    "homophone": false
+   },
+   "spicyMnemonic": "撤销：你想 undo 昨晚喝醉后发的那条朋友圈，可惜已经被你妈截图了。",
+   "example": {
+    "en": "Scientists say it may take centuries to undo the damage done to the coral reefs.",
+    "zh": "科学家说修复珊瑚礁所受的破坏可能需要几个世纪。",
+    "subject": "环境"
+   },
+   "ipaUS": "ənˈdu",
+   "ipaUK": "ʌnˈduː",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6417,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "robust",
+   "word": "robust",
+   "pos": "adj.",
+   "meaning": "强健的；稳健的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 robustus“像橡树一样坚固的”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "强健的：他的身体很 robust，熬夜三天打游戏还能精神抖擞。",
+   "example": {
+    "en": "The country's economy remained robust even during the global financial crisis of 2008.",
+    "zh": "即使在2008年全球金融危机期间，该国经济仍保持稳健。",
+    "subject": "经济"
+   },
+   "ipaUS": "roʊˈbʌst",
+   "ipaUK": "rəʊˈbʌst",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6419,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "accustomed",
+   "word": "accustomed",
+   "pos": "adj.",
+   "meaning": "习惯的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "accustom（ac + custom 习惯）+ -ed；be accustomed to。",
+    "homophone": false
+   },
+   "spicyMnemonic": "习惯的：同居一年，你已经 accustomed to 他的呼噜——没有它反而睡不着。",
+   "example": {
+    "en": "Animals in the city have become accustomed to the noise of cars and people.",
+    "zh": "城市里的动物已经习惯了汽车和人的噪音。",
+    "subject": "生物"
+   },
+   "ipaUS": "əˈkʌstəmd",
+   "ipaUK": "əˈkʌstəmd",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6431,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "rotten",
+   "word": "rotten",
+   "pos": "adj.",
+   "meaning": "腐烂的；糟糕的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古诺斯语 rotinn。",
+    "homophone": false
+   },
+   "spicyMnemonic": "糟糕的：今天运气 rotten——上班迟到、咖啡洒身上，还在电梯里遇到了前任。",
+   "example": {
+    "en": "Farmers remove rotten fruit from the trees so that the disease does not spread.",
+    "zh": "农民摘除树上烂掉的果子，以免病害蔓延。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈrɑtən",
+   "ipaUK": "ˈrɒtən",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6433,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "blossom",
+   "word": "blossom",
+   "pos": "n./v.",
+   "meaning": "花；开花；发展",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 blostm。",
+    "homophone": false
+   },
+   "spicyMnemonic": "发展：你们的友谊 blossom 成了爱情——在一次一起喝醉之后。",
+   "example": {
+    "en": "Cherry trees blossom in early spring, and thousands of people come to see the flowers.",
+    "zh": "樱花树在早春开花，成千上万的人前来赏花。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈblɑsəm",
+   "ipaUK": "ˈblɒsəm",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6437,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "allegiance",
+   "word": "allegiance",
+   "pos": "n.",
+   "meaning": "忠诚",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 ligeance（liege 君主）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "忠诚：他对你的 allegiance 只在你做红烧肉的时候达到顶峰。",
+   "example": {
+    "en": "Citizens are expected to show allegiance to their country and obey its laws.",
+    "zh": "公民应当效忠国家并遵守其法律。",
+    "subject": "政治"
+   },
+   "ipaUS": "əˈlidʒəns",
+   "ipaUK": "əˈliːdʒəns",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6439,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "obsessed",
+   "word": "obsessed",
+   "pos": "adj.",
+   "meaning": "着迷的；痴迷的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "obsess（拉丁 obsidere 围困）+ -ed。",
+    "homophone": false
+   },
+   "spicyMnemonic": "痴迷的：他 obsessed with 他的游戏，你 obsessed with 他。",
+   "example": {
+    "en": "Some teenagers become obsessed with their appearance and spend hours in front of the mirror.",
+    "zh": "一些青少年过分在意外表，在镜子前一待就是几小时。",
+    "subject": "心理"
+   },
+   "ipaUS": "əbˈsɛst",
+   "ipaUK": "əbˈsest",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6440,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "spacecraft",
+   "word": "spacecraft",
+   "pos": "n.",
+   "meaning": "航天器",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "space + craft（船）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "航天器：你们之间的距离需要一艘 spacecraft——他在北京，你在广州。",
+   "example": {
+    "en": "The small robotic spacecraft took seven months to travel from Earth to Mars.",
+    "zh": "这艘小型无人航天器花了七个月从地球飞到火星。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˈspeɪˌskræft",
+   "ipaUK": "ˈspeɪˌskrɑːft",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6442,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "sew",
+   "word": "sew",
+   "pos": "v.",
+   "meaning": "缝",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 siwian。",
+    "homophone": false
+   },
+   "spicyMnemonic": "缝：他的裤子破了，你帮他 sew，结果把裤腿缝在了一起。",
+   "example": {
+    "en": "In the past, most women learned to sew their family's clothes by hand.",
+    "zh": "过去，大多数女性都学会了手工缝制家人的衣服。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈsoʊ",
+   "ipaUK": "ˈsəʊ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6446,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "destine",
+   "word": "destine",
+   "pos": "v.",
+   "meaning": "注定",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 destinare“确定”；常用 be destined to。",
+    "homophone": false
+   },
+   "spicyMnemonic": "注定：你们 destined 在一起——同一天出生、同一天失恋、同一天点了同一家外卖。",
+   "example": {
+    "en": "The small fishing village seemed destined to become a busy trading port.",
+    "zh": "这个小渔村似乎注定要成为繁忙的贸易港口。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈdestɪn",
+   "ipaUK": "ˈdestɪn",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6450,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "ECDICT",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "prestigious",
+   "word": "prestigious",
+   "pos": "adj.",
+   "meaning": "有声望的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "prestige + -ious。",
+    "homophone": false
+   },
+   "spicyMnemonic": "有声望的：他说他毕业于 prestigious 大学——“蓝翔”。",
+   "example": {
+    "en": "She won a place at a prestigious university after years of hard work.",
+    "zh": "经过多年努力，她考入了一所名牌大学。",
+    "subject": "教育"
+   },
+   "ipaUS": "prɛˈstɪdʒəs",
+   "ipaUK": "preˈstɪdʒəs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6451,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "backpack",
+   "word": "backpack",
+   "pos": "n./v.",
+   "meaning": "背包；背包旅行",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "back + pack。",
+    "homophone": false
+   },
+   "spicyMnemonic": "背包：他的 backpack 里永远有你的零食和他的充电宝——一半是爱，一半是自保。",
+   "example": {
+    "en": "Many students carry heavy backpacks full of books, which can cause back pain.",
+    "zh": "许多学生背着装满书的沉重背包，可能导致背痛。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈbækˌpæk",
+   "ipaUK": "ˈbækpæk",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6456,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "ditch",
+   "word": "ditch",
+   "pos": "n./v.",
+   "meaning": "沟渠；抛弃",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 dic。",
+    "homophone": false
+   },
+   "spicyMnemonic": "抛弃：他 ditch 了你，转身去找了一个会打游戏的女生。",
+   "example": {
+    "en": "Farmers dug a ditch along the field to carry away extra water after heavy rain.",
+    "zh": "农民沿田边挖了一条沟，在大雨后排走多余的水。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈdɪtʃ",
+   "ipaUK": "ˈdɪtʃ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6459,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "onset",
+   "word": "onset",
+   "pos": "n.",
+   "meaning": "开始；发作",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "on + set。",
+    "homophone": false
+   },
+   "spicyMnemonic": "开始：冬天的 onset 意味着你们又要开始抢被子了。",
+   "example": {
+    "en": "Early treatment can delay the onset of serious problems in patients with diabetes.",
+    "zh": "早期治疗能延缓糖尿病患者严重问题的出现。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˈɑnˌsɛt",
+   "ipaUK": "ˈɒnˌset",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6461,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "bud",
+   "word": "bud",
+   "pos": "n./v.",
+   "meaning": "芽；花蕾",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "中古英语 budde。",
+    "homophone": false
+   },
+   "spicyMnemonic": "花蕾：你们的爱情还是个 bud，他妈已经在问什么时候生孩子了。",
+   "example": {
+    "en": "The first green buds appear on the apple trees in the orchard in early spring.",
+    "zh": "果园里的苹果树在早春长出第一批绿芽。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈbʌd",
+   "ipaUK": "ˈbʌd",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6466,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "escort",
+   "word": "escort",
+   "pos": "n./v.",
+   "meaning": "护送；陪同者",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "法语 escorte（意大利语 scorta）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "护送：他 escort 你回家，到楼下时说“晚安”——你希望他说“我上去坐坐”。",
+   "example": {
+    "en": "Police officers on motorcycles escorted the president through the crowded city streets.",
+    "zh": "骑摩托车的警察护送总统穿过拥挤的城市街道。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˈɛskɔrt",
+   "ipaUK": "ˈeˌskɔːt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6470,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "insane",
+   "word": "insane",
+   "pos": "adj.",
+   "meaning": "疯狂的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "in（不）+ 拉丁 sanus（健康的）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "疯狂的：你为他做了很多 insane 的事——比如凌晨三点打车去给他送感冒药。",
+   "example": {
+    "en": "It seemed insane to sail across the ocean in such a small boat.",
+    "zh": "驾驶这么小的船横渡大洋似乎很疯狂。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˌɪnˈseɪn",
+   "ipaUK": "ɪnˈseɪn",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6471,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "radically",
+   "word": "radically",
+   "pos": "adv.",
+   "meaning": "根本地；彻底地",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "radical + -ly。",
+    "homophone": false
+   },
+   "spicyMnemonic": "彻底地：他 radically 改变了你——从不吃辣到无辣不欢。",
+   "example": {
+    "en": "The invention of the telephone radically changed the way people communicated over long distances.",
+    "zh": "电话的发明彻底改变了人们远距离交流的方式。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈrædɪkli",
+   "ipaUK": "ˈrædɪkli",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6472,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "plausible",
+   "word": "plausible",
+   "pos": "adj.",
+   "meaning": "似乎合理的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 plausibilis“值得鼓掌的”（plaudere）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "似乎合理的：他的借口很 plausible——如果你不知道他在游戏里在线五小时。",
+   "example": {
+    "en": "Many scientists believe it is plausible that simple life once existed on Mars.",
+    "zh": "许多科学家认为火星上曾经存在简单生命是有可能的。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˈplɔzəbəl",
+   "ipaUK": "ˈplɔːzɪbəl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6473,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "spawn",
+   "word": "spawn",
+   "pos": "v./n.",
+   "meaning": "产卵；引起",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 espandre“散开”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "引起：一张他和女同事的合照 spawn 了一场持续三天的冷战。",
+   "example": {
+    "en": "Salmon swim hundreds of kilometers up rivers to spawn in the place where they were born.",
+    "zh": "鲑鱼逆流游数百公里，到出生地产卵。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈspɔn",
+   "ipaUK": "ˈspɔːn",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6476,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "scenery",
+   "word": "scenery",
+   "pos": "n.",
+   "meaning": "风景",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "scene + -ery。",
+    "homophone": false
+   },
+   "spicyMnemonic": "风景：他是你眼中最美的 scenery——尤其是穿着白衬衫的时候。",
+   "example": {
+    "en": "Tourists travel to the region every summer to enjoy the beautiful mountain scenery.",
+    "zh": "每年夏天游客都前往该地区欣赏美丽的山景。",
+    "subject": "地理"
+   },
+   "ipaUS": "ˈsinɚi",
+   "ipaUK": "ˈsiːnəri",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6478,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "bodily",
+   "word": "bodily",
+   "pos": "adj./adv.",
+   "meaning": "身体的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "body + -ly。",
+    "homophone": false
+   },
+   "spicyMnemonic": "身体的：他的 bodily 语言出卖了他——嘴上说不饿，眼睛盯着你的炸鸡。",
+   "example": {
+    "en": "The brain controls many bodily functions such as breathing and heart rate.",
+    "zh": "大脑控制呼吸和心率等许多身体功能。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˈbɑdəli",
+   "ipaUK": "ˈbɒdɪli",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6489,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "thickness",
+   "word": "thickness",
+   "pos": "n.",
+   "meaning": "厚度",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "thick + -ness。",
+    "homophone": false
+   },
+   "spicyMnemonic": "厚度：他的脸皮 thickness 惊人——吃完你的薯片还问“还有吗”。",
+   "example": {
+    "en": "Scientists measure the thickness of the ice to study changes in the climate.",
+    "zh": "科学家测量冰的厚度以研究气候变化。",
+    "subject": "地质"
+   },
+   "ipaUS": "ˈθɪknəs",
+   "ipaUK": "ˈθɪknɪs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6490,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "turtle",
+   "word": "turtle",
+   "pos": "n.",
+   "meaning": "海龟；乌龟",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "法语 tortue。",
+    "homophone": false
+   },
+   "spicyMnemonic": "乌龟：早上他起床的速度像 turtle，你都化完妆了他还在找袜子。",
+   "example": {
+    "en": "Sea turtles return to the same beach every year to lay their eggs in the sand.",
+    "zh": "海龟每年回到同一片海滩在沙中产卵。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈtɝtəl",
+   "ipaUK": "ˈtɜːtəl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6490,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "hygiene",
+   "word": "hygiene",
+   "pos": "n.",
+   "meaning": "卫生",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "希腊 hygieine“健康的（技艺）”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "卫生：他的个人 hygiene 堪忧——一双袜子穿三天。",
+   "example": {
+    "en": "Good hygiene, such as washing hands, helps prevent the spread of disease.",
+    "zh": "良好的卫生习惯，例如洗手，有助于防止疾病传播。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˈhaɪˌdʒin",
+   "ipaUK": "ˈhaɪˌdʒiːn",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6492,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "turmoil",
+   "word": "turmoil",
+   "pos": "n.",
+   "meaning": "混乱",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "来源不明（可能 turn + moil）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "混乱：他说“我们需要谈谈”，你的内心陷入 turmoil。",
+   "example": {
+    "en": "The country fell into political turmoil after the president suddenly resigned in March.",
+    "zh": "总统三月突然辞职后，该国陷入政治混乱。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˈtɝˌmɔɪl",
+   "ipaUK": "ˈtɜːmɒɪl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6502,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "perfection",
+   "word": "perfection",
+   "pos": "n.",
+   "meaning": "完美",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "perfect + -ion。",
+    "homophone": false
+   },
+   "spicyMnemonic": "完美：在你眼里，他接近 perfection——除了他打呼、抠脚、不洗碗。",
+   "example": {
+    "en": "The artist worked on the statue for years in search of perfection.",
+    "zh": "这位艺术家为追求完美，花了数年时间雕刻这尊雕像。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "pɚˈfɛkʃən",
+   "ipaUK": "pəˈfekʃən",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6505,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "helpless",
+   "word": "helpless",
+   "pos": "adj.",
+   "meaning": "无助的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "help + -less。",
+    "homophone": false
+   },
+   "spicyMnemonic": "无助的：他一撒娇，你就 helpless 地投降了。",
+   "example": {
+    "en": "Newborn kangaroos are tiny and helpless, so they stay inside their mother's pouch.",
+    "zh": "新生袋鼠很小且无助，所以待在母亲的育儿袋里。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈhɛlpləs",
+   "ipaUK": "ˈhelplɪs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6506,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "rite",
+   "word": "rite",
+   "pos": "n.",
+   "meaning": "仪式",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 ritus。",
+    "homophone": false
+   },
+   "spicyMnemonic": "仪式：周末一起吃火锅是你们恋爱的 rite。",
+   "example": {
+    "en": "In many cultures, special rites mark the change from childhood to adulthood.",
+    "zh": "在许多文化中，特殊的仪式标志着从童年到成年的转变。",
+    "subject": "人类学"
+   },
+   "ipaUS": "ˈraɪt",
+   "ipaUK": "ˈraɪt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6510,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "slender",
+   "word": "slender",
+   "pos": "adj.",
+   "meaning": "苗条的；微薄的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "中古英语 slendre。",
+    "homophone": false
+   },
+   "spicyMnemonic": "苗条的：你想变得 slender，但火锅不同意。",
+   "example": {
+    "en": "The giraffe has long, slender legs that allow it to run fast.",
+    "zh": "长颈鹿修长的腿使它能快速奔跑。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈslɛndɚ",
+   "ipaUK": "ˈslendə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6511,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "imaginary",
+   "word": "imaginary",
+   "pos": "adj.",
+   "meaning": "想象的；虚构的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "imagine + -ary。",
+    "homophone": false
+   },
+   "spicyMnemonic": "想象的：你的 imaginary 男朋友会做饭、会洗碗、还会按摩——现实版只会打游戏。",
+   "example": {
+    "en": "The equator is an imaginary line that divides the Earth into northern and southern halves.",
+    "zh": "赤道是一条把地球分为南北两半的假想线。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˌɪˈmædʒəˌnɛri",
+   "ipaUK": "ɪˈmædʒɪnəri",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6513,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "amenity",
+   "word": "amenity",
+   "pos": "n.",
+   "meaning": "便利设施",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 amoenitas“宜人”（amoenus 宜人的）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "便利设施：他家最好的 amenity——一个超大的浴缸，可以两个人一起泡。",
+   "example": {
+    "en": "The new neighborhood offers every modern amenity, including parks, shops and a public library.",
+    "zh": "新社区提供各种现代便利设施，包括公园、商店和公共图书馆。",
+    "subject": "社会"
+   },
+   "ipaUS": "əˈmɛnəti",
+   "ipaUK": "əˈmiːnɪti",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6516,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "contamination",
+   "word": "contamination",
+   "pos": "n.",
+   "meaning": "污染",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "contaminate（拉丁 contaminare 弄脏）+ -ion。",
+    "homophone": false
+   },
+   "spicyMnemonic": "污染：他吃完臭豆腐后亲你，你感到了空气 contamination。",
+   "example": {
+    "en": "The contamination of drinking water can cause serious illness in young children.",
+    "zh": "饮用水污染会导致幼儿患严重疾病。",
+    "subject": "环境"
+   },
+   "ipaUS": "kənˌtæməˈneɪʃən",
+   "ipaUK": "kənˌtæmɪˈneɪʃən",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6525,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "hay",
+   "word": "hay",
+   "pos": "n.",
+   "meaning": "干草",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 hieg。",
+    "homophone": false
+   },
+   "spicyMnemonic": "干草：你们在农场的 hay 堆上看星星，然后发现浑身都是虫子。",
+   "example": {
+    "en": "Farmers cut and dry grass in summer to make hay for their animals in winter.",
+    "zh": "农民在夏天割草晒干，为冬天的牲畜准备干草。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈheɪ",
+   "ipaUK": "ˈheɪ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6529,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "thunder",
+   "word": "thunder",
+   "pos": "n./v.",
+   "meaning": "雷",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 thunor。",
+    "homophone": false
+   },
+   "spicyMnemonic": "雷：他打呼像 thunder，邻居以为要下雨了。",
+   "example": {
+    "en": "Thunder is the sound caused by lightning heating the air very quickly.",
+    "zh": "雷声是闪电使空气迅速受热而产生的声音。",
+    "subject": "地理"
+   },
+   "ipaUS": "ˈθʌndɚ",
+   "ipaUK": "ˈθʌndə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6539,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "marsh",
+   "word": "marsh",
+   "pos": "n.",
+   "meaning": "沼泽",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 mersc。",
+    "homophone": false
+   },
+   "spicyMnemonic": "沼泽：分手后你陷入了情绪的 marsh，越挣扎陷得越深。",
+   "example": {
+    "en": "Many birds feed and nest in the wide marsh along the river.",
+    "zh": "许多鸟在河边宽阔的沼泽中觅食和筑巢。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈmɑrʃ",
+   "ipaUK": "ˈmɑːʃ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6540,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "moist",
+   "word": "moist",
+   "pos": "adj.",
+   "meaning": "潮湿的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 moiste。",
+    "homophone": false
+   },
+   "spicyMnemonic": "潮湿的：他凑过来说悄悄话，你感到了一股 moist 的热气——他刚吃完火锅。",
+   "example": {
+    "en": "Mosses grow best in moist, shady places such as forest floors and stream banks.",
+    "zh": "苔藓在森林地面和溪岸等潮湿阴凉的地方长得最好。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈmɔɪst",
+   "ipaUK": "ˈmɔɪst",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6541,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "depot",
+   "word": "depot",
+   "pos": "n.",
+   "meaning": "仓库；车站",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "法语 dépôt（拉丁 depositum 存放）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "仓库：他的车后备箱是你的零食 depot。",
+   "example": {
+    "en": "The company built a large depot near the highway to store goods before delivery.",
+    "zh": "该公司在高速公路附近建了一座大仓库，在配送前存放货物。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈdipoʊ",
+   "ipaUK": "ˈdepəʊ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6543,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "paradox",
+   "word": "paradox",
+   "pos": "n.",
+   "meaning": "悖论",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "希腊 paradoxos“与常理相反”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "悖论：恋爱的 paradox：越想他越不敢联系他。",
+   "example": {
+    "en": "It is a paradox that having more choices can sometimes make people less happy.",
+    "zh": "选择越多有时反而让人越不快乐，这是一个悖论。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˈpɛrəˌdɑks",
+   "ipaUK": "ˈpærədɒks",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6552,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "revolt",
+   "word": "revolt",
+   "pos": "n./v.",
+   "meaning": "反抗；起义；使反感",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "法语 révolter（拉丁 revolvere 翻转）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "反抗：减肥第三天，你的胃发动了 revolt。",
+   "example": {
+    "en": "Farmers began a revolt against the high taxes demanded by the king.",
+    "zh": "农民发动起义，反抗国王索要的高额税收。",
+    "subject": "历史"
+   },
+   "ipaUS": "rɪˈvoʊlt",
+   "ipaUK": "rɪˈvəʊlt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6556,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "pathway",
+   "word": "pathway",
+   "pos": "n.",
+   "meaning": "路径；途径",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "path + way。",
+    "homophone": false
+   },
+   "spicyMnemonic": "途径：通往他心里的 pathway 经过他的胃。",
+   "example": {
+    "en": "Scientists are studying the chemical pathways that control how plants grow toward light.",
+    "zh": "科学家正在研究控制植物向光生长的化学途径。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈpæˌθweɪ",
+   "ipaUK": "ˈpɑːˌθweɪ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6559,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "hub",
+   "word": "hub",
+   "pos": "n.",
+   "meaning": "中心；枢纽",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "原指轮毂。",
+    "homophone": false
+   },
+   "spicyMnemonic": "中心：你家客厅成了朋友们的聚会 hub，你成了免费的保洁员。",
+   "example": {
+    "en": "The city has become a major hub for technology companies in the region.",
+    "zh": "该市已成为该地区科技公司的主要中心。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈhʌb",
+   "ipaUK": "ˈhʌb",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6564,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "stimulation",
+   "word": "stimulation",
+   "pos": "n.",
+   "meaning": "刺激",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "stimulate + -ion。",
+    "homophone": false
+   },
+   "spicyMnemonic": "刺激：每次看到他发的健身照，你都受到了视觉 stimulation。",
+   "example": {
+    "en": "Babies need plenty of stimulation, such as talking and playing, for healthy brain development.",
+    "zh": "婴儿需要大量刺激，例如交谈和游戏，才能实现大脑健康发育。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˌstɪmjəˈleɪʃən",
+   "ipaUK": "ˌstɪmjʊˈleɪʃən",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6566,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "usher",
+   "word": "usher",
+   "pos": "v./n.",
+   "meaning": "引领；迎来；引座员",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 ussier“门卫”（拉丁 ostiarius）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "引领：他 usher 你进了他家，你看到满地臭袜子，浪漫瞬间消失。",
+   "example": {
+    "en": "The invention of the steam engine ushered in a new age of industry.",
+    "zh": "蒸汽机的发明迎来了一个新的工业时代。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈʌʃɚ",
+   "ipaUK": "ˈʌʃə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6570,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "upright",
+   "word": "upright",
+   "pos": "adj./adv.",
+   "meaning": "直立的；正直的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "up + right。",
+    "homophone": false
+   },
+   "spicyMnemonic": "直立的：周一早上你很难保持 upright——身体想躺回床上。",
+   "example": {
+    "en": "Walking upright on two legs freed early humans' hands for using tools.",
+    "zh": "直立行走解放了早期人类的双手，使其能使用工具。",
+    "subject": "人类学"
+   },
+   "ipaUS": "əˈpraɪt",
+   "ipaUK": "ˈʌˌpraɪt",
+   "accentDiffers": true,
+   "tier": 2,
+   "freqRank": 6573,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "pearl",
+   "word": "pearl",
+   "pos": "n.",
+   "meaning": "珍珠",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 perle。",
+    "homophone": false
+   },
+   "spicyMnemonic": "珍珠：他送你一条 pearl 项链，你感动了，然后发现是奶茶里的珍珠串起来的。",
+   "example": {
+    "en": "A pearl forms when an oyster covers a small piece of sand with layers of shiny material.",
+    "zh": "牡蛎用一层层发亮的物质包裹一小粒沙子时，就形成了珍珠。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈpɝl",
+   "ipaUK": "ˈpɜːl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6574,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "factual",
+   "word": "factual",
+   "pos": "adj.",
+   "meaning": "事实的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "fact + -ual。",
+    "homophone": false
+   },
+   "spicyMnemonic": "事实的：他的情话不 factual——“你是世界上最美的女人”。",
+   "example": {
+    "en": "Newspapers must check that their reports are factual before they publish them.",
+    "zh": "报纸在发表报道前必须核实其真实性。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈfæktʃuəl",
+   "ipaUK": "ˈfæktʃʊəl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6575,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "submarine",
+   "word": "submarine",
+   "pos": "n./adj.",
+   "meaning": "潜艇；海底的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "sub（在下）+ marine（海的）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "潜艇：他像一艘 submarine，平时潜水不说话，突然冒出来说“我想你了”。",
+   "example": {
+    "en": "Scientists used a small submarine to explore the deep ocean floor near the islands.",
+    "zh": "科学家用一艘小型潜艇探索群岛附近的深海海底。",
+    "subject": "地质"
+   },
+   "ipaUS": "ˈsʌbmɚˌin",
+   "ipaUK": "ˈsʌbməriːn",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6579,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "sideways",
+   "word": "sideways",
+   "pos": "adv./adj.",
+   "meaning": "向一侧的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "side + ways。",
+    "homophone": false
+   },
+   "spicyMnemonic": "向一侧：他 sideways 看了你一眼，你的心漏跳了一拍。",
+   "example": {
+    "en": "Crabs usually move sideways because their legs bend more easily in that direction.",
+    "zh": "螃蟹通常横着走，因为它们的腿朝那个方向更容易弯曲。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈsaɪˌdweɪz",
+   "ipaUK": "ˈsaɪˌdweɪz",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6581,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "bloom",
+   "word": "bloom",
+   "pos": "n./v.",
+   "meaning": "花；开花；繁荣",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古诺斯语 blom。",
+    "homophone": false
+   },
+   "spicyMnemonic": "开花：自从恋爱，你像一朵花 bloom 了——皮肤都变好了。",
+   "example": {
+    "en": "Warm water can cause harmful algae to bloom in lakes during the summer.",
+    "zh": "夏天温暖的水会导致湖中有害藻类大量繁殖。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˈblum",
+   "ipaUK": "ˈbluːm",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6582,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "proximity",
+   "word": "proximity",
+   "pos": "n.",
+   "meaning": "接近；邻近",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 proximitas（proximus 最近的）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "接近：电梯里和他的 proximity 让你心跳加速。",
+   "example": {
+    "en": "The hotel's proximity to the beach and the old town makes it popular with families.",
+    "zh": "酒店靠近海滩和老城，因此深受家庭游客欢迎。",
+    "subject": "经济"
+   },
+   "ipaUS": "prɑkˈsɪməti",
+   "ipaUK": "prɒkˈsɪmɪti",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6588,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "lettuce",
+   "word": "lettuce",
+   "pos": "n.",
+   "meaning": "生菜",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 laitues（拉丁 lac 乳，因其汁液白）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "生菜：你说减肥只吃 lettuce，然后在上面倒了半瓶沙拉酱。",
+   "example": {
+    "en": "Lettuce grows quickly and can be harvested only a few weeks after planting.",
+    "zh": "生菜长得快，种下后几周就能收获。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈlɛtəs",
+   "ipaUK": "ˈletɪs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6589,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "brace",
+   "word": "brace",
+   "pos": "v./n.",
+   "meaning": "使做好准备；支架",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 brace“双臂”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "准备：他说“我们需要谈谈”，你 brace yourself 迎接坏消息——结果他问你晚饭吃什么。",
+   "example": {
+    "en": "Coastal towns are beginning to brace for a powerful storm that is expected to arrive tonight.",
+    "zh": "沿海城镇开始为预计今晚到来的强风暴做准备。",
+    "subject": "地理"
+   },
+   "ipaUS": "ˈbreɪs",
+   "ipaUK": "ˈbreɪs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6591,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "perfume",
+   "word": "perfume",
+   "pos": "n.",
+   "meaning": "香水",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "意大利语 parfumare“熏香”（per + fumare 冒烟）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "香水：他身上有别的 perfume 味，他说是电梯里沾的——你闻了闻，是你闺蜜的。",
+   "example": {
+    "en": "Many expensive perfumes are made from oils that are taken from flowers such as roses.",
+    "zh": "许多昂贵的香水由从玫瑰等花中提取的油制成。",
+    "subject": "化学"
+   },
+   "ipaUS": "pɚˈfjum",
+   "ipaUK": "ˈpɜːfjuːm",
+   "accentDiffers": true,
+   "tier": 2,
+   "freqRank": 6592,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "symbolize",
+   "word": "symbolize",
+   "pos": "v.",
+   "meaning": "象征",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "symbol + -ize。",
+    "homophone": false
+   },
+   "spicyMnemonic": "象征：他送你的那颗心形巧克力 symbolize 了他的爱——也 symbolize 了你的热量超标。",
+   "example": {
+    "en": "In many European paintings, a white dove is used to symbolize peace.",
+    "zh": "在许多欧洲绘画中，白鸽被用来象征和平。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "ˈsɪmbəˌlaɪz",
+   "ipaUK": "ˈsɪmblaɪz",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6594,
+   "tags": [
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "sermon",
+   "word": "sermon",
+   "pos": "n.",
+   "meaning": "布道；说教",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 sermo“谈话”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "说教：你妈的 sermon 又来了：“女孩子要早点结婚。”",
+   "example": {
+    "en": "The village priest gave a long sermon about kindness and patience every Sunday.",
+    "zh": "村里的牧师每周日都会作一场关于善良与耐心的长篇布道。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈsɝmən",
+   "ipaUK": "ˈsɜːmən",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6599,
+   "tags": [
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "volatile",
+   "word": "volatile",
+   "pos": "adj.",
+   "meaning": "易变的；易挥发的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 volatilis“会飞的”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "易变的：她的情绪很 volatile——上一秒还在笑，下一秒就让你滚。",
+   "example": {
+    "en": "Food prices have been very volatile because of changes in the weather.",
+    "zh": "由于天气变化，食品价格一直波动很大。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈvɑlətəl",
+   "ipaUK": "ˈvɒlətaɪl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6603,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "oval",
+   "word": "oval",
+   "pos": "adj./n.",
+   "meaning": "椭圆形的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 ovum“蛋”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "椭圆形的：他的脸是 oval 的，你的脸是被火锅吃圆的。",
+   "example": {
+    "en": "The orbit of a comet is usually a long oval shape rather than a circle.",
+    "zh": "彗星的轨道通常是长椭圆形而非圆形。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˈoʊvəl",
+   "ipaUK": "ˈəʊvəl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6604,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "rigorous",
+   "word": "rigorous",
+   "pos": "adj.",
+   "meaning": "严格的；严密的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 rigor“僵硬、严厉”（rigere，与 regere 无关）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "严格的：她对你的“男友考核”很 rigorous——连你小学成绩都要查。",
+   "example": {
+    "en": "New medicines must pass rigorous tests on thousands of patients before doctors can use them.",
+    "zh": "新药必须在数千名患者身上通过严格测试，医生才能使用。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˈrɪgɚəs",
+   "ipaUK": "ˈrɪgərəs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6606,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "hurdle",
+   "word": "hurdle",
+   "pos": "n./v.",
+   "meaning": "障碍；跨栏",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 hyrdel“篱笆”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "障碍：你们之间最大的 hurdle——他的游戏机。",
+   "example": {
+    "en": "Lack of money is the biggest hurdle for many young people who want to start a business.",
+    "zh": "缺钱是许多想创业的年轻人面临的最大障碍。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈhɝdəl",
+   "ipaUK": "ˈhɜːdl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6611,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "canoe",
+   "word": "canoe",
+   "pos": "n./v.",
+   "meaning": "独木舟",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "西班牙语 canoa（源自加勒比语）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "独木舟：你们一起划 canoe，他用力过猛，你们俩都掉进了河里。",
+   "example": {
+    "en": "Native peoples traveled long distances along the rivers in light wooden canoes.",
+    "zh": "原住民乘轻便的木制独木舟沿河长途旅行。",
+    "subject": "人类学"
+   },
+   "ipaUS": "kəˈnu",
+   "ipaUK": "kəˈnuː",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6612,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "mason",
+   "word": "mason",
+   "pos": "n.",
+   "meaning": "石匠",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 masson。",
+    "homophone": false
+   },
+   "spicyMnemonic": "石匠：他是感情里的 mason——一点一点垒起你的信任，又一下子推倒了。",
+   "example": {
+    "en": "Skilled masons spent several decades building the stone walls of the great cathedral.",
+    "zh": "技艺精湛的石匠花了几十年建造大教堂的石墙。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈmeɪsən",
+   "ipaUK": "ˈmeɪsən",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6612,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "sturdy",
+   "word": "sturdy",
+   "pos": "adj.",
+   "meaning": "结实的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 estourdi“鲁莽的”→ 强壮的。",
+    "homophone": false
+   },
+   "spicyMnemonic": "结实的：他的肩膀很 sturdy，你靠着睡了一路高铁。",
+   "example": {
+    "en": "Farmers need sturdy boots that can protect their feet in wet, muddy fields.",
+    "zh": "农民需要结实的靴子，在潮湿泥泞的田里保护双脚。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈstɝdi",
+   "ipaUK": "ˈstɜːdi",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6613,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "broaden",
+   "word": "broaden",
+   "pos": "v.",
+   "meaning": "拓宽",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "broad + -en。",
+    "homophone": false
+   },
+   "spicyMnemonic": "拓宽：和他在一起后，你的口味 broaden 了——开始吃螺蛳粉了。",
+   "example": {
+    "en": "Traveling to other countries can broaden young people's understanding of the world.",
+    "zh": "到其他国家旅行能拓宽年轻人对世界的了解。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˈbrɔdən",
+   "ipaUK": "ˈbrɔːdn",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6614,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "pest",
+   "word": "pest",
+   "pos": "n.",
+   "meaning": "害虫",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 pestis“瘟疫”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "害虫：他是你冰箱里最大的 pest，偷吃了所有的冰淇淋。",
+   "example": {
+    "en": "Farmers use natural methods, such as birds, to control pests in their fields.",
+    "zh": "农民使用鸟类等自然方法控制田里的害虫。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈpɛst",
+   "ipaUK": "ˈpest",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6622,
+   "tags": [
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "scoop",
+   "word": "scoop",
+   "pos": "n./v.",
+   "meaning": "勺；舀；独家新闻",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "中古荷兰语 schope。",
+    "homophone": false
+   },
+   "spicyMnemonic": "舀：他 scoop 了一大勺冰淇淋喂你，然后自己把剩下的全吃了。",
+   "example": {
+    "en": "The young reporter got a scoop when she discovered the mayor's secret plan.",
+    "zh": "这位年轻记者发现市长的秘密计划时拿到了独家新闻。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈskup",
+   "ipaUK": "ˈskuːp",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6624,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "splash",
+   "word": "splash",
+   "pos": "v./n.",
+   "meaning": "溅；泼",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拟声词。",
+    "homophone": false
+   },
+   "spicyMnemonic": "溅：他在泳池里 splash 你，你决定把他按进水里。",
+   "example": {
+    "en": "Children love to splash in the shallow water at the edge of the lake.",
+    "zh": "孩子们喜欢在湖边浅水里泼水嬉戏。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈsplæʃ",
+   "ipaUK": "ˈsplæʃ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6624,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "advancement",
+   "word": "advancement",
+   "pos": "n.",
+   "meaning": "进步；晋升",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "advance + -ment。",
+    "homophone": false
+   },
+   "spicyMnemonic": "晋升：你们感情的 advancement：从“朋友”到“可以吃对方剩饭的人”。",
+   "example": {
+    "en": "Advancements in medicine have helped people live much longer than in the past.",
+    "zh": "医学进步帮助人们比过去长寿得多。",
+    "subject": "医学"
+   },
+   "ipaUS": "ədˈvænsmənt",
+   "ipaUK": "ədˈvɑːnsmənt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6629,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "stalk",
+   "word": "stalk",
+   "pos": "n./v.",
+   "meaning": "茎；悄悄跟踪",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "茎义来自中古英语 stalke；跟踪义来自古英语 bestealcian。",
+    "homophone": false
+   },
+   "spicyMnemonic": "跟踪：你 stalk 了他的社交账号，翻到了他十年前的非主流照片。",
+   "example": {
+    "en": "A tiger stalks its prey slowly before attacking it from a short distance.",
+    "zh": "老虎悄悄跟踪猎物，然后在近距离发起攻击。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈstɔk",
+   "ipaUK": "ˈstɔːk",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6634,
+   "tags": [
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "intimidate",
+   "word": "intimidate",
+   "pos": "v.",
+   "meaning": "恐吓",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "中世纪拉丁 intimidare（in + timidus 胆小）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "恐吓：她爸的眼神 intimidate 了你，你差点把茶杯掉地上。",
+   "example": {
+    "en": "Some animals puff up their bodies to intimidate enemies that are larger than they are.",
+    "zh": "有些动物把身体鼓起来恐吓比它们更大的敌人。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˌɪnˈtɪmɪˌdeɪt",
+   "ipaUK": "ɪnˈtɪmɪˌdeɪt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6635,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "plague",
+   "word": "plague",
+   "pos": "n./v.",
+   "meaning": "瘟疫；困扰",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 plaga“打击”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "困扰：他的呼噜 plague 了你整整一年。",
+   "example": {
+    "en": "The plague killed about a third of Europe's population in the fourteenth century.",
+    "zh": "十四世纪，瘟疫夺去了欧洲约三分之一人口的生命。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈpleɪg",
+   "ipaUK": "ˈpleɪg",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6638,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "flora",
+   "word": "flora",
+   "pos": "n.",
+   "meaning": "植物群",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 Flora（花神）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "植物群：他的阳台 flora 只有一盆仙人掌，还快死了。",
+   "example": {
+    "en": "The island's flora includes many plants that grow nowhere else in the world.",
+    "zh": "该岛的植物群包括许多世界上其他地方没有的植物。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈflɔrə",
+   "ipaUK": "ˈflɔːrə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6647,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "catastrophe",
+   "word": "catastrophe",
+   "pos": "n.",
+   "meaning": "灾难",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "希腊 katastrophe“颠覆”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "灾难：他第一次下厨是一场 catastrophe——厨房冒烟，警报器响了。",
+   "example": {
+    "en": "The oil spill was an environmental catastrophe for the birds and fish along the coast.",
+    "zh": "石油泄漏对沿海的鸟类和鱼类来说是一场环境灾难。",
+    "subject": "环境"
+   },
+   "ipaUS": "kəˈtæstrəfi",
+   "ipaUK": "kəˈtæstrəfi",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6648,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "messy",
+   "word": "messy",
+   "pos": "adj.",
+   "meaning": "凌乱的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "mess + -y。",
+    "homophone": false
+   },
+   "spicyMnemonic": "凌乱的：他的房间 messy 到你找不到他。",
+   "example": {
+    "en": "Children often learn best through messy activities such as painting and building.",
+    "zh": "孩子们往往通过画画、搭建等“弄得一团糟”的活动学得最好。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈmɛsi",
+   "ipaUK": "ˈmesi",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6651,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "stark",
+   "word": "stark",
+   "pos": "adj.",
+   "meaning": "鲜明的；荒凉的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 stearc“硬的”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "鲜明的：化妆前后的 stark 对比，让他以为你换了个人。",
+   "example": {
+    "en": "There is a stark difference between the rich and poor neighborhoods of the city.",
+    "zh": "该市富人区和穷人区之间存在鲜明的差异。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈstɑrk",
+   "ipaUK": "ˈstɑːk",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6659,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "lucrative",
+   "word": "lucrative",
+   "pos": "adj.",
+   "meaning": "有利可图的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 lucrativus（lucrum 利润）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "有利可图的：你和他恋爱最 lucrative 的部分——他请吃饭。",
+   "example": {
+    "en": "Fishing for tuna can be a lucrative business for those with large boats.",
+    "zh": "对拥有大船的人来说，捕金枪鱼可能是一门赚钱的生意。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈlukrətɪv",
+   "ipaUK": "ˈluːkrətɪv",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6660,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "jealousy",
+   "word": "jealousy",
+   "pos": "n.",
+   "meaning": "嫉妒",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "jealous + -y。",
+    "homophone": false
+   },
+   "spicyMnemonic": "嫉妒：看到他给别的女生点赞，你的 jealousy 冲上了天。",
+   "example": {
+    "en": "Jealousy between brothers and sisters is common, especially when a new baby arrives.",
+    "zh": "兄弟姐妹之间的嫉妒很常见，尤其是新生儿到来时。",
+    "subject": "心理"
+   },
+   "ipaUS": "ˈdʒɛləsi",
+   "ipaUK": "ˈdʒeləsi",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6674,
+   "tags": [
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "elicit",
+   "word": "elicit",
+   "pos": "v.",
+   "meaning": "引出",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 elicere（e + lacere 引诱）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "引出：你的一个眼神就能 elicit 他所有的秘密——包括他藏私房钱的地方。",
+   "example": {
+    "en": "The teacher asked simple questions to elicit answers from the quiet students.",
+    "zh": "老师提了简单的问题，引导沉默的学生回答。",
+    "subject": "心理"
+   },
+   "ipaUS": "ɪˈlɪsɪt",
+   "ipaUK": "ɪˈlɪsɪt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6680,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "fascination",
+   "word": "fascination",
+   "pos": "n.",
+   "meaning": "着迷",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "fascinate + -ion。",
+    "homophone": false
+   },
+   "spicyMnemonic": "着迷：你对他喉结的 fascination，他永远不会知道。",
+   "example": {
+    "en": "People have always had a fascination with the stars and the planets.",
+    "zh": "人类一直对星星和行星着迷。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˌfæsəˈneɪʃən",
+   "ipaUK": "ˌfæsɪˈneɪʃən",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6681,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "contender",
+   "word": "contender",
+   "pos": "n.",
+   "meaning": "竞争者",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "contend + -er。",
+    "homophone": false
+   },
+   "spicyMnemonic": "竞争者：你是他心中最有力的 contender——另一个是他的游戏机。",
+   "example": {
+    "en": "She is a strong contender to become the next leader of the party.",
+    "zh": "她是下一任党领导人的有力竞争者。",
+    "subject": "政治"
+   },
+   "ipaUS": "kənˈtɛndɚ",
+   "ipaUK": "kənˈtendər",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6684,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "vibration",
+   "word": "vibration",
+   "pos": "n.",
+   "meaning": "振动",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "vibrate（拉丁 vibrare）+ -ion。",
+    "homophone": false
+   },
+   "spicyMnemonic": "振动：他手机的 vibration 让你神经一紧——是不是又有女生找他？",
+   "example": {
+    "en": "Sound travels through the air as a vibration of the air molecules.",
+    "zh": "声音以空气分子振动的形式在空气中传播。",
+    "subject": "物理"
+   },
+   "ipaUS": "vaɪˈbreɪʃən",
+   "ipaUK": "vaɪˈbreɪʃən",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6691,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "bolster",
+   "word": "bolster",
+   "pos": "v./n.",
+   "meaning": "加强；支持；长枕",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 bolster“枕头”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "加强：他的一句夸奖 bolster 了你一整天的自信。",
+   "example": {
+    "en": "The government decided to cut taxes to bolster the economy during the crisis.",
+    "zh": "政府决定在危机期间减税以提振经济。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈboʊlstɚ",
+   "ipaUK": "ˈbəʊlstə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6692,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "vibrant",
+   "word": "vibrant",
+   "pos": "adj.",
+   "meaning": "充满活力的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 vibrare“振动”+ -ant。",
+    "homophone": false
+   },
+   "spicyMnemonic": "充满活力的：恋爱中的你 vibrant 得像一只打了鸡血的兔子。",
+   "example": {
+    "en": "The old harbor area has become a vibrant neighborhood with cafés and art galleries.",
+    "zh": "老港口区已成为一个充满活力、遍布咖啡馆和画廊的街区。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈvaɪbrənt",
+   "ipaUK": "ˈvaɪbrənt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6697,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "backdrop",
+   "word": "backdrop",
+   "pos": "n.",
+   "meaning": "背景",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "back + drop（幕布）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "背景：你们的初吻以烟花为 backdrop，浪漫到你忘了他刚吃完烤串。",
+   "example": {
+    "en": "The story takes place against the backdrop of the Second World War.",
+    "zh": "故事以第二次世界大战为背景。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈbækˌdrɑp",
+   "ipaUK": "ˈbækdrɒp",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6700,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "reformer",
+   "word": "reformer",
+   "pos": "n.",
+   "meaning": "改革者",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "reform + -er。",
+    "homophone": false
+   },
+   "spicyMnemonic": "改革者：你是他生活的 reformer——让他从三天洗一次澡变成了每天洗。",
+   "example": {
+    "en": "Social reformers fought to improve working conditions in factories during the nineteenth century.",
+    "zh": "十九世纪，社会改革者为改善工厂的工作条件而斗争。",
+    "subject": "历史"
+   },
+   "ipaUS": "rɪˈfɔrmɚ",
+   "ipaUK": "rɪˈfɔːmə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6701,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "overlap",
+   "word": "overlap",
+   "pos": "v./n.",
+   "meaning": "重叠",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "over + lap（搭）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "重叠：你们的朋友圈 overlap 太多，分手后连吃饭都要分组。",
+   "example": {
+    "en": "The ranges of the two species overlap in the northern part of the forest.",
+    "zh": "这两个物种的分布范围在森林北部重叠。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈoʊvɚˌlæp",
+   "ipaUK": "ˌəʊvəˈlæp",
+   "accentDiffers": true,
+   "tier": 2,
+   "freqRank": 6707,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "libel",
+   "word": "libel",
+   "pos": "n.",
+   "meaning": "诽谤",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 libellus“小书”（中世纪指诉状）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "诽谤：你说他打呼像猪，他说这是 libel——然后打了一夜的呼。",
+   "example": {
+    "en": "The newspaper was sued for libel after it printed false stories about the mayor.",
+    "zh": "该报因刊登关于市长的不实报道而被控诽谤。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˈlaɪbəl",
+   "ipaUK": "ˈlaɪbəl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6711,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "foil",
+   "word": "foil",
+   "pos": "n./v.",
+   "meaning": "箔；挫败；衬托",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "箔义来自拉丁 folium“叶”；挫败义来自古法语 fuler“踩踏”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "挫败：你精心准备的惊喜被他提前发现，计划被 foil 了。",
+   "example": {
+    "en": "Police managed to foil the plan to rob the bank just hours before it was carried out.",
+    "zh": "警方在抢劫银行计划实施前几小时成功将其挫败。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˈfɔɪl",
+   "ipaUK": "ˈfɔɪl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6713,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "heave",
+   "word": "heave",
+   "pos": "v./n.",
+   "meaning": "举起；拉起；起伏",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 hebban。",
+    "homophone": false
+   },
+   "spicyMnemonic": "举起：他把你 heave 起来转了一圈，然后闪了腰。",
+   "example": {
+    "en": "Workers used ropes to heave the heavy stones onto the top of the wall.",
+    "zh": "工人们用绳子把沉重的石头拉到墙顶。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈhiv",
+   "ipaUK": "ˈhiːv",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6714,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "curb",
+   "word": "curb",
+   "pos": "v./n.",
+   "meaning": "抑制；路缘",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 courbe“弯曲的”（马嚼子上的弯链）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "抑制：你试图 curb 你的购物欲，结果“双十一”还是清空了购物车。",
+   "example": {
+    "en": "The government introduced strict new rules to curb air pollution from factories.",
+    "zh": "政府出台严格的新规以控制工厂造成的空气污染。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˈkɝb",
+   "ipaUK": "ˈkɜːb",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6733,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "therapeutic",
+   "word": "therapeutic",
+   "pos": "adj.",
+   "meaning": "治疗的；有疗效的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "希腊 therapeutikos（therapeia 照料）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "有疗效的：骂前任对你来说很 therapeutic，每周一次，效果显著。",
+   "example": {
+    "en": "Many patients find gardening therapeutic because it reduces stress and gives them exercise.",
+    "zh": "许多患者觉得园艺有疗效，因为它能减轻压力并提供锻炼。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˌθɛrəˈpjutɪk",
+   "ipaUK": "ˌθerəˈpjuːtɪk",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6743,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "weary",
+   "word": "weary",
+   "pos": "adj.",
+   "meaning": "疲倦的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 werig。",
+    "homophone": false
+   },
+   "spicyMnemonic": "疲倦的：陪她逛了一天街，你 weary 到连话都不想说。",
+   "example": {
+    "en": "The weary soldiers finally returned home to their families after years of fighting.",
+    "zh": "疲惫的士兵经过多年战斗终于回到家人身边。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈwɪri",
+   "ipaUK": "ˈwɪəri",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6761,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "postgraduate",
+   "word": "postgraduate",
+   "pos": "n./adj.",
+   "meaning": "研究生",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "post（后）+ graduate（毕业生）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "研究生：他是 postgraduate，聊天时会用很多你听不懂的词——你只听懂了“我爱你”。",
+   "example": {
+    "en": "Many postgraduate students work as teaching assistants to help pay for their studies.",
+    "zh": "许多研究生担任助教以支付学费。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˈpəʊstˈ^rædjʊɪtˌ ˈpəʊstˈ^rædʒʊɪt",
+   "ipaUK": "pəʊstˈgrædjʊət",
+   "accentDiffers": true,
+   "tier": 2,
+   "freqRank": 6767,
+   "tags": [
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "ECDICT",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "millionaire",
+   "word": "millionaire",
+   "pos": "n.",
+   "meaning": "百万富翁",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "法语 millionnaire（million 百万）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "百万富翁：他说他是 millionaire——游戏币百万。",
+   "example": {
+    "en": "The young millionaire gave much of his fortune to build schools in poor areas.",
+    "zh": "这位年轻的百万富翁捐出大部分财产在贫困地区建学校。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˌmɪljəˈnɛr",
+   "ipaUK": "ˌmɪljəˈnєə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6769,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "scarce",
+   "word": "scarce",
+   "pos": "adj.",
+   "meaning": "稀少的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 escars“吝啬的”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "稀少的：他的浪漫比沙漠里的水还 scarce。",
+   "example": {
+    "en": "Fresh water is scarce in many desert regions, so people collect rainwater.",
+    "zh": "许多沙漠地区淡水稀少，所以人们收集雨水。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˈskɛrs",
+   "ipaUK": "ˈskeəs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6771,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "charitable",
+   "word": "charitable",
+   "pos": "adj.",
+   "meaning": "慈善的；宽厚的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "charity + -able。",
+    "homophone": false
+   },
+   "spicyMnemonic": "宽厚的：你对他的评价很 charitable——“他只是不太会表达”。",
+   "example": {
+    "en": "Many charitable groups provide free food and shelter for homeless people in winter.",
+    "zh": "许多慈善团体在冬天为无家可归者提供免费食物和住所。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈtʃærətəbəl",
+   "ipaUK": "ˈtʃærɪtəbəl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6772,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "barbecue",
+   "word": "barbecue",
+   "pos": "n./v.",
+   "meaning": "烧烤",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "西班牙语 barbacoa（源自加勒比语“木架”）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "烧烤：你们的第一次约会是 barbecue，他烤糊了所有的肉，你却觉得好吃。",
+   "example": {
+    "en": "Families often have a barbecue in the park on warm summer weekends.",
+    "zh": "温暖的夏季周末，一家人常在公园烧烤。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈbɑrbɪˌkju",
+   "ipaUK": "ˈbɑːbɪˌkjuː",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6778,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "displace",
+   "word": "displace",
+   "pos": "v.",
+   "meaning": "取代；迫使离开",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "dis + place。",
+    "homophone": false
+   },
+   "spicyMnemonic": "取代：他的新游戏机 displace 了你在沙发上的位置。",
+   "example": {
+    "en": "The new dam will displace thousands of people who live in the valley.",
+    "zh": "新水坝将迫使数千名山谷居民迁离。",
+    "subject": "社会"
+   },
+   "ipaUS": "dɪˈspleɪs",
+   "ipaUK": "dɪˈspleɪs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6789,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "oracle",
+   "word": "oracle",
+   "pos": "n.",
+   "meaning": "神谕；圣贤",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 oraculum（orare 说）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "圣贤：你闺蜜是你的爱情 oracle——她说“渣男”，你就分手。",
+   "example": {
+    "en": "Ancient Greeks traveled to the oracle at Delphi to ask about their future.",
+    "zh": "古希腊人前往德尔斐神谕所询问自己的未来。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈɔrəkəl",
+   "ipaUK": "ˈɒrəkəl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6795,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "polar",
+   "word": "polar",
+   "pos": "adj.",
+   "meaning": "极地的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "pole（极）+ -ar。",
+    "homophone": false
+   },
+   "spicyMnemonic": "极地的：她生气时的温度是 polar 的。",
+   "example": {
+    "en": "Polar bears depend on sea ice to hunt seals in the Arctic.",
+    "zh": "北极熊依靠海冰在北极捕猎海豹。",
+    "subject": "地理"
+   },
+   "ipaUS": "ˈpoʊlɚ",
+   "ipaUK": "ˈpəʊlə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6795,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "bilateral",
+   "word": "bilateral",
+   "pos": "adj.",
+   "meaning": "双边的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "bi（二）+ lateral（侧面的）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "双边的：你们的感情应该是 bilateral 的，可惜你付出的多一点。",
+   "example": {
+    "en": "The two countries signed a bilateral agreement on trade, investment and education.",
+    "zh": "两国签署了一项关于贸易、投资和教育的双边协定。",
+    "subject": "政治"
+   },
+   "ipaUS": "baɪˈlætɚəl",
+   "ipaUK": "baɪˈlætərəl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6801,
+   "tags": [
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "granite",
+   "word": "granite",
+   "pos": "n.",
+   "meaning": "花岗岩",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "意大利语 granito“有颗粒的”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "花岗岩：他的心像 granite，你的眼泪滴了三年都没穿透。",
+   "example": {
+    "en": "Granite is a hard rock that forms when hot liquid rock cools slowly underground.",
+    "zh": "花岗岩是熔融岩石在地下缓慢冷却形成的坚硬岩石。",
+    "subject": "地质"
+   },
+   "ipaUS": "ˈgrænət",
+   "ipaUK": "ˈgrænɪt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6819,
+   "tags": [
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "erode",
+   "word": "erode",
+   "pos": "v.",
+   "meaning": "侵蚀；削弱",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 erodere（e + rodere 啃）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "削弱：他的谎言慢慢 erode 了你对他的信任。",
+   "example": {
+    "en": "Waves slowly erode the cliffs along the coast, causing rocks to fall into the sea.",
+    "zh": "海浪慢慢侵蚀沿岸悬崖，使岩石落入海中。",
+    "subject": "地质"
+   },
+   "ipaUS": "ɪˈroʊd",
+   "ipaUK": "ɪˈrəʊd",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6821,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "syrup",
+   "word": "syrup",
+   "pos": "n.",
+   "meaning": "糖浆",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "阿拉伯语 sharab“饮料”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "糖浆：他说的情话甜得像 syrup，你听完牙疼。",
+   "example": {
+    "en": "Maple syrup is made by boiling the liquid collected from maple trees.",
+    "zh": "枫糖浆是通过熬煮从枫树采集的液体制成的。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈsɝəp",
+   "ipaUK": "ˈsɪrəp",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6827,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "beverage",
+   "word": "beverage",
+   "pos": "n.",
+   "meaning": "饮料",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 bevrage（bevre 喝）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "饮料：约会时你点了一杯 beverage，他点了三杯——都是啤酒。",
+   "example": {
+    "en": "Sales of sugary beverages fell after the government added a new tax.",
+    "zh": "政府加征新税后，含糖饮料的销量下降。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈbɛvɚɪdʒ",
+   "ipaUK": "ˈbevrɪdʒ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6831,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "mimic",
+   "word": "mimic",
+   "pos": "v./n.",
+   "meaning": "模仿",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "希腊 mimikos（mimos 模仿者）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "模仿：他 mimic 你生气时的表情，你更生气了。",
+   "example": {
+    "en": "Some harmless insects mimic the colors of dangerous ones to avoid being eaten.",
+    "zh": "一些无害昆虫模仿危险昆虫的颜色以免被吃掉。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈmɪmɪk",
+   "ipaUK": "ˈmɪmɪk",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6833,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "pierce",
+   "word": "pierce",
+   "pos": "v.",
+   "meaning": "刺穿",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 percier。",
+    "homophone": false
+   },
+   "spicyMnemonic": "刺穿：他的眼神 pierce 了你的伪装——他知道你在吃醋。",
+   "example": {
+    "en": "Female mosquitoes pierce the skin with their sharp mouths in order to drink blood.",
+    "zh": "雌蚊用尖锐的口器刺穿皮肤吸血。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈpɪrs",
+   "ipaUK": "ˈpɪəs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6839,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "hybrid",
+   "word": "hybrid",
+   "pos": "n./adj.",
+   "meaning": "混合物；杂交的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 hybrida“杂种”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "混合物：他是 hybrid——白天高冷，晚上粘人。",
+   "example": {
+    "en": "Many farmers now grow hybrid rice that produces more grain than older types.",
+    "zh": "如今许多农民种植比老品种产量更高的杂交水稻。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈhaɪbrəd",
+   "ipaUK": "ˈhaɪbrɪd",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6840,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "beforehand",
+   "word": "beforehand",
+   "pos": "adv.",
+   "meaning": "事先",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "before + hand。",
+    "homophone": false
+   },
+   "spicyMnemonic": "事先：约会前你 beforehand 做了功课——查了他三年的朋友圈。",
+   "example": {
+    "en": "Visitors should book tickets beforehand because the small museum is often full.",
+    "zh": "这家小博物馆常常爆满，参观者应提前订票。",
+    "subject": "社会"
+   },
+   "ipaUS": "bɪˈfɔrˌhænd",
+   "ipaUK": "bɪˈfɔːˌhænd",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6844,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "prairie",
+   "word": "prairie",
+   "pos": "n.",
+   "meaning": "大草原",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "法语 prairie（拉丁 pratum 草地）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "大草原：他的胸膛宽阔得像 prairie，你在上面迷了路。",
+   "example": {
+    "en": "Millions of buffalo once lived on the wide North American prairie before the railways came.",
+    "zh": "铁路到来之前，广阔的北美大草原上曾生活着数百万头野牛。",
+    "subject": "地理"
+   },
+   "ipaUS": "ˈprɛri",
+   "ipaUK": "ˈpreəri",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6846,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "foul",
+   "word": "foul",
+   "pos": "adj./n./v.",
+   "meaning": "恶臭的；犯规",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 ful。",
+    "homophone": false
+   },
+   "spicyMnemonic": "恶臭的：他打完篮球回来的袜子 foul 到猫都绕道走。",
+   "example": {
+    "en": "A foul smell came from the river after waste was dumped into it.",
+    "zh": "废物被倒入河中后，河里散发出恶臭。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˈfaʊl",
+   "ipaUK": "ˈfaʊl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6849,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "dubious",
+   "word": "dubious",
+   "pos": "adj.",
+   "meaning": "可疑的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 dubius“犹豫的”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "可疑的：他“加班到凌晨”的说法很 dubious——身上有火锅味。",
+   "example": {
+    "en": "Many experts are dubious about the company's claim that its product cures colds.",
+    "zh": "许多专家对该公司声称其产品能治感冒持怀疑态度。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈdubiəs",
+   "ipaUK": "ˈdjuːbɪəs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6855,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "drastic",
+   "word": "drastic",
+   "pos": "adj.",
+   "meaning": "剧烈的；严厉的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "希腊 drastikos“有效的”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "剧烈的：她的报复很 drastic——把你的游戏机送人了。",
+   "example": {
+    "en": "The city took drastic measures to reduce water use during the drought.",
+    "zh": "干旱期间，该市采取了严厉措施减少用水。",
+    "subject": "环境"
+   },
+   "ipaUS": "ˈdræstɪk",
+   "ipaUK": "ˈdræstɪk",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6859,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "surpass",
+   "word": "surpass",
+   "pos": "v.",
+   "meaning": "超过",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "法语 surpasser（sur + passer）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "超过：他的饭量 surpass 了你的预期——一个人吃了三碗饭。",
+   "example": {
+    "en": "Online sales are expected to surpass store sales within the next five years.",
+    "zh": "预计未来五年内网上销售额将超过实体店。",
+    "subject": "经济"
+   },
+   "ipaUS": "sɚˈpæs",
+   "ipaUK": "səˈpɑːs",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6859,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "muscular",
+   "word": "muscular",
+   "pos": "adj.",
+   "meaning": "肌肉的；强壮的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "muscle + -ar。",
+    "homophone": false
+   },
+   "spicyMnemonic": "强壮的：他 muscular 的手臂抱起你的那一刻，你决定原谅他所有的错。",
+   "example": {
+    "en": "Regular exercise helps keep the muscular system strong as people grow older.",
+    "zh": "规律运动有助于人在年老时保持肌肉系统强健。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˈmʌskjəlɚ",
+   "ipaUK": "ˈmʌskjʊlə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6864,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "pluck",
+   "word": "pluck",
+   "pos": "v./n.",
+   "meaning": "拔；摘；勇气",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 pluccian。",
+    "homophone": false
+   },
+   "spicyMnemonic": "勇气：你终于鼓起 pluck 跟他表白，结果他先开口了。",
+   "example": {
+    "en": "Workers on the hillside pluck the tea leaves by hand to make high-quality tea.",
+    "zh": "山坡上的工人手工采摘茶叶，制作高品质茶。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈplʌk",
+   "ipaUK": "ˈplʌk",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6870,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "lunar",
+   "word": "lunar",
+   "pos": "adj.",
+   "meaning": "月亮的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 luna“月亮”+ -ar。",
+    "homophone": false
+   },
+   "spicyMnemonic": "月亮的：lunar 新年回家，你又被催婚了。",
+   "example": {
+    "en": "A lunar eclipse happens when the Earth passes between the sun and the moon.",
+    "zh": "当地球运行到太阳和月亮之间时，就会发生月食。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˈlunɚ",
+   "ipaUK": "ˈluːnə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6871,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "demise",
+   "word": "demise",
+   "pos": "n.",
+   "meaning": "死亡；终止",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 demise（拉丁 dimittere 放走）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "终止：你们感情的 demise 始于他说“你和我前任一样”。",
+   "example": {
+    "en": "The arrival of the railway led to the demise of many canal companies.",
+    "zh": "铁路的到来导致许多运河公司倒闭。",
+    "subject": "历史"
+   },
+   "ipaUS": "dɪˈmaɪz",
+   "ipaUK": "dɪˈmaɪz",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6878,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "enrich",
+   "word": "enrich",
+   "pos": "v.",
+   "meaning": "使丰富；使富裕",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "en + rich。",
+    "homophone": false
+   },
+   "spicyMnemonic": "使丰富：和他在一起 enrich 了你的人生——学会了打游戏、吃螺蛳粉和忍受打呼。",
+   "example": {
+    "en": "Reading widely from an early age can enrich a child's vocabulary and imagination.",
+    "zh": "从小广泛阅读能丰富孩子的词汇和想象力。",
+    "subject": "教育"
+   },
+   "ipaUS": "ɛnˈrɪtʃ",
+   "ipaUK": "ɪnˈrɪtʃ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6879,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "overwhelmingly",
+   "word": "overwhelmingly",
+   "pos": "adv.",
+   "meaning": "压倒性地",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "overwhelming + -ly。",
+    "homophone": false
+   },
+   "spicyMnemonic": "压倒性地：你们宿舍 overwhelmingly 投票——你应该甩了他。",
+   "example": {
+    "en": "Voters in the town overwhelmingly supported the plan to build a new hospital.",
+    "zh": "镇上的选民以压倒性多数支持建新医院的计划。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˌoʊvɚˈwɛlmɪŋli",
+   "ipaUK": "ˌəʊvəˈhwelmɪŋli",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6882,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "plainly",
+   "word": "plainly",
+   "pos": "adv.",
+   "meaning": "清楚地；朴素地",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "plain + -ly。",
+    "homophone": false
+   },
+   "spicyMnemonic": "清楚地：他 plainly 告诉你“我不喜欢你”，你却以为他在害羞。",
+   "example": {
+    "en": "The rules for the competition were plainly written on the school notice board.",
+    "zh": "比赛规则清楚地写在学校布告栏上。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈpleɪnli",
+   "ipaUK": "ˈpleɪnli",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6883,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "crater",
+   "word": "crater",
+   "pos": "n.",
+   "meaning": "火山口；陨石坑",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "希腊 krater“碗”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "坑：他脸上的痘印像月球表面的 crater，你还是爱他。",
+   "example": {
+    "en": "The large crater on the moon was formed when an asteroid hit its surface.",
+    "zh": "月球上的大陨石坑是小行星撞击其表面形成的。",
+    "subject": "天文"
+   },
+   "ipaUS": "ˈkreɪtɚ",
+   "ipaUK": "ˈkreɪtə",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6886,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "pamphlet",
+   "word": "pamphlet",
+   "pos": "n.",
+   "meaning": "小册子",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "中世纪拉丁 Pamphilus（一首流行小诗名）+ -et。",
+    "homophone": false
+   },
+   "spicyMnemonic": "小册子：她给你写了一本 pamphlet——“男友守则”，共五十条。",
+   "example": {
+    "en": "Volunteers handed out pamphlets about the coming election in the town square.",
+    "zh": "志愿者在镇广场分发有关即将到来的选举的小册子。",
+    "subject": "政治"
+   },
+   "ipaUS": "ˈpæmflət",
+   "ipaUK": "ˈpæmflɪt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6888,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "scout",
+   "word": "scout",
+   "pos": "n./v.",
+   "meaning": "侦察兵；童子军；搜寻",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 escouter“听”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "搜寻：你 scout 了整个商场，终于找到了他说的那款游戏机——他已经买了。",
+   "example": {
+    "en": "Football clubs send scouts to find talented young players around the world.",
+    "zh": "足球俱乐部派球探在世界各地寻找有天赋的年轻球员。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈskaʊt",
+   "ipaUK": "ˈskaʊt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6892,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "sow",
+   "word": "sow",
+   "pos": "v.",
+   "meaning": "播种",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 sawan。",
+    "homophone": false
+   },
+   "spicyMnemonic": "播种：你们俩之间 sow 下的爱情种子，在一次火锅后发了芽。",
+   "example": {
+    "en": "Farmers sow wheat in the autumn so that it can grow during the winter.",
+    "zh": "农民在秋天播种小麦，让它在冬天生长。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈsaʊ",
+   "ipaUK": "ˈsəʊ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6893,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "squirrel",
+   "word": "squirrel",
+   "pos": "n.",
+   "meaning": "松鼠",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "希腊 skiouros“影子尾巴”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "松鼠：你吃东西时腮帮子鼓鼓的，像只 squirrel。",
+   "example": {
+    "en": "Squirrels bury nuts in autumn and dig them up again during the winter.",
+    "zh": "松鼠在秋天埋坚果，冬天再挖出来吃。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈskwɝəl",
+   "ipaUK": "ˈskwɪrəl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6904,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "plight",
+   "word": "plight",
+   "pos": "n.",
+   "meaning": "困境",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 plite“处境”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "困境：你的 plight：喜欢上了闺蜜的前任。",
+   "example": {
+    "en": "The newspaper report drew attention to the plight of families who had lost their homes.",
+    "zh": "报纸报道引起了人们对失去家园的家庭困境的关注。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈplaɪt",
+   "ipaUK": "ˈplaɪt",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6906,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "lurk",
+   "word": "lurk",
+   "pos": "v.",
+   "meaning": "潜伏",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "中古英语 lurken。",
+    "homophone": false
+   },
+   "spicyMnemonic": "潜伏：他在你的朋友圈 lurk 了三年，从不点赞，但每条都看了。",
+   "example": {
+    "en": "Crocodiles lurk under the water, waiting for animals to come and drink.",
+    "zh": "鳄鱼潜伏在水下，等待动物来饮水。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈlɝk",
+   "ipaUK": "lɜːk",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6914,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "loosely",
+   "word": "loosely",
+   "pos": "adv.",
+   "meaning": "松散地",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "loose + -ly。",
+    "homophone": false
+   },
+   "spicyMnemonic": "松散地：你们的关系 loosely 定义为“朋友”，实际上已经是“朋友以上”。",
+   "example": {
+    "en": "The film is loosely based on a true story from the nineteenth century.",
+    "zh": "这部电影大致改编自一个十九世纪的真实故事。",
+    "subject": "艺术史"
+   },
+   "ipaUS": "ˈlusli",
+   "ipaUK": "ˈluːsli",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6916,
+   "tags": [
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "wreck",
+   "word": "wreck",
+   "pos": "n./v.",
+   "meaning": "残骸；毁坏",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古诺斯语 vrek。",
+    "homophone": false
+   },
+   "spicyMnemonic": "残骸：宿醉醒来，你是一个人形 wreck——头疼、口干、满地酒瓶。",
+   "example": {
+    "en": "Divers found the wreck of a ship that sank more than three hundred years ago.",
+    "zh": "潜水员发现了一艘三百多年前沉没的船只残骸。",
+    "subject": "考古"
+   },
+   "ipaUS": "ˈrɛk",
+   "ipaUK": "ˈrek",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6918,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "squash",
+   "word": "squash",
+   "pos": "v./n.",
+   "meaning": "压扁；南瓜",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 esquasser“压碎”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "压扁：地铁早高峰，你被 squash 成了一张照片。",
+   "example": {
+    "en": "Native Americans grew corn, beans and squash together in the same field.",
+    "zh": "美洲原住民在同一块田里种植玉米、豆类和南瓜。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈskwɑʃ",
+   "ipaUK": "ˈskwɒʃ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6923,
+   "tags": [
+    "cet6",
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "famine",
+   "word": "famine",
+   "pos": "n.",
+   "meaning": "饥荒",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古法语 famine（拉丁 fames 饥饿）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "饥荒：减肥第五天，你的胃宣布进入 famine 状态。",
+   "example": {
+    "en": "Millions of people died during the famine that followed several years of drought.",
+    "zh": "连续几年干旱后的饥荒中，数百万人死亡。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈfæmən",
+   "ipaUK": "ˈfæmɪn",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6925,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "legion",
+   "word": "legion",
+   "pos": "n.",
+   "meaning": "军团；大批",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "拉丁 legio。",
+    "homophone": false
+   },
+   "spicyMnemonic": "大批：他的前任多如 legion，可以组成一个军团。",
+   "example": {
+    "en": "A Roman legion usually had about five thousand trained soldiers and many supporting workers.",
+    "zh": "一个罗马军团通常约有五千名训练有素的士兵和许多后勤人员。",
+    "subject": "历史"
+   },
+   "ipaUS": "ˈlidʒən",
+   "ipaUK": "ˈliːdʒən",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6926,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "affiliate",
+   "word": "affiliate",
+   "pos": "v./n.",
+   "meaning": "隶属；附属机构",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "中世纪拉丁 affiliare“收为子”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "隶属：你的胃 affiliate 于楼下的烧烤摊。",
+   "example": {
+    "en": "The city hospital is affiliated with the university's medical school and trains its students.",
+    "zh": "市医院隶属于该大学医学院，并培训其学生。",
+    "subject": "教育"
+   },
+   "ipaUS": "əˈfɪliət",
+   "ipaUK": "əˈfɪlɪət",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6929,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "elusive",
+   "word": "elusive",
+   "pos": "adj.",
+   "meaning": "难以捉摸的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "elude（拉丁 eludere 躲开）+ -ive。",
+    "homophone": false
+   },
+   "spicyMnemonic": "难以捉摸的：他的心思 elusive 得像天气——你永远不知道他下一秒想吃什么。",
+   "example": {
+    "en": "The snow leopard is an elusive animal that is rarely seen in the wild.",
+    "zh": "雪豹是一种难以见到的动物，在野外很少被发现。",
+    "subject": "生物"
+   },
+   "ipaUS": "ɪˈlusɪv",
+   "ipaUK": "ɪˈluːsɪv",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6930,
+   "tags": [
+    "toefl",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "dodge",
+   "word": "dodge",
+   "pos": "v./n.",
+   "meaning": "躲避",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "来源不明。",
+    "homophone": false
+   },
+   "spicyMnemonic": "躲避：她问“我胖了吗”，你熟练地 dodge 了这个问题。",
+   "example": {
+    "en": "The politician tried to dodge the reporter's questions about where the money had gone.",
+    "zh": "这位政客试图回避记者关于钱去向的问题。",
+    "subject": "社会"
+   },
+   "ipaUS": "ˈdɑdʒ",
+   "ipaUK": "ˈdɒdʒ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6931,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "energetic",
+   "word": "energetic",
+   "pos": "adj.",
+   "meaning": "精力充沛的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "希腊 energetikos（ergon 工作）。",
+    "homophone": false
+   },
+   "spicyMnemonic": "精力充沛的：他一说出去吃火锅就变得 energetic，一说做家务就犯困。",
+   "example": {
+    "en": "The energetic young teacher made every science lesson fun, active and interesting for the class.",
+    "zh": "这位精力充沛的年轻老师让每节科学课对全班来说都有趣、活跃、引人入胜。",
+    "subject": "教育"
+   },
+   "ipaUS": "ˌɛnɚˈdʒɛtɪk",
+   "ipaUK": "ˌenəˈdʒetɪk",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6931,
+   "tags": [
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "claw",
+   "word": "claw",
+   "pos": "n./v.",
+   "meaning": "爪；抓",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 clawu。",
+    "homophone": false
+   },
+   "spicyMnemonic": "爪：她生气时会用 claw 掐你的胳膊——真疼。",
+   "example": {
+    "en": "Eagles use their sharp claws to catch fish from the surface of the water.",
+    "zh": "老鹰用锋利的爪子从水面抓鱼。",
+    "subject": "生物"
+   },
+   "ipaUS": "ˈklɔ",
+   "ipaUK": "ˈklɔː",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6934,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "frost",
+   "word": "frost",
+   "pos": "n./v.",
+   "meaning": "霜；冰冻",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "古英语 forst。",
+    "homophone": false
+   },
+   "spicyMnemonic": "霜：她对你的态度结了一层 frost，因为你忘了她的生日。",
+   "example": {
+    "en": "An early frost can damage fruit trees before the fruit is ready to pick.",
+    "zh": "早霜可能在果实成熟前损害果树。",
+    "subject": "农业"
+   },
+   "ipaUS": "ˈfrɔst",
+   "ipaUK": "ˈfrɒst",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6935,
+   "tags": [
+    "cet4",
+    "cet6",
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "skepticism",
+   "word": "skepticism",
+   "pos": "n.",
+   "meaning": "怀疑态度",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "skeptic + -ism。",
+    "homophone": false
+   },
+   "spicyMnemonic": "怀疑态度：你对他的“我在加班”抱有深深的 skepticism。",
+   "example": {
+    "en": "Many doctors greeted the new treatment with skepticism until more tests were done.",
+    "zh": "在更多测试完成之前，许多医生对新疗法持怀疑态度。",
+    "subject": "医学"
+   },
+   "ipaUS": "ˈskɛptɪˌsɪzəm",
+   "ipaUK": "ˈskeptɪsɪzm",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6937,
+   "tags": [
+    "toefl"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "ECDICT"
+   }
+  },
+  {
+   "id": "tornado",
+   "word": "tornado",
+   "pos": "n.",
+   "meaning": "龙卷风",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "西班牙语 tronada“雷暴”。",
+    "homophone": false
+   },
+   "spicyMnemonic": "龙卷风：她生气时像一场 tornado，你的房间瞬间变成废墟。",
+   "example": {
+    "en": "The tornado destroyed dozens of homes in the small town in less than five minutes.",
+    "zh": "这场龙卷风在不到五分钟内摧毁了小镇上几十座房屋。",
+    "subject": "地理"
+   },
+   "ipaUS": "tɔrˈneɪˌdoʊ",
+   "ipaUK": "tɔːˈneɪdəʊ",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6951,
+   "tags": [
+    "toefl",
+    "ielts",
+    "gre"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
+  },
+  {
+   "id": "wholesale",
+   "word": "wholesale",
+   "pos": "adj./adv./n.",
+   "meaning": "批发的；大规模的",
+   "rootId": "",
+   "morphemes": [],
+   "derivation": "",
+   "mnemonic": {
+    "text": "by whole sale：整批出售。",
+    "homophone": false
+   },
+   "spicyMnemonic": "批发：他的情话是 wholesale 的——批量发给好几个人。",
+   "example": {
+    "en": "Farmers usually sell their fresh vegetables at wholesale prices to large city supermarkets.",
+    "zh": "农民通常以批发价把新鲜蔬菜卖给城市大型超市。",
+    "subject": "经济"
+   },
+   "ipaUS": "ˈhoʊlˌseɪl",
+   "ipaUK": "ˈhəʊlˌseɪl",
+   "accentDiffers": false,
+   "tier": 2,
+   "freqRank": 6952,
+   "tags": [
+    "toefl",
+    "ielts"
+   ],
+   "packs": [],
+   "sources": {
+    "ipaUS": "CMUdict",
+    "ipaUK": "Britfone"
+   }
   }
  ],
  "paragraphs": [
@@ -155401,6 +160431,7 @@
     "predator",
     "reef",
     "release",
+    "spawn",
     "trigger"
    ]
   },
@@ -155521,6 +160552,7 @@
     "harvest",
     "include",
     "inland",
+    "moist",
     "mountain",
     "region",
     "release",
