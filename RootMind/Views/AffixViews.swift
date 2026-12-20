@@ -5,6 +5,10 @@ import RootCore
 struct AffixListView: View {
     @EnvironmentObject var model: AppModel
     let kind: Morpheme.Kind
+    /// The biggest families first; the long tail (since content-3500: 130+ prefixes / 170+ suffixes) on request.
+    /// Keeps the eager list small, so the view and UI-test accessibility snapshots stay fast.
+    @State private var showAll = false
+    static let initialCount = 40
 
     var body: some View {
         let entries = model.affixes.filter { $0.kind == kind }
@@ -16,10 +20,16 @@ struct AffixListView: View {
                 .font(.system(size: 13)).foregroundStyle(Theme.sub)
             // eager VStack: a LazyVStack nested in the tab ScrollView intermittently hung UI-test snapshots (CI, 2026-12-20)
             VStack(spacing: 8) {
-                ForEach(entries) { e in
-                    NavigationLink(value: e) { AffixRow(entry: e) }
+                ForEach(showAll ? entries : Array(entries.prefix(Self.initialCount))) { e in
+                    NavigationLink(value: e) { AffixRow(entry: e).accessibilityElement(children: .combine) }
                         .buttonStyle(.plain)
                         .accessibilityIdentifier("affix.\(e.id)")
+                }
+                if !showAll && entries.count > Self.initialCount {
+                    Button("显示全部 \(entries.count) 个\(kind == .prefix ? "前缀" : "后缀")（其余每个只含少数词）") { showAll = true }
+                        .font(.system(size: 13, weight: .semibold)).foregroundStyle(Theme.coral)
+                        .padding(.vertical, 8)
+                        .accessibilityIdentifier("affix.showAll")
                 }
             }
         }
@@ -89,6 +99,9 @@ struct AffixDetailView: View {
     var allowSession = true
     @State private var session: StudySession?
     @State private var detail: Word?
+    /// -al / -ion / re- carry 200+ words since content-3500: the easiest 40 first, the rest on request.
+    @State private var showAllWords = false
+    static let initialWords = 40
 
     var body: some View {
         let _ = model.revision
@@ -111,10 +124,16 @@ struct AffixDetailView: View {
                 Text("含 \(entry.label) 的 \(words.count) 个词").font(.system(size: 14, weight: .bold)).foregroundStyle(Theme.ink)
                     .padding(.top, 4)
                 VStack(spacing: 0) {
-                    ForEach(words) { w in
-                        Button { detail = w } label: { row(w) }
+                    ForEach(showAllWords ? words : Array(words.prefix(Self.initialWords))) { w in
+                        Button { detail = w } label: { row(w).accessibilityElement(children: .combine) }
                             .accessibilityIdentifier("affixword.\(w.id)")
                         Divider().padding(.leading, 12)
+                    }
+                    if !showAllWords && words.count > Self.initialWords {
+                        Button("显示全部 \(words.count) 词") { showAllWords = true }
+                            .font(.system(size: 13, weight: .semibold)).foregroundStyle(Theme.coral)
+                            .padding(.vertical, 12)
+                            .accessibilityIdentifier("affixword.showAll")
                     }
                 }
                 .background(Color.white, in: RoundedRectangle(cornerRadius: 14))
