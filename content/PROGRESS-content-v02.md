@@ -174,3 +174,8 @@ Head 93c368c on content-3500 (pushed; main untouched). Both validators pass (bui
   `python3 rem.py sel/next3_remaining.txt`). Most remaining top words are no-root; still pull genuine family words into 50.txt+
   when they appear (e.g. repetitive/pet were already written as no-root — fine). Next files: 50.txt, noroot-34.txt.
   Keep dropping as you go: slurs/vulgar double meanings (prick dropped), sex/body, religion-specific, tragic/death terms.
+
+## Session 7 — 2026-12-20/21 night (CST) — target 8,000
+- Files: 50.txt (+43 family; new roots greg, err, verg), 51.txt (+49; new roots son, fix), noroot-34…37.
+- Dropped as unfit (sel/skipped_next3.txt; prune with `python3 drop.py`): bombardment calamity arson concussion.
+- Running status: see `git log -1`; next files 52.txt / noroot-38.txt.
