@@ -57,3 +57,9 @@ Branch: `content-3500` (clone at /workspace/work/toefl-app/content-v02/repo, bas
   Then L3/L4 to 8,000 (candidate list beyond the toefl tag: gre/ielts/AWL by frequency).
 - App follow-ups (not done, app code untouched): decode `looseWords` (rootId "" / empty morphemes) and optional
   `spicyMnemonic`; 辣味记巧 toggle (default off, 18+).
+
+## Resume session 2 — 2026-12-20 evening (CST)
+- B15 (23.txt) +89, 16 new roots; B16 (24.txt) +92, 19 roots; B17 (25.txt) +75, 16 roots; B18 (26.txt) +87 extending 40 families.
+  Bank 2,275 after B18 (head 4b7a0b7). rival moved from noroot-03 into new root riv.
+- Helpers: lint.py FILE (example length / headword check), setex.py FILE < word\ten\tzh (replace examples).
+- Spicy in new batches: bolder style (hookup/hangover/toilet/body humour, no explicit acts).
