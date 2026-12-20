@@ -14,7 +14,8 @@ Line format (fields separated by " | "):
   # rootId | forms(comma) | 中文义 | English gloss | origin
   #+ rootId                 (continue an existing root family in a later file)
   content/words/noroot*.txt: same word line with EMPTY split and 推导 → "looseWords" (no genuine morphology)
-  word | pos | 中文释义 | split | 推导 | 记巧 | subject | example | 例句译文 [| flags]
+  word | pos | 中文释义 | split | 推导 | 记巧 | subject | example | 例句译文 [| flags [| 辣味记巧]]
+  辣味记巧 (optional, 18+, shown only behind an app toggle) → JSON "spicyMnemonic"; flags may be empty.
 split: tokens joined by "+"; [root] marks a root token, ~x a linking letter, token(义) overrides the meaning.
 flags: 谐 = homophone mnemonic (shown as 仅辅助).
 """
@@ -359,10 +360,11 @@ def process_line(line, path, line_no, current, seen, words, us, uk, ec):
     if True:
         if True:
             parts = [x.strip() for x in line.split("|")]
-            if len(parts) not in (9, 10):
+            if len(parts) not in (9, 10, 11):
                 die(f"{os.path.basename(path)} line {line_no}: {len(parts)} fields: {line[:60]}")
             w, pos, zh, split, deriv, mnemonic, subject, example, example_zh = parts[:9]
-            flags = parts[9] if len(parts) == 10 else ""
+            flags = parts[9] if len(parts) >= 10 else ""
+            spicy = parts[10] if len(parts) == 11 else ""
             if w in seen:
                 die(f"duplicate word {w}")
             seen.add(w)
@@ -409,6 +411,7 @@ def process_line(line, path, line_no, current, seen, words, us, uk, ec):
                 "id": w, "word": w, "pos": pos, "meaning": zh, "rootId": current["id"] if current else "",
                 "morphemes": morphemes, "derivation": deriv,
                 "mnemonic": {"text": mnemonic, "homophone": "谐" in flags},
+                **({"spicyMnemonic": spicy} if spicy else {}),
                 "example": {"en": example, "zh": example_zh, "subject": subject},
                 "ipaUS": ipa_us, "ipaUK": ipa_uk, "accentDiffers": differs,
                 "tier": 0, "freqRank": rank or None,
@@ -524,6 +527,7 @@ def finish(args, roots, words, seen, loose):
     with open(out, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
     tiers = {t: sum(1 for w in words if w["tier"] == t) for t in (1, 2, 3, 4)}
+    print(f"spicyMnemonic: {sum(1 for w in words + loose if w.get('spicyMnemonic'))}/{len(words) + len(loose)}")
     print(f"no-root (looseWords): {len(loose)}; tiers incl. loose "
           f"{ {t: sum(1 for w in words + loose if w['tier'] == t) for t in (1, 2, 3, 4)} }")
     print(f"wrote {out}: {len(words)} words, {len(roots)} roots, {len(paragraphs)} paragraphs, tiers {tiers}, "
