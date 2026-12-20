@@ -14,7 +14,8 @@ struct AffixListView: View {
                 .font(.system(size: 13)).foregroundStyle(Theme.sub)
             Text("已收录 \(entries.count) 个\(kind == .prefix ? "前缀" : "后缀") · 覆盖 \(words) 词 · 按词数排序")
                 .font(.system(size: 13)).foregroundStyle(Theme.sub)
-            LazyVStack(spacing: 8) {
+            // eager VStack: a LazyVStack nested in the tab ScrollView intermittently hung UI-test snapshots (CI, 2026-12-20)
+            VStack(spacing: 8) {
                 ForEach(entries) { e in
                     NavigationLink(value: e) { AffixRow(entry: e) }
                         .buttonStyle(.plain)
