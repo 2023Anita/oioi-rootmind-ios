@@ -164,3 +164,13 @@ Head 93c368c on content-3500 (pushed; main untouched). Both validators pass (bui
 - Helpers: ../rem.py [list] (prunes a candidate list against the built JSON), ../affixdiff.sh REF (shows prefixes/suffixes new vs a
   commit — keep one-off elements out of the affix list; use ~link or [token](义)).
 - Lesson (4th time!): draft English examples at 16–20 words; run ../lint.py before build.
+- STATUS end of session 6: head = `git log -1` on content-3500 (pushed, every commit [skip ci]; main untouched).
+  Bank 6,574 = 3,590 root-family + 2,984 no-root; roots 406; tiers L1 2,000 / L2 1,500 / L3 2,000 / L4 1,074.
+  Spicy 6,574/6,574. build_content + check_content: 0 problems. Affix list: 141 prefixes / 178 suffixes.
+  Files this session: 41–49.txt (family), noroot-24 … noroot-33.
+  UK IPA: scripted scan of all session-6 words (rhotic marks, r-codas, double primary stress, ECDICT junk) + 40-word eyeball
+  → 25 UK (+1 US: ferocious) overrides added to IPA_OVERRIDES.
+- NEXT (≈1,426 to reach 8,000): continue sel/next3_remaining.txt from the top (2,401 left, ordered by frequency; prune first with
+  `python3 rem.py sel/next3_remaining.txt`). Most remaining top words are no-root; still pull genuine family words into 50.txt+
+  when they appear (e.g. repetitive/pet were already written as no-root — fine). Next files: 50.txt, noroot-34.txt.
+  Keep dropping as you go: slurs/vulgar double meanings (prick dropped), sex/body, religion-specific, tragic/death terms.
