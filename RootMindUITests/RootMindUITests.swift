@@ -130,7 +130,25 @@ final class RootMindUITests: XCTestCase {
         XCTAssertTrue(app.buttons["grade.3"].waitForExistence(timeout: 5))
         shot(app, "2b-card-back", dir)
         let finale = app.buttons["session.finale"]
-        answerUntil(app, finale)
+        // A no-root (loose) word: the card says so instead of showing morpheme blocks.
+        var n = 0
+        var noRootShot = false
+        if app.staticTexts["card.noRoot"].exists {
+            shot(app, "13-card-noroot", dir)
+            noRootShot = true
+        }
+        while !finale.waitForExistence(timeout: 1) && n < 60 {
+            if app.buttons["grade.3"].exists {
+                if !noRootShot && app.staticTexts["card.noRoot"].exists {
+                    shot(app, "13-card-noroot", dir)
+                    noRootShot = true
+                }
+                app.buttons["grade.3"].tap()
+            } else if app.buttons["session.reveal"].exists { app.buttons["session.reveal"].tap() }
+            n += 1
+        }
+        XCTAssertTrue(finale.exists)
+        XCTAssertTrue(noRootShot, "no loose word among today's new words")
         shot(app, "10-session-finale", dir)
         finale.tap()
         XCTAssertTrue(app.staticTexts["cloze.status"].waitForExistence(timeout: 5))
@@ -181,7 +199,28 @@ final class RootMindUITests: XCTestCase {
         XCTAssertTrue(bank.exists)
         bank.tap()
         XCTAssertTrue(app.buttons["tier.2"].waitForExistence(timeout: 5))
+        // Real counts from the bundled bank (content-3500): L1–L3 are not empty.
+        for t in 1...3 {
+            let label = app.staticTexts["tier.\(t).progress"].label
+            XCTAssertTrue(label.hasPrefix("已收录") && !label.hasPrefix("已收录 0 "), label)
+        }
         shot(app, "5-wordbank", dir)
+
+        // A root word's full card with 辣味记巧 on (turned on above): 词根 → 前缀 → in- → first word.
+        app.tabBars.buttons["词根"].tap()
+        let pre = app.segmentedControls.buttons["前缀"]
+        XCTAssertTrue(pre.waitForExistence(timeout: 5))
+        pre.tap()
+        let inP = app.buttons["affix.prefix:in"]
+        XCTAssertTrue(inP.waitForExistence(timeout: 5))
+        inP.tap()
+        let word = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "affixword.")).firstMatch
+        XCTAssertTrue(word.waitForExistence(timeout: 5))
+        word.tap()
+        let spicy = app.staticTexts["card.spicy"]
+        XCTAssertTrue(spicy.waitForExistence(timeout: 5))
+        if !spicy.isHittable { app.swipeUp() }
+        shot(app, "12-card-root-spicy", dir)
     }
 
     private func shot(_ app: XCUIApplication, _ name: String, _ dir: String) {

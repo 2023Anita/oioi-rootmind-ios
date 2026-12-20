@@ -12,7 +12,10 @@ The generated JSON IS committed, so the iOS build never needs the raw data.
 
 Line format (fields separated by " | "):
   # rootId | forms(comma) | 中文义 | English gloss | origin
+  #+ rootId [| f1,f2]       (continue an existing root family in a later file, optionally adding spellings)
+  content/words/noroot*.txt: same word line with EMPTY split and 推导 → "looseWords" (no genuine morphology)
   word | pos | 中文释义 | split | 推导 | 记巧 | subject | example | 例句译文 [| flags [| 辣味记巧]]
+  辣味记巧 (optional, 18+, shown only behind an app toggle) → JSON "spicyMnemonic"; flags may be empty.
 split: tokens joined by "+"; [root] marks a root token, ~x a linking letter, token(义) overrides the meaning.
 flags: 谐 = homophone mnemonic (shown as 仅辅助).
 辣味记巧 (optional, 18+, off by default in the app): an 11th field, or a 10th field that is not just flags.
@@ -50,9 +53,19 @@ SUFFIX = {
     "ar": "…的", "at": "名词", "id": "形容词/名词", "ue": "名词", "it": "…的；物", "orium": "场所", "ty": "名词",
     "on": "名词", "ure": "名词", "io": "名词", "re": "名词", "enza": "名词", "ure": "名词", "ate": "动词/形容词",
     "ics": "学科", "logy": "学说", "ite": "…的；物", "ute": "动词", "ir": "名词",
+    "ly": "副词", "ium": "名词", "et": "名词（小）", "in": "词尾", "tle": "名词", "t": "词尾", "ce": "名词", "cle": "名词（物）", "le": "词尾", "itude": "名词", "il": "…的", "one": "名词词尾", "an": "…的；人", "th": "名词", "ety": "名词", "ensil": "名词（物）", "ish": "使…", "izen": "人", "acy": "名词", "age": "名词", "s": "词尾", "se": "词尾", "ony": "名词", "ain": "名词", "is": "名词", "ition": "名词", "ister": "人", "ster": "名词", "ry": "名词；场所", "ably": "副词", "ibly": "副词", "ious": "形容词", "ee": "被…者", "ize": "使…化", "ise": "使…化", "ness": "名词", "ful": "充满…的",
+    "less": "无…的", "ward": "向…", "ance": "名词", "ancy": "名词", "ence": "名词", "ism": "主义；名词", "ual": "形容词",
+    "ative": "形容词", "itive": "形容词", "ory": "…的；场所", "cy": "名词", "ia": "名词", "ian": "人/形容词",
+    "ery": "名词；场所", "ship": "名词", "hood": "名词", "dom": "名词", "en": "使…", "ency": "名词", "ure": "名词",
+    "ic": "…的", "ical": "形容词", "ically": "副词", "ally": "副词", "ily": "副词", "ty": "名词", "ies": "名词",
+    "ized": "…化的", "ed": "…的", "ing": "形容词/名词", "ant": "人/形容词", "ent": "形容词/名词", "ient": "形容词/名词",
+    "ion": "名词", "ments": "名词", "ure": "名词", "ive": "形容词", "um": "名词", "a": "名词", "ice": "名词",
+    "ine": "…的；物", "ile": "…的；物", "oid": "似…的", "some": "…的", "ary": "名词/形容词",
 }
 # Stem extensions: shown grey (no meaning) when they are not the last token.
-STEM_EXT = {"er", "it", "ul", "iv", "il", "et", "at", "abul", "icul", "tu", "ent", "ic", "ist", "ion", "es"}
+STEM_EXT = {"er", "it", "ul", "iv", "il", "et", "at", "abul", "icul", "tu", "ent", "ic", "ist", "ion", "es",
+            "i", "u", "o", "acul", "abil", "ibil", "un", "til", "t", "ur", "is", "in", "an", "ar", "ul", "ific",
+            "itim", "anc", "im", "str", "estr", "e", "r", "iz", "os", "log", "h", "ab", "ens", "ic", "at", "ul", "itud", "ific", "id"}
 KIND_PREFIX, KIND_ROOT, KIND_SUFFIX, KIND_LINK = "prefix", "root", "suffix", "link"
 
 # Words whose US and UK pronunciations differ in a way a learner hears (beyond rhoticity / vowel quality).
@@ -71,7 +84,20 @@ IPA_OVERRIDES = {
     "audible": {"us": "ˈɔdəbəl"}, "addict": {"uk": "ˈædɪkt"}, "module": {"uk": "ˈmɒdjuːl"},
     "pendulum": {"uk": "ˈpendjələm"}, "credulous": {"uk": "ˈkredjʊləs"}, "excursion": {"uk": "ɪkˈskɜːʃən"},
     "version": {"uk": "ˈvɜːʃən"}, "projectile": {"uk": "prəˈdʒektaɪl"}, "process": {"uk": "ˈprəʊses"},
+    # content-3500 spot-check (2026-12-20): CMUdict compounds with two primary stresses, ECDICT oddities
+    "formulate": {"uk": "ˈfɔːmjʊleɪt"}, "navigation": {"us": "ˌnævəˈɡeɪʃən"}, "duration": {"us": "dʊˈreɪʃən"},
+    "regeneration": {"us": "riˌdʒɛnəˈreɪʃən"}, "somewhat": {"us": "ˈsʌmˌwʌt"}, "widespread": {"us": "ˌwaɪdˈsprɛd"},
+    "thereby": {"us": "ˌðɛrˈbaɪ"}, "downtown": {"us": "ˌdaʊnˈtaʊn"}, "worldwide": {"us": "ˌwɝldˈwaɪd"},
+    "nationwide": {"us": "ˌneɪʃənˈwaɪd"}, "realization": {"us": "ˌriələˈzeɪʃən"},
+    "postwar": {"us": "ˌpoʊstˈwɔr", "uk": "ˌpəʊstˈwɔː"}, "homemade": {"us": "ˌhoʊmˈmeɪd", "uk": "ˌhəʊmˈmeɪd"},
+    "underestimate": {"us": "ˌʌndɚˈɛstəˌmeɪt"}, "postgraduate": {"us": "ˌpoʊstˈɡrædʒuət", "uk": "ˌpəʊstˈɡrædʒuət"},
+    "contender": {"uk": "kənˈtendə"}, "millionaire": {"uk": "ˌmɪljəˈneə"},
+    "traverse": {"us": "trəˈvɝs", "uk": "trəˈvɜːs"}, "efficacy": {"us": "ˈɛfɪkəsi"}, "illiterate": {"us": "ɪˈlɪtɚət"},
 }
+EXAMPLE_MIN, EXAMPLE_MAX = 12, 25
+MIN_FAMILY = 2  # a root family needs at least this many words (v0.1: 5; 4 until session 3; 2–3 allowed when the root is also seen in common words named in 记巧)
+# v0.1 files (01–11) predate the 12–25-word example rule.
+LEGACY_FILES = {f"{i:02d}.txt" for i in range(1, 12)}
 SUBJECTS = {"生物", "地质", "天文", "心理", "艺术史", "经济", "历史", "社会", "环境", "物理", "化学", "考古",
             "语言", "医学", "教育", "人类学", "政治", "地理", "数学", "农业"}
 VOWELS = set("aeiouɪʊəɛæʌɒɔɑɜɐɚɝ")
@@ -279,6 +305,12 @@ def parse_split(spec, root_forms, word, line_no):
                 meaning = table.get(tok)
                 if meaning is None:
                     die(f"line {line_no}: no meaning for {kind} '{tok}' in {word}")
+                g = GENERIC_ENDING.match(meaning)
+                if g:  # table entries "词尾" / "名词词尾" get the same treatment as explicit ones
+                    if not g.group(1):
+                        morphemes.append({"text": tok, "kind": KIND_LINK, "meaning": None})
+                        continue
+                    meaning = g.group(1)
             morphemes.append({"text": tok, "kind": kind, "meaning": meaning})
     joined = "".join(mm["text"] for mm in morphemes)
     if joined != word:
@@ -288,14 +320,21 @@ def parse_split(spec, root_forms, word, line_no):
     return morphemes
 
 
-def tier_for(rank):
-    if rank and rank <= 2000:
-        return 1
-    if rank and rank <= 3500:
-        return 2
-    if rank and rank <= 5500:
-        return 3
+TIER_CUTS = (2000, 3500, 5500)  # cumulative bank sizes of L1 / L2 / L3; the rest is L4 (up to ~8000)
+
+
+def tier_for(position):
+    """Tier by the word's position in the whole bank sorted by ECDICT frequency rank (1-based)."""
+    for level, cut in enumerate(TIER_CUTS, start=1):
+        if position <= cut:
+            return level
     return 4
+
+
+def assign_tiers(all_words):
+    order = sorted(all_words, key=lambda w: (w["freqRank"] or 10**9, w["id"]))
+    for i, w in enumerate(order, start=1):
+        w["tier"] = tier_for(i)
 
 
 def build(args):
@@ -304,11 +343,25 @@ def build(args):
     seen = set()
     line_no = 0
     current = None
+    loose = []
     for path in sorted(glob.glob(os.path.join(ROOT, "content", "words", "*.txt"))):
+        is_loose = os.path.basename(path).startswith("noroot")
         for raw in open(path, encoding="utf-8"):
             line_no += 1
             line = raw.strip()
             if not line:
+                continue
+            if line.startswith("#+"):
+                # "#+ rootId" continues an already declared root family (new words in a later file).
+                rid, _, extra = line[2:].partition("|")
+                rid = rid.strip()
+                current = next((r for r in roots if r["id"] == rid), None)
+                if current is None:
+                    ERRORS.append(f"line {line_no}: '#+ {rid}' names an undeclared root")
+                else:  # "#+ rootId | f1,f2" adds spelling variants of the root
+                    for f in (x.strip() for x in extra.split(",")):
+                        if f and f not in current["forms"]:
+                            current["forms"].append(f)
                 continue
             if line.startswith("#"):
                 rid, forms, zh, en, origin = [x.strip() for x in line[1:].split("|")]
@@ -316,22 +369,26 @@ def build(args):
                 roots.append(current)
                 continue
             try:
+                if is_loose:
+                    process_line(line, path, line_no, None, seen, loose, us, uk, ec)
+                    continue
                 process_line(line, path, line_no, current, seen, words, us, uk, ec)
             except Skip:
                 pass
     fatal_if_errors()
     for r in roots:
         r["wordIds"] = [w["id"] for w in words if w["rootId"] == r["id"]]
-        if len(r["wordIds"]) < 5:
+        if len(r["wordIds"]) < MIN_FAMILY:
             ERRORS.append(f"root {r['id']} has only {len(r['wordIds'])} words")
     fatal_if_errors()
-    finish(args, roots, words, seen)
+    assign_tiers(words + loose)
+    finish(args, roots, words, seen, loose)
 
 
 def process_line(line, path, line_no, current, seen, words, us, uk, ec):
     if True:
         if True:
-            parts = [x.strip() for x in line.split(" | ")]
+            parts = [x.strip() for x in line.split("|")]
             if len(parts) not in (9, 10, 11):
                 die(f"{os.path.basename(path)} line {line_no}: {len(parts)} fields: {line[:60]}")
             w, pos, zh, split, deriv, mnemonic, subject, example, example_zh = parts[:9]
@@ -343,7 +400,15 @@ def process_line(line, path, line_no, current, seen, words, us, uk, ec):
                 die(f"unknown subject {subject} for {w}")
             if w.lower() not in example.lower():
                 die(f"example for {w} does not contain the word: {example}")
-            morphemes = parse_split(split, current["forms"], w, line_no)
+            nwords = len(re.findall(r"[A-Za-z][A-Za-z'-]*", example))
+            if not (EXAMPLE_MIN <= nwords <= EXAMPLE_MAX) and os.path.basename(path) not in LEGACY_FILES:
+                die(f"example for {w} has {nwords} words (want {EXAMPLE_MIN}–{EXAMPLE_MAX})")
+            if current is None:
+                if split or deriv:
+                    die(f"line {line_no}: no-root word {w} must have an empty split and derivation")
+                morphemes = []
+            else:
+                morphemes = parse_split(split, current["forms"], w, line_no)
             for mm in morphemes:
                 if mm["kind"] == KIND_ROOT and mm["meaning"] is None:
                     if mm["text"] in current["forms"] or mm["text"] == "logy":
@@ -371,12 +436,12 @@ def process_line(line, path, line_no, current, seen, words, us, uk, ec):
                 ipa_uk, uk_src = ov["uk"], uk_src + "+checked"
             differs = w in ACCENT_DIFF or stress_index(ipa_us) != stress_index(ipa_uk)
             words.append({
-                "id": w, "word": w, "pos": pos, "meaning": zh, "rootId": current["id"],
+                "id": w, "word": w, "pos": pos, "meaning": zh, "rootId": current["id"] if current else "",
                 "morphemes": morphemes, "derivation": deriv,
                 "mnemonic": {"text": mnemonic, "homophone": "谐" in flags},
                 "example": {"en": example, "zh": example_zh, "subject": subject},
                 "ipaUS": ipa_us, "ipaUK": ipa_uk, "accentDiffers": differs,
-                "tier": tier_for(rank), "freqRank": rank or None,
+                "tier": 0, "freqRank": rank or None,
                 "tags": [t for t in info.get("tag", "").split() if t in ("toefl", "ielts", "gre", "cet6", "cet4")],
                 "packs": [], "sources": {"ipaUS": us_src, "ipaUK": uk_src},
             })
@@ -511,7 +576,7 @@ def build_affixes(words):
     return out
 
 
-def finish(args, roots, words, seen):
+def finish(args, roots, words, seen, loose):
     paragraphs = parse_paragraphs(set(seen))
     fatal_if_errors()
     affixes = build_affixes(words)
@@ -537,6 +602,9 @@ def finish(args, roots, words, seen):
         "roots": roots,
         "affixes": affixes,
         "words": words,
+        # Words with no genuine Latin/Greek/Germanic analysis (empty morphemes, rootId ""). Kept out of "words" so
+        # app builds that require a root keep decoding the bundle unchanged; a later app version can merge them in.
+        "looseWords": loose,
         "paragraphs": paragraphs,
         "credits": CREDITS,
     }
@@ -544,6 +612,9 @@ def finish(args, roots, words, seen):
     with open(out, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
     tiers = {t: sum(1 for w in words if w["tier"] == t) for t in (1, 2, 3, 4)}
+    print(f"spicyMnemonic: {sum(1 for w in words + loose if w.get('spicyMnemonic'))}/{len(words) + len(loose)}")
+    print(f"no-root (looseWords): {len(loose)}; tiers incl. loose "
+          f"{ {t: sum(1 for w in words + loose if w['tier'] == t) for t in (1, 2, 3, 4)} }")
     print(f"wrote {out}: {len(words)} words, {len(roots)} roots, {len(paragraphs)} paragraphs, tiers {tiers}, "
           f"accentDiffers {sum(w['accentDiffers'] for w in words)}, UK from ECDICT {sum(w['sources']['ipaUK'] == 'ECDICT' for w in words)}")
 

@@ -2,27 +2,50 @@ import XCTest
 @testable import RootCore
 
 final class ContentTests: XCTestCase {
-    static func bundle() throws -> ContentBundle {
-        let url = URL(fileURLWithPath: #filePath)
-            .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
-            .deletingLastPathComponent().deletingLastPathComponent()
-            .appendingPathComponent("RootMind/Resources/rootmind-content.json")
-        return try ContentBundle.decode(Data(contentsOf: url))
+    static let url = URL(fileURLWithPath: #filePath)
+        .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+        .deletingLastPathComponent().deletingLastPathComponent()
+        .appendingPathComponent("RootMind/Resources/rootmind-content.json")
+    /// Decoded once per test run (the bundle is several MB since content-3500).
+    static let cached: Result<ContentBundle, Error> = Result { try ContentBundle.decode(Data(contentsOf: url)) }
+
+    static func bundle() throws -> ContentBundle { try cached.get() }
+
+    func testDecodeTime() throws {
+        let data = try Data(contentsOf: Self.url)
+        let t0 = Date()
+        let c = try ContentBundle.decode(data)
+        let decode = Date().timeIntervalSince(t0)
+        let t1 = Date()
+        _ = AffixLibrary.entries(c)
+        _ = c.studyOrder
+        let index = Date().timeIntervalSince(t1)
+        print("content: \(data.count) bytes, decode \(Int(decode * 1000)) ms, affix index + study order \(Int(index * 1000)) ms")
+        XCTAssertLessThan(index, 5) // the affix index is one pass over the words, not affixes × words
     }
 
     func testBundledContentIsValid() throws {
         let c = try Self.bundle()
         XCTAssertEqual(ContentValidator.problems(c), [])
-        XCTAssertGreaterThanOrEqual(c.words.count, 480)
-        XCTAssertGreaterThanOrEqual(c.roots.count, 40)
-        XCTAssertGreaterThanOrEqual(c.paragraphs.count, 10)
+        XCTAssertGreaterThanOrEqual(c.words.count, 3000)
+        XCTAssertGreaterThanOrEqual(c.looseWords.count, 2000)
+        XCTAssertGreaterThanOrEqual(c.allWords.count, 5000)
+        XCTAssertGreaterThanOrEqual(c.roots.count, 400)
+        XCTAssertGreaterThanOrEqual(c.paragraphs.count, 40)
         XCTAssertEqual(c.tiers.map(\.cumulative), [2000, 3500, 5500, 8000])
+        // Tiers are cut by position in the whole bank sorted by frequency: L1 = the 2000 most frequent, and so on.
+        let n = c.allWords.count
+        let counts = (1...4).map { t in c.allWords.filter { $0.tier == t }.count }
+        XCTAssertEqual(counts, [min(n, 2000), min(max(n - 2000, 0), 1500), min(max(n - 3500, 0), 2000), max(n - 5500, 0)])
+        XCTAssertEqual(Set(c.allWords.map(\.id)).count, n)
         XCTAssertTrue(c.credits.contains { $0.name == "ECDICT" && $0.license == "MIT" })
     }
 
     func testEveryRootHasAFamily() throws {
         let c = try Self.bundle()
-        for r in c.roots { XCTAssertGreaterThanOrEqual(r.wordIds.count, 5, r.id) }
+        // content-3500: a family needs 2 words (2–3 allowed when the root also shows up in common words named in 记巧).
+        for r in c.roots { XCTAssertGreaterThanOrEqual(r.wordIds.count, 2, r.id) }
+        XCTAssertGreaterThan(c.roots.filter { $0.wordIds.count >= 5 }.count, 200)
     }
 
     func testAccentDifferencesCarryBothTranscriptions() throws {
@@ -67,7 +90,7 @@ final class ContentTests: XCTestCase {
 
     func testEveryParagraphMakesTenBlanks() throws {
         let c = try Self.bundle()
-        let vocab = Set(c.words.map(\.id))
+        let vocab = Set(c.allWords.map(\.id))
         for p in c.paragraphs {
             let b = ClozeGenerator.blanks(ClozeGenerator.make(p.text, vocab: vocab))
             XCTAssertEqual(b.count, 10, p.id)
@@ -78,9 +101,12 @@ final class ContentTests: XCTestCase {
 final class LeanFlowTests: XCTestCase {
     func testSpicyMnemonicIsOptional() throws {
         var c = try ContentTests.bundle()
-        XCTAssertTrue(c.words.allSatisfy { $0.spicyMnemonic == nil }) // none shipped yet
-        // A word that carries the optional field round-trips and validates.
+        // content-3500 ships a 辣味记巧 for (almost) every word; the field stays optional.
+        let withSpicy = c.allWords.filter { !($0.spicyMnemonic ?? "").isEmpty }.count
+        XCTAssertGreaterThanOrEqual(Double(withSpicy), Double(c.allWords.count) * 0.9)
+        // A word with the field and one without both round-trip and validate.
         c.words[0].spicyMnemonic = "测试用"
+        c.words[1].spicyMnemonic = nil
         let data = try JSONEncoder().encode(c)
         let back = try ContentBundle.decode(data)
         XCTAssertEqual(back.words[0].spicyMnemonic, "测试用")
@@ -141,15 +167,16 @@ final class LooseWordsTests: XCTestCase {
 
     /// The content-3500 format adds a top-level `looseWords` list; the v0.1 format has none. Both decode.
     func testDecoderAcceptsBothFormats() throws {
-        let old = try ContentTests.bundle()
+        // The v0.1 format: no "looseWords" key (paragraphs dropped too, they name loose words since content-3500).
+        var json = try JSONSerialization.jsonObject(with: Data(contentsOf: ContentTests.url)) as! [String: Any]
+        XCTAssertNotNil(json["looseWords"])
+        json.removeValue(forKey: "looseWords")
+        json["paragraphs"] = [Any]()
+        let old = try ContentBundle.decode(JSONSerialization.data(withJSONObject: json))
         XCTAssertTrue(old.looseWords.isEmpty)
         XCTAssertEqual(old.studyOrder.map(\.id), old.words.map(\.id))
+        XCTAssertEqual(ContentValidator.problems(old), [])
 
-        let url = URL(fileURLWithPath: #filePath)
-            .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
-            .deletingLastPathComponent().deletingLastPathComponent()
-            .appendingPathComponent("RootMind/Resources/rootmind-content.json")
-        var json = try JSONSerialization.jsonObject(with: Data(contentsOf: url)) as! [String: Any]
         let loose = try JSONSerialization.jsonObject(with: Data(Self.sample.utf8))
         json["looseWords"] = [loose]
         let c = try ContentBundle.decode(JSONSerialization.data(withJSONObject: json))

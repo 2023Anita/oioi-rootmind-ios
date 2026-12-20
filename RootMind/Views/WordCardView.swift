@@ -26,6 +26,15 @@ struct WordCardView: View {
                 MorphemeBlocks(morphemes: word.morphemes, onAffix: revealed ? affixTap : nil)
                     .padding(.top, 4)
             }
+            if revealed && word.isLoose {
+                // No genuine root split: say so instead of forcing fake blocks.
+                Text("🧩 无可靠词根 · 靠搭配和语境记")
+                    .font(.system(size: 12, weight: .semibold)).foregroundStyle(Theme.sub)
+                    .padding(.horizontal, 10).padding(.vertical, 5)
+                    .background(Theme.chip, in: Capsule())
+                    .padding(.top, 4)
+                    .accessibilityIdentifier("card.noRoot")
+            }
             if !revealed && isNew {
                 VStack(spacing: 6) {
                     if word.isLoose {

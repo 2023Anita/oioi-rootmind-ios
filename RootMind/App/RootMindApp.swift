@@ -3,31 +3,65 @@ import RootCore
 
 @main
 struct RootMindApp: App {
-    @StateObject private var model: AppModel
+    @StateObject private var loader = AppLoader()
     @Environment(\.scenePhase) private var scenePhase
 
-    init() {
+    var body: some Scene {
+        WindowGroup {
+            Group {
+                if let model = loader.model {
+                    MainTabView()
+                        .environmentObject(model)
+                        .onAppear { model.refreshToday() }
+                } else {
+                    LaunchPlaceholder()
+                }
+            }
+            .tint(Theme.coral)
+            .preferredColorScheme(.light)
+            .task { await loader.load() }
+        }
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { loader.model?.refreshToday() }
+        }
+    }
+}
+
+/// Builds the AppModel: the word bank (several MB of JSON, thousands of words) is decoded and indexed on a
+/// background thread; only the SwiftData container and settings are set up on the main actor.
+@MainActor
+final class AppLoader: ObservableObject {
+    @Published private(set) var model: AppModel?
+    private var started = false
+
+    func load() async {
+        guard !started else { return }
+        started = true
+        let t0 = Date()
+        let prepared = await Task.detached(priority: .userInitiated) { PreparedContent.loadBundled() }.value
         let args = ProcessInfo.processInfo.arguments
         let uiTest = args.contains("-uitest")
         let defaults = uiTest ? UserDefaults(suiteName: "rootmind.uitest")! : .standard
         if uiTest { defaults.removePersistentDomain(forName: "rootmind.uitest") }
-        let m = AppModel(inMemory: uiTest, defaults: defaults)
+        let m = AppModel(prepared: prepared, inMemory: uiTest, defaults: defaults)
         if args.contains("-uitest-seed") { DemoSeed.apply(to: m) }
         if uiTest, let i = args.firstIndex(of: "-uitest-cap"), i + 1 < args.count { m.sessionCap = Int(args[i + 1]) }
-        _model = StateObject(wrappedValue: m)
+        #if DEBUG
+        print("RootMind: content ready in \(Int(Date().timeIntervalSince(t0) * 1000)) ms (\(m.totalWordCount) words)")
+        #endif
+        model = m
     }
+}
 
-    var body: some Scene {
-        WindowGroup {
-            MainTabView()
-                .environmentObject(model)
-                .tint(Theme.coral)
-                .preferredColorScheme(.light)
-                .onAppear { model.refreshToday() }
+/// Shown for the fraction of a second the word bank takes to load.
+struct LaunchPlaceholder: View {
+    var body: some View {
+        VStack(spacing: 12) {
+            Text("根记").font(.system(size: 34, weight: .heavy)).foregroundStyle(Theme.ink)
+            ProgressView().tint(Theme.coral)
         }
-        .onChange(of: scenePhase) { _, phase in
-            if phase == .active { model.refreshToday() }
-        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Theme.bg)
     }
 }
 

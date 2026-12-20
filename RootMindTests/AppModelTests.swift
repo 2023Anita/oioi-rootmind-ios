@@ -4,15 +4,31 @@ import RootCore
 
 @MainActor
 final class AppModelTests: XCTestCase {
+    /// The bundle is decoded once for the whole test run (several MB since content-3500).
+    static let prepared = PreparedContent.loadBundled()
+
     func makeModel() -> AppModel {
         let defaults = UserDefaults(suiteName: "rootmind.tests.\(UUID().uuidString)")!
-        return AppModel(inMemory: true, defaults: defaults)
+        return AppModel(prepared: Self.prepared, inMemory: true, defaults: defaults)
+    }
+
+    /// Launch cost of the bigger bank: decode + indexes run off the main thread in the app (AppLoader); this
+    /// measures them on the simulator and keeps them well inside a launch budget.
+    func testContentLoadTime() {
+        let t0 = Date()
+        let p = PreparedContent.loadBundled()
+        let ms = Int(Date().timeIntervalSince(t0) * 1000)
+        print("RootMind content load: \(ms) ms for \(p.wordsById.count) words")
+        XCTAssertGreaterThanOrEqual(p.wordsById.count, 5000)
+        XCTAssertLessThan(ms, 8000)
     }
 
     func testBundledContentLoadsAndValidates() {
         let m = makeModel()
         XCTAssertEqual(ContentValidator.problems(m.content), [])
-        XCTAssertGreaterThanOrEqual(m.content.words.count, 480)
+        XCTAssertGreaterThanOrEqual(m.content.words.count, 3000)
+        XCTAssertGreaterThanOrEqual(m.content.looseWords.count, 2000)
+        XCTAssertEqual(m.totalWordCount, m.content.allWords.count)
         XCTAssertNotNil(Bundle.main.url(forResource: "PrivacyInfo", withExtension: "xcprivacy"))
         XCTAssertEqual(Bundle.main.object(forInfoDictionaryKey: "ITSAppUsesNonExemptEncryption") as? Bool, false)
         let name = Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? ""
@@ -132,7 +148,10 @@ final class AppModelTests: XCTestCase {
         let m = makeModel()
         let targets = m.content.tiers.map { m.tierProgress($0).target }
         XCTAssertEqual(targets, [2000, 1500, 2000, 2500])
-        XCTAssertEqual(m.content.tiers.map { m.tierProgress($0).collected }.reduce(0, +), m.content.words.count)
+        let collected = m.content.tiers.map { m.tierProgress($0).collected }
+        XCTAssertEqual(collected.reduce(0, +), m.totalWordCount)
+        XCTAssertEqual(Array(collected.prefix(2)), [2000, 1500]) // L1 / L2 complete since content-3500
+        XCTAssertGreaterThan(collected[2], 1000)
         XCTAssertEqual(m.targetWordCount, 8000)
         XCTAssertEqual(m.streak, 0)
         m.answer(m.content.words[0].id, rating: .good)

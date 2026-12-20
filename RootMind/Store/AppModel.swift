@@ -11,6 +11,32 @@ enum Accent: String, CaseIterable, Identifiable {
     var voice: String { self == .us ? "en-US" : "en-GB" }
 }
 
+/// The bundled word bank plus the indexes the app needs, built once. Decoding the multi-MB JSON and indexing a few
+/// thousand words is done off the main thread at launch (see AppLoader), so the first frame is not held up.
+struct PreparedContent: Sendable {
+    let content: ContentBundle
+    let wordsById: [String: Word]
+    let studyOrder: [Word]
+    let rootsById: [String: Root]
+    let affixes: [AffixEntry]
+    let affixesById: [String: AffixEntry]
+
+    init(content: ContentBundle) {
+        self.content = content
+        wordsById = Dictionary(content.allWords.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        studyOrder = content.studyOrder
+        rootsById = Dictionary(content.roots.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        affixes = AffixLibrary.entries(content)
+        affixesById = Dictionary(affixes.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+    }
+
+    static func loadBundled() -> PreparedContent {
+        let url = Bundle.main.url(forResource: "rootmind-content", withExtension: "json")!
+        // The bundled JSON is validated by RootCore's tests; a decode failure here is a build defect.
+        return PreparedContent(content: try! ContentBundle.decode(Data(contentsOf: url)))
+    }
+}
+
 /// App state: the bundled content, the learner's records (SwiftData) and settings (UserDefaults).
 @MainActor
 final class AppModel: ObservableObject {
@@ -52,15 +78,18 @@ final class AppModel: ObservableObject {
         static let all = [baseline, exam, retention, accent, sunday, tiers, placement, spicy, clozeRecent, clozeDay]
     }
 
-    init(inMemory: Bool = false, defaults: UserDefaults = .standard) {
-        let url = Bundle.main.url(forResource: "rootmind-content", withExtension: "json")!
-        // The bundled JSON is validated by RootCore's tests; a decode failure here is a build defect.
-        content = try! ContentBundle.decode(Data(contentsOf: url))
-        wordsById = Dictionary(content.allWords.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
-        studyOrder = content.studyOrder
-        rootsById = Dictionary(uniqueKeysWithValues: content.roots.map { ($0.id, $0) })
-        affixes = AffixLibrary.entries(content)
-        affixesById = Dictionary(uniqueKeysWithValues: affixes.map { ($0.id, $0) })
+    /// Synchronous load (unit tests). The app itself prepares the content off the main thread (AppLoader).
+    convenience init(inMemory: Bool = false, defaults: UserDefaults = .standard) {
+        self.init(prepared: PreparedContent.loadBundled(), inMemory: inMemory, defaults: defaults)
+    }
+
+    init(prepared: PreparedContent, inMemory: Bool = false, defaults: UserDefaults = .standard) {
+        content = prepared.content
+        wordsById = prepared.wordsById
+        studyOrder = prepared.studyOrder
+        rootsById = prepared.rootsById
+        affixes = prepared.affixes
+        affixesById = prepared.affixesById
         try? FileManager.default.createDirectory(at: URL.applicationSupportDirectory, withIntermediateDirectories: true)
         let schema = Schema([CardRecord.self, DayRecord.self, ReviewLog.self])
         let config = ModelConfiguration("RootMind", schema: schema, isStoredInMemoryOnly: inMemory)

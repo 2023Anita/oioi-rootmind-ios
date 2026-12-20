@@ -74,10 +74,22 @@ public enum AffixLibrary {
     /// Deduplicated library for the whole bundle; word lists are always recomputed from the words themselves.
     /// Sorted by kind, then by number of words (largest family first), then alphabetically.
     public static func entries(_ c: ContentBundle) -> [AffixEntry] {
-        dedupe(c.affixes).compactMap { a -> AffixEntry? in
+        // One pass over the words (the bank has thousands): affix key → words containing it, easiest first.
+        var byKey: [String: [Word]] = [:]
+        for w in c.words {
+            var seen = Set<String>()
+            for m in w.morphemes where m.kind == .prefix || m.kind == .suffix {
+                let key = "\(m.kind.rawValue):\(m.text)"
+                if seen.insert(key).inserted { byKey[key, default: []].append(w) }
+            }
+        }
+        return dedupe(c.affixes).compactMap { a -> AffixEntry? in
             guard let kind = Morpheme.Kind(rawValue: a.kind), kind == .prefix || kind == .suffix else { return nil }
+            let ids = (byKey["\(kind.rawValue):\(a.text)"] ?? [])
+                .sorted { ($0.tier, $0.freqRank ?? Int.max, $0.id) < ($1.tier, $1.freqRank ?? Int.max, $1.id) }
+                .map(\.id)
             return AffixEntry(kind: kind, text: a.text, meanings: a.meanings ?? [a.meaning], variantOf: a.variantOf ?? [],
-                              pos: kind == .suffix ? a.pos : nil, wordIds: wordIds(kind: kind, text: a.text, in: c.words))
+                              pos: kind == .suffix ? a.pos : nil, wordIds: ids)
         }
         .sorted { l, r in
             if l.kind != r.kind { return l.kind == .prefix }

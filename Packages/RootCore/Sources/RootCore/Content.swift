@@ -190,17 +190,19 @@ public enum ContentValidator {
             if !tierLevels.contains(w.tier) { p.append("\(w.id): tier \(w.tier)") }
             for pk in w.packs where !packIds.contains(pk) { p.append("\(w.id): pack \(pk)") }
         }
+        let byRoot = Dictionary(grouping: c.words.map { ($0.rootId, $0.id) }, by: \.0).mapValues { $0.map(\.1) }
         for r in c.roots {
             for wid in r.wordIds where !ids.contains(wid) { p.append("root \(r.id): unknown word \(wid)") }
-            let actual = c.words.filter { $0.rootId == r.id }.map(\.id)
+            let actual = byRoot[r.id] ?? []
             if actual != r.wordIds { p.append("root \(r.id): wordIds out of sync") }
         }
         var affixKeys = Set<String>()
         for a in c.affixes where !affixKeys.insert("\(a.kind):\(a.text)").inserted { p.append("duplicate affix \(a.kind) \(a.text)") }
         let library = AffixLibrary.entries(c)
         for e in library where e.wordIds.isEmpty { p.append("affix \(e.id): no words") }
+        let libraryById = Dictionary(library.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
         for a in c.affixes {
-            if let ids = a.wordIds, let e = library.first(where: { $0.id == "\(a.kind):\(a.text)" }), ids != e.wordIds {
+            if let ids = a.wordIds, let e = libraryById["\(a.kind):\(a.text)"], ids != e.wordIds {
                 p.append("affix \(a.kind) \(a.text): wordIds out of sync")
             }
         }
