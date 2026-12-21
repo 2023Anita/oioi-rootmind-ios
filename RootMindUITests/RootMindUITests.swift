@@ -274,6 +274,47 @@ final class RootMindUITests: XCTestCase {
         shot(app, "12-card-root", dir)
     }
 
+    private func launchOnWord(_ id: String) -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchArguments = ["-uitest", "-uitest-word", id]
+        app.launch()
+        let card = app.staticTexts.matching(NSPredicate(format: "identifier == %@ AND label == %@", "card.word", id)).firstMatch
+        XCTAssertTrue(card.waitForExistence(timeout: 30), "card for \(id) never opened")
+        return app
+    }
+
+    /// 易混词 on the card back (1.0.1): 口诀 + 区分点 + examples, in-bank partner opens its card, outside partner is text,
+    /// no section for a word without confusables.
+    func testConfusablesOnCardBack() {
+        let dir = ProcessInfo.processInfo.environment["SHOT_DIR"] ?? ""
+        let app = launchOnWord("arouse")
+        let title = app.staticTexts["card.confusables"]
+        XCTAssertTrue(title.waitForExistence(timeout: 10))
+        var swipes = 0
+        while !title.isHittable && swipes < 4 { app.swipeUp(); swipes += 1 }
+        XCTAssertTrue(app.staticTexts["自己起来 rise/arise，把别人弄起来 raise/arouse"].exists)
+        XCTAssertTrue(app.staticTexts["激起（兴趣、怀疑），及物"].exists)
+        XCTAssertTrue(app.staticTexts["The film aroused public anger."].exists)
+        XCTAssertTrue(app.staticTexts["confusable.outside.rise"].exists)
+        XCTAssertFalse(app.buttons["confusable.outside.rise"].exists)
+        shot(app, "18-card-back-confusables", dir)
+        app.swipeUp()
+        shot(app, "18b-card-back-confusables-bottom", dir)
+        let rouse = app.buttons["confusable.rouse"]
+        XCTAssertTrue(rouse.waitForExistence(timeout: 5))
+        if !rouse.isHittable { app.swipeUp() }
+        rouse.tap()
+        let rouseCard = app.staticTexts.matching(NSPredicate(format: "identifier == %@ AND label == %@", "card.word", "rouse")).firstMatch
+        XCTAssertTrue(rouseCard.waitForExistence(timeout: 10))
+        shot(app, "19-confusable-partner-card", dir)
+        app.terminate()
+
+        let plain = launchOnWord("spectrum")
+        XCTAssertTrue(plain.staticTexts["card.meaning"].waitForExistence(timeout: 5))
+        plain.swipeUp()
+        XCTAssertFalse(plain.staticTexts["card.confusables"].exists)
+    }
+
     private func shot(_ app: XCUIApplication, _ name: String, _ dir: String) {
         let s = XCUIScreen.main.screenshot()
         let a = XCTAttachment(screenshot: s)

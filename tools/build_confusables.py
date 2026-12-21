@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Validate content/confusables/*.txt (易混词辨析) and emit build/confusables.json.
 
-usage: python3 tools/build_confusables.py [--out build/confusables.json] [--quiet]
+usage: python3 tools/build_confusables.py [--out build/confusables.json] [--app] [--quiet]
+       --app also writes the compact copy the app bundles: RootMind/Resources/rootmind-confusables.json
+       (no "file" field, no indentation; CI rebuilds it and compares byte for byte, then runs tools/check_confusables.py).
 
 Line format (one group per line; blank lines and lines starting with # are ignored):
 
@@ -15,7 +17,7 @@ Line format (one group per line; blank lines and lines starting with # are ignor
 - Group id = sorted words joined by '_' (stable across reordering). JSON: {"groups": [...], "wordToGroups": {wordId: [groupId]}}
   wordId = the bank headword (same as rootmind-content.json word ids); outside partners are listed in the group
   with "inBank": false and are not keys of wordToGroups.
-Exit 1 on any error. Not wired into the app yet.
+Exit 1 on any error. Shown on the study card back (「易混词」) since 1.0.1 (8).
 """
 import glob, json, math, os, re, sys
 
@@ -26,6 +28,7 @@ out = os.path.join(ROOT, "build", "confusables.json")
 if "--out" in args:
     out = args[args.index("--out") + 1]
 quiet = "--quiet" in args
+app_out = os.path.join(ROOT, "RootMind", "Resources", "rootmind-confusables.json") if "--app" in args else None
 
 
 def load_bank():
@@ -144,6 +147,12 @@ if errors:
 os.makedirs(os.path.dirname(out), exist_ok=True)
 json.dump({"schema": "oioi-rootmind/confusables", "version": 1, "groups": groups, "wordToGroups": word_to},
           open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+if app_out:
+    slim = [{"id": g["id"], "mnemonic": g["mnemonic"], "words": g["words"]} for g in groups]
+    with open(app_out, "w", encoding="utf-8") as fh:
+        json.dump({"schema": "oioi-rootmind/confusables", "version": 1, "groups": slim, "wordToGroups": word_to},
+                  fh, ensure_ascii=False, separators=(",", ":"), sort_keys=False)
+        fh.write("\n")
 ext = sum(1 for g in groups for w in g["words"] if not w["inBank"])
 if not quiet:
     for w in warn[:50]:

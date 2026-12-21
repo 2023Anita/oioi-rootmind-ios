@@ -27,6 +27,12 @@ jobs:
           cp RootMind/Resources/rootmind-content.json /tmp/committed.json
           python3 tools/build_content.py --data build/data
           cmp RootMind/Resources/rootmind-content.json /tmp/committed.json && echo "content JSON up to date"
+      - name: 易混词 — rebuild from content/confusables, compare, check against the word bank
+        run: |
+          cp RootMind/Resources/rootmind-confusables.json /tmp/confusables.json
+          python3 tools/build_confusables.py --app --quiet
+          cmp RootMind/Resources/rootmind-confusables.json /tmp/confusables.json && echo "confusables JSON up to date"
+          python3 tools/check_confusables.py
 
   core-linux:
     runs-on: ubuntu-latest

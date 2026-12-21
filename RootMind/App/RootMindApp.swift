@@ -46,6 +46,7 @@ final class AppLoader: ObservableObject {
         let m = AppModel(prepared: prepared, inMemory: uiTest, defaults: defaults)
         if args.contains("-uitest-seed") { DemoSeed.apply(to: m) }
         if uiTest, let i = args.firstIndex(of: "-uitest-cap"), i + 1 < args.count { m.sessionCap = Int(args[i + 1]) }
+        if uiTest, let i = args.firstIndex(of: "-uitest-word"), i + 1 < args.count { m.uiTestWordId = args[i + 1] }
         #if DEBUG
         print("RootMind: content ready in \(Int(Date().timeIntervalSince(t0) * 1000)) ms (\(m.totalWordCount) words)")
         #endif
@@ -68,12 +69,17 @@ struct LaunchPlaceholder: View {
 struct MainTabView: View {
     @EnvironmentObject var model: AppModel
     @State private var tab = 0
+    @State private var uiTestWord: Word?
 
     var body: some View {
         TabView(selection: $tab) {
             TodayView().tabItem { Label("今日", systemImage: "circle.circle.fill") }.tag(0)
             RootListView().tabItem { Label("词根", systemImage: "tree") }.tag(1)
             SettingsView().tabItem { Label("我的", systemImage: "person.crop.circle") }.tag(2)
+        }
+        .sheet(item: $uiTestWord) { WordDetailSheet(word: $0) }
+        .onAppear {
+            if let id = model.uiTestWordId { model.uiTestWordId = nil; uiTestWord = model.wordsById[id] }
         }
     }
 }

@@ -29,8 +29,11 @@ struct PreparedContent: Sendable {
     let affixCoverage: [Morpheme.Kind: Int]
     /// 学习顺序 orders (按词根 families, 按级别 order, 乱序 pool), built once off the main thread.
     let studyPlan: StudyPlan
+    /// 易混词 groups per word (card back).
+    let confusables: ConfusableIndex
 
-    init(content: ContentBundle) {
+    init(content: ContentBundle, confusables lib: ConfusableLibrary = .empty) {
+        confusables = ConfusableIndex(lib)
         self.content = content
         wordsById = Dictionary(content.allWords.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
         studyOrder = content.studyOrder
@@ -51,7 +54,10 @@ struct PreparedContent: Sendable {
     static func loadBundled() -> PreparedContent {
         let url = Bundle.main.url(forResource: "rootmind-content", withExtension: "json")!
         // The bundled JSON is validated by RootCore's tests; a decode failure here is a build defect.
-        return PreparedContent(content: try! ContentBundle.decode(Data(contentsOf: url)))
+        let content = try! ContentBundle.decode(Data(contentsOf: url))
+        // 易混词 (rootmind-confusables.json, checked against the bank by RootCore tests and CI).
+        let curl = Bundle.main.url(forResource: "rootmind-confusables", withExtension: "json")!
+        return PreparedContent(content: content, confusables: try! ConfusableLibrary.decode(Data(contentsOf: curl)))
     }
 }
 
@@ -70,6 +76,7 @@ final class AppModel: ObservableObject {
     let affixesByKind: [Morpheme.Kind: [AffixEntry]]
     let affixCoverage: [Morpheme.Kind: Int]
     let studyPlan: StudyPlan
+    let confusables: ConfusableIndex
     private let vocabularySet: Set<String>
     let container: ModelContainer
     var context: ModelContext { container.mainContext }
@@ -96,6 +103,8 @@ final class AppModel: ObservableObject {
     }
     /// UI tests only (-uitest-cap N): at most N reviews and N new words per session, so the finale is reachable.
     var sessionCap: Int?
+    /// UI tests only (-uitest-word ID): open this word's card at launch (card-back screenshots).
+    var uiTestWordId: String?
 
     private var records: [String: CardRecord] = [:]
     private(set) var cards: [String: CardSnapshot] = [:] { didSet { memo = Memo() } }
@@ -151,6 +160,7 @@ final class AppModel: ObservableObject {
         affixesByKind = prepared.affixesByKind
         affixCoverage = prepared.affixCoverage
         studyPlan = prepared.studyPlan
+        confusables = prepared.confusables
         vocabularySet = prepared.vocabulary
         try? FileManager.default.createDirectory(at: URL.applicationSupportDirectory, withIntermediateDirectories: true)
         let schema = Schema([CardRecord.self, DayRecord.self, ReviewLog.self])

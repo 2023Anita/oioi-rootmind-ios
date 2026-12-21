@@ -13,6 +13,8 @@ struct WordCardView: View {
     var onFamily: (() -> Void)?
     /// Tapping a prefix / suffix block opens its affix page (nil = blocks are not tappable).
     var onAffix: ((AffixEntry) -> Void)? = nil
+    /// The in-bank 易混词 partner whose card is open.
+    @State private var partner: Word?
 
     var body: some View {
         VStack(spacing: 12) {
@@ -73,9 +75,62 @@ struct WordCardView: View {
                 }
                 mnemonicCard
                 exampleCard
+                let groups = model.confusables.groups(for: word.id)
+                if !groups.isEmpty { confusablesCard(groups) }
             }
         }
         .frame(maxWidth: .infinity)
+        .sheet(item: $partner) { WordDetailSheet(word: $0) }
+    }
+
+    /// 易混词: each group's 口诀, then this word and its partners with the 区分点 (and a short example when there is one).
+    /// In-bank partners open their card; outside partners (not in the bank) are plain text.
+    private func confusablesCard(_ groups: [ConfusableGroup]) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("⚖️ 易混词").font(.system(size: 12, weight: .bold)).foregroundStyle(Theme.coral)
+                .accessibilityIdentifier("card.confusables")
+            ForEach(Array(groups.enumerated()), id: \.element.id) { i, g in
+                if i > 0 { Divider() }
+                VStack(alignment: .leading, spacing: 5) {
+                    Text(g.mnemonic).font(.system(size: 13.5, weight: .semibold)).foregroundStyle(Theme.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                    ForEach(g.ordered(for: word.id), id: \.word) { w in confusableRow(w) }
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+    }
+
+    private func confusableRow(_ w: ConfusableWord) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
+                Group {
+                    if w.word == word.id {
+                        Text(w.word).font(.system(size: 14, weight: .bold)).foregroundStyle(Theme.ink)
+                    } else if w.inBank, let target = model.wordsById[w.word] {
+                        Button { partner = target } label: {
+                            Text("\(w.word) ›").font(.system(size: 14, weight: .semibold)).foregroundStyle(Theme.coral)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("confusable.\(w.word)")
+                        .accessibilityLabel("易混词 \(w.word)，打开词卡")
+                    } else {
+                        Text(w.word).font(.system(size: 14)).foregroundStyle(Theme.sub)
+                            .accessibilityIdentifier("confusable.outside.\(w.word)")
+                    }
+                }
+                .lineLimit(1).minimumScaleFactor(0.75)
+                .frame(width: 96, alignment: .leading)
+                Text(w.note).font(.system(size: 13)).foregroundStyle(Theme.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            if let ex = w.example {
+                Text(ex).font(.system(size: 12).italic()).foregroundStyle(Theme.sub)
+                    .padding(.leading, 104)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
     }
 
     private var affixTap: ((Morpheme) -> Void)? {
