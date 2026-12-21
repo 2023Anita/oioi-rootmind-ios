@@ -86,8 +86,6 @@ final class AppModel: ObservableObject {
     @Published var sundayReviewOnly: Bool { didSet { defaults.set(sundayReviewOnly, forKey: Keys.sunday); recomputeToday() } }
     @Published var selectedTiers: Set<Int> { didSet { memo = Memo(); defaults.set(selectedTiers.sorted().map(String.init).joined(separator: ","), forKey: Keys.tiers) } }
     @Published var placementDone: Bool { didSet { defaults.set(placementDone, forKey: Keys.placement) } }
-    /// 辣味记巧 (18+): off by default; shown under the normal 记巧 only for words that carry one.
-    @Published var spicyMnemonics: Bool { didSet { defaults.set(spicyMnemonics, forKey: Keys.spicy) } }
     /// 学习顺序 (default 按词根).
     @Published var studyOrderMode: StudyOrderMode {
         didSet { guard studyOrderMode != oldValue else { return }; memo = Memo(); defaults.set(studyOrderMode.rawValue, forKey: Keys.order) }
@@ -132,9 +130,9 @@ final class AppModel: ObservableObject {
     enum Keys {
         static let baseline = "rm.baseline", exam = "rm.examDate", retention = "rm.retention", accent = "rm.accent"
         static let sunday = "rm.sundayReviewOnly", tiers = "rm.tiers", placement = "rm.placementDone"
-        static let spicy = "rm.spicyMnemonics", clozeRecent = "rm.clozeRecent", clozeDay = "rm.clozeDay"
+        static let clozeRecent = "rm.clozeRecent", clozeDay = "rm.clozeDay"
         static let order = "rm.studyOrder", pinnedRoot = "rm.pinnedRoot"
-        static let all = [baseline, exam, retention, accent, sunday, tiers, placement, spicy, clozeRecent, clozeDay, order, pinnedRoot]
+        static let all = [baseline, exam, retention, accent, sunday, tiers, placement, clozeRecent, clozeDay, order, pinnedRoot]
     }
 
     /// Synchronous load (unit tests). The app itself prepares the content off the main thread (AppLoader).
@@ -170,7 +168,7 @@ final class AppModel: ObservableObject {
         let t = (defaults.string(forKey: Keys.tiers) ?? "").split(separator: ",").compactMap { Int($0) }
         selectedTiers = t.isEmpty ? [1, 2, 3, 4] : Set(t)
         placementDone = defaults.bool(forKey: Keys.placement)
-        spicyMnemonics = defaults.bool(forKey: Keys.spicy)
+        defaults.removeObject(forKey: "rm.spicyMnemonics")  // setting removed in b6
         studyOrderMode = StudyOrderMode(rawValue: defaults.string(forKey: Keys.order) ?? "") ?? .byRoot
         pinnedRoot = defaults.string(forKey: Keys.pinnedRoot)
         loadCards()
@@ -363,7 +361,6 @@ final class AppModel: ObservableObject {
         sundayReviewOnly = false
         selectedTiers = [1, 2, 3, 4]
         placementDone = false
-        spicyMnemonics = false
         studyOrderMode = .byRoot
         pinnedRoot = nil
         refreshToday()

@@ -136,13 +136,6 @@ final class AppModelTests: XCTestCase {
         XCTAssertFalse(StudySession(model: m, kind: .extraNew(1)).isToday)
     }
 
-    func testSpicyMnemonicsOffByDefaultAndReset() {
-        let m = makeModel()
-        XCTAssertFalse(m.spicyMnemonics)
-        m.spicyMnemonics = true
-        m.resetAll()
-        XCTAssertFalse(m.spicyMnemonics)
-    }
 
     func testTierProgressAndStreak() {
         let m = makeModel()

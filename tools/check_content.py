@@ -37,8 +37,7 @@ for w in c["words"] + loose:
     if not (w["ipaUS"] and w["ipaUK"]): p.append(f"{w['id']}: missing IPA")
     if w["tier"] not in tiers: p.append(f"{w['id']}: tier {w['tier']}")
 for w in c["words"] + loose:
-    sp = w.get("spicyMnemonic")
-    if sp is not None and (not isinstance(sp, str) or not sp.strip()): p.append(f"{w['id']}: empty spicyMnemonic")
+    if "spicyMnemonic" in w: p.append(f"{w['id']}: spicyMnemonic must not ship (removed in b6)")
 for w in loose:
     if w["morphemes"] or w["rootId"]: p.append(f"{w['id']}: no-root word carries morphemes/root")
 for r in c["roots"]:
@@ -54,5 +53,5 @@ for x in p: print("check_content:", x)
 tc = {t: sum(1 for w in c['words'] + loose if w['tier'] == t) for t in sorted(tiers)}
 print(f"check_content: {len(c['words'])} root words + {len(loose)} no-root = {len(ids)}; roots {len(c['roots'])}; "
       f"prefixes {sum(a['kind']=='prefix' for a in c['affixes'])}; suffixes {sum(a['kind']=='suffix' for a in c['affixes'])}; "
-      f"paragraphs {len(c['paragraphs'])}; spicy {sum(1 for w in c['words'] + loose if w.get('spicyMnemonic'))}; tiers {tc}; problems {len(p)}")
+      f"paragraphs {len(c['paragraphs'])}; tiers {tc}; problems {len(p)}")
 sys.exit(1 if p else 0)

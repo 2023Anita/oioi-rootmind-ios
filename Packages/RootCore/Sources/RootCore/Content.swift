@@ -139,8 +139,6 @@ public struct Word: Codable, Sendable, Hashable, Identifiable {
     public var tags: [String]
     public var packs: [String]
     public var sources: [String: String]
-    /// Optional 辣味记巧 (18+, adult-humour mnemonic). Absent in most words; shown only when the learner turns it on.
-    public var spicyMnemonic: String?
 }
 
 public struct Paragraph: Codable, Sendable, Hashable, Identifiable {
@@ -173,7 +171,6 @@ public enum ContentValidator {
             if !w.rootId.isEmpty || !w.morphemes.isEmpty { p.append("\(w.id): loose word with a root split") }
             if !w.example.en.lowercased().contains(w.word.lowercased()) { p.append("\(w.id): example lacks the word") }
             if w.example.zh.isEmpty || w.meaning.isEmpty || w.mnemonic.text.isEmpty { p.append("\(w.id): empty field") }
-            if let sp = w.spicyMnemonic, sp.trimmingCharacters(in: .whitespaces).isEmpty { p.append("\(w.id): empty spicy mnemonic") }
             if w.ipaUS.isEmpty || w.ipaUK.isEmpty { p.append("\(w.id): missing IPA") }
             if !tierLevels.contains(w.tier) { p.append("\(w.id): tier \(w.tier)") }
         }
@@ -185,7 +182,6 @@ public enum ContentValidator {
             for m in w.morphemes where m.kind != .link && (m.meaning ?? "").isEmpty { p.append("\(w.id): '\(m.text)' has no meaning") }
             if !w.example.en.lowercased().contains(w.word.lowercased()) { p.append("\(w.id): example lacks the word") }
             if w.example.zh.isEmpty || w.meaning.isEmpty || w.mnemonic.text.isEmpty { p.append("\(w.id): empty field") }
-            if let sp = w.spicyMnemonic, sp.trimmingCharacters(in: .whitespaces).isEmpty { p.append("\(w.id): empty spicy mnemonic") }
             if w.ipaUS.isEmpty || w.ipaUK.isEmpty { p.append("\(w.id): missing IPA") }
             if !tierLevels.contains(w.tier) { p.append("\(w.id): tier \(w.tier)") }
             for pk in w.packs where !packIds.contains(pk) { p.append("\(w.id): pack \(pk)") }

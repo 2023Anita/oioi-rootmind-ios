@@ -7,7 +7,7 @@ final class StudyOrderTests: XCTestCase {
              morphemes: root.isEmpty ? [] : [Morpheme(text: w, kind: .root, meaning: "根")],
              derivation: "", mnemonic: Mnemonic(text: "记", homophone: false),
              example: Example(en: w, zh: "例", subject: "s"), ipaUS: "/x/", ipaUK: "/x/", accentDiffers: false,
-             tier: tier, freqRank: freq, tags: [], packs: [], sources: [:], spicyMnemonic: nil)
+             tier: tier, freqRank: freq, tags: [], packs: [], sources: [:])
     }
 
     private func root(_ id: String, _ words: [Word]) -> Root {

@@ -119,17 +119,6 @@ struct WordCardView: View {
                 }
             }
             Text(word.mnemonic.text).font(.system(size: 14)).foregroundStyle(Theme.ink).lineSpacing(4)
-            if model.spicyMnemonics, let spicy = word.spicyMnemonic, !spicy.isEmpty {
-                Divider().padding(.vertical, 4)
-                HStack(spacing: 6) {
-                    Text("🌶 辣味记巧").font(.system(size: 12, weight: .bold)).foregroundStyle(Theme.red)
-                    Text("18+").font(.system(size: 10, weight: .bold)).foregroundStyle(Theme.red)
-                        .padding(.horizontal, 5).padding(.vertical, 1)
-                        .overlay(Capsule().strokeBorder(Theme.red.opacity(0.5), lineWidth: 1))
-                }
-                Text(spicy).font(.system(size: 14)).foregroundStyle(Theme.ink).lineSpacing(4)
-                    .accessibilityIdentifier("card.spicy")
-            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .card()

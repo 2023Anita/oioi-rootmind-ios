@@ -23,20 +23,6 @@ struct SettingsView: View {
                     }
                     .accessibilityIdentifier("settings.order")
                 }
-                Section {
-                    Toggle(isOn: $model.spicyMnemonics) {
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text("🌶 辣味记巧")
-                            Text("成人向搞笑记忆，18+").font(.caption).foregroundStyle(Theme.sub)
-                        }
-                    }
-                    .tint(Theme.coral)
-                    .accessibilityIdentifier("settings.spicy")
-                } header: {
-                    Text("记巧")
-                } footer: {
-                    Text("打开后，有辣味记巧的词会在正常记巧下面多显示一条。默认关闭。")
-                }
                 Section("学习计划") {
                     Stepper(value: $model.baseline, in: 10...100, step: 5) {
                         VStack(alignment: .leading) {

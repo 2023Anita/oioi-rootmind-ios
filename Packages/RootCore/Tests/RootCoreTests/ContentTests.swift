@@ -99,23 +99,6 @@ final class ContentTests: XCTestCase {
 }
 
 final class LeanFlowTests: XCTestCase {
-    func testSpicyMnemonicIsOptional() throws {
-        var c = try ContentTests.bundle()
-        // content-3500 ships a 辣味记巧 for (almost) every word; the field stays optional.
-        let withSpicy = c.allWords.filter { !($0.spicyMnemonic ?? "").isEmpty }.count
-        XCTAssertGreaterThanOrEqual(Double(withSpicy), Double(c.allWords.count) * 0.9)
-        // A word with the field and one without both round-trip and validate.
-        c.words[0].spicyMnemonic = "测试用"
-        c.words[1].spicyMnemonic = nil
-        let data = try JSONEncoder().encode(c)
-        let back = try ContentBundle.decode(data)
-        XCTAssertEqual(back.words[0].spicyMnemonic, "测试用")
-        XCTAssertNil(back.words[1].spicyMnemonic)
-        XCTAssertEqual(ContentValidator.problems(back), [])
-        c.words[0].spicyMnemonic = "  "
-        XCTAssertFalse(ContentValidator.problems(c).isEmpty)
-    }
-
     func testNoPlaceholderAffixMeanings() throws {
         let c = try ContentTests.bundle()
         let lib = AffixLibrary.entries(c)
@@ -159,7 +142,6 @@ final class LooseWordsTests: XCTestCase {
     static let sample = """
     {"id": "tough", "word": "tough", "pos": "adj.", "meaning": "艰难的；坚韧的；强硬的", "rootId": "", "morphemes": [],
      "derivation": "", "mnemonic": {"text": "搭配记：a tough decision 艰难决定。", "homophone": false},
-     "spicyMnemonic": "嚼不动的牛排和嚼不动的老板，都叫 tough。",
      "example": {"en": "Lichens are tough organisms that can survive on bare rock.", "zh": "地衣是坚韧的生物，能在裸岩上生存。", "subject": "生物"},
      "ipaUS": "ˈtʌf", "ipaUK": "ˈtʌf", "accentDiffers": false, "tier": 1, "freqRank": 1012,
      "tags": ["cet4", "toefl"], "packs": [], "sources": {"ipaUS": "CMUdict", "ipaUK": "Britfone"}}
@@ -184,7 +166,6 @@ final class LooseWordsTests: XCTestCase {
         let tough = c.looseWords[0]
         XCTAssertTrue(tough.isLoose)
         XCTAssertFalse(c.words[0].isLoose)
-        XCTAssertEqual(tough.spicyMnemonic, "嚼不动的牛排和嚼不动的老板，都叫 tough。")
         XCTAssertEqual(ContentValidator.problems(c), [])
         XCTAssertEqual(c.allWords.count, old.words.count + 1)
         XCTAssertEqual(c.word("tough")?.tier, 1)
