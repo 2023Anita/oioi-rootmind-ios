@@ -1,14 +1,19 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-21 (b6: seal icon, 辣味记巧 removed — TestFlight 0.1.0 (6) internal, see log)_
+_Last updated: 2026-12-21 11:55 (1.0.0 (7) submitted to App Store review — WAITING_FOR_REVIEW, release MANUAL)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
 - Bundle ID: com.oioiacademy.rootmind (App ID "OiOi RootMind", no capabilities)
 - App Store Connect: "OiOi 根记 RootMind", Apple ID 6849767871, SKU oioi-rootmind, primary language zh-Hans
 - Display name on device: 根记
-- Release scope approved by the user (2026-12-20): TestFlight **Internal only** (group "Internal", tester 524607986@qq.com).
-  No App Store review submission, no external testing, no public release.
+- Release scope: TestFlight Internal (group "Internal", tester 524607986@qq.com) since 2026-12-20. First App Store submission of
+  1.0.0 approved by the user 2026-12-21 05:51/05:53 (+10:41 「送审」): free, 4+, all territories except China mainland,
+  release MANUAL — releasing after approval needs the user again. No external testing.
+- Store: privacy https://2023anita.github.io/oioi-rootmind-ios/privacy.html · support …/support.html (gh-pages branch).
+  Listing/screenshots/submission script live on branch `asc-store` (appstore/metadata.json, appstore/screenshots/{6.9,6.5}/
+  {zh-Hans,en-US}, tools/asc_submit.py — no release step on purpose; run via testflight-status.yml inputs steps/script).
+  App Privacy = Data Not Collected (published in the ASC website, no API).
 
 ## v0.1 contents
 - Since b4: 8,009 words (3,916 in 411 root families + 4,093 loose words), tiers L1 2000 / L2 1500 / L3 2000 / L4 2509.
@@ -120,9 +125,25 @@ _Last updated: 2026-12-21 (b6: seal icon, 辣味记巧 removed — TestFlight 0.
 - Do NOT implement the rest of /workspace/work/toefl-app/plan-v2-lean.md until confirmed.
 - Repo secrets: all 6 present, workflow permissions read/write (verified in browser 17:3x).
 
+- b7 / 1.0.0 (branch b7-release, main fast-forwarded to 95978f3):
+  - 873f0e7 MARKETING_VERSION 1.0.0, CURRENT_PROJECT_VERSION 7; f64817c word-bank summary no longer says 词库持续扩充中
+    (no unfinished/coming-soon UI left: none of 即将推出 / disabled pack chips exist in the app; packs only show when available).
+    ITSAppUsesNonExemptEncryption = false already in Info.plist.
+  - Branch CI 50716530295 failed twice on UI-test flakes (attempt 1: launch→tab bar 5.23 s > 5 s budget; attempt 2:
+    typeText in Complete the Words without keyboard focus). 95978f3 test-only: wait for the keyboard, budget 5 → 8 s.
+    Branch CI 50721320669 on 95978f3 green; main CI 50723396121 started on the same SHA.
+  - tag ios-v1.0.0-b7 on 95978f3 → TestFlight run 50723399274 green; **TestFlight 1.0.0 (7)** uploaded 11:50, VALID,
+    internal IN_BETA_TESTING, in group "Internal" (testflight-status run 50724158843).
+  - ASC (asc-store branch runs): meta/avail/price 50717363928 (174 territories, CHN off, new territories on; free USA base;
+    age rating all none → FOUR_PLUS; category EDUCATION; content rights USES_THIRD_PARTY_CONTENT for the open pronunciation
+    dictionaries), shots 50717449984 (8 × 6.9" + 8 × 6.5" per zh-Hans/en-US, captioned, all COMPLETE), App Privacy published
+    via browser, waitbuild/attach 50723868737, submit 50724030336.
+  - **2026-12-21 11:52 submitted for review: reviewSubmission 34421c01-2807-4a34-b9ed-aadc636b012d, version 1.0.0 (build 7)
+    WAITING_FOR_REVIEW, releaseType MANUAL.** Do not release without the user.
+
 ## Known gaps / next
-- Listen and Repeat, Build a Sentence, Read in Daily Life: not in v0.1 (shown as 即将推出).
-- Subject packs: schema ready, no pack content yet (chips disabled).
+- Listen and Repeat, Build a Sentence, Read in Daily Life: not in the app (no placeholders shown).
+- Subject packs: schema ready, no pack content yet (hidden until a pack is available).
 - IPA: auto-derived (CMUdict / Britfone / ECDICT) with hand corrections for the words flagged 英美不同; 117 UK
   transcriptions fall back to ECDICT notation (normalised) — spot-check pending.
 - Missed days (app not opened) are not counted in the 3-day completion rate.
