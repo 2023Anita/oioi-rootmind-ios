@@ -35,7 +35,7 @@ final class RootMindUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["今日计划"].waitForExistence(timeout: 15))
         let t5 = Date()
         print("RootMind-timing: launch() \(ms(t0, t1)) ms · launched→tab bar \(ms(t1, t2)) ms · 词根 \(ms(t2, t3)) ms · 我的 \(ms(t3, t4)) ms · 今日 \(ms(t4, t5)) ms")
-        XCTAssertLessThan(t2.timeIntervalSince(t1), 5, "launched→tab bar")
+        XCTAssertLessThan(t2.timeIntervalSince(t1), 8, "launched→tab bar")  // 2.4–2.9 s typical; 5.2 s once on a slow runner (b7)
         // A tab or segment tap includes XCUITest's own idle waits and a snapshot (4–7.5 s on the Intel CI simulator in
         // run 50660325943, even for 今日), so each gets 15 s: a hang shows up as 60 s+, a slow runner does not flake.
         XCTAssertLessThan(t3.timeIntervalSince(t2), 15, "词根 tab")
@@ -205,6 +205,8 @@ final class RootMindUITests: XCTestCase {
         shot(app, "10-session-finale", dir)
         finale.tap()
         XCTAssertTrue(app.staticTexts["cloze.status"].waitForExistence(timeout: 5))
+        // The cloze field takes focus on appear; wait for the keyboard so typeText never races the focus (CI flake b7).
+        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 15))
         app.typeText("cess")
         app.typeText("ac")
         shot(app, "4-complete-the-words", dir)
