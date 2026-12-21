@@ -1,7 +1,17 @@
-# Manual: check TestFlight processing state, make sure the newest VALID build is in the internal group "Internal".
+# Manual: TestFlight internal group / build status (asc_testflight.py), and on the asc-store branch the
+# App Store listing / submission steps (tools/asc_submit.py; owner-approved first submission 2026-12-21, MANUAL release).
 name: TestFlight status (internal)
 on:
   workflow_dispatch:
+    inputs:
+      steps:
+        description: "asc_testflight.py steps (group,status) or asc_submit.py steps"
+        required: false
+        default: "group,status"
+      script:
+        description: "asc_testflight.py or asc_submit.py"
+        required: false
+        default: "asc_testflight.py"
 permissions:
   contents: read
 jobs:
@@ -14,4 +24,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip3 install --quiet pyjwt cryptography requests
-      - run: python3 tools/asc_testflight.py group,status
+      - run: python3 -u "tools/${{ inputs.script || 'asc_testflight.py' }}" "${{ inputs.steps || 'group,status' }}"
