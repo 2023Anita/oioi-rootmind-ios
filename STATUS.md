@@ -1,6 +1,6 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-21 09:05 (TestFlight 0.1.0 (5) internal)_
+_Last updated: 2026-12-21 (b6: seal icon, 辣味记巧 removed — TestFlight 0.1.0 (6) internal, see log)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
@@ -11,8 +11,9 @@ _Last updated: 2026-12-21 09:05 (TestFlight 0.1.0 (5) internal)_
   No App Store review submission, no external testing, no public release.
 
 ## v0.1 contents
-- Since b4: 8,009 words (3,916 in 411 root families + 4,093 loose words), tiers L1 2000 / L2 1500 / L3 2000 / L4 2509;
-  辣味记巧 (18+, off by default). b1–b3: 497 words / 42 roots / 12 Complete-the-Words paragraphs.
+- Since b4: 8,009 words (3,916 in 411 root families + 4,093 loose words), tiers L1 2000 / L2 1500 / L3 2000 / L4 2509.
+  辣味记巧 removed from the app in b6 (user 2026-12-21 09:39); the source column in content/words/* stays, not shipped.
+  App icon since b6: hand-drawn baby seal (hachimaki, reading a book, indigo seigaiha, red oioi seal). b1–b3: 497 words / 42 roots / 12 Complete-the-Words paragraphs.
 - Study card, FSRS-5 (Swift port, tests), dynamic daily quota (tests), word-family linkage, root tree, Complete the Words,
   word bank + placement test, curve/stats, settings (baseline, exam date, retention, accent, Sunday review-only, reset,
   credits, ETS disclaimer). SwiftData store, PrivacyInfo.xcprivacy, ITSAppUsesNonExemptEncryption = false.
@@ -93,6 +94,20 @@ _Last updated: 2026-12-21 09:05 (TestFlight 0.1.0 (5) internal)_
   - tag ios-v0.1.0-b5 on eb7ba00 → TestFlight run 50703786679 green; **TestFlight 0.1.0 (5)** uploaded 08:59, processing
     VALID, internal IN_BETA_TESTING, in group "Internal" (id 7e598c8b…). External READY_FOR_BETA_SUBMISSION = never
     submitted. Confirmed by testflight-status run 50704678393 (09:0x).
+- b6 (branch b6-seal-icon, main fast-forwarded to 9d7771d):
+  - ec04d7f app icon = user's chosen seal art (/workspace/work/toefl-app/logo-v2/seal-1-book.png) normalised to 1024 RGB,
+    no alpha, full-bleed (tools/make_icon.py now flattens/normalises art; ART_LICENSE updated). No old tree logo was used
+    in-app (launch placeholder is text; 词根 tab uses the SF Symbol "tree") → no in-app logo swap needed.
+  - 9d7771d 辣味记巧 removed (user 09:39): 我的 toggle + 18+ label, card section, -uitest-spicy, AppModel.spicyMnemonics
+    (stale rm.spicyMnemonics default cleared at launch), Word.spicyMnemonic, spicy unit/UI tests and the spicy screenshot
+    pass; screenshots now 6-settings / 12-card-root. build_content.py parses but no longer emits the column; check_content
+    rejects spicyMnemonic in the JSON (0 problems, 8,009 words); JSON byte-identical to a fresh build. 正经记巧 unchanged.
+  - Runs: branch CI 50707808779 (ec04d7f) cancelled by the next push; branch CI 50709340770 on 9d7771d green;
+    main CI 50711574152 on 9d7771d green; Screenshots 50711587617 green (screenshots branch 894139c; reviewed, no
+    辣味/18+ anywhere; copies + home-screen icon preview in /workspace/work/toefl-app/v06-shots/).
+  - tag ios-v0.1.0-b6 on 9d7771d → TestFlight run 50714047707 green; **TestFlight 0.1.0 (6)** uploaded 10:28, processing
+    VALID, internal IN_BETA_TESTING, in group "Internal" (id 7e598c8b…). External READY_FOR_BETA_SUBMISSION = never
+    submitted. Confirmed by testflight-status run 50714776134 (10:31).
 - Known flake (open): intermittent CI-only main-thread hang on a tab/segment switch after the affix lists (b4: 前缀
   segment in Screenshots run 50660333229; b5: 我的 tab in CI run 50690179898). Not reproduced in 4 other full runs.
 - Content nit: two roots share the id 'pot' (能够；有力 / 罐) with the same 4 words — split or merge in content.
