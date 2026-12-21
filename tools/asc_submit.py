@@ -10,6 +10,7 @@ Steps (argv, comma separated):
   meta     version 1.0.0 (copyright, MANUAL release, build), categories, age rating, content rights,
            app-info + version localizations (zh-Hans, en-US), review details
   shots    replace the 6.9" iPhone (APP_IPHONE_67) and 13" iPad (APP_IPAD_PRO_3GEN_129) screenshots in every locale
+  rename   change the editable (never released) version's versionString to META["version"] (1.0.0 → 1.0.1, owner 2026-12-21 12:57)
   cancel   cancel the open review submission (Remove from Review) and wait until editable
   submit   create a review submission with the version and submit it for review
   avail    make the app available everywhere except China mainland (creates the availability if none)
@@ -318,6 +319,22 @@ def step_cancel(aid):
             return
         time.sleep(15)
     sys.exit("Version did not become editable in 10 minutes")
+
+
+def step_rename(aid):
+    """Rename the editable, never-released version to META["version"] (keeps its metadata, screenshots and settings)."""
+    v = version(aid)
+    st = v["attributes"].get("appVersionState") or v["attributes"].get("appStoreState")
+    if v["attributes"]["versionString"] == META["version"]:
+        print(f"Version already {META['version']} ({st})")
+        return
+    if st not in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "READY_FOR_REVIEW", "REJECTED", "METADATA_REJECTED"):
+        sys.exit(f"Version {v['attributes']['versionString']} is {st}, not editable — run cancel first")
+    r = call("PATCH", f"/v1/appStoreVersions/{v['id']}", {"data": {"type": "appStoreVersions", "id": v["id"],
+             "attributes": {"versionString": META["version"]}}})
+    if not r:
+        sys.exit("Rename failed (see error above)")
+    print(f"RENAMED version {v['id']} -> {r['data']['attributes']['versionString']} release={r['data']['attributes'].get('releaseType')}")
 
 
 def step_submit(aid):
