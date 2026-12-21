@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Normalises the RootMind app icon art for App Store / Xcode: 1024x1024, RGB, no alpha, full-bleed square
-(iOS applies the rounded mask itself). Since b6 the icon is a hand-drawn baby seal (hachimaki, reading a book)
-on indigo seigaiha with a red 'oioi' seal — OiOi character art, all rights reserved (see ART_LICENSE.md).
+(iOS applies the rounded mask itself). Since 1.0.1 (8) the icon is a hand-drawn baby seal with round glasses hugging
+a big pencil, riding a wave under a full moon on indigo seigaiha, with a red 'oioi' seal (b6–b7: the seal reading a
+book) — OiOi character art, all rights reserved (see ART_LICENSE.md).
 usage: make_icon.py SOURCE.png [OUT.png]   (OUT defaults to the AppIcon set)"""
 from PIL import Image
 import sys
