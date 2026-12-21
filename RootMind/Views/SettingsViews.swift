@@ -111,7 +111,7 @@ struct WordBankView: View {
                     }
                     ProgressView(value: Double(min(model.totalWordCount, model.targetWordCount)), total: Double(max(model.targetWordCount, 1)))
                         .tint(Theme.coral)
-                    Text("词库持续扩充中，新词随更新自动加入。已选 \(selected) 词 · 按每天约 \(daily) 个，约 \(Int((Double(model.remainingNewCount) / Double(daily)).rounded(.up))) 天学完已收录部分。")
+                    Text("已选 \(selected) 词 · 按每天约 \(daily) 个新词，约 \(Int((Double(model.remainingNewCount) / Double(daily)).rounded(.up))) 天学完。")
                         .font(.system(size: 12)).foregroundStyle(Theme.sub)
                 }
                 .card()
