@@ -1,6 +1,6 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-21 03:15 (TestFlight 0.1.0 (4) internal)_
+_Last updated: 2026-12-21 09:05 (TestFlight 0.1.0 (5) internal)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
@@ -69,6 +69,33 @@ _Last updated: 2026-12-21 03:15 (TestFlight 0.1.0 (4) internal)_
   the tag, green; **TestFlight 0.1.0 (4)** uploaded 03:05, processing VALID, internal IN_BETA_TESTING, in group
   "Internal" (id 7e598c8b…). External READY_FOR_BETA_SUBMISSION = never submitted. Confirmed by testflight-status run
   50667758230 (03:10).
+- b5 (branch b5-spicy, main fast-forwarded to eb7ba00):
+  - 辣味记巧 v2: content/words/* last column + content/SPICY-V2-STYLE.md taken from branch spicy-v2 (a247138); JSON
+    regenerated with main's tools/build_content.py (affix fixes kept): spicy 8009/8009, tiers 2000/1500/2000/2509,
+    check_content 0 problems; JSON diff vs b4 = spicyMnemonic lines only. Toggle still default OFF, 18+ label.
+  - b5-render-cost (5e03caa) merged: hairline borders on list rows/tiles, card shadow on the background shape only.
+  - 学习顺序 (user 07:36): RootCore StudyOrder.swift — StudyOrderMode byRoot (default) / byTier / shuffled, StudyPlan
+    (families: most L1 words then best freqRank; within a family the base form = shortest word of its top tier first,
+    then tier, freqRank; loose words by freqRank; 按级别 order L1→L4 with families together and loose interleaved; a root
+    id listed twice in content — 'pot' — counts once), Planner.newWords(mode:…) (按词根: pinned root, then started
+    families, then plan order; loose words take every 5th slot, either side fills in when the other runs out; 乱序:
+    SplitMix64 seeded by FNV-1a of the study-day key, stable all day), Planner.currentFamily. Tests: StudyOrderTests (7)
+    + AppModelTests.testStudyOrderModesAndStartWithRoot. AppModel: studyOrderMode / pinnedRoot in UserDefaults
+    (rm.studyOrder, rm.pinnedRoot), memo key = mode:count and memo cleared on mode/pin change, reset restores 按词根.
+    UI: 我的 › 学习顺序, Today 学习顺序 row (current root + learned/total, opens the setting as a sheet), root page
+    「从这个根开始背」 (shows "✓ 按词根顺序正在背这个根" when it is the current family).
+  - UI-test-only launch arg -uitest-spicy; screenshots 14-card-back-spicy, 15-card-noroot-spicy, 16-today-root-progress,
+    17-study-order (copies in /workspace/work/toefl-app/v05-shots/).
+  - Runs: branch CI 50690179898 on 8504c68 failed once — testCaptureScreenshots hung after tapping 我的 from the 后缀 list
+    (event loop never idle, UI query time-outs; same test passed in Screenshots run 50690217965 on that commit).
+    Rerun cancelled by the 学习顺序 push. core-linux failures on f254389/ffc5476 were new-test bugs (fixed).
+    Branch CI 50697049250 on eb7ba00 green; main CI 50700769475 green; Screenshots 50700804364 green (main eb7ba00).
+  - tag ios-v0.1.0-b5 on eb7ba00 → TestFlight run 50703786679 green; **TestFlight 0.1.0 (5)** uploaded 08:59, processing
+    VALID, internal IN_BETA_TESTING, in group "Internal" (id 7e598c8b…). External READY_FOR_BETA_SUBMISSION = never
+    submitted. Confirmed by testflight-status run 50704678393 (09:0x).
+- Known flake (open): intermittent CI-only main-thread hang on a tab/segment switch after the affix lists (b4: 前缀
+  segment in Screenshots run 50660333229; b5: 我的 tab in CI run 50690179898). Not reproduced in 4 other full runs.
+- Content nit: two roots share the id 'pot' (能够；有力 / 罐) with the same 4 words — split or merge in content.
 - Known flake: the Screenshots workflow (single test, separate runner) still hung once at the 前缀 segment switch on
   0392cf8 (run 50660333229; it passed on 4bb711f run 50657836375 and inside CI runs 50660325943/50664058430). Suspected
   cause: 40+ blurred shadow layers rendered in software on the GPU-less CI simulator. Candidate fix on branch
