@@ -1,13 +1,13 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-21 11:55 (1.0.0 (7) submitted to App Store review — WAITING_FOR_REVIEW, release MANUAL)_
+_Last updated: 2026-12-21 13:30 (1.0.1 (8): 易混词 + moon-seal icon; TestFlight Internal; 1.0.0 (7) withdrawn, version renamed 1.0.1, resubmitted with build 8 — WAITING_FOR_REVIEW, release MANUAL)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
 - Bundle ID: com.oioiacademy.rootmind (App ID "OiOi RootMind", no capabilities)
 - App Store Connect: "OiOi 根记 RootMind", Apple ID 6849767871, SKU oioi-rootmind, primary language zh-Hans
 - Display name on device: 根记
-- Release scope: TestFlight Internal (group "Internal", tester 524607986@qq.com) since 2026-12-20. First App Store submission of
+- Release scope (current: 1.0.1 (8) in review, see b8): TestFlight Internal (group "Internal", tester 524607986@qq.com) since 2026-12-20. First App Store submission of
   1.0.0 approved by the user 2026-12-21 05:51/05:53 (+10:41 「送审」): free, 4+, all territories except China mainland,
   release MANUAL — releasing after approval needs the user again. No external testing.
 - Store: privacy https://2023anita.github.io/oioi-rootmind-ios/privacy.html · support …/support.html (gh-pages branch).
@@ -138,7 +138,30 @@ _Last updated: 2026-12-21 11:55 (1.0.0 (7) submitted to App Store review — WAI
     age rating all none → FOUR_PLUS; category EDUCATION; content rights USES_THIRD_PARTY_CONTENT for the open pronunciation
     dictionaries), shots 50717449984 (8 × 6.9" + 8 × 6.5" per zh-Hans/en-US, captioned, all COMPLETE), App Privacy published
     via browser, waitbuild/attach 50723868737, submit 50724030336.
-  - **2026-12-21 11:52 submitted for review: reviewSubmission 34421c01-2807-4a34-b9ed-aadc636b012d, version 1.0.0 (build 7)
+  - 2026-12-21 11:52 submitted for review: reviewSubmission 34421c01-2807-4a34-b9ed-aadc636b012d, version 1.0.0 (build 7).
+    Withdrawn 13:27 (user 12:57) and replaced by 1.0.1 (8), see b8.
+
+- b8 / 1.0.1 (branch b8-confusables; user 2026-12-21 12:19 confusables → TestFlight Internal; 12:55 icon; 12:57 resubmit):
+  - Confusables branch (54b230f, add-only) merged onto main 376753a (d92db6d). tools/build_confusables.py --app writes the
+    bundled RootMind/Resources/rootmind-confusables.json (compact, 268 KB): 875 groups, 1,798 of 8,009 bank words covered,
+    80 outside partners (inBank false), 8 groups with examples. tools/check_confusables.py (bank cross-check) + CI content
+    step (rebuild + cmp + check). RootCore Confusables.swift: ConfusableLibrary / ConfusableGroup.ordered(for:) /
+    ConfusableIndex / ConfusableValidator; ConfusableTests (3). PreparedContent loads it off main next to the word bank.
+  - Card back: 「⚖️ 易混词」 card after the example — per group the 口诀, then this word (bold) and partners with the
+    区分点 and italic example when present; in-bank partner = coral "word ›" button opening its card (sheet, stacks);
+    outside partners grey plain text; hidden when the word has none. No settings. UI-test-only launch arg
+    -uitest-word ID opens a word sheet; testConfusablesOnCardBack (arouse → rouse; spectrum has no section).
+  - 137da35 app icon = seal-3-moon (seal with glasses hugging a pencil on a wave under the moon), via make_icon.py.
+  - MARKETING_VERSION 1.0.1, CURRENT_PROJECT_VERSION 8.
+  - Runs: branch CI 50727728851 on 7319b46 green first try (screenshots 18/19 reviewed); branch CI 50731604775 on 137da35
+    green (testConfusablesOnCardBack passed, 7 UI + 12 app unit tests). main fast-forwarded to 137da35 (main CI 50734227099).
+  - tag ios-v1.0.1-b8 on 137da35 → TestFlight run 50734229419 green; **TestFlight 1.0.1 (8)** uploaded 13:23, VALID,
+    internal IN_BETA_TESTING, in group "Internal", external READY_FOR_BETA_SUBMISSION (never submitted) —
+    testflight-status run 50735120948. Shots + icon previews: /workspace/work/toefl-app/v08-shots/.
+  - Resubmission (user 12:57), asc-store d3750da (new `rename` step; metadata.json version 1.0.1 build 8): waitbuild
+    50734833404; cancel,rename,attach,check 50735296594 (34421c01 → COMPLETE/withdrawn, version 2bea00c9 renamed
+    1.0.0 → 1.0.1, build 8 attached, metadata/screenshots/4+ unchanged); submit,check 50735537279.
+  - **2026-12-21 13:29 submitted for review: reviewSubmission 2168b2d7-7b72-489f-947c-306b05a949b6, version 1.0.1 (build 8)
     WAITING_FOR_REVIEW, releaseType MANUAL.** Do not release without the user.
 
 ## Known gaps / next
