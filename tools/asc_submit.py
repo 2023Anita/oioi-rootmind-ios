@@ -482,6 +482,21 @@ def step_attach(aid):
     print("Version build now:", vb and vb.get("data") and vb["data"]["attributes"]["version"])
 
 
+def step_release(aid):
+    d = call("GET", f"/v1/apps/{aid}/appStoreVersions?filter[platform]=IOS&limit=10")
+    vs = [v for v in d["data"] if (v["attributes"].get("appVersionState") or v["attributes"].get("appStoreState")) == "PENDING_DEVELOPER_RELEASE"]
+    if not vs:
+        sys.exit("No version in PENDING_DEVELOPER_RELEASE")
+    v = vs[0]
+    print("Releasing", v["attributes"]["versionString"], v["id"])
+    r = call("POST", "/v1/appStoreVersionReleaseRequests",
+             {"data": {"type": "appStoreVersionReleaseRequests",
+                       "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": v["id"]}}}}})
+    print("RELEASE request", r is not None)
+    v2 = call("GET", f"/v1/appStoreVersions/{v['id']}")
+    print("State now:", v2["data"]["attributes"].get("appVersionState"), v2["data"]["attributes"].get("appStoreState"))
+
+
 if __name__ == "__main__":
     steps = (sys.argv[1] if len(sys.argv) > 1 else "check").split(",")
     a = app()
