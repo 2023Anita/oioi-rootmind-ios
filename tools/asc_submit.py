@@ -112,6 +112,7 @@ def step_check(aid):
         want = META["locales"].get(a["locale"], {})
         print("VersionLoc", a["locale"], "promo_matches", a.get("promotionalText") == want.get("promotionalText"),
               "desc_matches", a.get("description") == want.get("description"), "desc", len(a.get("description") or ""), "kw", a.get("keywords"), "support", a.get("supportUrl"), "shots", counts, states)
+        print("  whatsNew", a["locale"], repr(a.get("whatsNew")))
     rd = call("GET", f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail", quiet=True)
     print("ReviewDetail:", json.dumps((rd or {}).get("data", {}).get("attributes"), ensure_ascii=False)[:300] if rd and rd.get("data") else None)
     ar = call("GET", f"/v1/appInfos/{info['id']}/ageRatingDeclaration", quiet=True)
@@ -495,6 +496,28 @@ def step_release(aid):
     print("RELEASE request", r is not None)
     v2 = call("GET", f"/v1/appStoreVersions/{v['id']}")
     print("State now:", v2["data"]["attributes"].get("appVersionState"), v2["data"]["attributes"].get("appStoreState"))
+
+
+def step_whatsnew(aid):
+    """1.0.2+ (owner 2026-12-26 05:51 送审): set only whatsNew in every existing version localization of the editable
+    version, release type MANUAL; description/keywords/screenshots stay as copied from the previous version."""
+    v = version(aid)
+    st = v["attributes"].get("appVersionState") or v["attributes"].get("appStoreState")
+    if v["attributes"]["versionString"] != META["version"] or st != "PREPARE_FOR_SUBMISSION":
+        sys.exit(f"Editable version is {v['attributes']['versionString']} ({st}), expected {META['version']} PREPARE_FOR_SUBMISSION")
+    r = call("PATCH", f"/v1/appStoreVersions/{v['id']}", {"data": {"type": "appStoreVersions", "id": v["id"],
+             "attributes": {"releaseType": "MANUAL"}}})
+    print("releaseType ->", r and r["data"]["attributes"].get("releaseType"))
+    for l in call("GET", f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")["data"]:
+        loc = l["attributes"]["locale"]
+        wn = (META["locales"].get(loc) or {}).get("whatsNew")
+        if not wn:
+            print(f"ERROR no whatsNew text for locale {loc}")
+            FAILED.append(f"whatsNew {loc}")
+            continue
+        r = call("PATCH", f"/v1/appStoreVersionLocalizations/{l['id']}", {"data": {"type": "appStoreVersionLocalizations",
+                 "id": l["id"], "attributes": {"whatsNew": wn}}})
+        print(f"WHATSNEW {loc}:", (r["data"]["attributes"].get("whatsNew") if r else "FAILED"))
 
 
 if __name__ == "__main__":
