@@ -2163,3 +2163,36 @@ def jug(cv, it):
         yy = 40 - k * 22
         o.ink([(-40, yy), (-24 if k % 2 else -16, yy)], 0.5, overshoot=0)
     o.ink([(-40, y), (40, y)], 0.6, col="sky")
+
+
+@prim("owl")
+def owl(cv, it):
+    o = O(cv, it)
+    body = [(0, -50), (30, -42), (40, -10), (36, 26), (20, 48), (-20, 48), (-36, 26), (-40, -10), (-30, -42)]
+    o.fill(body, col=o.col or "gold", op=0.55)
+    o.ink(body, closed=True)
+    o.ink([(-30, -42), (-34, -60), (-16, -48)], 0.8, smooth=False)
+    o.ink([(30, -42), (34, -60), (16, -48)], 0.8, smooth=False)
+    for x in (-16, 16):
+        ring(o, (x, -22), 12, 0.8, fill="paper", op=0.95)
+        o.dot((x, -22), 5)
+    o.fill([(-5, -10), (5, -10), (0, 2)], col="red", op=0.9, smooth=False)
+    for y in (12, 24):
+        o.ink(C((0, y - 8), 16, 30, 150, 8), 0.4)
+    o.ink([(-12, 48), (-12, 56)], 0.7)
+    o.ink([(12, 48), (12, 56)], 0.7)
+
+
+@prim("lyre")
+def lyre(cv, it):
+    """Lyre: sound box at the bottom, two curved horns rising, a crossbar, strings."""
+    o = O(cv, it)
+    box = [(-34, 40), (34, 40), (40, 66), (-40, 66)]
+    o.fill(box, col="gold", op=0.6, smooth=False)
+    o.ink(box, closed=True, smooth=False)
+    for sg in (-1, 1):
+        arm = [(sg * 26, 42), (sg * 46, 10), (sg * 40, -30), (sg * 52, -66), (sg * 66, -80)]
+        o.ink(arm, 1.4)
+    o.ink([(-48, -52), (48, -52)], 1.1)
+    for x in (-24, -12, 0, 12, 24):
+        o.ink([(x, -52), (x, 42)], 0.45, col="red" if x == 0 else "ink", overshoot=0)

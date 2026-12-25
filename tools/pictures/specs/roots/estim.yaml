@@ -1,0 +1,10 @@
+id: estim
+kind: root
+meaning: 估价
+gloss: value
+idea: 用放大镜端详宝石，旁边挂着价签——估价
+items:
+  - {type: gem, at: [240, 340], scale: 2.2}
+  - {type: magnifier, at: [300, 290], scale: 1.7}
+  - {type: line, pts: [[300, 400], [360, 430], [400, 436]], w: 2.4}
+  - {type: tag, at: [450, 440], scale: 1.0, ang: -10}

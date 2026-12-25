@@ -1,0 +1,12 @@
+id: ton
+kind: root
+meaning: 雷击 → 震惊
+gloss: thunder
+idea: 一声炸雷劈下，人被震得目瞪口呆、眼冒金星——震惊
+items:
+  - {type: ground, y: 514, x: [80, 520], shadows: [[300, 60]]}
+  - {type: cloud, at: [300, 80], scale: 1.5, dark: true}
+  - {type: bolt, at: [400, 200], scale: 1.1}
+  - {type: person, hip: [300, 400], face: front, mood: surprise, hands: {l: [240, 300], r: [360, 300]}, feet: {l: [270, 510], r: [330, 510]}, bend: {l_arm: 1, r_arm: -1}}
+  - {type: star_sky, pts: [[250, 250], [350, 250], [300, 230]], r: 9}
+  - {type: effort, at: [300, 280], r: 44, angles: [-160, -20, 180, 0], len: 14}

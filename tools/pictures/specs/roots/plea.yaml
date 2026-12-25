@@ -1,0 +1,11 @@
+id: plea
+kind: root
+meaning: 诉求
+gloss: plea
+idea: 一个人跪在法官面前，双手合十诉求
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [470, 270], scale: 0.85, face: left, mood: calm, hands: {r: [420, 300], l: [450, 300]}, feet: {l: [470, 368], r: [460, 368]}, hat: ink}
+  - {type: box, at: [340, 300], size: [200, 170], depth: 26, faces: {front: red, top: gold}, opacity: {front: 0.45}}
+  - {type: gavel, at: [380, 274], scale: 0.6, ang: -30}
+  - {type: person, hip: [190, 414], lean: 6, face: right, look: -12, mood: sad, hands: {r: [262, 330], l: [256, 336]}, feet: {l: [120, 470], r: [248, 470]}, bend: {l_leg: 1, r_leg: 1, r_arm: 1, l_arm: 1}, scarf: red}

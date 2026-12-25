@@ -1,0 +1,12 @@
+id: diet
+kind: root
+meaning: 生活方式
+gloss: way of life
+idea: 一碗蔬菜、一个苹果、按时的钟和跑步的人——生活方式、饮食
+items:
+  - {type: ground, y: 470, x: [60, 540]}
+  - {type: bowl, at: [180, 410], scale: 1.3}
+  - {type: sprout, at: [180, 360], scale: 0.5, stage: 1, seed: false}
+  - {type: ball, at: [300, 444], r: 24}
+  - {type: clock, at: [440, 180], scale: 0.9}
+  - {type: person, hip: [430, 400], scale: 0.62, lean: 20, face: right, mood: happy, hands: {l: [460, 360], r: [400, 380]}, feet: {l: [400, 468], r: [460, 456]}, scarf: red}

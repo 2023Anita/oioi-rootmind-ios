@@ -1,0 +1,9 @@
+id: summ
+kind: root
+meaning: 最高；总和
+gloss: highest
+idea: 高山最高的山顶上一颗星——最高、顶点
+items:
+  - {type: mountain, at: [300, 360], scale: 2.8}
+  - {type: star, at: [328, 170], r: 30}
+  - {type: arrow, pts: [[110, 420], [150, 300], [240, 200]], w: 5}

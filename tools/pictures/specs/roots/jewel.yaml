@@ -1,0 +1,10 @@
+id: jewel
+kind: root
+meaning: 宝石
+gloss: gem
+idea: 闪闪发光的宝石
+items:
+  - {type: gem, at: [300, 290], scale: 3.0}
+  - {type: gem, at: [130, 430], scale: 0.8, col: sky}
+  - {type: gem, at: [470, 430], scale: 0.8, col: gold}
+  - {type: effort, at: [300, 290], r: 140, angles: [-160, -120, -60, -20], len: 22, col: gold}

@@ -1,0 +1,10 @@
+id: hold
+kind: root
+meaning: 握；持
+gloss: hold
+idea: 一只手紧紧握住一根绳子——握、持
+items:
+  - {type: rope, pts: [[300, 50], [300, 300], [300, 560]], thick: 14}
+  - {type: hand, at: [300, 360], scale: 1.3, curl: 0.55}
+  - {type: rope, pts: [[300, 240], [300, 300]], thick: 14}
+  - {type: effort, at: [300, 330], r: 90, angles: [-170, -150, -30, -10], len: 16}

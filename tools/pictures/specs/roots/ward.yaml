@@ -1,0 +1,12 @@
+id: ward
+kind: root
+meaning: 看守
+gloss: guard
+idea: 卫兵拿着长矛守在城门口——看守
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [390, 120]]}
+  - {type: castle, at: [390, 360], scale: 1.6}
+  - {type: person, hip: [170, 356], face: right, mood: calm, hands: {r: [210, 330], l: [146, 420]}, feet: {l: [140, 466], r: [200, 466]}}
+  - {type: helmet, at: [172, 222], scale: 0.95}
+  - {type: spear, at: [212, 250], scale: 1.25, ang: -90}
+  - {type: eye_small, at: [100, 140], scale: 1.3}

@@ -1,0 +1,8 @@
+id: chord
+kind: root
+meaning: 弦；绳
+gloss: string
+idea: 七弦琴上一根根绷紧的弦
+items:
+  - {type: lyre, at: [300, 310], scale: 2.6}
+  - {type: sound, at: [300, 300], ang: 0, span: 60, n: 2, r0: 180, step: 24, w: 4}

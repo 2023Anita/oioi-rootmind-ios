@@ -1,0 +1,11 @@
+id: load
+kind: root
+meaning: 装载
+gloss: burden
+idea: 一个人把口袋扛上马车，装载货物
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [400, 90]]}
+  - {type: cart_wagon, at: [400, 400], scale: 1.4}
+  - {type: person, hip: [200, 356], lean: 10, face: right, mood: strain, hands: {r: [266, 290], l: [256, 302]}, feet: {l: [164, 466], r: [232, 466]}, scarf: red}
+  - {type: sack, at: [296, 278], scale: 0.8}
+  - {type: dashes, pts: [[320, 220], [360, 230], [390, 300]], w: 3, head: 12}

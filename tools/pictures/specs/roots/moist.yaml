@@ -1,0 +1,12 @@
+id: moist
+kind: root
+meaning: 潮湿
+gloss: damp
+idea: 晾在绳上的湿毛巾，水一滴滴往下滴——潮湿
+items:
+  - {type: line, pts: [[60, 150], [300, 170], [540, 150]], w: 3}
+  - {type: poly, pts: [[200, 162], [330, 166], [326, 350], [204, 346]], fill: sky, opacity: 0.45}
+  - {type: line, pts: [[230, 170], [228, 340]], w: 2}
+  - {type: line, pts: [[300, 172], [298, 344]], w: 2}
+  - {type: drops, pts: [[220, 390], [270, 420], [310, 380], [250, 460]], scale: 0.35}
+  - {type: wash, pts: [[180, 500], [270, 484], [360, 500], [270, 514]], col: sky, opacity: 0.5}

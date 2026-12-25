@@ -1,0 +1,9 @@
+id: jeal
+kind: root
+meaning: 热忱
+gloss: zeal
+idea: 一颗燃烧着火焰的心——热忱
+items:
+  - {type: heart, at: [300, 350], r: 100}
+  - {type: fire, at: [300, 200], scale: 1.3, logs: false}
+  - {type: effort, at: [300, 340], r: 130, angles: [-170, -10, 160, 20], len: 20, col: red}

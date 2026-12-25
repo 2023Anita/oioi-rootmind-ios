@@ -1,0 +1,12 @@
+id: myst
+kind: root
+meaning: 秘仪
+gloss: secret rite
+idea: 一扇紧闭的门上有个大锁孔，旁边点着蜡烛——秘密的仪式
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [160, 160], size: [180, 310], open: 0, col: ink}
+  - {type: ball, at: [250, 300], r: 14, col: ink}
+  - {type: poly, pts: [[244, 304], [256, 304], [262, 340], [238, 340]], fill: ink, opacity: 0.9}
+  - {type: candle, at: [440, 400], scale: 1.2}
+  - {type: star_sky, pts: [[420, 180], [500, 230], [110, 120]], r: 7}

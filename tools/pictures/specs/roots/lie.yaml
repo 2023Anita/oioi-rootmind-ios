@@ -1,0 +1,11 @@
+id: lie
+kind: root
+meaning: 躺
+gloss: lie
+idea: 一个人躺在垫子上睡觉——躺
+items:
+  - {type: poly, pts: [[60, 448], [500, 448], [500, 470], [60, 470]], fill: gold, opacity: 0.5}
+  - {type: wash, pts: [[400, 446], [450, 432], [480, 446], [440, 456]], col: red, opacity: 0.5}
+  - {type: person, hip: [290, 430], lean: 90, face: front, mood: sleep, hands: {l: [250, 440], r: [270, 442]}, feet: {l: [80, 430], r: [90, 442]}}
+  - {type: moon, at: [460, 160], scale: 0.8}
+  - {type: star_sky, pts: [[360, 230], [400, 300], [220, 200]], r: 7}

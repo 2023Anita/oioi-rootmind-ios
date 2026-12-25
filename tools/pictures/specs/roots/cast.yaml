@@ -1,0 +1,15 @@
+id: cast
+kind: root
+meaning: 扔
+gloss: throw
+idea: 一个人挥竿把鱼线远远地抛进水里——扔、抛
+items:
+  - {type: wash, pts: [[300, 420], [560, 420], [560, 540], [280, 540]], col: sky, opacity: 0.35}
+  - {type: water, y: 430, x: [300, 560], rows: 3, col: sky}
+  - {type: line, pts: [[40, 470], [300, 470], [310, 430]], w: 4}
+  - {type: person, hip: [160, 356], face: right, mood: happy, hands: {r: [214, 260], l: [206, 276]}, feet: {l: [126, 466], r: [196, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: line, pts: [[200, 290], [270, 200], [340, 130]], w: 4.5}
+  - {type: dashes, pts: [[340, 130], [430, 180], [480, 300], [480, 420]], w: 2.4}
+  - {type: ball, at: [480, 426], r: 9}
+  - {type: fish, at: [420, 490], scale: 0.9}
+  - {type: motion, at: [330, 150], ang: 180, n: 2, len: 24, gap: 12}

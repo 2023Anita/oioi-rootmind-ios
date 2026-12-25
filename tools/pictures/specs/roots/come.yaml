@@ -1,0 +1,12 @@
+id: come
+kind: root
+meaning: 来
+gloss: come
+idea: 一个人招手说“过来”，另一个人朝他走过来——来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [430, 45]]}
+  - {type: person, hip: [430, 356], face: left, mood: happy, hands: {r: [380, 230], l: [450, 420]}, feet: {l: [450, 466], r: [400, 466]}, bend: {r_arm: -1}, scarf: red}
+  - {type: effort, at: [374, 222], r: 16, angles: [-150, -120, -90], len: 10}
+  - {type: person, hip: [180, 356], lean: 6, face: right, mood: happy, hands: {l: [220, 410], r: [146, 414]}, feet: {l: [146, 466], r: [226, 462]}}
+  - {type: motion, at: [120, 300], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: dashes, pts: [[240, 490], [300, 494], [360, 490]], w: 3, col: red, head: 12}

@@ -1,0 +1,11 @@
+id: draw
+kind: root
+meaning: 拉
+gloss: pull
+idea: 一个人拉绳子，把水桶从井里拉上来——拉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [340, 80]]}
+  - {type: well, at: [340, 382], scale: 1.6}
+  - {type: rope, pts: [[340, 246], [290, 268], [238, 292]], thick: 6}
+  - {type: person, hip: [180, 356], lean: -20, face: right, mood: strain, hands: {r: [236, 292], l: [226, 302]}, feet: {l: [140, 466], r: [204, 466]}, scarf: red}
+  - {type: arrow, pts: [[440, 340], [440, 250]], w: 5}

@@ -1,0 +1,13 @@
+id: court
+kind: root
+meaning: 院子 → 宫廷；法庭
+gloss: courtyard
+idea: 四面围墙围起来的院子，中间种着一棵树，前面开着门
+items:
+  - {type: wash, pts: [[300, 200], [520, 310], [300, 420], [80, 310]], col: sage, opacity: 0.3}
+  - {type: poly, pts: [[300, 170], [540, 290], [540, 330], [300, 210]], fill: gold, opacity: 0.5}
+  - {type: poly, pts: [[300, 170], [60, 290], [60, 330], [300, 210]], fill: gold, opacity: 0.5}
+  - {type: poly, pts: [[60, 330], [60, 370], [250, 465], [250, 425]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[540, 330], [540, 370], [350, 465], [350, 425]], fill: gold, opacity: 0.6}
+  - {type: tree, at: [300, 300], scale: 1.0}
+  - {type: dashes, pts: [[300, 520], [300, 420]], w: 3, col: red, head: 12}

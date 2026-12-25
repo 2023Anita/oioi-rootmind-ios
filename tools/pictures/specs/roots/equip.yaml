@@ -1,0 +1,13 @@
+id: equip
+kind: root
+meaning: 装备
+gloss: fit out
+idea: 一个人戴头盔、背背包、挂着绳索拿着铁锹，装备齐全
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50]]}
+  - {type: sack, at: [212, 270], scale: 0.9}
+  - {type: person, hip: [260, 356], face: right, mood: happy, hands: {r: [310, 330], l: [230, 300]}, feet: {l: [228, 466], r: [292, 466]}}
+  - {type: helmet, at: [262, 222], scale: 0.95}
+  - {type: ringshape, at: [262, 330], r: 16, k: 0.8, fill: gold, opacity: 0.6}
+  - {type: shovel, at: [330, 370], scale: 0.9, ang: 10}
+  - {type: candle, at: [450, 420], scale: 0.6}

@@ -1,0 +1,11 @@
+id: bind
+kind: root
+meaning: 捆绑
+gloss: bind
+idea: 绳子十字交叉把箱子捆紧，打上结
+items:
+  - {type: box, at: [160, 260], size: [240, 170], depth: 40, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: rope, pts: [[280, 260], [280, 432]], thick: 9, col: red}
+  - {type: rope, pts: [[160, 344], [400, 344]], thick: 9, col: red}
+  - {type: rope, pts: [[280, 260], [304, 244], [326, 228]], thick: 9, col: red}
+  - {type: knot, at: [280, 344], scale: 0.45, col: red, col2: red}

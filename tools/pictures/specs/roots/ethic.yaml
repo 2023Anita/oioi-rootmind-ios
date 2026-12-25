@@ -1,0 +1,11 @@
+id: ethic
+kind: root
+meaning: 风俗；品性
+gloss: custom, character
+idea: 年轻人扶着拄拐的老人过路——品性、风俗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 45], [340, 45]]}
+  - {type: person, hip: [340, 360], lean: 15, face: right, mood: happy, beard: true, hands: {r: [392, 400], l: [330, 410]}, feet: {l: [312, 466], r: [372, 466]}}
+  - {type: cane, at: [392, 400], to: [404, 470]}
+  - {type: person, hip: [230, 356], face: right, mood: happy, hands: {r: [324, 310], l: [316, 330]}, feet: {l: [200, 466], r: [262, 466]}, scarf: red}
+  - {type: heart, at: [290, 190], r: 20}

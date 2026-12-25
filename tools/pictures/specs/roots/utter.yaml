@@ -1,0 +1,11 @@
+id: utter
+kind: root
+meaning: 外面的 → 完全的；说出
+gloss: outer
+idea: 话从嘴里说出来，传到圈外面去——向外、说出
+items:
+  - {type: dashes, pts: [[350, 300], [312, 392], [220, 430], [128, 392], [90, 300], [128, 208], [220, 170], [312, 208], [350, 300]], w: 3}
+  - {type: mouth, at: [220, 300], size: 60}
+  - {type: sound, at: [270, 300], ang: 0, span: 60, n: 3, r0: 30, step: 30, w: 4.5}
+  - {type: arrow, pts: [[380, 300], [520, 300]], w: 5}
+  - {type: bubble, at: [470, 180], rx: 70, ry: 46, kind: speech, tail: [420, 250], fill: gold, dots: [[446, 180], [470, 180], [494, 180]]}

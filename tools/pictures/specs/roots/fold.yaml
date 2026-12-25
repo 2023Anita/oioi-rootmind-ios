@@ -1,0 +1,12 @@
+id: fold
+kind: root
+meaning: 折
+gloss: fold
+idea: 一张纸被来回折成手风琴的样子——折
+items:
+  - {type: poly, pts: [[110, 220], [190, 260], [190, 440], [110, 400]], fill: gold, opacity: 0.35}
+  - {type: poly, pts: [[190, 260], [270, 220], [270, 400], [190, 440]], fill: red, opacity: 0.35}
+  - {type: poly, pts: [[270, 220], [350, 260], [350, 440], [270, 400]], fill: gold, opacity: 0.35}
+  - {type: poly, pts: [[350, 260], [430, 220], [430, 400], [350, 440]], fill: red, opacity: 0.35}
+  - {type: arrow, pts: [[530, 330], [460, 330]], w: 5}
+  - {type: arrow, pts: [[40, 330], [90, 330]], w: 5}

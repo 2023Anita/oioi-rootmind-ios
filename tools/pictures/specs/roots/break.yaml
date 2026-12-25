@@ -1,0 +1,18 @@
+id: break
+kind: root
+meaning: 打破
+gloss: break
+idea: 球砸中窗玻璃，玻璃裂开碎掉——打破
+items:
+  - {type: poly, pts: [[140, 140], [420, 140], [420, 440], [140, 440]], fill: sky, opacity: 0.25}
+  - {type: line, pts: [[280, 140], [280, 440]], w: 4}
+  - {type: line, pts: [[140, 290], [420, 290]], w: 4}
+  - {type: line, pts: [[330, 230], [350, 170], [372, 150]], w: 3, smooth: false}
+  - {type: line, pts: [[330, 230], [400, 214]], w: 3, smooth: false}
+  - {type: line, pts: [[330, 230], [370, 270], [410, 276]], w: 3, smooth: false}
+  - {type: line, pts: [[330, 230], [300, 196], [290, 160]], w: 3, smooth: false}
+  - {type: effort, at: [330, 230], r: 16, angles: [-150, -60, 30, 120], len: 12, col: red}
+  - {type: ball, at: [500, 170], r: 26}
+  - {type: motion, at: [470, 186], ang: 210, n: 3, len: 30, gap: 12}
+  - {type: poly, pts: [[300, 480], [330, 470], [320, 494]], fill: sky, opacity: 0.6}
+  - {type: poly, pts: [[360, 486], [380, 478], [378, 498]], fill: sky, opacity: 0.6}

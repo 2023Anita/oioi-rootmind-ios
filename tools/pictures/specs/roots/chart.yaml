@@ -1,0 +1,13 @@
+id: chart
+kind: root
+meaning: 纸
+gloss: paper
+idea: 一张画着山、树和路线的地图——纸、图表
+items:
+  - {type: poly, pts: [[80, 140], [520, 160], [510, 460], [90, 440]], fill: gold, opacity: 0.35}
+  - {type: mountain, at: [180, 240], scale: 0.5}
+  - {type: tree, at: [430, 380], scale: 0.5}
+  - {type: water, y: 380, x: [120, 300], rows: 2, col: sky}
+  - {type: dashes, pts: [[140, 410], [250, 330], [320, 280], [430, 220]], w: 3, col: red}
+  - {type: line, pts: [[420, 200], [452, 232]], w: 5, col: red}
+  - {type: line, pts: [[452, 200], [420, 232]], w: 5, col: red}

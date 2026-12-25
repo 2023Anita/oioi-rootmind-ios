@@ -1,0 +1,11 @@
+id: see
+kind: root
+meaning: 看
+gloss: see
+idea: 一双眼睛看见了树枝上的小鸟
+items:
+  - {type: eye, at: [150, 250], size: 70, look: [0.6, 0.1]}
+  - {type: eye, at: [310, 250], size: 70, look: [0.6, 0.1]}
+  - {type: sight, from: [390, 256], to: [500, 320], spread: 100, opacity: 0.25}
+  - {type: line, pts: [[420, 360], [560, 340]], w: 5}
+  - {type: bird, at: [500, 330], scale: 1.4}

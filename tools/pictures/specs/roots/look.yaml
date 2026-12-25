@@ -1,0 +1,11 @@
+id: look
+kind: root
+meaning: 看
+gloss: look
+idea: 一个人趴在矮墙上，朝墙那边望过去——看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 45]]}
+  - {type: blocks, at: [300, 470], size: [60, 40], cells: [[0, 0], [1, 0], [2, 0], [0.5, 1], [1.5, 1]], cols: [gold, red]}
+  - {type: person, hip: [240, 356], lean: 8, face: right, look: -8, mood: think, hands: {r: [330, 386], l: [318, 392]}, feet: {l: [210, 466], r: [266, 466]}, scarf: red}
+  - {type: dashes, pts: [[270, 232], [380, 240], [480, 280]], w: 3, head: 12}
+  - {type: tree, at: [500, 350], scale: 1.0}

@@ -1,0 +1,10 @@
+id: emend
+kind: root
+meaning: 毛病
+gloss: fault
+idea: 用笔把纸上写错的地方划掉，改正——去掉毛病
+items:
+  - {type: paper, at: [280, 310], scale: 2.6, lines: 5}
+  - {type: line, pts: [[200, 264], [354, 262]], w: 5, col: red}
+  - {type: line, pts: [[370, 250], [384, 266], [410, 232]], w: 5, col: red, smooth: false}
+  - {type: pen, at: [470, 330], scale: 1.4, ang: 35}

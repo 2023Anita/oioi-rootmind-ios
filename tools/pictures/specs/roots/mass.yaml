@@ -1,0 +1,13 @@
+id: mass
+kind: root
+meaning: 团块
+gloss: lump
+idea: 小团块汇聚揉成一个大团块
+items:
+  - {type: stone, at: [300, 340], r: 120, col: gold, opacity: 0.55}
+  - {type: stone, at: [90, 140], r: 26, col: gold, opacity: 0.55}
+  - {type: stone, at: [520, 150], r: 22, col: gold, opacity: 0.55}
+  - {type: stone, at: [80, 490], r: 22, col: gold, opacity: 0.55}
+  - {type: dashes, pts: [[120, 170], [190, 230]], w: 3, head: 11}
+  - {type: dashes, pts: [[490, 180], [420, 230]], w: 3, head: 11}
+  - {type: dashes, pts: [[110, 470], [170, 420]], w: 3, head: 11}

@@ -1,0 +1,12 @@
+id: pred
+kind: root
+meaning: 掠夺物
+gloss: booty
+idea: 狼扑向逃跑的羊，想抓住猎物——掠夺物
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 80], [460, 50]]}
+  - {type: wolf, at: [220, 410], scale: 1.4}
+  - {type: motion, at: [100, 380], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: sheep, at: [460, 420], scale: 0.9}
+  - {type: motion, at: [400, 400], ang: 180, n: 2, len: 20, gap: 12}
+  - {type: effort, at: [340, 390], r: 18, angles: [-30, 0, 30], len: 14, col: red}

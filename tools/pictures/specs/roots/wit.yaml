@@ -1,0 +1,9 @@
+id: wit
+kind: root
+meaning: 知道
+gloss: know
+idea: 站在书上的猫头鹰——知道、智慧
+items:
+  - {type: book, at: [300, 430], scale: 1.2}
+  - {type: owl, at: [300, 336], scale: 1.9}
+  - {type: star_sky, pts: [[160, 200], [450, 180], [440, 300]], r: 8}

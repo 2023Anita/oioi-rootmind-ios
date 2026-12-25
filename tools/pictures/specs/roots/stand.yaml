@@ -1,0 +1,10 @@
+id: stand
+kind: root
+meaning: 站
+gloss: stand
+idea: 一个人从椅子上站起来，直直地站着——站
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[320, 50]]}
+  - {type: chair, at: [160, 404], scale: 1.4}
+  - {type: person, hip: [320, 356], face: front, mood: happy, hands: {l: [290, 420], r: [350, 420]}, feet: {l: [300, 466], r: [340, 466]}, scarf: red}
+  - {type: arrow, pts: [[440, 400], [440, 220]], w: 5}

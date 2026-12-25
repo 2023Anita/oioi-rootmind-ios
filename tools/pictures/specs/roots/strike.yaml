@@ -1,0 +1,11 @@
+id: strike
+kind: root
+meaning: 击；划
+gloss: strike
+idea: 一道闪电从乌云里劈下来，击中大树
+items:
+  - {type: ground, y: 490, x: [60, 540], shadows: [[330, 60]]}
+  - {type: cloud, at: [280, 100], scale: 1.6, dark: true}
+  - {type: tree, at: [340, 400], scale: 1.3}
+  - {type: bolt, at: [300, 230], scale: 1.7}
+  - {type: effort, at: [330, 310], r: 26, angles: [-160, -120, -60, -20], len: 18, col: red}

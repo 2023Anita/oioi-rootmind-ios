@@ -1,0 +1,13 @@
+id: academ
+kind: root
+meaning: 学园
+gloss: Akademeia
+idea: 林园里的树下，老师和学生边走边讨论——学园
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45], [380, 35]]}
+  - {type: tree, at: [100, 330], scale: 1.6}
+  - {type: tree, at: [500, 320], scale: 1.5}
+  - {type: person, hip: [250, 356], face: right, mood: happy, beard: true, hands: {r: [300, 280], l: [226, 420]}, feet: {l: [222, 466], r: [282, 466]}, bend: {r_arm: 1}}
+  - {type: person, hip: [380, 380], scale: 0.8, face: left, mood: think, hands: {r: [356, 330]}, feet: {l: [392, 468], r: [366, 468]}, scarf: red}
+  - {type: book, at: [360, 336], scale: 0.35}
+  - {type: bubble, at: [330, 160], rx: 60, ry: 40, kind: speech, tail: [290, 210], fill: gold, dots: [[310, 160], [330, 160], [350, 160]]}

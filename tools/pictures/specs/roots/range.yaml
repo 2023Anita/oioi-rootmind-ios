@@ -1,0 +1,14 @@
+id: range
+kind: root
+meaning: 排；行列
+gloss: row
+idea: 一排人整整齐齐站成一行
+items:
+  - {type: ground, y: 472, x: [40, 560]}
+  - {type: dashes, pts: [[60, 490], [540, 490]], w: 3, col: red}
+  - {type: person, hip: [90, 390], scale: 0.7, face: front, mood: calm, feet: {l: [82, 470], r: [98, 470]}, scarf: red}
+  - {type: person, hip: [174, 390], scale: 0.7, face: front, mood: calm, feet: {l: [166, 470], r: [182, 470]}, scarf: gold}
+  - {type: person, hip: [258, 390], scale: 0.7, face: front, mood: calm, feet: {l: [250, 470], r: [266, 470]}, scarf: red}
+  - {type: person, hip: [342, 390], scale: 0.7, face: front, mood: calm, feet: {l: [334, 470], r: [350, 470]}, scarf: gold}
+  - {type: person, hip: [426, 390], scale: 0.7, face: front, mood: calm, feet: {l: [418, 470], r: [434, 470]}, scarf: red}
+  - {type: person, hip: [510, 390], scale: 0.7, face: front, mood: calm, feet: {l: [502, 470], r: [518, 470]}, scarf: gold}

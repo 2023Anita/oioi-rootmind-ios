@@ -1,0 +1,12 @@
+id: hazard
+kind: root
+meaning: 骰子 → 风险
+gloss: dice game
+idea: 骰子滚到悬崖边，眼看要掉下去——骰子、风险
+items:
+  - {type: line, pts: [[40, 420], [380, 420], [390, 540]], w: 5, smooth: false}
+  - {type: wash, pts: [[40, 422], [380, 422], [390, 540], [40, 540]], col: gold, opacity: 0.3}
+  - {type: die, at: [250, 380], scale: 1.2}
+  - {type: die, at: [440, 380], scale: 0.9, ang: 30}
+  - {type: dashes, pts: [[340, 330], [420, 330], [450, 430], [450, 520]], w: 3, head: 12}
+  - {type: effort, at: [440, 380], r: 46, angles: [-150, -30, 30], len: 14, col: red}

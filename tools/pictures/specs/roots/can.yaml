@@ -1,0 +1,15 @@
+id: can
+kind: root
+meaning: 管道；水渠
+gloss: pipe
+idea: 两岸之间一条笔直的水渠，小船在里面行驶——水渠、管道
+items:
+  - {type: wash, pts: [[150, 590], [292, 200], [308, 200], [450, 590]], col: sky, opacity: 0.45}
+  - {type: line, pts: [[150, 590], [292, 200]], w: 5}
+  - {type: line, pts: [[450, 590], [308, 200]], w: 5}
+  - {type: line, pts: [[60, 590], [286, 200]], w: 3}
+  - {type: line, pts: [[540, 590], [314, 200]], w: 3}
+  - {type: boat, at: [300, 380], scale: 0.6}
+  - {type: tree, at: [110, 330], scale: 0.7}
+  - {type: tree, at: [500, 320], scale: 0.7}
+  - {type: line, pts: [[40, 200], [560, 200]], w: 3}

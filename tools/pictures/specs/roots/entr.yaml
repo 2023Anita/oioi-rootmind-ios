@@ -1,0 +1,10 @@
+id: entr
+kind: root
+meaning: 进入
+gloss: enter
+idea: 一个人走向敞开的门，正要进去——进入
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[460, 45]]}
+  - {type: door, at: [150, 180], size: [170, 290], open: 0.8}
+  - {type: person, hip: [460, 356], face: left, mood: happy, hands: {l: [480, 410], r: [430, 410]}, feet: {l: [486, 466], r: [424, 462]}, scarf: red}
+  - {type: arrow, pts: [[400, 250], [340, 260], [270, 300]], w: 5}

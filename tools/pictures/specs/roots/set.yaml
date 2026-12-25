@@ -1,0 +1,15 @@
+id: set
+kind: root
+meaning: 放置
+gloss: set
+idea: 手把杯子放在摆好餐盘的桌上——放置
+items:
+  - {type: ground, y: 470, x: [100, 500]}
+  - {type: line, pts: [[130, 382], [470, 382]], w: 7}
+  - {type: line, pts: [[150, 384], [150, 468]], w: 5}
+  - {type: line, pts: [[450, 384], [450, 468]], w: 5}
+  - {type: wash, pts: [[180, 372], [240, 360], [300, 372], [240, 384]], col: gold, opacity: 0.6}
+  - {type: bowl, at: [240, 362], scale: 0.55}
+  - {type: hand, at: [370, 230], scale: 0.8, ang: 180}
+  - {type: cup, at: [372, 326], scale: 0.7, col: sky}
+  - {type: dashes, pts: [[440, 300], [440, 370]], w: 3, col: red, head: 11}

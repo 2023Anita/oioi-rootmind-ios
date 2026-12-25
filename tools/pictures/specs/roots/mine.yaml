@@ -1,0 +1,13 @@
+id: mine
+kind: root
+meaning: 矿
+gloss: ore
+idea: 黑乎乎的矿洞里，用镐挖出宝石矿——矿
+items:
+  - {type: wash, pts: [[60, 520], [60, 220], [150, 120], [300, 90], [450, 120], [540, 220], [540, 520]], col: ink, opacity: 0.25}
+  - {type: line, pts: [[60, 520], [60, 220], [150, 120], [300, 90], [450, 120], [540, 220], [540, 520]], w: 5}
+  - {type: gem, at: [420, 250], scale: 0.8}
+  - {type: gem, at: [180, 300], scale: 0.7, col: sky}
+  - {type: gem, at: [400, 420], scale: 0.7, col: gold}
+  - {type: pickaxe, at: [290, 330], scale: 1.6, ang: -30}
+  - {type: effort, at: [420, 260], r: 40, angles: [-160, -130, 160], len: 14}

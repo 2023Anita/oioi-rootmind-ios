@@ -1,0 +1,10 @@
+id: carr
+kind: root
+meaning: 车；装载
+gloss: wagon, load
+idea: 牛拉着装满货物的车——车、装载
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 90], [460, 70]]}
+  - {type: cart_wagon, at: [220, 390], scale: 1.3}
+  - {type: ox, at: [450, 400], scale: 1.1}
+  - {type: arrow, pts: [[420, 260], [480, 256], [540, 260]], w: 5}
