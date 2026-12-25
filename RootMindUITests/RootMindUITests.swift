@@ -324,6 +324,10 @@ final class RootMindUITests: XCTestCase {
         let pic = app.descendants(matching: .any)["card.picture"]
         XCTAssertTrue(pic.waitForExistence(timeout: 10), "no picture on the aspect card")
         XCTAssertTrue(app.staticTexts["card.meaning"].exists)
+        // aspect has its own word picture and 画面链 (words-manifest.json).
+        let chain = app.staticTexts["card.chain"]
+        XCTAssertTrue(chain.waitForExistence(timeout: 5), "no 画面链 on the aspect card")
+        XCTAssertEqual(chain.label, "朝一个方向看 → 只看到一面 → 方面")
         sleep(1)  // let the lazy decode land before the shot
         shot(app, "20-card-back-picture", dir)
         if !app.staticTexts["card.meaning"].isHittable { app.swipeUp() }
@@ -337,7 +341,23 @@ final class RootMindUITests: XCTestCase {
         shot(pottery, "22-card-back-pot-drink", dir)
         pottery.terminate()
 
-        // A rootless word (no word picture planned for it): no picture section.
+        // A rootless word with a word picture (bleak): picture + chain under the 无可靠词根 chip.
+        let bleak = launchOnWord("bleak")
+        XCTAssertTrue(bleak.descendants(matching: .any)["card.picture"].waitForExistence(timeout: 10))
+        XCTAssertTrue(bleak.staticTexts["card.chain"].exists)
+        sleep(1)
+        shot(bleak, "23-card-back-loose-word-picture", dir)
+        bleak.terminate()
+
+        // A root word without a word picture (spectrum): root picture, no chain.
+        let spectrum = launchOnWord("spectrum")
+        XCTAssertTrue(spectrum.descendants(matching: .any)["card.picture"].waitForExistence(timeout: 10))
+        XCTAssertFalse(spectrum.staticTexts["card.chain"].exists)
+        sleep(1)
+        shot(spectrum, "24-card-back-root-picture", dir)
+        spectrum.terminate()
+
+        // A rootless word without a word picture (yell): no picture section.
         let loose = launchOnWord("yell")
         XCTAssertTrue(loose.staticTexts["card.noRoot"].waitForExistence(timeout: 10))
         XCTAssertFalse(loose.descendants(matching: .any)["card.picture"].exists)
