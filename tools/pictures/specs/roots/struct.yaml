@@ -1,0 +1,11 @@
+id: struct
+kind: root
+meaning: 建造
+gloss: build
+idea: 一个人把一块砖放到墙顶，把墙一层层建起来
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: [[200, 50], [420, 120]]}
+  - {type: blocks, at: [300, 480], size: [76, 56], cells: [[0, 0], [1, 0], [2, 0], [0.5, 1], [1.5, 1]], cols: [gold, red, gold, red, gold]}
+  - {type: box, at: [326, 218], size: [70, 50], depth: 16, dang: -38, faces: {front: red}}
+  - {type: dashes, pts: [[400, 280], [398, 304]], w: 3, head: 10}
+  - {type: person, hip: [230, 372], lean: 14, face: right, mood: happy, hands: {l: [322, 262], r: [334, 266]}, feet: {l: [188, 476], r: [262, 476]}, scarf: red}

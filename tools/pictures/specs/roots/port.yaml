@@ -1,0 +1,11 @@
+id: port
+kind: root
+meaning: 拿；运
+gloss: carry
+idea: 一个人抱着箱子往前走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[290, 70]]}
+  - {type: box, at: [300, 240], size: [100, 82], depth: 32, faces: {front: gold, top: gold}, opacity: {top: 0.25}, tape: true}
+  - {type: person, hip: [270, 352], lean: -6, face: right, mood: calm, hands: {l: [300, 300], r: [322, 316]}, feet: {l: [222, 466], r: [318, 466]}, scarf: red}
+  - {type: arrow, pts: [[420, 400], [480, 396], [540, 400]], w: 5}
+  - {type: motion, at: [196, 300], ang: 180, n: 3, len: 40, gap: 18}

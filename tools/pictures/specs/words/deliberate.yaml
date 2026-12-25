@@ -1,0 +1,11 @@
+id: deliberate
+kind: word
+root: libra
+chain: 放上天平 → 仔细称量 → 深思熟虑
+idea: 天平称两样东西，旁边的人在心里掂量（libra 天平）
+items:
+  - {type: scale, at: [370, 200], arm: 120, tilt: 9, height: 260, left: {type: ball, r: 26, off: [0, -24]}, right: {type: stone, r: 30, off: [0, -20]}}
+  - {type: person, hip: [110, 380], scale: 0.9, lean: 2, face: right, mood: think, hands: {r: [128, 255], l: [90, 340]}, feet: {l: [88, 472], r: [140, 472]}, bend: {r_arm: 1}}
+  - {type: bubble, at: [170, 115], rx: 62, ry: 44, kind: thought, tail: [125, 210], fill: gold}
+  - {type: scale, at: [170, 98], arm: 34, tilt: -10, height: 44, drop: 22, pan: 14, w: 2.6}
+  - {type: ground, y: 476, x: [40, 560], shadows: [[370, 90]]}

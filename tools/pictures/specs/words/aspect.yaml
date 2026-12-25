@@ -1,0 +1,9 @@
+id: aspect
+kind: word
+root: spect
+chain: 朝一个方向看 → 只看到一面 → 方面
+idea: 眼睛朝一个方向看，立方体只看到正对着的一面
+items:
+  - {type: sight, from: [180, 300], to: [360, 300], spread: 150, opacity: 0.26, edges: true}
+  - {type: box, at: [360, 228], size: [140, 145], depth: 56, dang: -36, faces: {front: red, top: null, side: null}, opacity: {front: 0.6}, hatch: [top, side]}
+  - {type: eye, at: [115, 300], size: 72, look: [0.6, 0]}

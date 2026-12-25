@@ -1,0 +1,9 @@
+id: dict
+kind: root
+meaning: 说
+gloss: say
+idea: 一张侧脸张口说话，声音一圈圈传出去
+items:
+  - {type: profile_head, at: [220, 300], scale: 1.45}
+  - {type: sound, at: [354, 352], ang: -5, span: 84, n: 3, r0: 34, step: 34, w: 5}
+  - {type: bubble, at: [470, 180], rx: 80, ry: 56, kind: speech, tail: [400, 270], fill: gold, dots: [[440, 180], [470, 180], [500, 180]]}

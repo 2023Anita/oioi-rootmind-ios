@@ -1,0 +1,12 @@
+id: tract
+kind: root
+meaning: 拉；拖
+gloss: draw, pull
+idea: 一个人身体后仰，用绳子拖动沉重的箱子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50], [440, 75]]}
+  - {type: cart, at: [380, 318], size: [115, 82]}
+  - {type: motion, at: [520, 360], ang: 0, n: 3, len: 34, gap: 16}
+  - {type: person, name: p, hip: [150, 350], lean: -30, face: right, mood: strain, hands: {l: [215, 300], r: [232, 306]}, feet: {l: [112, 466], r: [196, 466]}, scarf: red}
+  - {type: rope, pts: ["@p.hand_l+[-6,-2]", "@p.hand_r", [380, 342]], thick: 8}
+  - {type: arrow, pts: [[340, 220], [260, 214], [180, 220]], col: red, w: 5}

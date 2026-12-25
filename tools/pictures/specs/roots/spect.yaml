@@ -1,0 +1,9 @@
+id: spect
+kind: root
+meaning: 看
+gloss: look
+idea: 一只眼睛朝前看，视线落在星星上
+items:
+  - {type: sight, from: [250, 300], to: [470, 300], spread: 150, opacity: 0.28, rays: [0.5]}
+  - {type: eye, at: [180, 300], size: 105, look: [0.55, 0]}
+  - {type: star, at: [480, 300], r: 40}

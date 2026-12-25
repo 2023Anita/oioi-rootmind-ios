@@ -1,0 +1,10 @@
+id: vert
+kind: root
+meaning: 转
+gloss: turn
+idea: 一个人走着走着转身回头，箭头掉头
+items:
+  - {type: ground, y: 500, x: [60, 540], shadows: [[300, 55]]}
+  - {type: bold_arrow, pts: [[110, 200], [300, 200], [420, 192], [478, 130], [430, 66], [330, 66], [255, 100]], width: 30, head: 36}
+  - {type: person, hip: [300, 384], scale: 1.0, lean: -6, face: left, look: -10, mood: calm, hands: {l: [255, 432], r: [345, 424]}, feet: {l: [270, 496], r: [338, 496]}, scarf: red}
+  - {type: motion, at: [362, 345], ang: 0, n: 3, len: 26, gap: 14}

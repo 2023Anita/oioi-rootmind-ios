@@ -1,0 +1,12 @@
+id: ject
+kind: root
+meaning: 投；扔
+gloss: throw
+idea: 一个人挥臂把球扔出去，球沿弧线飞远
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: [[140, 50]]}
+  - {type: person, name: p, hip: [140, 362], lean: 14, face: right, mood: calm, hands: {r: [232, 210], l: [80, 330]}, feet: {l: [85, 476], r: [190, 476]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: motion, at: "@p.hand_r+[-6,8]", ang: 205, n: 3, len: 30, gap: 12}
+  - {type: dashes, pts: ["@p.hand_r+[14,-12]", [340, 120], [440, 125], [510, 220]], w: 3.2, head: 16}
+  - {type: ball, at: [520, 262], r: 24}
+  - {type: motion, at: [500, 238], ang: 235, n: 2, len: 20, gap: 12}
