@@ -1,0 +1,13 @@
+id: scarce
+kind: word
+chain: 给得很吝啬 → 只剩一点点 → 稀少的；缺乏的
+idea: 干裂的地上只剩一滴水，好几只手同时伸过去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[100, 480], [140, 500], [180, 486]], w: 3}
+  - {type: line, pts: [[380, 480], [420, 504], [470, 488]], w: 3}
+  - {type: drop, at: [300, 420], scale: 0.6, col: sky}
+  - {type: hand, at: [160, 300], scale: 0.9, ang: 120}
+  - {type: hand, at: [440, 300], scale: 0.9, ang: -120}
+  - {type: hand, at: [300, 180], scale: 0.9, ang: 180}
+  - {type: sun, at: [500, 90], scale: 0.6}

@@ -1,0 +1,11 @@
+id: folly
+kind: word
+chain: 坐在树枝上锯树枝 → 傻到害自己 → 愚蠢；荒唐事
+idea: 一个人坐在树枝末端，正用刀砍自己坐着的那根树枝
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: line, pts: [[100, 480], [110, 300], [100, 120]], w: 14}
+  - {type: line, pts: [[105, 230], [300, 240], [480, 250]], w: 9}
+  - {type: person, name: p, hip: [400, 230], face: left, mood: happy, hands: {r: [330, 240], l: [420, 250]}, feet: {l: [420, 320], r: [440, 320]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: knife, at: [310, 230], scale: 0.7, ang: 90}
+  - {type: dashes, pts: [[300, 200], [300, 290]], col: red}

@@ -1,0 +1,12 @@
+id: forge
+kind: word
+chain: 火里烧红 → 锤子一下下打 → 锻造；伪造
+idea: 火堆旁，铁匠举锤敲打烧红的剑，火星四溅
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fire, at: [470, 420], scale: 1.0, logs: true}
+  - {type: stone, at: [260, 440], r: 40}
+  - {type: sword, at: [270, 390], scale: 1.0, ang: 0, col: red}
+  - {type: person, name: p, hip: [150, 370], face: right, mood: strain, hands: {r: [220, 230], l: [200, 240]}, feet: {l: [120, 466], r: [180, 466]}}
+  - {type: hammer, at: '@p.hand_r+[20,-10]', scale: 0.9, ang: -40}
+  - {type: effort, at: [280, 380], r: 30, angles: [-150, -110, -70, -30], len: 16, col: gold}

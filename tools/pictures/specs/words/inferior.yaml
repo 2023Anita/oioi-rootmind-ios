@@ -1,0 +1,12 @@
+id: inferior
+kind: word
+chain: 在更下面 → 排在低处 → 劣等的；下级
+idea: 领奖台上，一个人站在最低的那一阶，抬头看上面
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: box, at: [230, 300], size: [140, 180], depth: 0, faces: {front: gold}}
+  - {type: box, at: [370, 380], size: [140, 100], depth: 0, faces: {front: sky}}
+  - {type: box, at: [90, 430], size: [140, 50], depth: 0, faces: {front: red}}
+  - {type: person, hip: [160, 360], scale: 0.7, face: right, look: -40, mood: sad, feet: {l: [146, 430], r: [174, 430]}}
+  - {type: arrow, pts: [[160, 200], [160, 120]], col: ink, w: 4}
+  - {type: star, at: [300, 220], r: 20, col: gold}

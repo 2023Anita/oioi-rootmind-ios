@@ -1,0 +1,11 @@
+id: stall
+kind: word
+chain: 市场小摊；车子熄火 → 停在原地 → 货摊；停滞
+idea: 摊位旁，一辆推车冒着烟一动不动
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tent, at: [160, 400], scale: 1.6}
+  - {type: cart_wagon, at: [410, 410], scale: 1.4}
+  - {type: cloud, at: [480, 280], scale: 0.6, dark: true}
+  - {type: line, pts: [[340, 200], [380, 240]], w: 5, col: red}
+  - {type: line, pts: [[380, 200], [340, 240]], w: 5, col: red}

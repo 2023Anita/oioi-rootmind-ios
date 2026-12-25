@@ -1,0 +1,8 @@
+id: patent
+kind: word
+chain: 敞开的特许信 → 公开认定归你 → 专利；明显的
+idea: 一卷摊开的文书盖着红印，上方是一个点亮的灯泡
+items:
+  - {type: scroll, at: [300, 360], scale: 2.4}
+  - {type: stamp, at: [400, 410], scale: 0.6, print: true}
+  - {type: bulb, at: [300, 150], scale: 1.1, true: true}

@@ -1,0 +1,9 @@
+id: humble
+kind: word
+chain: 低到泥土里 → 弯下腰 → 谦逊的；卑微的
+idea: 人深深鞠躬，头低到快碰到地上的小草
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [260, 360], lean: 70, face: right, mood: calm, hands: {r: [300, 440], l: [290, 446]}, feet: {l: [230, 466], r: [270, 466]}}
+  - {type: grass, at: [430, 466], n: 5, gap: 14, h: 30}
+  - {type: arrow, pts: [[460, 200], [460, 330]], col: red, w: 5}

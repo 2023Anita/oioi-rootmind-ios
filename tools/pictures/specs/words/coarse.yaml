@@ -1,0 +1,9 @@
+id: coarse
+kind: word
+chain: 普通不精细 → 摸着扎手 → 粗糙的；粗俗的
+idea: 手摸过一块满是颗粒的粗麻袋，被扎得缩了一下
+items:
+  - {type: sack, at: [300, 360], scale: 2.6}
+  - {type: drops, pts: [[250, 330], [290, 380], [330, 340], [270, 420], [350, 410]], scale: 0.15, col: ink}
+  - {type: hand, at: [420, 200], scale: 1.1, ang: -140, curl: 0.3}
+  - {type: effort, at: [380, 250], r: 20, angles: [-150, -100, 160], len: 14, col: red}

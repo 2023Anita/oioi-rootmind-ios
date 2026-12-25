@@ -1,0 +1,11 @@
+id: articulate
+kind: word
+chain: 分成一节节关节 → 每一节都清楚 → 表达清楚的
+idea: 嘴里说出的话像一节节分开的小方块，排得整整齐齐
+items:
+  - {type: profile_head, at: [130, 280], scale: 1.4}
+  - {type: box, at: [230, 260], size: [60, 50], depth: 0, faces: {front: gold}}
+  - {type: box, at: [310, 260], size: [60, 50], depth: 0, faces: {front: red}}
+  - {type: box, at: [390, 260], size: [60, 50], depth: 0, faces: {front: gold}}
+  - {type: box, at: [470, 260], size: [60, 50], depth: 0, faces: {front: sky}}
+  - {type: spine, at: [380, 430], scale: 1.2, ang: 90}

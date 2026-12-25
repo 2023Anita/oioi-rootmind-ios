@@ -5,7 +5,7 @@
   600,
   600
  ],
- "count": 83,
+ "count": 124,
  "note": "One hand-drawn picture per hard word, in rootmind-content.json order. chain = one-line 画面链 (本义画面 → 中间一步 → 今义, or 场景 → 含义 for rootless words) shown under the picture.",
  "words": [
   {
@@ -581,6 +581,252 @@
    "chain": "手里掂量重物 → 在心里称量 → 沉思",
    "idea": "一个人托着沉重的石头掂一掂，歪头琢磨（pond = pend 称量）",
    "root": "pend"
+  },
+  {
+   "id": "stiff",
+   "file": "words/stiff.webp",
+   "chain": "落枕的脖子 → 硬邦邦转不动 → 僵硬的",
+   "idea": "人手扶后颈，脖子直挺挺地扭不过来，旁边是根笔直的木板"
+  },
+  {
+   "id": "shallow",
+   "file": "words/shallow.webp",
+   "chain": "水只没过脚踝 → 一眼见底 → 浅的；肤浅的",
+   "idea": "人站在水里，水只没到脚踝，脚下的石子看得一清二楚"
+  },
+  {
+   "id": "spoil",
+   "file": "words/spoil.webp",
+   "chain": "食物放久变质 → 好东西被毁了 → 变质；破坏；宠坏",
+   "idea": "碗里的水果放坏发黑，苍蝇绕着飞，钟走过了好多圈"
+  },
+  {
+   "id": "crush",
+   "file": "words/crush.webp",
+   "chain": "重物压下来 → 嘎吱一声扁了 → 压碎",
+   "idea": "大石头砸下，底下的罐子被压成扁片"
+  },
+  {
+   "id": "shrink",
+   "file": "words/shrink.webp",
+   "chain": "衣服一洗 → 缩小了一圈 → 收缩；缩水",
+   "idea": "洗过的外套比原来的小了一大圈，箭头向内收"
+  },
+  {
+   "id": "stall",
+   "file": "words/stall.webp",
+   "chain": "市场小摊；车子熄火 → 停在原地 → 货摊；停滞",
+   "idea": "摊位旁，一辆推车冒着烟一动不动"
+  },
+  {
+   "id": "boast",
+   "file": "words/boast.webp",
+   "chain": "拍胸脯吹嘘 → 炫耀自己有的 → 自夸；拥有",
+   "idea": "人挺着胸、举着奖杯大声说，旁边的人捂着耳朵"
+  },
+  {
+   "id": "tender",
+   "file": "words/tender.webp",
+   "chain": "柔软的 → 轻轻托着怕碰坏 → 温柔的；嫩的",
+   "idea": "一只手轻轻托着刚破壳的小鸡，生怕碰坏，上面一颗心"
+  },
+  {
+   "id": "rally",
+   "file": "words/rally.webp",
+   "chain": "重新集合 → 散开的人又聚拢 → 集会；重整",
+   "idea": "四面散开的人顺着箭头重新聚到一面旗下"
+  },
+  {
+   "id": "vague",
+   "file": "words/vague.webp",
+   "chain": "思路飘来飘去 → 看不清轮廓 → 模糊的",
+   "idea": "雾里的人脑中是一团乱飘的虚线，远处房子只剩模糊影子"
+  },
+  {
+   "id": "commence",
+   "file": "words/commence.webp",
+   "chain": "发令枪一响 → 迈出第一步 → 开始",
+   "idea": "起跑线上，旗子一挥，跑者冲出第一步"
+  },
+  {
+   "id": "foster",
+   "file": "words/foster.webp",
+   "chain": "喂食物 → 一口口养大 → 促进；收养的",
+   "idea": "人蹲下来用勺子喂一只雏鸟，雏鸟张大嘴"
+  },
+  {
+   "id": "patent",
+   "file": "words/patent.webp",
+   "chain": "敞开的特许信 → 公开认定归你 → 专利；明显的",
+   "idea": "一卷摊开的文书盖着红印，上方是一个点亮的灯泡"
+  },
+  {
+   "id": "arouse",
+   "file": "words/arouse.webp",
+   "chain": "把睡着的叫醒 → 心里被激起来 → 激起；唤起",
+   "idea": "铃声大作，床上的人猛地睁大眼睛坐起"
+  },
+  {
+   "id": "refuge",
+   "file": "words/refuge.webp",
+   "chain": "往回逃 → 躲进安全的地方 → 避难所",
+   "idea": "暴雨里的人跑进山洞般的小屋，屋里亮着火"
+  },
+  {
+   "id": "forbid",
+   "file": "words/forbid.webp",
+   "chain": "强硬下令 → 不准碰 → 禁止",
+   "idea": "糖罐上挂着锁，一根手指在旁边左右摇"
+  },
+  {
+   "id": "surplus",
+   "file": "words/surplus.webp",
+   "chain": "超过需要还多出 → 用不完的那一份 → 过剩；盈余",
+   "idea": "篮子已经装满，多出来的苹果堆在一旁"
+  },
+  {
+   "id": "articulate",
+   "file": "words/articulate.webp",
+   "chain": "分成一节节关节 → 每一节都清楚 → 表达清楚的",
+   "idea": "嘴里说出的话像一节节分开的小方块，排得整整齐齐"
+  },
+  {
+   "id": "haunt",
+   "file": "words/haunt.webp",
+   "chain": "常去的地方 → 念头一直绕着不散 → 萦绕；常去处",
+   "idea": "月夜里一串脚印绕着一座房子转了一圈又一圈"
+  },
+  {
+   "id": "viable",
+   "file": "words/viable.webp",
+   "chain": "能活下去 → 种子真的发了芽 → 可行的；能存活的",
+   "idea": "一排种子里有一颗冒出了健康的绿芽，阳光照着"
+  },
+  {
+   "id": "strive",
+   "file": "words/strive.webp",
+   "chain": "跟困难争斗 → 拽着绳子往上爬 → 努力；奋斗",
+   "idea": "人拉着绳子在陡坡上一步步往上攀，山顶插着旗"
+  },
+  {
+   "id": "pledge",
+   "file": "words/pledge.webp",
+   "chain": "拿东西作担保 → 郑重许下诺言 → 誓言；保证",
+   "idea": "人一手按在胸口，一手举起，郑重许诺"
+  },
+  {
+   "id": "lodge",
+   "file": "words/lodge.webp",
+   "chain": "林间小棚屋 → 赶路人住一晚 → 小屋；投宿",
+   "idea": "月亮升起，背着包的人走进树林里的小木屋"
+  },
+  {
+   "id": "loom",
+   "file": "words/loom.webp",
+   "chain": "雾里冒出大黑影 → 越来越近 → 隐约出现；逼近",
+   "idea": "小人面前，一座巨大的阴影从雾里压过来"
+  },
+  {
+   "id": "forge",
+   "file": "words/forge.webp",
+   "chain": "火里烧红 → 锤子一下下打 → 锻造；伪造",
+   "idea": "火堆旁，铁匠举锤敲打烧红的剑，火星四溅"
+  },
+  {
+   "id": "warrant",
+   "file": "words/warrant.webp",
+   "chain": "给你担保 → 盖了章的许可 → 授权令；保证；使有必要",
+   "idea": "一张盖着红章的文书递到手里，钥匙压在上面"
+  },
+  {
+   "id": "folly",
+   "file": "words/folly.webp",
+   "chain": "坐在树枝上锯树枝 → 傻到害自己 → 愚蠢；荒唐事",
+   "idea": "一个人坐在树枝末端，正用刀砍自己坐着的那根树枝"
+  },
+  {
+   "id": "discard",
+   "file": "words/discard.webp",
+   "chain": "打牌扔掉一张 → 不要了 → 丢弃",
+   "idea": "一只手把一张牌甩进垃圾筐"
+  },
+  {
+   "id": "shatter",
+   "file": "words/shatter.webp",
+   "chain": "打散 → 碎成一地 → 粉碎；破灭",
+   "idea": "球砸中玻璃板，碎片四散飞开"
+  },
+  {
+   "id": "obscure",
+   "file": "words/obscure.webp",
+   "chain": "躲在黑暗里 → 看不清、没人知道 → 模糊的；鲜为人知的",
+   "idea": "一颗星大半被乌云遮住，只露一角微光"
+  },
+  {
+   "id": "linger",
+   "file": "words/linger.webp",
+   "chain": "拖得很长 → 舍不得走 → 逗留；徘徊",
+   "idea": "夕阳下的人走到门口又回头，脚印在门前绕来绕去"
+  },
+  {
+   "id": "bleak",
+   "file": "words/bleak.webp",
+   "chain": "苍白无色 → 光秃秃的荒地 → 荒凉的；暗淡的",
+   "idea": "灰天底下只有一棵枯树和一块石头"
+  },
+  {
+   "id": "inferior",
+   "file": "words/inferior.webp",
+   "chain": "在更下面 → 排在低处 → 劣等的；下级",
+   "idea": "领奖台上，一个人站在最低的那一阶，抬头看上面"
+  },
+  {
+   "id": "humble",
+   "file": "words/humble.webp",
+   "chain": "低到泥土里 → 弯下腰 → 谦逊的；卑微的",
+   "idea": "人深深鞠躬，头低到快碰到地上的小草"
+  },
+  {
+   "id": "prone",
+   "file": "words/prone.webp",
+   "chain": "向前倾 → 一推就倒 → 易于…的；俯卧的",
+   "idea": "一排多米诺骨牌向前倾，一碰就倒；旁边有人趴在地上"
+  },
+  {
+   "id": "ample",
+   "file": "words/ample.webp",
+   "chain": "宽大的 → 绰绰有余 → 充足的",
+   "idea": "一张大桌子上堆满面包和水果，绰绰有余"
+  },
+  {
+   "id": "scarce",
+   "file": "words/scarce.webp",
+   "chain": "给得很吝啬 → 只剩一点点 → 稀少的；缺乏的",
+   "idea": "干裂的地上只剩一滴水，好几只手同时伸过去"
+  },
+  {
+   "id": "plight",
+   "file": "words/plight.webp",
+   "chain": "所处的境地 → 掉进坑里出不来 → 困境",
+   "idea": "下着雨，一个人困在深坑里向上伸手"
+  },
+  {
+   "id": "stagger",
+   "file": "words/stagger.webp",
+   "chain": "被一推站不稳 → 东倒西歪地走 → 蹒跚；使震惊",
+   "idea": "人摇摇晃晃地走，脚印歪歪扭扭，头上转着星星"
+  },
+  {
+   "id": "hollow",
+   "file": "words/hollow.webp",
+   "chain": "树上一个洞 → 里面空空的 → 空心的；洞",
+   "idea": "老树干上有个大洞，里面空空的，只有一只猫头鹰"
+  },
+  {
+   "id": "coarse",
+   "file": "words/coarse.webp",
+   "chain": "普通不精细 → 摸着扎手 → 粗糙的；粗俗的",
+   "idea": "手摸过一块满是颗粒的粗麻袋，被扎得缩了一下"
   },
   {
    "id": "deliberate",

@@ -1,0 +1,13 @@
+id: bleak
+kind: word
+chain: 苍白无色 → 光秃秃的荒地 → 荒凉的；暗淡的
+idea: 灰天底下只有一棵枯树和一块石头
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 400], [40, 400]], col: ink, opacity: 0.12}
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: line, pts: [[300, 440], [300, 250]], w: 8}
+  - {type: line, pts: [[300, 320], [240, 250], [220, 210]], w: 5}
+  - {type: line, pts: [[300, 290], [370, 220], [380, 180]], w: 5}
+  - {type: line, pts: [[300, 250], [310, 190]], w: 4}
+  - {type: stone, at: [450, 430], r: 26}
+  - {type: bird, at: [140, 140], scale: 0.4}
