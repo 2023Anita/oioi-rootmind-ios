@@ -1,6 +1,6 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-21 13:30 (1.0.1 (8): 易混词 + moon-seal icon; TestFlight Internal; 1.0.0 (7) withdrawn, version renamed 1.0.1, resubmitted with build 8 — WAITING_FOR_REVIEW, release MANUAL)_
+_Last updated: 2026-12-26 (b9 / 1.0.2 (9) 画面记忆 → TestFlight Internal in progress; 1.0.1 (8) review state unchanged here)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
@@ -163,6 +163,16 @@ _Last updated: 2026-12-21 13:30 (1.0.1 (8): 易混词 + moon-seal icon; TestFlig
     1.0.0 → 1.0.1, build 8 attached, metadata/screenshots/4+ unchanged); submit,check 50735537279.
   - **2026-12-21 13:29 submitted for review: reviewSubmission 2168b2d7-7b72-489f-947c-306b05a949b6, version 1.0.1 (build 8)
     WAITING_FOR_REVIEW, releaseType MANUAL.** Do not release without the user.
+
+- b9 / 1.0.2 画面记忆 (branch b9-pictures; user 2026-12-25 21:53 hand-drawn pictures → TestFlight Internal only):
+  - 7285c86 Pictures/ bundled as a folder reference (~7.7 MB / 7.4 MiB WebP): 411 root pictures (one per root occurrence, both
+    `pot` senses: pot-power / pot-drink) + 300 hard-word pictures with a red 画面链 (words-manifest.json; 167 rooted,
+    133 rootless). PictureLibrary (lazy WebP decode + NSCache); card back shows the word picture (or its root picture)
+    + 画面链; the root picture heads the 词族树. PictureTests + UI test, screenshots 20–24. Version 1.0.2 (9).
+  - 23601d0 word pictures merged (pictures branch 1c0ece6). Branch CI 51810204423 green.
+  - pot sense fix: AppModel.root(for:) resolves a duplicated root id by the word's root-morpheme meaning (same matching
+    as PictureLibrary.mainRootPicture) — word sheet title, 同根 N 词 / 词族树 link and the Complete-the-Words hint now
+    read "词根 pot · 罐" for pottery (was the first sense 能够；有力). AppModelTests.testRootForWordPicksMatchedSense.
 
 ## Known gaps / next
 - Listen and Repeat, Build a Sentence, Read in Daily Life: not in the app (no placeholders shown).

@@ -221,4 +221,21 @@ final class AppModelTests: XCTestCase {
         XCTAssertNil(m.pinnedRoot)
         defaults.removePersistentDomain(forName: suite)
     }
+
+    /// The duplicated root id `pot` (能够；有力 / 罐): the word sheet title and 同根 link use the word's own sense,
+    /// matched like the root picture (PictureLibrary.mainRootPicture), not the first occurrence.
+    func testRootForWordPicksMatchedSense() throws {
+        let m = makeModel()
+        let pottery = try XCTUnwrap(m.wordsById["pottery"])
+        let potential = try XCTUnwrap(m.wordsById["potential"])
+        XCTAssertEqual(m.root(for: pottery)?.meaning, "罐")
+        XCTAssertEqual(m.root(for: potential)?.meaning, "能够；有力")
+        if let pic = PictureLibrary(bundle: .main).mainRootPicture(for: pottery) {
+            XCTAssertEqual(pic.meaning, m.root(for: pottery)?.meaning, "title sense differs from the picture's sense")
+        }
+        // Non-duplicated roots resolve to the same entry as rootsById; loose words have none.
+        for w in m.studyOrder.prefix(300) where !w.isLoose && w.rootId != "pot" {
+            XCTAssertEqual(m.root(for: w), m.rootsById[w.rootId], w.id)
+        }
+    }
 }

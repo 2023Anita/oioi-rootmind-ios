@@ -63,10 +63,10 @@ struct WordCardView: View {
                     .font(.system(size: 18, weight: .semibold)).foregroundStyle(Theme.ink)
                     .multilineTextAlignment(.center)
                     .accessibilityIdentifier("card.meaning")
-                if !word.derivation.isEmpty || model.rootsById[word.rootId] != nil {
+                if !word.derivation.isEmpty || model.root(for: word) != nil {
                 HStack(spacing: 6) {
                     Text(word.derivation).font(.system(size: 15)).foregroundStyle(Theme.ink)
-                    if let root = model.rootsById[word.rootId], let onFamily {
+                    if let root = model.root(for: word), let onFamily {
                         Button { onFamily() } label: {
                             Text("同根 \(root.wordIds.count) 词 ›").font(.system(size: 13)).foregroundStyle(Theme.sub)
                         }
@@ -281,7 +281,7 @@ struct WordDetailSheet: View {
             }
             .background(Theme.bg)
             .navigationDestination(item: $affix) { AffixDetailView(entry: $0, allowSession: false) }
-            .navigationTitle(model.rootsById[word.rootId].map { "词根 \($0.id) · \($0.meaning)" } ?? "")
+            .navigationTitle(model.root(for: word).map { "词根 \($0.id) · \($0.meaning)" } ?? "")
             .navigationBarTitleDisplayMode(.inline)
         }
         .presentationDetents([.large])

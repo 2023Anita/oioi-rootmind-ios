@@ -145,7 +145,7 @@ struct CompleteWordsView: View {
     private func hintBox(_ blanks: [ClozeBlank]) -> some View {
         if let id = active, let b = blanks.first(where: { $0.id == id }), !checked {
             VStack(alignment: .leading, spacing: 4) {
-                if let lemma = b.lemma, let w = model.wordsById[lemma], let root = model.rootsById[w.rootId] {
+                if let lemma = b.lemma, let w = model.wordsById[lemma], let root = model.root(for: w) {
                     let parts = w.morphemes.filter { $0.kind != .link }.map { "\($0.text) = \($0.meaning ?? "")" }.joined(separator: " ＋ ")
                     Text("🌱 提示：\(parts)")
                     let learned = root.wordIds.filter { $0 != w.id && model.mastery($0) != .unlearned }.prefix(3)

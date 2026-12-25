@@ -18,6 +18,8 @@ struct PreparedContent: Sendable {
     let wordsById: [String: Word]
     let studyOrder: [Word]
     let rootsById: [String: Root]
+    /// Every occurrence of each root id, in content order (`pot` appears twice: 能够；有力 / 罐).
+    let rootSenses: [String: [Root]]
     let affixes: [AffixEntry]
     let affixesById: [String: AffixEntry]
     /// Words per tier level (the bank is static, so the word-bank page never walks 8,000 words on the main thread).
@@ -38,6 +40,7 @@ struct PreparedContent: Sendable {
         wordsById = Dictionary(content.allWords.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
         studyOrder = content.studyOrder
         rootsById = Dictionary(content.roots.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        rootSenses = Dictionary(grouping: content.roots, by: \.id)
         affixes = AffixLibrary.entries(content)
         affixesById = Dictionary(affixes.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
         var counts: [Int: Int] = [:]
@@ -69,6 +72,7 @@ final class AppModel: ObservableObject {
     /// Root words and loose words, in new-word order (see ContentBundle.studyOrder).
     let studyOrder: [Word]
     let rootsById: [String: Root]
+    private let rootSenses: [String: [Root]]
     /// Deduplicated prefix / suffix libraries (RootCore.AffixLibrary), prefixes first, biggest families first.
     let affixes: [AffixEntry]
     let affixesById: [String: AffixEntry]
@@ -154,6 +158,7 @@ final class AppModel: ObservableObject {
         wordsById = prepared.wordsById
         studyOrder = prepared.studyOrder
         rootsById = prepared.rootsById
+        rootSenses = prepared.rootSenses
         affixes = prepared.affixes
         affixesById = prepared.affixesById
         tierWordCounts = prepared.tierWordCounts
@@ -329,6 +334,15 @@ final class AppModel: ObservableObject {
         context.insert(ReviewLog(wordId: wordId, date: t, day: key, rating: rating.rawValue, wasNew: wasNew))
         save()
         return rating == .again && before.phase == .review
+    }
+
+    /// The word's root in the sense it is used: a duplicated id (`pot`) is resolved by the meaning of the word's root
+    /// morpheme, the same matching as PictureLibrary.mainRootPicture (first occurrence otherwise).
+    func root(for word: Word) -> Root? {
+        guard let list = rootSenses[word.rootId], !list.isEmpty else { return nil }
+        if list.count == 1 { return list[0] }
+        let senses = Set(word.morphemes.filter { $0.kind == .root }.compactMap(\.meaning))
+        return list.first { senses.contains($0.meaning) } ?? list[0]
     }
 
     func familySibling(of wordId: String, excluding: Set<String>) -> String? {

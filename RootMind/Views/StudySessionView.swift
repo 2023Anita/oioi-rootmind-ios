@@ -36,7 +36,7 @@ struct StudySessionView: View {
                             Chip(text: "🌱 新词")
                         }
                         WordCardView(word: word, revealed: session.revealed, isNew: item.isNew,
-                                     onFamily: { familyRoot = model.rootsById[word.rootId] },
+                                     onFamily: { familyRoot = model.root(for: word) },
                                      onAffix: { affix = $0 })
                     }
                     .padding(.horizontal, 18).padding(.bottom, 20)
