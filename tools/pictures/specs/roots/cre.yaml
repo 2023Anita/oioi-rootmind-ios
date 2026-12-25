@@ -1,0 +1,11 @@
+id: cre
+kind: root
+meaning: 生长；创造
+gloss: grow, make
+idea: 种子发芽、长高——生长、创造
+items:
+  - {type: sprout, at: [110, 410], scale: 1.2, stage: 0}
+  - {type: arrow, pts: [[170, 420], [215, 420]], w: 5}
+  - {type: sprout, at: [290, 410], scale: 1.2, stage: 1}
+  - {type: arrow, pts: [[350, 420], [395, 420]], w: 5}
+  - {type: sprout, at: [470, 410], scale: 1.3, stage: 2}

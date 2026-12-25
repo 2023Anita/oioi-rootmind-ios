@@ -1,0 +1,8 @@
+id: lig
+kind: root
+meaning: 捆绑
+gloss: bind
+idea: 一捆木棍用绳子捆在一起
+items:
+  - {type: ground, y: 476, x: [120, 480], shadows: [[300, 90]]}
+  - {type: bundle, at: [300, 300], scale: 2.4}

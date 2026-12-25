@@ -1,0 +1,13 @@
+id: test
+kind: root
+meaning: 证明；见证
+gloss: witness
+idea: 证人举起右手、左手按着书发誓作证
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 45], [380, 30]]}
+  - {type: line, pts: [[380, 352], [380, 466]], w: 6}
+  - {type: line, pts: [[340, 466], [420, 466]], w: 6}
+  - {type: book, at: [380, 316], scale: 0.6}
+  - {type: person, hip: [240, 356], face: right, mood: calm, hands: {r: [266, 220], l: [352, 326]}, feet: {l: [210, 466], r: [272, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: hand, at: [268, 196], scale: 0.45}
+  - {type: eye_small, at: [470, 160], scale: 1.4}

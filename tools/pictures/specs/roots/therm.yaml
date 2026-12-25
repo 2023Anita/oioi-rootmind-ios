@@ -1,0 +1,11 @@
+id: therm
+kind: root
+meaning: 热
+gloss: heat
+idea: 温度计升到顶，旁边的火冒着热气
+items:
+  - {type: thermometer, at: [180, 300], scale: 2.4, level: 0.85}
+  - {type: fire, at: [400, 400], scale: 1.6}
+  - {type: line, pts: [[360, 250], [370, 230], [360, 210], [370, 190]], w: 3.5, col: red}
+  - {type: line, pts: [[400, 230], [410, 210], [400, 190], [410, 170]], w: 3.5, col: red}
+  - {type: line, pts: [[440, 250], [450, 230], [440, 210], [450, 190]], w: 3.5, col: red}

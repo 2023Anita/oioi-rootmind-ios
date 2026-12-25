@@ -1,0 +1,21 @@
+id: crit
+kind: root
+meaning: 判断；分开
+gloss: judge, separate
+idea: 把混在一起的球分成两堆——分开、判断
+items:
+  - {type: ball, at: [250, 140], r: 20}
+  - {type: ball, at: [290, 130], r: 20, col: gold}
+  - {type: ball, at: [330, 142], r: 20}
+  - {type: ball, at: [270, 176], r: 20, col: gold}
+  - {type: ball, at: [312, 178], r: 20, col: gold}
+  - {type: dashes, pts: [[300, 240], [300, 470]], w: 3}
+  - {type: arrow, pts: [[260, 220], [210, 280], [170, 350]], w: 5}
+  - {type: arrow, pts: [[340, 220], [390, 280], [430, 350]], w: 5}
+  - {type: ground, y: 450, x: [60, 540]}
+  - {type: ball, at: [110, 424], r: 22}
+  - {type: ball, at: [160, 424], r: 22}
+  - {type: ball, at: [210, 424], r: 22}
+  - {type: ball, at: [390, 424], r: 22, col: gold}
+  - {type: ball, at: [440, 424], r: 22, col: gold}
+  - {type: ball, at: [490, 424], r: 22, col: gold}

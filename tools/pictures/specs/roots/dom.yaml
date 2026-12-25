@@ -1,0 +1,10 @@
+id: dom
+kind: root
+meaning: 家；主人
+gloss: house, master
+idea: 一家人站在自己的家门前——家、主人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40], [195, 25], [390, 110]]}
+  - {type: house, at: [390, 470], scale: 1.9}
+  - {type: person, name: a, hip: [130, 356], face: right, mood: happy, hat: red, hands: {r: [180, 410], l: [104, 420]}, feet: {l: [100, 466], r: [160, 466]}}
+  - {type: person, hip: [205, 400], scale: 0.62, face: right, mood: happy, hands: {l: [182, 412]}, feet: {l: [192, 466], r: [220, 466]}, hair: bun}

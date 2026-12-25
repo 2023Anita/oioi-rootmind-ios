@@ -1,0 +1,12 @@
+id: flect
+kind: root
+meaning: 弯曲
+gloss: bend
+idea: 两只拳头把一根棍子掰弯成弧形
+items:
+  - {type: line, pts: [[150, 380], [200, 268], [300, 226], [400, 268], [450, 380]], w: 12}
+  - {type: line, pts: [[150, 380], [200, 268], [300, 226], [400, 268], [450, 380]], w: 6, col: gold}
+  - {type: fist, at: [150, 410], scale: 1.1, ang: -70}
+  - {type: fist, at: [450, 410], scale: 1.1, ang: -110, flip: true}
+  - {type: arrow, pts: [[110, 300], [130, 230], [190, 190]], w: 5}
+  - {type: arrow, pts: [[490, 300], [470, 230], [410, 190]], w: 5}

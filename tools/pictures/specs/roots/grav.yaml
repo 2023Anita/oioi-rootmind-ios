@@ -1,0 +1,12 @@
+id: grav
+kind: root
+meaning: 重
+gloss: heavy
+idea: 跷跷板一头放重石头压得沉下去，另一头的羽毛被翘起来
+items:
+  - {type: ground, y: 458, x: [60, 540]}
+  - {type: seesaw, at: [300, 400], scale: 1.4, tilt: 15}
+  - {type: stone, at: [432, 403], r: 48, col: ink, opacity: 0.5}
+  - {type: pen, at: [178, 336], scale: 0.7, ang: 70}
+  - {type: arrow, pts: [[520, 300], [520, 420]], w: 5}
+  - {type: effort, at: [432, 400], r: 64, angles: [-150, -120, -60, -30], len: 14}

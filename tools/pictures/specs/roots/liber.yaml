@@ -1,0 +1,11 @@
+id: liber
+kind: root
+meaning: 自由
+gloss: free
+idea: 鸟笼的门打开，小鸟飞出去获得自由
+items:
+  - {type: cage, at: [200, 350], scale: 1.8, open: true}
+  - {type: dashes, pts: [[320, 330], [380, 260], [420, 200]], w: 3, head: 12}
+  - {type: bird, at: [450, 170], scale: 1.6}
+  - {type: bird, at: [520, 110], scale: 1.0}
+  - {type: sun, at: [500, 420], scale: 0.6}

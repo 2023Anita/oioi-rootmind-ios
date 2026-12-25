@@ -1,0 +1,12 @@
+id: vac
+kind: root
+meaning: 空
+gloss: empty
+idea: 一个打开的箱子，里面空空的什么也没有
+items:
+  - {type: ground, y: 440, x: [80, 520], shadows: [[300, 140]]}
+  - {type: box, at: [170, 300], size: [240, 136], depth: 50, dang: -30, faces: {front: gold, top: ink, side: gold}, opacity: {top: 0.4, side: 0.3}}
+  - {type: poly, pts: [[170, 300], [213, 275], [176, 206], [128, 232]], fill: gold, opacity: 0.45}
+  - {type: poly, pts: [[213, 275], [453, 275], [470, 210], [230, 210]], fill: gold, opacity: 0.35}
+  - {type: poly, pts: [[410, 300], [453, 275], [520, 300], [478, 326]], fill: gold, opacity: 0.45}
+  - {type: effort, at: [320, 170], r: 20, angles: [-120, -90, -60], len: 14}

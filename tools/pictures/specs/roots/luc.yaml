@@ -1,0 +1,8 @@
+id: luc
+kind: root
+meaning: 光
+gloss: light
+idea: 太阳发出四射的光芒
+items:
+  - {type: sun, at: [300, 290], scale: 2.6, rays: 14}
+  - {type: effort, at: [300, 290], r: 150, angles: [-160, -110, -70, -20, 20, 70, 110, 160], len: 26, col: gold}

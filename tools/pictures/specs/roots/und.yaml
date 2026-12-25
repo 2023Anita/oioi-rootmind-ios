@@ -1,0 +1,8 @@
+id: und
+kind: root
+meaning: 波浪
+gloss: wave
+idea: 一个大浪翻卷起来——波浪
+items:
+  - {type: wave, at: [300, 300], scale: 3.0}
+  - {type: water, y: 460, x: [60, 540], rows: 2, col: sky}

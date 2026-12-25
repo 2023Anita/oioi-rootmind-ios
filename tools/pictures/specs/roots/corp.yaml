@@ -1,0 +1,9 @@
+id: corp
+kind: root
+meaning: 身体
+gloss: body
+idea: 一个人完整的身体
+items:
+  - {type: ground, y: 506, x: [100, 500], shadows: [[300, 70]]}
+  - {type: wash, pts: [[300, 92], [340, 110], [356, 170], [420, 300], [360, 320], [350, 500], [250, 500], [240, 320], [180, 300], [244, 170], [260, 110]], col: gold, opacity: 0.25}
+  - {type: person, hip: [300, 334], scale: 1.45, face: front, mood: calm, hands: {l: [216, 420], r: [384, 420]}, feet: {l: [262, 500], r: [338, 500]}, bend: {l_arm: 1, r_arm: -1}, head_wash: gold}

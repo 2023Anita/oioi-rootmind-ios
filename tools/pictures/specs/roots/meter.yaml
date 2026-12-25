@@ -1,0 +1,12 @@
+id: meter
+kind: root
+meaning: 测量
+gloss: measure
+idea: 用尺子量出箱子的长度，两头箭头标出尺寸
+items:
+  - {type: box, at: [190, 230], size: [220, 130], depth: 30, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: dashes, pts: [[190, 366], [190, 440]], w: 2.6}
+  - {type: dashes, pts: [[410, 366], [410, 440]], w: 2.6}
+  - {type: arrow, pts: [[300, 410], [196, 410]], w: 4.5}
+  - {type: arrow, pts: [[300, 410], [404, 410]], w: 4.5}
+  - {type: ruler, at: [300, 466], scale: 1.6}

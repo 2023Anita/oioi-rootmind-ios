@@ -1848,3 +1848,83 @@ def pin(cv, it):
     o.ink(pts, closed=True)
     ring(o, (0, -52), 8, 0.6, fill="paper", op=0.95)
     o.fill(C((0, 4), 24, 0, 340, 14, 6)[:-1], col="ink", op=0.15)
+
+
+@prim("axe")
+def axe(cv, it):
+    """Axe; handle along local y, blade at the top pointing +x."""
+    o = O(cv, it)
+    o.fill([(-4, -44), (4, -44), (5, 60), (-5, 60)], col="gold", op=0.6, smooth=False)
+    o.ink([(-4, -44), (-5, 60), (5, 60), (4, -44)], 0.9, smooth=False)
+    bl = [(2, -48), (30, -58), (40, -40), (34, -20), (2, -26)]
+    o.fill(bl, col="sky", op=0.45, smooth=False)
+    o.ink(bl, closed=True, smooth=False)
+
+
+@prim("cage")
+def cage(cv, it):
+    """Bird cage; open: door swung open on the right."""
+    o = O(cv, it)
+    dome = C((0, -20), 50, 180, 360, 20, 40)
+    o.ink([(-50, 60), (-50, -20)] + dome + [(50, -20), (50, 60)], 1.0)
+    o.ink([(-58, 60), (58, 60)], 1.2)
+    o.fill([(-58, 52), (58, 52), (58, 66), (-58, 66)], col="gold", op=0.6, smooth=False)
+    for x in (-30, -10, 10, 30):
+        ytop = -20 - 40 * math.sqrt(max(0, 1 - (x / 50) ** 2))
+        if it.get("open") and x == 30:
+            continue
+        o.ink([(x, ytop + 2), (x, 58)], 0.5, overshoot=0)
+    ring(o, (0, -66), 8, 0.7)
+    if it.get("open"):
+        o.ink([(50, 0), (86, -14), (86, 50), (50, 56)], 0.8, smooth=False)
+        o.ink([(68, -7), (68, 53)], 0.4)
+
+
+@prim("bundle")
+def bundle(cv, it):
+    """Bundle of sticks tied with a rope band."""
+    o = O(cv, it)
+    for i, x in enumerate(range(-36, 37, 12)):
+        a = (x / 36) * 8
+        p = [add((x * 0.7, 0), unit(-90 + a), 70), add((x * 0.7, 0), unit(90 + a), 70)]
+        o.fill([add(p[0], (-5, 0)), add(p[0], (5, 0)), add(p[1], (5, 0)), add(p[1], (-5, 0))], col="gold", op=0.55, smooth=False)
+        o.ink(p, 0.8)
+    for y in (-24, 24):
+        band = [(-34, y - 4), (34, y - 4), (34, y + 6), (-34, y + 6)]
+        o.fill(band, col=o.col or "red", op=0.75, smooth=False)
+        o.ink([(-34, y - 4), (34, y - 4)], 0.6)
+        o.ink([(-34, y + 6), (34, y + 6)], 0.6)
+    o.ink([(30, 26), (44, 40), (40, 52)], 0.6, col="red")
+
+
+@prim("shovel")
+def shovel(cv, it):
+    o = O(cv, it)
+    o.ink([(0, -70), (0, 30)], 1.0)
+    o.ink([(-10, -70), (10, -70)], 1.0)
+    bl = [(-16, 30), (16, 30), (14, 62), (0, 74), (-14, 62)]
+    o.fill(bl, col="sky", op=0.45, smooth=False)
+    o.ink(bl, closed=True, smooth=False)
+
+
+@prim("drops")
+def drops(cv, it):
+    """Little sweat / water drops at pts (canvas)."""
+    for q in it["pts"]:
+        drop(cv, {"at": q, "scale": it.get("scale", 0.25), "col": it.get("col", "sky")})
+
+
+@prim("log")
+def log(cv, it):
+    """Wooden log lying on its side; end grain on the right."""
+    o = O(cv, it)
+    body = [(-60, -20), (50, -20), (50, 20), (-60, 20)]
+    o.fill(body, col="gold", op=0.55, smooth=False)
+    o.ink([(-60, -20), (50, -20)], 1.0)
+    o.ink([(-60, 20), (50, 20)], 1.0)
+    o.ink(C((-60, 0), 8, 90, 270, 10, 20), 0.9)
+    o.fill(C((50, 0), 10, 0, 340, 14, 20)[:-1], col="gold", op=0.8)
+    o.ink(C((50, 0), 10, -90, 272, 20, 20), 0.9, smooth=False, overshoot=0)
+    o.ink(C((50, 0), 4, 0, 370, 10, 9), 0.4, smooth=False, overshoot=0)
+    for x in (-30, 0, 24):
+        o.ink([(x, -10), (x + 14, -8)], 0.4, overshoot=0)

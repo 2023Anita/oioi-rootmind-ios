@@ -1,0 +1,14 @@
+id: cis
+kind: root
+meaning: 切；杀
+gloss: cut, kill
+idea: 一个人举起斧头把木头劈开
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [380, 70]]}
+  - {type: box, at: [330, 410], size: [96, 58], depth: 20, faces: {front: gold, top: gold}, opacity: {top: 0.4}}
+  - {type: log, at: [350, 386], scale: 0.55, ang: -20}
+  - {type: log, at: [420, 392], scale: 0.45, ang: 25}
+  - {type: person, hip: [220, 356], lean: 8, face: right, mood: strain, hands: {r: [250, 214], l: [240, 228]}, feet: {l: [180, 466], r: [252, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: axe, at: [282, 176], scale: 1.0, ang: 40}
+  - {type: effort, at: [386, 376], r: 26, angles: [-150, -110, -70, -30], len: 14}
+  - {type: dashes, pts: [[350, 160], [380, 220], [386, 300]], w: 3, head: 12}

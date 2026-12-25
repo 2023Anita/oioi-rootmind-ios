@@ -1,0 +1,10 @@
+id: tort
+kind: root
+meaning: 扭
+gloss: twist
+idea: 一条毛巾被两头反向拧成麻花，拧出水来
+items:
+  - {type: rope, pts: [[110, 300], [200, 262], [300, 318], [400, 270], [490, 300]], thick: 30, twist: 7, col: sky}
+  - {type: arrow, pts: [[90, 220], [60, 260], [70, 320], [100, 360]], w: 5}
+  - {type: arrow, pts: [[510, 380], [540, 340], [530, 280], [500, 240]], w: 5}
+  - {type: drops, pts: [[240, 370], [300, 400], [360, 372]], scale: 0.35}

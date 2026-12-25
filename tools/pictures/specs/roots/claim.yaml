@@ -1,0 +1,10 @@
+id: claim
+kind: root
+meaning: 喊叫
+gloss: cry out
+idea: 一个人举起双臂放声大喊
+items:
+  - {type: ground, y: 486, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 372], face: front, mood: shout, hands: {l: [236, 214], r: [364, 214]}, feet: {l: [270, 482], r: [330, 482]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: sound, at: [330, 252], ang: -15, span: 60, n: 3, r0: 44, step: 30, w: 5}
+  - {type: sound, at: [270, 252], ang: 195, span: 60, n: 3, r0: 44, step: 30, w: 5}

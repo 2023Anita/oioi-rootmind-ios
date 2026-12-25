@@ -1,0 +1,11 @@
+id: don
+kind: root
+meaning: 给
+gloss: give
+idea: 一个人把礼物送给另一个人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [420, 45]]}
+  - {type: person, hip: [200, 356], face: right, mood: happy, hands: {r: [290, 300], l: [282, 318]}, feet: {l: [170, 466], r: [232, 466]}, scarf: red}
+  - {type: gift, at: [312, 290], scale: 0.7}
+  - {type: person, hip: [430, 356], face: left, mood: happy, hands: {r: [350, 306], l: [450, 420]}, feet: {l: [460, 466], r: [400, 466]}, hair: bun}
+  - {type: heart, at: [380, 180], r: 20}

@@ -1,0 +1,8 @@
+id: civ
+kind: root
+meaning: 公民；城市
+gloss: citizen, city
+idea: 城市的楼房和住在城里的市民
+items:
+  - {type: city, at: [300, 330], scale: 1.6}
+  - {type: crowd, at: [300, 456], scale: 0.9, n: 7, rows: 1, gap: 62, happy: true}

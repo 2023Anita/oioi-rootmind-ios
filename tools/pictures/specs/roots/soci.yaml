@@ -1,0 +1,10 @@
+id: soci
+kind: root
+meaning: 同伴；社会
+gloss: companion
+idea: 三个伙伴手拉手站在一起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [300, 40], [420, 40]]}
+  - {type: person, name: a, hip: [180, 356], face: front, mood: happy, hands: {r: [240, 360], l: [150, 420]}, feet: {l: [160, 466], r: [200, 466]}, scarf: red}
+  - {type: person, name: b, hip: [300, 356], face: front, mood: happy, hands: {l: '@a.hand_r', r: [360, 360]}, feet: {l: [280, 466], r: [320, 466]}, scarf: gold, hair: bun}
+  - {type: person, hip: [420, 356], face: front, mood: happy, hands: {l: '@b.hand_r', r: [450, 420]}, feet: {l: [400, 466], r: [440, 466]}, scarf: red}

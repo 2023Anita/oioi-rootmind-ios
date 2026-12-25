@@ -1,0 +1,11 @@
+id: fid
+kind: root
+meaning: 相信
+gloss: trust
+idea: 一个人放心地向后倒，后面的人张开双臂接住——信任
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [360, 45]]}
+  - {type: person, hip: [170, 356], lean: 12, face: right, mood: happy, hands: {r: [256, 268], l: [252, 300]}, feet: {l: [130, 466], r: [200, 466]}, scarf: red}
+  - {type: person, hip: [370, 352], lean: -30, face: right, mood: happy, hands: {r: [380, 290], l: [366, 294]}, feet: {l: [404, 466], r: [430, 466]}}
+  - {type: heart, at: [470, 170], r: 22}
+  - {type: arrow, pts: [[400, 160], [340, 170], [300, 210]], w: 5}

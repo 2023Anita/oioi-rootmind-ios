@@ -1,0 +1,10 @@
+id: cracy
+kind: root
+meaning: 统治
+gloss: rule
+idea: 戴王冠的统治者站在高台上发令，下面是一群人
+items:
+  - {type: box, at: [220, 300], size: [160, 46], depth: 20, faces: {front: red}}
+  - {type: person, hip: [300, 206], scale: 0.85, face: front, mood: calm, hands: {l: [264, 266], r: [366, 130]}, feet: {l: [284, 298], r: [316, 298]}, bend: {r_arm: -1}, scarf: red}
+  - {type: crown, at: [300, 82], scale: 0.48}
+  - {type: crowd, at: [300, 440], scale: 1.25, n: 8, rows: 2, gap: 54}

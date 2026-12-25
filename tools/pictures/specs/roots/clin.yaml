@@ -1,0 +1,10 @@
+id: clin
+kind: root
+meaning: 倾斜
+gloss: lean
+idea: 一根柱子斜斜地倾向一边，偏离竖直的虚线
+items:
+  - {type: ground, y: 462, x: [60, 540], shadows: [[260, 50]]}
+  - {type: dashes, pts: [[258, 460], [258, 150]], w: 3}
+  - {type: pillar, at: [300, 330], scale: 2.0, ang: 18}
+  - {type: arrow, pts: [[258, 230], [296, 236], [334, 248]], w: 5}

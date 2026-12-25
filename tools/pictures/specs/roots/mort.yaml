@@ -1,0 +1,9 @@
+id: mort
+kind: root
+meaning: 死亡
+gloss: death
+idea: 一块墓碑——死亡
+items:
+  - {type: ground, y: 470, x: [60, 540], shadows: [[300, 90]]}
+  - {type: tombstone, at: [300, 360], scale: 2.2}
+  - {type: moon, at: [470, 120], scale: 0.7}

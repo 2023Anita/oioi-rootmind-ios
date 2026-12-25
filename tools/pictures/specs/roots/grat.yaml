@@ -1,0 +1,12 @@
+id: grat
+kind: root
+meaning: 感激；令人愉快
+gloss: pleasing, thankful
+idea: 一个人对送礼的人深深鞠躬，心里满是感激
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [420, 45]]}
+  - {type: person, hip: [200, 356], lean: 32, face: right, mood: happy, hands: {r: [282, 306], l: [278, 316]}, feet: {l: [168, 466], r: [226, 466]}, scarf: red}
+  - {type: person, hip: [430, 356], face: left, mood: happy, hands: {r: [380, 300], l: [452, 420]}, feet: {l: [460, 466], r: [400, 466]}}
+  - {type: flower, at: [372, 268], scale: 0.6}
+  - {type: heart, at: [270, 170], r: 18}
+  - {type: heart, at: [320, 140], r: 14}

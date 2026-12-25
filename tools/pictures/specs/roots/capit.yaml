@@ -1,0 +1,10 @@
+id: capit
+kind: root
+meaning: 头
+gloss: head
+idea: 一个人的头被圈出来——头
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 380], face: front, mood: calm, hands: {l: [262, 440], r: [338, 440]}, feet: {l: [278, 490], r: [322, 490]}, head_wash: gold}
+  - {type: dashes, pts: [[300, 212], [338, 224], [350, 259], [338, 294], [300, 306], [262, 294], [250, 259], [262, 224], [300, 212]], w: 3.4, col: red}
+  - {type: arrow, pts: [[480, 130], [420, 170], [362, 226]], w: 5}

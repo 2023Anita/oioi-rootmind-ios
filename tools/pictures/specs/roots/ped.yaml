@@ -1,0 +1,7 @@
+id: ped
+kind: root
+meaning: 脚
+gloss: foot
+idea: 一串大大的脚印——脚
+items:
+  - {type: footprints, pts: [[100, 500], [300, 330], [500, 120]], n: 6, scale: 1.7, gap: 30, opacity: 0.6}

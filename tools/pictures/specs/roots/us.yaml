@@ -1,0 +1,9 @@
+id: us
+kind: root
+meaning: 使用
+gloss: use
+idea: 把钥匙插进锁里一转，锁就开了——使用
+items:
+  - {type: lock, at: [360, 300], scale: 2.0, open: true}
+  - {type: key, at: [276, 328], scale: 1.4}
+  - {type: arrow, pts: [[190, 270], [164, 310], [176, 370]], w: 5}

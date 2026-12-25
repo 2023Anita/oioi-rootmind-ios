@@ -1,0 +1,10 @@
+id: par
+kind: root
+meaning: 出现；准备
+gloss: appear, prepare
+idea: 帘子拉开，一个人从后面出现
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 45]]}
+  - {type: curtain, at: [290, 290], scale: 2.2, open: 0.5}
+  - {type: person, hip: [400, 356], face: left, mood: happy, hands: {r: [450, 230], l: [370, 420]}, feet: {l: [420, 466], r: [372, 466]}, bend: {r_arm: -1}, scarf: red}
+  - {type: star_sky, pts: [[470, 160], [350, 160], [500, 300]], r: 9}

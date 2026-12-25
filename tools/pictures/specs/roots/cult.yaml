@@ -1,0 +1,10 @@
+id: cult
+kind: root
+meaning: 耕种；培育
+gloss: till, tend
+idea: 农夫用锄头翻地，种下一排庄稼
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: grass, at: [350, 468], n: 6, gap: 36, h: 34, ear: true}
+  - {type: person, hip: [200, 356], lean: 18, face: right, mood: strain, hands: {r: [246, 296], l: [262, 332]}, feet: {l: [160, 466], r: [232, 466]}, hat: gold, scarf: red}
+  - {type: hoe, at: [266, 355], scale: 1.0, ang: -22}

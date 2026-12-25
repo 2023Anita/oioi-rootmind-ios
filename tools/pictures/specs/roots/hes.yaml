@@ -1,0 +1,12 @@
+id: hes
+kind: root
+meaning: 黏附
+gloss: stick
+idea: 一张纸被胶带牢牢粘在板上
+items:
+  - {type: poly, pts: [[90, 110], [510, 110], [510, 490], [90, 490]], fill: gold, opacity: 0.2}
+  - {type: paper, at: [300, 300], scale: 2.1, ang: -5, lines: 4}
+  - {type: poly, pts: [[190, 180], [240, 160], [250, 182], [200, 202]], fill: red, opacity: 0.55}
+  - {type: poly, pts: [[360, 162], [410, 182], [400, 204], [350, 184]], fill: red, opacity: 0.55}
+  - {type: poly, pts: [[198, 402], [248, 422], [238, 444], [188, 424]], fill: red, opacity: 0.55}
+  - {type: poly, pts: [[358, 432], [408, 412], [418, 434], [368, 454]], fill: red, opacity: 0.55}

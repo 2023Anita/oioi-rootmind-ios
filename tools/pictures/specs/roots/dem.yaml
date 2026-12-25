@@ -1,0 +1,10 @@
+id: dem
+kind: root
+meaning: 人民
+gloss: people
+idea: 村子里的一群百姓
+items:
+  - {type: house, at: [130, 300], scale: 0.8}
+  - {type: house, at: [470, 290], scale: 0.9}
+  - {type: tree, at: [300, 250], scale: 0.8}
+  - {type: crowd, at: [300, 450], scale: 1.3, n: 8, rows: 2, gap: 54, happy: true}

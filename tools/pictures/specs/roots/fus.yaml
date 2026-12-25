@@ -1,0 +1,12 @@
+id: fus
+kind: root
+meaning: 倒；熔化
+gloss: pour, melt
+idea: 坩埚里熔化的金属倒进模子里——倒、熔化
+items:
+  - {type: ground, y: 470, x: [60, 540]}
+  - {type: fire, at: [170, 420], scale: 0.9}
+  - {type: bowl, at: [210, 320], scale: 1.2, ang: 35, col: red, food: false}
+  - {type: line, pts: [[268, 336], [300, 370], [322, 418]], w: 9, col: red}
+  - {type: box, at: [290, 420], size: [140, 46], depth: 20, faces: {front: gold, top: red}, opacity: {top: 0.6}}
+  - {type: effort, at: [330, 410], r: 30, angles: [-150, -110, -70], len: 12, col: red}
