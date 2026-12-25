@@ -1,0 +1,12 @@
+id: dur
+kind: root
+meaning: 持久；坚硬
+gloss: hard, last
+idea: 锤子砸在坚硬的石头上被弹开，石头完好无损——坚硬、持久
+items:
+  - {type: ground, y: 460, x: [80, 520], shadows: [[300, 110]]}
+  - {type: stone, at: [300, 400], r: 86, col: ink, opacity: 0.4}
+  - {type: hammer, at: [400, 200], scale: 1.0, ang: 60}
+  - {type: dashes, pts: [[320, 320], [360, 270], [380, 250]], w: 3, head: 12}
+  - {type: effort, at: [300, 336], r: 20, angles: [-160, -130, -50, -20], len: 18, col: gold}
+  - {type: hourglass, at: [110, 200], scale: 0.8}

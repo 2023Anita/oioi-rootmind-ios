@@ -1,0 +1,11 @@
+id: virt
+kind: root
+meaning: 男子气；力量
+gloss: manliness, strength
+idea: 一个人双手叉腰挺胸站立，英勇有力量——男子气概、力量
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[280, 60]]}
+  - {type: person, hip: [280, 380], face: front, mood: happy, hands: {l: [238, 380], r: [322, 380]}, feet: {l: [248, 490], r: [312, 490]}, bend: {l_arm: -1, r_arm: 1}, scarf: red}
+  - {type: shield, at: [430, 420], scale: 0.9}
+  - {type: star, at: [440, 180], r: 28}
+  - {type: effort, at: [280, 300], r: 70, angles: [-160, -20, 180, 0], len: 14}

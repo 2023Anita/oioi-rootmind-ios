@@ -1,0 +1,15 @@
+id: vast
+kind: root
+meaning: 空旷；荒废
+gloss: empty, waste
+idea: 空旷荒凉的大地，只有一棵枯树和一个很小的人
+items:
+  - {type: wash, pts: [[40, 330], [560, 330], [560, 520], [40, 520]], col: gold, opacity: 0.25}
+  - {type: line, pts: [[40, 330], [560, 330]], w: 3}
+  - {type: line, pts: [[150, 330], [146, 270], [130, 240]], w: 4}
+  - {type: line, pts: [[147, 284], [170, 256]], w: 3}
+  - {type: line, pts: [[140, 254], [122, 252]], w: 2.4}
+  - {type: person, hip: [400, 292], scale: 0.34, face: right, mood: calm, feet: {l: [396, 330], r: [406, 330]}}
+  - {type: line, pts: [[80, 420], [200, 410], [320, 424]], w: 2.4}
+  - {type: line, pts: [[300, 470], [430, 460], [540, 474]], w: 2.4}
+  - {type: sun, at: [480, 150], scale: 0.7}

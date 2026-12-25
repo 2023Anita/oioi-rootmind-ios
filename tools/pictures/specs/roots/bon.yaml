@@ -1,0 +1,10 @@
+id: bon
+kind: root
+meaning: 好
+gloss: good
+idea: 一个人开心地笑，旁边一个大红勾和星星——好
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[230, 60]]}
+  - {type: person, hip: [230, 380], face: front, mood: happy, hands: {l: [180, 290], r: [280, 290]}, feet: {l: [208, 490], r: [254, 490]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: line, pts: [[370, 270], [410, 320], [500, 200]], w: 14, col: red, smooth: false}
+  - {type: star, at: [470, 110], r: 30}

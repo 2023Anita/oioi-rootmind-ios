@@ -1,0 +1,12 @@
+id: prox
+kind: root
+meaning: 近
+gloss: near
+idea: 一个人就站在大树旁边，远处还有一棵小树——近
+items:
+  - {type: ground, y: 466, x: [40, 560], shadows: [[260, 40], [380, 50]]}
+  - {type: tree, at: [100, 330], scale: 0.6}
+  - {type: tree, at: [400, 334], scale: 2.0}
+  - {type: person, hip: [300, 356], face: right, mood: happy, hands: {r: [384, 360], l: [280, 420]}, feet: {l: [270, 462], r: [328, 462]}, scarf: red}
+  - {type: arrow, pts: [[340, 500], [310, 500]], w: 4}
+  - {type: arrow, pts: [[340, 500], [370, 500]], w: 4}

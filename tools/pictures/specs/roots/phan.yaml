@@ -1,0 +1,11 @@
+id: phan
+kind: root
+meaning: 显现
+gloss: show, appear
+idea: 烛光照过去，墙上显现出一颗星的影像——显现
+items:
+  - {type: line, pts: [[470, 120], [470, 480]], w: 5}
+  - {type: sight, from: [150, 300], to: [466, 300], spread: 240, opacity: 0.25, edges: true}
+  - {type: candle, at: [120, 350], scale: 1.2}
+  - {type: star, at: [440, 300], r: 46}
+  - {type: ground, y: 482, x: [40, 560]}

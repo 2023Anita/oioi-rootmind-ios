@@ -1,0 +1,9 @@
+id: pand
+kind: root
+meaning: 展开
+gloss: spread
+idea: 折扇哗地一下展开——展开
+items:
+  - {type: fan, at: [300, 380], scale: 2.4, spread: 150}
+  - {type: arrow, pts: [[150, 260], [110, 330], [100, 400]], w: 5}
+  - {type: arrow, pts: [[450, 260], [490, 330], [500, 400]], w: 5}

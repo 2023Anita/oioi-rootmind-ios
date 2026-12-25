@@ -1,0 +1,11 @@
+id: apt
+kind: root
+meaning: 适合
+gloss: fit
+idea: 方块正好放进方孔里——适合
+items:
+  - {type: poly, pts: [[100, 380], [480, 380], [520, 450], [140, 450]], fill: gold, opacity: 0.45}
+  - {type: poly, pts: [[270, 396], [346, 396], [356, 430], [280, 430]], fill: ink, opacity: 0.55}
+  - {type: box, at: [270, 200], size: [74, 74], depth: 16, faces: {front: red}}
+  - {type: dashes, pts: [[310, 296], [312, 380]], w: 3, head: 12}
+  - {type: line, pts: [[430, 220], [452, 246], [490, 190]], w: 7, col: red, smooth: false}

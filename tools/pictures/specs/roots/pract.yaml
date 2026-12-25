@@ -1,0 +1,13 @@
+id: pract
+kind: root
+meaning: 做；实践
+gloss: do
+idea: 一个人一遍遍反复拍球练习——做、实践
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45], [316, 20]]}
+  - {type: person, hip: [250, 356], lean: 8, face: right, mood: strain, hands: {r: [306, 372], l: [220, 400]}, feet: {l: [216, 466], r: [282, 466]}, scarf: red}
+  - {type: ball, at: [316, 440], r: 22, col: red}
+  - {type: dashes, pts: [[352, 380], [352, 440]], w: 3, head: 10}
+  - {type: dashes, pts: [[366, 440], [366, 380]], w: 3, head: 10}
+  - {type: orbit, at: [430, 200], rx: 60, ry: 40, a0: 0, a1: 300}
+  - {type: drops, pts: [[300, 214], [312, 236]], scale: 0.28}

@@ -1,0 +1,17 @@
+id: empt
+kind: root
+meaning: 拿；买
+gloss: take; buy
+idea: 一个人付钱，从摊子上拿走一个苹果——拿、买
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[190, 45], [420, 90]]}
+  - {type: line, pts: [[320, 380], [530, 380]], w: 7}
+  - {type: line, pts: [[336, 382], [336, 468]], w: 5}
+  - {type: line, pts: [[514, 382], [514, 468]], w: 5}
+  - {type: ball, at: [410, 358], r: 20}
+  - {type: ball, at: [452, 358], r: 20}
+  - {type: ball, at: [494, 358], r: 20}
+  - {type: coin_face, at: [372, 362], scale: 0.5}
+  - {type: person, hip: [200, 356], face: right, mood: happy, hands: {r: [282, 290], l: [180, 420]}, feet: {l: [170, 466], r: [232, 466]}, scarf: red}
+  - {type: ball, at: [292, 282], r: 20}
+  - {type: dashes, pts: [[400, 320], [350, 270], [310, 272]], w: 3, head: 11}

@@ -1,0 +1,13 @@
+id: mor
+kind: root
+meaning: 风俗；习惯
+gloss: custom
+idea: 两个人按照习俗互相鞠躬行礼——风俗、习惯
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [400, 45]]}
+  - {type: line, pts: [[80, 120], [300, 150], [520, 120]], w: 2.4}
+  - {type: ball, at: [160, 150], r: 16, col: red}
+  - {type: ball, at: [300, 166], r: 16, col: red}
+  - {type: ball, at: [440, 150], r: 16, col: red}
+  - {type: person, hip: [200, 356], lean: 32, face: right, mood: happy, hands: {r: [246, 378], l: [236, 384]}, feet: {l: [176, 466], r: [226, 466]}, scarf: red}
+  - {type: person, hip: [400, 356], lean: -32, face: left, mood: happy, hands: {r: [354, 378], l: [364, 384]}, feet: {l: [424, 466], r: [374, 466]}, hair: bun, dress: gold}

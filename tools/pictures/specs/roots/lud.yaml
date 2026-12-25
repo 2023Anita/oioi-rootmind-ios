@@ -1,0 +1,12 @@
+id: lud
+kind: root
+meaning: 玩；戏弄
+gloss: play
+idea: 一个人开心地抛接三个球玩耍
+items:
+  - {type: ground, y: 516, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 402], face: front, mood: happy, hands: {l: [248, 320], r: [352, 320]}, feet: {l: [272, 512], r: [328, 512]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: dashes, pts: [[250, 300], [236, 220], [300, 150], [364, 220], [350, 300]], w: 2.6}
+  - {type: ball, at: [236, 220], r: 18}
+  - {type: ball, at: [300, 150], r: 18, col: gold}
+  - {type: ball, at: [364, 220], r: 18, col: sky}

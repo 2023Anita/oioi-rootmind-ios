@@ -1,0 +1,10 @@
+id: vad
+kind: root
+meaning: 走
+gloss: go
+idea: 一个人蹚着水往前走（vadere 与英语 wade 同源）
+items:
+  - {type: wash, pts: [[40, 420], [560, 420], [560, 500], [40, 500]], col: sky, opacity: 0.3}
+  - {type: person, hip: [300, 356], face: right, mood: strain, hands: {l: [340, 400], r: [256, 404]}, feet: {l: [262, 470], r: [342, 466]}, scarf: red}
+  - {type: water, y: 430, x: [60, 540], rows: 3, col: sky}
+  - {type: arrow, pts: [[400, 260], [460, 256], [530, 260]], w: 5}

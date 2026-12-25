@@ -1,0 +1,9 @@
+id: sphere
+kind: root
+meaning: 球
+gloss: ball
+idea: 一个圆圆的球体
+items:
+  - {type: wash, pts: [[180, 470], [300, 456], [420, 470], [300, 486]], col: ink, opacity: 0.18}
+  - {type: sphere, at: [300, 300], scale: 3.0}
+  - {type: dashes, pts: [[110, 300], [140, 360], [300, 400], [460, 360], [490, 300]], w: 2.6}

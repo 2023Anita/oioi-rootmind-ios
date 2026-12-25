@@ -1,0 +1,12 @@
+id: uni
+kind: root
+meaning: 一
+gloss: one
+idea: 四面八方的线汇聚成一个点——一
+items:
+  - {type: dashes, pts: [[80, 120], [250, 260]], w: 3, head: 12}
+  - {type: dashes, pts: [[520, 120], [350, 260]], w: 3, head: 12}
+  - {type: dashes, pts: [[80, 480], [250, 340]], w: 3, head: 12}
+  - {type: dashes, pts: [[520, 480], [350, 340]], w: 3, head: 12}
+  - {type: dashes, pts: [[300, 60], [300, 236]], w: 3, head: 12}
+  - {type: ball, at: [300, 300], r: 46}

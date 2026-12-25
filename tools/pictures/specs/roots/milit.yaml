@@ -1,0 +1,11 @@
+id: milit
+kind: root
+meaning: 士兵
+gloss: soldier
+idea: 戴头盔、持长矛和盾牌的士兵
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50]]}
+  - {type: person, hip: [260, 356], face: right, mood: calm, hands: {r: [304, 330], l: [230, 340]}, feet: {l: [228, 466], r: [292, 466]}}
+  - {type: helmet, at: [262, 222], scale: 0.95}
+  - {type: spear, at: [306, 250], scale: 1.25, ang: -90}
+  - {type: shield, at: [222, 350], scale: 0.95}

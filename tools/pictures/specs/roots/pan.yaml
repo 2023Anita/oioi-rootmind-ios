@@ -1,0 +1,12 @@
+id: pan
+kind: root
+meaning: 面包
+gloss: bread
+idea: 一个面包被掰成两半，碎屑掉下来
+items:
+  - {type: bread, at: [190, 320], scale: 1.6, broken: true, ang: -10}
+  - {type: bread, at: [410, 320], scale: 1.6, flip: true, broken: true, ang: 10}
+  - {type: arrow, pts: [[150, 420], [90, 420]], w: 5}
+  - {type: arrow, pts: [[450, 420], [510, 420]], w: 5}
+  - {type: pile, at: [300, 420], rows: 1, r: 5, col: gold}
+  - {type: drops, pts: [[290, 360], [312, 380]], scale: 0.15, col: gold}

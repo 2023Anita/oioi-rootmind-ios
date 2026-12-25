@@ -1,0 +1,9 @@
+id: vestig
+kind: root
+meaning: 足迹
+gloss: footprint
+idea: 沙地上留下一串清楚的脚印——足迹
+items:
+  - {type: wash, pts: [[40, 200], [560, 160], [560, 540], [40, 540]], col: gold, opacity: 0.25}
+  - {type: footprints, pts: [[60, 520], [250, 400], [400, 310], [540, 190]], n: 7, scale: 0.85, gap: 14}
+  - {type: magnifier, at: [196, 430], scale: 1.4}

@@ -1,0 +1,12 @@
+id: laps
+kind: root
+meaning: 滑落
+gloss: slip
+idea: 石头顺着斜坡滑下去，从边上掉落——滑落
+items:
+  - {type: line, pts: [[60, 180], [400, 400]], w: 5}
+  - {type: line, pts: [[400, 400], [400, 500], [560, 500]], w: 5, smooth: false}
+  - {type: wash, pts: [[60, 182], [400, 402], [400, 520], [60, 520]], col: gold, opacity: 0.25}
+  - {type: stone, at: [290, 314], r: 30, col: gold, opacity: 0.6}
+  - {type: motion, at: [250, 286], ang: 213, n: 3, len: 36, gap: 14}
+  - {type: dashes, pts: [[350, 370], [430, 400], [470, 480]], w: 3, head: 12}

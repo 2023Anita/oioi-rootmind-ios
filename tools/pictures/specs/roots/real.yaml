@@ -1,0 +1,14 @@
+id: real
+kind: root
+meaning: 实在的
+gloss: real thing
+idea: 脑中想象的虚线箱子变成了实实在在的真箱子——实在的
+items:
+  - {type: ground, y: 446, x: [260, 560], shadows: [[420, 80]]}
+  - {type: bubble, at: [180, 170], rx: 120, ry: 86, kind: thought, tail: [130, 300], fill: gold}
+  - {type: dashes, pts: [[140, 140], [220, 140]], w: 2.6}
+  - {type: dashes, pts: [[220, 140], [220, 210]], w: 2.6}
+  - {type: dashes, pts: [[220, 210], [140, 210]], w: 2.6}
+  - {type: dashes, pts: [[140, 210], [140, 140]], w: 2.6}
+  - {type: arrow, pts: [[290, 230], [340, 270], [370, 310]], w: 5}
+  - {type: box, at: [360, 330], size: [130, 110], depth: 30, faces: {front: gold, top: gold}, opacity: {top: 0.35}, tape: true}

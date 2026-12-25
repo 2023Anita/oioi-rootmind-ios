@@ -1,0 +1,14 @@
+id: cite
+kind: root
+meaning: 召唤；使动
+gloss: set in motion, summon
+idea: 一个人拉绳摇响铃铛，把远处的人召唤过来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [450, 30]]}
+  - {type: line, pts: [[150, 150], [260, 150]], w: 6}
+  - {type: bell, at: [230, 206], scale: 1.3}
+  - {type: rope, pts: [[236, 258], [236, 300], [234, 322]], thick: 5}
+  - {type: person, hip: [170, 356], face: right, mood: shout, hands: {r: [232, 322], l: [140, 420]}, feet: {l: [140, 466], r: [200, 466]}}
+  - {type: sound, at: [230, 200], ang: 0, span: 70, n: 3, r0: 64, step: 24, w: 4.5}
+  - {type: person, hip: [460, 396], scale: 0.65, lean: -20, face: left, mood: happy, hands: {l: [430, 360], r: [494, 380]}, feet: {l: [490, 466], r: [430, 456]}}
+  - {type: motion, at: [500, 360], ang: 0, n: 3, len: 30, gap: 12}

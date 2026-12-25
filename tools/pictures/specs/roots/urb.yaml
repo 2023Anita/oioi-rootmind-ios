@@ -1,0 +1,10 @@
+id: urb
+kind: root
+meaning: 城市
+gloss: city
+idea: 高楼林立的城市和街道
+items:
+  - {type: city, at: [300, 300], scale: 1.7}
+  - {type: wash, pts: [[50, 392], [550, 392], [550, 470], [50, 470]], col: ink, opacity: 0.12}
+  - {type: dashes, pts: [[60, 432], [540, 432]], w: 3.4, col: gold}
+  - {type: line, pts: [[50, 470], [550, 470]], w: 3.4}

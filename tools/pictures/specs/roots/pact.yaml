@@ -1,0 +1,12 @@
+id: pact
+kind: root
+meaning: 系牢；约定
+gloss: fasten; agree
+idea: 一份盖了红印、系着绳结的约定文书——系牢、约定
+items:
+  - {type: paper, at: [300, 290], scale: 2.2, lines: 3, seal: true}
+  - {type: line, pts: [[230, 370], [250, 356], [270, 372], [290, 358]], w: 3}
+  - {type: line, pts: [[310, 372], [330, 356], [350, 374], [370, 360]], w: 3}
+  - {type: knot, at: [300, 470], scale: 1.3, col: red, col2: red}
+  - {type: hand, at: [120, 300], scale: 0.7, ang: 80}
+  - {type: hand, at: [480, 300], scale: 0.7, ang: -80, flip: true, sleeve_col: gold}

@@ -1,0 +1,10 @@
+id: lingu
+kind: root
+meaning: 舌头；语言
+gloss: tongue
+idea: 侧脸张嘴伸出舌头——舌头、语言
+items:
+  - {type: profile_head, at: [250, 300], scale: 1.6}
+  - {type: poly, pts: [[372, 362], [410, 364], [430, 378], [414, 394], [374, 384]], fill: red, opacity: 0.75}
+  - {type: line, pts: [[384, 372], [412, 378]], w: 2}
+  - {type: sound, at: [440, 360], ang: 0, span: 60, n: 2, r0: 26, step: 22, w: 4}

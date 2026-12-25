@@ -1,0 +1,11 @@
+id: pot
+kind: root
+meaning: 罐
+gloss: pot
+file: pot-drink
+sense: 1
+idea: 一个陶罐架在火上，冒着热气——罐
+items:
+  - {type: ground, y: 500, x: [120, 480]}
+  - {type: pot, at: [300, 280], scale: 2.2, steam: true, col: red}
+  - {type: fire, at: [300, 450], scale: 1.1}

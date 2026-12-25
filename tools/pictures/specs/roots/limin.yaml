@@ -1,0 +1,11 @@
+id: limin
+kind: root
+meaning: 门槛
+gloss: threshold
+idea: 一个人抬脚跨过门口的门槛
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [130, 170], size: [190, 290], open: 0.9}
+  - {type: poly, pts: [[300, 448], [350, 448], [350, 472], [300, 472]], fill: gold, opacity: 0.85}
+  - {type: person, hip: [340, 350], face: right, mood: calm, hands: {l: [310, 420], r: [380, 400]}, feet: {l: [290, 466], r: [400, 430]}, scarf: red}
+  - {type: arrow, pts: [[470, 500], [420, 500], [360, 480]], w: 5}

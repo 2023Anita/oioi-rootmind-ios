@@ -1,0 +1,10 @@
+id: plaud
+kind: root
+meaning: 拍手
+gloss: clap
+idea: 两只手掌拍在一起，啪啪鼓掌
+items:
+  - {type: hand, at: [214, 350], scale: 1.2, ang: 34}
+  - {type: hand, at: [386, 350], scale: 1.2, ang: -34, flip: true, sleeve_col: gold}
+  - {type: effort, at: [300, 220], r: 26, angles: [-150, -120, -90, -60, -30], len: 20, col: red}
+  - {type: sound, at: [300, 230], ang: -90, span: 90, n: 2, r0: 60, step: 26, w: 4.5}

@@ -1,0 +1,12 @@
+id: govern
+kind: root
+meaning: 掌舵
+gloss: steer
+idea: 一个人握住船舵掌控方向——掌舵
+items:
+  - {type: water, y: 490, x: [40, 560], rows: 2, col: sky}
+  - {type: line, pts: [[40, 470], [560, 470]], w: 5}
+  - {type: line, pts: [[340, 470], [340, 360]], w: 6}
+  - {type: helm, at: [340, 300], scale: 1.4}
+  - {type: person, hip: [210, 356], face: right, mood: calm, hands: {r: [300, 280], l: [304, 320]}, feet: {l: [176, 466], r: [240, 466]}, hat: red}
+  - {type: arrow, pts: [[420, 180], [470, 220], [470, 290]], w: 5}

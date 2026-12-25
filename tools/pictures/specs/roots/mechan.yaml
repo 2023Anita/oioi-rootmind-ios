@@ -1,0 +1,14 @@
+id: mechan
+kind: root
+meaning: 机械
+gloss: machine
+idea: 几个齿轮互相咬合带动曲柄——机械
+items:
+  - {type: gear, at: [210, 270], scale: 1.5}
+  - {type: gear, at: [324, 330], scale: 1.0, col: red, teeth: 8}
+  - {type: gear, at: [400, 236], scale: 0.85, col: sky, teeth: 8}
+  - {type: line, pts: [[210, 270], [140, 400]], w: 6}
+  - {type: ball, at: [138, 404], r: 12, col: gold}
+  - {type: orbit, at: [210, 270], rx: 120, ry: 120, a0: 100, a1: 200}
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: line, pts: [[324, 340], [324, 470]], w: 5}

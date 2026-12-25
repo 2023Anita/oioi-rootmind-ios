@@ -1,0 +1,12 @@
+id: pot
+kind: root
+meaning: 能够；有力
+gloss: be able
+file: pot-power
+sense: 0
+idea: 一个人轻松地把杠铃举过头顶——能够、有力
+items:
+  - {type: ground, y: 486, x: [80, 520], shadows: [[300, 60]]}
+  - {type: barbell, at: [300, 196], scale: 1.4}
+  - {type: person, hip: [300, 372], face: front, mood: happy, hands: {l: [244, 200], r: [356, 200]}, feet: {l: [262, 482], r: [338, 482]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: bolt, at: [500, 330], scale: 0.9}

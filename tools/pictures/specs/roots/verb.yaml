@@ -1,0 +1,11 @@
+id: verb
+kind: root
+meaning: 词
+gloss: word
+idea: 张嘴说出的话，气泡里是一个个词块
+items:
+  - {type: mouth, at: [150, 350], size: 70}
+  - {type: bubble, at: [390, 230], rx: 150, ry: 100, kind: speech, tail: [230, 330], fill: gold}
+  - {type: poly, pts: [[290, 190], [380, 190], [380, 222], [290, 222]], fill: red, opacity: 0.55}
+  - {type: poly, pts: [[396, 190], [470, 190], [470, 222], [396, 222]], fill: sky, opacity: 0.55}
+  - {type: poly, pts: [[310, 240], [420, 240], [420, 272], [310, 272]], fill: sage, opacity: 0.55}

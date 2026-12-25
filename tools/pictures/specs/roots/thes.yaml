@@ -1,0 +1,14 @@
+id: thes
+kind: root
+meaning: 放置
+gloss: put, place
+idea: 手把一个球稳稳放到桌上标好的位置——放置
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: line, pts: [[120, 400], [480, 400]], w: 7}
+  - {type: line, pts: [[140, 402], [140, 468]], w: 5}
+  - {type: line, pts: [[460, 402], [460, 468]], w: 5}
+  - {type: dashes, pts: [[250, 392], [270, 384], [300, 382], [330, 384], [350, 392]], w: 3, col: red}
+  - {type: hand, at: [300, 196], scale: 1.1, ang: 180}
+  - {type: ball, at: [300, 330], r: 28, col: gold}
+  - {type: dashes, pts: [[380, 300], [380, 380]], w: 3, col: red, head: 12}

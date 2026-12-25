@@ -1,0 +1,11 @@
+id: tut
+kind: root
+meaning: 照看
+gloss: watch over
+idea: 大人把手搭在孩子肩上，在一旁照看着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [340, 30]]}
+  - {type: person, hip: [220, 356], lean: 8, face: right, look: 20, mood: happy, hands: {r: [324, 336], l: [190, 420]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: person, hip: [340, 398], scale: 0.62, face: right, mood: happy, feet: {l: [330, 466], r: [356, 466]}}
+  - {type: eye_small, at: [440, 160], scale: 1.6}
+  - {type: heart, at: [340, 200], r: 16}

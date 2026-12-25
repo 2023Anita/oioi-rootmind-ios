@@ -1,0 +1,20 @@
+id: arch
+kind: root
+meaning: 统治；首要
+gloss: rule, chief
+idea: 金字塔式的等级：最上面戴王冠的首领统领下面各层——统治、首要
+items:
+  - {type: line, pts: [[300, 168], [190, 246]], w: 3}
+  - {type: line, pts: [[300, 168], [410, 246]], w: 3}
+  - {type: line, pts: [[190, 312], [110, 396]], w: 3}
+  - {type: line, pts: [[190, 312], [240, 396]], w: 3}
+  - {type: line, pts: [[410, 312], [360, 396]], w: 3}
+  - {type: line, pts: [[410, 312], [490, 396]], w: 3}
+  - {type: crowd, at: [300, 124], scale: 1.2, n: 1, cols: [red]}
+  - {type: crown, at: [300, 84], scale: 0.4}
+  - {type: crowd, at: [190, 272], scale: 1.0, n: 1, cols: [gold]}
+  - {type: crowd, at: [410, 272], scale: 1.0, n: 1, cols: [gold]}
+  - {type: crowd, at: [110, 420], scale: 0.85, n: 1, cols: [sky]}
+  - {type: crowd, at: [240, 420], scale: 0.85, n: 1, cols: [sky]}
+  - {type: crowd, at: [360, 420], scale: 0.85, n: 1, cols: [sky]}
+  - {type: crowd, at: [490, 420], scale: 0.85, n: 1, cols: [sky]}

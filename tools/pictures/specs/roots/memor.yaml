@@ -1,0 +1,11 @@
+id: memor
+kind: root
+meaning: 记忆
+gloss: remember
+idea: 一个人托着下巴回想，脑海里浮现出从前的家——记忆
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: person, hip: [170, 356], face: right, mood: think, hands: {r: [204, 254], l: [150, 420]}, feet: {l: [140, 466], r: [200, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bubble, at: [400, 180], rx: 140, ry: 104, kind: thought, tail: [220, 236], fill: gold}
+  - {type: house, at: [360, 240], scale: 0.7}
+  - {type: tree, at: [460, 205], scale: 0.5}

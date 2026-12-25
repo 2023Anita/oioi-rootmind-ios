@@ -1,0 +1,11 @@
+id: mut
+kind: root
+meaning: 变化；交换
+gloss: change
+idea: 球和箱子互换位置——变化、交换
+items:
+  - {type: ground, y: 420, x: [60, 540]}
+  - {type: ball, at: [150, 380], r: 40}
+  - {type: box, at: [380, 320], size: [100, 100], depth: 24, faces: {front: gold}}
+  - {type: arrow, pts: [[150, 310], [290, 210], [430, 290]], w: 5}
+  - {type: arrow, pts: [[430, 450], [290, 520], [150, 450]], w: 5, col: gold}

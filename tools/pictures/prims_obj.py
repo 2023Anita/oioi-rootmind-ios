@@ -2052,3 +2052,44 @@ def rainbow(cv, it):
         o.fill(band, col=col, op=0.6, smooth=False)
     o.ink(C((0, 0), 100, 180, 360, 30), 0.7, overshoot=0)
     o.ink(C((0, 0), 45, 180, 360, 20), 0.5, overshoot=0)
+
+
+@prim("bell")
+def bell(cv, it):
+    o = O(cv, it)
+    body = [(-40, 30), (-34, 10), (-30, -20), (-18, -40), (0, -46), (18, -40), (30, -20), (34, 10), (40, 30)]
+    o.fill(body + [(0, 34)], col=o.col or "gold", op=0.7)
+    o.ink(body, 1.0)
+    o.ink([(-44, 30), (44, 30)], 1.1)
+    ring(o, (0, -52), 7, 0.8)
+    o.dot((6, 40), 7)
+
+
+@prim("fan")
+def fan(cv, it):
+    """Folding fan opened over `spread` degrees (pivot at local 0,40)."""
+    o = O(cv, it)
+    sp = it.get("spread", 140)
+    n = it.get("ribs", 9)
+    piv = (0, 40)
+    r = 90
+    angs = [-90 - sp / 2 + sp * i / (n - 1) for i in range(n)]
+    for i in range(n - 1):
+        a0, a1 = angs[i], angs[i + 1]
+        seg = [add(piv, unit(a0), 26), add(piv, unit(a0), r), add(piv, unit(a1), r), add(piv, unit(a1), 26)]
+        o.fill(seg, col=("red" if i % 2 else "gold"), op=0.55, smooth=False)
+    o.ink([add(piv, unit(a), r) for a in np.linspace(angs[0], angs[-1], 20)], 1.0, overshoot=0)
+    for a in angs:
+        o.ink([piv, add(piv, unit(a), r)], 0.5, overshoot=0)
+    o.dot(piv, 5)
+
+
+@prim("barbell")
+def barbell(cv, it):
+    o = O(cv, it)
+    o.ink([(-110, 0), (110, 0)], 1.4)
+    for x in (-80, 80):
+        for dx, h in ((0, 40), (14 * (1 if x > 0 else -1), 32)):
+            pl = [(x + dx - 6, -h), (x + dx + 6, -h), (x + dx + 6, h), (x + dx - 6, h)]
+            o.fill(pl, col="ink", op=0.55, smooth=False)
+            o.ink(pl, closed=True, smooth=False, k=0.7)

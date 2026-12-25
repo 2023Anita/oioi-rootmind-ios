@@ -1,0 +1,11 @@
+id: tempt
+kind: root
+meaning: 尝试；试探
+gloss: try
+idea: 一个人先伸脚尖试试水——尝试、试探
+items:
+  - {type: wash, pts: [[330, 444], [560, 444], [560, 530], [320, 530]], col: sky, opacity: 0.4}
+  - {type: water, y: 450, x: [330, 560], rows: 3, col: sky}
+  - {type: line, pts: [[40, 470], [330, 470], [338, 446]], w: 4}
+  - {type: person, hip: [240, 356], lean: -6, face: right, mood: think, hands: {l: [190, 300], r: [300, 300]}, feet: {l: [228, 466], r: [338, 446]}, bend: {l_arm: 1, r_arm: 1}, scarf: red}
+  - {type: effort, at: [346, 452], r: 14, angles: [-140, -90, -40], len: 12, col: sky}
