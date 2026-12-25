@@ -1,0 +1,11 @@
+id: forage
+kind: word
+chain: 找饲料 → 四处翻找吃的 → 觅食；搜寻
+idea: 松鼠般的小老鼠在落叶堆里东翻西找，叼出一颗坚果
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [110, 320], scale: 1.4}
+  - {type: pile, at: [330, 460], scale: 1.0, col: gold, rows: 2, r: 16}
+  - {type: mouse, at: [430, 440], scale: 1.0}
+  - {type: nut, at: [380, 400], scale: 0.4}
+  - {type: dashes, pts: [[240, 380], [330, 330], [400, 380]], col: red}

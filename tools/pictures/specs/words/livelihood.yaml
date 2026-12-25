@@ -1,0 +1,11 @@
+id: livelihood
+kind: word
+chain: 过日子的方式 → 靠手艺挣饭吃 → 生计
+idea: 渔夫在船上收网，船舱里是鱼，岸上是自家小屋
+items:
+  - {type: water, y: 400, x: [40, 560], rows: 3, gap: 20}
+  - {type: boat, at: [280, 380], scale: 1.6}
+  - {type: person, hip: [250, 300], scale: 0.8, face: right, mood: strain, hands: {r: [330, 300], l: [320, 310]}, feet: {l: [240, 366], r: [264, 366]}}
+  - {type: fish, at: [380, 340], scale: 0.6}
+  - {type: house, at: [480, 260], scale: 0.7}
+  - {type: bowl, at: [140, 200], scale: 0.8, food: true, steam: true}

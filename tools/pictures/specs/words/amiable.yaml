@@ -1,0 +1,11 @@
+id: amiable
+kind: word
+chain: 友好的 → 笑眯眯好相处 → 和蔼可亲的
+idea: 店主笑着递给小孩一杯热饮，两人都在笑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [200, 370], face: right, mood: happy, hands: {r: [300, 340], l: [160, 420]}, feet: {l: [180, 466], r: [220, 466]}}
+  - {type: cup, at: [320, 330], scale: 0.6, steam: true}
+  - {type: person, hip: [420, 410], scale: 0.7, face: left, mood: happy, hands: {r: [350, 350], l: [440, 430]}, feet: {l: [408, 466], r: [432, 466]}}
+  - {type: sun, at: [480, 100], scale: 0.6}
+  - {type: heart, at: [310, 180], r: 18}

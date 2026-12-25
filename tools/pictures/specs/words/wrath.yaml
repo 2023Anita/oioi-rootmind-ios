@@ -1,0 +1,12 @@
+id: wrath
+kind: word
+chain: 怒火中烧 → 爆发出来 → 愤怒；狂怒
+idea: 人怒吼着，头顶冒出火焰和闪电
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [300, 380], face: front, mood: shout, hands: {r: [400, 280], l: [200, 280]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: fist, at: [410, 260], scale: 0.6}
+  - {type: fist, at: [190, 260], scale: 0.6, flip: true}
+  - {type: fire, at: [300, 130], scale: 0.9}
+  - {type: bolt, at: [160, 120], scale: 0.5}
+  - {type: bolt, at: [440, 120], scale: 0.5}

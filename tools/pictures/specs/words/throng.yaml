@@ -1,0 +1,11 @@
+id: throng
+kind: word
+chain: 挤成一团 → 人潮涌过来 → 人群；蜂拥
+idea: 一大群人密密麻麻地涌向一扇门
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: door, at: [440, 260], size: [100, 220], open: 0.8}
+  - {type: crowd, at: [230, 360], scale: 0.7, n: 6, rows: 1, gap: 40}
+  - {type: crowd, at: [230, 420], scale: 0.85, n: 5, rows: 1, gap: 50}
+  - {type: crowd, at: [230, 476], scale: 1.0, n: 4, rows: 1, gap: 60}
+  - {type: arrow, pts: [[100, 220], [400, 260]], col: red, w: 5}

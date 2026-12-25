@@ -1,0 +1,10 @@
+id: taunt
+kind: word
+chain: 你来我往地挑衅 → 当面嘲笑刺激 → 嘲弄
+idea: 一个人拉着眼皮吐舌头冲着另一个人做鬼脸，对方气得冒烟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [180, 380], lean: -10, face: right, mood: happy, hands: {r: [220, 230], l: [200, 230]}, feet: {l: [150, 466], r: [210, 466]}}
+  - {type: person, hip: [430, 380], face: left, mood: angry, hands: {r: [400, 420], l: [460, 420]}, feet: {l: [410, 466], r: [450, 466]}}
+  - {type: sound, at: [260, 230], ang: 0, n: 3, r0: 16, step: 14, col: red}
+  - {type: cloud, at: [440, 150], scale: 0.5, dark: true}

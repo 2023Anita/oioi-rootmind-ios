@@ -1,0 +1,11 @@
+id: strife
+kind: word
+chain: 争吵不休 → 打成一团 → 冲突；争斗
+idea: 两个人扭打在一起，尘土和闪电乱飞
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [300, 450], scale: 0.9}
+  - {type: person, hip: [200, 380], lean: 20, face: right, mood: angry, hands: {r: [300, 290], l: [290, 320]}, feet: {l: [150, 466], r: [230, 466]}}
+  - {type: person, hip: [400, 380], lean: -20, face: left, mood: angry, hands: {r: [310, 300], l: [320, 330]}, feet: {l: [450, 466], r: [370, 466]}}
+  - {type: bolt, at: [300, 160], scale: 0.5}
+  - {type: effort, at: [300, 280], r: 60, angles: [-150, -90, -30, 180, 0], len: 16, col: red}

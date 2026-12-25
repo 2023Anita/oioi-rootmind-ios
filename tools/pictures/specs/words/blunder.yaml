@@ -1,0 +1,12 @@
+id: blunder
+kind: word
+chain: 闭着眼乱撞 → 一失足犯大错 → 大错；犯大错
+idea: 一个人蒙着眼往前走，一脚踢翻了花瓶，碎片四溅
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [230, 380], lean: 10, face: right, mood: surprise, hands: {r: [300, 330], l: [170, 330]}, feet: {l: [200, 466], r: [300, 450]}}
+  - {type: line, pts: ['@p.head+[-20,-4]', '@p.head+[22,-4]'], w: 8, col: red}
+  - {type: jug, at: [380, 430], scale: 0.8, ang: 70, level: 0.5}
+  - {type: poly, pts: [[440, 450], [470, 440], [460, 466]], fill: sky}
+  - {type: poly, pts: [[490, 460], [520, 450], [510, 470]], fill: sky}
+  - {type: effort, at: [380, 430], r: 50, angles: [-150, -90, -30], len: 16, col: red}

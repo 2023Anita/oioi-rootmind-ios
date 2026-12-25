@@ -1,0 +1,12 @@
+id: refute
+kind: word
+chain: 把论点击退 → 拿证据驳倒 → 驳斥；反驳
+idea: 一个人拿出证据（书）挡住，对方的话（箭头）被打落在地
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [400, 380], face: left, mood: calm, hands: {r: [320, 300], l: [430, 420]}, feet: {l: [380, 466], r: [420, 466]}}
+  - {type: book, at: [300, 290], scale: 0.9, ang: 90}
+  - {type: dashes, pts: [[60, 280], [260, 290]], col: red, head: 12}
+  - {type: dashes, pts: [[260, 300], [230, 400], [220, 460]], col: red}
+  - {type: line, pts: [[200, 450], [250, 470]], w: 5, col: red}
+  - {type: effort, at: [270, 290], r: 20, angles: [150, 180, 210], len: 14, col: gold}

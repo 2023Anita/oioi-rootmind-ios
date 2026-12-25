@@ -1,0 +1,10 @@
+id: tamper
+kind: word
+chain: 乱调乱改 → 偷偷动了手脚 → 篡改；胡乱摆弄
+idea: 一只手偷偷拿螺丝刀拨动秤的指针，秤上的东西明明很轻
+items:
+  - {type: scale, at: [300, 220], arm: 120, tilt: -14, height: 250, left: {type: ball, r: 16, false: [0, -16]}, right: {type: stone, r: 30, false: [0, -24]}}
+  - {type: hand, at: [140, 420], scale: 0.9, ang: 60, curl: 0.6}
+  - {type: line, pts: [[180, 380], [280, 330]], w: 5, col: red}
+  - {type: effort, at: [290, 330], r: 16, angles: [-60, 0, 60], len: 10, col: red}
+  - {type: ground, y: 476, x: [60, 540]}

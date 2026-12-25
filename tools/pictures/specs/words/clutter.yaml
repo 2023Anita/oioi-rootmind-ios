@@ -1,0 +1,14 @@
+id: clutter
+kind: word
+chain: 东西结成一团 → 乱七八糟堆满 → 杂乱的东西；塞满
+idea: 桌子上书、杯子、纸、盒子胡乱堆成小山
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [100, 380], size: [400, 30], depth: 0, faces: {front: gold}}
+  - {type: book, at: [180, 350], scale: 0.7, ang: 20}
+  - {type: box, at: [230, 260], size: [80, 70], depth: 16, faces: {front: red}, dang: 10}
+  - {type: cup, at: [360, 340], scale: 0.7}
+  - {type: paper, at: [420, 330], scale: 0.7, ang: -30}
+  - {type: paper, at: [300, 230], scale: 0.6, ang: 40}
+  - {type: ball, at: [160, 280], r: 20, col: sky}
+  - {type: spool, at: [460, 260], scale: 0.6}

@@ -5,7 +5,7 @@
   600,
   600
  ],
- "count": 254,
+ "count": 300,
  "note": "One hand-drawn picture per hard word, in rootmind-content.json order. chain = one-line 画面链 (本义画面 → 中间一步 → 今义, or 场景 → 含义 for rootless words) shown under the picture.",
  "words": [
   {
@@ -1698,6 +1698,282 @@
    "file": "words/stray.webp",
    "chain": "四处游荡 → 离开队伍走丢了 → 走失；流浪的；离题",
    "idea": "一群羊挤在一起，一只羊沿着弯弯虚线走远"
+  },
+  {
+   "id": "humility",
+   "file": "words/humility.webp",
+   "chain": "把自己放低到泥土 → 不抬高自己 → 谦逊；谦卑",
+   "idea": "拿着奖杯的人弯腰把奖杯递给身边的队友，自己退在后面"
+  },
+  {
+   "id": "vigor",
+   "file": "words/vigor.webp",
+   "chain": "生机旺盛 → 浑身是劲 → 活力；精力",
+   "idea": "一个人蹦得老高，挥舞双臂，身边嫩芽一个劲往上冒"
+  },
+  {
+   "id": "wrath",
+   "file": "words/wrath.webp",
+   "chain": "怒火中烧 → 爆发出来 → 愤怒；狂怒",
+   "idea": "人怒吼着，头顶冒出火焰和闪电"
+  },
+  {
+   "id": "stale",
+   "file": "words/stale.webp",
+   "chain": "放着不动 → 久了就不新鲜 → 不新鲜的；陈腐的",
+   "idea": "一块发硬的面包放了好多天，钟转了好几圈，苍蝇绕着飞"
+  },
+  {
+   "id": "fright",
+   "file": "words/fright.webp",
+   "chain": "猛地一吓 → 吓得跳起来 → 惊吓；恐惧",
+   "idea": "一只老鼠突然窜出，人吓得跳起，头发竖起来"
+  },
+  {
+   "id": "grope",
+   "file": "words/grope.webp",
+   "chain": "用手抓、摸 → 黑暗里摸着找 → 摸索；探索",
+   "idea": "黑屋里的人伸着双手往前摸，前面是看不见的门"
+  },
+  {
+   "id": "foray",
+   "file": "words/foray.webp",
+   "chain": "冲出去掠一把 → 第一次闯进新地方 → 尝试；突袭",
+   "idea": "一个人从帐篷冲出，跑向远处插着旗的陌生山头"
+  },
+  {
+   "id": "waive",
+   "file": "words/waive.webp",
+   "chain": "主动放下 → 这份权利不要了 → 放弃；免除",
+   "idea": "人把一张盖章的票据推回去，摆手说不用了"
+  },
+  {
+   "id": "revere",
+   "file": "words/revere.webp",
+   "chain": "心怀敬畏 → 深深鞠躬仰望 → 崇敬；尊崇",
+   "idea": "年轻人对着一位白胡子老学者深深鞠躬，老人手持书本"
+  },
+  {
+   "id": "trudge",
+   "file": "words/trudge.webp",
+   "chain": "一步一步拖着走 → 又累又远 → 跋涉；吃力地走",
+   "idea": "背着沉重背包的人弯着腰，在深雪里一脚深一脚浅地走"
+  },
+  {
+   "id": "glean",
+   "file": "words/glean.webp",
+   "chain": "收割后拾遗穗 → 一点点捡起来 → 收集（信息）；拾（穗）",
+   "idea": "收割过的田里，人弯腰一根根捡起掉落的麦穗放进篮子"
+  },
+  {
+   "id": "dwindle",
+   "file": "words/dwindle.webp",
+   "chain": "渐渐消失 → 一天比一天少 → 缩小；减少",
+   "idea": "冰块在太阳下一点点化小，旁边的水坑越来越大"
+  },
+  {
+   "id": "strife",
+   "file": "words/strife.webp",
+   "chain": "争吵不休 → 打成一团 → 冲突；争斗",
+   "idea": "两个人扭打在一起，尘土和闪电乱飞"
+  },
+  {
+   "id": "censor",
+   "file": "words/censor.webp",
+   "chain": "评估后才放行 → 不合格的涂黑 → 审查；审查员",
+   "idea": "审查员用粗笔把信里的几行涂黑，旁边盖上章"
+  },
+  {
+   "id": "throng",
+   "file": "words/throng.webp",
+   "chain": "挤成一团 → 人潮涌过来 → 人群；蜂拥",
+   "idea": "一大群人密密麻麻地涌向一扇门"
+  },
+  {
+   "id": "sanity",
+   "file": "words/sanity.webp",
+   "chain": "健康的头脑 → 想法清楚、不发疯 → 理智；神志正常",
+   "idea": "一团乱线进入人脑后被理成了一根整齐的直线"
+  },
+  {
+   "id": "refute",
+   "file": "words/refute.webp",
+   "chain": "把论点击退 → 拿证据驳倒 → 驳斥；反驳",
+   "idea": "一个人拿出证据（书）挡住，对方的话（箭头）被打落在地"
+  },
+  {
+   "id": "concerted",
+   "file": "words/concerted.webp",
+   "chain": "像合奏一样配合 → 大家同时用力 → 协同的；齐心协力的",
+   "idea": "几个人排成一排齐心推一块大石，箭头同一个方向"
+  },
+  {
+   "id": "budge",
+   "file": "words/budge.webp",
+   "chain": "挪动一下 → 推也推不动 → 挪动；让步",
+   "idea": "人用尽全力推一头坐在路中间的牛，牛纹丝不动"
+  },
+  {
+   "id": "forage",
+   "file": "words/forage.webp",
+   "chain": "找饲料 → 四处翻找吃的 → 觅食；搜寻",
+   "idea": "松鼠般的小老鼠在落叶堆里东翻西找，叼出一颗坚果"
+  },
+  {
+   "id": "farce",
+   "file": "words/farce.webp",
+   "chain": "硬塞进去的滑稽戏 → 荒唐可笑 → 闹剧；滑稽戏",
+   "idea": "舞台上一个人踩到香蕉皮滑倒，帽子飞起，台下哄笑"
+  },
+  {
+   "id": "frigid",
+   "file": "words/frigid.webp",
+   "chain": "寒冷 → 冻得冷冰冰 → 寒冷的；冷淡的",
+   "idea": "冰天雪地里人裹着围巾发抖，温度计跌到底"
+  },
+  {
+   "id": "loathe",
+   "file": "words/loathe.webp",
+   "chain": "恨到骨子里 → 看一眼都受不了 → 厌恶；憎恨",
+   "idea": "人见到一盘虫子般的东西，皱眉伸手推开"
+  },
+  {
+   "id": "bliss",
+   "file": "words/bliss.webp",
+   "chain": "快活到顶 → 飘在云上 → 极乐；狂喜",
+   "idea": "人闭着眼躺在一朵大云上，周围冒着星星和心"
+  },
+  {
+   "id": "hasty",
+   "file": "words/hasty.webp",
+   "chain": "匆匆忙忙 → 没想好就动手 → 匆忙的；草率的",
+   "idea": "人急急忙忙往外冲，衣服穿反、鞋掉了一只，纸撒一地"
+  },
+  {
+   "id": "purge",
+   "file": "words/purge.webp",
+   "chain": "使干净 → 把坏的统统清出去 → 清除；清洗",
+   "idea": "扫帚把一堆黑色脏块扫出门外，屋里一干二净"
+  },
+  {
+   "id": "livelihood",
+   "file": "words/livelihood.webp",
+   "chain": "过日子的方式 → 靠手艺挣饭吃 → 生计",
+   "idea": "渔夫在船上收网，船舱里是鱼，岸上是自家小屋"
+  },
+  {
+   "id": "hustle",
+   "file": "words/hustle.webp",
+   "chain": "摇来晃去 → 推推搡搡忙不停 → 推搡；催促；忙碌",
+   "idea": "车站里一群人挤来挤去，一个人推着别人往前赶"
+  },
+  {
+   "id": "defiant",
+   "file": "words/defiant.webp",
+   "chain": "偏要对着干 → 昂头不服 → 挑衅的；违抗的",
+   "idea": "一个人双手叉腰、昂着头，面对指着他的大手寸步不让"
+  },
+  {
+   "id": "taunt",
+   "file": "words/taunt.webp",
+   "chain": "你来我往地挑衅 → 当面嘲笑刺激 → 嘲弄",
+   "idea": "一个人拉着眼皮吐舌头冲着另一个人做鬼脸，对方气得冒烟"
+  },
+  {
+   "id": "envelop",
+   "file": "words/envelop.webp",
+   "chain": "整个包起来 → 被笼罩在里面 → 包住；笼罩",
+   "idea": "一团浓雾把整座小房子裹在里面，只露出一点轮廓"
+  },
+  {
+   "id": "taint",
+   "file": "words/taint.webp",
+   "chain": "染上颜色 → 一滴脏就污了整杯 → 玷污；污点",
+   "idea": "一滴墨水落进一杯清水，黑色慢慢晕开"
+  },
+  {
+   "id": "redress",
+   "file": "words/redress.webp",
+   "chain": "重新弄直 → 把歪了的扶正 → 纠正；补偿",
+   "idea": "一只手把倾斜的天平扶回水平，另一边放上补偿的金币"
+  },
+  {
+   "id": "tally",
+   "file": "words/tally.webp",
+   "chain": "木签上刻痕记账 → 一笔笔数清 → 计数；符合",
+   "idea": "一根木签上刻满了一道道痕，一只手正在刻下新的一道"
+  },
+  {
+   "id": "decry",
+   "file": "words/decry.webp",
+   "chain": "大声喊出来反对 → 当众指责 → 公开谴责",
+   "idea": "人站在一个冒黑烟的工厂前，举着喇叭高声抗议"
+  },
+  {
+   "id": "amiable",
+   "file": "words/amiable.webp",
+   "chain": "友好的 → 笑眯眯好相处 → 和蔼可亲的",
+   "idea": "店主笑着递给小孩一杯热饮，两人都在笑"
+  },
+  {
+   "id": "tacit",
+   "file": "words/tacit.webp",
+   "chain": "沉默不说 → 一个眼神就懂 → 心照不宣的",
+   "idea": "两个人都没说话，只是对视点头，中间一条虚线连着两双眼"
+  },
+  {
+   "id": "inert",
+   "file": "words/inert.webp",
+   "chain": "懒得动 → 怎么碰都没反应 → 惰性的；不动的",
+   "idea": "别的球都在滚动，一块石头一动不动躺着"
+  },
+  {
+   "id": "fray",
+   "file": "words/fray.webp",
+   "chain": "来回摩擦 → 磨出毛边 → 磨损；纷争",
+   "idea": "绳子在岩石边来回磨，磨得只剩几缕细丝"
+  },
+  {
+   "id": "allure",
+   "file": "words/allure.webp",
+   "chain": "用诱饵引过来 → 让人忍不住靠近 → 魅力；诱惑",
+   "idea": "一盏灯在夜里发光，飞蛾和人都被吸引着慢慢靠近"
+  },
+  {
+   "id": "tamper",
+   "file": "words/tamper.webp",
+   "chain": "乱调乱改 → 偷偷动了手脚 → 篡改；胡乱摆弄",
+   "idea": "一只手偷偷拿螺丝刀拨动秤的指针，秤上的东西明明很轻"
+  },
+  {
+   "id": "ravage",
+   "file": "words/ravage.webp",
+   "chain": "抢夺毁坏 → 一片狼藉 → 毁坏；蹂躏",
+   "idea": "风暴过后，房子塌了，树倒了，碎片满地"
+  },
+  {
+   "id": "instill",
+   "file": "words/instill.webp",
+   "chain": "一滴一滴滴进去 → 慢慢渗进心里 → 逐渐灌输",
+   "idea": "一颗颗水滴落进一个人头顶的空瓶，瓶里慢慢积满"
+  },
+  {
+   "id": "blunder",
+   "file": "words/blunder.webp",
+   "chain": "闭着眼乱撞 → 一失足犯大错 → 大错；犯大错",
+   "idea": "一个人蒙着眼往前走，一脚踢翻了花瓶，碎片四溅"
+  },
+  {
+   "id": "clutter",
+   "file": "words/clutter.webp",
+   "chain": "东西结成一团 → 乱七八糟堆满 → 杂乱的东西；塞满",
+   "idea": "桌子上书、杯子、纸、盒子胡乱堆成小山"
+  },
+  {
+   "id": "insidious",
+   "file": "words/insidious.webp",
+   "chain": "埋伏着 → 悄悄地一点点害人 → 潜伏的；暗中为害的",
+   "idea": "漂亮的大树表面完好，树根底下却有虫子在暗暗啃噬"
   }
  ]
 }

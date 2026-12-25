@@ -1,0 +1,11 @@
+id: censor
+kind: word
+chain: 评估后才放行 → 不合格的涂黑 → 审查；审查员
+idea: 审查员用粗笔把信里的几行涂黑，旁边盖上章
+items:
+  - {type: paper, at: [260, 320], scale: 2.6, lines: 6}
+  - {type: line, pts: [[190, 280], [330, 280]], w: 14, col: ink}
+  - {type: line, pts: [[190, 340], [300, 340]], w: 14, col: ink}
+  - {type: pen, at: [420, 330], scale: 1.2, ang: -40}
+  - {type: stamp, at: [440, 160], scale: 0.7}
+  - {type: eye, at: [130, 120], size: 40, look: [0.6, 0.6]}

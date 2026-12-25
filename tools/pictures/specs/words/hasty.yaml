@@ -1,0 +1,12 @@
+id: hasty
+kind: word
+chain: 匆匆忙忙 → 没想好就动手 → 匆忙的；草率的
+idea: 人急急忙忙往外冲，衣服穿反、鞋掉了一只，纸撒一地
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [330, 370], lean: 30, face: right, mood: surprise, hands: {r: [400, 300], l: [260, 330]}, feet: {l: [270, 466], r: [400, 440]}}
+  - {type: paper, at: [150, 440], scale: 0.6, ang: 20}
+  - {type: paper, at: [220, 450], scale: 0.6, ang: -30}
+  - {type: motion, at: [220, 350], ang: 180, n: 4, len: 40, gap: 14}
+  - {type: line, pts: [[440, 200], [480, 240]], w: 5, col: red}
+  - {type: line, pts: [[480, 200], [440, 240]], w: 5, col: red}

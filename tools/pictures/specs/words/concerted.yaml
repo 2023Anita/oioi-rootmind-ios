@@ -1,0 +1,12 @@
+id: concerted
+kind: word
+chain: 像合奏一样配合 → 大家同时用力 → 协同的；齐心协力的
+idea: 几个人排成一排齐心推一块大石，箭头同一个方向
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [460, 390], r: 80}
+  - {type: person, hip: [340, 390], lean: 35, face: right, mood: strain, hands: {r: [390, 350], l: [385, 360]}, feet: {l: [280, 466], r: [340, 466]}}
+  - {type: person, hip: [230, 390], lean: 35, face: right, mood: strain, hands: {r: [300, 350], l: [295, 360]}, feet: {l: [170, 466], r: [230, 466]}}
+  - {type: person, hip: [120, 390], lean: 35, face: right, mood: strain, hands: {r: [190, 350], l: [185, 360]}, feet: {l: [60, 466], r: [120, 466]}}
+  - {type: arrow, pts: [[150, 180], [450, 180]], col: red, w: 6}
+  - {type: note, at: [100, 140], scale: 0.4}

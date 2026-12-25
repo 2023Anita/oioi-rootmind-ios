@@ -1,0 +1,11 @@
+id: decry
+kind: word
+chain: 大声喊出来反对 → 当众指责 → 公开谴责
+idea: 人站在一个冒黑烟的工厂前，举着喇叭高声抗议
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [430, 400], scale: 1.4}
+  - {type: cloud, at: [470, 170], scale: 1.0, dark: true}
+  - {type: person, name: p, hip: [160, 380], face: right, mood: shout, hands: {r: [230, 300], l: [220, 310]}, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: megaphone, at: '@p.hand_r+[30,-10]', scale: 0.6}
+  - {type: sound, at: [300, 280], ang: 0, n: 3, r0: 20, step: 18, col: red}

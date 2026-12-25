@@ -1,0 +1,11 @@
+id: revere
+kind: word
+chain: 心怀敬畏 → 深深鞠躬仰望 → 崇敬；尊崇
+idea: 年轻人对着一位白胡子老学者深深鞠躬，老人手持书本
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [200, 380], lean: 50, face: right, mood: calm, hands: {r: [220, 440], l: [210, 444]}, feet: {l: [170, 466], r: [220, 466]}}
+  - {type: person, name: o, hip: [420, 370], face: left, mood: happy, hands: {r: [380, 320], l: [460, 420]}, feet: {l: [400, 466], r: [440, 466]}, beard: true}
+  - {type: book, at: [370, 310], scale: 0.6}
+  - {type: star, at: [420, 120], r: 20, col: gold}
+  - {type: effort, at: [420, 210], r: 50, angles: [-150, -90, -30], len: 12, col: gold}

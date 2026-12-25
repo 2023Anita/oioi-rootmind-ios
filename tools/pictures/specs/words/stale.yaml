@@ -1,0 +1,12 @@
+id: stale
+kind: word
+chain: 放着不动 → 久了就不新鲜 → 不新鲜的；陈腐的
+idea: 一块发硬的面包放了好多天，钟转了好几圈，苍蝇绕着飞
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: bread, at: [300, 420], scale: 1.8}
+  - {type: line, pts: [[250, 400], [270, 420], [260, 440]], w: 3}
+  - {type: line, pts: [[330, 400], [350, 430]], w: 3}
+  - {type: clock, at: [450, 160], scale: 0.7}
+  - {type: orbit, at: [450, 160], rx: 56, ry: 56, a0: -90, a1: 250, col: red}
+  - {type: orbit, at: [300, 330], rx: 50, ry: 20, col: ink}

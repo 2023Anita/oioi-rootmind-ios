@@ -1,0 +1,10 @@
+id: fright
+kind: word
+chain: 猛地一吓 → 吓得跳起来 → 惊吓；恐惧
+idea: 一只老鼠突然窜出，人吓得跳起，头发竖起来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [250, 320], face: right, mood: surprise, hands: {r: [330, 200], l: [180, 200]}, feet: {l: [220, 410], r: [290, 400]}}
+  - {type: effort, at: '@p.head', r: 34, angles: [-150, -120, -90, -60, -30], len: 16, col: red}
+  - {type: mouse, at: [430, 450], scale: 0.8}
+  - {type: motion, at: [500, 450], ang: 0, n: 2, len: 20, gap: 10}

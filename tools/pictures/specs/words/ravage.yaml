@@ -1,0 +1,11 @@
+id: ravage
+kind: word
+chain: 抢夺毁坏 → 一片狼藉 → 毁坏；蹂躏
+idea: 风暴过后，房子塌了，树倒了，碎片满地
+items:
+  - {type: cloud, at: [300, 80], scale: 1.6, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[100, 470], [140, 380], [200, 420], [240, 360], [280, 470]], fill: red, opacity: 0.4}
+  - {type: tree, at: [420, 430], scale: 1.0, ang: 80}
+  - {type: pile, at: [330, 460], scale: 0.8, col: gold, rows: 2, r: 12}
+  - {type: bolt, at: [180, 200], scale: 0.6}

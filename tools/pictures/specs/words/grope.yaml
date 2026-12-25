@@ -1,0 +1,10 @@
+id: grope
+kind: word
+chain: 用手抓、摸 → 黑暗里摸着找 → 摸索；探索
+idea: 黑屋里的人伸着双手往前摸，前面是看不见的门
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [230, 380], lean: 10, face: right, mood: surprise, hands: {r: [340, 290], l: [330, 300]}, feet: {l: [200, 466], r: [260, 466]}}
+  - {type: dashes, pts: [[420, 260], [500, 260], [500, 466], [420, 466], [420, 260]], col: gold}
+  - {type: dashes, pts: [[350, 300], [400, 300]], col: red}

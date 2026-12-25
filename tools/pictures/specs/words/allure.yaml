@@ -1,0 +1,11 @@
+id: allure
+kind: word
+chain: 用诱饵引过来 → 让人忍不住靠近 → 魅力；诱惑
+idea: 一盏灯在夜里发光，飞蛾和人都被吸引着慢慢靠近
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.2}
+  - {type: candle, at: [430, 360], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [160, 380], lean: 15, face: right, mood: happy, hands: {r: [240, 330], l: [130, 420]}, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: dashes, pts: [[250, 300], [370, 280]], col: gold, head: 10}
+  - {type: heart, at: [300, 200], r: 18}

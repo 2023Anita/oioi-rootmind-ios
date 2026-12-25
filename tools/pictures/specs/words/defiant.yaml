@@ -1,0 +1,9 @@
+id: defiant
+kind: word
+chain: 偏要对着干 → 昂头不服 → 挑衅的；违抗的
+idea: 一个人双手叉腰、昂着头，面对指着他的大手寸步不让
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [200, 380], lean: -8, face: right, look: -10, mood: angry, hands: {r: [240, 380], l: [160, 380]}, feet: {l: [160, 466], r: [240, 466]}, scarf: red}
+  - {type: hand, at: [430, 280], scale: 1.2, ang: -90, curl: 0.8}
+  - {type: bolt, at: [320, 200], scale: 0.4}

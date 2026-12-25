@@ -1,0 +1,10 @@
+id: taint
+kind: word
+chain: 染上颜色 → 一滴脏就污了整杯 → 玷污；污点
+idea: 一滴墨水落进一杯清水，黑色慢慢晕开
+items:
+  - {type: ground, y: 480, x: [100, 500]}
+  - {type: cup, at: [300, 380], scale: 2.4, col: sky}
+  - {type: drop, at: [300, 180], scale: 0.5, col: ink}
+  - {type: dashes, pts: [[300, 220], [300, 290]], col: ink, head: 10}
+  - {type: wash, pts: [[270, 340], [330, 330], [350, 400], [260, 410]], col: ink, opacity: 0.45}

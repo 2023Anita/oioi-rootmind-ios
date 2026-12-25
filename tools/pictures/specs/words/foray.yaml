@@ -1,0 +1,11 @@
+id: foray
+kind: word
+chain: 冲出去掠一把 → 第一次闯进新地方 → 尝试；突袭
+idea: 一个人从帐篷冲出，跑向远处插着旗的陌生山头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tent, at: [110, 410], scale: 1.2}
+  - {type: person, hip: [280, 380], lean: 25, face: right, mood: strain, hands: {r: [340, 320], l: [220, 330]}, feet: {l: [230, 466], r: [330, 450]}}
+  - {type: mountain, at: [470, 420], scale: 1.0, flag: true}
+  - {type: dashes, pts: [[360, 300], [450, 260]], col: red, head: 10}
+  - {type: motion, at: [200, 360], ang: 180, n: 3, len: 24, gap: 12}

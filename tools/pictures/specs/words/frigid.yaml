@@ -1,0 +1,11 @@
+id: frigid
+kind: word
+chain: 寒冷 → 冻得冷冰冰 → 寒冷的；冷淡的
+idea: 冰天雪地里人裹着围巾发抖，温度计跌到底
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: sky, opacity: 0.18}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [240, 380], face: right, mood: sad, hands: {r: [270, 320], l: [220, 320]}, feet: {l: [220, 466], r: [260, 466]}, scarf: sky, hat: sky}
+  - {type: effort, at: [240, 250], r: 60, angles: [180, 160, 0, 20], len: 12, col: sky}
+  - {type: thermometer, at: [440, 330], scale: 1.0, level: 0.02}
+  - {type: drops, pts: [[120, 120], [300, 90], [480, 140], [380, 200], [160, 240]], scale: 0.15, col: sky}

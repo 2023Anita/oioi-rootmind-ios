@@ -1,0 +1,11 @@
+id: tacit
+kind: word
+chain: 沉默不说 → 一个眼神就懂 → 心照不宣的
+idea: 两个人都没说话，只是对视点头，中间一条虚线连着两双眼
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [150, 380], face: right, mood: happy, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: person, hip: [450, 380], face: left, mood: happy, feet: {l: [430, 466], r: [470, 466]}}
+  - {type: dashes, pts: [[190, 220], [410, 220]], col: red}
+  - {type: bubble, at: [300, 120], rx: 50, ry: 34, kind: thought, fill: gold}
+  - {type: line, pts: [[270, 120], [330, 120]], w: 4}

@@ -1,0 +1,12 @@
+id: dwindle
+kind: word
+chain: 渐渐消失 → 一天比一天少 → 缩小；减少
+idea: 冰块在太阳下一点点化小，旁边的水坑越来越大
+items:
+  - {type: sun, at: [470, 90], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 360], size: [110, 110], depth: 20, faces: {front: sky}}
+  - {type: box, at: [240, 400], size: [70, 70], depth: 14, faces: {front: sky}}
+  - {type: box, at: [380, 440], size: [30, 30], depth: 8, faces: {front: sky}}
+  - {type: wash, pts: [[350, 470], [460, 470], [450, 486], [360, 486]], col: sky, opacity: 0.5}
+  - {type: arrow, pts: [[120, 250], [400, 360]], col: red, w: 5}
