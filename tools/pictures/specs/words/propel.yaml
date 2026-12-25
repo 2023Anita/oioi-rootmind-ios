@@ -1,0 +1,11 @@
+id: propel
+kind: word
+root: pel
+chain: 往前推 → 一路向前走 → 推进
+idea: 风鼓满了帆，船被推着破浪向前
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 3, gap: 20}
+  - {type: boat, at: [330, 380], scale: 1.6, sail: true}
+  - {type: bold_arrow, pts: [[60, 260], [200, 260]], width: 30, col: sky}
+  - {type: motion, at: [190, 420], ang: 180, n: 3, len: 40, gap: 14}
+  - {type: arrow, pts: [[440, 200], [540, 200]], col: red, w: 6}

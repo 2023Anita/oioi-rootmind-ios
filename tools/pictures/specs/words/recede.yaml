@@ -1,0 +1,13 @@
+id: recede
+kind: word
+root: cede
+chain: 潮水往回走 → 一点点退下去 → 后退；减弱
+idea: 海水退向远处，沙滩上留下一道道旧水线
+items:
+  - {type: water, y: 150, x: [40, 560], rows: 3, gap: 18}
+  - {type: wash, pts: [[40, 230], [560, 230], [560, 520], [40, 520]], col: gold, opacity: 0.25}
+  - {type: dashes, pts: [[60, 270], [300, 250], [540, 270]], col: sky}
+  - {type: dashes, pts: [[60, 340], [300, 320], [540, 340]], col: sky}
+  - {type: arrow, pts: [[180, 400], [180, 250]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 400], [420, 250]], col: red, w: 5}
+  - {type: drop, at: [300, 440], scale: 0.3, col: sky}

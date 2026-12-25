@@ -1,0 +1,11 @@
+id: revise
+kind: word
+root: vis
+chain: 再看一遍 → 找出错处改掉 → 修订
+idea: 稿纸上的错被红笔划掉改正，眼睛回头再看一遍
+items:
+  - {type: paper, at: [300, 330], scale: 2.6, lines: 6}
+  - {type: line, pts: [[230, 300], [330, 290]], w: 5, col: red}
+  - {type: pen, at: [400, 360], scale: 1.1, ang: -40, col: red}
+  - {type: eye, at: [160, 110], size: 60, look: [0.6, 0.6]}
+  - {type: bold_arrow, pts: [[240, 90], [420, 90], [460, 160], [400, 200]], width: 14, col: gold}

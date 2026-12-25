@@ -1,0 +1,12 @@
+id: defer
+kind: word
+root: fer
+chain: 把事带开往后放 → 改到以后 → 推迟
+idea: 人抱着箱子从早上的钟走向远处另一只钟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: clock, at: [110, 140], scale: 0.8, time: [9, 0]}
+  - {type: clock, at: [480, 140], scale: 0.8, time: [5, 0]}
+  - {type: dashes, pts: [[170, 150], [300, 110], [420, 150]], head: 14, col: red}
+  - {type: person, name: p, hip: [300, 380], face: right, lean: 6, mood: calm, hands: {r: [350, 330], l: [330, 340]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: box, at: [330, 280], size: [80, 60], depth: 20, faces: {front: gold}}

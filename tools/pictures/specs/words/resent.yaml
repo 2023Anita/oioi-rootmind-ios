@@ -1,0 +1,11 @@
+id: resent
+kind: word
+root: sent
+chain: 一遍遍感受委屈 → 心里结怨 → 怨恨
+idea: 抱着胳膊的人脑中一遍遍回放那道闪电，越想越气
+items:
+  - {type: ground, y: 480, x: [80, 520]}
+  - {type: person, hip: [240, 390], face: right, mood: angry, hands: {r: [270, 300], l: [220, 304]}, feet: {l: [220, 476], r: [270, 476]}}
+  - {type: bubble, at: [420, 160], rx: 90, ry: 70, kind: thought, tail: [290, 240], fill: sky}
+  - {type: bolt, at: [420, 160], scale: 0.6}
+  - {type: orbit, at: [420, 160], rx: 120, ry: 96, a0: 0, a1: 320, col: red}

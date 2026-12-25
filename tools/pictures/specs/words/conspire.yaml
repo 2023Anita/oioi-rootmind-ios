@@ -1,0 +1,11 @@
+id: conspire
+kind: word
+root: spir
+chain: 凑在一起呼吸 → 说悄悄话 → 密谋
+idea: 两个人头碰头躲在角落，手挡着嘴说悄悄话
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 520], [40, 520]], col: ink, opacity: 0.12}
+  - {type: ground, y: 470, x: [100, 500]}
+  - {type: person, name: a, hip: [240, 380], lean: 20, face: right, mood: calm, hands: {r: [290, 240], l: [200, 400]}, feet: {l: [210, 466], r: [260, 466]}, hat: ink}
+  - {type: person, hip: [370, 380], lean: -20, face: left, mood: happy, hands: {r: [400, 400], l: [330, 300]}, feet: {l: [350, 466], r: [400, 466]}}
+  - {type: moon, at: [480, 100], scale: 0.6}

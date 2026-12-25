@@ -1,0 +1,12 @@
+id: abstain
+kind: word
+root: tain
+chain: 把手收回远离诱惑 → 不去碰它 → 戒除；弃权
+idea: 冒热气的美食就在眼前，人把双手背到身后、扭头不看
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [330, 380], size: [180, 90], depth: 0, faces: {front: gold}}
+  - {type: bowl, at: [420, 350], scale: 1.0, food: true, steam: true}
+  - {type: person, hip: [200, 370], face: left, look: -10, mood: calm, hands: {r: [150, 380], l: [146, 386]}, feet: {l: [180, 466], r: [220, 466]}, scarf: red}
+  - {type: line, pts: [[290, 230], [330, 270]], w: 5, col: red}
+  - {type: line, pts: [[330, 230], [290, 270]], w: 5, col: red}

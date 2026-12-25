@@ -1,0 +1,10 @@
+id: revert
+kind: word
+root: vert
+chain: 转回原样 → 绕一圈又回来 → 恢复
+idea: 一个人从家出发，绕了一大圈又回到家门口
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [130, 466], scale: 1.1}
+  - {type: bold_arrow, pts: [[220, 430], [420, 420], [510, 330], [430, 240], [260, 260], [200, 340]], width: 22, col: red}
+  - {type: person, hip: [400, 386], scale: 0.7, face: left, mood: calm, feet: {l: [384, 466], r: [416, 466]}}

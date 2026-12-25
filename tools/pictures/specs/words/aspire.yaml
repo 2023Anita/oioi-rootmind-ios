@@ -1,0 +1,11 @@
+id: aspire
+kind: word
+root: spir
+chain: 朝着目标急切呼吸 → 一心向上 → 渴望
+idea: 山脚下的人仰望山顶的星星，伸手往上够
+items:
+  - {type: mountain, at: [400, 330], scale: 2.4}
+  - {type: star, at: [400, 80], r: 30, col: gold}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: person, hip: [130, 390], face: right, look: -50, mood: happy, hands: {r: [200, 250], l: [100, 430]}, feet: {l: [110, 476], r: [150, 476]}, scarf: red}
+  - {type: dashes, pts: [[180, 220], [300, 130], [370, 90]], col: red, head: 12}

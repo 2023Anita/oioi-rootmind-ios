@@ -1,0 +1,11 @@
+id: expel
+kind: word
+root: pel
+chain: 推出门去 → 不许再进来 → 驱逐；排出
+idea: 门里伸出一只手，把人推出了门外
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [150, 466], scale: 2.0}
+  - {type: person, hip: [410, 380], lean: -30, face: left, mood: surprise, hands: {r: [470, 330], l: [480, 310]}, feet: {l: [420, 466], r: [480, 460]}}
+  - {type: hand, at: [290, 360], scale: 1.0, ang: 90}
+  - {type: bold_arrow, pts: [[300, 230], [500, 230]], width: 18, col: red}

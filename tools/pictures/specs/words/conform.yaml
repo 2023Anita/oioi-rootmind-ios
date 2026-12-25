@@ -1,0 +1,13 @@
+id: conform
+kind: word
+root: form
+chain: 跟大家一个形状 → 改成同样子 → 遵守；顺从
+idea: 一排金色方块中，一个红球正在变成方块
+items:
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: box, at: [60, 360], size: [70, 70], depth: 0, faces: {front: gold}}
+  - {type: box, at: [150, 360], size: [70, 70], depth: 0, faces: {front: gold}}
+  - {type: box, at: [240, 360], size: [70, 70], depth: 0, faces: {front: gold}}
+  - {type: box, at: [470, 360], size: [70, 70], depth: 0, faces: {front: red}}
+  - {type: ball, at: [380, 200], r: 36, col: red}
+  - {type: bold_arrow, pts: [[400, 250], [460, 330]], width: 14, col: ink}

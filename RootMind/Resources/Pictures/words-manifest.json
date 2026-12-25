@@ -1,0 +1,312 @@
+{
+ "version": 1,
+ "kind": "word-pictures",
+ "size": [
+  600,
+  600
+ ],
+ "count": 43,
+ "note": "One hand-drawn picture per hard word, in rootmind-content.json order. chain = one-line 画面链 (本义画面 → 中间一步 → 今义, or 场景 → 含义 for rootless words) shown under the picture.",
+ "words": [
+  {
+   "id": "aspect",
+   "file": "words/aspect.webp",
+   "chain": "朝一个方向看 → 只看到一面 → 方面",
+   "idea": "眼睛朝一个方向看，立方体只看到正对着的一面",
+   "root": "spect"
+  },
+  {
+   "id": "conspicuous",
+   "file": "words/conspicuous.webp",
+   "chain": "大家都看得到 → 一眼就注意到 → 显眼的",
+   "idea": "一圈眼睛都望向中间那颗红色大球——人人都看得见",
+   "root": "spect"
+  },
+  {
+   "id": "adverse",
+   "file": "words/adverse.webp",
+   "chain": "风转过来对着你 → 顶风难行 → 不利的",
+   "idea": "风掉头迎面吹来，人弓着身子顶风走，伞被吹翻",
+   "root": "vert"
+  },
+  {
+   "id": "divert",
+   "file": "words/divert.webp",
+   "chain": "把河水转到别处 → 改道流走 → 转移",
+   "idea": "一块大石挡在原河道上，河水被转到旁边新挖的渠里",
+   "root": "vert"
+  },
+  {
+   "id": "revert",
+   "file": "words/revert.webp",
+   "chain": "转回原样 → 绕一圈又回来 → 恢复",
+   "idea": "一个人从家出发，绕了一大圈又回到家门口",
+   "root": "vert"
+  },
+  {
+   "id": "distract",
+   "file": "words/distract.webp",
+   "chain": "注意力被拉到别处 → 书看不进去 → 分散注意力",
+   "idea": "读书的人头被窗外飞过的小鸟拽了过去，书掉在一边",
+   "root": "tract"
+  },
+  {
+   "id": "detract",
+   "file": "words/detract.webp",
+   "chain": "拉走一部分价值 → 那份变少了 → 减损",
+   "idea": "一只手从一摞金币上拽走几枚，金币堆矮了一截",
+   "root": "tract"
+  },
+  {
+   "id": "obstruct",
+   "file": "words/obstruct.webp",
+   "chain": "正对着路砌一堵墙 → 走不过去 → 阻塞",
+   "idea": "路中间砌起一堵砖墙，走路的人被挡住",
+   "root": "struct"
+  },
+  {
+   "id": "defer",
+   "file": "words/defer.webp",
+   "chain": "把事带开往后放 → 改到以后 → 推迟",
+   "idea": "人抱着箱子从早上的钟走向远处另一只钟",
+   "root": "fer"
+  },
+  {
+   "id": "infer",
+   "file": "words/infer.webp",
+   "chain": "把线索带进结论 → 由脚印推出 → 推断",
+   "idea": "拿放大镜看地上的爪印，心里想到是狼",
+   "root": "fer"
+  },
+  {
+   "id": "precede",
+   "file": "words/precede.webp",
+   "chain": "走在前面 → 先到一步 → 先于",
+   "idea": "举旗的人走在前头，后面的人跟着他的脚印",
+   "root": "cede"
+  },
+  {
+   "id": "recede",
+   "file": "words/recede.webp",
+   "chain": "潮水往回走 → 一点点退下去 → 后退；减弱",
+   "idea": "海水退向远处，沙滩上留下一道道旧水线",
+   "root": "cede"
+  },
+  {
+   "id": "excess",
+   "file": "words/excess.webp",
+   "chain": "走出界限的部分 → 超过那条线 → 过量",
+   "idea": "推车上的箱子越堆越高，冒出了红色限高虚线",
+   "root": "cede"
+  },
+  {
+   "id": "attain",
+   "file": "words/attain.webp",
+   "chain": "伸手够到并握住 → 终于拿到 → 达到",
+   "idea": "一个人爬到台阶顶上，伸手抓住高处的星星",
+   "root": "tain"
+  },
+  {
+   "id": "detain",
+   "file": "words/detain.webp",
+   "chain": "握住不让离开 → 被扣在原地 → 扣留",
+   "idea": "人想往门外走，被后面的人一把拉住胳膊",
+   "root": "tain"
+  },
+  {
+   "id": "abstain",
+   "file": "words/abstain.webp",
+   "chain": "把手收回远离诱惑 → 不去碰它 → 戒除；弃权",
+   "idea": "冒热气的美食就在眼前，人把双手背到身后、扭头不看",
+   "root": "tain"
+  },
+  {
+   "id": "deceive",
+   "file": "words/deceive.webp",
+   "chain": "把你的信任拿走 → 带上岔路 → 欺骗",
+   "idea": "戴着笑脸面具的人牵着另一个人走向坑洞",
+   "root": "cept"
+  },
+  {
+   "id": "suppress",
+   "file": "words/suppress.webp",
+   "chain": "死死压在底下 → 冒不出来 → 压制",
+   "idea": "一只大手按住箱盖，里面的球拼命往外顶",
+   "root": "press"
+  },
+  {
+   "id": "repress",
+   "file": "words/repress.webp",
+   "chain": "冒出来的情绪 → 又被压回去 → 压抑",
+   "idea": "人捂住自己的嘴，心里冒出的怒火被一路按回胸口",
+   "root": "press"
+  },
+  {
+   "id": "revise",
+   "file": "words/revise.webp",
+   "chain": "再看一遍 → 找出错处改掉 → 修订",
+   "idea": "稿纸上的错被红笔划掉改正，眼睛回头再看一遍",
+   "root": "vis"
+  },
+  {
+   "id": "evoke",
+   "file": "words/evoke.webp",
+   "chain": "一首老歌响起 → 把回忆叫出来 → 唤起",
+   "idea": "音符飘进耳朵，人想起了小时候的家",
+   "root": "voc"
+  },
+  {
+   "id": "revoke",
+   "file": "words/revoke.webp",
+   "chain": "把发出去的命令叫回来 → 不算数 → 撤销",
+   "idea": "拿喇叭的人把飞出去的纸飞机喊了回来，纸上打红叉",
+   "root": "voc"
+  },
+  {
+   "id": "vocation",
+   "file": "words/vocation.webp",
+   "chain": "内心的召唤 → 一生要做的事 → 职业；使命",
+   "idea": "画架那边传来呼唤声，人被吸引着走向它",
+   "root": "voc"
+  },
+  {
+   "id": "equivocal",
+   "file": "words/equivocal.webp",
+   "chain": "两种说法一样响 → 听不出倾向 → 模棱两可",
+   "idea": "人摊着手，左右两个对话框一样大，下面的跷跷板纹丝不动",
+   "root": "voc"
+  },
+  {
+   "id": "defect",
+   "file": "words/defect.webp",
+   "chain": "做的时候少了一块 → 留下空缺 → 缺陷",
+   "idea": "一面方块墙正中缺了一块，空位用红虚线框出",
+   "root": "fac"
+  },
+  {
+   "id": "deficient",
+   "file": "words/deficient.webp",
+   "chain": "做得不够 → 离满还差一截 → 不足的；缺乏的",
+   "idea": "壶里的水只到一小半，红虚线标出该到的位置",
+   "root": "fac"
+  },
+  {
+   "id": "indispensable",
+   "file": "words/indispensable.webp",
+   "chain": "不能被分走的 → 抽掉就塌 → 必不可少的",
+   "idea": "一只手想抽走最底下那块金砖，上面的积木摇摇欲坠",
+   "root": "pend"
+  },
+  {
+   "id": "conform",
+   "file": "words/conform.webp",
+   "chain": "跟大家一个形状 → 改成同样子 → 遵守；顺从",
+   "idea": "一排金色方块中，一个红球正在变成方块",
+   "root": "form"
+  },
+  {
+   "id": "superfluous",
+   "file": "words/superfluous.webp",
+   "chain": "流得超出了 → 溢到外面 → 多余的",
+   "idea": "杯子早满了，壶还在倒，水溢出流了一桌",
+   "root": "flu"
+  },
+  {
+   "id": "resent",
+   "file": "words/resent.webp",
+   "chain": "一遍遍感受委屈 → 心里结怨 → 怨恨",
+   "idea": "抱着胳膊的人脑中一遍遍回放那道闪电，越想越气",
+   "root": "sent"
+  },
+  {
+   "id": "credulous",
+   "file": "words/credulous.webp",
+   "chain": "很容易就相信 → 见饵就咬 → 轻信的",
+   "idea": "一条鱼毫不犹豫地游向钩子上的诱饵",
+   "root": "cred"
+  },
+  {
+   "id": "compel",
+   "file": "words/compel.webp",
+   "chain": "用力推你 → 不得不去做 → 迫使",
+   "idea": "大个子在后面用力推，前面的人被推向一堆活儿",
+   "root": "pel"
+  },
+  {
+   "id": "expel",
+   "file": "words/expel.webp",
+   "chain": "推出门去 → 不许再进来 → 驱逐；排出",
+   "idea": "门里伸出一只手，把人推出了门外",
+   "root": "pel"
+  },
+  {
+   "id": "propel",
+   "file": "words/propel.webp",
+   "chain": "往前推 → 一路向前走 → 推进",
+   "idea": "风鼓满了帆，船被推着破浪向前",
+   "root": "pel"
+  },
+  {
+   "id": "repel",
+   "file": "words/repel.webp",
+   "chain": "推回去 → 不让靠近 → 击退；排斥",
+   "idea": "持盾的人把飞来的箭一支支弹了回去",
+   "root": "pel"
+  },
+  {
+   "id": "preclude",
+   "file": "words/preclude.webp",
+   "chain": "提前把门关上 → 后来的进不去 → 排除；阻止",
+   "idea": "门已经上锁，远处的人还在往这边跑",
+   "root": "clud"
+  },
+  {
+   "id": "ingenious",
+   "file": "words/ingenious.webp",
+   "chain": "天生的才能 → 想出妙招 → 巧妙的",
+   "idea": "头顶灯泡一亮，人用一根长杆轻轻撬起大石头",
+   "root": "gen"
+  },
+  {
+   "id": "implicit",
+   "file": "words/implicit.webp",
+   "chain": "意思折在里面 → 没说出口 → 含蓄的；隐含的",
+   "idea": "一张折起来的纸，里头隐约露出一颗心",
+   "root": "plic"
+  },
+  {
+   "id": "aspire",
+   "file": "words/aspire.webp",
+   "chain": "朝着目标急切呼吸 → 一心向上 → 渴望",
+   "idea": "山脚下的人仰望山顶的星星，伸手往上够",
+   "root": "spir"
+  },
+  {
+   "id": "conspire",
+   "file": "words/conspire.webp",
+   "chain": "凑在一起呼吸 → 说悄悄话 → 密谋",
+   "idea": "两个人头碰头躲在角落，手挡着嘴说悄悄话",
+   "root": "spir"
+  },
+  {
+   "id": "expire",
+   "file": "words/expire.webp",
+   "chain": "呼出最后一口气 → 到了尽头 → 过期；终止",
+   "idea": "蜡烛燃到底，最后一缕烟飘散；沙漏也流空了",
+   "root": "spir"
+  },
+  {
+   "id": "ponder",
+   "file": "words/ponder.webp",
+   "chain": "手里掂量重物 → 在心里称量 → 沉思",
+   "idea": "一个人托着沉重的石头掂一掂，歪头琢磨（pond = pend 称量）",
+   "root": "pend"
+  },
+  {
+   "id": "deliberate",
+   "file": "words/deliberate.webp",
+   "chain": "放上天平 → 仔细称量 → 深思熟虑",
+   "idea": "天平称两样东西，旁边的人在心里掂量（libra 天平）"
+  }
+ ]
+}

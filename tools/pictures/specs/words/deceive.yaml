@@ -1,0 +1,12 @@
+id: deceive
+kind: word
+root: cept
+chain: 把你的信任拿走 → 带上岔路 → 欺骗
+idea: 戴着笑脸面具的人牵着另一个人走向坑洞
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hole, at: [480, 470], scale: 1.2}
+  - {type: person, name: a, hip: [330, 380], face: left, mood: calm, hands: {r: [280, 330], l: [380, 380]}, feet: {l: [310, 466], r: [350, 466]}}
+  - {type: mask, at: '@a.head+[-14,4]', scale: 0.55}
+  - {type: person, hip: [150, 380], face: right, mood: happy, hands: {r: [220, 380], l: [120, 420]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: dashes, pts: [[200, 440], [380, 440], [460, 456]], col: red, head: 12}

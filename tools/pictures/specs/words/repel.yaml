@@ -1,0 +1,11 @@
+id: repel
+kind: word
+root: pel
+chain: 推回去 → 不让靠近 → 击退；排斥
+idea: 持盾的人把飞来的箭一支支弹了回去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 380], face: right, mood: strain, hands: {r: [230, 320], l: [220, 330]}, feet: {l: [130, 466], r: [190, 466]}}
+  - {type: shield, at: '@p.hand_r+[20,0]', scale: 1.0}
+  - {type: bold_arrow, pts: [[520, 240], [300, 280], [460, 340]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[520, 380], [300, 340], [440, 420]], width: 12, col: red}

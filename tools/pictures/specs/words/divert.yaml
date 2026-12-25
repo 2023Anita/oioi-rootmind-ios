@@ -1,0 +1,13 @@
+id: divert
+kind: word
+root: vert
+chain: 把河水转到别处 → 改道流走 → 转移
+idea: 一块大石挡在原河道上，河水被转到旁边新挖的渠里
+items:
+  - {type: river, from: [300, 40], to: [300, 270], w0: 30, w1: 50, bend: 0}
+  - {type: dashes, pts: [[280, 330], [270, 440], [270, 560]], col: sky}
+  - {type: dashes, pts: [[330, 330], [340, 440], [340, 560]], col: sky}
+  - {type: river, from: [310, 270], to: [540, 470], w0: 50, w1: 60, bend: -40}
+  - {type: stone, at: [295, 320], r: 50}
+  - {type: bold_arrow, pts: [[360, 230], [440, 270], [480, 340]], width: 16, col: red}
+  - {type: shovel, at: [140, 300], scale: 1.0, ang: 20}

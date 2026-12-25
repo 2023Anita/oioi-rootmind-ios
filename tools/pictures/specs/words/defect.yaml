@@ -1,0 +1,12 @@
+id: defect
+kind: word
+root: fac
+chain: 做的时候少了一块 → 留下空缺 → 缺陷
+idea: 一面方块墙正中缺了一块，空位用红虚线框出
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: blocks, at: [170, 470], size: [64, 50], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [2, 1], [3, 1], [0, 2], [1, 2], [2, 2], [3, 2], [0, 3], [1, 3], [2, 3], [3, 3]], cols: [gold]}
+  - {type: wash, pts: [[236, 418], [296, 418], [296, 372], [236, 372]], col: paper, opacity: 1.0}
+  - {type: dashes, pts: [[234, 420], [298, 420], [298, 370], [234, 370], [234, 420]], col: red, w: 4}
+  - {type: box, at: [440, 420], size: [64, 50], depth: 0, faces: {front: gold}}
+  - {type: arrow, pts: [[330, 395], [430, 430]], col: red, w: 4}

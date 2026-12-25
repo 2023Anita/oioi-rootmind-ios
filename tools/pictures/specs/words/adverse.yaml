@@ -1,0 +1,12 @@
+id: adverse
+kind: word
+root: vert
+chain: 风转过来对着你 → 顶风难行 → 不利的
+idea: 风掉头迎面吹来，人弓着身子顶风走，伞被吹翻
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
+  - {type: bold_arrow, pts: [[80, 120], [400, 100], [500, 180], [420, 250], [330, 250]], width: 26, col: sky}
+  - {type: person, name: p, hip: [220, 370], lean: 24, face: right, mood: strain, hands: {r: [300, 300], l: [290, 310]}, feet: {l: [170, 466], r: [250, 466]}, scarf: red}
+  - {type: umbrella, at: '@p.hand_r+[30,-60]', scale: 0.9, ang: 40}
+  - {type: motion, at: [520, 330], ang: 180, n: 4, len: 40, gap: 22}
+  - {type: cloud, at: [470, 80], scale: 0.8, dark: true}

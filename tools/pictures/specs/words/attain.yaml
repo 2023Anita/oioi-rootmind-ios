@@ -1,0 +1,11 @@
+id: attain
+kind: word
+root: tain
+chain: 伸手够到并握住 → 终于拿到 → 达到
+idea: 一个人爬到台阶顶上，伸手抓住高处的星星
+items:
+  - {type: ground, y: 500, x: [40, 560]}
+  - {type: stairs, at: [220, 380], n: 6, step: [50, 40]}
+  - {type: person, name: p, hip: [330, 175], scale: 0.8, face: right, look: -40, mood: happy, hands: {r: [400, 80], l: [300, 200]}, feet: {l: [320, 258], r: [350, 258]}, scarf: red}
+  - {type: star, at: [416, 66], r: 30, col: gold}
+  - {type: effort, at: [416, 66], r: 36, angles: [-90, -30, 30], len: 14, col: gold}

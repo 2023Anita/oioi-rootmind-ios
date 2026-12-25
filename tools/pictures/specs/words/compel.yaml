@@ -1,0 +1,11 @@
+id: compel
+kind: word
+root: pel
+chain: 用力推你 → 不得不去做 → 迫使
+idea: 大个子在后面用力推，前面的人被推向一堆活儿
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pile, at: [480, 440], scale: 1.0, rows: 3, r: 18}
+  - {type: person, name: a, hip: [320, 380], lean: -18, face: right, mood: sad, hands: {r: [370, 330], l: [360, 340]}, feet: {l: [300, 466], r: [360, 466]}}
+  - {type: person, hip: [170, 360], scale: 1.15, lean: 26, face: right, mood: strain, hands: {r: [280, 300], l: [276, 330]}, feet: {l: [110, 466], r: [190, 466]}}
+  - {type: effort, at: [290, 310], r: 16, angles: [-60, 0, 60], len: 14, col: red}

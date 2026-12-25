@@ -1,0 +1,15 @@
+id: conspicuous
+kind: word
+root: spect
+chain: 大家都看得到 → 一眼就注意到 → 显眼的
+idea: 一圈眼睛都望向中间那颗红色大球——人人都看得见
+items:
+  - {type: ball, at: [300, 300], r: 62, col: red}
+  - {type: effort, at: [300, 300], r: 70, angles: [-150, -110, -70, -30, 10, 50, 130, 170], len: 16, col: red}
+  - {type: eye, at: [110, 120], size: 46, look: [0.7, 0.6]}
+  - {type: eye, at: [490, 120], size: 46, look: [-0.7, 0.6]}
+  - {type: eye, at: [90, 330], size: 46, look: [0.9, -0.1]}
+  - {type: eye, at: [510, 330], size: 46, look: [-0.9, -0.1]}
+  - {type: eye, at: [170, 500], size: 46, look: [0.6, -0.7]}
+  - {type: eye, at: [430, 500], size: 46, look: [-0.6, -0.7]}
+  - {type: eye, at: [300, 80], size: 46, look: [0, 0.9]}
