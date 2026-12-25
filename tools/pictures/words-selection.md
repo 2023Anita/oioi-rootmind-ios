@@ -27,8 +27,8 @@
 | total | 300 |
 | rootless | 133 |
 | rooted | 167 |
-| in a confusables group | 298 (aspect/deliberate/ponder: 2 of the 3 are not) |
-| tier 2 / 3 / 4 / 1 | 94 / 122 / 83 / 1 (ponder) |
+| in a confusables group | 298 |
+| tier 2 / 3 / 4 / 1 | 94 / 122 / 83 / 1 (aspect) |
 
 ## Chain rules (how each 画面链 was written)
 - Rooted words: the chain paraphrases the word's own `derivation` (and `mnemonic`) from
