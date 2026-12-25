@@ -1,0 +1,13 @@
+id: tach
+kind: root
+meaning: 钉；桩
+gloss: stake
+idea: 一颗钉子把纸钉在木桩上——钉、系
+items:
+  - {type: poly, pts: [[240, 60], [360, 60], [360, 540], [240, 540]], fill: gold, opacity: 0.5}
+  - {type: line, pts: [[270, 80], [272, 520]], w: 2}
+  - {type: line, pts: [[330, 90], [328, 510]], w: 2}
+  - {type: paper, at: [300, 290], scale: 1.4, ang: 4, lines: 4}
+  - {type: ball, at: [300, 228], r: 10, col: ink}
+  - {type: effort, at: [300, 228], r: 16, angles: [-150, -90, -30], len: 10}
+  - {type: hammer, at: [450, 170], scale: 0.9, ang: 50}

@@ -1,0 +1,11 @@
+id: slip
+kind: root
+meaning: 滑
+gloss: slide
+idea: 一个人踩到水滑倒，脚飞了起来——滑
+items:
+  - {type: wash, pts: [[230, 468], [330, 456], [440, 470], [330, 484]], col: sky, opacity: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [290, 370], lean: -35, face: right, mood: surprise, hands: {l: [190, 250], r: [250, 220]}, feet: {l: [400, 380], r: [340, 466]}, bend: {l_arm: 1, r_arm: 1}, scarf: red}
+  - {type: drops, pts: [[380, 440], [410, 430], [440, 446]], scale: 0.22}
+  - {type: motion, at: [420, 360], ang: 0, n: 3, len: 24, gap: 12}

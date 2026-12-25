@@ -2196,3 +2196,42 @@ def lyre(cv, it):
     o.ink([(-48, -52), (48, -52)], 1.1)
     for x in (-24, -12, 0, 12, 24):
         o.ink([(x, -52), (x, 42)], 0.45, col="red" if x == 0 else "ink", overshoot=0)
+
+
+@prim("scissors")
+def scissors(cv, it):
+    """Open scissors, blades pointing +x."""
+    o = O(cv, it)
+    for sg in (-1, 1):
+        bl = [(0, 0), (70, sg * 22), (74, sg * 16), (6, -sg * 4)]
+        o.fill(bl, col="sky", op=0.35, smooth=False)
+        o.ink(bl, closed=True, smooth=False, k=0.8)
+        o.ink([(0, 0), (-24, -sg * 14)], 1.0)
+        ring(o, (-38, -sg * 22), 14, 0.9, fill="red", op=0.5)
+    o.dot((0, 0), 3.5)
+
+
+@prim("coat")
+def coat(cv, it):
+    """Coat on a hanger."""
+    o = O(cv, it)
+    o.ink([(0, -84), (0, -74), (6, -80), (2, -90), (-6, -88)], 0.7)
+    o.ink([(-54, -46), (0, -74), (54, -46)], 0.9, smooth=False)
+    body = [(-50, -48), (-20, -60), (0, -44), (20, -60), (50, -48), (76, 30), (56, 36), (44, -4), (44, 76), (-44, 76), (-44, -4), (-56, 36), (-76, 30)]
+    o.fill(body, col=o.col or "red", op=0.55, smooth=False)
+    o.ink(body, closed=True, smooth=False)
+    o.ink([(0, -44), (0, 76)], 0.6)
+    for y in (-14, 14, 42):
+        o.dot((10, y), 3.5)
+
+
+@prim("domino")
+def domino(cv, it):
+    o = O(cv, it)
+    b = [(-14, -44), (14, -44), (14, 44), (-14, 44)]
+    o.fill(b, col="paper", op=0.95, smooth=False)
+    o.fill(b, col=o.col or "gold", op=0.3, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    o.ink([(-14, 0), (14, 0)], 0.5)
+    for p in ((0, -22), (-6, 18), (6, 30)):
+        o.dot(p, 3)

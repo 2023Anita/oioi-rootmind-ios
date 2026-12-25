@@ -1,0 +1,12 @@
+id: arbitr
+kind: root
+meaning: 裁判
+gloss: judge
+idea: 裁判站在两名选手中间举手判决
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40], [120, 35], [480, 35]]}
+  - {type: person, hip: [120, 380], scale: 0.8, face: right, mood: calm, feet: {l: [100, 470], r: [140, 470]}, scarf: red}
+  - {type: person, hip: [480, 380], scale: 0.8, face: left, mood: calm, feet: {l: [500, 470], r: [460, 470]}, scarf: sky}
+  - {type: person, hip: [300, 356], face: front, mood: calm, hands: {r: [356, 214], l: [262, 420]}, feet: {l: [280, 466], r: [320, 466]}, bend: {r_arm: -1}, hat: ink}
+  - {type: flag, at: [370, 190], scale: 0.5, col: gold}
+  - {type: ball, at: [400, 452], r: 16, col: gold}

@@ -1,0 +1,14 @@
+id: fix
+kind: root
+meaning: 固定
+gloss: fasten
+idea: 用钉子把木板牢牢钉在两根柱子上——固定
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: line, pts: [[150, 480], [150, 200]], w: 10}
+  - {type: line, pts: [[450, 480], [450, 200]], w: 10}
+  - {type: poly, pts: [[110, 260], [500, 250], [500, 320], [110, 330]], fill: gold, opacity: 0.6}
+  - {type: ball, at: [150, 292], r: 9, col: ink}
+  - {type: ball, at: [450, 284], r: 9, col: ink}
+  - {type: hammer, at: [400, 170], scale: 0.9, ang: 50}
+  - {type: effort, at: [450, 284], r: 18, angles: [-150, -90, -30], len: 12}

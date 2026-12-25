@@ -1,0 +1,12 @@
+id: greg
+kind: root
+meaning: 群
+gloss: flock
+idea: 一群羊挤在一起——群
+items:
+  - {type: ground, y: 500, x: [60, 540]}
+  - {type: sheep, at: [160, 380], scale: 0.9}
+  - {type: sheep, at: [290, 366], scale: 1.0}
+  - {type: sheep, at: [420, 380], scale: 0.9}
+  - {type: sheep, at: [220, 450], scale: 0.9}
+  - {type: sheep, at: [360, 450], scale: 1.0}

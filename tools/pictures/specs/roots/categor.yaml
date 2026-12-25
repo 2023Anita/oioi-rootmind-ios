@@ -1,0 +1,21 @@
+id: categor
+kind: root
+meaning: 归类
+gloss: class
+idea: 把混在一起的圆、方、三角分别放进三个箱子——归类
+items:
+  - {type: ball, at: [240, 110], r: 18}
+  - {type: box, at: [282, 92], size: [34, 34], depth: 8, faces: {front: gold}}
+  - {type: poly, pts: [[340, 130], [376, 130], [358, 94]], fill: sky, opacity: 0.6}
+  - {type: arrow, pts: [[240, 160], [180, 220], [130, 300]], w: 4.5}
+  - {type: arrow, pts: [[300, 160], [300, 300]], w: 4.5}
+  - {type: arrow, pts: [[360, 160], [420, 220], [470, 300]], w: 4.5}
+  - {type: box, at: [60, 360], size: [140, 100], depth: 20, faces: {front: red}, opacity: {front: 0.35}}
+  - {type: box, at: [230, 360], size: [140, 100], depth: 20, faces: {front: gold}, opacity: {front: 0.35}}
+  - {type: box, at: [400, 360], size: [140, 100], depth: 20, faces: {front: sky}, opacity: {front: 0.35}}
+  - {type: ball, at: [110, 340], r: 18}
+  - {type: ball, at: [150, 344], r: 18}
+  - {type: box, at: [262, 322], size: [30, 30], depth: 8, faces: {front: gold}}
+  - {type: box, at: [306, 322], size: [30, 30], depth: 8, faces: {front: gold}}
+  - {type: poly, pts: [[430, 356], [466, 356], [448, 322]], fill: sky, opacity: 0.6}
+  - {type: poly, pts: [[476, 356], [512, 356], [494, 322]], fill: sky, opacity: 0.6}

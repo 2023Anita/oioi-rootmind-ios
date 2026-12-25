@@ -1,0 +1,10 @@
+id: err
+kind: root
+meaning: 游荡；出错
+gloss: wander; stray
+idea: 路线绕来绕去，走偏了，没走到旗子那里——游荡、出错
+items:
+  - {type: dashes, pts: [[80, 480], [180, 380], [120, 280], [230, 240], [300, 350], [250, 430], [350, 450], [420, 300], [380, 190], [480, 130]], w: 3, col: red, head: 12}
+  - {type: ball, at: [80, 480], r: 10}
+  - {type: flag, at: [500, 420], scale: 0.9}
+  - {type: person, hip: [500, 116], scale: 0.45, face: front, mood: surprise, feet: {l: [494, 168], r: [506, 168]}}

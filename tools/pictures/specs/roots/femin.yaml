@@ -1,0 +1,9 @@
+id: femin
+kind: root
+meaning: 女性
+gloss: woman
+idea: 一位长发穿裙子的女子，手里拿着花——女性
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 380], face: front, mood: happy, dress: red, hair: long, hands: {l: [262, 440], r: [360, 330]}, feet: {l: [282, 490], r: [318, 490]}, bend: {r_arm: -1}}
+  - {type: flower, at: [372, 296], scale: 0.5}

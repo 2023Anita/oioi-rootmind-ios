@@ -1,0 +1,16 @@
+id: orn
+kind: root
+meaning: 装饰
+gloss: adorn
+idea: 一串珠子项链，下面挂着宝石吊坠——装饰
+items:
+  - {type: line, pts: [[140, 120], [200, 274], [300, 356], [400, 274], [460, 120]], w: 2.6}
+  - {type: ball, at: [160, 191], r: 14, col: gold}
+  - {type: ball, at: [200, 274], r: 14, col: red}
+  - {type: ball, at: [240, 329], r: 14, col: gold}
+  - {type: ball, at: [280, 356], r: 14, col: red}
+  - {type: ball, at: [320, 356], r: 14, col: red}
+  - {type: ball, at: [360, 329], r: 14, col: gold}
+  - {type: ball, at: [400, 274], r: 14, col: red}
+  - {type: ball, at: [440, 191], r: 14, col: gold}
+  - {type: gem, at: [300, 420], scale: 1.0, col: sky}

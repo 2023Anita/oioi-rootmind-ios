@@ -1,0 +1,12 @@
+id: phys
+kind: root
+meaning: 自然；身体
+gloss: nature
+idea: 大自然：山、树、河流、太阳和花
+items:
+  - {type: wash, pts: [[40, 340], [560, 340], [560, 520], [40, 520]], col: sage, opacity: 0.2}
+  - {type: mountain, at: [420, 300], scale: 1.6}
+  - {type: tree, at: [150, 330], scale: 1.4}
+  - {type: river, from: [300, 360], to: [380, 560], w0: 14, w1: 60, bend: 20}
+  - {type: flower, at: [230, 430], scale: 0.6}
+  - {type: sun, at: [480, 100], scale: 0.7}

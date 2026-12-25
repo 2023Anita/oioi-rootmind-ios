@@ -1,0 +1,12 @@
+id: scrutin
+kind: root
+meaning: 细查
+gloss: examine
+idea: 一个人弯腰拿放大镜，在一堆碎布里仔细翻找——细查
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: poly, pts: [[300, 470], [320, 430], [370, 420], [380, 470]], fill: red, opacity: 0.5}
+  - {type: poly, pts: [[360, 470], [380, 410], [430, 400], [460, 470]], fill: gold, opacity: 0.5}
+  - {type: poly, pts: [[420, 470], [450, 430], [500, 440], [520, 470]], fill: sky, opacity: 0.5}
+  - {type: person, hip: [200, 356], lean: 35, face: right, mood: think, hands: {r: [300, 356], l: [194, 300]}, feet: {l: [160, 466], r: [232, 466]}, scarf: red}
+  - {type: magnifier, at: [350, 400], ang: 180, scale: 0.9}

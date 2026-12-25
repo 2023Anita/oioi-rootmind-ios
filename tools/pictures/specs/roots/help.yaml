@@ -1,0 +1,11 @@
+id: help
+kind: root
+meaning: 帮助
+gloss: help
+idea: 站在高台上的人伸手把下面的人拉上来——帮助
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 360], size: [240, 110], depth: 0, faces: {front: gold}}
+  - {type: person, name: a, hip: [350, 304], lean: -34, face: left, mood: strain, hands: {r: [274, 318], l: [284, 324]}, feet: {l: [440, 360], r: [344, 360]}, bend: {l_leg: -1, r_leg: -1}, scarf: red}
+  - {type: person, hip: [210, 396], lean: 12, face: right, look: -20, mood: strain, hands: {r: '@a.hand_r+[-4,4]', l: '@a.hand_l+[-6,8]'}, feet: {l: [180, 470], r: [258, 452]}}
+  - {type: heart, at: [150, 180], r: 20}

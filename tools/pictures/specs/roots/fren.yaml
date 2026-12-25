@@ -1,0 +1,12 @@
+id: fren
+kind: root
+meaning: 心神
+gloss: mind
+idea: 一个人手舞足蹈、团团乱转，发了狂似的
+items:
+  - {type: ground, y: 494, x: [80, 520]}
+  - {type: orbit, at: [300, 494], rx: 120, ry: 24, a0: 0, a1: 320, col: red}
+  - {type: person, hip: [300, 380], lean: 12, face: front, mood: shout, hands: {l: [200, 250], r: [400, 300]}, feet: {l: [250, 488], r: [350, 470]}, bend: {l_arm: 1, r_arm: -1}}
+  - {type: line, pts: [[230, 160], [260, 120], [250, 180], [300, 120], [296, 186], [350, 128], [340, 176], [380, 140]], w: 3}
+  - {type: motion, at: [180, 270], ang: 180, n: 2, len: 24, gap: 12}
+  - {type: motion, at: [420, 310], ang: 0, n: 2, len: 24, gap: 12}

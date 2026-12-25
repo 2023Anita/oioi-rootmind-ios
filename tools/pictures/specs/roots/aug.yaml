@@ -1,0 +1,13 @@
+id: aug
+kind: root
+meaning: 增长
+gloss: increase
+idea: 球一个比一个大，不断增长
+items:
+  - {type: ground, y: 450, x: [60, 540]}
+  - {type: ball, at: [110, 430], r: 20, col: gold}
+  - {type: arrow, pts: [[140, 420], [170, 410]], w: 4}
+  - {type: ball, at: [220, 410], r: 40, col: gold}
+  - {type: arrow, pts: [[270, 400], [300, 390]], w: 4}
+  - {type: ball, at: [400, 376], r: 74}
+  - {type: arrow, pts: [[500, 260], [500, 140]], w: 5}

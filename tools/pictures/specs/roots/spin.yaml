@@ -1,0 +1,13 @@
+id: spin
+kind: root
+meaning: 脊；刺
+gloss: thorn, spine
+idea: 一节节的脊柱，旁边一根带刺的玫瑰茎——脊、刺
+items:
+  - {type: spine, at: [230, 300], scale: 2.8}
+  - {type: line, pts: [[440, 520], [430, 320], [446, 140]], w: 6, col: sage}
+  - {type: poly, pts: [[434, 460], [410, 448], [434, 440]], fill: red, opacity: 0.8}
+  - {type: poly, pts: [[432, 380], [458, 370], [434, 362]], fill: red, opacity: 0.8}
+  - {type: poly, pts: [[436, 290], [412, 278], [438, 270]], fill: red, opacity: 0.8}
+  - {type: poly, pts: [[440, 210], [466, 200], [442, 192]], fill: red, opacity: 0.8}
+  - {type: flower, at: [448, 130], scale: 0.6}

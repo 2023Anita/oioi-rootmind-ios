@@ -1,0 +1,15 @@
+id: caus
+kind: root
+meaning: 原因；诉讼
+gloss: cause
+idea: 推倒第一块骨牌，后面一块接一块倒下——原因
+items:
+  - {type: ground, y: 412, x: [40, 560]}
+  - {type: domino, at: [120, 392], ang: -62}
+  - {type: domino, at: [196, 382], ang: -42}
+  - {type: domino, at: [268, 372], ang: -20}
+  - {type: domino, at: [340, 368], ang: -4}
+  - {type: domino, at: [410, 368]}
+  - {type: domino, at: [480, 368]}
+  - {type: hand, at: [70, 250], scale: 0.6, ang: 120}
+  - {type: arrow, pts: [[150, 260], [300, 240], [450, 260]], w: 5}

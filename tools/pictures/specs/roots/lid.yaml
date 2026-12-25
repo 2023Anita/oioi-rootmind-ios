@@ -1,0 +1,11 @@
+id: lid
+kind: root
+meaning: 撞
+gloss: strike
+idea: 两个球迎面撞在一起——撞
+items:
+  - {type: ball, at: [236, 300], r: 62}
+  - {type: ball, at: [364, 300], r: 62, col: gold}
+  - {type: motion, at: [150, 300], ang: 180, n: 3, len: 50, gap: 18}
+  - {type: motion, at: [450, 300], ang: 0, n: 3, len: 50, gap: 18}
+  - {type: effort, at: [300, 300], r: 66, angles: [-120, -100, -80, -60, 60, 80, 100, 120], len: 24}

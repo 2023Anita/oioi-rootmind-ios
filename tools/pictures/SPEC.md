@@ -21,7 +21,13 @@ items:                    # drawn in order (later items on top)
 
 Canvas: 600×600 units, y down, angles in degrees (0 = right, 90 = down). Keep the
 subject inside ~40..560 so nothing is clipped. Colours: `ink` (30,46,82), `red`
-(vermilion 232,90,60), `gold` (214,170,70), `paper`. No text in pictures.
+(vermilion 232,90,60), `gold` (214,170,70), `paper`, plus two muted accents used
+sparingly: `sage` (118,150,104, plants) and `sky` (112,150,192, water/air). No text,
+letters, digits or religious symbols in pictures.
+
+**Duplicate root ids.** `pot` appears twice in rootmind-content.json (能够 / 罐). Such a
+spec sets `file:` (pot-power / pot-drink) and `sense:` (0 / 1 = order of appearance);
+`--check` verifies the meaning against that occurrence and reports roots with no picture.
 
 **Anchors.** A `person` with `name: p` publishes `@p.hand_l`, `@p.hand_r`, `@p.foot_l`,
 `@p.foot_r`, `@p.head`, `@p.neck`, `@p.shoulder`, `@p.hip`; any later value may be
@@ -61,6 +67,35 @@ objects meet the hands exactly.
 | `water` | y, x[a,b], rows, gap |
 | `path` | near [xl, xr, y], far [x, y] — road receding |
 | `star` / `heart` | at, r, col |
+
+Object library (`prims_obj.py`, every object takes `at`, `scale`, `ang`, `flip`, `w`, `col`;
+local frame ≈ -50..50): clock(time) hourglass(top) sun(rays, half) moon moon_phase(phase)
+cloud(dark, rain) bolt star_sky(pts) tree(fruit, roots) sprout(stage 0-2, seed) flower
+grass(n, gap, h, ear) mountain(flag) island volcano river(from, to, w0, w1, bend) wave
+drop drops(pts) fire(logs) candle(glow) bulb(on) key lock(open) coin(stack) coin_face
+moneybag tag gift bread(broken) knife sword spear shield helmet hammer gavel nail stake
+axe pickaxe hoe shovel pen brush scissors paper(lines, seal, fold) scroll envelope tablet
+flag signpost wheel(spokes, spin) helm gear(teeth) bridge cup(steam) pot(steam) bottle
+bandage bowl(food, steam) jug(level) eye_small magnifier telescope ruler square_tool
+thermometer(level) tombstone city tent temple altar chair bed ladder(h) stairs(n, step)
+target(arrow) ballot crown chain(a, b, n, broken) knot(col2) thread(pts) weave globe
+sphere umbrella mask(sad) die gem nut bone spine ear nose_breath footprints(pts, n,
+scale, gap) cane(at, to) baby egg(cracked) crowd(n, rows, gap, cols, happy) sheep wolf
+mouse ox bird fish owl boat(sail, rudder) cart_wagon sack pile(rows, r) bow(arrow)
+megaphone trumpet note(heads) easel stamp(print) fence(n, gap) well channel orbit(rx, ry,
+a0, a1) ringshape(r, fill) poly(pts, fill) curtain(open) cell_room pillar rings fist
+brain heart_organ abacus(beads) tally(n) seesaw(tilt) hole pin sieve mirror board lever
+cage(open) bundle log drum anchor castle rainbow bell fan(spread) barbell spool trophy
+sponge factory lyre coat domino.
+
+`person` extras: mood calm|strain|happy|think|sad|angry|shout|surprise|sleep; dress
+(colour), hair long|bun, hat (colour), beard. Pose recipes: kneel = hip 56 above ground,
+back foot ~70 behind with `bend: {l_leg: 1, r_leg: 1}`; sit = chair + feet forward with
+bend 1; lie = `lean: 90`, hip ~40 above ground, feet ~210 to the left.
+
+Batches: `batches/batchNN.yaml` (multi-doc; meaning/gloss are filled in from the
+content JSON by `batches/split.py`); `batches/run.sh NN` splits, checks, renders to
+/tmp/bNN and writes a labelled contact sheet (`sheet.py`).
 
 Adding a primitive: write `@prim("name") def fn(cv, it)` in `prims.py` using
 `cv.stroke(pts, w=…)`, `cv.wash(pts, col=…)`, `cv.dashes(…)`, `dot(cv, c, r)`.

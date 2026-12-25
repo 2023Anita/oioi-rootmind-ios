@@ -1,0 +1,2480 @@
+{
+ "version": 1,
+ "kind": "root-pictures",
+ "size": [
+  600,
+  600
+ ],
+ "count": 411,
+ "note": "One hand-drawn picture per root, in rootmind-content.json order. Root id 'pot' appears twice in the content (sense 0 = 能够/有力, sense 1 = 罐); they map to pot-power.webp / pot-drink.webp by order of appearance.",
+ "roots": [
+  {
+   "id": "spect",
+   "meaning": "看",
+   "file": "roots/spect.webp",
+   "idea": "一只眼睛朝前看，视线落在星星上"
+  },
+  {
+   "id": "port",
+   "meaning": "拿；运",
+   "file": "roots/port.webp",
+   "idea": "一个人抱着箱子往前走"
+  },
+  {
+   "id": "dict",
+   "meaning": "说",
+   "file": "roots/dict.webp",
+   "idea": "一张侧脸张口说话，声音一圈圈传出去"
+  },
+  {
+   "id": "duc",
+   "meaning": "引导",
+   "file": "roots/duc.webp",
+   "idea": "前面的人回头牵着后面的人，指着前方带路"
+  },
+  {
+   "id": "ject",
+   "meaning": "投；扔",
+   "file": "roots/ject.webp",
+   "idea": "一个人挥臂把球扔出去，球沿弧线飞远"
+  },
+  {
+   "id": "mit",
+   "meaning": "送；放出",
+   "file": "roots/mit.webp",
+   "idea": "一只手张开，刚把纸飞机放出去"
+  },
+  {
+   "id": "scrib",
+   "meaning": "写",
+   "file": "roots/scrib.webp",
+   "idea": "羽毛笔在纸上写字，笔尖拖出一行红色墨迹"
+  },
+  {
+   "id": "vert",
+   "meaning": "转",
+   "file": "roots/vert.webp",
+   "idea": "一串脚印一直向右走，走到头的人转过身面朝左，大箭头掉头往回"
+  },
+  {
+   "id": "tract",
+   "meaning": "拉；拖",
+   "file": "roots/tract.webp",
+   "idea": "一个人身体后仰，用绳子拖动沉重的箱子"
+  },
+  {
+   "id": "struct",
+   "meaning": "建造",
+   "file": "roots/struct.webp",
+   "idea": "一个人把一块砖放到墙顶，把墙一层层建起来"
+  },
+  {
+   "id": "fer",
+   "meaning": "带；拿；承载",
+   "file": "roots/fer.webp",
+   "idea": "一个人弯腰背着沉重的口袋往前走，承载着重物"
+  },
+  {
+   "id": "pos",
+   "meaning": "放置",
+   "file": "roots/pos.webp",
+   "idea": "一个人把罐子轻轻放到桌上，箭头向下表示“放置”"
+  },
+  {
+   "id": "cede",
+   "meaning": "走",
+   "file": "roots/cede.webp",
+   "idea": "一个人迈步往前走，身后留下一串脚印"
+  },
+  {
+   "id": "tain",
+   "meaning": "握住；保持",
+   "file": "roots/tain.webp",
+   "idea": "一只手稳稳握住一个球不放"
+  },
+  {
+   "id": "cept",
+   "meaning": "拿；抓",
+   "file": "roots/cept.webp",
+   "idea": "一只手伸出去一把抓住飞来的苹果"
+  },
+  {
+   "id": "press",
+   "meaning": "压",
+   "file": "roots/press.webp",
+   "idea": "一只手从上往下用力按，把箱子压扁"
+  },
+  {
+   "id": "rupt",
+   "meaning": "破；断",
+   "file": "roots/rupt.webp",
+   "idea": "一根木棍被折断，断口裂开迸出碎屑"
+  },
+  {
+   "id": "vis",
+   "meaning": "看",
+   "file": "roots/vis.webp",
+   "idea": "一个人手搭凉棚，眺望远处的山"
+  },
+  {
+   "id": "graph",
+   "meaning": "写；画",
+   "file": "roots/graph.webp",
+   "idea": "羽毛笔在纸上画出一座小山和太阳"
+  },
+  {
+   "id": "log",
+   "meaning": "言；学说",
+   "file": "roots/log.webp",
+   "idea": "一本打开的书冒出说话气泡——话语和学问"
+  },
+  {
+   "id": "aud",
+   "meaning": "听",
+   "file": "roots/aud.webp",
+   "idea": "一只大耳朵，听到一圈圈传过来的声音"
+  },
+  {
+   "id": "voc",
+   "meaning": "叫；声音",
+   "file": "roots/voc.webp",
+   "idea": "一个人双手拢在嘴边大声呼唤，远处的人听见回头"
+  },
+  {
+   "id": "mov",
+   "meaning": "移动",
+   "file": "roots/mov.webp",
+   "idea": "箱子从原来的位置（虚线）被移到新位置"
+  },
+  {
+   "id": "fac",
+   "meaning": "做；制作",
+   "file": "roots/fac.webp",
+   "idea": "一个人举起锤子往木箱上钉钉子，动手制作"
+  },
+  {
+   "id": "pend",
+   "meaning": "悬挂；称量；花费",
+   "file": "roots/pend.webp",
+   "idea": "一块石头用绳子悬挂在横梁下，来回摆动"
+  },
+  {
+   "id": "sist",
+   "meaning": "站立",
+   "file": "roots/sist.webp",
+   "idea": "一个人挺直身子稳稳站在台座上"
+  },
+  {
+   "id": "form",
+   "meaning": "形状；形成",
+   "file": "roots/form.webp",
+   "idea": "一团泥块被捏塑成一个有形状的罐子"
+  },
+  {
+   "id": "flu",
+   "meaning": "流动",
+   "file": "roots/flu.webp",
+   "idea": "一条河从高处蜿蜒流下，水一直在流"
+  },
+  {
+   "id": "ven",
+   "meaning": "来",
+   "file": "roots/ven.webp",
+   "idea": "一个人沿着小路朝我们走来，脚印从远处延伸过来"
+  },
+  {
+   "id": "sent",
+   "meaning": "感觉",
+   "file": "roots/sent.webp",
+   "idea": "一个人手按胸口，感受到心里的触动"
+  },
+  {
+   "id": "cred",
+   "meaning": "相信",
+   "file": "roots/cred.webp",
+   "idea": "一只手把一颗心捧出去交托——相信"
+  },
+  {
+   "id": "pel",
+   "meaning": "推；驱动",
+   "file": "roots/pel.webp",
+   "idea": "一个人身体前倾，用力推动一块大石头"
+  },
+  {
+   "id": "clud",
+   "meaning": "关闭",
+   "file": "roots/clud.webp",
+   "idea": "一扇门被关上并上了锁"
+  },
+  {
+   "id": "tend",
+   "meaning": "伸展",
+   "file": "roots/tend.webp",
+   "idea": "一个人把双臂向两边尽力伸展开"
+  },
+  {
+   "id": "gen",
+   "meaning": "产生；出生；种类",
+   "file": "roots/gen.webp",
+   "idea": "小鸡啄破蛋壳出生"
+  },
+  {
+   "id": "cur",
+   "meaning": "跑；流",
+   "file": "roots/cur.webp",
+   "idea": "一个人迈开大步飞快地奔跑"
+  },
+  {
+   "id": "sequ",
+   "meaning": "跟随",
+   "file": "roots/sequ.webp",
+   "idea": "孩子踩着大人的脚印，紧跟在后面走"
+  },
+  {
+   "id": "plic",
+   "meaning": "折叠",
+   "file": "roots/plic.webp",
+   "idea": "一张纸正被对折：右半张掀起翻向左半张"
+  },
+  {
+   "id": "solv",
+   "meaning": "松开；解开",
+   "file": "roots/solv.webp",
+   "idea": "一个绳结被拉松解开，两头向外散开"
+  },
+  {
+   "id": "mod",
+   "meaning": "方式；尺度",
+   "file": "roots/mod.webp",
+   "idea": "用尺子量罐子的高度——尺度"
+  },
+  {
+   "id": "spir",
+   "meaning": "呼吸",
+   "file": "roots/spir.webp",
+   "idea": "一个人侧脸呼气，气息一缕缕吹出"
+  },
+  {
+   "id": "volv",
+   "meaning": "卷；转",
+   "file": "roots/volv.webp",
+   "idea": "一个球沿斜坡一圈圈滚下来"
+  },
+  {
+   "id": "act",
+   "meaning": "做；驱动",
+   "file": "roots/act.webp",
+   "idea": "一个人挥着杖赶着羊往前走——驱动、做"
+  },
+  {
+   "id": "equ",
+   "meaning": "相等",
+   "file": "roots/equ.webp",
+   "idea": "天平两边各放一个一样的球，正好平衡——相等"
+  },
+  {
+   "id": "sed",
+   "meaning": "坐",
+   "file": "roots/sed.webp",
+   "idea": "一个人坐在椅子上"
+  },
+  {
+   "id": "serv",
+   "meaning": "服务；保持",
+   "file": "roots/serv.webp",
+   "idea": "一个人端着热汤托盘，弯腰为人服务"
+  },
+  {
+   "id": "sign",
+   "meaning": "标记",
+   "file": "roots/sign.webp",
+   "idea": "地上插一面旗子，做个记号"
+  },
+  {
+   "id": "simil",
+   "meaning": "相似；一起",
+   "file": "roots/simil.webp",
+   "idea": "两个一模一样的人面对面站着，姿势相同"
+  },
+  {
+   "id": "spond",
+   "meaning": "承诺；回应",
+   "file": "roots/spond.webp",
+   "idea": "两个人握手许下承诺"
+  },
+  {
+   "id": "sum",
+   "meaning": "拿；用",
+   "file": "roots/sum.webp",
+   "idea": "一个人拿起杯子喝水——拿来用掉"
+  },
+  {
+   "id": "temp",
+   "meaning": "时间",
+   "file": "roots/temp.webp",
+   "idea": "钟表和沙漏——时间在流逝"
+  },
+  {
+   "id": "tribut",
+   "meaning": "给予；分配",
+   "file": "roots/tribut.webp",
+   "idea": "中间的人把钱币分给两边的人"
+  },
+  {
+   "id": "val",
+   "meaning": "价值；强壮",
+   "file": "roots/val.webp",
+   "idea": "一个强壮的人把大石头举过头顶——有力量、有分量"
+  },
+  {
+   "id": "var",
+   "meaning": "变化",
+   "file": "roots/var.webp",
+   "idea": "月亮从弯月变成半月再变成满月——一直在变化"
+  },
+  {
+   "id": "viv",
+   "meaning": "生命；活",
+   "file": "roots/viv.webp",
+   "idea": "跳动的心、心电线和长大的嫩芽——活着的生命"
+  },
+  {
+   "id": "vinc",
+   "meaning": "征服",
+   "file": "roots/vinc.webp",
+   "idea": "胜利者高举剑，对手的盾牌倒在地上——征服"
+  },
+  {
+   "id": "lect",
+   "meaning": "选；收集；读",
+   "file": "roots/lect.webp",
+   "idea": "从一排果子里挑出一个红的拿起来——挑选、收集"
+  },
+  {
+   "id": "leg",
+   "meaning": "法律；委派",
+   "file": "roots/leg.webp",
+   "idea": "刻着条文的法律石板和法槌"
+  },
+  {
+   "id": "lev",
+   "meaning": "举起；轻",
+   "file": "roots/lev.webp",
+   "idea": "手掌向上一托，轻飘飘的羽毛被举起来往上飘"
+  },
+  {
+   "id": "fin",
+   "meaning": "边界；结束",
+   "file": "roots/fin.webp",
+   "idea": "一条路走到尽头被栅栏挡住，插着终点旗——边界、结束"
+  },
+  {
+   "id": "frag",
+   "meaning": "打破",
+   "file": "roots/frag.webp",
+   "idea": "罐子摔在地上碎成好几片"
+  },
+  {
+   "id": "grad",
+   "meaning": "步；走",
+   "file": "roots/grad.webp",
+   "idea": "一个人一步一步地走上台阶"
+  },
+  {
+   "id": "hab",
+   "meaning": "拥有；居住",
+   "file": "roots/hab.webp",
+   "idea": "一个人拿着钥匙站在自己的房子前——拥有、居住"
+  },
+  {
+   "id": "jus",
+   "meaning": "法；正义；判断",
+   "file": "roots/jus.webp",
+   "idea": "公正的天平和落下的法槌"
+  },
+  {
+   "id": "junct",
+   "meaning": "连接",
+   "file": "roots/junct.webp",
+   "idea": "两根绳子打结连接在一起"
+  },
+  {
+   "id": "loc",
+   "meaning": "地方",
+   "file": "roots/loc.webp",
+   "idea": "一片小地图上插着定位针，标出“这个地方”"
+  },
+  {
+   "id": "mand",
+   "meaning": "命令；托付",
+   "file": "roots/mand.webp",
+   "idea": "一个人把卷轴交到另一人手里，托付命令"
+  },
+  {
+   "id": "merg",
+   "meaning": "沉；浸",
+   "file": "roots/merg.webp",
+   "idea": "石头沉进水里，冒着气泡往下沉"
+  },
+  {
+   "id": "min",
+   "meaning": "小",
+   "file": "roots/min.webp",
+   "idea": "一大一中一小三个球，箭头指着最小的那个"
+  },
+  {
+   "id": "mon",
+   "meaning": "提醒；警告",
+   "file": "roots/mon.webp",
+   "idea": "后面的人大声提醒：前面有坑，小心！"
+  },
+  {
+   "id": "mun",
+   "meaning": "公共；职责",
+   "file": "roots/mun.webp",
+   "idea": "三个人一起扛着一根木头——共同的职责"
+  },
+  {
+   "id": "nom",
+   "meaning": "名字",
+   "file": "roots/nom.webp",
+   "idea": "一个人胸前挂着名牌，说出自己的名字"
+  },
+  {
+   "id": "nat",
+   "meaning": "出生",
+   "file": "roots/nat.webp",
+   "idea": "妈妈怀里抱着刚出生的婴儿"
+  },
+  {
+   "id": "nov",
+   "meaning": "新",
+   "file": "roots/nov.webp",
+   "idea": "夜空里突然出现一颗明亮的新星（拉丁语 nova 就是“新的”）"
+  },
+  {
+   "id": "ord",
+   "meaning": "顺序",
+   "file": "roots/ord.webp",
+   "idea": "一排积木从矮到高排好顺序"
+  },
+  {
+   "id": "part",
+   "meaning": "部分；分开",
+   "file": "roots/part.webp",
+   "idea": "一个圆饼切下一块拿出来——部分"
+  },
+  {
+   "id": "pati",
+   "meaning": "感受；忍受",
+   "file": "roots/pati.webp",
+   "idea": "一个人在乌云和雨里难过地忍受着"
+  },
+  {
+   "id": "pet",
+   "meaning": "追求；寻求",
+   "file": "roots/pet.webp",
+   "idea": "弓箭瞄准靶心射出去——追求目标"
+  },
+  {
+   "id": "ple",
+   "meaning": "填满",
+   "file": "roots/ple.webp",
+   "idea": "罐子往杯里倒水，一直倒到满满的"
+  },
+  {
+   "id": "publ",
+   "meaning": "人民",
+   "file": "roots/publ.webp",
+   "idea": "一大群人——人民、公众"
+  },
+  {
+   "id": "prehend",
+   "meaning": "抓住",
+   "file": "roots/prehend.webp",
+   "idea": "一个人双手紧紧抓住横杠，整个人吊在上面"
+  },
+  {
+   "id": "prim",
+   "meaning": "第一",
+   "file": "roots/prim.webp",
+   "idea": "领奖台最高处站着第一名，高举双手"
+  },
+  {
+   "id": "prob",
+   "meaning": "检验；证明",
+   "file": "roots/prob.webp",
+   "idea": "用放大镜仔细检验一枚钱币，确认是真的"
+  },
+  {
+   "id": "quest",
+   "meaning": "寻求；问",
+   "file": "roots/quest.webp",
+   "idea": "一个人弯腰拿着放大镜沿着脚印寻找"
+  },
+  {
+   "id": "reg",
+   "meaning": "统治；直",
+   "file": "roots/reg.webp",
+   "idea": "戴王冠的国王握着笔直的权杖统治"
+  },
+  {
+   "id": "scend",
+   "meaning": "攀爬",
+   "file": "roots/scend.webp",
+   "idea": "一个人顺着梯子往上爬"
+  },
+  {
+   "id": "sci",
+   "meaning": "知道",
+   "file": "roots/sci.webp",
+   "idea": "一个人想通了，头顶亮起灯泡——知道"
+  },
+  {
+   "id": "sect",
+   "meaning": "切",
+   "file": "roots/sect.webp",
+   "idea": "刀把面包切开"
+  },
+  {
+   "id": "cad",
+   "meaning": "落下；发生",
+   "file": "roots/cad.webp",
+   "idea": "果子从树上掉落下来"
+  },
+  {
+   "id": "cis",
+   "meaning": "切；杀",
+   "file": "roots/cis.webp",
+   "idea": "一个人举起斧头把木头劈开"
+  },
+  {
+   "id": "claim",
+   "meaning": "喊叫",
+   "file": "roots/claim.webp",
+   "idea": "一个人举起双臂放声大喊"
+  },
+  {
+   "id": "clin",
+   "meaning": "倾斜",
+   "file": "roots/clin.webp",
+   "idea": "一根柱子斜斜地倾向一边，偏离竖直的虚线"
+  },
+  {
+   "id": "cord",
+   "meaning": "心",
+   "file": "roots/cord.webp",
+   "idea": "一颗跳动的心脏"
+  },
+  {
+   "id": "corp",
+   "meaning": "身体",
+   "file": "roots/corp.webp",
+   "idea": "一个人完整的身体"
+  },
+  {
+   "id": "cracy",
+   "meaning": "统治",
+   "file": "roots/cracy.webp",
+   "idea": "戴王冠的统治者站在高台上发令，下面是一群人"
+  },
+  {
+   "id": "cre",
+   "meaning": "生长；创造",
+   "file": "roots/cre.webp",
+   "idea": "种子发芽、长高——生长、创造"
+  },
+  {
+   "id": "crit",
+   "meaning": "判断；分开",
+   "file": "roots/crit.webp",
+   "idea": "把混在一起的球分成两堆——分开、判断"
+  },
+  {
+   "id": "cult",
+   "meaning": "耕种；培育",
+   "file": "roots/cult.webp",
+   "idea": "农夫用锄头翻地，种下一排庄稼"
+  },
+  {
+   "id": "dem",
+   "meaning": "人民",
+   "file": "roots/dem.webp",
+   "idea": "村子里的一群百姓"
+  },
+  {
+   "id": "dom",
+   "meaning": "家；主人",
+   "file": "roots/dom.webp",
+   "idea": "一家人站在自己的家门前——家、主人"
+  },
+  {
+   "id": "don",
+   "meaning": "给",
+   "file": "roots/don.webp",
+   "idea": "一个人把礼物送给另一个人"
+  },
+  {
+   "id": "dyn",
+   "meaning": "力量",
+   "file": "roots/dyn.webp",
+   "idea": "一个人弯起双臂秀肌肉，充满力量"
+  },
+  {
+   "id": "fid",
+   "meaning": "相信",
+   "file": "roots/fid.webp",
+   "idea": "一个人放心地向后倒，后面的人张开双臂接住——信任"
+  },
+  {
+   "id": "flect",
+   "meaning": "弯曲",
+   "file": "roots/flect.webp",
+   "idea": "两只拳头把一根棍子掰弯成弧形"
+  },
+  {
+   "id": "fund",
+   "meaning": "底；基础",
+   "file": "roots/fund.webp",
+   "idea": "房子稳稳立在地下的地基上——底、基础"
+  },
+  {
+   "id": "fus",
+   "meaning": "倒；熔化",
+   "file": "roots/fus.webp",
+   "idea": "坩埚里熔化的金属倒进模子里——倒、熔化"
+  },
+  {
+   "id": "grat",
+   "meaning": "感激；令人愉快",
+   "file": "roots/grat.webp",
+   "idea": "一个人对送礼的人深深鞠躬，心里满是感激"
+  },
+  {
+   "id": "grav",
+   "meaning": "重",
+   "file": "roots/grav.webp",
+   "idea": "跷跷板一头放重石头压得沉下去，另一头的羽毛被翘起来"
+  },
+  {
+   "id": "hes",
+   "meaning": "黏附",
+   "file": "roots/hes.webp",
+   "idea": "一张纸被胶带牢牢粘在板上"
+  },
+  {
+   "id": "luc",
+   "meaning": "光",
+   "file": "roots/luc.webp",
+   "idea": "太阳发出四射的光芒"
+  },
+  {
+   "id": "manu",
+   "meaning": "手",
+   "file": "roots/manu.webp",
+   "idea": "一只张开的大手"
+  },
+  {
+   "id": "meter",
+   "meaning": "测量",
+   "file": "roots/meter.webp",
+   "idea": "用尺子量出箱子的长度，两头箭头标出尺寸"
+  },
+  {
+   "id": "par",
+   "meaning": "出现；准备",
+   "file": "roots/par.webp",
+   "idea": "帘子拉开，一个人从后面出现"
+  },
+  {
+   "id": "ped",
+   "meaning": "脚",
+   "file": "roots/ped.webp",
+   "idea": "一串大大的脚印——脚"
+  },
+  {
+   "id": "sat",
+   "meaning": "足够",
+   "file": "roots/sat.webp",
+   "idea": "一个人吃饱了摸着肚子，碗已经空了——足够"
+  },
+  {
+   "id": "soci",
+   "meaning": "同伴；社会",
+   "file": "roots/soci.webp",
+   "idea": "三个伙伴手拉手站在一起"
+  },
+  {
+   "id": "tact",
+   "meaning": "接触",
+   "file": "roots/tact.webp",
+   "idea": "两只手的指尖轻轻碰在一起——接触"
+  },
+  {
+   "id": "test",
+   "meaning": "证明；见证",
+   "file": "roots/test.webp",
+   "idea": "证人举起右手、左手按着书发誓作证"
+  },
+  {
+   "id": "therm",
+   "meaning": "热",
+   "file": "roots/therm.webp",
+   "idea": "温度计升到顶，旁边的火冒着热气"
+  },
+  {
+   "id": "tort",
+   "meaning": "扭",
+   "file": "roots/tort.webp",
+   "idea": "一条毛巾被两头反向拧成麻花，拧出水来"
+  },
+  {
+   "id": "und",
+   "meaning": "波浪",
+   "file": "roots/und.webp",
+   "idea": "一个大浪翻卷起来——波浪"
+  },
+  {
+   "id": "us",
+   "meaning": "使用",
+   "file": "roots/us.webp",
+   "idea": "把钥匙插进锁里一转，锁就开了——使用"
+  },
+  {
+   "id": "vac",
+   "meaning": "空",
+   "file": "roots/vac.webp",
+   "idea": "一个打开的箱子，里面空空的什么也没有"
+  },
+  {
+   "id": "capit",
+   "meaning": "头",
+   "file": "roots/capit.webp",
+   "idea": "一个人的头被圈出来——头"
+  },
+  {
+   "id": "civ",
+   "meaning": "公民；城市",
+   "file": "roots/civ.webp",
+   "idea": "城市的楼房和住在城里的市民"
+  },
+  {
+   "id": "liber",
+   "meaning": "自由",
+   "file": "roots/liber.webp",
+   "idea": "鸟笼的门打开，小鸟飞出去获得自由"
+  },
+  {
+   "id": "lig",
+   "meaning": "捆绑",
+   "file": "roots/lig.webp",
+   "idea": "一捆木棍用绳子捆在一起"
+  },
+  {
+   "id": "labor",
+   "meaning": "劳动",
+   "file": "roots/labor.webp",
+   "idea": "一个人挥汗用铁锹挖土干活"
+  },
+  {
+   "id": "mort",
+   "meaning": "死亡",
+   "file": "roots/mort.webp",
+   "idea": "一块墓碑——死亡"
+  },
+  {
+   "id": "priv",
+   "meaning": "个人；剥夺",
+   "file": "roots/priv.webp",
+   "idea": "一个人单独站在自己的圈子里，和人群隔开——个人的"
+  },
+  {
+   "id": "rog",
+   "meaning": "问；要求",
+   "file": "roots/rog.webp",
+   "idea": "一个人摊开手掌，向对方开口请求、发问"
+  },
+  {
+   "id": "trud",
+   "meaning": "推",
+   "file": "roots/trud.webp",
+   "idea": "一只拳头猛地往前一推，把箱子推了出去"
+  },
+  {
+   "id": "ann",
+   "meaning": "年",
+   "file": "roots/ann.webp",
+   "idea": "树桩的年轮，一圈就是一年"
+  },
+  {
+   "id": "anim",
+   "meaning": "生命；心灵",
+   "file": "roots/anim.webp",
+   "idea": "一个人胸中有一口生气向上升腾——生命、心灵"
+  },
+  {
+   "id": "nomy",
+   "meaning": "法则；管理",
+   "file": "roots/nomy.webp",
+   "idea": "用算盘给一家人管账：房子、钱、算盘——法则、管理"
+  },
+  {
+   "id": "astr",
+   "meaning": "星",
+   "file": "roots/astr.webp",
+   "idea": "夜空里一颗大星星，旁边划过一颗流星"
+  },
+  {
+   "id": "scope",
+   "meaning": "看；观察",
+   "file": "roots/scope.webp",
+   "idea": "一个人弯腰透过望远镜观察远处的星星"
+  },
+  {
+   "id": "path",
+   "meaning": "感情；疾病",
+   "file": "roots/path.webp",
+   "idea": "一颗心裂成两半，眼泪落下——感情、痛苦"
+  },
+  {
+   "id": "cycl",
+   "meaning": "圆；循环",
+   "file": "roots/cycl.webp",
+   "idea": "三个箭头首尾相接绕成一个圆——循环"
+  },
+  {
+   "id": "polit",
+   "meaning": "城邦；公民",
+   "file": "roots/polit.webp",
+   "idea": "山丘上的神庙和城墙，下面住着公民——城邦"
+  },
+  {
+   "id": "techn",
+   "meaning": "技艺",
+   "file": "roots/techn.webp",
+   "idea": "齿轮咬合，旁边放着锤子和尺——手艺、技术"
+  },
+  {
+   "id": "phil",
+   "meaning": "爱",
+   "file": "roots/phil.webp",
+   "idea": "两个人手拉手，头顶一颗大红心——爱"
+  },
+  {
+   "id": "phon",
+   "meaning": "声音",
+   "file": "roots/phon.webp",
+   "idea": "号角吹出一圈圈声音和音符"
+  },
+  {
+   "id": "fig",
+   "meaning": "塑造；虚构",
+   "file": "roots/fig.webp",
+   "idea": "两只手在台座上捏塑一个泥人"
+  },
+  {
+   "id": "mag",
+   "meaning": "大",
+   "file": "roots/mag.webp",
+   "idea": "放大镜下，小星星变成了一颗大星星"
+  },
+  {
+   "id": "propri",
+   "meaning": "自己的；适当的",
+   "file": "roots/propri.webp",
+   "idea": "一个人紧紧抱着属于自己的东西"
+  },
+  {
+   "id": "firm",
+   "meaning": "坚固",
+   "file": "roots/firm.webp",
+   "idea": "一根粗壮的石柱，任凭大风吹也纹丝不动"
+  },
+  {
+   "id": "cern",
+   "meaning": "区分；筛",
+   "file": "roots/cern.webp",
+   "idea": "一个人摇着筛子，细粒漏下去，石子留在上面——筛、区分"
+  },
+  {
+   "id": "cura",
+   "meaning": "照料；关心",
+   "file": "roots/cura.webp",
+   "idea": "有人躺在床上生病，旁边的人照料他"
+  },
+  {
+   "id": "fend",
+   "meaning": "打击；挡开",
+   "file": "roots/fend.webp",
+   "idea": "盾牌挡开射来的箭"
+  },
+  {
+   "id": "lys",
+   "meaning": "松开；分解",
+   "file": "roots/lys.webp",
+   "idea": "一整块积木分解成许多小块散开"
+  },
+  {
+   "id": "ident",
+   "meaning": "同一",
+   "file": "roots/ident.webp",
+   "idea": "镜子里映出一个一模一样的自己——同一"
+  },
+  {
+   "id": "medi",
+   "meaning": "中间",
+   "file": "roots/medi.webp",
+   "idea": "尺子上三个球，箭头指着正中间那个"
+  },
+  {
+   "id": "termin",
+   "meaning": "界限；终点",
+   "file": "roots/termin.webp",
+   "idea": "两块田地之间立着一块界石，标出边界"
+  },
+  {
+   "id": "gno",
+   "meaning": "知道",
+   "file": "roots/gno.webp",
+   "idea": "一个人认出了画像里的人——知道、认得"
+  },
+  {
+   "id": "vi",
+   "meaning": "道路",
+   "file": "roots/vi.webp",
+   "idea": "一条路通向远方，路边立着路标"
+  },
+  {
+   "id": "nunc",
+   "meaning": "宣告",
+   "file": "roots/nunc.webp",
+   "idea": "一个人站在台上吹号宣告，下面的人都听见了"
+  },
+  {
+   "id": "ori",
+   "meaning": "升起；开始",
+   "file": "roots/ori.webp",
+   "idea": "太阳从地平线升起——升起、开始"
+  },
+  {
+   "id": "vel",
+   "meaning": "面纱；遮盖",
+   "file": "roots/vel.webp",
+   "idea": "一层薄纱从头上垂下来遮住脸——面纱"
+  },
+  {
+   "id": "fess",
+   "meaning": "承认；说",
+   "file": "roots/fess.webp",
+   "idea": "一个人跪下手按胸口，说出自己的过错——承认"
+  },
+  {
+   "id": "cand",
+   "meaning": "发白光；燃烧",
+   "file": "roots/cand.webp",
+   "idea": "一支蜡烛发出白亮的光"
+  },
+  {
+   "id": "oper",
+   "meaning": "工作",
+   "file": "roots/oper.webp",
+   "idea": "一个人拉动机器的操纵杆，机器运转起来——工作"
+  },
+  {
+   "id": "text",
+   "meaning": "编织",
+   "file": "roots/text.webp",
+   "idea": "纵横交错织成的布，旁边是针和线——编织"
+  },
+  {
+   "id": "merc",
+   "meaning": "交易；商品",
+   "file": "roots/merc.webp",
+   "idea": "一个人用钱币换另一个人的面包——交易"
+  },
+  {
+   "id": "viol",
+   "meaning": "暴力",
+   "file": "roots/viol.webp",
+   "idea": "一记重拳狠狠砸在箱子上，箱子被砸裂——暴力"
+  },
+  {
+   "id": "sider",
+   "meaning": "星",
+   "file": "roots/sider.webp",
+   "idea": "一个人仰头观察星座——看星星"
+  },
+  {
+   "id": "doc",
+   "meaning": "教",
+   "file": "roots/doc.webp",
+   "idea": "老师拿着教鞭指着黑板给学生讲课——教"
+  },
+  {
+   "id": "pict",
+   "meaning": "画",
+   "file": "roots/pict.webp",
+   "idea": "画家拿着画笔在画架上画画"
+  },
+  {
+   "id": "strict",
+   "meaning": "拉紧",
+   "file": "roots/strict.webp",
+   "idea": "口袋的绳子两头往外使劲拉，把袋口扎得紧紧的"
+  },
+  {
+   "id": "vot",
+   "meaning": "发誓；投票",
+   "file": "roots/vot.webp",
+   "idea": "一个人把选票投进票箱"
+  },
+  {
+   "id": "bat",
+   "meaning": "打",
+   "file": "roots/bat.webp",
+   "idea": "一个人举起鼓槌用力敲鼓"
+  },
+  {
+   "id": "opt",
+   "meaning": "选择",
+   "file": "roots/opt.webp",
+   "idea": "面前两扇门，这个人指着其中一扇——选择"
+  },
+  {
+   "id": "lax",
+   "meaning": "松开",
+   "file": "roots/lax.webp",
+   "idea": "绷紧的绳子被放松，软软地垂了下来"
+  },
+  {
+   "id": "flict",
+   "meaning": "打击",
+   "file": "roots/flict.webp",
+   "idea": "两把剑交锋撞在一起，迸出火花——打击"
+  },
+  {
+   "id": "ess",
+   "meaning": "存在；是",
+   "file": "roots/ess.webp",
+   "idea": "一个人就站在这里——存在、是"
+  },
+  {
+   "id": "camp",
+   "meaning": "田野；战场",
+   "file": "roots/camp.webp",
+   "idea": "一片开阔的田野，上面扎着帐篷、插着旗"
+  },
+  {
+   "id": "norm",
+   "meaning": "规矩；标准",
+   "file": "roots/norm.webp",
+   "idea": "木匠用直角尺卡住木板的角，看它是不是方正——规矩、标准"
+  },
+  {
+   "id": "tect",
+   "meaning": "遮盖",
+   "file": "roots/tect.webp",
+   "idea": "雨伞遮住下面的人，挡住了雨"
+  },
+  {
+   "id": "neg",
+   "meaning": "否定",
+   "file": "roots/neg.webp",
+   "idea": "一个人摇头摆手，拒绝递来的东西——不、否定"
+  },
+  {
+   "id": "punct",
+   "meaning": "刺；点",
+   "file": "roots/punct.webp",
+   "idea": "针尖往纸上一刺，戳出一个点"
+  },
+  {
+   "id": "deb",
+   "meaning": "欠",
+   "file": "roots/deb.webp",
+   "idea": "一个人伸手讨债，另一个人两手空空、欠着钱"
+  },
+  {
+   "id": "clar",
+   "meaning": "清楚；明亮",
+   "file": "roots/clar.webp",
+   "idea": "乌云散开，太阳露出来，一下子明亮清楚"
+  },
+  {
+   "id": "it",
+   "meaning": "走",
+   "file": "roots/it.webp",
+   "idea": "一个人沿着路往远处走去"
+  },
+  {
+   "id": "mount",
+   "meaning": "山；登上",
+   "file": "roots/mount.webp",
+   "idea": "一个人往高山上爬，山顶插着旗——山、登上"
+  },
+  {
+   "id": "surg",
+   "meaning": "升起；涌起",
+   "file": "roots/surg.webp",
+   "idea": "泉水从地下向上涌起喷出"
+  },
+  {
+   "id": "put",
+   "meaning": "计算；修剪；思考",
+   "file": "roots/put.webp",
+   "idea": "用刀修剪树枝，剪下的小枝掉下来——修剪（也引申为计算、思考）"
+  },
+  {
+   "id": "migr",
+   "meaning": "迁移",
+   "file": "roots/migr.webp",
+   "idea": "一群鸟排成人字形，飞往远方——迁移"
+  },
+  {
+   "id": "stinct",
+   "meaning": "刺；标记",
+   "file": "roots/stinct.webp",
+   "idea": "尖棍在一排球里刺出一个红点，把它标记、区分出来"
+  },
+  {
+   "id": "plain",
+   "meaning": "捶胸哀诉",
+   "file": "roots/plain.webp",
+   "idea": "一个人捶着胸口哭诉哀叹"
+  },
+  {
+   "id": "ment",
+   "meaning": "心智",
+   "file": "roots/ment.webp",
+   "idea": "侧脸的头里有一个大脑在思考——心智"
+  },
+  {
+   "id": "preci",
+   "meaning": "价格；价值",
+   "file": "roots/preci.webp",
+   "idea": "面包上挂着价签，旁边是钱币——价格、价值"
+  },
+  {
+   "id": "alter",
+   "meaning": "另一个",
+   "file": "roots/alter.webp",
+   "idea": "两个人里，这个人指着“另一个”"
+  },
+  {
+   "id": "riv",
+   "meaning": "溪流",
+   "file": "roots/riv.webp",
+   "idea": "一条小溪弯弯流过草地"
+  },
+  {
+   "id": "terra",
+   "meaning": "土地",
+   "file": "roots/terra.webp",
+   "idea": "一片土地：地面上有山和树，地下是土壤和种子"
+  },
+  {
+   "id": "terror",
+   "meaning": "恐吓",
+   "file": "roots/terror.webp",
+   "idea": "一只狼扑过来，人吓得往后缩——恐吓"
+  },
+  {
+   "id": "vol",
+   "meaning": "意愿",
+   "file": "roots/vol.webp",
+   "idea": "一个人双手合十，心里想要那颗星星——意愿"
+  },
+  {
+   "id": "numer",
+   "meaning": "数",
+   "file": "roots/numer.webp",
+   "idea": "一组组画道计数，一个、两个、三个——数"
+  },
+  {
+   "id": "pun",
+   "meaning": "惩罚",
+   "file": "roots/pun.webp",
+   "idea": "做错事的孩子被罚面壁，大人生气地指着"
+  },
+  {
+   "id": "mane",
+   "meaning": "停留",
+   "file": "roots/mane.webp",
+   "idea": "船抛下锚，稳稳停留在原地"
+  },
+  {
+   "id": "fort",
+   "meaning": "强",
+   "file": "roots/fort.webp",
+   "idea": "一座城墙高耸的坚固城堡——强"
+  },
+  {
+   "id": "sal",
+   "meaning": "跳",
+   "file": "roots/sal.webp",
+   "idea": "一个人纵身跳过栏杆"
+  },
+  {
+   "id": "sper",
+   "meaning": "希望",
+   "file": "roots/sper.webp",
+   "idea": "雨后出现彩虹，人抬头望着——希望"
+  },
+  {
+   "id": "fa",
+   "meaning": "说",
+   "file": "roots/fa.webp",
+   "idea": "拄拐的老人给孩子讲故事——说"
+  },
+  {
+   "id": "liter",
+   "meaning": "字母",
+   "file": "roots/liter.webp",
+   "idea": "一封写满字迹的信和羽毛笔——字母、文字（画面里不画真实文字）"
+  },
+  {
+   "id": "gest",
+   "meaning": "携带；做",
+   "file": "roots/gest.webp",
+   "idea": "一个人头顶着罐子往前走——携带"
+  },
+  {
+   "id": "sert",
+   "meaning": "连接；排列",
+   "file": "roots/sert.webp",
+   "idea": "一颗颗珠子串在线上排成一行——连接、排列"
+  },
+  {
+   "id": "hered",
+   "meaning": "继承人",
+   "file": "roots/hered.webp",
+   "idea": "年老的父亲把王冠传给年轻的继承人"
+  },
+  {
+   "id": "medic",
+   "meaning": "治疗",
+   "file": "roots/medic.webp",
+   "idea": "药瓶和绷带——治疗"
+  },
+  {
+   "id": "mir",
+   "meaning": "惊奇",
+   "file": "roots/mir.webp",
+   "idea": "一个人举起双手，惊奇地望着闪亮的东西"
+  },
+  {
+   "id": "vad",
+   "meaning": "走",
+   "file": "roots/vad.webp",
+   "idea": "一个人蹚着水往前走（vadere 与英语 wade 同源）"
+  },
+  {
+   "id": "thes",
+   "meaning": "放置",
+   "file": "roots/thes.webp",
+   "idea": "手把一个球稳稳放到桌上标好的位置——放置"
+  },
+  {
+   "id": "urb",
+   "meaning": "城市",
+   "file": "roots/urb.webp",
+   "idea": "高楼林立的城市和街道"
+  },
+  {
+   "id": "arch",
+   "meaning": "统治；首要",
+   "file": "roots/arch.webp",
+   "idea": "金字塔式的等级：最上面戴王冠的首领统领下面各层——统治、首要"
+  },
+  {
+   "id": "dur",
+   "meaning": "持久；坚硬",
+   "file": "roots/dur.webp",
+   "idea": "锤子砸在坚硬的石头上被弹开，石头完好无损——坚硬、持久"
+  },
+  {
+   "id": "lud",
+   "meaning": "玩；戏弄",
+   "file": "roots/lud.webp",
+   "idea": "一个人开心地抛接三个球玩耍"
+  },
+  {
+   "id": "verb",
+   "meaning": "词",
+   "file": "roots/verb.webp",
+   "idea": "张嘴说出的话，气泡里是一个个词块"
+  },
+  {
+   "id": "memor",
+   "meaning": "记忆",
+   "file": "roots/memor.webp",
+   "idea": "一个人托着下巴回想，脑海里浮现出从前的家——记忆"
+  },
+  {
+   "id": "lingu",
+   "meaning": "舌头；语言",
+   "file": "roots/lingu.webp",
+   "idea": "侧脸张嘴伸出舌头——舌头、语言"
+  },
+  {
+   "id": "laps",
+   "meaning": "滑落",
+   "file": "roots/laps.webp",
+   "idea": "石头顺着斜坡滑下去，从边上掉落——滑落"
+  },
+  {
+   "id": "plaud",
+   "meaning": "拍手",
+   "file": "roots/plaud.webp",
+   "idea": "两只手掌拍在一起，啪啪鼓掌"
+  },
+  {
+   "id": "mut",
+   "meaning": "变化；交换",
+   "file": "roots/mut.webp",
+   "idea": "球和箱子互换位置——变化、交换"
+  },
+  {
+   "id": "apt",
+   "meaning": "适合",
+   "file": "roots/apt.webp",
+   "idea": "方块正好放进方孔里——适合"
+  },
+  {
+   "id": "cite",
+   "meaning": "召唤；使动",
+   "file": "roots/cite.webp",
+   "idea": "一个人拉绳摇响铃铛，把远处的人召唤过来"
+  },
+  {
+   "id": "pan",
+   "meaning": "面包",
+   "file": "roots/pan.webp",
+   "idea": "一个面包被掰成两半，碎屑掉下来"
+  },
+  {
+   "id": "uni",
+   "meaning": "一",
+   "file": "roots/uni.webp",
+   "idea": "四面八方的线汇聚成一个点——一"
+  },
+  {
+   "id": "prox",
+   "meaning": "近",
+   "file": "roots/prox.webp",
+   "idea": "一个人就站在大树旁边，远处还有一棵小树——近"
+  },
+  {
+   "id": "imit",
+   "meaning": "像；模仿",
+   "file": "roots/imit.webp",
+   "idea": "孩子学着大人的样子举起双手——模仿"
+  },
+  {
+   "id": "real",
+   "meaning": "实在的",
+   "file": "roots/real.webp",
+   "idea": "脑中想象的虚线箱子变成了实实在在的真箱子——实在的"
+  },
+  {
+   "id": "milit",
+   "meaning": "士兵",
+   "file": "roots/milit.webp",
+   "idea": "戴头盔、持长矛和盾牌的士兵"
+  },
+  {
+   "id": "mar",
+   "meaning": "海",
+   "file": "roots/mar.webp",
+   "idea": "大海：波浪、远处的帆船和水里的鱼"
+  },
+  {
+   "id": "tut",
+   "meaning": "照看",
+   "file": "roots/tut.webp",
+   "idea": "大人把手搭在孩子肩上，在一旁照看着"
+  },
+  {
+   "id": "empt",
+   "meaning": "拿；买",
+   "file": "roots/empt.webp",
+   "idea": "一个人付钱，从摊子上拿走一个苹果——拿、买"
+  },
+  {
+   "id": "bon",
+   "meaning": "好",
+   "file": "roots/bon.webp",
+   "idea": "一个人开心地笑，旁边一个大红勾和星星——好"
+  },
+  {
+   "id": "sphere",
+   "meaning": "球",
+   "file": "roots/sphere.webp",
+   "idea": "一个圆圆的球体"
+  },
+  {
+   "id": "tempt",
+   "meaning": "尝试；试探",
+   "file": "roots/tempt.webp",
+   "idea": "一个人先伸脚尖试试水——尝试、试探"
+  },
+  {
+   "id": "pact",
+   "meaning": "系牢；约定",
+   "file": "roots/pact.webp",
+   "idea": "一份盖了红印、系着绳结的约定文书——系牢、约定"
+  },
+  {
+   "id": "vestig",
+   "meaning": "足迹",
+   "file": "roots/vestig.webp",
+   "idea": "沙地上留下一串清楚的脚印——足迹"
+  },
+  {
+   "id": "nucle",
+   "meaning": "核",
+   "file": "roots/nucle.webp",
+   "idea": "敲开的坚果露出中间的果仁——核"
+  },
+  {
+   "id": "pract",
+   "meaning": "做；实践",
+   "file": "roots/pract.webp",
+   "idea": "一个人一遍遍反复拍球练习——做、实践"
+  },
+  {
+   "id": "pot",
+   "meaning": "能够；有力",
+   "file": "roots/pot-power.webp",
+   "idea": "一个人轻松地把杠铃举过头顶——能够、有力",
+   "sense": 0
+  },
+  {
+   "id": "bin",
+   "meaning": "两个一组",
+   "file": "roots/bin.webp",
+   "idea": "球两个两个地配成一对——两个一组"
+  },
+  {
+   "id": "mor",
+   "meaning": "风俗；习惯",
+   "file": "roots/mor.webp",
+   "idea": "两个人按照习俗互相鞠躬行礼——风俗、习惯"
+  },
+  {
+   "id": "pand",
+   "meaning": "展开",
+   "file": "roots/pand.webp",
+   "idea": "折扇哗地一下展开——展开"
+  },
+  {
+   "id": "phan",
+   "meaning": "显现",
+   "file": "roots/phan.webp",
+   "idea": "烛光照过去，墙上显现出一颗星的影像——显现"
+  },
+  {
+   "id": "govern",
+   "meaning": "掌舵",
+   "file": "roots/govern.webp",
+   "idea": "一个人握住船舵掌控方向——掌舵"
+  },
+  {
+   "id": "limin",
+   "meaning": "门槛",
+   "file": "roots/limin.webp",
+   "idea": "一个人抬脚跨过门口的门槛"
+  },
+  {
+   "id": "mechan",
+   "meaning": "机械",
+   "file": "roots/mechan.webp",
+   "idea": "几个齿轮互相咬合带动曲柄——机械"
+  },
+  {
+   "id": "vast",
+   "meaning": "空旷；荒废",
+   "file": "roots/vast.webp",
+   "idea": "空旷荒凉的大地，只有一棵枯树和一个很小的人"
+  },
+  {
+   "id": "virt",
+   "meaning": "男子气；力量",
+   "file": "roots/virt.webp",
+   "idea": "一个人双手叉腰挺胸站立，英勇有力量——男子气概、力量"
+  },
+  {
+   "id": "phys",
+   "meaning": "自然；身体",
+   "file": "roots/phys.webp",
+   "idea": "大自然：山、树、河流、太阳和花"
+  },
+  {
+   "id": "journ",
+   "meaning": "日",
+   "file": "roots/journ.webp",
+   "idea": "太阳从东边升起、划过天空、从西边落下——一天"
+  },
+  {
+   "id": "dram",
+   "meaning": "做；表演",
+   "file": "roots/dram.webp",
+   "idea": "舞台上帷幕拉开，演员拿着面具表演"
+  },
+  {
+   "id": "calc",
+   "meaning": "石子；石灰",
+   "file": "roots/calc.webp",
+   "idea": "在计数板上一颗颗摆小石子来计算"
+  },
+  {
+   "id": "al",
+   "meaning": "生长；养育",
+   "file": "roots/al.webp",
+   "idea": "孩子一点点长大成少年、大人——生长、养育"
+  },
+  {
+   "id": "radic",
+   "meaning": "根",
+   "file": "roots/radic.webp",
+   "idea": "植物在地下扎着长长的根"
+  },
+  {
+   "id": "rat",
+   "meaning": "计算；推理",
+   "file": "roots/rat.webp",
+   "idea": "一个人一步一步推理：从这个推到那个，得出结论"
+  },
+  {
+   "id": "mens",
+   "meaning": "测量",
+   "file": "roots/mens.webp",
+   "idea": "箱子的长、宽、高三个方向都量出尺寸——测量"
+  },
+  {
+   "id": "anx",
+   "meaning": "勒紧；焦虑",
+   "file": "roots/anx.webp",
+   "idea": "一个人咬着手指，满脑子乱成一团，冒着冷汗——焦虑"
+  },
+  {
+   "id": "brac",
+   "meaning": "手臂",
+   "file": "roots/brac.webp",
+   "idea": "两个人张开手臂紧紧拥抱"
+  },
+  {
+   "id": "fil",
+   "meaning": "线",
+   "file": "roots/fil.webp",
+   "idea": "线轴上的线被拉出来，穿在针上"
+  },
+  {
+   "id": "trem",
+   "meaning": "颤抖",
+   "file": "roots/trem.webp",
+   "idea": "一个人冷得全身发抖"
+  },
+  {
+   "id": "sorb",
+   "meaning": "吸",
+   "file": "roots/sorb.webp",
+   "idea": "海绵把地上的水吸了进去"
+  },
+  {
+   "id": "organ",
+   "meaning": "器官；工具",
+   "file": "roots/organ.webp",
+   "idea": "摆在一起的各种工具——工具（也指身体的器官）"
+  },
+  {
+   "id": "sacr",
+   "meaning": "神圣",
+   "file": "roots/sacr.webp",
+   "idea": "神庙散发着神圣的光芒"
+  },
+  {
+   "id": "stimul",
+   "meaning": "刺棒",
+   "file": "roots/stimul.webp",
+   "idea": "赶牛人用尖头刺棒戳牛，催它往前走"
+  },
+  {
+   "id": "mol",
+   "meaning": "大块；团",
+   "file": "roots/mol.webp",
+   "idea": "一块巨大的岩块，旁边的人显得很小——大块、团"
+  },
+  {
+   "id": "sol",
+   "meaning": "单独",
+   "file": "roots/sol.webp",
+   "idea": "一个人独自站在小山坡上，头顶一轮月亮——单独"
+  },
+  {
+   "id": "radi",
+   "meaning": "光线；辐条",
+   "file": "roots/radi.webp",
+   "idea": "车轮的辐条从中心向四周放射，像一道道光线"
+  },
+  {
+   "id": "insul",
+   "meaning": "岛",
+   "file": "roots/insul.webp",
+   "idea": "海中央的一座小岛"
+  },
+  {
+   "id": "pari",
+   "meaning": "相等",
+   "file": "roots/pari.webp",
+   "idea": "两个一样重的孩子坐在跷跷板两头，正好平衡——相等"
+  },
+  {
+   "id": "plor",
+   "meaning": "喊叫",
+   "file": "roots/plor.webp",
+   "idea": "一个人捂着脸放声大哭"
+  },
+  {
+   "id": "carb",
+   "meaning": "炭",
+   "file": "roots/carb.webp",
+   "idea": "一堆黑炭，炭火发着红光"
+  },
+  {
+   "id": "dec",
+   "meaning": "得体；美饰",
+   "file": "roots/dec.webp",
+   "idea": "挂起彩旗、插好鲜花来装饰——美饰、得体"
+  },
+  {
+   "id": "matur",
+   "meaning": "成熟",
+   "file": "roots/matur.webp",
+   "idea": "枝头的果子从青到黄再到红，熟透了——成熟"
+  },
+  {
+   "id": "optim",
+   "meaning": "最好",
+   "file": "roots/optim.webp",
+   "idea": "闪闪发光的冠军奖杯——最好"
+  },
+  {
+   "id": "tom",
+   "meaning": "切",
+   "file": "roots/tom.webp",
+   "idea": "刀把苹果切成两半"
+  },
+  {
+   "id": "circ",
+   "meaning": "圆圈",
+   "file": "roots/circ.webp",
+   "idea": "一群人手拉手围成一个圆圈"
+  },
+  {
+   "id": "rigor",
+   "meaning": "僵硬",
+   "file": "roots/rigor.webp",
+   "idea": "一个人被冻在冰块里，身体僵直不能动"
+  },
+  {
+   "id": "quot",
+   "meaning": "多少",
+   "file": "roots/quot.webp",
+   "idea": "一罐子的弹珠，到底有多少个？"
+  },
+  {
+   "id": "dub",
+   "meaning": "二；犹豫",
+   "file": "roots/dub.webp",
+   "idea": "一个人在岔路口挠头，拿不定走哪条——二、犹豫"
+  },
+  {
+   "id": "patr",
+   "meaning": "父亲",
+   "file": "roots/patr.webp",
+   "idea": "留胡子的爸爸牵着孩子的手往前走——父亲"
+  },
+  {
+   "id": "caut",
+   "meaning": "小心",
+   "file": "roots/caut.webp",
+   "idea": "一个人踮着脚，小心翼翼端着满满一杯水"
+  },
+  {
+   "id": "nutr",
+   "meaning": "滋养",
+   "file": "roots/nutr.webp",
+   "idea": "给嫩芽浇水，滋养它长大"
+  },
+  {
+   "id": "rod",
+   "meaning": "啃",
+   "file": "roots/rod.webp",
+   "idea": "老鼠一口口啃着奶酪"
+  },
+  {
+   "id": "celer",
+   "meaning": "快",
+   "file": "roots/celer.webp",
+   "idea": "一支箭飞快地射过去，拖着长长的速度线——快"
+  },
+  {
+   "id": "cumul",
+   "meaning": "堆",
+   "file": "roots/cumul.webp",
+   "idea": "一颗颗石子不断加上去，越堆越高"
+  },
+  {
+   "id": "horiz",
+   "meaning": "边界",
+   "file": "roots/horiz.webp",
+   "idea": "远处海天相接的那条线——地平线、边界"
+  },
+  {
+   "id": "rot",
+   "meaning": "轮子；转",
+   "file": "roots/rot.webp",
+   "idea": "一个车轮在转动"
+  },
+  {
+   "id": "angl",
+   "meaning": "角",
+   "file": "roots/angl.webp",
+   "idea": "一个三角形，三个角都标了出来——角"
+  },
+  {
+   "id": "bell",
+   "meaning": "战争",
+   "file": "roots/bell.webp",
+   "idea": "两个戴头盔的士兵举剑交战——战争"
+  },
+  {
+   "id": "flor",
+   "meaning": "花",
+   "file": "roots/flor.webp",
+   "idea": "盛开的几朵花"
+  },
+  {
+   "id": "later",
+   "meaning": "边",
+   "file": "roots/later.webp",
+   "idea": "箱子的侧面被涂成红色，箭头指着那一边——边、侧面"
+  },
+  {
+   "id": "typ",
+   "meaning": "模子；印痕",
+   "file": "roots/typ.webp",
+   "idea": "印章往下一按，留下一个红色印痕——模子、印痕"
+  },
+  {
+   "id": "quant",
+   "meaning": "多少",
+   "file": "roots/quant.webp",
+   "idea": "量杯里的水到底有多少？"
+  },
+  {
+   "id": "evit",
+   "meaning": "避开",
+   "file": "roots/evit.webp",
+   "idea": "前面有个坑，人绕着它走开——避开"
+  },
+  {
+   "id": "minere",
+   "meaning": "突出",
+   "file": "roots/minere.webp",
+   "idea": "一排积木里有一块高高地突出来"
+  },
+  {
+   "id": "toler",
+   "meaning": "忍受",
+   "file": "roots/toler.webp",
+   "idea": "一个人挑着沉重的担子，咬牙忍着往前走——忍受"
+  },
+  {
+   "id": "frustr",
+   "meaning": "徒劳",
+   "file": "roots/frustr.webp",
+   "idea": "往筛子里倒水，水全漏光了——徒劳"
+  },
+  {
+   "id": "host",
+   "meaning": "敌人",
+   "file": "roots/host.webp",
+   "idea": "两个人怒目相对、握紧拳头——敌人"
+  },
+  {
+   "id": "intim",
+   "meaning": "最里面的",
+   "file": "roots/intim.webp",
+   "idea": "一层套一层的方框，最里面是红色的核心——最里面的"
+  },
+  {
+   "id": "dens",
+   "meaning": "密",
+   "file": "roots/dens.webp",
+   "idea": "左边稀稀拉拉几颗，右边挤得满满当当——密"
+  },
+  {
+   "id": "therap",
+   "meaning": "照料；治疗",
+   "file": "roots/therap.webp",
+   "idea": "一个人给坐着的病人包扎手臂，细心治疗"
+  },
+  {
+   "id": "schol",
+   "meaning": "闲暇 → 学校",
+   "file": "roots/schol.webp",
+   "idea": "闲下来坐在树下读书——闲暇，后来指学校"
+  },
+  {
+   "id": "diplom",
+   "meaning": "对折的公文",
+   "file": "roots/diplom.webp",
+   "idea": "一份对折起来、盖着封印的公文"
+  },
+  {
+   "id": "fascin",
+   "meaning": "施咒",
+   "file": "roots/fascin.webp",
+   "idea": "一只手晃着挂坠，看的人眼睛被迷住了——施咒、迷住"
+  },
+  {
+   "id": "vibr",
+   "meaning": "振动",
+   "file": "roots/vibr.webp",
+   "idea": "拨一下绷紧的弦，它来回快速振动"
+  },
+  {
+   "id": "volcan",
+   "meaning": "火神",
+   "file": "roots/volcan.webp",
+   "idea": "火山喷发，岩浆和火喷出（罗马火神 Vulcan）"
+  },
+  {
+   "id": "fortun",
+   "meaning": "运气",
+   "file": "roots/fortun.webp",
+   "idea": "掷出的骰子、钱币和幸运星——运气"
+  },
+  {
+   "id": "rend",
+   "meaning": "交回",
+   "file": "roots/rend.webp",
+   "idea": "把借来的钥匙交回给主人"
+  },
+  {
+   "id": "count",
+   "meaning": "计数",
+   "file": "roots/count.webp",
+   "idea": "手指着一枚枚钱币，一个一个地数"
+  },
+  {
+   "id": "stor",
+   "meaning": "修建；恢复",
+   "file": "roots/stor.webp",
+   "idea": "摔裂的罐子用金线修补好，恢复原样——修复"
+  },
+  {
+   "id": "cil",
+   "meaning": "召集",
+   "file": "roots/cil.webp",
+   "idea": "四面八方的人被召集到圆桌边开会"
+  },
+  {
+   "id": "llion",
+   "meaning": "百万",
+   "file": "roots/llion.webp",
+   "idea": "堆成小山的金币，多到数不清——百万"
+  },
+  {
+   "id": "fur",
+   "meaning": "狂怒",
+   "file": "roots/fur.webp",
+   "idea": "一个人气得满脸通红、头顶冒烟、握紧拳头——狂怒"
+  },
+  {
+   "id": "miser",
+   "meaning": "可怜",
+   "file": "roots/miser.webp",
+   "idea": "一个人坐在雨里，捧着空碗，又冷又可怜"
+  },
+  {
+   "id": "pollut",
+   "meaning": "弄脏",
+   "file": "roots/pollut.webp",
+   "idea": "工厂冒出黑烟，河水被弄脏——污染"
+  },
+  {
+   "id": "scen",
+   "meaning": "帐篷；舞台",
+   "file": "roots/scen.webp",
+   "idea": "帐篷搭成的舞台，前面有人在表演——帐篷、舞台"
+  },
+  {
+   "id": "rit",
+   "meaning": "仪式",
+   "file": "roots/rit.webp",
+   "idea": "人们围着祭坛上的火，举手行仪式"
+  },
+  {
+   "id": "plant",
+   "meaning": "植物；栽种",
+   "file": "roots/plant.webp",
+   "idea": "一个人跪在地上，把小苗栽进土里"
+  },
+  {
+   "id": "char",
+   "meaning": "亲爱",
+   "file": "roots/char.webp",
+   "idea": "一个人把面包送给饥饿的人，满怀爱心——亲爱、慈善"
+  },
+  {
+   "id": "solid",
+   "meaning": "坚实",
+   "file": "roots/solid.webp",
+   "idea": "一个人站在结结实实的大方块上使劲跺脚，方块纹丝不动——坚实"
+  },
+  {
+   "id": "sure",
+   "meaning": "无忧 → 确定",
+   "file": "roots/sure.webp",
+   "idea": "锁好的锁和带勾的盾牌——无忧、安全、确定"
+  },
+  {
+   "id": "front",
+   "meaning": "前额 → 前面",
+   "file": "roots/front.webp",
+   "idea": "侧脸的额头和面朝的前方——前额、前面"
+  },
+  {
+   "id": "cell",
+   "meaning": "小房间",
+   "file": "roots/cell.webp",
+   "idea": "一间只放得下一张小床的小房间"
+  },
+  {
+   "id": "cler",
+   "meaning": "圣职",
+   "file": "roots/cler.webp",
+   "idea": "穿长袍、捧着书的神职人员（不画宗教符号）"
+  },
+  {
+   "id": "titl",
+   "meaning": "标签",
+   "file": "roots/titl.webp",
+   "idea": "罐子上系着一张标签——标签、名称"
+  },
+  {
+   "id": "person",
+   "meaning": "人；面具",
+   "file": "roots/person.webp",
+   "idea": "一个人把面具举到脸前——面具、角色、人"
+  },
+  {
+   "id": "urg",
+   "meaning": "推动",
+   "file": "roots/urg.webp",
+   "idea": "后面的人推着前面的人往前赶——推动、催促"
+  },
+  {
+   "id": "charact",
+   "meaning": "刻印",
+   "file": "roots/charact.webp",
+   "idea": "用锤子和凿子在石头上刻下记号"
+  },
+  {
+   "id": "comed",
+   "meaning": "狂欢",
+   "file": "roots/comed.webp",
+   "idea": "大家欢唱跳舞、彩纸飞舞——狂欢"
+  },
+  {
+   "id": "estim",
+   "meaning": "估价",
+   "file": "roots/estim.webp",
+   "idea": "用放大镜端详宝石，旁边挂着价签——估价"
+  },
+  {
+   "id": "draw",
+   "meaning": "拉",
+   "file": "roots/draw.webp",
+   "idea": "一个人拉绳子，把水桶从井里拉上来——拉"
+  },
+  {
+   "id": "stand",
+   "meaning": "站",
+   "file": "roots/stand.webp",
+   "idea": "一个人从椅子上站起来，直直地站着——站"
+  },
+  {
+   "id": "set",
+   "meaning": "放置",
+   "file": "roots/set.webp",
+   "idea": "手把杯子放在摆好餐盘的桌上——放置"
+  },
+  {
+   "id": "come",
+   "meaning": "来",
+   "file": "roots/come.webp",
+   "idea": "一个人招手说“过来”，另一个人朝他走过来——来"
+  },
+  {
+   "id": "see",
+   "meaning": "看",
+   "file": "roots/see.webp",
+   "idea": "一双眼睛看见了树枝上的小鸟"
+  },
+  {
+   "id": "look",
+   "meaning": "看",
+   "file": "roots/look.webp",
+   "idea": "一个人趴在矮墙上，朝墙那边望过去——看"
+  },
+  {
+   "id": "lie",
+   "meaning": "躺",
+   "file": "roots/lie.webp",
+   "idea": "一个人躺在垫子上睡觉——躺"
+  },
+  {
+   "id": "go",
+   "meaning": "走",
+   "file": "roots/go.webp",
+   "idea": "一个人迈步离开，朝远处走去——走"
+  },
+  {
+   "id": "break",
+   "meaning": "打破",
+   "file": "roots/break.webp",
+   "idea": "球砸中窗玻璃，玻璃裂开碎掉——打破"
+  },
+  {
+   "id": "cast",
+   "meaning": "扔",
+   "file": "roots/cast.webp",
+   "idea": "一个人挥竿把鱼线远远地抛进水里——扔、抛"
+  },
+  {
+   "id": "hold",
+   "meaning": "握；持",
+   "file": "roots/hold.webp",
+   "idea": "一只手紧紧握住一根绳子——握、持"
+  },
+  {
+   "id": "fold",
+   "meaning": "折",
+   "file": "roots/fold.webp",
+   "idea": "一张纸被来回折成手风琴的样子——折"
+  },
+  {
+   "id": "load",
+   "meaning": "装载",
+   "file": "roots/load.webp",
+   "idea": "一个人把口袋扛上马车，装载货物"
+  },
+  {
+   "id": "whelm",
+   "meaning": "翻覆",
+   "file": "roots/whelm.webp",
+   "idea": "大浪把船掀翻，船底朝天——翻覆"
+  },
+  {
+   "id": "bind",
+   "meaning": "捆绑",
+   "file": "roots/bind.webp",
+   "idea": "绳子十字交叉把箱子捆紧，打上结"
+  },
+  {
+   "id": "strike",
+   "meaning": "击；划",
+   "file": "roots/strike.webp",
+   "idea": "一道闪电从乌云里劈下来，击中大树"
+  },
+  {
+   "id": "summ",
+   "meaning": "最高；总和",
+   "file": "roots/summ.webp",
+   "idea": "高山最高的山顶上一颗星——最高、顶点"
+  },
+  {
+   "id": "pred",
+   "meaning": "掠夺物",
+   "file": "roots/pred.webp",
+   "idea": "狼扑向逃跑的羊，想抓住猎物——掠夺物"
+  },
+  {
+   "id": "range",
+   "meaning": "排；行列",
+   "file": "roots/range.webp",
+   "idea": "一排人整整齐齐站成一行"
+  },
+  {
+   "id": "entr",
+   "meaning": "进入",
+   "file": "roots/entr.webp",
+   "idea": "一个人走向敞开的门，正要进去——进入"
+  },
+  {
+   "id": "can",
+   "meaning": "管道；水渠",
+   "file": "roots/can.webp",
+   "idea": "两岸之间一条笔直的水渠，小船在里面行驶——水渠、管道"
+  },
+  {
+   "id": "equip",
+   "meaning": "装备",
+   "file": "roots/equip.webp",
+   "idea": "一个人戴头盔、背背包、挂着绳索拿着铁锹，装备齐全"
+  },
+  {
+   "id": "chord",
+   "meaning": "弦；绳",
+   "file": "roots/chord.webp",
+   "idea": "七弦琴上一根根绷紧的弦"
+  },
+  {
+   "id": "arcus",
+   "meaning": "弓",
+   "file": "roots/arcus.webp",
+   "idea": "一张拉开的弓搭着箭"
+  },
+  {
+   "id": "carr",
+   "meaning": "车；装载",
+   "file": "roots/carr.webp",
+   "idea": "牛拉着装满货物的车——车、装载"
+  },
+  {
+   "id": "wit",
+   "meaning": "知道",
+   "file": "roots/wit.webp",
+   "idea": "站在书上的猫头鹰——知道、智慧"
+  },
+  {
+   "id": "ton",
+   "meaning": "雷击 → 震惊",
+   "file": "roots/ton.webp",
+   "idea": "一声炸雷劈下，人被震得目瞪口呆、眼冒金星——震惊"
+  },
+  {
+   "id": "jewel",
+   "meaning": "宝石",
+   "file": "roots/jewel.webp",
+   "idea": "闪闪发光的宝石"
+  },
+  {
+   "id": "utter",
+   "meaning": "外面的 → 完全的；说出",
+   "file": "roots/utter.webp",
+   "idea": "话从嘴里说出来，传到圈外面去——向外、说出"
+  },
+  {
+   "id": "moist",
+   "meaning": "潮湿",
+   "file": "roots/moist.webp",
+   "idea": "晾在绳上的湿毛巾，水一滴滴往下滴——潮湿"
+  },
+  {
+   "id": "mine",
+   "meaning": "矿",
+   "file": "roots/mine.webp",
+   "idea": "黑乎乎的矿洞里，用镐挖出宝石矿——矿"
+  },
+  {
+   "id": "chart",
+   "meaning": "纸",
+   "file": "roots/chart.webp",
+   "idea": "一张画着山、树和路线的地图——纸、图表"
+  },
+  {
+   "id": "court",
+   "meaning": "院子 → 宫廷；法庭",
+   "file": "roots/court.webp",
+   "idea": "四面围墙围起来的院子，中间种着一棵树，前面开着门"
+  },
+  {
+   "id": "academ",
+   "meaning": "学园",
+   "file": "roots/academ.webp",
+   "idea": "林园里的树下，老师和学生边走边讨论——学园"
+  },
+  {
+   "id": "ward",
+   "meaning": "看守",
+   "file": "roots/ward.webp",
+   "idea": "卫兵拿着长矛守在城门口——看守"
+  },
+  {
+   "id": "pot",
+   "meaning": "罐",
+   "file": "roots/pot-drink.webp",
+   "idea": "一个陶罐架在火上，冒着热气——罐",
+   "sense": 1
+  },
+  {
+   "id": "ethic",
+   "meaning": "风俗；品性",
+   "file": "roots/ethic.webp",
+   "idea": "年轻人扶着拄拐的老人过路——品性、风俗"
+  },
+  {
+   "id": "plea",
+   "meaning": "诉求",
+   "file": "roots/plea.webp",
+   "idea": "一个人跪在法官面前，双手合十诉求"
+  },
+  {
+   "id": "emend",
+   "meaning": "毛病",
+   "file": "roots/emend.webp",
+   "idea": "用笔把纸上写错的地方划掉，改正——去掉毛病"
+  },
+  {
+   "id": "mass",
+   "meaning": "团块",
+   "file": "roots/mass.webp",
+   "idea": "小团块汇聚揉成一个大团块"
+  },
+  {
+   "id": "diet",
+   "meaning": "生活方式",
+   "file": "roots/diet.webp",
+   "idea": "一碗蔬菜、一个苹果、按时的钟和跑步的人——生活方式、饮食"
+  },
+  {
+   "id": "myst",
+   "meaning": "秘仪",
+   "file": "roots/myst.webp",
+   "idea": "一扇紧闭的门上有个大锁孔，旁边点着蜡烛——秘密的仪式"
+  },
+  {
+   "id": "jeal",
+   "meaning": "热忱",
+   "file": "roots/jeal.webp",
+   "idea": "一颗燃烧着火焰的心——热忱"
+  },
+  {
+   "id": "hazard",
+   "meaning": "骰子 → 风险",
+   "file": "roots/hazard.webp",
+   "idea": "骰子滚到悬崖边，眼看要掉下去——骰子、风险"
+  },
+  {
+   "id": "gloom",
+   "meaning": "阴暗",
+   "file": "roots/gloom.webp",
+   "idea": "乌云压顶，一个人抱膝坐着，闷闷不乐——阴暗"
+  },
+  {
+   "id": "harm",
+   "meaning": "伤害",
+   "file": "roots/harm.webp",
+   "idea": "锤子砸到手指上，疼得直冒火星——伤害"
+  },
+  {
+   "id": "help",
+   "meaning": "帮助",
+   "file": "roots/help.webp",
+   "idea": "站在高台上的人伸手把下面的人拉上来——帮助"
+  },
+  {
+   "id": "loose",
+   "meaning": "松",
+   "file": "roots/loose.webp",
+   "idea": "袋口的绳子松开了，里面的东西滚了出来——松"
+  },
+  {
+   "id": "arbitr",
+   "meaning": "裁判",
+   "file": "roots/arbitr.webp",
+   "idea": "裁判站在两名选手中间举手判决"
+  },
+  {
+   "id": "fren",
+   "meaning": "心神",
+   "file": "roots/fren.webp",
+   "idea": "一个人手舞足蹈、团团乱转，发了狂似的"
+  },
+  {
+   "id": "tach",
+   "meaning": "钉；桩",
+   "file": "roots/tach.webp",
+   "idea": "一颗钉子把纸钉在木桩上——钉、系"
+  },
+  {
+   "id": "sharp",
+   "meaning": "锋利",
+   "file": "roots/sharp.webp",
+   "idea": "锋利的刀刃闪着寒光，一下就把纸切开——锋利"
+  },
+  {
+   "id": "custom",
+   "meaning": "习惯",
+   "file": "roots/custom.webp",
+   "idea": "每天按时喝一杯茶，一圈又一圈重复——习惯"
+  },
+  {
+   "id": "lid",
+   "meaning": "撞",
+   "file": "roots/lid.webp",
+   "idea": "两个球迎面撞在一起——撞"
+  },
+  {
+   "id": "orn",
+   "meaning": "装饰",
+   "file": "roots/orn.webp",
+   "idea": "一串珠子项链，下面挂着宝石吊坠——装饰"
+  },
+  {
+   "id": "slip",
+   "meaning": "滑",
+   "file": "roots/slip.webp",
+   "idea": "一个人踩到水滑倒，脚飞了起来——滑"
+  },
+  {
+   "id": "cub",
+   "meaning": "立方体",
+   "file": "roots/cub.webp",
+   "idea": "一个立方体"
+  },
+  {
+   "id": "gigant",
+   "meaning": "巨人",
+   "file": "roots/gigant.webp",
+   "idea": "一个巨人和他脚边很小的人和房子"
+  },
+  {
+   "id": "scrutin",
+   "meaning": "细查",
+   "file": "roots/scrutin.webp",
+   "idea": "一个人弯腰拿放大镜，在一堆碎布里仔细翻找——细查"
+  },
+  {
+   "id": "discip",
+   "meaning": "学",
+   "file": "roots/discip.webp",
+   "idea": "学生坐在桌前认真读书学习"
+  },
+  {
+   "id": "tail",
+   "meaning": "切",
+   "file": "roots/tail.webp",
+   "idea": "剪刀沿着虚线把布剪开——切"
+  },
+  {
+   "id": "stell",
+   "meaning": "星",
+   "file": "roots/stell.webp",
+   "idea": "夜空里大大小小的星星"
+  },
+  {
+   "id": "spin",
+   "meaning": "脊；刺",
+   "file": "roots/spin.webp",
+   "idea": "一节节的脊柱，旁边一根带刺的玫瑰茎——脊、刺"
+  },
+  {
+   "id": "categor",
+   "meaning": "归类",
+   "file": "roots/categor.webp",
+   "idea": "把混在一起的圆、方、三角分别放进三个箱子——归类"
+  },
+  {
+   "id": "wed",
+   "meaning": "婚约",
+   "file": "roots/wed.webp",
+   "idea": "一对扣在一起的婚戒和两颗心——婚约"
+  },
+  {
+   "id": "antiqu",
+   "meaning": "古老",
+   "file": "roots/antiqu.webp",
+   "idea": "断了一截的古老石柱和带裂纹的陶罐——古老"
+  },
+  {
+   "id": "automat",
+   "meaning": "自己动",
+   "file": "roots/automat.webp",
+   "idea": "上了发条的玩具车自己往前跑——自己动"
+  },
+  {
+   "id": "alien",
+   "meaning": "别人的",
+   "file": "roots/alien.webp",
+   "idea": "篱笆那边的果树是别人家的，这个人只能在外面看——别人的"
+  },
+  {
+   "id": "haust",
+   "meaning": "汲；抽",
+   "file": "roots/haust.webp",
+   "idea": "一勺一勺把罐里的水舀出来，直到舀空——汲、抽"
+  },
+  {
+   "id": "caus",
+   "meaning": "原因；诉讼",
+   "file": "roots/caus.webp",
+   "idea": "推倒第一块骨牌，后面一块接一块倒下——原因"
+  },
+  {
+   "id": "femin",
+   "meaning": "女性",
+   "file": "roots/femin.webp",
+   "idea": "一位长发穿裙子的女子，手里拿着花——女性"
+  },
+  {
+   "id": "cav",
+   "meaning": "空；洞",
+   "file": "roots/cav.webp",
+   "idea": "岩石山体上一个黑黑的空洞——洞"
+  },
+  {
+   "id": "aug",
+   "meaning": "增长",
+   "file": "roots/aug.webp",
+   "idea": "球一个比一个大，不断增长"
+  },
+  {
+   "id": "centr",
+   "meaning": "中心",
+   "file": "roots/centr.webp",
+   "idea": "一圈圈同心圆，箭头都指向正中心"
+  },
+  {
+   "id": "vest",
+   "meaning": "衣服；穿",
+   "file": "roots/vest.webp",
+   "idea": "挂在衣架上的外衣——衣服、穿"
+  },
+  {
+   "id": "greg",
+   "meaning": "群",
+   "file": "roots/greg.webp",
+   "idea": "一群羊挤在一起——群"
+  },
+  {
+   "id": "err",
+   "meaning": "游荡；出错",
+   "file": "roots/err.webp",
+   "idea": "路线绕来绕去，走偏了，没走到旗子那里——游荡、出错"
+  },
+  {
+   "id": "verg",
+   "meaning": "倾向；转向",
+   "file": "roots/verg.webp",
+   "idea": "两条线弯过来，朝同一个点靠拢——转向、倾向"
+  },
+  {
+   "id": "son",
+   "meaning": "声音",
+   "file": "roots/son.webp",
+   "idea": "挂着的铃铛被敲响，声音一圈圈传开——声音"
+  },
+  {
+   "id": "fix",
+   "meaning": "固定",
+   "file": "roots/fix.webp",
+   "idea": "用钉子把木板牢牢钉在两根柱子上——固定"
+  }
+ ]
+}

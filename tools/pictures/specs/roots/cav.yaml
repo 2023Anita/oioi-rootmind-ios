@@ -1,0 +1,12 @@
+id: cav
+kind: root
+meaning: 空；洞
+gloss: hollow
+idea: 岩石山体上一个黑黑的空洞——洞
+items:
+  - {type: wash, pts: [[40, 480], [120, 250], [260, 160], [420, 190], [540, 320], [560, 480]], col: ink, opacity: 0.25}
+  - {type: line, pts: [[40, 480], [120, 250], [260, 160], [420, 190], [540, 320], [560, 480]], w: 5}
+  - {type: poly, pts: [[200, 480], [210, 380], [260, 320], [330, 310], [380, 350], [400, 480]], fill: ink, opacity: 0.7}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: bird, at: [460, 120], scale: 0.8, col: ink}
+  - {type: bird, at: [500, 150], scale: 0.6}

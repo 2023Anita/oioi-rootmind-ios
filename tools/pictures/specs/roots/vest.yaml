@@ -1,0 +1,9 @@
+id: vest
+kind: root
+meaning: 衣服；穿
+gloss: clothe
+idea: 挂在衣架上的外衣——衣服、穿
+items:
+  - {type: line, pts: [[80, 110], [520, 110]], w: 5}
+  - {type: coat, at: [230, 290], scale: 2.0}
+  - {type: coat, at: [430, 250], scale: 1.4, col: gold}

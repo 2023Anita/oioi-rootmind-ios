@@ -1,0 +1,13 @@
+id: haust
+kind: root
+meaning: 汲；抽
+gloss: draw (water)
+idea: 一勺一勺把罐里的水舀出来，直到舀空——汲、抽
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[190, 45], [400, 70]]}
+  - {type: pot, at: [400, 400], scale: 1.6, col: gold}
+  - {type: dashes, pts: [[350, 440], [450, 440]], w: 2.6, col: sky}
+  - {type: person, hip: [190, 356], lean: 18, face: right, mood: strain, hands: {r: [300, 300], l: [230, 330]}, feet: {l: [156, 466], r: [222, 466]}, scarf: red}
+  - {type: cup, at: [314, 288], scale: 0.5, col: sky}
+  - {type: dashes, pts: [[330, 260], [300, 210], [250, 200]], w: 3, head: 11}
+  - {type: arrow, pts: [[490, 300], [490, 420]], w: 5}

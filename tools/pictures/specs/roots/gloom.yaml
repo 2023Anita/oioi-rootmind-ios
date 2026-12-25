@@ -1,0 +1,11 @@
+id: gloom
+kind: root
+meaning: 阴暗
+gloss: darkness
+idea: 乌云压顶，一个人抱膝坐着，闷闷不乐——阴暗
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 320], [40, 320]], col: ink, opacity: 0.15}
+  - {type: cloud, at: [180, 150], scale: 1.4, dark: true}
+  - {type: cloud, at: [420, 120], scale: 1.6, dark: true}
+  - {type: ground, y: 472, x: [80, 520], shadows: [[330, 60]]}
+  - {type: person, hip: [290, 440], lean: 20, face: right, mood: sad, hands: {r: [350, 420], l: [344, 426]}, feet: {l: [360, 470], r: [372, 470]}, bend: {l_leg: 1, r_leg: 1}}

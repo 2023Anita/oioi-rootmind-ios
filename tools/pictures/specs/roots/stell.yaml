@@ -1,0 +1,12 @@
+id: stell
+kind: root
+meaning: 星
+gloss: star
+idea: 夜空里大大小小的星星
+items:
+  - {type: star, at: [300, 290], r: 90}
+  - {type: star, at: [130, 140], r: 30}
+  - {type: star, at: [470, 150], r: 24}
+  - {type: star, at: [150, 450], r: 20}
+  - {type: star, at: [460, 440], r: 34}
+  - {type: star_sky, pts: [[220, 80], [380, 70], [80, 300], [530, 300], [300, 500]], r: 7}

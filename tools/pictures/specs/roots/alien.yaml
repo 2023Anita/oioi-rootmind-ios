@@ -1,0 +1,11 @@
+id: alien
+kind: root
+meaning: 别人的
+gloss: another's
+idea: 篱笆那边的果树是别人家的，这个人只能在外面看——别人的
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40]]}
+  - {type: tree, at: [420, 330], scale: 1.6, fruit: [[-20, -40], [18, -30], [0, -58]]}
+  - {type: house, at: [520, 470], scale: 0.6}
+  - {type: fence, at: [330, 430], scale: 1.0, n: 7, gap: 34}
+  - {type: person, hip: [110, 356], face: right, mood: think, hands: {r: [170, 290], l: [90, 420]}, feet: {l: [80, 466], r: [140, 466]}, bend: {r_arm: 1}}

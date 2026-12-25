@@ -1,0 +1,11 @@
+id: sharp
+kind: root
+meaning: 锋利
+gloss: keen-edged
+idea: 锋利的刀刃闪着寒光，一下就把纸切开——锋利
+items:
+  - {type: knife, at: [290, 240], scale: 2.6}
+  - {type: star_sky, pts: [[380, 210], [430, 214], [330, 206]], r: 9}
+  - {type: poly, pts: [[120, 380], [290, 360], [280, 470], [110, 480]], fill: paper, opacity: 0.9}
+  - {type: poly, pts: [[310, 362], [480, 350], [490, 460], [300, 470]], fill: paper, opacity: 0.9}
+  - {type: effort, at: [300, 360], r: 16, angles: [-150, -90, -30], len: 12}

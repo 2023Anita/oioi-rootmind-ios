@@ -1,0 +1,14 @@
+id: automat
+kind: root
+meaning: 自己动
+gloss: self-moving
+idea: 上了发条的玩具车自己往前跑——自己动
+items:
+  - {type: ground, y: 434, x: [60, 540]}
+  - {type: box, at: [190, 300], size: [200, 90], depth: 30, faces: {front: red, top: red}, opacity: {top: 0.35}}
+  - {type: wheel, at: [240, 410], scale: 0.45, spokes: 6}
+  - {type: wheel, at: [360, 410], scale: 0.45, spokes: 6}
+  - {type: key, at: [300, 230], scale: 0.9, ang: -90}
+  - {type: orbit, at: [300, 200], rx: 40, ry: 14, a0: 0, a1: 300, col: red}
+  - {type: motion, at: [170, 340], ang: 180, n: 3, len: 40, gap: 16}
+  - {type: arrow, pts: [[440, 340], [520, 340]], w: 5}

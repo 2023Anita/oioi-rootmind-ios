@@ -1,0 +1,10 @@
+id: gigant
+kind: root
+meaning: 巨人
+gloss: giant
+idea: 一个巨人和他脚边很小的人和房子
+items:
+  - {type: ground, y: 478, x: [40, 560], shadows: [[220, 80]]}
+  - {type: person, hip: [220, 300], scale: 1.55, face: right, mood: happy, hands: {r: [290, 380], l: [180, 400]}, feet: {l: [176, 476], r: [264, 476]}, scarf: red}
+  - {type: person, hip: [420, 436], scale: 0.35, face: left, mood: surprise, feet: {l: [424, 477], r: [416, 477]}}
+  - {type: house, at: [510, 478], scale: 0.45}

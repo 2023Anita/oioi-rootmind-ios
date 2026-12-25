@@ -1,0 +1,10 @@
+id: wed
+kind: root
+meaning: 婚约
+gloss: pledge
+idea: 一对扣在一起的婚戒和两颗心——婚约
+items:
+  - {type: rings, at: [300, 300], scale: 2.4}
+  - {type: heart, at: [130, 180], r: 24}
+  - {type: heart, at: [470, 200], r: 30}
+  - {type: star_sky, pts: [[180, 440], [420, 450]], r: 8}

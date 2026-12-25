@@ -1,0 +1,13 @@
+id: loose
+kind: root
+meaning: 松
+gloss: slack
+idea: 袋口的绳子松开了，里面的东西滚了出来——松
+items:
+  - {type: ground, y: 470, x: [60, 540], shadows: [[260, 90]]}
+  - {type: sack, at: [250, 390], scale: 1.6, ang: 25}
+  - {type: rope, pts: [[296, 324], [330, 300], [350, 340], [336, 380]], thick: 6}
+  - {type: ball, at: [380, 452], r: 18, col: gold}
+  - {type: ball, at: [440, 452], r: 18}
+  - {type: ball, at: [500, 452], r: 18, col: gold}
+  - {type: motion, at: [520, 440], ang: 180, n: 2, len: 20, gap: 12}

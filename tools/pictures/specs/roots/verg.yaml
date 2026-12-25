@@ -1,0 +1,9 @@
+id: verg
+kind: root
+meaning: 倾向；转向
+gloss: bend; incline
+idea: 两条线弯过来，朝同一个点靠拢——转向、倾向
+items:
+  - {type: arrow, pts: [[70, 150], [250, 200], [460, 292]], w: 5}
+  - {type: arrow, pts: [[70, 450], [250, 400], [460, 308]], w: 5, col: gold}
+  - {type: ball, at: [490, 300], r: 18, col: ink}

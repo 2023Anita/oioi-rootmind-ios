@@ -1,0 +1,10 @@
+id: tail
+kind: root
+meaning: 切
+gloss: cut
+idea: 剪刀沿着虚线把布剪开——切
+items:
+  - {type: poly, pts: [[90, 300], [500, 280], [520, 470], [80, 480]], fill: red, opacity: 0.4}
+  - {type: dashes, pts: [[90, 384], [520, 372]], w: 3}
+  - {type: line, pts: [[90, 384], [300, 378]], w: 3, col: paper}
+  - {type: scissors, at: [340, 376], scale: 1.5}

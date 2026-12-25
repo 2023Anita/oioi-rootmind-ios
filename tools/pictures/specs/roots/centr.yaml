@@ -1,0 +1,14 @@
+id: centr
+kind: root
+meaning: 中心
+gloss: centre
+idea: 一圈圈同心圆，箭头都指向正中心
+items:
+  - {type: ringshape, at: [300, 300], r: 150, k: 1.0, fill: gold, opacity: 0.25}
+  - {type: ringshape, at: [300, 300], r: 100, k: 0.8}
+  - {type: ringshape, at: [300, 300], r: 52, k: 0.7}
+  - {type: ball, at: [300, 300], r: 16}
+  - {type: dashes, pts: [[70, 70], [270, 270]], w: 3, head: 12}
+  - {type: dashes, pts: [[530, 70], [330, 270]], w: 3, head: 12}
+  - {type: dashes, pts: [[70, 530], [270, 330]], w: 3, head: 12}
+  - {type: dashes, pts: [[530, 530], [330, 330]], w: 3, head: 12}

@@ -1,0 +1,11 @@
+id: son
+kind: root
+meaning: 声音
+gloss: sound
+idea: 挂着的铃铛被敲响，声音一圈圈传开——声音
+items:
+  - {type: line, pts: [[200, 110], [400, 110]], w: 6}
+  - {type: line, pts: [[300, 110], [300, 150]], w: 4}
+  - {type: bell, at: [300, 240], scale: 2.0}
+  - {type: sound, at: [300, 250], ang: 0, span: 70, n: 3, r0: 110, step: 30, w: 5}
+  - {type: sound, at: [300, 250], ang: 180, span: 70, n: 3, r0: 110, step: 30, w: 5}

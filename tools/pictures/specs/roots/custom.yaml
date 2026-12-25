@@ -1,0 +1,10 @@
+id: custom
+kind: root
+meaning: 习惯
+gloss: habit
+idea: 每天按时喝一杯茶，一圈又一圈重复——习惯
+items:
+  - {type: cup, at: [210, 370], scale: 1.4, steam: true}
+  - {type: clock, at: [420, 240], scale: 1.1, time: [8, 0]}
+  - {type: orbit, at: [310, 310], rx: 230, ry: 190, a0: 200, a1: 520, col: red}
+  - {type: sun, at: [420, 420], scale: 0.5}

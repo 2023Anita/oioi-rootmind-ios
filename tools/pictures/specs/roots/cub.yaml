@@ -1,0 +1,8 @@
+id: cub
+kind: root
+meaning: 立方体
+gloss: cube
+idea: 一个立方体
+items:
+  - {type: box, at: [170, 240], size: [200, 200], depth: 100, dang: -35, faces: {front: gold, top: gold, side: gold}, opacity: {front: 0.55, top: 0.3, side: 0.45}}
+  - {type: ground, y: 470, x: [100, 520]}

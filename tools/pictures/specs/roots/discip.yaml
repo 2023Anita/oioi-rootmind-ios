@@ -1,0 +1,14 @@
+id: discip
+kind: root
+meaning: 学
+gloss: learn
+idea: 学生坐在桌前认真读书学习
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: line, pts: [[300, 380], [520, 380]], w: 7}
+  - {type: line, pts: [[316, 382], [316, 478]], w: 5}
+  - {type: line, pts: [[504, 382], [504, 478]], w: 5}
+  - {type: chair, at: [220, 404], scale: 1.4}
+  - {type: person, hip: [222, 398], face: right, mood: think, hands: {r: [354, 356], l: [342, 362]}, feet: {l: [300, 478], r: [312, 478]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: book, at: [380, 352], scale: 0.6}
+  - {type: candle, at: [480, 330], scale: 0.6}

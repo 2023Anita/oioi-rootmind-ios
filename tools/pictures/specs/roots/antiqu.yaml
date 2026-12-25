@@ -1,0 +1,12 @@
+id: antiqu
+kind: root
+meaning: 古老
+gloss: old
+idea: 断了一截的古老石柱和带裂纹的陶罐——古老
+items:
+  - {type: ground, y: 474, x: [60, 540], shadows: [[190, 50], [400, 60]]}
+  - {type: pillar, at: [190, 350], scale: 1.8}
+  - {type: poly, pts: [[140, 228], [240, 228], [244, 210], [200, 226], [170, 204], [136, 214]], fill: paper, opacity: 0.95}
+  - {type: stone, at: [300, 456], r: 22, col: gold, opacity: 0.5}
+  - {type: pot, at: [420, 400], scale: 1.4, col: gold}
+  - {type: line, pts: [[400, 350], [412, 380], [404, 410], [420, 440]], w: 3}
