@@ -1,0 +1,9 @@
+id: sed
+kind: root
+meaning: 坐
+gloss: sit
+idea: 一个人坐在椅子上
+items:
+  - {type: ground, y: 480, x: [60, 540], shadows: [[350, 90]]}
+  - {type: chair, at: [320, 404], scale: 1.5}
+  - {type: person, hip: [322, 398], face: right, mood: calm, lean: -4, hands: {r: [400, 390], l: [388, 396]}, feet: {l: [420, 478], r: [436, 478]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}

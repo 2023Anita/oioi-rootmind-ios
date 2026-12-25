@@ -1,0 +1,12 @@
+id: act
+kind: root
+meaning: 做；驱动
+gloss: do, drive
+idea: 一个人挥着杖赶着羊往前走——驱动、做
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [340, 45], [480, 45]]}
+  - {type: person, name: p, hip: [150, 356], lean: 10, face: right, mood: calm, hands: {r: [214, 300], l: [120, 400]}, feet: {l: [112, 466], r: [186, 466]}, scarf: red}
+  - {type: line, pts: [[222, 244], [214, 300], [200, 468]], w: 5}
+  - {type: sheep, at: [330, 422], scale: 0.9}
+  - {type: sheep, at: [470, 418], scale: 0.9}
+  - {type: arrow, pts: [[380, 290], [440, 286], [510, 290]], w: 5}

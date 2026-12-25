@@ -1,0 +1,10 @@
+id: flu
+kind: root
+meaning: 流动
+gloss: flow
+idea: 一条河从高处蜿蜒流下，水一直在流
+items:
+  - {type: river, from: [80, 110], to: [470, 530], w0: 22, w1: 120, bend: 70}
+  - {type: dashes, pts: [[200, 150], [260, 200], [290, 260]], w: 3, col: red, head: 12}
+  - {type: dashes, pts: [[350, 360], [390, 420], [410, 470]], w: 3, col: red, head: 12}
+  - {type: drop, at: [470, 160], scale: 1.1}

@@ -1,0 +1,13 @@
+id: fac
+kind: root
+meaning: 做；制作
+gloss: make, do
+idea: 一个人举起锤子往木箱上钉钉子，动手制作
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 45], [400, 110]]}
+  - {type: box, at: [320, 380], size: [180, 86], depth: 26, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: nail, at: [420, 350], scale: 0.8}
+  - {type: person, name: p, hip: [230, 356], lean: 8, face: right, mood: strain, hands: {r: [292, 292], l: [258, 340]}, feet: {l: [190, 466], r: [262, 466]}, scarf: red}
+  - {type: hammer, at: [330, 252], scale: 0.9, ang: 45}
+  - {type: effort, at: [420, 318], r: 28, angles: [-150, -110, -70, -30], len: 14}
+  - {type: dashes, pts: [[390, 210], [430, 240], [440, 290]], w: 3, head: 12}

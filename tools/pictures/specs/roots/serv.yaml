@@ -1,0 +1,10 @@
+id: serv
+kind: root
+meaning: 服务；保持
+gloss: serve, keep
+idea: 一个人端着热汤托盘，弯腰为人服务
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 50]]}
+  - {type: person, hip: [230, 356], lean: 12, face: right, mood: happy, hands: {r: [330, 272], l: [200, 300]}, feet: {l: [196, 466], r: [262, 466]}, scarf: red}
+  - {type: line, pts: [[296, 270], [420, 266]], w: 6}
+  - {type: bowl, at: [358, 236], scale: 0.85, steam: true}

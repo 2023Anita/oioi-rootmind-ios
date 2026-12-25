@@ -1,0 +1,12 @@
+id: press
+kind: root
+meaning: 压
+gloss: press
+idea: 一只手从上往下用力按，把箱子压扁
+items:
+  - {type: ground, y: 452, x: [60, 540], shadows: [[300, 120]]}
+  - {type: box, at: [190, 392], size: [220, 58], depth: 30, dang: -30, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: hand, at: [314, 262], scale: 1.25, ang: 180}
+  - {type: arrow, pts: [[150, 220], [150, 330]], w: 5}
+  - {type: arrow, pts: [[470, 220], [470, 330]], w: 5}
+  - {type: effort, at: [300, 420], r: 150, angles: [-10, 0, 10, 170, 180, 190], len: 18}

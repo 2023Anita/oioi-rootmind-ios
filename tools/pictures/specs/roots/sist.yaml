@@ -1,0 +1,11 @@
+id: sist
+kind: root
+meaning: 站立
+gloss: stand
+idea: 一个人挺直身子稳稳站在台座上
+items:
+  - {type: ground, y: 474, x: [40, 560], shadows: [[300, 110]]}
+  - {type: box, at: [220, 410], size: [160, 64], depth: 26, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, hip: [300, 296], face: front, mood: happy, hands: {l: [264, 360], r: [338, 360]}, feet: {l: [282, 408], r: [318, 408]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: dashes, pts: [[430, 140], [430, 400]], w: 3, col: red}
+  - {type: effort, at: [300, 408], r: 30, angles: [160, 180, 0, 20], len: 14}

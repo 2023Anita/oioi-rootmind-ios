@@ -1,0 +1,10 @@
+id: sign
+kind: root
+meaning: 标记
+gloss: mark
+idea: 地上插一面旗子，做个记号
+items:
+  - {type: ground, y: 430, x: [60, 540], shadows: [[260, 40]]}
+  - {type: flag, at: [300, 312], scale: 2.0}
+  - {type: line, pts: [[380, 436], [420, 470]], w: 6, col: red}
+  - {type: line, pts: [[420, 436], [380, 470]], w: 6, col: red}

@@ -1,0 +1,13 @@
+id: pos
+kind: root
+meaning: 放置
+gloss: put, place
+idea: 一个人把罐子轻轻放到桌上，箭头向下表示“放置”
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 45], [410, 90]]}
+  - {type: line, pts: [[312, 380], [512, 380]], w: 7}
+  - {type: line, pts: [[330, 382], [330, 468]], w: 5}
+  - {type: line, pts: [[494, 382], [494, 468]], w: 5}
+  - {type: pot, at: [412, 338], scale: 0.9, col: gold}
+  - {type: person, name: p, hip: [260, 356], lean: 16, face: right, mood: calm, hands: {r: [382, 312], l: [376, 326]}, feet: {l: [222, 466], r: [292, 466]}, scarf: red}
+  - {type: dashes, pts: [[412, 180], [412, 262]], w: 3.4, col: red, head: 14}

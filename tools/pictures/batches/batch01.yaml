@@ -1,0 +1,339 @@
+id: scrib
+idea: 羽毛笔在纸上写字，笔尖拖出一行红色墨迹
+items:
+  - {type: paper, at: [280, 320], scale: 2.6, lines: 3}
+  - {type: line, pts: [[214, 332], [240, 328], [262, 336], [290, 326], [318, 336], [345, 328], [362, 333]], w: 4, col: red}
+  - {type: pen, at: [407, 250], scale: 2.0, ang: 35}
+---
+id: fer
+idea: 一个人弯腰背着沉重的口袋往前走，承载着重物
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 60]]}
+  - {type: person, name: p, hip: [270, 356], lean: 14, face: right, mood: strain, hands: {r: [232, 214], l: [214, 288]}, feet: {l: [222, 466], r: [318, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: sack, at: [218, 238], scale: 1.25, ang: -20}
+  - {type: arrow, pts: [[400, 400], [460, 396], [530, 400]], w: 5}
+  - {type: effort, at: [300, 230], r: 34, angles: [-60, -30, 0]}
+---
+id: pos
+idea: 一个人把罐子轻轻放到桌上，箭头向下表示“放置”
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 45], [410, 90]]}
+  - {type: line, pts: [[312, 380], [512, 380]], w: 7}
+  - {type: line, pts: [[330, 382], [330, 468]], w: 5}
+  - {type: line, pts: [[494, 382], [494, 468]], w: 5}
+  - {type: pot, at: [412, 338], scale: 0.9, col: gold}
+  - {type: person, name: p, hip: [260, 356], lean: 16, face: right, mood: calm, hands: {r: [382, 312], l: [376, 326]}, feet: {l: [222, 466], r: [292, 466]}, scarf: red}
+  - {type: dashes, pts: [[412, 180], [412, 262]], w: 3.4, col: red, head: 14}
+---
+id: cede
+idea: 一个人迈步往前走，身后留下一串脚印
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 45]]}
+  - {type: footprints, pts: [[60, 505], [340, 505]], n: 6, scale: 0.7, gap: 8}
+  - {type: person, hip: [380, 356], lean: 6, face: right, mood: calm, hands: {l: [420, 420], r: [345, 424]}, feet: {l: [340, 466], r: [428, 462]}, scarf: red}
+  - {type: arrow, pts: [[470, 250], [510, 246], [550, 250]], w: 5}
+---
+id: tain
+idea: 一只手稳稳握住一个球不放
+items:
+  - {type: hand, at: [300, 410], scale: 1.7, curl: 0.3, spread: 2}
+  - {type: ball, at: [300, 300], r: 62, col: gold}
+  - {type: effort, at: [300, 300], r: 92, angles: [-150, -120, -60, -30], len: 16}
+---
+id: cept
+idea: 一只手伸出去一把抓住飞来的苹果
+items:
+  - {type: hand, at: [210, 360], scale: 1.45, ang: 62, curl: 0.45, spread: -3}
+  - {type: motion, at: [118, 380], ang: 205, n: 3, len: 40, gap: 16}
+  - {type: ball, at: [395, 285], r: 36}
+  - {type: line, pts: [[398, 250], [404, 232]], w: 4}
+  - {type: wash, pts: [[404, 238], [426, 226], [420, 244]], col: sage, opacity: 0.7}
+  - {type: dashes, pts: [[540, 170], [480, 230], [440, 262]], w: 3, head: 12}
+---
+id: press
+idea: 一只手从上往下用力按，把箱子压扁
+items:
+  - {type: ground, y: 452, x: [60, 540], shadows: [[300, 120]]}
+  - {type: box, at: [190, 392], size: [220, 58], depth: 30, dang: -30, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: hand, at: [314, 262], scale: 1.25, ang: 180}
+  - {type: arrow, pts: [[150, 220], [150, 330]], w: 5}
+  - {type: arrow, pts: [[470, 220], [470, 330]], w: 5}
+  - {type: effort, at: [300, 420], r: 150, angles: [-10, 0, 10, 170, 180, 190], len: 18}
+---
+id: rupt
+idea: 一根木棍被折断，断口裂开迸出碎屑
+items:
+  - {type: poly, pts: [[80, 372], [272, 322], [286, 330], [276, 338], [292, 346], [96, 402]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[322, 334], [334, 318], [328, 310], [342, 304], [520, 236], [532, 264]], fill: gold, opacity: 0.6}
+  - {type: effort, at: [306, 324], r: 26, angles: [-130, -100, -70, -40, 70, 110], len: 20}
+  - {type: line, pts: [[300, 270], [292, 252]], w: 3}
+  - {type: line, pts: [[322, 266], [334, 246]], w: 3}
+  - {type: motion, at: [500, 300], ang: 120, n: 3, len: 26, gap: 12}
+---
+id: vis
+idea: 一个人手搭凉棚，眺望远处的山
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40]]}
+  - {type: mountain, at: [430, 405], scale: 1.4}
+  - {type: sun, at: [520, 110], scale: 0.8}
+  - {type: sight, from: [168, 236], to: [410, 340], spread: 130, opacity: 0.25}
+  - {type: person, hip: [130, 356], face: right, mood: calm, hands: {r: [158, 214], l: [112, 420]}, feet: {l: [100, 466], r: [160, 466]}, bend: {r_arm: 1}, scarf: red}
+---
+id: graph
+idea: 羽毛笔在纸上画出一座小山和太阳
+items:
+  - {type: paper, at: [280, 310], scale: 2.7, lines: 0}
+  - {type: ringshape, at: [228, 236], r: 20, fill: gold, opacity: 0.6}
+  - {type: line, pts: [[186, 360], [226, 300], [256, 336], [296, 268], [350, 360]], w: 4.4, smooth: false}
+  - {type: line, pts: [[176, 372], [366, 372]], w: 3.2}
+  - {type: pen, at: [407, 280], scale: 2.0, ang: 35}
+---
+id: log
+idea: 一本打开的书冒出说话气泡——话语和学问
+items:
+  - {type: book, at: [300, 390], scale: 1.8}
+  - {type: bubble, at: [300, 190], rx: 130, ry: 72, kind: speech, tail: [300, 330], fill: gold, dots: [[250, 190], [300, 190], [350, 190]], dot_r: 7}
+---
+id: aud
+idea: 一只大耳朵，听到一圈圈传过来的声音
+items:
+  - {type: note, at: [100, 300], scale: 1.3}
+  - {type: sound, at: [150, 290], ang: 0, span: 70, n: 3, r0: 40, step: 34, w: 5}
+  - {type: ear, at: [400, 300], scale: 2.6}
+---
+id: voc
+idea: 一个人双手拢在嘴边大声呼唤，远处的人听见回头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [470, 24]]}
+  - {type: person, name: a, hip: [150, 356], face: right, mood: shout, look: -8, hands: {r: [178, 236], l: [176, 252]}, feet: {l: [120, 466], r: [180, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: sound, at: [186, 240], ang: -2, span: 70, n: 3, r0: 26, step: 30, w: 5}
+  - {type: person, hip: [470, 398], scale: 0.6, face: left, mood: surprise, feet: {l: [456, 466], r: [484, 466]}}
+  - {type: dashes, pts: [[300, 250], [380, 270], [440, 300]], w: 3, head: 12}
+---
+id: mov
+idea: 箱子从原来的位置（虚线）被移到新位置
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 70]]}
+  - {type: dashes, pts: [[80, 360], [190, 360]], w: 3}
+  - {type: dashes, pts: [[190, 360], [190, 466]], w: 3}
+  - {type: dashes, pts: [[80, 360], [80, 466]], w: 3}
+  - {type: box, at: [360, 362], size: [110, 104], depth: 30, faces: {front: red, top: gold}, opacity: {top: 0.3}}
+  - {type: bold_arrow, pts: [[150, 290], [250, 250], [340, 280]], width: 26, head: 32}
+  - {type: motion, at: [342, 420], ang: 180, n: 3, len: 40, gap: 16}
+---
+id: fac
+idea: 一个人举起锤子往木箱上钉钉子，动手制作
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 45], [400, 110]]}
+  - {type: box, at: [320, 380], size: [180, 86], depth: 26, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: nail, at: [420, 350], scale: 0.8}
+  - {type: person, name: p, hip: [230, 356], lean: 8, face: right, mood: strain, hands: {r: [292, 292], l: [258, 340]}, feet: {l: [190, 466], r: [262, 466]}, scarf: red}
+  - {type: hammer, at: [330, 252], scale: 0.9, ang: 45}
+  - {type: effort, at: [420, 318], r: 28, angles: [-150, -110, -70, -30], len: 14}
+  - {type: dashes, pts: [[390, 210], [430, 240], [440, 290]], w: 3, head: 12}
+---
+id: pend
+idea: 一块石头用绳子悬挂在横梁下，来回摆动
+items:
+  - {type: line, pts: [[120, 110], [480, 110]], w: 8}
+  - {type: rope, pts: [[300, 112], [300, 220], [300, 318]], thick: 8}
+  - {type: stone, at: [300, 360], r: 52, col: gold, opacity: 0.6}
+  - {type: dashes, pts: [[208, 362], [250, 384], [300, 392], [350, 384], [392, 362]], w: 3, head: 12}
+---
+id: sist
+idea: 一个人挺直身子稳稳站在台座上
+items:
+  - {type: ground, y: 474, x: [40, 560], shadows: [[300, 110]]}
+  - {type: box, at: [220, 410], size: [160, 64], depth: 26, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, hip: [300, 296], face: front, mood: happy, hands: {l: [264, 360], r: [338, 360]}, feet: {l: [282, 408], r: [318, 408]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: dashes, pts: [[430, 140], [430, 400]], w: 3, col: red}
+  - {type: effort, at: [300, 408], r: 30, angles: [160, 180, 0, 20], len: 14}
+---
+id: form
+idea: 一团泥块被捏塑成一个有形状的罐子
+items:
+  - {type: ground, y: 450, x: [40, 560], shadows: [[130, 60], [450, 60]]}
+  - {type: stone, at: [130, 410], r: 54, col: gold, opacity: 0.5}
+  - {type: bold_arrow, pts: [[215, 380], [280, 360], [340, 380]], width: 24, head: 30}
+  - {type: pot, at: [452, 388], scale: 1.4, col: gold}
+  - {type: star, at: [520, 250], r: 18}
+---
+id: flu
+idea: 一条河从高处蜿蜒流下，水一直在流
+items:
+  - {type: river, from: [80, 110], to: [470, 530], w0: 22, w1: 120, bend: 70}
+  - {type: dashes, pts: [[200, 150], [260, 200], [290, 260]], w: 3, col: red, head: 12}
+  - {type: dashes, pts: [[350, 360], [390, 420], [410, 470]], w: 3, col: red, head: 12}
+  - {type: drop, at: [470, 160], scale: 1.1}
+---
+id: ven
+idea: 一个人沿着小路朝我们走来，脚印从远处延伸过来
+items:
+  - {type: path, near: [120, 480, 590], far: [300, 190], center: false}
+  - {type: footprints, pts: [[300, 215], [300, 330]], n: 4, scale: 0.4, gap: 6}
+  - {type: person, hip: [300, 392], scale: 1.25, face: front, mood: happy, hands: {l: [244, 470], r: [356, 470]}, feet: {l: [276, 534], r: [326, 534]}, scarf: red}
+  - {type: arrow, pts: [[490, 250], [506, 320], [490, 390]], w: 5}
+---
+id: sent
+idea: 一个人手按胸口，感受到心里的触动
+items:
+  - {type: ground, y: 500, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 384], face: front, mood: happy, hands: {r: [322, 318], l: [256, 440]}, feet: {l: [276, 496], r: [326, 496]}, bend: {r_arm: 1}}
+  - {type: heart, at: [300, 316], r: 26}
+  - {type: effort, at: [300, 316], r: 40, angles: [-150, -110, -70, -30, 160, 20], len: 14, col: red}
+---
+id: cred
+idea: 一只手把一颗心捧出去交托——相信
+items:
+  - {type: hand, at: [300, 430], scale: 1.6, curl: 0.25, spread: 3}
+  - {type: heart, at: [300, 300], r: 64}
+  - {type: effort, at: [300, 290], r: 84, angles: [-150, -120, -90, -60, -30], len: 18, col: gold}
+---
+id: pel
+idea: 一个人身体前倾，用力推动一块大石头
+items:
+  - {type: ground, y: 474, x: [40, 560], shadows: [[200, 50], [440, 100]]}
+  - {type: stone, at: [440, 380], r: 82, col: gold, opacity: 0.5}
+  - {type: person, hip: [220, 372], lean: 36, face: right, mood: strain, hands: {r: [338, 318], l: [338, 344]}, feet: {l: [130, 470], r: [204, 470]}, scarf: red}
+  - {type: arrow, pts: [[400, 230], [460, 226], [530, 230]], w: 5}
+  - {type: motion, at: [118, 330], ang: 180, n: 3, len: 34, gap: 14}
+---
+id: clud
+idea: 一扇门被关上并上了锁
+items:
+  - {type: ground, y: 462, x: [60, 540]}
+  - {type: door, at: [160, 200], size: [170, 260], open: 0.25}
+  - {type: arrow, pts: [[400, 230], [372, 196], [330, 190]], w: 5}
+  - {type: lock, at: [460, 360], scale: 1.3}
+---
+id: tend
+idea: 一个人把双臂向两边尽力伸展开
+items:
+  - {type: ground, y: 494, x: [60, 540], shadows: [[300, 70]]}
+  - {type: person, hip: [300, 380], face: front, mood: strain, hands: {l: [208, 296], r: [392, 296]}, feet: {l: [252, 490], r: [348, 490]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: arrow, pts: [[190, 296], [90, 296]], w: 5}
+  - {type: arrow, pts: [[410, 296], [510, 296]], w: 5}
+---
+id: gen
+idea: 小鸡啄破蛋壳出生
+items:
+  - {type: ground, y: 430, x: [120, 480], shadows: [[300, 70]]}
+  - {type: egg, at: [300, 330], scale: 2.2}
+  - {type: effort, at: [300, 290], r: 100, angles: [-160, -130, -50, -20], len: 18}
+---
+id: cur
+idea: 一个人迈开大步飞快地奔跑
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[290, 60]]}
+  - {type: person, hip: [290, 340], lean: 24, face: right, mood: strain, hands: {l: [356, 268], r: [218, 318]}, feet: {l: [200, 452], r: [372, 410]}, bend: {l_arm: -1, r_arm: 1}, scarf: red}
+  - {type: motion, at: [176, 280], ang: 180, n: 4, len: 50, gap: 18}
+---
+id: sequ
+idea: 孩子踩着大人的脚印，紧跟在后面走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 30], [400, 45]]}
+  - {type: footprints, pts: [[60, 500], [380, 500]], n: 6, scale: 0.7, gap: 8}
+  - {type: person, hip: [200, 395], scale: 0.66, face: right, mood: happy, feet: {l: [184, 468], r: [222, 466]}, hands: {r: [236, 400]}}
+  - {type: person, hip: [410, 356], face: right, mood: calm, feet: {l: [372, 466], r: [452, 462]}, scarf: red}
+  - {type: dashes, pts: [[250, 290], [320, 270], [380, 270]], w: 3, col: red, head: 12}
+---
+id: plic
+idea: 一张纸正被对折：右半张掀起翻向左半张
+items:
+  - {type: poly, pts: [[120, 230], [300, 230], [300, 450], [120, 450]], fill: gold, opacity: 0.25}
+  - {type: line, pts: [[150, 290], [270, 290]], w: 2.4}
+  - {type: line, pts: [[150, 330], [270, 330]], w: 2.4}
+  - {type: line, pts: [[150, 370], [240, 370]], w: 2.4}
+  - {type: poly, pts: [[300, 230], [300, 450], [380, 410], [392, 180]], fill: red, opacity: 0.45}
+  - {type: dashes, pts: [[300, 222], [300, 460]], w: 3, col: red}
+  - {type: arrow, pts: [[470, 250], [430, 150], [330, 130], [230, 170]], w: 5}
+---
+id: solv
+idea: 一个绳结被拉松解开，两头向外散开
+items:
+  - {type: rope, pts: [[70, 330], [180, 320], [240, 262], [316, 248], [346, 302], [306, 350], [258, 330], [270, 290]], thick: 10}
+  - {type: rope, pts: [[340, 280], [400, 320], [450, 336], [540, 330]], thick: 10}
+  - {type: arrow, pts: [[150, 400], [80, 400]], w: 5}
+  - {type: arrow, pts: [[450, 400], [520, 400]], w: 5}
+  - {type: star_sky, pts: [[290, 190], [380, 220]], r: 8}
+---
+id: mod
+idea: 用尺子量罐子的高度——尺度
+items:
+  - {type: ground, y: 432, x: [80, 520], shadows: [[230, 60]]}
+  - {type: pot, at: [230, 368], scale: 1.4, col: gold}
+  - {type: ruler, at: [380, 360], scale: 1.05, ang: 90}
+  - {type: dashes, pts: [[260, 302], [366, 302]], w: 2.6, col: red}
+  - {type: dashes, pts: [[270, 430], [366, 430]], w: 2.6, col: red}
+---
+id: spir
+idea: 一个人侧脸呼气，气息一缕缕吹出
+items:
+  - {type: profile_head, at: [210, 300], scale: 1.3}
+  - {type: nose_breath, at: [340, 318], scale: 1.7, col: sky}
+  - {type: nose_breath, at: [420, 300], scale: 1.2, col: sky}
+---
+id: volv
+idea: 一个球沿斜坡一圈圈滚下来
+items:
+  - {type: line, pts: [[60, 180], [300, 325], [540, 470]], w: 5}
+  - {type: wash, pts: [[60, 180], [540, 470], [60, 470]], col: gold, opacity: 0.25}
+  - {type: ball, at: [403, 334], r: 45, col: red}
+  - {type: arrow, pts: [[360, 260], [410, 252], [458, 288]], w: 5, col: ink}
+  - {type: motion, at: [340, 300], ang: 211, n: 3, len: 40, gap: 16}
+---
+id: act
+idea: 一个人挥着杖赶着羊往前走——驱动、做
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [340, 45], [480, 45]]}
+  - {type: person, name: p, hip: [150, 356], lean: 10, face: right, mood: calm, hands: {r: [214, 300], l: [120, 400]}, feet: {l: [112, 466], r: [186, 466]}, scarf: red}
+  - {type: line, pts: [[222, 244], [214, 300], [200, 468]], w: 5}
+  - {type: sheep, at: [330, 422], scale: 0.9}
+  - {type: sheep, at: [470, 418], scale: 0.9}
+  - {type: arrow, pts: [[380, 290], [440, 286], [510, 290]], w: 5}
+---
+id: equ
+idea: 天平两边各放一个一样的球，正好平衡——相等
+items:
+  - {type: scale, at: [300, 170], arm: 150, tilt: 0, height: 290, left: {type: ball, r: 28, col: red, off: [0, -24]}, right: {type: ball, r: 28, col: red, off: [0, -24]}}
+---
+id: sed
+idea: 一个人坐在椅子上
+items:
+  - {type: ground, y: 480, x: [60, 540], shadows: [[350, 90]]}
+  - {type: chair, at: [320, 404], scale: 1.5}
+  - {type: person, hip: [322, 398], face: right, mood: calm, lean: -4, hands: {r: [400, 390], l: [388, 396]}, feet: {l: [420, 478], r: [436, 478]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+---
+id: serv
+idea: 一个人端着热汤托盘，弯腰为人服务
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 50]]}
+  - {type: person, hip: [230, 356], lean: 12, face: right, mood: happy, hands: {r: [330, 272], l: [200, 300]}, feet: {l: [196, 466], r: [262, 466]}, scarf: red}
+  - {type: line, pts: [[296, 270], [420, 266]], w: 6}
+  - {type: bowl, at: [358, 236], scale: 0.85, steam: true}
+---
+id: sign
+idea: 地上插一面旗子，做个记号
+items:
+  - {type: ground, y: 430, x: [60, 540], shadows: [[260, 40]]}
+  - {type: flag, at: [300, 312], scale: 2.0}
+  - {type: line, pts: [[380, 436], [420, 470]], w: 6, col: red}
+  - {type: line, pts: [[420, 436], [380, 470]], w: 6, col: red}
+---
+id: simil
+idea: 两个一模一样的人面对面站着，姿势相同
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: person, hip: [180, 356], face: right, mood: happy, hands: {r: [236, 270], l: [150, 420]}, feet: {l: [150, 466], r: [210, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: person, hip: [420, 356], face: left, mood: happy, hands: {r: [364, 270], l: [450, 420]}, feet: {l: [450, 466], r: [390, 466]}, bend: {r_arm: -1}, scarf: red}
+  - {type: dashes, pts: [[270, 200], [330, 200]], w: 3}
+  - {type: dashes, pts: [[270, 214], [330, 214]], w: 3}
+---
+id: spond
+idea: 两个人握手许下承诺
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[210, 45], [390, 45]]}
+  - {type: person, name: a, hip: [210, 356], face: right, mood: happy, hands: {r: [300, 322], l: [186, 420]}, feet: {l: [176, 466], r: [240, 466]}, scarf: red}
+  - {type: person, name: b, hip: [390, 356], face: left, mood: happy, hands: {r: "@a.hand_r+[4,0]", l: [414, 420]}, feet: {l: [420, 466], r: [360, 466]}}
+  - {type: effort, at: [302, 322], r: 30, angles: [-150, -120, -90, -60, -30], len: 14, col: red}
+  - {type: heart, at: [300, 196], r: 22}

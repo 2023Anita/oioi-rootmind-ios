@@ -1,0 +1,11 @@
+id: form
+kind: root
+meaning: 形状；形成
+gloss: shape
+idea: 一团泥块被捏塑成一个有形状的罐子
+items:
+  - {type: ground, y: 450, x: [40, 560], shadows: [[130, 60], [450, 60]]}
+  - {type: stone, at: [130, 410], r: 54, col: gold, opacity: 0.5}
+  - {type: bold_arrow, pts: [[215, 380], [280, 360], [340, 380]], width: 24, head: 30}
+  - {type: pot, at: [452, 388], scale: 1.4, col: gold}
+  - {type: star, at: [520, 250], r: 18}

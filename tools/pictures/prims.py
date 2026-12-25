@@ -255,12 +255,39 @@ def person(cv, it):
         tail = add(add(neck, unit(lean + 180 * (fdir > 0)), 26 * s), unit(lean + 90), 14 * s)
         cv.stroke([a, add(lerp(a, b, 0.5), unit(lean + 90), 3 * s), b], w=w * 1.4, col=sc, overshoot=0)
         cv.stroke([lerp(a, b, 0.5 if fdir < 0 else 0.3), tail], w=w * 1.1, col=sc, taper=(0.8, 0.3))
+    # dress (skirt) drawn over the hip
+    if it.get("dress"):
+        waist = add(hip, up, 26 * s)
+        hl, hr_ = add(hip, (-30 * s, 46 * s)), add(hip, (30 * s, 46 * s))
+        cv.wash([add(waist, (-8 * s, 0)), add(waist, (8 * s, 0)), hr_, hl], col=it["dress"], opacity=0.5, smooth=False, jitter=0.8)
+        cv.stroke([add(waist, (-7 * s, 0)), hl, hr_, add(waist, (7 * s, 0))], w=w * 0.8, smooth=False, overshoot=1)
+    # hair behind the head
+    hair = it.get("hair")
+    if hair == "long":
+        for k in (-1, 0, 1):
+            st = add(head_c, (-fdir * head_r * (0.55 + 0.15 * k), -head_r * 0.6))
+            cv.stroke([st, add(st, (-fdir * head_r * 0.55, head_r * 0.9)), add(st, (-fdir * head_r * 0.5, head_r * 1.9))], w=w * 0.55, taper=(0.5, 0.2), overshoot=0)
+    elif hair == "bun":
+        bc = add(head_c, (-fdir * head_r * 0.85, -head_r * 0.75)) if face != "front" else add(head_c, (0, -head_r * 1.15))
+        cv.wash(arc_pts(bc, head_r * 0.42, 0, 340, 12)[:-1], col="ink", opacity=0.45, jitter=0.6)
+        cv.stroke(arc_pts(bc, head_r * 0.42, 0, 370, 16), w=w * 0.6, overshoot=0)
     # head
     head_circle(cv, head_c, head_r, w * 0.95, it.get("head_wash"))
+    if it.get("beard"):
+        cv.wash(arc_pts(add(head_c, (fdir * head_r * 0.15, head_r * 0.1)), head_r * 0.92, 20, 160, 10), col="ink", opacity=0.35, jitter=0.6)
+    if it.get("hat"):
+        hb = add(head_c, (0, -head_r * 0.7))
+        cv.wash([add(hb, (-head_r * 0.85, 0)), add(hb, (-head_r * 0.6, -head_r * 0.75)), add(hb, (head_r * 0.6, -head_r * 0.75)), add(hb, (head_r * 0.85, 0))], col=it["hat"], opacity=0.6, smooth=False)
+        cv.stroke([add(hb, (-head_r * 1.2, 0)), add(hb, (head_r * 1.2, 0))], w=w * 0.8, overshoot=1)
+        cv.stroke([add(hb, (-head_r * 0.85, 0)), add(hb, (-head_r * 0.6, -head_r * 0.75)), add(hb, (head_r * 0.6, -head_r * 0.75)), add(hb, (head_r * 0.85, 0))], w=w * 0.8, smooth=False, overshoot=0)
     mood = it.get("mood", "calm")
     if face in ("left", "right"):
         e = add(head_c, (fdir * head_r * 0.42, -head_r * 0.12))
-        dot(cv, e, 2.6 * s)
+        if mood == "sleep":
+            cv.stroke(arc_pts(e, 4 * s, 10, 170, 6), w=2.3 * s, overshoot=0)
+        else:
+            dot(cv, e, 2.6 * s)
+        mo = add(head_c, (fdir * head_r * 0.5, head_r * 0.42))
         if mood == "strain":
             cv.stroke([add(e, (-fdir * 6 * s, -7 * s)), add(e, (fdir * 3 * s, -5 * s))], w=2.4 * s, overshoot=0)
             cv.stroke([add(head_c, (fdir * head_r * 0.3, head_r * 0.45)), add(head_c, (fdir * head_r * 0.7, head_r * 0.42))], w=2.4 * s, overshoot=0)
@@ -268,11 +295,41 @@ def person(cv, it):
             cv.stroke(arc_pts(add(head_c, (fdir * head_r * 0.45, head_r * 0.28)), head_r * 0.28, 20, 120, 6), w=2.3 * s, overshoot=0)
         elif mood == "think":
             cv.stroke([add(head_c, (fdir * head_r * 0.35, head_r * 0.46)), add(head_c, (fdir * head_r * 0.68, head_r * 0.42))], w=2.2 * s, overshoot=0)
+        elif mood == "sad":
+            cv.stroke(arc_pts(add(mo, (0, head_r * 0.22)), head_r * 0.24, 200, 330, 6), w=2.2 * s, overshoot=0)
+            cv.wash([add(e, (0, 6 * s)), add(e, (-3 * s, 13 * s)), add(e, (0, 16 * s)), add(e, (3 * s, 13 * s))], col="sky", opacity=0.8, jitter=0.3, offset=(0, 0))
+        elif mood == "angry":
+            cv.stroke([add(e, (-fdir * 7 * s, -9 * s)), add(e, (fdir * 4 * s, -4 * s))], w=2.6 * s, overshoot=0)
+            cv.stroke([add(mo, (-fdir * 5 * s, 0)), add(mo, (fdir * 5 * s, 1 * s))], w=2.4 * s, overshoot=0)
+        elif mood in ("shout", "surprise"):
+            rr = head_r * (0.2 if mood == "shout" else 0.12)
+            cv.wash(arc_pts(add(mo, (fdir * 2 * s, 0)), rr, 0, 340, 10)[:-1], col="red", opacity=0.75, jitter=0.3, offset=(0, 0))
+            cv.stroke(arc_pts(add(mo, (fdir * 2 * s, 0)), rr, 0, 370, 12), w=2.0 * s, overshoot=0)
     elif face == "front":
         for dx in (-0.36, 0.36):
-            dot(cv, add(head_c, (dx * head_r, -0.1 * head_r)), 2.5 * s)
+            ec = add(head_c, (dx * head_r, -0.1 * head_r))
+            if mood == "sleep":
+                cv.stroke(arc_pts(ec, 3.6 * s, 10, 170, 6), w=2.2 * s, overshoot=0)
+            else:
+                dot(cv, ec, 2.5 * s)
         if mood == "happy":
             cv.stroke(arc_pts(add(head_c, (0, head_r * 0.2)), head_r * 0.32, 30, 150, 6), w=2.3 * s, overshoot=0)
+        elif mood == "sad":
+            cv.stroke(arc_pts(add(head_c, (0, head_r * 0.62)), head_r * 0.26, 210, 330, 6), w=2.2 * s, overshoot=0)
+            for dx in (-0.36, 0.36):
+                ec = add(head_c, (dx * head_r, 0.12 * head_r))
+                cv.wash([ec, add(ec, (-3 * s, 7 * s)), add(ec, (0, 10 * s)), add(ec, (3 * s, 7 * s))], col="sky", opacity=0.8, jitter=0.3, offset=(0, 0))
+        elif mood in ("shout", "surprise"):
+            rr = head_r * (0.22 if mood == "shout" else 0.13)
+            mc = add(head_c, (0, head_r * 0.42))
+            cv.wash(arc_pts(mc, rr, 0, 340, 10)[:-1], col="red", opacity=0.75, jitter=0.3, offset=(0, 0))
+            cv.stroke(arc_pts(mc, rr, 0, 370, 12), w=2.0 * s, overshoot=0)
+        elif mood == "angry":
+            for sg in (-1, 1):
+                cv.stroke([add(head_c, (sg * head_r * 0.6, -head_r * 0.42)), add(head_c, (sg * head_r * 0.15, -head_r * 0.25))], w=2.4 * s, overshoot=0)
+            cv.stroke([add(head_c, (-head_r * 0.25, head_r * 0.45)), add(head_c, (head_r * 0.25, head_r * 0.45))], w=2.3 * s, overshoot=0)
+        elif mood in ("think", "calm"):
+            pass
     anchors.update(head=head_c, neck=neck, shoulder=shoulder, hip=hip)
     name = it.get("name", "p")
     for k, v in anchors.items():
@@ -282,11 +339,19 @@ def person(cv, it):
 # ======================================================================= body parts
 @prim("eye")
 def eye(cv, it):
-    """Big almond eye. at, size (half-width), look [dx,dy] -1..1, lashes, iris colour."""
+    """Big almond eye. at, size (half-width), look [dx,dy] -1..1, lashes, iris colour; closed: true."""
     c = P(it["at"])
     r = it.get("size", 70)
     ang = it.get("ang", 0)
     h = r * 0.52
+    if it.get("closed"):
+        w = it.get("w", 5.2)
+        cv.stroke(tf([(-r, 0), (-r * 0.5, h * 0.55), (0, h * 0.7), (r * 0.5, h * 0.52), (r, 0)], c, 1, ang), w=w * 1.1, taper=(0.4, 0.5))
+        for t in (0.2, 0.4, 0.6, 0.8):
+            x = -r + 2 * r * t
+            b = tf([(x, h * (0.7 - 2.2 * (t - 0.5) ** 2) * 0.95)], c, 1, ang)[0]
+            cv.stroke([b, add(b, unit(ang + 90 + (t - 0.5) * 60), r * 0.18)], w=w * 0.5, taper=(0.9, 0.2), overshoot=0)
+        return
     look = it.get("look", [0.25, 0])
     w = it.get("w", 5.2)
     up = tf([(-r, 0), (-r * 0.5, -h * 0.95), (0, -h * 1.12), (r * 0.5, -h * 0.9), (r * 1.02, 0.02 * r)], c, 1, ang)
@@ -749,9 +814,13 @@ def path(cv, it):
     cv.wash([(xl, y), (fx - 6, fy), (fx + 6, fy), (xr, y)], col="gold", opacity=0.35, smooth=False)
     cv.stroke([(xl, y), lerp((xl, y), (fx - 6, fy), 0.5), (fx - 6, fy)], w=4.4)
     cv.stroke([(xr, y), lerp((xr, y), (fx + 6, fy), 0.5), (fx + 6, fy)], w=4.4)
-    cv.dashes([((xl + xr) / 2, y - 8), (fx, fy + 10)], w=3.4, col="red")
+    if it.get("center", True):
+        cv.dashes([((xl + xr) / 2, y - 8), (fx, fy + 10)], w=3.4, col="red")
 
 
 @prim("cone")
 def cone(cv, it):
     sight(cv, it)
+
+
+import prims_obj  # noqa: E402,F401  (registers the object library)

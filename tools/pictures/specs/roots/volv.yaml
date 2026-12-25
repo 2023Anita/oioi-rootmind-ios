@@ -1,0 +1,11 @@
+id: volv
+kind: root
+meaning: 卷；转
+gloss: roll
+idea: 一个球沿斜坡一圈圈滚下来
+items:
+  - {type: line, pts: [[60, 180], [300, 325], [540, 470]], w: 5}
+  - {type: wash, pts: [[60, 180], [540, 470], [60, 470]], col: gold, opacity: 0.25}
+  - {type: ball, at: [403, 334], r: 45, col: red}
+  - {type: arrow, pts: [[360, 260], [410, 252], [458, 288]], w: 5, col: ink}
+  - {type: motion, at: [340, 300], ang: 211, n: 3, len: 40, gap: 16}

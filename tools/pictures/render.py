@@ -36,7 +36,8 @@ WEBP_MAX = 25 * 1024
 def load_spec(path):
     spec = yaml.safe_load(pathlib.Path(path).read_text(encoding="utf-8"))
     spec.setdefault("kind", "root")
-    spec.setdefault("seed", int(hashlib.md5(spec["id"].encode()).hexdigest()[:6], 16))
+    spec.setdefault("file", spec["id"])
+    spec.setdefault("seed", int(hashlib.md5(spec["file"].encode()).hexdigest()[:6], 16))
     return spec
 
 
@@ -82,15 +83,24 @@ def save_webp(img, path, limit=WEBP_MAX):
 
 def check(specs):
     data = json.loads(CONTENT.read_text(encoding="utf-8"))
-    roots = {r["id"]: r for r in data["roots"]}
+    roots = {}
+    for r in data["roots"]:
+        roots.setdefault(r["id"], []).append(r)
+    seen = set()
     words = {w["id"]: w for w in data["words"] + data["looseWords"]}
     bad = 0
     for p in specs:
         s = load_spec(p)
         if s["kind"] == "root":
-            r = roots.get(s["id"])
-            if not r:
+            rs = roots.get(s["id"])
+            if not rs:
                 print(f"✗ {p}: root '{s['id']}' not in content"); bad += 1; continue
+            if len(rs) > 1 and "sense" not in s:
+                print(f"✗ {p}: root id '{s['id']}' is duplicated in content; spec needs sense/file"); bad += 1
+            r = rs[s.get("sense", 0)]
+            seen.add((s["id"], s.get("sense", 0)))
+            if pathlib.Path(p).stem != s["file"]:
+                print(f"✗ {p}: file name ≠ '{s['file']}'"); bad += 1
             if s.get("meaning") and s["meaning"] != r["meaning"]:
                 print(f"✗ {p}: meaning '{s['meaning']}' ≠ content '{r['meaning']}'"); bad += 1
         else:
@@ -102,7 +112,10 @@ def check(specs):
         for it in s["items"]:
             if it["type"] not in REG:
                 print(f"✗ {p}: unknown primitive {it['type']}"); bad += 1
-    print(f"{len(specs)} specs checked, {bad} problems")
+    missing = [f"{rid}#{i}" if len(rs) > 1 else rid for rid, rs in roots.items() for i in range(len(rs)) if (rid, i) not in seen]
+    print(f"{len(specs)} specs checked, {bad} problems; roots without a picture: {len(missing)}")
+    if missing and len(missing) <= 40:
+        print("  missing:", " ".join(missing))
     return bad
 
 
@@ -137,9 +150,9 @@ def main():
         img = render_spec(s)
         d = out / (s["kind"] + "s")
         d.mkdir(parents=True, exist_ok=True)
-        img.save(d / f"{s['id']}.png", optimize=True)
-        n, q = save_webp(img, d / f"{s['id']}.webp")
-        print(f"{s['kind']:5} {s['id']:12} webp {n/1024:5.1f} KB (q{q})  {time.time()-t0:4.1f}s")
+        img.save(d / f"{s['file']}.png", optimize=True)
+        n, q = save_webp(img, d / f"{s['file']}.webp")
+        print(f"{s['kind']:5} {s['file']:12} webp {n/1024:5.1f} KB (q{q})  {time.time()-t0:4.1f}s")
         imgs.append(img)
     if a.grid:
         grid(imgs, a.cols, a.grid)

@@ -1,0 +1,8 @@
+id: log
+kind: root
+meaning: 言；学说
+gloss: word, study
+idea: 一本打开的书冒出说话气泡——话语和学问
+items:
+  - {type: book, at: [300, 390], scale: 1.8}
+  - {type: bubble, at: [300, 190], rx: 130, ry: 72, kind: speech, tail: [300, 330], fill: gold, dots: [[250, 190], [300, 190], [350, 190]], dot_r: 7}

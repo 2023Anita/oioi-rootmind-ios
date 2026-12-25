@@ -1,0 +1,11 @@
+id: fer
+kind: root
+meaning: 带；拿；承载
+gloss: carry, bear
+idea: 一个人弯腰背着沉重的口袋往前走，承载着重物
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 60]]}
+  - {type: person, name: p, hip: [270, 356], lean: 14, face: right, mood: strain, hands: {r: [232, 214], l: [214, 288]}, feet: {l: [222, 466], r: [318, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: sack, at: [218, 238], scale: 1.25, ang: -20}
+  - {type: arrow, pts: [[400, 400], [460, 396], [530, 400]], w: 5}
+  - {type: effort, at: [300, 230], r: 34, angles: [-60, -30, 0]}

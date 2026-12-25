@@ -1,0 +1,9 @@
+id: scrib
+kind: root
+meaning: 写
+gloss: write
+idea: 羽毛笔在纸上写字，笔尖拖出一行红色墨迹
+items:
+  - {type: paper, at: [280, 320], scale: 2.6, lines: 3}
+  - {type: line, pts: [[214, 332], [240, 328], [262, 336], [290, 326], [318, 336], [345, 328], [362, 333]], w: 4, col: red}
+  - {type: pen, at: [407, 250], scale: 2.0, ang: 35}

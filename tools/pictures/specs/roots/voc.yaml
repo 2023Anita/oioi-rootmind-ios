@@ -1,0 +1,11 @@
+id: voc
+kind: root
+meaning: 叫；声音
+gloss: call, voice
+idea: 一个人双手拢在嘴边大声呼唤，远处的人听见回头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [470, 24]]}
+  - {type: person, name: a, hip: [150, 356], face: right, mood: shout, look: -8, hands: {r: [178, 236], l: [176, 252]}, feet: {l: [120, 466], r: [180, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: sound, at: [186, 240], ang: -2, span: 70, n: 3, r0: 26, step: 30, w: 5}
+  - {type: person, hip: [470, 398], scale: 0.6, face: left, mood: surprise, feet: {l: [456, 466], r: [484, 466]}}
+  - {type: dashes, pts: [[300, 250], [380, 270], [440, 300]], w: 3, head: 12}

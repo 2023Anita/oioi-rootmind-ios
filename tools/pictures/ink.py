@@ -25,7 +25,9 @@ INK = (30, 46, 82)
 RED = (232, 90, 60)
 GOLD = (214, 170, 70)
 PAPER = (250, 245, 235)
-COLORS = {"ink": INK, "red": RED, "vermilion": RED, "gold": GOLD, "paper": PAPER}
+SAGE = (118, 150, 104)   # muted leaf green (plants only, used sparingly)
+SKY = (112, 150, 192)    # muted water blue (water/sky only, used sparingly)
+COLORS = {"ink": INK, "red": RED, "vermilion": RED, "gold": GOLD, "paper": PAPER, "sage": SAGE, "sky": SKY}
 
 UNIT = 600          # authoring canvas
 SS = 4              # supersampling factor

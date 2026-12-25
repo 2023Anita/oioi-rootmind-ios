@@ -1,0 +1,10 @@
+id: pend
+kind: root
+meaning: 悬挂；称量；花费
+gloss: hang, weigh, pay
+idea: 一块石头用绳子悬挂在横梁下，来回摆动
+items:
+  - {type: line, pts: [[120, 110], [480, 110]], w: 8}
+  - {type: rope, pts: [[300, 112], [300, 220], [300, 318]], thick: 8}
+  - {type: stone, at: [300, 360], r: 52, col: gold, opacity: 0.6}
+  - {type: dashes, pts: [[208, 362], [250, 384], [300, 392], [350, 384], [392, 362]], w: 3, head: 12}

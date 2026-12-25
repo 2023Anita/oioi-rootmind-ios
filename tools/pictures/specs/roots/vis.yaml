@@ -1,0 +1,11 @@
+id: vis
+kind: root
+meaning: 看
+gloss: see
+idea: 一个人手搭凉棚，眺望远处的山
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40]]}
+  - {type: mountain, at: [430, 405], scale: 1.4}
+  - {type: sun, at: [520, 110], scale: 0.8}
+  - {type: sight, from: [168, 236], to: [410, 340], spread: 130, opacity: 0.25}
+  - {type: person, hip: [130, 356], face: right, mood: calm, hands: {r: [158, 214], l: [112, 420]}, feet: {l: [100, 466], r: [160, 466]}, bend: {r_arm: 1}, scarf: red}

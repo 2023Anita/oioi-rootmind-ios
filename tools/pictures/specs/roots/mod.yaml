@@ -1,0 +1,11 @@
+id: mod
+kind: root
+meaning: 方式；尺度
+gloss: measure, manner
+idea: 用尺子量罐子的高度——尺度
+items:
+  - {type: ground, y: 432, x: [80, 520], shadows: [[230, 60]]}
+  - {type: pot, at: [230, 368], scale: 1.4, col: gold}
+  - {type: ruler, at: [380, 360], scale: 1.05, ang: 90}
+  - {type: dashes, pts: [[260, 302], [366, 302]], w: 2.6, col: red}
+  - {type: dashes, pts: [[270, 430], [366, 430]], w: 2.6, col: red}

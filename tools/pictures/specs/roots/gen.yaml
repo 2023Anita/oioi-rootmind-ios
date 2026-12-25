@@ -1,0 +1,9 @@
+id: gen
+kind: root
+meaning: 产生；出生；种类
+gloss: birth, kind
+idea: 小鸡啄破蛋壳出生
+items:
+  - {type: ground, y: 430, x: [120, 480], shadows: [[300, 70]]}
+  - {type: egg, at: [300, 330], scale: 2.2}
+  - {type: effort, at: [300, 290], r: 100, angles: [-160, -130, -50, -20], len: 18}

@@ -1,0 +1,9 @@
+id: aud
+kind: root
+meaning: 听
+gloss: hear
+idea: 一只大耳朵，听到一圈圈传过来的声音
+items:
+  - {type: note, at: [100, 300], scale: 1.3}
+  - {type: sound, at: [150, 290], ang: 0, span: 70, n: 3, r0: 40, step: 34, w: 5}
+  - {type: ear, at: [400, 300], scale: 2.6}

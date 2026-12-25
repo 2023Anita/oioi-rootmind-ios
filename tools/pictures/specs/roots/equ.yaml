@@ -1,0 +1,7 @@
+id: equ
+kind: root
+meaning: 相等
+gloss: equal
+idea: 天平两边各放一个一样的球，正好平衡——相等
+items:
+  - {type: scale, at: [300, 170], arm: 150, tilt: 0, height: 290, left: {type: ball, r: 28, col: red, false: [0, -24]}, right: {type: ball, r: 28, col: red, false: [0, -24]}}

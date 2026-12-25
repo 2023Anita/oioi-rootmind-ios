@@ -1,0 +1,11 @@
+id: sequ
+kind: root
+meaning: 跟随
+gloss: follow
+idea: 孩子踩着大人的脚印，紧跟在后面走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 30], [400, 45]]}
+  - {type: footprints, pts: [[60, 500], [380, 500]], n: 6, scale: 0.7, gap: 8}
+  - {type: person, hip: [200, 395], scale: 0.66, face: right, mood: happy, feet: {l: [184, 468], r: [222, 466]}, hands: {r: [236, 400]}}
+  - {type: person, hip: [410, 356], face: right, mood: calm, feet: {l: [372, 466], r: [452, 462]}, scarf: red}
+  - {type: dashes, pts: [[250, 290], [320, 270], [380, 270]], w: 3, col: red, head: 12}

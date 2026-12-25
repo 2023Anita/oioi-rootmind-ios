@@ -1,0 +1,11 @@
+id: spond
+kind: root
+meaning: 承诺；回应
+gloss: promise, answer
+idea: 两个人握手许下承诺
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[210, 45], [390, 45]]}
+  - {type: person, name: a, hip: [210, 356], face: right, mood: happy, hands: {r: [300, 322], l: [186, 420]}, feet: {l: [176, 466], r: [240, 466]}, scarf: red}
+  - {type: person, name: b, hip: [390, 356], face: left, mood: happy, hands: {r: '@a.hand_r+[4,0]', l: [414, 420]}, feet: {l: [420, 466], r: [360, 466]}}
+  - {type: effort, at: [302, 322], r: 30, angles: [-150, -120, -90, -60, -30], len: 14, col: red}
+  - {type: heart, at: [300, 196], r: 22}

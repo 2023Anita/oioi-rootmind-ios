@@ -1,0 +1,9 @@
+id: cur
+kind: root
+meaning: 跑；流
+gloss: run
+idea: 一个人迈开大步飞快地奔跑
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[290, 60]]}
+  - {type: person, hip: [290, 340], lean: 24, face: right, mood: strain, hands: {l: [356, 268], r: [218, 318]}, feet: {l: [200, 452], r: [372, 410]}, bend: {l_arm: -1, r_arm: 1}, scarf: red}
+  - {type: motion, at: [176, 280], ang: 180, n: 4, len: 50, gap: 18}

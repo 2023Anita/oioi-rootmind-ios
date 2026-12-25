@@ -1,0 +1,13 @@
+id: plic
+kind: root
+meaning: 折叠
+gloss: fold
+idea: 一张纸正被对折：右半张掀起翻向左半张
+items:
+  - {type: poly, pts: [[120, 230], [300, 230], [300, 450], [120, 450]], fill: gold, opacity: 0.25}
+  - {type: line, pts: [[150, 290], [270, 290]], w: 2.4}
+  - {type: line, pts: [[150, 330], [270, 330]], w: 2.4}
+  - {type: line, pts: [[150, 370], [240, 370]], w: 2.4}
+  - {type: poly, pts: [[300, 230], [300, 450], [380, 410], [392, 180]], fill: red, opacity: 0.45}
+  - {type: dashes, pts: [[300, 222], [300, 460]], w: 3, col: red}
+  - {type: arrow, pts: [[470, 250], [430, 150], [330, 130], [230, 170]], w: 5}

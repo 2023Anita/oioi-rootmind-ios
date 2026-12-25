@@ -1,0 +1,9 @@
+id: tain
+kind: root
+meaning: 握住；保持
+gloss: hold
+idea: 一只手稳稳握住一个球不放
+items:
+  - {type: hand, at: [300, 410], scale: 1.7, curl: 0.3, spread: 2}
+  - {type: ball, at: [300, 300], r: 62, col: gold}
+  - {type: effort, at: [300, 300], r: 92, angles: [-150, -120, -60, -30], len: 16}

@@ -1,0 +1,10 @@
+id: cede
+kind: root
+meaning: 走
+gloss: go
+idea: 一个人迈步往前走，身后留下一串脚印
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 45]]}
+  - {type: footprints, pts: [[60, 505], [340, 505]], n: 6, scale: 0.7, gap: 8}
+  - {type: person, hip: [380, 356], lean: 6, face: right, mood: calm, hands: {l: [420, 420], r: [345, 424]}, feet: {l: [340, 466], r: [428, 462]}, scarf: red}
+  - {type: arrow, pts: [[470, 250], [510, 246], [550, 250]], w: 5}

@@ -1,0 +1,12 @@
+id: rupt
+kind: root
+meaning: 破；断
+gloss: break
+idea: 一根木棍被折断，断口裂开迸出碎屑
+items:
+  - {type: poly, pts: [[80, 372], [272, 322], [286, 330], [276, 338], [292, 346], [96, 402]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[322, 334], [334, 318], [328, 310], [342, 304], [520, 236], [532, 264]], fill: gold, opacity: 0.6}
+  - {type: effort, at: [306, 324], r: 26, angles: [-130, -100, -70, -40, 70, 110], len: 20}
+  - {type: line, pts: [[300, 270], [292, 252]], w: 3}
+  - {type: line, pts: [[322, 266], [334, 246]], w: 3}
+  - {type: motion, at: [500, 300], ang: 120, n: 3, len: 26, gap: 12}

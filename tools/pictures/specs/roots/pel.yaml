@@ -1,0 +1,11 @@
+id: pel
+kind: root
+meaning: 推；驱动
+gloss: drive, push
+idea: 一个人身体前倾，用力推动一块大石头
+items:
+  - {type: ground, y: 474, x: [40, 560], shadows: [[200, 50], [440, 100]]}
+  - {type: stone, at: [440, 380], r: 82, col: gold, opacity: 0.5}
+  - {type: person, hip: [220, 372], lean: 36, face: right, mood: strain, hands: {r: [338, 318], l: [338, 344]}, feet: {l: [130, 470], r: [204, 470]}, scarf: red}
+  - {type: arrow, pts: [[400, 230], [460, 226], [530, 230]], w: 5}
+  - {type: motion, at: [118, 330], ang: 180, n: 3, len: 34, gap: 14}

@@ -1,0 +1,10 @@
+id: sent
+kind: root
+meaning: 感觉
+gloss: feel
+idea: 一个人手按胸口，感受到心里的触动
+items:
+  - {type: ground, y: 500, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 384], face: front, mood: happy, hands: {r: [322, 318], l: [256, 440]}, feet: {l: [276, 496], r: [326, 496]}, bend: {r_arm: 1}}
+  - {type: heart, at: [300, 316], r: 26}
+  - {type: effort, at: [300, 316], r: 40, angles: [-150, -110, -70, -30, 160, 20], len: 14, col: red}

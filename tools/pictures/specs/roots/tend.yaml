@@ -1,0 +1,10 @@
+id: tend
+kind: root
+meaning: 伸展
+gloss: stretch
+idea: 一个人把双臂向两边尽力伸展开
+items:
+  - {type: ground, y: 494, x: [60, 540], shadows: [[300, 70]]}
+  - {type: person, hip: [300, 380], face: front, mood: strain, hands: {l: [208, 296], r: [392, 296]}, feet: {l: [252, 490], r: [348, 490]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: arrow, pts: [[190, 296], [90, 296]], w: 5}
+  - {type: arrow, pts: [[410, 296], [510, 296]], w: 5}

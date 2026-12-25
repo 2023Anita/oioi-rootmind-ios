@@ -1,0 +1,9 @@
+id: cred
+kind: root
+meaning: 相信
+gloss: believe
+idea: 一只手把一颗心捧出去交托——相信
+items:
+  - {type: hand, at: [300, 430], scale: 1.6, curl: 0.25, spread: 3}
+  - {type: heart, at: [300, 300], r: 64}
+  - {type: effort, at: [300, 290], r: 84, angles: [-150, -120, -90, -60, -30], len: 18, col: gold}

@@ -1,0 +1,11 @@
+id: simil
+kind: root
+meaning: 相似；一起
+gloss: like, together
+idea: 两个一模一样的人面对面站着，姿势相同
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: person, hip: [180, 356], face: right, mood: happy, hands: {r: [236, 270], l: [150, 420]}, feet: {l: [150, 466], r: [210, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: person, hip: [420, 356], face: left, mood: happy, hands: {r: [364, 270], l: [450, 420]}, feet: {l: [450, 466], r: [390, 466]}, bend: {r_arm: -1}, scarf: red}
+  - {type: dashes, pts: [[270, 200], [330, 200]], w: 3}
+  - {type: dashes, pts: [[270, 214], [330, 214]], w: 3}

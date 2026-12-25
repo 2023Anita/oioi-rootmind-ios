@@ -1,0 +1,10 @@
+id: clud
+kind: root
+meaning: 关闭
+gloss: shut
+idea: 一扇门被关上并上了锁
+items:
+  - {type: ground, y: 462, x: [60, 540]}
+  - {type: door, at: [160, 200], size: [170, 260], open: 0.25}
+  - {type: arrow, pts: [[400, 230], [372, 196], [330, 190]], w: 5}
+  - {type: lock, at: [460, 360], scale: 1.3}

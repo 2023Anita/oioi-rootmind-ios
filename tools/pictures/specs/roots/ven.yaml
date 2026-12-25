@@ -1,0 +1,10 @@
+id: ven
+kind: root
+meaning: 来
+gloss: come
+idea: 一个人沿着小路朝我们走来，脚印从远处延伸过来
+items:
+  - {type: path, near: [120, 480, 590], far: [300, 190], center: false}
+  - {type: footprints, pts: [[300, 215], [300, 330]], n: 4, scale: 0.4, gap: 6}
+  - {type: person, hip: [300, 392], scale: 1.25, face: front, mood: happy, hands: {l: [244, 470], r: [356, 470]}, feet: {l: [276, 534], r: [326, 534]}, scarf: red}
+  - {type: arrow, pts: [[490, 250], [506, 320], [490, 390]], w: 5}

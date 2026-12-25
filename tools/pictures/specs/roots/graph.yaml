@@ -1,0 +1,11 @@
+id: graph
+kind: root
+meaning: 写；画
+gloss: write, draw
+idea: 羽毛笔在纸上画出一座小山和太阳
+items:
+  - {type: paper, at: [280, 310], scale: 2.7, lines: 0}
+  - {type: ringshape, at: [228, 236], r: 20, fill: gold, opacity: 0.6}
+  - {type: line, pts: [[186, 360], [226, 300], [256, 336], [296, 268], [350, 360]], w: 4.4, smooth: false}
+  - {type: line, pts: [[176, 372], [366, 372]], w: 3.2}
+  - {type: pen, at: [407, 280], scale: 2.0, ang: 35}
