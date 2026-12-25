@@ -1,0 +1,11 @@
+id: elapse
+kind: word
+root: laps
+chain: 从手里滑出去 → 时间不知不觉溜走 → 流逝
+idea: 沙漏的沙从指缝间滑落，钟针转过了一大圈
+items:
+  - {type: hourglass, at: [200, 300], scale: 1.6, top: 0.2}
+  - {type: clock, at: [430, 220], scale: 0.9}
+  - {type: orbit, at: [430, 220], rx: 70, ry: 70, a0: -90, a1: 200, col: red}
+  - {type: hand, at: [430, 430], scale: 0.9, ang: 180, spread: 1.0}
+  - {type: drops, pts: [[420, 480], [440, 510]], scale: 0.2, col: gold}

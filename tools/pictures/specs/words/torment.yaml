@@ -1,0 +1,13 @@
+id: torment
+kind: word
+root: tort
+chain: 被扭来扭去 → 痛得受不了 → 折磨
+idea: 一条毛巾被两只手死命拧绞，旁边的人跟着皱眉抱头
+items:
+  - {type: rope, pts: [[120, 260], [480, 260]], thick: 18, col: red, twist: 8}
+  - {type: hand, at: [100, 260], scale: 1.0, ang: 90, curl: 0.8}
+  - {type: hand, at: [500, 260], scale: 1.0, ang: -90, curl: 0.8}
+  - {type: bold_arrow, pts: [[160, 180], [240, 150]], width: 10, col: ink}
+  - {type: bold_arrow, pts: [[440, 340], [360, 370]], width: 10, col: ink}
+  - {type: ground, y: 520, x: [200, 400]}
+  - {type: person, hip: [300, 470], scale: 0.4, face: front, mood: sad, hands: {r: [310, 410], l: [290, 410]}, feet: {l: [294, 516], r: [306, 516]}}

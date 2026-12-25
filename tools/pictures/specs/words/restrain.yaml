@@ -1,0 +1,12 @@
+id: restrain
+kind: word
+root: strict
+chain: 拉紧往回拽 → 不让冲出去 → 抑制；制止
+idea: 牵绳的人往回拽住要扑出去的狼
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 380], lean: -25, face: right, mood: strain, hands: {r: [240, 340], l: [230, 350]}, feet: {l: [120, 466], r: [200, 466]}}
+  - {type: rope, pts: ['@p.hand_r', [400, 380]], thick: 4}
+  - {type: wolf, at: [440, 420], scale: 1.0}
+  - {type: motion, at: [520, 400], ang: 0, n: 2, len: 20, gap: 10}
+  - {type: effort, at: '@p.hand_r', r: 20, angles: [-120, -60], len: 12, col: red}

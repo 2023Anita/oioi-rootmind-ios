@@ -1,0 +1,10 @@
+id: precedent
+kind: word
+root: cede
+chain: 先走过的路 → 后人照着走 → 先例
+idea: 雪地上有一串旧脚印，后来的人踩着同样的脚印走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: footprints, pts: [[80, 450], [520, 450]], n: 8, scale: 0.5, col: sky}
+  - {type: person, hip: [160, 380], face: right, mood: calm, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: dashes, pts: [[260, 300], [480, 300]], col: red, head: 12}

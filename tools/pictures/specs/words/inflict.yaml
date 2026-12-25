@@ -1,0 +1,12 @@
+id: inflict
+kind: word
+root: flict
+chain: 打到对方身上 → 把伤害加给别人 → 施加（伤害）
+idea: 一只拳头打出去，被打的人身上冒出红色疼痛线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fist, at: [250, 300], scale: 1.2}
+  - {type: motion, at: [160, 300], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: person, hip: [420, 390], lean: -20, face: left, mood: strain, feet: {l: [410, 466], r: [450, 466]}}
+  - {type: effort, at: [360, 290], r: 30, angles: [-150, 180, 150], len: 16, col: red}
+  - {type: bandage, at: [430, 200], scale: 0.4}

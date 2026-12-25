@@ -1,0 +1,13 @@
+id: conserve
+kind: word
+root: serv
+chain: 全部留住 → 省着用、护着 → 保护；节约
+idea: 一双手护住水龙头下的一盆水，一滴都不浪费
+items:
+  - {type: ground, y: 470, x: [60, 540]}
+  - {type: bowl, at: [300, 420], scale: 2.0}
+  - {type: wash, pts: [[210, 400], [390, 400], [370, 430], [230, 430]], col: sky, opacity: 0.6}
+  - {type: hand, at: [180, 360], scale: 1.0, ang: 60}
+  - {type: hand, at: [420, 360], scale: 1.0, ang: -60}
+  - {type: drop, at: [300, 300], scale: 0.4, col: sky}
+  - {type: tree, at: [300, 170], scale: 0.7}

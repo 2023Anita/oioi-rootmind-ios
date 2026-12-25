@@ -5,7 +5,7 @@
   600,
   600
  ],
- "count": 169,
+ "count": 214,
  "note": "One hand-drawn picture per hard word, in rootmind-content.json order. chain = one-line 画面链 (本义画面 → 中间一步 → 今义, or 场景 → 含义 for rootless words) shown under the picture.",
  "words": [
   {
@@ -37,6 +37,13 @@
    "root": "vert"
   },
   {
+   "id": "invert",
+   "file": "words/invert.webp",
+   "chain": "把杯子翻过来 → 口朝下底朝上 → 倒置；翻转",
+   "idea": "一只杯子从正放翻成口朝下，中间一个翻转箭头",
+   "root": "vert"
+  },
+  {
    "id": "revert",
    "file": "words/revert.webp",
    "chain": "转回原样 → 绕一圈又回来 → 恢复",
@@ -48,6 +55,13 @@
    "file": "words/distract.webp",
    "chain": "注意力被拉到别处 → 书看不进去 → 分散注意力",
    "idea": "读书的人头被窗外飞过的小鸟拽了过去，书掉在一边",
+   "root": "tract"
+  },
+  {
+   "id": "retract",
+   "file": "words/retract.webp",
+   "chain": "把伸出的拉回去 → 缩回来 → 缩回；撤回",
+   "idea": "乌龟般的手把伸出的话收回嘴里：伸出去的绳子被拉回卷轴",
    "root": "tract"
   },
   {
@@ -135,11 +149,25 @@
    "root": "press"
   },
   {
+   "id": "compress",
+   "file": "words/compress.webp",
+   "chain": "压到一起 → 体积变小 → 压缩",
+   "idea": "两块木板从两边把一堆蓬松的棉团夹扁",
+   "root": "press"
+  },
+  {
    "id": "repress",
    "file": "words/repress.webp",
    "chain": "冒出来的情绪 → 又被压回去 → 压抑",
    "idea": "人捂住自己的嘴，心里冒出的怒火被一路按回胸口",
    "root": "press"
+  },
+  {
+   "id": "rupture",
+   "file": "words/rupture.webp",
+   "chain": "断开 → 撑不住裂开口子 → 破裂",
+   "idea": "鼓胀的水管裂开一道口子，水喷了出来",
+   "root": "rupt"
   },
   {
    "id": "revise",
@@ -177,6 +205,13 @@
    "root": "voc"
   },
   {
+   "id": "infect",
+   "file": "words/infect.webp",
+   "chain": "病菌钻进身体 → 在里面捣乱 → 感染",
+   "idea": "红色小病菌从伤口钻进手臂里",
+   "root": "fac"
+  },
+  {
    "id": "defect",
    "file": "words/defect.webp",
    "chain": "做的时候少了一块 → 留下空缺 → 缺陷",
@@ -205,6 +240,13 @@
    "root": "form"
   },
   {
+   "id": "deform",
+   "file": "words/deform.webp",
+   "chain": "把形状弄坏 → 歪七扭八 → 使变形",
+   "idea": "一个端正的轮子被压成扭曲的歪形",
+   "root": "form"
+  },
+  {
    "id": "superfluous",
    "file": "words/superfluous.webp",
    "chain": "流得超出了 → 溢到外面 → 多余的",
@@ -217,6 +259,13 @@
    "chain": "一遍遍感受委屈 → 心里结怨 → 怨恨",
    "idea": "抱着胳膊的人脑中一遍遍回放那道闪电，越想越气",
    "root": "sent"
+  },
+  {
+   "id": "creed",
+   "file": "words/creed.webp",
+   "chain": "我相信的话 → 一条条立为准则 → 信条",
+   "idea": "人一手按胸，望着墙上挂着的卷轴，那是他信守的准则",
+   "root": "cred"
   },
   {
    "id": "credulous",
@@ -289,11 +338,39 @@
    "root": "spir"
   },
   {
+   "id": "perspire",
+   "file": "words/perspire.webp",
+   "chain": "汗气穿过皮肤呼出来 → 浑身冒汗 → 出汗",
+   "idea": "大太阳下干活的人满头大汗，汗珠一颗颗冒出",
+   "root": "spir"
+  },
+  {
    "id": "expire",
    "file": "words/expire.webp",
    "chain": "呼出最后一口气 → 到了尽头 → 过期；终止",
    "idea": "蜡烛燃到底，最后一缕烟飘散；沙漏也流空了",
    "root": "spir"
+  },
+  {
+   "id": "suspicious",
+   "file": "words/suspicious.webp",
+   "chain": "让人忍不住偷偷打量 → 心里起疑 → 可疑的；怀疑的",
+   "idea": "人从柱子后探出半张脸，眯眼盯着一个戴帽子的人",
+   "root": "spect"
+  },
+  {
+   "id": "avert",
+   "file": "words/avert.webp",
+   "chain": "把方向转开 → 躲过一劫 → 避免；转移目光",
+   "idea": "火车头前方有石头，道岔一扳，列车拐上了另一条轨道",
+   "root": "vert"
+  },
+  {
+   "id": "precedent",
+   "file": "words/precedent.webp",
+   "chain": "先走过的路 → 后人照着走 → 先例",
+   "idea": "雪地上有一串旧脚印，后来的人踩着同样的脚印走",
+   "root": "cede"
   },
   {
    "id": "ambiguous",
@@ -317,6 +394,13 @@
    "root": "sed"
   },
   {
+   "id": "conserve",
+   "file": "words/conserve.webp",
+   "chain": "全部留住 → 省着用、护着 → 保护；节约",
+   "idea": "一双手护住水龙头下的一盆水，一滴都不浪费",
+   "root": "serv"
+  },
+  {
    "id": "simulate",
    "file": "words/simulate.webp",
    "chain": "做得跟真的一样 → 照着真的造个假的 → 模拟",
@@ -338,6 +422,13 @@
    "root": "val"
   },
   {
+   "id": "revive",
+   "file": "words/revive.webp",
+   "chain": "重新活过来 → 蔫了的又挺起来 → 复兴；苏醒",
+   "idea": "浇了水，耷拉的花重新挺直抬头",
+   "root": "viv"
+  },
+  {
    "id": "eligible",
    "file": "words/eligible.webp",
    "chain": "能被挑出来的 → 符合条件 → 有资格的",
@@ -349,6 +440,13 @@
    "file": "words/definitive.webp",
    "chain": "把边界最终定下来 → 一锤定音 → 决定性的；权威的",
    "idea": "法槌落下，桌上的地图被画出一条清楚的红线",
+   "root": "fin"
+  },
+  {
+   "id": "refine",
+   "file": "words/refine.webp",
+   "chain": "一遍遍打磨 → 去掉杂质 → 提炼；改进",
+   "idea": "粗砂倒进筛子，筛下来的是细细的金粉",
    "root": "fin"
   },
   {
@@ -401,6 +499,13 @@
    "root": "min"
   },
   {
+   "id": "nominate",
+   "file": "words/nominate.webp",
+   "chain": "把名字报上去 → 推举出来 → 提名",
+   "idea": "人群里一只手举起，指向一个人，头顶冒出一颗星",
+   "root": "nom"
+  },
+  {
    "id": "innate",
    "file": "words/innate.webp",
    "chain": "一出生就在身体里 → 不用学 → 天生的",
@@ -420,6 +525,13 @@
    "chain": "分一部分进别人心里 → 手把手教 → 传授",
    "idea": "老师把手里的光点分一颗递到学生头上",
    "root": "part"
+  },
+  {
+   "id": "passive",
+   "file": "words/passive.webp",
+   "chain": "只是承受 → 被推着走不动手 → 被动的",
+   "idea": "人站着不动，被后面的人推着滑走，双手垂着",
+   "root": "pati"
   },
   {
    "id": "compatible",
@@ -450,11 +562,25 @@
    "root": "ple"
   },
   {
+   "id": "probe",
+   "file": "words/probe.webp",
+   "chain": "伸进去检验 → 一点点探个究竟 → 探查；探测器",
+   "idea": "长长的探针伸进洞里，前端亮着灯照着",
+   "root": "prob"
+  },
+  {
    "id": "transcend",
    "file": "words/transcend.webp",
    "chain": "翻越过去 → 站到更高处 → 超越",
    "idea": "人登上墙顶，一步跨过高墙，前方是升起的太阳",
    "root": "scend"
+  },
+  {
+   "id": "dissect",
+   "file": "words/dissect.webp",
+   "chain": "分开切 → 一层层剖开看 → 解剖；剖析",
+   "idea": "刀把一条鱼从中间剖开，放大镜看里面的骨头",
+   "root": "sect"
   },
   {
    "id": "decay",
@@ -471,11 +597,25 @@
    "root": "cis"
   },
   {
+   "id": "proclaim",
+   "file": "words/proclaim.webp",
+   "chain": "向众人大声喊 → 让所有人知道 → 宣布",
+   "idea": "高台上的人举着喇叭对下面的人群喊",
+   "root": "claim"
+  },
+  {
    "id": "reclaim",
    "file": "words/reclaim.webp",
    "chain": "喊着要回来 → 又拿回手里 → 收回；开垦",
    "idea": "人朝远处喊，被拿走的旗子沿虚线回到他手里",
    "root": "claim"
+  },
+  {
+   "id": "inclination",
+   "file": "words/inclination.webp",
+   "chain": "往一边倾斜 → 心也偏向那边 → 倾向；倾斜度",
+   "idea": "人身子不由自主地往蛋糕那边歪，地面也是斜的",
+   "root": "clin"
   },
   {
    "id": "confide",
@@ -490,6 +630,13 @@
    "chain": "让它弯开 → 改了方向 → 偏转；转移",
    "idea": "飞来的球碰到斜板，拐弯飞向一边",
    "root": "flect"
+  },
+  {
+   "id": "gratify",
+   "file": "words/gratify.webp",
+   "chain": "让人愉快 → 心愿被满足 → 使满意",
+   "idea": "人收到一直想要的礼物，笑着抱住，周围冒小心心",
+   "root": "grat"
   },
   {
    "id": "adhere",
@@ -534,6 +681,13 @@
    "root": "tact"
   },
   {
+   "id": "torment",
+   "file": "words/torment.webp",
+   "chain": "被扭来扭去 → 痛得受不了 → 折磨",
+   "idea": "一条毛巾被两只手死命拧绞，旁边的人跟着皱眉抱头",
+   "root": "tort"
+  },
+  {
    "id": "retort",
    "file": "words/retort.webp",
    "chain": "把话扭回去 → 立刻顶回来 → 反驳",
@@ -569,6 +723,20 @@
    "root": "vac"
   },
   {
+   "id": "void",
+   "file": "words/void.webp",
+   "chain": "空 → 里面什么都没有 → 空白；无效的",
+   "idea": "一个空空的大框，正中间什么也没有，只有一个虚线圈",
+   "root": "vac"
+  },
+  {
+   "id": "liberate",
+   "file": "words/liberate.webp",
+   "chain": "给人自由 → 打开锁放出来 → 解放",
+   "idea": "手上的锁打开掉落，人张开双臂迎向太阳",
+   "root": "liber"
+  },
+  {
    "id": "deprive",
    "file": "words/deprive.webp",
    "chain": "把属于你的拿掉 → 手里空了 → 剥夺",
@@ -576,11 +744,158 @@
    "root": "priv"
   },
   {
+   "id": "discern",
+   "file": "words/discern.webp",
+   "chain": "一个个分开筛 → 看出哪个不同 → 辨别；察觉",
+   "idea": "放大镜下，一堆灰石子里挑出了一颗金粒",
+   "root": "cern"
+  },
+  {
+   "id": "discriminate",
+   "file": "words/discriminate.webp",
+   "chain": "分开筛 → 按类别区别对待 → 区别；歧视",
+   "idea": "一个关口把红球放进门、蓝球挡在外面",
+   "root": "cern"
+  },
+  {
+   "id": "mediate",
+   "file": "words/mediate.webp",
+   "chain": "站到中间去 → 两边劝和 → 调解",
+   "idea": "两个吵架的人中间站着一个人，双手分别搭在两边",
+   "root": "medi"
+  },
+  {
+   "id": "denounce",
+   "file": "words/denounce.webp",
+   "chain": "公开宣告别人的坏 → 当众指责 → 谴责",
+   "idea": "台上的人指着一个低头的人，下面人群也在怒视",
+   "root": "nunc"
+  },
+  {
+   "id": "confess",
+   "file": "words/confess.webp",
+   "chain": "全都说出来 → 把藏着的摊开 → 承认；坦白",
+   "idea": "低着头的人双手摊开，箱子打开，里面藏的东西露了出来",
+   "root": "fess"
+  },
+  {
+   "id": "inflict",
+   "file": "words/inflict.webp",
+   "chain": "打到对方身上 → 把伤害加给别人 → 施加（伤害）",
+   "idea": "一只拳头打出去，被打的人身上冒出红色疼痛线",
+   "root": "flict"
+  },
+  {
+   "id": "surge",
+   "file": "words/surge.webp",
+   "chain": "浪一下涌起 → 猛地冲高 → 激增；涌起",
+   "idea": "一个大浪突然高高涌起，旁边的折线一下冲上去",
+   "root": "surg"
+  },
+  {
+   "id": "deter",
+   "file": "words/deter.webp",
+   "chain": "吓得离开 → 不敢靠近 → 阻止；威慑",
+   "idea": "狼看见篱笆后的稻草人和大火把，掉头跑开",
+   "root": "terror"
+  },
+  {
+   "id": "benevolent",
+   "file": "words/benevolent.webp",
+   "chain": "心意好 → 处处想着帮人 → 仁慈的",
+   "idea": "慈祥的老人把面包分给孩子，头上一颗大大的心",
+   "root": "vol"
+  },
+  {
+   "id": "salient",
+   "file": "words/salient.webp",
+   "chain": "跳出来的 → 一眼就看见 → 显著的；突出的",
+   "idea": "一排平躺的方块里，一个红方块高高跳出来",
+   "root": "sal"
+  },
+  {
+   "id": "prosper",
+   "file": "words/prosper.webp",
+   "chain": "照着希望往前走 → 越过越红火 → 繁荣；成功",
+   "idea": "小苗长成大树，树下的房子越盖越大，太阳高照",
+   "root": "sper"
+  },
+  {
+   "id": "digest",
+   "file": "words/digest.webp",
+   "chain": "把食物分开运走 → 慢慢化掉吸收 → 消化；摘要",
+   "idea": "一碗饭顺着弯弯的管子往下走，被分成小颗粒",
+   "root": "gest"
+  },
+  {
+   "id": "exert",
+   "file": "words/exert.webp",
+   "chain": "把力气伸出来 → 用尽全力 → 施加；尽力",
+   "idea": "人咬牙拉开一张硬弓，青筋暴起",
+   "root": "sert"
+  },
+  {
+   "id": "evade",
+   "file": "words/evade.webp",
+   "chain": "从困境里走出去 → 一闪身躲开 → 逃避；躲避",
+   "idea": "球飞过来，人侧身一闪，球擦身而过",
+   "root": "vad"
+  },
+  {
+   "id": "illusion",
+   "file": "words/illusion.webp",
+   "chain": "对着你玩把戏 → 眼睛被骗 → 幻觉；错觉",
+   "idea": "沙漠里的人看见远处有一片湖，其实只是热浪",
+   "root": "lud"
+  },
+  {
+   "id": "allude",
+   "file": "words/allude.webp",
+   "chain": "朝它打趣一下 → 不点破只暗示 → 暗指",
+   "idea": "人一边说话一边朝旁边的蛋糕眨眼使眼色",
+   "root": "lud"
+  },
+  {
+   "id": "elapse",
+   "file": "words/elapse.webp",
+   "chain": "从手里滑出去 → 时间不知不觉溜走 → 流逝",
+   "idea": "沙漏的沙从指缝间滑落，钟针转过了一大圈",
+   "root": "laps"
+  },
+  {
+   "id": "relapse",
+   "file": "words/relapse.webp",
+   "chain": "又滑回去 → 好了又犯 → 复发；重犯",
+   "idea": "人爬上坡又顺着滑梯滑回了原点",
+   "root": "laps"
+  },
+  {
+   "id": "commute",
+   "file": "words/commute.webp",
+   "chain": "把票换成月票 → 每天来回跑 → 通勤",
+   "idea": "家和工厂之间一条来回的双向箭头，人每天坐车往返",
+   "root": "mut"
+  },
+  {
+   "id": "restrain",
+   "file": "words/restrain.webp",
+   "chain": "拉紧往回拽 → 不让冲出去 → 抑制；制止",
+   "idea": "牵绳的人往回拽住要扑出去的狼",
+   "root": "strict"
+  },
+  {
    "id": "ponder",
    "file": "words/ponder.webp",
    "chain": "手里掂量重物 → 在心里称量 → 沉思",
    "idea": "一个人托着沉重的石头掂一掂，歪头琢磨（pond = pend 称量）",
    "root": "pend"
+  },
+  {
+   "id": "imminent",
+   "file": "words/imminent.webp",
+   "chain": "突出到头顶上 → 马上就要掉下来 → 即将发生的",
+   "idea": "一块巨石悬在悬崖边，正下方的人还没察觉，乌云压来",
+   "root": "minere"
   },
   {
    "id": "stiff",

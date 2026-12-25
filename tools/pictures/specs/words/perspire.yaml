@@ -1,0 +1,11 @@
+id: perspire
+kind: word
+root: spir
+chain: 汗气穿过皮肤呼出来 → 浑身冒汗 → 出汗
+idea: 大太阳下干活的人满头大汗，汗珠一颗颗冒出
+items:
+  - {type: sun, at: [480, 100], scale: 1.1}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [260, 380], face: right, mood: strain, hands: {r: [330, 400], l: [320, 410]}, feet: {l: [230, 466], r: [290, 466]}}
+  - {type: shovel, at: '@p.hand_r+[10,20]', scale: 0.9, ang: 150}
+  - {type: drops, pts: [[200, 220], [300, 200], [220, 270], [310, 260]], scale: 0.3}

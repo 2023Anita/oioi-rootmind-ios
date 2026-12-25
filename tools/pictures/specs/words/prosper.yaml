@@ -1,0 +1,12 @@
+id: prosper
+kind: word
+root: sper
+chain: 照着希望往前走 → 越过越红火 → 繁荣；成功
+idea: 小苗长成大树，树下的房子越盖越大，太阳高照
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [100, 466], scale: 0.7, stage: 1}
+  - {type: tree, at: [300, 330], scale: 1.6, fruit: [[-24, -40], [20, -26], [-6, -56]]}
+  - {type: city, at: [470, 466], scale: 1.0}
+  - {type: line, pts: [[80, 260], [200, 230], [300, 160], [420, 120]], w: 5, col: red}
+  - {type: sun, at: [500, 80], scale: 0.6}

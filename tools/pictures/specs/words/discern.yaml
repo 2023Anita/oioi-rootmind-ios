@@ -1,0 +1,10 @@
+id: discern
+kind: word
+root: cern
+chain: 一个个分开筛 → 看出哪个不同 → 辨别；察觉
+idea: 放大镜下，一堆灰石子里挑出了一颗金粒
+items:
+  - {type: pile, at: [260, 440], scale: 1.4, rows: 3, r: 18, col: ink}
+  - {type: ball, at: [290, 400], r: 14, col: gold}
+  - {type: magnifier, at: [340, 330], scale: 1.4}
+  - {type: eye, at: [460, 160], size: 56, look: [-0.6, 0.7]}

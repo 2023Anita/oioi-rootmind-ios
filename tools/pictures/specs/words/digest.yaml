@@ -1,0 +1,11 @@
+id: digest
+kind: word
+root: gest
+chain: 把食物分开运走 → 慢慢化掉吸收 → 消化；摘要
+idea: 一碗饭顺着弯弯的管子往下走，被分成小颗粒
+items:
+  - {type: bowl, at: [150, 150], scale: 1.2, food: true}
+  - {type: line, pts: [[200, 190], [300, 240], [260, 320], [360, 360], [320, 440]], w: 18, col: red}
+  - {type: line, pts: [[200, 190], [300, 240], [260, 320], [360, 360], [320, 440]], w: 10, col: paper}
+  - {type: drops, pts: [[400, 460], [430, 480], [460, 460]], scale: 0.2, col: gold}
+  - {type: arrow, pts: [[350, 470], [390, 470]], col: ink, w: 4}

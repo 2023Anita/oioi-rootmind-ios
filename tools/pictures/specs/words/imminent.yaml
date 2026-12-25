@@ -1,0 +1,12 @@
+id: imminent
+kind: word
+root: minere
+chain: 突出到头顶上 → 马上就要掉下来 → 即将发生的
+idea: 一块巨石悬在悬崖边，正下方的人还没察觉，乌云压来
+items:
+  - {type: poly, pts: [[40, 40], [330, 40], [300, 180], [40, 200]], fill: gold, opacity: 0.4}
+  - {type: stone, at: [310, 180], r: 50}
+  - {type: dashes, pts: [[320, 240], [330, 360]], col: red, head: 12}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [340, 390], scale: 0.8, face: right, mood: happy, feet: {l: [326, 466], r: [354, 466]}}
+  - {type: clock, at: [480, 150], scale: 0.6, time: [11, 58]}

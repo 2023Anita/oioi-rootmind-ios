@@ -1,0 +1,12 @@
+id: gratify
+kind: word
+root: grat
+chain: 让人愉快 → 心愿被满足 → 使满意
+idea: 人收到一直想要的礼物，笑着抱住，周围冒小心心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: happy, hands: {r: [330, 310], l: [270, 310]}, feet: {l: [280, 466], r: [320, 466]}}
+  - {type: gift, at: [300, 300], scale: 0.8}
+  - {type: heart, at: [180, 170], r: 18}
+  - {type: heart, at: [420, 150], r: 22}
+  - {type: star, at: [300, 100], r: 14, col: gold}

@@ -1,0 +1,11 @@
+id: deform
+kind: word
+root: form
+chain: 把形状弄坏 → 歪七扭八 → 使变形
+idea: 一个端正的轮子被压成扭曲的歪形
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wheel, at: [150, 380], scale: 1.4, spokes: 6}
+  - {type: poly, pts: [[390, 460], [430, 330], [500, 360], [540, 420], [500, 465]], fill: gold, opacity: 0.4}
+  - {type: bold_arrow, pts: [[240, 380], [360, 380]], width: 14, col: red}
+  - {type: hammer, at: [460, 220], scale: 0.9, ang: 40}

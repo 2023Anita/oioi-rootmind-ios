@@ -1,0 +1,12 @@
+id: avert
+kind: word
+root: vert
+chain: 把方向转开 → 躲过一劫 → 避免；转移目光
+idea: 火车头前方有石头，道岔一扳，列车拐上了另一条轨道
+items:
+  - {type: line, pts: [[40, 420], [560, 420]], w: 5}
+  - {type: line, pts: [[200, 420], [400, 300], [560, 260]], w: 5, col: red}
+  - {type: stone, at: [480, 400], r: 34}
+  - {type: cart, at: [80, 370], size: [100, 50], col: gold}
+  - {type: bold_arrow, pts: [[200, 360], [330, 290]], width: 12, col: red}
+  - {type: lever, at: [250, 500], scale: 0.6}

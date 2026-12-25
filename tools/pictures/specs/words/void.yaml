@@ -1,0 +1,8 @@
+id: void
+kind: word
+root: vac
+chain: 空 → 里面什么都没有 → 空白；无效的
+idea: 一个空空的大框，正中间什么也没有，只有一个虚线圈
+items:
+  - {type: box, at: [130, 140], size: [340, 300], depth: 40, faces: {front: null}, hatch: [top, side]}
+  - {type: dashes, pts: [[260, 290], [300, 250], [340, 290], [300, 330], [260, 290]], col: red}

@@ -1,0 +1,10 @@
+id: invert
+kind: word
+root: vert
+chain: 把杯子翻过来 → 口朝下底朝上 → 倒置；翻转
+idea: 一只杯子从正放翻成口朝下，中间一个翻转箭头
+items:
+  - {type: ground, y: 450, x: [60, 540]}
+  - {type: cup, at: [150, 390], scale: 1.4}
+  - {type: cup, at: [450, 390], scale: 1.4, ang: 180}
+  - {type: bold_arrow, pts: [[200, 260], [300, 170], [400, 260]], width: 16, col: red}

@@ -1,0 +1,14 @@
+id: revive
+kind: word
+root: viv
+chain: 重新活过来 → 蔫了的又挺起来 → 复兴；苏醒
+idea: 浇了水，耷拉的花重新挺直抬头
+items:
+  - {type: ground, y: 470, x: [60, 540]}
+  - {type: line, pts: [[180, 466], [180, 400], [150, 380], [130, 400]], w: 4, col: sage}
+  - {type: flower, at: [130, 410], scale: 0.6, ang: 160}
+  - {type: bold_arrow, pts: [[220, 360], [320, 360]], width: 12, col: red}
+  - {type: flower, at: [430, 270], scale: 1.2}
+  - {type: line, pts: [[430, 300], [430, 466]], w: 4, col: sage}
+  - {type: jug, at: [500, 130], scale: 0.8, ang: -40, level: 0.6}
+  - {type: drops, pts: [[460, 180], [450, 210]], scale: 0.25}

@@ -1,0 +1,11 @@
+id: mediate
+kind: word
+root: medi
+chain: 站到中间去 → 两边劝和 → 调解
+idea: 两个吵架的人中间站着一个人，双手分别搭在两边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [110, 380], face: right, mood: angry, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: person, hip: [490, 380], face: left, mood: angry, feet: {l: [470, 466], r: [510, 466]}}
+  - {type: person, hip: [300, 380], face: front, mood: calm, hands: {r: [440, 300], l: [160, 300]}, feet: {l: [280, 466], r: [320, 466]}, scarf: gold}
+  - {type: heart, at: [300, 120], r: 22}
