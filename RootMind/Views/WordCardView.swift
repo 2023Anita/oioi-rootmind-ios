@@ -37,6 +37,7 @@ struct WordCardView: View {
                     .padding(.top, 4)
                     .accessibilityIdentifier("card.noRoot")
             }
+            if revealed { pictureSection }
             if !revealed && isNew {
                 VStack(spacing: 6) {
                     if word.isLoose {
@@ -130,6 +131,27 @@ struct WordCardView: View {
                     .padding(.leading, 104)
                     .fixedSize(horizontal: false, vertical: true)
             }
+        }
+    }
+
+    /// 画面记忆 (1.0.2, card mock v2): the word's own picture, else its main root picture (rootless words without a
+    /// word picture show none), then the red 画面链 line when the words manifest has one. Shown on the revealed side only,
+    /// so the face-down card still asks for a guess from the blocks.
+    @ViewBuilder
+    private var pictureSection: some View {
+        let pics = PictureLibrary.shared
+        if let pic = pics.cardPicture(for: word) {
+            PictureView(file: pic.file, idea: pic.idea)
+                .padding(.top, 6)
+                .accessibilityIdentifier("card.picture")
+        }
+        if let chain = pics.chain(for: word.id) {
+            Text(chain)
+                .font(.system(size: 16, weight: .bold)).foregroundStyle(Color(hex: 0xE85A3C))  // picture vermilion
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.top, 2)
+                .accessibilityIdentifier("card.chain")
         }
     }
 

@@ -180,6 +180,21 @@ struct RootTreeView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 10) {
                 Text("学 1 个词根，解锁 \(words.count) 个托福词 · 来源：\(root.origin)").font(.system(size: 13)).foregroundStyle(Theme.sub)
+                if let pic = PictureLibrary.shared.rootPicture(for: root) {
+                    // 画面记忆: the root's own picture heads the family (1.0.2).
+                    VStack(spacing: 6) {
+                        PictureView(file: pic.file, idea: pic.idea, maxSide: 220)
+                            .accessibilityIdentifier("tree.picture")
+                        if !pic.idea.isEmpty {
+                            Text("\(root.id) · \(root.meaning)：\(pic.idea)")
+                                .font(.system(size: 12.5)).foregroundStyle(Theme.sub)
+                                .multilineTextAlignment(.center)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .frame(maxWidth: .infinity)
+                        }
+                    }
+                    .padding(.vertical, 4)
+                }
                 tree(shown)
                     .frame(height: 520)
                 legend

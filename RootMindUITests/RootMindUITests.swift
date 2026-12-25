@@ -315,6 +315,44 @@ final class RootMindUITests: XCTestCase {
         XCTAssertFalse(plain.staticTexts["card.confusables"].exists)
     }
 
+    /// 画面记忆 (1.0.2): the card back shows the picture under the root blocks (aspect → spect, or aspect's own picture
+    /// once the words manifest has one), pottery picks the 罐 sense of the duplicated root pot, a rootless word without
+    /// a word picture shows none, and the root tree is headed by the root's picture.
+    func testPicturesOnCardBackAndRootTree() {
+        let dir = ProcessInfo.processInfo.environment["SHOT_DIR"] ?? ""
+        let app = launchOnWord("aspect")
+        let pic = app.descendants(matching: .any)["card.picture"]
+        XCTAssertTrue(pic.waitForExistence(timeout: 10), "no picture on the aspect card")
+        XCTAssertTrue(app.staticTexts["card.meaning"].exists)
+        sleep(1)  // let the lazy decode land before the shot
+        shot(app, "20-card-back-picture", dir)
+        if !app.staticTexts["card.meaning"].isHittable { app.swipeUp() }
+        shot(app, "20b-card-back-picture-lower", dir)
+        app.terminate()
+
+        let pottery = launchOnWord("pottery")
+        let potPic = pottery.descendants(matching: .any)["card.picture"]
+        XCTAssertTrue(potPic.waitForExistence(timeout: 10))
+        sleep(1)
+        shot(pottery, "22-card-back-pot-drink", dir)
+        pottery.terminate()
+
+        // A rootless word (no word picture planned for it): no picture section.
+        let loose = launchOnWord("yell")
+        XCTAssertTrue(loose.staticTexts["card.noRoot"].waitForExistence(timeout: 10))
+        XCTAssertFalse(loose.descendants(matching: .any)["card.picture"].exists)
+        loose.terminate()
+
+        let tree = launch(seed: true)
+        tree.tabBars.buttons["词根"].tap()
+        let spect = tree.buttons["root.spect"]
+        XCTAssertTrue(spect.waitForExistence(timeout: 15))
+        spect.tap()
+        XCTAssertTrue(tree.descendants(matching: .any)["tree.picture"].waitForExistence(timeout: 10), "no picture on the spect tree")
+        sleep(1)
+        shot(tree, "21-root-tree-picture", dir)
+    }
+
     private func shot(_ app: XCUIApplication, _ name: String, _ dir: String) {
         let s = XCUIScreen.main.screenshot()
         let a = XCTAttachment(screenshot: s)

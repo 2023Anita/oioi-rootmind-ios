@@ -16,8 +16,8 @@ packages:
 
 settings:
   base:
-    MARKETING_VERSION: 1.0.1
-    CURRENT_PROJECT_VERSION: 8
+    MARKETING_VERSION: 1.0.2
+    CURRENT_PROJECT_VERSION: 9
     SWIFT_VERSION: "5.0"
     DEVELOPMENT_TEAM: Q363G77A3C
     CODE_SIGN_STYLE: Automatic
@@ -37,6 +37,14 @@ targets:
     deploymentTarget: "17.0"
     sources:
       - path: RootMind
+        # 画面记忆 pictures are a folder reference (copied as Pictures/roots/…, Pictures/words/…), not flattened group
+        # files: root and word pictures can share a file name (e.g. roots/act.webp vs words/act.webp).
+        excludes:
+          - "Resources/Pictures"
+          - "Resources/Pictures/**"
+      - path: RootMind/Resources/Pictures
+        type: folder
+        buildPhase: resources
       - path: Config/PrivacyInfo.xcprivacy
         buildPhase: resources
     dependencies:
