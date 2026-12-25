@@ -1,0 +1,9 @@
+id: cler
+kind: root
+meaning: 圣职
+gloss: clergy
+idea: 穿长袍、捧着书的神职人员（不画宗教符号）
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 380], face: front, mood: calm, dress: ink, hat: ink, hands: {l: [276, 330], r: [326, 330]}, feet: {l: [286, 490], r: [314, 490]}, bend: {l_arm: 1, r_arm: -1}}
+  - {type: book, at: [300, 316], scale: 0.5}

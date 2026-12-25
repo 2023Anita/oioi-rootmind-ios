@@ -1,0 +1,16 @@
+id: cil
+kind: root
+meaning: 召集
+gloss: call together
+idea: 四面八方的人被召集到圆桌边开会
+items:
+  - {type: wash, pts: [[170, 310], [300, 270], [430, 310], [300, 350]], col: gold, opacity: 0.6}
+  - {type: ringshape, at: [300, 310], r: 130, k: 1.0}
+  - {type: crowd, at: [130, 290], scale: 0.8, n: 1, cols: [red]}
+  - {type: crowd, at: [470, 290], scale: 0.8, n: 1, cols: [sky]}
+  - {type: crowd, at: [300, 200], scale: 0.8, n: 1, cols: [gold]}
+  - {type: crowd, at: [300, 420], scale: 0.8, n: 1, cols: [sage]}
+  - {type: dashes, pts: [[60, 150], [110, 220]], w: 3, head: 10}
+  - {type: dashes, pts: [[540, 150], [490, 220]], w: 3, head: 10}
+  - {type: dashes, pts: [[60, 520], [120, 460]], w: 3, head: 10}
+  - {type: dashes, pts: [[540, 520], [480, 460]], w: 3, head: 10}

@@ -1,0 +1,10 @@
+id: miser
+kind: root
+meaning: 可怜
+gloss: wretched
+idea: 一个人坐在雨里，捧着空碗，又冷又可怜
+items:
+  - {type: ground, y: 470, x: [60, 540], shadows: [[300, 60]]}
+  - {type: cloud, at: [300, 110], scale: 1.6, dark: true, rain: true}
+  - {type: person, hip: [280, 420], lean: 10, face: right, mood: sad, hands: {r: [340, 410], l: [330, 416]}, feet: {l: [350, 466], r: [362, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bowl, at: [380, 418], scale: 0.6, food: false}

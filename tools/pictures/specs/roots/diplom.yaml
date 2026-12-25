@@ -1,0 +1,16 @@
+id: diplom
+kind: root
+meaning: 对折的公文
+gloss: folded paper
+idea: 一份对折起来、盖着封印的公文
+items:
+  - {type: poly, pts: [[140, 200], [300, 230], [300, 470], [140, 440]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[300, 230], [460, 200], [460, 440], [300, 470]], fill: gold, opacity: 0.35}
+  - {type: line, pts: [[170, 260], [270, 278]], w: 2.4}
+  - {type: line, pts: [[170, 300], [270, 318]], w: 2.4}
+  - {type: line, pts: [[170, 340], [250, 354]], w: 2.4}
+  - {type: line, pts: [[330, 278], [430, 260]], w: 2.4}
+  - {type: line, pts: [[330, 318], [430, 300]], w: 2.4}
+  - {type: ball, at: [380, 400], r: 26}
+  - {type: rope, pts: [[380, 420], [360, 480], [370, 520]], thick: 6, col: red}
+  - {type: arrow, pts: [[300, 150], [300, 200]], w: 4}

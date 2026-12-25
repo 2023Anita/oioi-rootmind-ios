@@ -2133,3 +2133,33 @@ def sponge(cv, it):
     o.ink(b, closed=True, k=1.0)
     for x, y, r in ((-30, -8, 5), (-8, 8, 4), (16, -10, 6), (34, 12, 4), (-26, 14, 3), (4, -14, 3)):
         o.ink(C((x, y), r, 0, 370, 10), 0.4, smooth=False, overshoot=0)
+
+
+@prim("factory")
+def factory(cv, it):
+    o = O(cv, it)
+    b = [(-80, 50), (-80, -10), (-50, -30), (-50, -10), (-20, -30), (-20, -10), (10, -30), (10, 50)]
+    o.fill(b, col="gold", op=0.45, smooth=False)
+    o.ink(b + [(-80, 50)], smooth=False)
+    ch = [(30, 50), (30, -90), (54, -90), (54, 50)]
+    o.fill(ch, col="red", op=0.5, smooth=False)
+    o.ink(ch, smooth=False)
+    o.ink([(-90, 50), (70, 50)], 1.0)
+    for x in (-66, -36, -6):
+        o.fill([(x, 14), (x + 16, 14), (x + 16, 30), (x, 30)], col="ink", op=0.4, smooth=False)
+
+
+@prim("jug")
+def jug(cv, it):
+    """Measuring jug with level marks; level 0..1."""
+    o = O(cv, it)
+    lv = it.get("level", 0.6)
+    b = [(-40, -60), (40, -60), (40, 60), (-40, 60)]
+    y = 60 - 120 * lv
+    o.fill([(-40, y), (40, y), (40, 60), (-40, 60)], col="sky", op=0.5, smooth=False)
+    o.ink([(-46, -66), (-40, -60), (-40, 60), (40, 60), (40, -60)], 1.0, smooth=False)
+    o.ink([(40, -40), (62, -30), (62, 30), (40, 40)], 0.9)
+    for k in range(5):
+        yy = 40 - k * 22
+        o.ink([(-40, yy), (-24 if k % 2 else -16, yy)], 0.5, overshoot=0)
+    o.ink([(-40, y), (40, y)], 0.6, col="sky")

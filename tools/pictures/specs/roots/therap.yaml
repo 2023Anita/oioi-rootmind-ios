@@ -1,0 +1,12 @@
+id: therap
+kind: root
+meaning: 照料；治疗
+gloss: attend, treat
+idea: 一个人给坐着的病人包扎手臂，细心治疗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[370, 60], [180, 45]]}
+  - {type: chair, at: [400, 404], scale: 1.4, flip: true}
+  - {type: person, hip: [396, 398], face: left, mood: sad, hands: {r: [320, 360], l: [340, 396]}, feet: {l: [320, 470], r: [310, 470]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: bandage, at: [330, 360], scale: 0.5, ang: -10}
+  - {type: person, hip: [190, 356], lean: 10, face: right, mood: happy, hands: {r: [312, 356], l: [302, 366]}, feet: {l: [150, 466], r: [222, 466]}, hair: bun, scarf: red}
+  - {type: heart, at: [270, 210], r: 18}

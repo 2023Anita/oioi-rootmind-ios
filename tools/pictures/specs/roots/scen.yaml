@@ -1,0 +1,9 @@
+id: scen
+kind: root
+meaning: 帐篷；舞台
+gloss: tent, stage
+idea: 帐篷搭成的舞台，前面有人在表演——帐篷、舞台
+items:
+  - {type: tent, at: [300, 330], scale: 3.0}
+  - {type: poly, pts: [[90, 450], [510, 450], [530, 490], [70, 490]], fill: gold, opacity: 0.5}
+  - {type: person, hip: [300, 340], scale: 0.9, face: front, mood: happy, hands: {l: [240, 280], r: [360, 280]}, feet: {l: [284, 444], r: [316, 444]}, bend: {l_arm: 1, r_arm: -1}, scarf: gold}

@@ -1,0 +1,14 @@
+id: fascin
+kind: root
+meaning: 施咒
+gloss: bewitch
+idea: 一只手晃着挂坠，看的人眼睛被迷住了——施咒、迷住
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 45]]}
+  - {type: hand, at: [180, 140], scale: 0.8, ang: 180, curl: 0.5}
+  - {type: line, pts: [[180, 220], [230, 320]], w: 2.4}
+  - {type: coin_face, at: [236, 336], scale: 0.6}
+  - {type: dashes, pts: [[150, 330], [236, 370], [320, 330]], w: 2.4, head: 10}
+  - {type: person, hip: [420, 356], face: left, mood: happy, hands: {l: [450, 420], r: [390, 420]}, feet: {l: [450, 466], r: [390, 466]}}
+  - {type: line, pts: [[404, 232], [398, 226], [404, 220], [410, 228], [402, 238], [394, 228]], w: 2, col: red}
+  - {type: star_sky, pts: [[330, 220], [360, 170], [300, 260]], r: 8}

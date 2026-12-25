@@ -1,0 +1,14 @@
+id: toler
+kind: root
+meaning: 忍受
+gloss: bear
+idea: 一个人挑着沉重的担子，咬牙忍着往前走——忍受
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: line, pts: [[150, 270], [300, 268], [450, 270]], w: 7, col: ink}
+  - {type: rope, pts: [[160, 274], [160, 360]], thick: 4}
+  - {type: rope, pts: [[440, 274], [440, 360]], thick: 4}
+  - {type: pot, at: [160, 400], scale: 0.9, col: gold}
+  - {type: pot, at: [440, 400], scale: 0.9, col: gold}
+  - {type: person, hip: [300, 356], face: front, mood: strain, hands: {l: [250, 270], r: [350, 270]}, feet: {l: [276, 466], r: [324, 466]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: drops, pts: [[350, 220], [250, 230]], scale: 0.28}

@@ -1,0 +1,12 @@
+id: rend
+kind: root
+meaning: 交回
+gloss: give back
+idea: 把借来的钥匙交回给主人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[190, 45], [410, 45]]}
+  - {type: person, hip: [190, 356], face: right, mood: happy, hands: {r: [282, 300], l: [160, 420]}, feet: {l: [160, 466], r: [222, 466]}, scarf: red}
+  - {type: key, at: [306, 296], scale: 0.6}
+  - {type: person, hip: [420, 356], face: left, mood: happy, hands: {r: [338, 306], l: [446, 420]}, feet: {l: [450, 466], r: [390, 466]}, hat: gold}
+  - {type: arrow, pts: [[360, 200], [300, 170], [240, 200]], w: 5}
+  - {type: dashes, pts: [[240, 220], [300, 240], [360, 220]], w: 2.6, head: 10}

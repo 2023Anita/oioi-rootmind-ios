@@ -1,0 +1,9 @@
+id: front
+kind: root
+meaning: 前额 → 前面
+gloss: forehead
+idea: 侧脸的额头和面朝的前方——前额、前面
+items:
+  - {type: profile_head, at: [250, 320], scale: 1.6}
+  - {type: arrow, pts: [[440, 120], [390, 170], [356, 222]], w: 5}
+  - {type: arrow, pts: [[420, 380], [540, 380]], w: 5, col: ink}

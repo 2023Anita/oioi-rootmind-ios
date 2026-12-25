@@ -1,0 +1,10 @@
+id: evit
+kind: root
+meaning: 避开
+gloss: avoid
+idea: 前面有个坑，人绕着它走开——避开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hole, at: [330, 476], scale: 1.0}
+  - {type: dashes, pts: [[150, 500], [250, 520], [330, 530], [410, 520], [500, 496]], w: 3, col: red, head: 12}
+  - {type: person, hip: [150, 356], face: right, mood: think, hands: {l: [130, 420], r: [176, 420]}, feet: {l: [124, 466], r: [180, 466]}, scarf: red}

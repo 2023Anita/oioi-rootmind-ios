@@ -1,0 +1,13 @@
+id: frustr
+kind: root
+meaning: 徒劳
+gloss: in vain
+idea: 往筛子里倒水，水全漏光了——徒劳
+items:
+  - {type: pot, at: [210, 160], scale: 0.9, ang: -115, col: gold}
+  - {type: line, pts: [[258, 196], [290, 220], [306, 260]], w: 6, col: sky}
+  - {type: sieve, at: [320, 300], scale: 1.4, stones: false, grains: false}
+  - {type: drops, pts: [[290, 360], [320, 390], [350, 360], [306, 430], [336, 450]], scale: 0.28}
+  - {type: wash, pts: [[240, 480], [320, 466], [400, 480], [320, 494]], col: sky, opacity: 0.5}
+  - {type: line, pts: [[450, 180], [520, 250]], w: 5, col: red}
+  - {type: line, pts: [[520, 180], [450, 250]], w: 5, col: red}

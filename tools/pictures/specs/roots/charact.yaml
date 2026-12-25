@@ -1,0 +1,12 @@
+id: charact
+kind: root
+meaning: 刻印
+gloss: engraved mark
+idea: 用锤子和凿子在石头上刻下记号
+items:
+  - {type: tablet, at: [260, 330], scale: 2.4}
+  - {type: line, pts: [[220, 290], [250, 260], [280, 290]], w: 5, col: red, smooth: false}
+  - {type: line, pts: [[220, 330], [300, 330]], w: 5, col: red}
+  - {type: nail, at: [360, 330], scale: 0.9, ang: -60}
+  - {type: hammer, at: [450, 250], scale: 0.9, ang: 60}
+  - {type: effort, at: [330, 350], r: 16, angles: [-150, -110, 160], len: 12}

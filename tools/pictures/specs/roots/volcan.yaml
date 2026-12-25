@@ -1,0 +1,9 @@
+id: volcan
+kind: root
+meaning: 火神
+gloss: Vulcan
+idea: 火山喷发，岩浆和火喷出（罗马火神 Vulcan）
+items:
+  - {type: volcano, at: [300, 360], scale: 2.6}
+  - {type: fire, at: [300, 170], scale: 0.8, logs: false}
+  - {type: ground, y: 492, x: [40, 560]}

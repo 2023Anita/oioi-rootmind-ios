@@ -1,0 +1,13 @@
+id: comed
+kind: root
+meaning: 狂欢
+gloss: revel
+idea: 大家欢唱跳舞、彩纸飞舞——狂欢
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [300, 40], [450, 40]]}
+  - {type: person, hip: [150, 356], lean: -10, face: right, mood: happy, hands: {l: [110, 230], r: [200, 240]}, feet: {l: [110, 466], r: [190, 440]}, bend: {l_arm: -1, r_arm: 1}, scarf: red}
+  - {type: person, hip: [300, 340], face: front, mood: happy, hands: {l: [250, 230], r: [350, 230]}, feet: {l: [270, 440], r: [330, 460]}, bend: {l_arm: 1, r_arm: -1}, hair: bun, dress: gold}
+  - {type: person, hip: [450, 356], lean: 10, face: left, mood: happy, hands: {l: [490, 230], r: [400, 240]}, feet: {l: [490, 466], r: [410, 440]}, bend: {l_arm: 1, r_arm: -1}, scarf: sky}
+  - {type: note, at: [220, 120], scale: 0.9}
+  - {type: note, at: [400, 110], scale: 0.8, heads: [[0, 0]]}
+  - {type: star_sky, pts: [[120, 140], [300, 90], [500, 150], [360, 170]], r: 8, col: red}

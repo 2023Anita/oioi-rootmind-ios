@@ -1,0 +1,12 @@
+id: stor
+kind: root
+meaning: 修建；恢复
+gloss: build up
+idea: 摔裂的罐子用金线修补好，恢复原样——修复
+items:
+  - {type: ground, y: 470, x: [100, 500], shadows: [[260, 80]]}
+  - {type: pot, at: [260, 370], scale: 2.1, col: red}
+  - {type: line, pts: [[200, 300], [230, 340], [218, 380], [250, 420], [240, 452]], w: 5, col: gold}
+  - {type: line, pts: [[290, 300], [300, 350], [330, 380]], w: 5, col: gold}
+  - {type: brush, at: [430, 250], scale: 1.2, ang: 30}
+  - {type: star_sky, pts: [[360, 180], [180, 220]], r: 8}

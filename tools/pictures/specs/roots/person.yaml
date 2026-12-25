@@ -1,0 +1,10 @@
+id: person
+kind: root
+meaning: 人；面具
+gloss: person
+idea: 一个人把面具举到脸前——面具、角色、人
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[260, 60]]}
+  - {type: person, hip: [260, 380], face: right, mood: calm, hands: {r: [314, 270], l: [210, 440]}, feet: {l: [230, 490], r: [292, 490]}, bend: {r_arm: 1}}
+  - {type: mask, at: [306, 254], scale: 0.9}
+  - {type: mask, at: [460, 170], scale: 0.7, sad: true, col: red}

@@ -1,0 +1,8 @@
+id: cell
+kind: root
+meaning: 小房间
+gloss: small room
+idea: 一间只放得下一张小床的小房间
+items:
+  - {type: cell_room, at: [300, 300], scale: 2.6}
+  - {type: bed, at: [300, 360], scale: 0.7}

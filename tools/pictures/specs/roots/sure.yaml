@@ -1,0 +1,9 @@
+id: sure
+kind: root
+meaning: 无忧 → 确定
+gloss: secure
+idea: 锁好的锁和带勾的盾牌——无忧、安全、确定
+items:
+  - {type: shield, at: [220, 300], scale: 2.2, col: gold}
+  - {type: line, pts: [[170, 300], [210, 350], [280, 250]], w: 9, col: red, smooth: false}
+  - {type: lock, at: [440, 340], scale: 1.4}

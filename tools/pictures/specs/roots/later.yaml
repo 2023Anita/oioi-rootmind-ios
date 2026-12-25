@@ -1,0 +1,9 @@
+id: later
+kind: root
+meaning: 边
+gloss: side
+idea: 箱子的侧面被涂成红色，箭头指着那一边——边、侧面
+items:
+  - {type: box, at: [170, 250], size: [180, 160], depth: 90, dang: -30, faces: {front: gold, top: gold, side: red}, opacity: {top: 0.3, side: 0.6}}
+  - {type: arrow, pts: [[540, 220], [500, 300], [440, 330]], w: 5}
+  - {type: arrow, pts: [[80, 330], [150, 330]], w: 4, col: ink}

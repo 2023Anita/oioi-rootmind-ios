@@ -1,0 +1,11 @@
+id: llion
+kind: root
+meaning: 百万
+gloss: million
+idea: 堆成小山的金币，多到数不清——百万
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: pile, at: [300, 480], rows: 8, r: 14, col: gold}
+  - {type: coin, at: [110, 460], scale: 0.9, stack: 4}
+  - {type: coin, at: [490, 460], scale: 0.9, stack: 5}
+  - {type: star_sky, pts: [[300, 150], [200, 200], [420, 190]], r: 10}

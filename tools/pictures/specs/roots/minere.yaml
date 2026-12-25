@@ -1,0 +1,13 @@
+id: minere
+kind: root
+meaning: 突出
+gloss: jut out
+idea: 一排积木里有一块高高地突出来
+items:
+  - {type: ground, y: 450, x: [60, 540]}
+  - {type: box, at: [90, 380], size: [70, 70], depth: 16, faces: {front: gold}}
+  - {type: box, at: [170, 380], size: [70, 70], depth: 16, faces: {front: gold}}
+  - {type: box, at: [250, 180], size: [70, 270], depth: 16, faces: {front: red}}
+  - {type: box, at: [330, 380], size: [70, 70], depth: 16, faces: {front: gold}}
+  - {type: box, at: [410, 380], size: [70, 70], depth: 16, faces: {front: gold}}
+  - {type: arrow, pts: [[470, 160], [400, 180], [340, 200]], w: 5}

@@ -1,0 +1,11 @@
+id: fortun
+kind: root
+meaning: 运气
+gloss: luck
+idea: 掷出的骰子、钱币和幸运星——运气
+items:
+  - {type: die, at: [200, 320], scale: 1.6}
+  - {type: die, at: [330, 380], scale: 1.0, ang: 20}
+  - {type: coin, at: [450, 420], scale: 1.0, stack: 3}
+  - {type: star, at: [440, 170], r: 34}
+  - {type: dashes, pts: [[110, 160], [160, 200], [180, 250]], w: 3, head: 11}

@@ -1,0 +1,13 @@
+id: pollut
+kind: root
+meaning: 弄脏
+gloss: defile
+idea: 工厂冒出黑烟，河水被弄脏——污染
+items:
+  - {type: factory, at: [220, 330], scale: 1.5}
+  - {type: cloud, at: [320, 140], scale: 1.4, dark: true}
+  - {type: cloud, at: [440, 100], scale: 1.0, dark: true}
+  - {type: wash, pts: [[60, 420], [540, 420], [540, 520], [60, 520]], col: ink, opacity: 0.22}
+  - {type: water, y: 430, x: [60, 540], rows: 3, col: ink}
+  - {type: line, pts: [[360, 470], [380, 460]], w: 4}
+  - {type: poly, pts: [[440, 450], [470, 446], [466, 466], [444, 468]], fill: gold, opacity: 0.6}

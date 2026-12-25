@@ -1,0 +1,11 @@
+id: plant
+kind: root
+meaning: 植物；栽种
+gloss: plant
+idea: 一个人跪在地上，把小苗栽进土里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[240, 60]]}
+  - {type: person, hip: [230, 414], lean: 22, face: right, mood: happy, hands: {r: [330, 440], l: [320, 446]}, feet: {l: [160, 466], r: [288, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: sprout, at: [350, 440], scale: 0.9, stage: 1, seed: false}
+  - {type: shovel, at: [460, 400], scale: 0.7, ang: 15}
+  - {type: drops, pts: [[420, 330]], scale: 0.3}

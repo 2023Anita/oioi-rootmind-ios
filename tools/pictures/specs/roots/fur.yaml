@@ -1,0 +1,12 @@
+id: fur
+kind: root
+meaning: 狂怒
+gloss: rage
+idea: 一个人气得满脸通红、头顶冒烟、握紧拳头——狂怒
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 380], face: front, mood: angry, head_wash: red, hands: {l: [240, 330], r: [360, 330]}, feet: {l: [262, 490], r: [338, 490]}, bend: {l_arm: -1, r_arm: 1}}
+  - {type: line, pts: [[280, 210], [270, 190], [282, 170], [272, 150]], w: 3.5}
+  - {type: line, pts: [[320, 210], [330, 190], [318, 170], [328, 150]], w: 3.5}
+  - {type: effort, at: [300, 259], r: 40, angles: [-160, -20, 180, 0], len: 16, col: red}
+  - {type: bolt, at: [450, 200], scale: 0.7, col: red}

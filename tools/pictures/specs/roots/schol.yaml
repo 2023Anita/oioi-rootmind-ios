@@ -1,0 +1,11 @@
+id: schol
+kind: root
+meaning: 闲暇 → 学校
+gloss: leisure → school
+idea: 闲下来坐在树下读书——闲暇，后来指学校
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 90]]}
+  - {type: tree, at: [200, 330], scale: 2.0}
+  - {type: person, hip: [300, 430], face: right, mood: happy, lean: -12, hands: {r: [352, 380], l: [344, 388]}, feet: {l: [390, 466], r: [404, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: book, at: [362, 366], scale: 0.45, ang: -20}
+  - {type: sun, at: [480, 120], scale: 0.6}

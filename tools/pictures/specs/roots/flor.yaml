@@ -1,0 +1,11 @@
+id: flor
+kind: root
+meaning: 花
+gloss: flower
+idea: 盛开的几朵花
+items:
+  - {type: ground, y: 470, x: [100, 500]}
+  - {type: flower, at: [190, 330], scale: 1.6}
+  - {type: flower, at: [310, 290], scale: 2.0, col: gold}
+  - {type: flower, at: [430, 340], scale: 1.5}
+  - {type: grass, at: [130, 468], n: 12, gap: 30, h: 18}

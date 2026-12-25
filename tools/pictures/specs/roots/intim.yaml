@@ -1,0 +1,11 @@
+id: intim
+kind: root
+meaning: 最里面的
+gloss: innermost
+idea: 一层套一层的方框，最里面是红色的核心——最里面的
+items:
+  - {type: poly, pts: [[100, 100], [500, 100], [500, 500], [100, 500]], fill: gold, opacity: 0.15}
+  - {type: poly, pts: [[160, 160], [440, 160], [440, 440], [160, 440]], fill: gold, opacity: 0.2}
+  - {type: poly, pts: [[220, 220], [380, 220], [380, 380], [220, 380]], fill: gold, opacity: 0.25}
+  - {type: ball, at: [300, 300], r: 34}
+  - {type: arrow, pts: [[540, 560], [420, 430], [346, 344]], w: 5, col: ink}

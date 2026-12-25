@@ -1,0 +1,11 @@
+id: urg
+kind: root
+meaning: 推动
+gloss: press, drive
+idea: 后面的人推着前面的人往前赶——推动、催促
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [350, 45]]}
+  - {type: person, hip: [200, 356], lean: 20, face: right, mood: strain, hands: {r: [300, 290], l: [296, 304]}, feet: {l: [150, 466], r: [226, 466]}}
+  - {type: person, hip: [350, 350], lean: 14, face: right, look: -30, mood: surprise, hands: {l: [400, 300], r: [300, 380]}, feet: {l: [320, 466], r: [400, 460]}, scarf: red}
+  - {type: arrow, pts: [[420, 200], [480, 196], [540, 200]], w: 5}
+  - {type: motion, at: [130, 300], ang: 180, n: 3, len: 30, gap: 14}

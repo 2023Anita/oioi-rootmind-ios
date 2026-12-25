@@ -1,0 +1,12 @@
+id: rit
+kind: root
+meaning: 仪式
+gloss: rite
+idea: 人们围着祭坛上的火，举手行仪式
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40], [470, 40], [300, 60]]}
+  - {type: altar, at: [300, 420], scale: 1.2}
+  - {type: person, hip: [130, 356], face: right, mood: calm, hands: {l: [130, 230], r: [176, 230]}, feet: {l: [110, 466], r: [160, 466]}, bend: {r_arm: 1, l_arm: 1}}
+  - {type: person, hip: [470, 356], face: left, mood: calm, hands: {l: [470, 230], r: [424, 230]}, feet: {l: [490, 466], r: [440, 466]}, bend: {r_arm: -1, l_arm: -1}}
+  - {type: candle, at: [210, 440], scale: 0.5, glow: false}
+  - {type: candle, at: [390, 440], scale: 0.5, glow: false}

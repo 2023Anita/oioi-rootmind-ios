@@ -1,0 +1,9 @@
+id: quant
+kind: root
+meaning: 多少
+gloss: how much
+idea: 量杯里的水到底有多少？
+items:
+  - {type: ground, y: 450, x: [100, 500], shadows: [[260, 80]]}
+  - {type: jug, at: [260, 330], scale: 1.9, level: 0.55}
+  - {type: bubble, at: [450, 170], rx: 70, ry: 50, kind: thought, tail: [380, 250], fill: gold, dots: [[426, 170], [450, 170], [474, 170]]}

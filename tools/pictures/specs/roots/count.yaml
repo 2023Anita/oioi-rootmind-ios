@@ -1,0 +1,14 @@
+id: count
+kind: root
+meaning: 计数
+gloss: reckon
+idea: 手指着一枚枚钱币，一个一个地数
+items:
+  - {type: ground, y: 430, x: [60, 540]}
+  - {type: coin_face, at: [110, 396], scale: 1.0}
+  - {type: coin_face, at: [190, 396], scale: 1.0}
+  - {type: coin_face, at: [270, 396], scale: 1.0}
+  - {type: coin_face, at: [350, 396], scale: 1.0}
+  - {type: coin_face, at: [430, 396], scale: 1.0}
+  - {type: hand, at: [350, 270], scale: 0.8, ang: 175, curl: 0.4}
+  - {type: tally, at: [300, 140], scale: 1.6, n: 4}

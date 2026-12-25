@@ -1,0 +1,13 @@
+id: dens
+kind: root
+meaning: 密
+gloss: thick
+idea: 左边稀稀拉拉几颗，右边挤得满满当当——密
+items:
+  - {type: poly, pts: [[60, 180], [270, 180], [270, 420], [60, 420]]}
+  - {type: poly, pts: [[330, 180], [540, 180], [540, 420], [330, 420]], fill: gold, opacity: 0.2}
+  - {type: ball, at: [110, 230], r: 12, col: gold}
+  - {type: ball, at: [210, 280], r: 12, col: gold}
+  - {type: ball, at: [140, 370], r: 12, col: gold}
+  - {type: ball, at: [230, 390], r: 12, col: gold}
+  - {type: pile, at: [435, 418], rows: 9, r: 11}

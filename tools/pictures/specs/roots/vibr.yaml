@@ -1,0 +1,13 @@
+id: vibr
+kind: root
+meaning: 振动
+gloss: shake
+idea: 拨一下绷紧的弦，它来回快速振动
+items:
+  - {type: line, pts: [[100, 200], [100, 400]], w: 7}
+  - {type: line, pts: [[500, 200], [500, 400]], w: 7}
+  - {type: line, pts: [[100, 300], [300, 250], [500, 300]], w: 4, col: red}
+  - {type: line, pts: [[100, 300], [300, 350], [500, 300]], w: 4, col: red}
+  - {type: line, pts: [[100, 300], [300, 300], [500, 300]], w: 2.2}
+  - {type: sound, at: [300, 300], ang: -90, span: 60, n: 2, r0: 70, step: 24, w: 4}
+  - {type: sound, at: [300, 300], ang: 90, span: 60, n: 2, r0: 70, step: 24, w: 4}
