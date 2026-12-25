@@ -1,0 +1,12 @@
+id: reside
+kind: word
+root: sed
+chain: 坐下来不再离开 → 在这里住下 → 居住
+idea: 人坐在自家门前的椅子上，屋顶冒着炊烟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [400, 466], scale: 2.0}
+  - {type: chair, at: [180, 400], scale: 1.1}
+  - {type: person, hip: [184, 380], face: right, mood: happy, hands: {r: [230, 370], l: [220, 380]}, feet: {l: [250, 466], r: [266, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: line, pts: [[440, 200], [460, 160], [440, 120], [460, 80]], w: 3}
+  - {type: heart, at: [130, 200], r: 18}

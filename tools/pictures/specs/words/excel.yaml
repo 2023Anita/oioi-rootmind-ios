@@ -1,0 +1,12 @@
+id: excel
+kind: word
+chain: 突出出来 → 高出别人一大截 → 擅长；胜过
+idea: 一排柱子里有一根高高冲出，顶上一颗星
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: box, at: [90, 400], size: [70, 80], depth: 0, faces: {front: sky}}
+  - {type: box, at: [180, 380], size: [70, 100], depth: 0, faces: {front: sky}}
+  - {type: box, at: [270, 160], size: [70, 320], depth: 0, faces: {front: red}}
+  - {type: box, at: [360, 390], size: [70, 90], depth: 0, faces: {front: sky}}
+  - {type: box, at: [450, 410], size: [70, 70], depth: 0, faces: {front: sky}}
+  - {type: star, at: [305, 110], r: 30, col: gold}

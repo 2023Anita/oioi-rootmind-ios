@@ -1,0 +1,11 @@
+id: deprive
+kind: word
+root: priv
+chain: 把属于你的拿掉 → 手里空了 → 剥夺
+idea: 一只大手从孩子手里夺走了面包
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [200, 400], scale: 0.8, face: right, mood: sad, hands: {r: [260, 340], l: [170, 430]}, feet: {l: [186, 466], r: [214, 466]}}
+  - {type: bread, at: [400, 220], scale: 0.9}
+  - {type: hand, at: [470, 180], scale: 1.1, ang: -100, curl: 0.6}
+  - {type: dashes, pts: [[280, 330], [370, 240]], col: red, head: 12}

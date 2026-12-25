@@ -1,0 +1,12 @@
+id: crumble
+kind: word
+chain: 碎成碎屑 → 一块块往下掉 → 崩塌；破碎
+idea: 一根石柱顶上裂开，碎块一块块往下掉
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: pillar, at: [260, 330], scale: 2.0}
+  - {type: stone, at: [400, 260], r: 20}
+  - {type: stone, at: [430, 360], r: 14}
+  - {type: stone, at: [390, 460], r: 18}
+  - {type: pile, at: [440, 470], scale: 0.7, rows: 2, r: 10, col: gold}
+  - {type: motion, at: [400, 220], ang: -90, n: 2, len: 20, gap: 10}

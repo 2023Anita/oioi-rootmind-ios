@@ -1,0 +1,11 @@
+id: creed
+kind: word
+root: cred
+chain: 我相信的话 → 一条条立为准则 → 信条
+idea: 人一手按胸，望着墙上挂着的卷轴，那是他信守的准则
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: scroll, at: [380, 220], scale: 1.8}
+  - {type: person, hip: [160, 380], face: right, look: -20, mood: calm, hands: {r: [170, 270], l: [120, 420]}, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: heart, at: [176, 270], r: 14}
+  - {type: dashes, pts: [[220, 230], [290, 220]], col: red, head: 10}

@@ -1,0 +1,11 @@
+id: detain
+kind: word
+root: tain
+chain: 握住不让离开 → 被扣在原地 → 扣留
+idea: 人想往门外走，被后面的人一把拉住胳膊
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [440, 260], size: [100, 210], open: 0.6}
+  - {type: person, name: a, hip: [330, 380], lean: 18, face: right, mood: strain, hands: {r: [400, 330], l: [260, 340]}, feet: {l: [300, 466], r: [380, 466]}}
+  - {type: person, hip: [160, 380], lean: -14, face: right, mood: calm, hands: {r: '@a.hand_l+[-6,4]', l: '@a.hand_l+[-10,10]'}, feet: {l: [120, 466], r: [190, 466]}, hat: ink}
+  - {type: effort, at: '@a.hand_l', r: 18, angles: [-120, -60, 60], len: 12, col: red}

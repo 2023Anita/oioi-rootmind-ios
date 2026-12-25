@@ -1,0 +1,11 @@
+id: dissect
+kind: word
+root: sect
+chain: 分开切 → 一层层剖开看 → 解剖；剖析
+idea: 刀把一条鱼从中间剖开，放大镜看里面的骨头
+items:
+  - {type: box, at: [100, 360], size: [400, 40], depth: 30, faces: {front: gold}}
+  - {type: fish, at: [300, 320], scale: 2.0}
+  - {type: dashes, pts: [[200, 320], [400, 320]], col: red}
+  - {type: knife, at: [440, 220], scale: 0.9, ang: 135}
+  - {type: magnifier, at: [150, 180], scale: 0.8}

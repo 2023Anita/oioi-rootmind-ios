@@ -1,0 +1,11 @@
+id: dread
+kind: word
+chain: 害怕 → 还没碰上就发怵 → 惧怕；恐惧
+idea: 人躲在树后发抖，远处乌云下有狼的影子
+items:
+  - {type: cloud, at: [440, 100], scale: 1.4, dark: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wolf, at: [460, 430], scale: 1.0}
+  - {type: tree, at: [220, 330], scale: 1.6}
+  - {type: person, hip: [160, 390], scale: 0.85, face: right, mood: surprise, hands: {r: [200, 330], l: [140, 330]}, feet: {l: [146, 466], r: [176, 466]}}
+  - {type: effort, at: [150, 260], r: 40, angles: [180, 200, 160, 0, 20, -20], len: 10, col: ink}

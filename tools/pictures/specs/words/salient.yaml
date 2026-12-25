@@ -1,0 +1,14 @@
+id: salient
+kind: word
+root: sal
+chain: 跳出来的 → 一眼就看见 → 显著的；突出的
+idea: 一排平躺的方块里，一个红方块高高跳出来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 420], size: [70, 50], depth: 0, faces: {front: sky}}
+  - {type: box, at: [150, 420], size: [70, 50], depth: 0, faces: {front: sky}}
+  - {type: box, at: [380, 420], size: [70, 50], depth: 0, faces: {front: sky}}
+  - {type: box, at: [470, 420], size: [70, 50], depth: 0, faces: {front: sky}}
+  - {type: box, at: [265, 180], size: [70, 50], depth: 0, faces: {front: red}}
+  - {type: dashes, pts: [[300, 440], [300, 250]], col: red, head: 12}
+  - {type: motion, at: [300, 150], ang: -90, n: 3, len: 20, gap: 14}

@@ -1,0 +1,11 @@
+id: crave
+kind: word
+chain: 一直要 → 馋得不得了 → 渴望
+idea: 沙漠里口干的人朝远处的一壶水爬过去，伸长了手
+items:
+  - {type: sun, at: [480, 90], scale: 0.9}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [200, 444], lean: 80, face: right, mood: strain, hands: {r: [330, 440], l: [260, 456]}, feet: {l: [100, 466], r: [110, 460]}}
+  - {type: jug, at: [450, 410], scale: 1.0, level: 0.8}
+  - {type: heart, at: [450, 300], r: 20}
+  - {type: dashes, pts: [[340, 420], [400, 400]], col: red, head: 10}

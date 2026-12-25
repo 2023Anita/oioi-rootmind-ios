@@ -1,0 +1,11 @@
+id: loom
+kind: word
+chain: 雾里冒出大黑影 → 越来越近 → 隐约出现；逼近
+idea: 小人面前，一座巨大的阴影从雾里压过来
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: mountain, at: [380, 360], scale: 3.0}
+  - {type: wash, pts: [[200, 120], [580, 120], [580, 470], [200, 470]], col: ink, opacity: 0.25}
+  - {type: wash, pts: [[40, 380], [560, 380], [560, 470], [40, 470]], col: paper, opacity: 0.7}
+  - {type: person, hip: [110, 420], scale: 0.6, face: right, mood: surprise, feet: {l: [100, 476], r: [120, 476]}}
+  - {type: bold_arrow, pts: [[360, 200], [240, 260]], width: 16, col: red}

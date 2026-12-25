@@ -1,0 +1,12 @@
+id: contention
+kind: word
+root: tend
+chain: 双方一起拉扯 → 争个不停 → 争论；论点
+idea: 两个人拔河抢一面旗，中间的绳子绷得紧紧的
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [130, 380], lean: -25, face: right, mood: strain, hands: {r: [210, 330], l: [200, 340]}, feet: {l: [80, 466], r: [160, 466]}}
+  - {type: person, name: b, hip: [470, 380], lean: 25, face: left, mood: strain, hands: {r: [390, 330], l: [400, 340]}, feet: {l: [520, 466], r: [440, 466]}}
+  - {type: rope, pts: ['@a.hand_r', '@b.hand_r'], thick: 4}
+  - {type: flag, at: [310, 300], scale: 0.5, col: red}
+  - {type: bubble, at: [300, 140], rx: 60, ry: 40, kind: speech, tail: [300, 200], fill: red, dots: [[280, 140], [300, 140], [320, 140]]}

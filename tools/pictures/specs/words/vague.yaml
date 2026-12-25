@@ -1,0 +1,12 @@
+id: vague
+kind: word
+chain: 思路飘来飘去 → 看不清轮廓 → 模糊的
+idea: 雾里的人脑中是一团乱飘的虚线，远处房子只剩模糊影子
+items:
+  - {type: house, at: [430, 400], scale: 1.4}
+  - {type: wash, pts: [[300, 150], [580, 150], [580, 420], [300, 420]], col: paper, opacity: 0.75}
+  - {type: wash, pts: [[40, 200], [560, 200], [560, 470], [40, 470]], col: sky, opacity: 0.25}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [170, 380], face: right, mood: think, hands: {r: [200, 290], l: [130, 420]}, feet: {l: [150, 466], r: [190, 466]}, bend: {r_arm: 1}}
+  - {type: bubble, at: [220, 120], rx: 90, ry: 60, kind: thought, tail: [180, 230], fill: gold}
+  - {type: dashes, pts: [[160, 120], [190, 90], [210, 140], [240, 100], [270, 140], [280, 110]], col: ink}

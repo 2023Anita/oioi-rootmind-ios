@@ -1,0 +1,9 @@
+id: tender
+kind: word
+chain: 柔软的 → 轻轻托着怕碰坏 → 温柔的；嫩的
+idea: 一只手轻轻托着刚破壳的小鸡，生怕碰坏，上面一颗心
+items:
+  - {type: hand, at: [300, 400], scale: 1.6, ang: 80, curl: 0.45}
+  - {type: egg, at: [215, 318], scale: 1.6}
+  - {type: effort, at: [215, 300], r: 76, angles: [-150, -120, -60, -30], len: 12, col: gold}
+  - {type: heart, at: [300, 150], r: 26}

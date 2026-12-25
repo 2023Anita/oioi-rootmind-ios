@@ -1,0 +1,11 @@
+id: viable
+kind: word
+chain: 能活下去 → 种子真的发了芽 → 可行的；能存活的
+idea: 一排种子里有一颗冒出了健康的绿芽，阳光照着
+items:
+  - {type: ground, y: 450, x: [40, 560]}
+  - {type: sprout, at: [300, 446], scale: 1.6, stage: 2}
+  - {type: sprout, at: [140, 446], scale: 0.8, stage: 0, seed: true}
+  - {type: sprout, at: [460, 446], scale: 0.8, stage: 0, seed: true}
+  - {type: sun, at: [470, 110], scale: 0.8}
+  - {type: heart, at: [300, 170], r: 18}

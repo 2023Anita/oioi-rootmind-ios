@@ -1,0 +1,11 @@
+id: bliss
+kind: word
+chain: 快活到顶 → 飘在云上 → 极乐；狂喜
+idea: 人闭着眼躺在一朵大云上，周围冒着星星和心
+items:
+  - {type: cloud, at: [300, 360], scale: 3.0}
+  - {type: person, hip: [320, 300], lean: 90, face: right, mood: happy, hands: {r: [380, 260], l: [360, 270]}, feet: {l: [220, 316], r: [230, 312]}}
+  - {type: heart, at: [180, 170], r: 20}
+  - {type: star, at: [420, 150], r: 16, col: gold}
+  - {type: heart, at: [480, 220], r: 14}
+  - {type: sun, at: [300, 90], scale: 0.6}

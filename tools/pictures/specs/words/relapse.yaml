@@ -1,0 +1,11 @@
+id: relapse
+kind: word
+root: laps
+chain: 又滑回去 → 好了又犯 → 复发；重犯
+idea: 人爬上坡又顺着滑梯滑回了原点
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: stairs, at: [180, 380], n: 5, step: [40, 40]}
+  - {type: line, pts: [[280, 280], [360, 380], [460, 470]], w: 6, col: red}
+  - {type: person, hip: [420, 420], lean: -50, face: right, mood: sad, hands: {r: [380, 380], l: [370, 390]}, feet: {l: [470, 470], r: [490, 466]}}
+  - {type: bold_arrow, pts: [[520, 400], [540, 300], [400, 220]], width: 10, col: ink}

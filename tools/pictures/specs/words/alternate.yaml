@@ -1,0 +1,13 @@
+id: alternate
+kind: word
+root: alter
+chain: 这个、另一个 → 轮着来 → 交替；轮流的
+idea: 太阳和月亮在一条弧线上一个接一个轮流升起
+items:
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: orbit, at: [300, 440], rx: 220, ry: 220, a0: 180, a1: 360, col: ink}
+  - {type: sun, at: [120, 300], scale: 0.7}
+  - {type: moon, at: [300, 220], scale: 0.7}
+  - {type: sun, at: [480, 300], scale: 0.7}
+  - {type: arrow, pts: [[180, 250], [240, 220]], col: red, w: 4}
+  - {type: arrow, pts: [[360, 220], [420, 250]], col: red, w: 4}

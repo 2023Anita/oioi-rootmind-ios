@@ -1,0 +1,13 @@
+id: distract
+kind: word
+root: tract
+chain: 注意力被拉到别处 → 书看不进去 → 分散注意力
+idea: 读书的人头被窗外飞过的小鸟拽了过去，书掉在一边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [150, 400], scale: 1.0}
+  - {type: person, name: p, hip: [160, 370], face: right, look: -40, mood: surprise, hands: {r: [240, 360], l: [230, 366]}, feet: {l: [240, 466], r: [256, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: book, at: [270, 350], scale: 0.7, ang: 20}
+  - {type: rope, pts: ['@p.head+[16,-10]', [300, 180], [430, 140]], thick: 4, col: red}
+  - {type: bird, at: [460, 130], scale: 0.9}
+  - {type: motion, at: [520, 130], ang: 0, n: 3, len: 30, gap: 12}

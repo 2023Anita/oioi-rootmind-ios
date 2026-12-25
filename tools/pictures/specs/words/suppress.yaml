@@ -1,0 +1,13 @@
+id: suppress
+kind: word
+root: press
+chain: 死死压在底下 → 冒不出来 → 压制
+idea: 一只大手按住箱盖，里面的球拼命往外顶
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: box, at: [180, 310], size: [240, 170], depth: 30, faces: {front: gold}}
+  - {type: ball, at: [240, 300], r: 22, col: red}
+  - {type: ball, at: [300, 296], r: 22}
+  - {type: ball, at: [360, 300], r: 22, col: red}
+  - {type: hand, at: [310, 200], scale: 1.5, ang: 180, curl: 0.1}
+  - {type: arrow, pts: [[470, 140], [470, 290]], col: red, w: 6}

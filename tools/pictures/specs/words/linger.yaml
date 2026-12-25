@@ -1,0 +1,11 @@
+id: linger
+kind: word
+chain: 拖得很长 → 舍不得走 → 逗留；徘徊
+idea: 夕阳下的人走到门口又回头，脚印在门前绕来绕去
+items:
+  - {type: sun, at: [460, 400], scale: 1.2, half: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [90, 250], size: [100, 220], open: 0.5}
+  - {type: person, hip: [280, 380], face: left, look: 20, mood: sad, feet: {l: [260, 466], r: [300, 466]}}
+  - {type: dashes, pts: [[360, 450], [420, 430], [380, 400], [330, 430], [380, 460]], col: red}
+  - {type: clock, at: [300, 120], scale: 0.6}

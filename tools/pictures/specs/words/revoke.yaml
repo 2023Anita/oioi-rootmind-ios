@@ -1,0 +1,14 @@
+id: revoke
+kind: word
+root: voc
+chain: 把发出去的命令叫回来 → 不算数 → 撤销
+idea: 拿喇叭的人把飞出去的纸飞机喊了回来，纸上打红叉
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: person, name: p, hip: [140, 380], face: right, mood: shout, hands: {r: [200, 300], l: [190, 310]}, feet: {l: [120, 476], r: [160, 476]}}
+  - {type: megaphone, at: '@p.hand_r+[30,-10]', scale: 0.6}
+  - {type: dashes, pts: [[260, 260], [470, 150], [520, 250], [380, 300]], col: red, head: 14}
+  - {type: paper_plane, at: [470, 150], scale: 1.0, ang: 10}
+  - {type: paper, at: [330, 400], scale: 1.0, lines: 3}
+  - {type: line, pts: [[300, 360], [360, 440]], w: 6, col: red}
+  - {type: line, pts: [[360, 360], [300, 440]], w: 6, col: red}

@@ -1,0 +1,10 @@
+id: equivocal
+kind: word
+root: voc
+chain: 两种说法一样响 → 听不出倾向 → 模棱两可
+idea: 人摊着手，左右两个对话框一样大，下面的跷跷板纹丝不动
+items:
+  - {type: seesaw, at: [300, 480], scale: 2.2, tilt: 0}
+  - {type: person, hip: [300, 330], face: front, mood: think, hands: {r: [380, 250], l: [220, 250]}, feet: {l: [280, 420], r: [320, 420]}}
+  - {type: bubble, at: [120, 140], rx: 70, ry: 48, kind: speech, tail: [220, 220], fill: gold, dots: [[100, 140], [120, 140], [140, 140]]}
+  - {type: bubble, at: [480, 140], rx: 70, ry: 48, kind: speech, tail: [380, 220], fill: gold, dots: [[460, 140], [480, 140], [500, 140]]}

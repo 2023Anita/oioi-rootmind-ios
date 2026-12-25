@@ -1,0 +1,12 @@
+id: inert
+kind: word
+chain: 懒得动 → 怎么碰都没反应 → 惰性的；不动的
+idea: 别的球都在滚动，一块石头一动不动躺着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ball, at: [100, 440], r: 28, col: red}
+  - {type: motion, at: [60, 440], ang: 180, n: 2, len: 20, gap: 10}
+  - {type: ball, at: [200, 440], r: 28, col: gold}
+  - {type: motion, at: [160, 440], ang: 180, n: 2, len: 20, gap: 10}
+  - {type: stone, at: [400, 420], r: 50}
+  - {type: dashes, pts: [[260, 440], [340, 440]], col: ink, head: 10}

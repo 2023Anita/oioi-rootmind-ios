@@ -1,0 +1,12 @@
+id: contagious
+kind: word
+root: tact
+chain: 碰一下就染上 → 一个传一个 → 传染的
+idea: 一排人手搭肩，红点从第一个传到最后一个
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [110, 380], scale: 0.8, face: right, mood: sad, hands: {r: [200, 320], l: [80, 420]}, feet: {l: [96, 466], r: [124, 466]}, head_wash: red}
+  - {type: person, hip: [240, 380], scale: 0.8, face: right, mood: sad, hands: {r: [330, 320], l: [210, 420]}, feet: {l: [226, 466], r: [254, 466]}, head_wash: red}
+  - {type: person, hip: [370, 380], scale: 0.8, face: right, mood: surprise, hands: {r: [460, 320], l: [340, 420]}, feet: {l: [356, 466], r: [384, 466]}, head_wash: red}
+  - {type: person, hip: [500, 380], scale: 0.8, face: left, mood: calm, feet: {l: [486, 466], r: [514, 466]}}
+  - {type: dashes, pts: [[120, 180], [250, 160], [380, 180], [480, 200]], col: red, head: 12}

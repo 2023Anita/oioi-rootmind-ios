@@ -1,0 +1,9 @@
+id: obscure
+kind: word
+chain: 躲在黑暗里 → 看不清、没人知道 → 模糊的；鲜为人知的
+idea: 一颗星大半被乌云遮住，只露一角微光
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.18}
+  - {type: star, at: [320, 260], r: 70, col: gold}
+  - {type: cloud, at: [300, 300], scale: 2.6, dark: true}
+  - {type: magnifier, at: [140, 450], scale: 0.9}

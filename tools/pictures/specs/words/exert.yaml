@@ -1,0 +1,10 @@
+id: exert
+kind: word
+root: sert
+chain: 把力气伸出来 → 用尽全力 → 施加；尽力
+idea: 人咬牙拉开一张硬弓，青筋暴起
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 370], face: right, mood: strain, hands: {r: [420, 270], l: [230, 270]}, feet: {l: [260, 466], r: [340, 466]}}
+  - {type: bow, at: [420, 270], scale: 1.4, arrow: true}
+  - {type: effort, at: [300, 200], r: 50, angles: [-150, -110, -70, -30], len: 16, col: red}

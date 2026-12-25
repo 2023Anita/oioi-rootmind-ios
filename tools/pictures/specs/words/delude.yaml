@@ -1,0 +1,12 @@
+id: delude
+kind: word
+root: lud
+chain: 往坏处戏弄人 → 让他信了假的 → 欺骗；迷惑
+idea: 人对着镜子里的假金币伸手，镜子外面其实什么也没有
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: mirror, at: [400, 320], scale: 1.6}
+  - {type: coin_face, at: [400, 320], scale: 0.6}
+  - {type: person, hip: [180, 380], lean: 10, face: right, mood: happy, hands: {r: [300, 320], l: [150, 420]}, feet: {l: [160, 466], r: [200, 466]}}
+  - {type: orbit, at: [230, 150], rx: 40, ry: 16, col: gold}
+  - {type: dashes, pts: [[330, 440], [470, 440]], col: red}

@@ -1,0 +1,14 @@
+id: momentous
+kind: word
+root: mov
+chain: 有推动力、有分量 → 一推改变大局 → 重大的
+idea: 一只手轻推第一块骨牌，后面一大排连同巨石都要倒
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hand, at: [70, 330], scale: 0.7, ang: 90}
+  - {type: domino, at: [120, 400], scale: 0.6, ang: 15}
+  - {type: domino, at: [190, 390], scale: 0.8}
+  - {type: domino, at: [270, 370], scale: 1.0}
+  - {type: domino, at: [370, 340], scale: 1.3}
+  - {type: stone, at: [490, 380], r: 80}
+  - {type: arrow, pts: [[150, 200], [450, 200]], col: red, w: 6}

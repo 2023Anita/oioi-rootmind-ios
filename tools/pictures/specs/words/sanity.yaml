@@ -1,0 +1,11 @@
+id: sanity
+kind: word
+chain: 健康的头脑 → 想法清楚、不发疯 → 理智；神志正常
+idea: 一团乱线进入人脑后被理成了一根整齐的直线
+items:
+  - {type: dashes, pts: [[60, 200], [100, 150], [80, 250], [140, 180], [120, 260], [180, 220]], col: red}
+  - {type: brain, at: [300, 230], scale: 1.2}
+  - {type: line, pts: [[400, 230], [540, 230]], w: 5, col: sky}
+  - {type: arrow, pts: [[190, 230], [230, 230]], col: ink, w: 4}
+  - {type: ground, y: 470, x: [200, 400]}
+  - {type: person, hip: [300, 410], scale: 0.6, face: front, mood: calm, feet: {l: [290, 466], r: [310, 466]}}

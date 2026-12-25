@@ -1,0 +1,11 @@
+id: prelude
+kind: word
+root: lud
+chain: 正戏前先奏一段 → 序曲响起 → 前奏；序幕
+idea: 幕布还没拉开，台前一人先吹起小号，音符飘出
+items:
+  - {type: curtain, at: [380, 250], scale: 1.7, open: 0}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [110, 390], face: right, mood: happy, hands: {r: [170, 300], l: [160, 310]}, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: trumpet, at: [210, 300], scale: 0.7}
+  - {type: note, at: [190, 180], scale: 0.6}

@@ -1,0 +1,449 @@
+id: alternate
+chain: 这个、另一个 → 轮着来 → 交替；轮流的
+idea: 太阳和月亮在一条弧线上一个接一个轮流升起
+items:
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: orbit, at: [300, 440], rx: 220, ry: 220, a0: 180, a1: 360, col: ink}
+  - {type: sun, at: [120, 300], scale: 0.7}
+  - {type: moon, at: [300, 220], scale: 0.7}
+  - {type: sun, at: [480, 300], scale: 0.7}
+  - {type: arrow, pts: [[180, 250], [240, 220]], col: red, w: 4}
+  - {type: arrow, pts: [[360, 220], [420, 250]], col: red, w: 4}
+---
+id: exhaustive
+chain: 把井水汲干 → 一点不剩地找遍 → 详尽的；彻底的
+idea: 人把井里的水一桶桶全打了上来，井底露出了干泥
+items:
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: well, at: [300, 380], scale: 1.6}
+  - {type: person, hip: [140, 350], lean: -10, face: right, mood: strain, hands: {r: [220, 300], l: [210, 310]}, feet: {l: [110, 436], r: [170, 436]}}
+  - {type: jug, at: [460, 410], scale: 0.6, level: 0.8}
+  - {type: jug, at: [520, 410], scale: 0.6, level: 0.8}
+  - {type: jug, at: [490, 350], scale: 0.6, level: 0.8}
+  - {type: drop, at: [300, 500], scale: 0.3, col: gold}
+---
+id: momentous
+chain: 有推动力、有分量 → 一推改变大局 → 重大的
+idea: 一只手轻推第一块骨牌，后面一大排连同巨石都要倒
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hand, at: [70, 330], scale: 0.7, ang: 90}
+  - {type: domino, at: [120, 400], scale: 0.6, ang: 15}
+  - {type: domino, at: [190, 390], scale: 0.8}
+  - {type: domino, at: [270, 370], scale: 1.0}
+  - {type: domino, at: [370, 340], scale: 1.3}
+  - {type: stone, at: [490, 380], r: 80}
+  - {type: arrow, pts: [[150, 200], [450, 200]], col: red, w: 6}
+---
+id: ambivalent
+chain: 两边都有力量 → 心被两头拉扯 → 心情矛盾的
+idea: 一个人被左右两根绳子同时拉着，一边是红心一边是蓝心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: think, hands: {r: [400, 300], l: [200, 300]}, feet: {l: [280, 466], r: [320, 466]}}
+  - {type: rope, pts: ["@p.hand_r", [520, 300]], thick: 4}
+  - {type: rope, pts: ["@p.hand_l", [80, 300]], thick: 4}
+  - {type: heart, at: [530, 260], r: 26, col: red}
+  - {type: heart, at: [70, 260], r: 26, col: sky}
+  - {type: effort, at: "@p.head", r: 36, angles: [-60, -120], len: 12, col: ink}
+---
+id: propensity
+chain: 向前倾着悬在那 → 总往一边偏 → 倾向；癖好
+idea: 一排灯泡都正着，只有一盏老往糖罐那边歪
+items:
+  - {type: line, pts: [[60, 100], [540, 100]], w: 4}
+  - {type: line, pts: [[150, 100], [150, 200]], w: 3}
+  - {type: bulb, at: [150, 230], scale: 0.6}
+  - {type: line, pts: [[300, 100], [360, 210]], w: 3}
+  - {type: bulb, at: [375, 240], scale: 0.6, ang: -30, on: true}
+  - {type: jug, at: [460, 420], scale: 1.2, level: 0.8}
+  - {type: dashes, pts: [[390, 290], [440, 350]], col: red, head: 10}
+  - {type: ground, y: 480, x: [60, 540]}
+---
+id: deference
+chain: 把决定权让给别人 → 退后一步请对方先 → 尊重；顺从
+idea: 门口一个人侧身鞠躬，伸手请老人先走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [420, 250], size: [110, 220], open: 0.8}
+  - {type: person, hip: [200, 380], lean: 30, face: right, mood: happy, hands: {r: [300, 360], l: [170, 400]}, feet: {l: [170, 466], r: [220, 466]}}
+  - {type: person, name: o, hip: [360, 380], face: right, mood: happy, hands: {r: [380, 420], l: [330, 420]}, feet: {l: [340, 466], r: [380, 466]}, beard: true}
+  - {type: cane, at: "@o.hand_r", to: [400, 468]}
+---
+id: incite
+chain: 催动起来 → 煽风点火 → 煽动；激起
+idea: 一个人朝火堆猛扇扇子，火苗腾地窜高
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fire, at: [400, 400], scale: 1.6, logs: true}
+  - {type: person, name: p, hip: [170, 380], face: right, mood: shout, hands: {r: [260, 330], l: [110, 420]}, feet: {l: [150, 466], r: [190, 466]}}
+  - {type: fan, at: "@p.hand_r+[30,0]", scale: 0.8, ang: 90}
+  - {type: motion, at: [330, 320], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[400, 230], [400, 120]], col: red, w: 5}
+---
+id: repute
+chain: 大家反复估量 → 心里公认的看法 → 名声；声誉
+idea: 一群人头顶的想法泡里都是同一个人的笑脸星星
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: crowd, at: [300, 460], scale: 1.2, n: 5, rows: 1, gap: 90}
+  - {type: bubble, at: [150, 220], rx: 50, ry: 36, kind: thought, tail: [130, 330], fill: gold}
+  - {type: star, at: [150, 220], r: 18, col: gold}
+  - {type: bubble, at: [300, 170], rx: 50, ry: 36, kind: thought, tail: [300, 330], fill: gold}
+  - {type: star, at: [300, 170], r: 18, col: gold}
+  - {type: bubble, at: [450, 220], rx: 50, ry: 36, kind: thought, tail: [470, 330], fill: gold}
+  - {type: star, at: [450, 220], r: 18, col: gold}
+---
+id: appraise
+chain: 给它定个价 → 仔细估量 → 评估；鉴定
+idea: 鉴定师拿放大镜看一只花瓶，旁边挂着价签
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: jug, at: [380, 380], scale: 1.6, level: 0}
+  - {type: tag, at: [490, 260], scale: 0.9}
+  - {type: person, name: p, hip: [160, 380], lean: 10, face: right, mood: think, hands: {r: [270, 330], l: [120, 420]}, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: magnifier, at: "@p.hand_r+[30,-10]", scale: 0.8}
+  - {type: coin, at: [500, 450], scale: 0.5, stack: 3}
+---
+id: inept
+chain: 不合适 → 怎么做都别扭 → 无能的；笨拙的
+idea: 人拿钉子当锤子用，越敲越乱，碎屑四散
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 380], face: right, mood: surprise, hands: {r: [290, 340], l: [270, 410]}, feet: {l: [180, 466], r: [220, 466]}}
+  - {type: hammer, at: [330, 430], scale: 0.8, ang: 180}
+  - {type: nail, at: [400, 440], scale: 0.7, ang: 70}
+  - {type: nail, at: [460, 450], scale: 0.7, ang: -40}
+  - {type: effort, at: "@p.head", r: 34, angles: [-60, -30, 0], len: 12, col: red}
+  - {type: line, pts: [[300, 320], [330, 290]], w: 4, col: red}
+  - {type: line, pts: [[330, 320], [300, 290]], w: 4, col: red}
+---
+id: seduce
+chain: 领到一旁 → 用好处勾引走偏 → 引诱；吸引
+idea: 一个人举着闪亮的宝石，把路上的人往岔路小道引
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[40, 500], [560, 500]], w: 3}
+  - {type: dashes, pts: [[230, 500], [300, 540], [420, 560]], col: red, head: 10}
+  - {type: person, hip: [420, 380], face: left, mood: happy, hands: {r: [360, 300], l: [450, 420]}, feet: {l: [400, 466], r: [440, 466]}, hat: red}
+  - {type: gem, at: [340, 280], scale: 0.6, col: gold}
+  - {type: person, hip: [230, 390], scale: 0.8, face: right, mood: happy, feet: {l: [216, 466], r: [244, 466]}}
+  - {type: dashes, pts: [[260, 330], [330, 290]], col: red, head: 10}
+---
+id: aversion
+chain: 转身离开 → 一看就想躲 → 厌恶
+idea: 人捂着鼻子转身走开，背后是冒着臭气的垃圾
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sack, at: [430, 410], scale: 1.3}
+  - {type: line, pts: [[410, 330], [430, 300], [410, 270], [430, 240]], w: 3, col: sage}
+  - {type: line, pts: [[450, 330], [470, 300], [450, 270]], w: 3, col: sage}
+  - {type: person, hip: [200, 380], face: left, look: 10, mood: sad, hands: {r: [180, 280], l: [160, 284]}, feet: {l: [180, 466], r: [220, 466]}}
+  - {type: bold_arrow, pts: [[270, 200], [160, 200]], width: 12, col: red}
+---
+id: compulsive
+chain: 被一股力推着 → 忍不住一遍遍做 → 强迫性的；难以抗拒的
+idea: 一个人反复去拉门锁，身后有一只看不见的大手在推他
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [420, 250], size: [110, 220], open: 0}
+  - {type: lock, at: [440, 360], scale: 0.5}
+  - {type: person, hip: [330, 380], lean: 10, face: right, mood: strain, hands: {r: [430, 360], l: [300, 410]}, feet: {l: [310, 466], r: [350, 466]}}
+  - {type: hand, at: [200, 330], scale: 1.0, ang: 90}
+  - {type: orbit, at: [380, 200], rx: 60, ry: 30, col: red}
+---
+id: collusion
+chain: 一起玩把戏 → 背地里串通 → 共谋；勾结
+idea: 两个人在桌下偷偷握手，桌上还装作互不认识
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [180, 300], size: [240, 30], depth: 0, faces: {front: gold}}
+  - {type: line, pts: [[200, 330], [200, 470]], w: 5}
+  - {type: line, pts: [[400, 330], [400, 470]], w: 5}
+  - {type: person, hip: [120, 380], face: left, mood: calm, hands: {r: [290, 400], l: [90, 420]}, feet: {l: [100, 466], r: [140, 466]}}
+  - {type: person, hip: [480, 380], face: right, mood: calm, hands: {r: [310, 400], l: [510, 420]}, feet: {l: [460, 466], r: [500, 466]}}
+  - {type: effort, at: [300, 400], r: 20, angles: [60, 90, 120], len: 12, col: red}
+---
+id: discord
+chain: 心不在一起 → 各弹各的调 → 不和；不协调
+idea: 两个人背对背，一个敲鼓一个吹号，音符乱飞
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [200, 380], face: left, mood: angry, hands: {r: [140, 330], l: [130, 340]}, feet: {l: [180, 466], r: [220, 466]}}
+  - {type: drum, at: [110, 400], scale: 0.8}
+  - {type: person, name: b, hip: [400, 380], face: right, mood: angry, hands: {r: [460, 290], l: [450, 300]}, feet: {l: [380, 466], r: [420, 466]}}
+  - {type: trumpet, at: [490, 280], scale: 0.7}
+  - {type: note, at: [250, 160], scale: 0.6}
+  - {type: note, at: [360, 120], scale: 0.6, ang: 30}
+  - {type: bolt, at: [300, 220], scale: 0.4}
+---
+id: diverge
+chain: 往两边偏 → 越走越远 → 分歧；分开
+idea: 一条路分成两条，两个人各走一边，越分越开
+items:
+  - {type: line, pts: [[300, 560], [300, 380], [120, 120]], w: 5}
+  - {type: line, pts: [[300, 380], [480, 120]], w: 5}
+  - {type: person, hip: [190, 250], scale: 0.6, face: left, mood: calm, feet: {l: [180, 306], r: [200, 306]}}
+  - {type: person, hip: [410, 250], scale: 0.6, face: right, mood: calm, feet: {l: [400, 306], r: [420, 306]}}
+  - {type: arrow, pts: [[260, 420], [140, 300]], col: red, w: 4}
+  - {type: arrow, pts: [[340, 420], [460, 300]], col: red, w: 4}
+---
+id: extort
+chain: 硬拧出来 → 逼着交出钱 → 敲诈；勒索
+idea: 一只大手攥住钱袋使劲拧，硬币被挤得往下掉
+items:
+  - {type: moneybag, at: [300, 280], scale: 1.6}
+  - {type: hand, at: [300, 200], scale: 1.2, ang: 180, curl: 0.8}
+  - {type: bold_arrow, pts: [[160, 220], [200, 150], [260, 130]], width: 10, col: red}
+  - {type: coin_face, at: [270, 440], scale: 0.4}
+  - {type: coin_face, at: [330, 480], scale: 0.4}
+  - {type: motion, at: [300, 400], ang: 90, n: 2, len: 20, gap: 20}
+---
+id: figment
+chain: 捏塑出来的 → 脑子里编出来的 → 虚构的事物
+idea: 人在想法泡里捏出一个虚线画的怪物，现实中什么也没有
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [150, 380], face: right, mood: think, hands: {r: [190, 290], l: [110, 420]}, feet: {l: [130, 466], r: [170, 466]}, bend: {r_arm: 1}}
+  - {type: bubble, at: [380, 180], rx: 140, ry: 100, kind: thought, tail: [200, 260], fill: sky}
+  - {type: dashes, pts: [[320, 220], [330, 140], [380, 110], [440, 140], [450, 220], [320, 220]], col: ink}
+  - {type: eye, at: [385, 160], size: 26}
+  - {type: dashes, pts: [[400, 400], [520, 400]], col: red}
+---
+id: auspicious
+chain: 观鸟占吉凶 → 鸟儿成群飞来 → 吉利的
+idea: 晨光里一群鸟朝着太阳飞来，下面的人抬头微笑
+items:
+  - {type: sun, at: [460, 160], scale: 1.2}
+  - {type: bird, at: [200, 120], scale: 0.6}
+  - {type: bird, at: [280, 90], scale: 0.7}
+  - {type: bird, at: [330, 160], scale: 0.6}
+  - {type: bird, at: [240, 190], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [150, 390], face: right, look: -40, mood: happy, hands: {r: [220, 300], l: [110, 430]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: rainbow, at: [430, 470], scale: 1.0}
+---
+id: apathetic
+chain: 没有感情 → 什么都无所谓 → 冷漠的
+idea: 旁边有人摔倒喊救命，坐着的人面无表情盯着别处
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [160, 410], scale: 1.0}
+  - {type: person, hip: [166, 380], face: left, mood: calm, hands: {r: [210, 380], l: [200, 390]}, feet: {l: [100, 466], r: [86, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: person, hip: [430, 448], lean: 90, face: right, mood: shout, hands: {r: [480, 380], l: [400, 420]}, feet: {l: [330, 466], r: [340, 464]}}
+  - {type: sound, at: [490, 380], ang: -60, n: 3, r0: 14, step: 12, col: red}
+  - {type: thermometer, at: [300, 200], scale: 0.7, level: 0.05}
+---
+id: contingent
+chain: 碰到一起才有关联 → 要看那边怎么样 → 取决于…的
+idea: 一排多米诺骨牌，第二块倒不倒全看第一块
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: domino, at: [180, 370], scale: 1.2, ang: 25}
+  - {type: domino, at: [320, 360], scale: 1.2}
+  - {type: dashes, pts: [[230, 260], [300, 270]], col: red, head: 10}
+  - {type: bubble, at: [460, 150], rx: 50, ry: 36, kind: thought, tail: [380, 230], fill: gold, dots: [[450, 150], [470, 150]]}
+---
+id: eminent
+chain: 突出于外 → 高出众人一头 → 著名的；杰出的
+idea: 人群里有一个人站在高台上，比所有人都高出一截
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: crowd, at: [300, 460], scale: 1.0, n: 6, rows: 1, gap: 80}
+  - {type: box, at: [260, 300], size: [80, 140], depth: 0, faces: {front: gold}}
+  - {type: person, hip: [300, 220], face: front, mood: happy, feet: {l: [286, 296], r: [314, 296]}, scarf: red}
+  - {type: star, at: [300, 60], r: 20, col: gold}
+---
+id: renounce
+chain: 往回宣告 → 当众说不要了 → 放弃；宣布断绝
+idea: 人把王冠摘下放到地上，转身离开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [120, 400], size: [100, 70], depth: 0, faces: {front: red}}
+  - {type: crown, at: [170, 380], scale: 0.8}
+  - {type: person, hip: [380, 380], face: right, look: -10, mood: calm, hands: {r: [420, 420], l: [350, 300]}, feet: {l: [360, 466], r: [400, 466]}}
+  - {type: bold_arrow, pts: [[260, 250], [180, 330]], width: 10, col: red}
+  - {type: sound, at: [420, 250], ang: -30, n: 2, r0: 14, step: 12}
+---
+id: subvert
+chain: 从下面翻倒 → 暗中掀翻 → 颠覆；暗中破坏
+idea: 地下有人推，上面的高塔被从底下掀得倾倒
+items:
+  - {type: wash, pts: [[40, 380], [560, 380], [560, 540], [40, 540]], col: gold, opacity: 0.3}
+  - {type: ground, y: 380, x: [40, 560]}
+  - {type: blocks, at: [250, 380], size: [60, 50], cells: [[0,0],[1,0],[0,1],[1,1],[0,2],[1,2],[0,3],[1,3],[0,4]], cols: [sky]}
+  - {type: person, hip: [300, 470], scale: 0.7, face: front, mood: strain, hands: {r: [330, 390], l: [270, 390]}, feet: {l: [290, 530], r: [310, 530]}}
+  - {type: bold_arrow, pts: [[400, 300], [470, 200], [440, 120]], width: 12, col: red}
+---
+id: vanity
+chain: 空的 → 外面光鲜里面空 → 虚荣；徒劳
+idea: 人对着镜子照了又照，镜子里的自己戴满亮闪闪的饰品
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: mirror, at: [420, 330], scale: 1.6}
+  - {type: person, hip: [200, 380], face: right, mood: happy, hands: {r: [240, 290], l: [160, 300]}, feet: {l: [180, 466], r: [220, 466]}, hat: gold}
+  - {type: star, at: [420, 280], r: 16, col: gold}
+  - {type: gem, at: [400, 340], scale: 0.3, col: red}
+  - {type: bubble, at: [150, 140], rx: 50, ry: 36, kind: thought, tail: [190, 230], fill: paper}
+---
+id: vindicate
+chain: 用力宣称自己的权利 → 证据摆出来洗清 → 证明…正确；辩护
+idea: 法槌落下，原先头上画着红叉的人身上的叉被擦掉，换成一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: gavel, at: [450, 230], scale: 1.2}
+  - {type: person, hip: [220, 380], face: right, mood: happy, hands: {r: [300, 260], l: [140, 260]}, feet: {l: [200, 466], r: [240, 466]}}
+  - {type: dashes, pts: [[160, 120], [220, 180]], col: red}
+  - {type: dashes, pts: [[220, 120], [160, 180]], col: red}
+  - {type: star, at: [290, 140], r: 26, col: gold}
+  - {type: arrow, pts: [[230, 150], [260, 145]], col: ink, w: 4}
+---
+id: degenerate
+chain: 脱离了原来的种类 → 一代不如一代 → 退化；恶化
+idea: 从大树到小树到枯枝，箭头一路向下
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [110, 330], scale: 1.6}
+  - {type: tree, at: [300, 390], scale: 0.9}
+  - {type: line, pts: [[480, 466], [480, 400], [460, 380]], w: 4}
+  - {type: line, pts: [[480, 420], [500, 405]], w: 3}
+  - {type: arrow, pts: [[160, 160], [470, 330]], col: red, w: 5}
+---
+id: notorious
+chain: 人人都知道 → 坏名声传开 → 臭名昭著的
+idea: 墙上贴着通缉画像，下面的人都指指点点
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: paper, at: [300, 190], scale: 2.0, lines: 0}
+  - {type: person, hip: [300, 210], scale: 0.4, face: front, mood: angry, feet: {l: [294, 250], r: [306, 250]}, hat: ink}
+  - {type: crowd, at: [300, 460], scale: 1.1, n: 5, rows: 1, gap: 80}
+  - {type: hand, at: [140, 320], scale: 0.6, ang: 40, curl: 0.8}
+  - {type: hand, at: [460, 320], scale: 0.6, ang: -40, curl: 0.8}
+---
+id: elusive
+chain: 戏弄着溜出手心 → 怎么抓也抓不住 → 难以捉摸的
+idea: 一条鱼从伸出的手中滑走，只留下一串水花
+items:
+  - {type: hand, at: [200, 340], scale: 1.4, ang: 60, curl: 0.6}
+  - {type: fish, at: [420, 220], scale: 1.4, ang: -20}
+  - {type: dashes, pts: [[250, 300], [340, 230]], col: red, head: 10}
+  - {type: drops, pts: [[300, 240], [320, 280], [360, 300]], scale: 0.25}
+  - {type: motion, at: [500, 200], ang: -20, n: 3, len: 24, gap: 12}
+---
+id: tense
+chain: 拉伸到绷紧 → 一碰就要断 → 紧张的
+idea: 一根绳子被两边拉得笔直，中间快要断开，人屏住呼吸
+items:
+  - {type: rope, pts: [[60, 240], [540, 240]], thick: 6}
+  - {type: hand, at: [60, 240], scale: 0.8, ang: -90, curl: 0.8}
+  - {type: hand, at: [540, 240], scale: 0.8, ang: 90, curl: 0.8}
+  - {type: effort, at: [300, 240], r: 16, angles: [-90, 90, -60, 60], len: 14, col: red}
+  - {type: ground, y: 480, x: [200, 400]}
+  - {type: person, hip: [300, 410], scale: 0.7, face: front, mood: surprise, hands: {r: [330, 340], l: [270, 340]}, feet: {l: [290, 476], r: [310, 476]}}
+---
+id: legion
+chain: 挑选出来的兵 → 排成一大片 → 军团；大批
+idea: 一排排举着盾牌的士兵整齐站开，一眼望不到头
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: crowd, at: [300, 300], scale: 0.7, n: 8, rows: 1, gap: 60, cols: [sky]}
+  - {type: crowd, at: [300, 380], scale: 0.85, n: 7, rows: 1, gap: 72, cols: [red]}
+  - {type: crowd, at: [300, 470], scale: 1.0, n: 6, rows: 1, gap: 86, cols: [gold]}
+  - {type: flag, at: [80, 140], scale: 0.8, col: red}
+---
+id: faction
+chain: 一伙一起做事的人 → 抱成小团体 → 派系
+idea: 一大群人里分出几个各自围成圈的小团，各举各的旗
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: crowd, at: [150, 460], scale: 0.9, n: 3, rows: 1, gap: 44, cols: [red]}
+  - {type: crowd, at: [440, 460], scale: 0.9, n: 3, rows: 1, gap: 44, cols: [sky]}
+  - {type: flag, at: [180, 300], scale: 0.7, col: red}
+  - {type: flag, at: [470, 300], scale: 0.7, col: sky}
+  - {type: orbit, at: [150, 420], rx: 100, ry: 60, col: red}
+  - {type: orbit, at: [440, 420], rx: 100, ry: 60, col: ink}
+---
+id: enact
+chain: 使法案付诸行动 → 落槌生效 → 颁布；扮演
+idea: 法槌敲下，卷轴上的条文变成了路上竖起的路牌
+items:
+  - {type: scroll, at: [170, 200], scale: 1.4}
+  - {type: gavel, at: [170, 360], scale: 1.0}
+  - {type: bold_arrow, pts: [[260, 260], [360, 300]], width: 14, col: red}
+  - {type: ground, y: 470, x: [300, 560]}
+  - {type: signpost, at: [450, 380], scale: 1.2}
+  - {type: crowd, at: [450, 460], scale: 0.6, n: 3, rows: 1, gap: 40}
+---
+id: persistent
+chain: 从头到尾站着不退 → 风吹雨打都在 → 坚持的；持续的
+idea: 风雨中的人一直站着，钟走了一圈又一圈，他还在
+items:
+  - {type: cloud, at: [200, 90], scale: 1.4, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [300, 380], face: right, mood: strain, hands: {r: [340, 420], l: [260, 420]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: motion, at: [520, 300], ang: 180, n: 4, len: 40, gap: 18}
+  - {type: clock, at: [460, 150], scale: 0.6}
+  - {type: orbit, at: [460, 150], rx: 50, ry: 50, a0: -90, a1: 260, col: red}
+---
+id: contention
+chain: 双方一起拉扯 → 争个不停 → 争论；论点
+idea: 两个人拔河抢一面旗，中间的绳子绷得紧紧的
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [130, 380], lean: -25, face: right, mood: strain, hands: {r: [210, 330], l: [200, 340]}, feet: {l: [80, 466], r: [160, 466]}}
+  - {type: person, name: b, hip: [470, 380], lean: 25, face: left, mood: strain, hands: {r: [390, 330], l: [400, 340]}, feet: {l: [520, 466], r: [440, 466]}}
+  - {type: rope, pts: ["@a.hand_r", "@b.hand_r"], thick: 4}
+  - {type: flag, at: [310, 300], scale: 0.5, col: red}
+  - {type: bubble, at: [300, 140], rx: 60, ry: 40, kind: speech, tail: [300, 200], fill: red, dots: [[280, 140], [300, 140], [320, 140]]}
+---
+id: constrain
+chain: 全部勒紧 → 被框住动不了 → 限制；强迫
+idea: 一棵树被绳子一圈圈捆在架子里，只能长成方形
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: box, at: [200, 180], size: [200, 290], depth: 0, faces: {front: null}}
+  - {type: tree, at: [300, 300], scale: 1.6}
+  - {type: rope, pts: [[200, 240], [400, 240]], thick: 4, col: red}
+  - {type: rope, pts: [[200, 330], [400, 330]], thick: 4, col: red}
+  - {type: effort, at: [300, 280], r: 130, angles: [180, 0], len: 14, col: red}
+---
+id: intent
+chain: 心思伸向一处 → 盯紧目标 → 意图；专注的
+idea: 人眯着眼瞄准，视线笔直地伸向靶心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [130, 380], face: right, mood: think, hands: {r: [200, 300], l: [180, 310]}, feet: {l: [110, 466], r: [150, 466]}}
+  - {type: dashes, pts: [[180, 290], [440, 290]], col: red, head: 12}
+  - {type: target, at: [480, 290], scale: 1.0}
+  - {type: heart, at: [300, 200], r: 16}
+---
+id: aptitude
+chain: 适合做某事 → 一上手就会 → 天资；才能
+idea: 小孩第一次拿画笔，画架上已经画出漂亮的山和太阳
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [380, 370], scale: 1.4, picture: true}
+  - {type: person, name: p, hip: [200, 400], scale: 0.75, face: right, mood: happy, hands: {r: [300, 330], l: [170, 430]}, feet: {l: [186, 466], r: [214, 466]}}
+  - {type: brush, at: "@p.hand_r+[10,-14]", scale: 0.6, ang: 40}
+  - {type: star, at: [200, 180], r: 18, col: gold}
+---
+id: prelude
+chain: 正戏前先奏一段 → 序曲响起 → 前奏；序幕
+idea: 幕布还没拉开，台前一人先吹起小号，音符飘出
+items:
+  - {type: curtain, at: [380, 250], scale: 1.7, open: 0}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [110, 390], face: right, mood: happy, hands: {r: [170, 300], l: [160, 310]}, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: trumpet, at: [210, 300], scale: 0.7}
+  - {type: note, at: [190, 180], scale: 0.6}
+---
+id: delude
+chain: 往坏处戏弄人 → 让他信了假的 → 欺骗；迷惑
+idea: 人对着镜子里的假金币伸手，镜子外面其实什么也没有
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: mirror, at: [400, 320], scale: 1.6}
+  - {type: coin_face, at: [400, 320], scale: 0.6}
+  - {type: person, hip: [180, 380], lean: 10, face: right, mood: happy, hands: {r: [300, 320], l: [150, 420]}, feet: {l: [160, 466], r: [200, 466]}}
+  - {type: orbit, at: [230, 150], rx: 40, ry: 16, col: gold}
+  - {type: dashes, pts: [[330, 440], [470, 440]], col: red}

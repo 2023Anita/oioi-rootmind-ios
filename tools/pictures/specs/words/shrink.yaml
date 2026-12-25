@@ -1,0 +1,9 @@
+id: shrink
+kind: word
+chain: 衣服一洗 → 缩小了一圈 → 收缩；缩水
+idea: 洗过的外套比原来的小了一大圈，箭头向内收
+items:
+  - {type: coat, at: [200, 300], scale: 2.4}
+  - {type: coat, at: [450, 350], scale: 1.2}
+  - {type: arrow, pts: [[330, 300], [390, 330]], col: red, w: 6}
+  - {type: drops, pts: [[420, 200], [470, 190], [510, 210]], scale: 0.3}

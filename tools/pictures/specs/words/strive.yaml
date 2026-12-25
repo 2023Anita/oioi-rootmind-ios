@@ -1,0 +1,10 @@
+id: strive
+kind: word
+chain: 跟困难争斗 → 拽着绳子往上爬 → 努力；奋斗
+idea: 人拉着绳子在陡坡上一步步往上攀，山顶插着旗
+items:
+  - {type: poly, pts: [[60, 520], [480, 140], [560, 140], [560, 520]], fill: gold, opacity: 0.3}
+  - {type: flag, at: [500, 110], scale: 0.7, col: red}
+  - {type: rope, pts: [[480, 140], [300, 260]], thick: 4}
+  - {type: person, hip: [240, 350], lean: -40, face: right, mood: strain, hands: {r: [300, 262], l: [290, 270]}, feet: {l: [170, 430], r: [210, 400]}}
+  - {type: effort, at: [230, 230], r: 20, angles: [-120, -90, -60], len: 12, col: red}

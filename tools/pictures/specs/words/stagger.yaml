@@ -1,0 +1,10 @@
+id: stagger
+kind: word
+chain: 被一推站不稳 → 东倒西歪地走 → 蹒跚；使震惊
+idea: 人摇摇晃晃地走，脚印歪歪扭扭，头上转着星星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [320, 370], lean: -20, face: right, mood: surprise, hands: {r: [380, 300], l: [250, 280]}, feet: {l: [290, 466], r: [370, 450]}}
+  - {type: orbit, at: '@p.head+[0,-40]', rx: 40, ry: 12, col: gold}
+  - {type: star, at: '@p.head+[30,-44]', r: 10, col: gold}
+  - {type: footprints, pts: [[60, 440], [120, 470], [180, 440], [240, 470]], n: 5, scale: 0.4}

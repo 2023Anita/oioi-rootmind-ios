@@ -1,0 +1,14 @@
+id: inept
+kind: word
+root: apt
+chain: 不合适 → 怎么做都别扭 → 无能的；笨拙的
+idea: 人拿钉子当锤子用，越敲越乱，碎屑四散
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 380], face: right, mood: surprise, hands: {r: [290, 340], l: [270, 410]}, feet: {l: [180, 466], r: [220, 466]}}
+  - {type: hammer, at: [330, 430], scale: 0.8, ang: 180}
+  - {type: nail, at: [400, 440], scale: 0.7, ang: 70}
+  - {type: nail, at: [460, 450], scale: 0.7, ang: -40}
+  - {type: effort, at: '@p.head', r: 34, angles: [-60, -30, 0], len: 12, col: red}
+  - {type: line, pts: [[300, 320], [330, 290]], w: 4, col: red}
+  - {type: line, pts: [[330, 320], [300, 290]], w: 4, col: red}

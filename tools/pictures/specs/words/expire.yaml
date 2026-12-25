@@ -1,0 +1,10 @@
+id: expire
+kind: word
+root: spir
+chain: 呼出最后一口气 → 到了尽头 → 过期；终止
+idea: 蜡烛燃到底，最后一缕烟飘散；沙漏也流空了
+items:
+  - {type: ground, y: 470, x: [60, 540]}
+  - {type: candle, at: [220, 420], scale: 1.3, glow: false}
+  - {type: hourglass, at: [420, 390], scale: 1.4, top: 0}
+  - {type: line, pts: [[220, 330], [240, 280], [200, 230], [230, 170]], w: 3, col: ink}

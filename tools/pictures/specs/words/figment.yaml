@@ -1,0 +1,12 @@
+id: figment
+kind: word
+root: fig
+chain: 捏塑出来的 → 脑子里编出来的 → 虚构的事物
+idea: 人在想法泡里捏出一个虚线画的怪物，现实中什么也没有
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [150, 380], face: right, mood: think, hands: {r: [190, 290], l: [110, 420]}, feet: {l: [130, 466], r: [170, 466]}, bend: {r_arm: 1}}
+  - {type: bubble, at: [380, 180], rx: 140, ry: 100, kind: thought, tail: [200, 260], fill: sky}
+  - {type: dashes, pts: [[320, 220], [330, 140], [380, 110], [440, 140], [450, 220], [320, 220]], col: ink}
+  - {type: eye, at: [385, 160], size: 26}
+  - {type: dashes, pts: [[400, 400], [520, 400]], col: red}

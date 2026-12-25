@@ -1,0 +1,14 @@
+id: discriminate
+kind: word
+root: cern
+chain: 分开筛 → 按类别区别对待 → 区别；歧视
+idea: 一个关口把红球放进门、蓝球挡在外面
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [280, 260], size: [90, 210], open: 0.7}
+  - {type: ball, at: [460, 440], r: 26, col: red}
+  - {type: ball, at: [120, 440], r: 26, col: sky}
+  - {type: ball, at: [190, 440], r: 26, col: sky}
+  - {type: line, pts: [[230, 300], [260, 330]], w: 5, col: red}
+  - {type: line, pts: [[260, 300], [230, 330]], w: 5, col: red}
+  - {type: dashes, pts: [[390, 420], [430, 430]], col: red, head: 10}

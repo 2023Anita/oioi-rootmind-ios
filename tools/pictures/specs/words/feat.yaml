@@ -1,0 +1,11 @@
+id: feat
+kind: word
+chain: 做成的事 → 了不起的一举 → 壮举；功绩
+idea: 一个人把巨大的杠铃举过头顶，周围星光闪闪
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: person, hip: [300, 380], face: front, mood: strain, hands: {r: [370, 196], l: [230, 196]}, feet: {l: [250, 476], r: [350, 476]}, bend: {l_arm: 1, r_arm: -1}}
+  - {type: barbell, at: [300, 190], scale: 1.9}
+  - {type: star, at: [90, 60], r: 18, col: gold}
+  - {type: star, at: [510, 60], r: 18, col: gold}
+  - {type: crowd, at: [470, 450], scale: 0.5, n: 3, rows: 1, gap: 30, happy: true}

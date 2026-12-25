@@ -1,0 +1,11 @@
+id: abide
+kind: word
+chain: 停留等待 → 耐着性子守着 → 忍受；遵守；居住
+idea: 下雨天，人打着伞安安静静地坐在长椅上等，钟慢慢走
+items:
+  - {type: cloud, at: [300, 80], scale: 1.4, rain: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [260, 410], scale: 1.0}
+  - {type: person, name: p, hip: [266, 380], face: right, mood: calm, hands: {r: [300, 300], l: [300, 370]}, feet: {l: [330, 466], r: [346, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: umbrella, at: '@p.hand_r+[0,-60]', scale: 1.0}
+  - {type: clock, at: [470, 300], scale: 0.6}

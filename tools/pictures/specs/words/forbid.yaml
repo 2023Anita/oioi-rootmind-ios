@@ -1,0 +1,11 @@
+id: forbid
+kind: word
+chain: 强硬下令 → 不准碰 → 禁止
+idea: 糖罐上挂着锁，一根手指在旁边左右摇
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: jug, at: [220, 360], scale: 1.6, level: 0.7}
+  - {type: lock, at: [220, 330], scale: 0.7, col: red}
+  - {type: hand, at: [420, 260], scale: 1.2, ang: 10, curl: 0.7}
+  - {type: motion, at: [420, 170], ang: 180, n: 2, len: 20, gap: 10}
+  - {type: motion, at: [420, 170], ang: 0, n: 2, len: 20, gap: 10}

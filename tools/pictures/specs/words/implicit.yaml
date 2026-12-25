@@ -1,0 +1,9 @@
+id: implicit
+kind: word
+root: plic
+chain: 意思折在里面 → 没说出口 → 含蓄的；隐含的
+idea: 一张折起来的纸，里头隐约露出一颗心
+items:
+  - {type: envelope, at: [300, 330], scale: 2.6}
+  - {type: heart, at: [300, 250], r: 34, col: red}
+  - {type: dashes, pts: [[300, 300], [300, 380]], col: red}

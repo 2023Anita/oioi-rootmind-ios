@@ -1,0 +1,10 @@
+id: definitive
+kind: word
+root: fin
+chain: 把边界最终定下来 → 一锤定音 → 决定性的；权威的
+idea: 法槌落下，桌上的地图被画出一条清楚的红线
+items:
+  - {type: paper, at: [260, 360], scale: 2.6, lines: 0}
+  - {type: line, pts: [[170, 270], [230, 330], [290, 300], [350, 420]], w: 6, col: red}
+  - {type: gavel, at: [440, 210], scale: 1.4, ang: -20}
+  - {type: effort, at: [400, 290], r: 30, angles: [100, 140, 180], len: 16, col: red}

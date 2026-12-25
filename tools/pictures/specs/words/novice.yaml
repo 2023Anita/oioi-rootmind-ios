@@ -1,0 +1,12 @@
+id: novice
+kind: word
+root: nov
+chain: 刚入行的人 → 什么都还生 → 新手
+idea: 一个人第一次拿锤子，手忙脚乱敲到了自己，旁边是歪钉子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [230, 380], face: right, mood: surprise, hands: {r: [300, 300], l: [290, 380]}, feet: {l: [200, 466], r: [250, 466]}}
+  - {type: hammer, at: '@p.hand_r+[20,-20]', scale: 0.8, ang: 40}
+  - {type: nail, at: [400, 440], scale: 0.7, ang: 30}
+  - {type: sprout, at: [480, 460], scale: 0.7, stage: 0}
+  - {type: effort, at: '@p.head', r: 34, angles: [-60, -30, 0], len: 12, col: red}

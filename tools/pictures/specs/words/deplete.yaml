@@ -1,0 +1,11 @@
+id: deplete
+kind: word
+root: ple
+chain: 把满的倒掉 → 一点不剩 → 耗尽
+idea: 倒过来的桶只滴下最后一滴，旁边的电量格空了
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: jug, at: [260, 220], scale: 1.6, ang: 160, level: 0}
+  - {type: drop, at: [270, 360], scale: 0.3, col: sky}
+  - {type: box, at: [400, 300], size: [100, 160], depth: 0, faces: {front: null}}
+  - {type: wash, pts: [[404, 440], [496, 440], [496, 456], [404, 456]], col: red, opacity: 0.8}

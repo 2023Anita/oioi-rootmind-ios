@@ -1,0 +1,12 @@
+id: ample
+kind: word
+chain: 宽大的 → 绰绰有余 → 充足的
+idea: 一张大桌子上堆满面包和水果，绰绰有余
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [80, 360], size: [440, 30], depth: 0, faces: {front: gold}}
+  - {type: bread, at: [160, 330], scale: 1.0}
+  - {type: bowl, at: [300, 330], scale: 1.4, food: true}
+  - {type: jug, at: [440, 300], scale: 0.9, level: 0.9}
+  - {type: line, pts: [[100, 390], [100, 470]], w: 5}
+  - {type: line, pts: [[500, 390], [500, 470]], w: 5}

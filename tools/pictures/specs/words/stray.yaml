@@ -1,0 +1,11 @@
+id: stray
+kind: word
+chain: 四处游荡 → 离开队伍走丢了 → 走失；流浪的；离题
+idea: 一群羊挤在一起，一只羊沿着弯弯虚线走远
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sheep, at: [120, 430], scale: 0.9}
+  - {type: sheep, at: [200, 440], scale: 0.9}
+  - {type: sheep, at: [150, 380], scale: 0.9}
+  - {type: sheep, at: [480, 230], scale: 0.8}
+  - {type: dashes, pts: [[250, 400], [320, 300], [380, 340], [440, 250]], col: red, head: 12}

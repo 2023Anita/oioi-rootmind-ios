@@ -1,0 +1,12 @@
+id: deter
+kind: word
+root: terror
+chain: 吓得离开 → 不敢靠近 → 阻止；威慑
+idea: 狼看见篱笆后的稻草人和大火把，掉头跑开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [170, 430], scale: 1.2, n: 5}
+  - {type: fire, at: [250, 380], scale: 0.8}
+  - {type: wolf, at: [450, 430], scale: 1.0, flip: true}
+  - {type: motion, at: [540, 420], ang: 0, n: 3, len: 24, gap: 12}
+  - {type: effort, at: [400, 380], r: 30, angles: [-150, -120, -90], len: 12, col: red}

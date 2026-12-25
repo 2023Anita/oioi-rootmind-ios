@@ -1,0 +1,9 @@
+id: envelop
+kind: word
+chain: 整个包起来 → 被笼罩在里面 → 包住；笼罩
+idea: 一团浓雾把整座小房子裹在里面，只露出一点轮廓
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 466], scale: 1.8}
+  - {type: cloud, at: [300, 330], scale: 3.6}
+  - {type: orbit, at: [300, 340], rx: 230, ry: 170, col: sky}

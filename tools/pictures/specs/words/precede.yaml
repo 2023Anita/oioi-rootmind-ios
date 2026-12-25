@@ -1,0 +1,12 @@
+id: precede
+kind: word
+root: cede
+chain: 走在前面 → 先到一步 → 先于
+idea: 举旗的人走在前头，后面的人跟着他的脚印
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: footprints, pts: [[150, 455], [360, 455]], n: 5, scale: 0.4}
+  - {type: person, name: a, hip: [420, 370], face: right, mood: happy, hands: {r: [480, 280], l: [400, 420]}, feet: {l: [400, 466], r: [450, 466]}, scarf: red}
+  - {type: flag, at: '@a.hand_r+[30,-40]', scale: 0.6, col: red}
+  - {type: person, hip: [130, 390], scale: 0.8, face: right, mood: calm, feet: {l: [112, 466], r: [150, 466]}}
+  - {type: bold_arrow, pts: [[340, 200], [420, 200]], width: 14, col: gold}

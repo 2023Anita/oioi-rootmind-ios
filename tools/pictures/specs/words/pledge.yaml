@@ -1,0 +1,11 @@
+id: pledge
+kind: word
+chain: 拿东西作担保 → 郑重许下诺言 → 誓言；保证
+idea: 人一手按在胸口，一手举起，郑重许诺
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: person, hip: [300, 370], face: front, mood: calm, hands: {r: [380, 200], l: [290, 260]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: hand, at: [384, 170], scale: 0.7, ang: 0}
+  - {type: heart, at: [286, 262], r: 16}
+  - {type: ringshape, at: [180, 200], r: 30, fill: gold}
+  - {type: effort, at: [180, 200], r: 36, angles: [-150, -90, -30, 180], len: 12, col: gold}

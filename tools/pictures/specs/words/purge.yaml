@@ -1,0 +1,13 @@
+id: purge
+kind: word
+chain: 使干净 → 把坏的统统清出去 → 清除；清洗
+idea: 扫帚把一堆黑色脏块扫出门外，屋里一干二净
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [420, 250], size: [110, 220], open: 0.9}
+  - {type: person, name: p, hip: [180, 380], lean: 20, face: right, mood: strain, hands: {r: [260, 400], l: [240, 380]}, feet: {l: [140, 466], r: [210, 466]}}
+  - {type: line, pts: [[230, 360], [300, 460]], w: 5}
+  - {type: poly, pts: [[290, 450], [330, 470], [300, 474], [280, 466]], fill: gold, opacity: 0.8}
+  - {type: pile, at: [500, 460], scale: 0.8, col: ink, rows: 2, r: 12}
+  - {type: motion, at: [440, 450], ang: 0, n: 2, len: 20, gap: 10}
+  - {type: star, at: [100, 200], r: 14, col: gold}

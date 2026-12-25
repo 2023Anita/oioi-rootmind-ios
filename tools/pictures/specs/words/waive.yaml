@@ -1,0 +1,12 @@
+id: waive
+kind: word
+chain: 主动放下 → 这份权利不要了 → 放弃；免除
+idea: 人把一张盖章的票据推回去，摆手说不用了
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [240, 380], size: [200, 30], depth: 0, faces: {front: gold}}
+  - {type: paper, at: [400, 330], scale: 0.8, seal: true}
+  - {type: bold_arrow, pts: [[320, 330], [380, 330]], width: 10, col: red}
+  - {type: person, hip: [160, 380], face: right, mood: happy, hands: {r: [230, 250], l: [130, 420]}, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: hand, at: [240, 230], scale: 0.7, ang: 0}
+  - {type: motion, at: [240, 180], ang: 0, n: 2, len: 16, gap: 10}

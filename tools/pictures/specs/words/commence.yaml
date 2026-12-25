@@ -1,0 +1,11 @@
+id: commence
+kind: word
+chain: 发令枪一响 → 迈出第一步 → 开始
+idea: 起跑线上，旗子一挥，跑者冲出第一步
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[160, 470], [180, 400]], w: 6, col: red}
+  - {type: person, hip: [240, 380], lean: 30, face: right, mood: strain, hands: {r: [310, 330], l: [190, 340]}, feet: {l: [180, 466], r: [300, 440]}}
+  - {type: motion, at: [160, 360], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: flag, at: [460, 260], scale: 1.0, col: red, ang: -20}
+  - {type: sound, at: [420, 200], ang: 200, n: 2, r0: 16, step: 14}

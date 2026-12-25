@@ -1,0 +1,13 @@
+id: detract
+kind: word
+root: tract
+chain: 拉走一部分价值 → 那份变少了 → 减损
+idea: 一只手从一摞金币上拽走几枚，金币堆矮了一截
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: coin, at: [230, 420], scale: 1.4, stack: 6}
+  - {type: dashes, pts: [[160, 200], [300, 200]], col: red}
+  - {type: hand, at: [440, 300], scale: 1.1, ang: -100, curl: 0.6}
+  - {type: rope, pts: [[290, 300], [390, 300]], thick: 4}
+  - {type: coin, at: [330, 280], scale: 0.7, stack: 2}
+  - {type: arrow, pts: [[110, 220], [110, 360]], col: red, w: 5}

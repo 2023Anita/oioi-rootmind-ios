@@ -1,0 +1,13 @@
+id: diminish
+kind: word
+root: min
+chain: 分成小的 → 越变越小 → 减少
+idea: 一排球从大到小依次排开，箭头指向越来越小
+items:
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: ball, at: [110, 370], r: 70, col: red}
+  - {type: ball, at: [260, 395], r: 45, col: red}
+  - {type: ball, at: [370, 412], r: 28, col: red}
+  - {type: ball, at: [445, 424], r: 16, col: red}
+  - {type: ball, at: [495, 432], r: 8, col: red}
+  - {type: arrow, pts: [[120, 200], [480, 330]], col: ink, w: 5}

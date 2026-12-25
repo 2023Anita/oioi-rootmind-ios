@@ -1,0 +1,11 @@
+id: insidious
+kind: word
+chain: 埋伏着 → 悄悄地一点点害人 → 潜伏的；暗中为害的
+idea: 漂亮的大树表面完好，树根底下却有虫子在暗暗啃噬
+items:
+  - {type: wash, pts: [[40, 400], [560, 400], [560, 540], [40, 540]], col: gold, opacity: 0.3}
+  - {type: ground, y: 400, x: [40, 560]}
+  - {type: tree, at: [300, 260], scale: 2.0, roots: true}
+  - {type: line, pts: [[250, 470], [265, 460], [280, 472], [295, 462]], w: 6, col: red}
+  - {type: line, pts: [[340, 500], [355, 490], [370, 502]], w: 6, col: red}
+  - {type: heart, at: [460, 150], r: 18}

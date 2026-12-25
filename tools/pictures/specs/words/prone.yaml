@@ -1,0 +1,11 @@
+id: prone
+kind: word
+chain: 向前倾 → 一推就倒 → 易于…的；俯卧的
+idea: 一排多米诺骨牌向前倾，一碰就倒；旁边有人趴在地上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: domino, at: [120, 300], scale: 0.9, ang: 20}
+  - {type: domino, at: [210, 300], scale: 0.9, ang: 20}
+  - {type: domino, at: [300, 300], scale: 0.9, ang: 20}
+  - {type: person, hip: [400, 448], lean: 90, face: right, mood: calm, feet: {l: [300, 466], r: [310, 464]}}
+  - {type: arrow, pts: [[90, 180], [180, 200]], col: red, w: 5}

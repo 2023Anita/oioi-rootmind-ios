@@ -1,0 +1,11 @@
+id: inclination
+kind: word
+root: clin
+chain: 往一边倾斜 → 心也偏向那边 → 倾向；倾斜度
+idea: 人身子不由自主地往蛋糕那边歪，地面也是斜的
+items:
+  - {type: line, pts: [[40, 400], [560, 480]], w: 5}
+  - {type: person, hip: [250, 340], lean: 26, face: right, mood: happy, hands: {r: [340, 300], l: [200, 360]}, feet: {l: [230, 434], r: [280, 440]}}
+  - {type: bowl, at: [450, 430], scale: 1.0, food: true}
+  - {type: heart, at: [430, 300], r: 20}
+  - {type: arrow, pts: [[120, 200], [220, 260]], col: red, w: 5}

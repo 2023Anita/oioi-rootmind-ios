@@ -1,0 +1,14 @@
+id: vanish
+kind: word
+root: vac
+chain: 变得空了 → 一点点淡去 → 消失
+idea: 一个人从实到虚，渐渐只剩虚线轮廓
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [120, 380], scale: 0.9, face: right, mood: calm, feet: {l: [104, 466], r: [136, 466]}}
+  - {type: dashes, pts: [[300, 230], [300, 380]], col: ink}
+  - {type: dashes, pts: [[300, 380], [280, 466]], col: ink}
+  - {type: dashes, pts: [[300, 380], [320, 466]], col: ink}
+  - {type: ringshape, at: [300, 210], r: 22, opacity: 0.2}
+  - {type: motion, at: [430, 300], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: star, at: [480, 220], r: 10, col: gold}

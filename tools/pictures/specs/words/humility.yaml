@@ -1,0 +1,10 @@
+id: humility
+kind: word
+chain: 把自己放低到泥土 → 不抬高自己 → 谦逊；谦卑
+idea: 拿着奖杯的人弯腰把奖杯递给身边的队友，自己退在后面
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [200, 380], lean: 30, face: right, mood: happy, hands: {r: [300, 330], l: [290, 340]}, feet: {l: [170, 466], r: [220, 466]}}
+  - {type: trophy, at: [320, 310], scale: 0.7}
+  - {type: crowd, at: [430, 460], scale: 1.0, n: 2, rows: 1, gap: 70, happy: true}
+  - {type: sprout, at: [100, 466], scale: 0.6, stage: 1}

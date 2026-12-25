@@ -1,0 +1,13 @@
+id: fray
+kind: word
+chain: 来回摩擦 → 磨出毛边 → 磨损；纷争
+idea: 绳子在岩石边来回磨，磨得只剩几缕细丝
+items:
+  - {type: stone, at: [300, 360], r: 90}
+  - {type: rope, pts: [[300, 60], [300, 250]], thick: 6}
+  - {type: line, pts: [[296, 250], [290, 280]], w: 2}
+  - {type: line, pts: [[300, 250], [302, 282]], w: 2}
+  - {type: line, pts: [[304, 250], [312, 278]], w: 2}
+  - {type: motion, at: [300, 200], ang: 0, n: 2, len: 20, gap: 10}
+  - {type: motion, at: [300, 200], ang: 180, n: 2, len: 20, gap: 10}
+  - {type: effort, at: [300, 265], r: 20, angles: [-160, -20, 160, 20], len: 12, col: red}

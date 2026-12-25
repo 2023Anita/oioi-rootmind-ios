@@ -1,0 +1,11 @@
+id: salvage
+kind: word
+chain: 救出来 → 从沉船里把东西抢回 → 抢救；挽回
+idea: 船沉了一半，人从水里拖出一只箱子
+items:
+  - {type: water, y: 360, x: [40, 560], rows: 4, gap: 24}
+  - {type: boat, at: [440, 380], scale: 1.4, ang: 30, sail: true}
+  - {type: ground, y: 300, x: [40, 200]}
+  - {type: person, name: p, hip: [130, 220], lean: -20, face: right, mood: strain, hands: {r: [200, 240], l: [190, 246]}, feet: {l: [100, 296], r: [160, 296]}}
+  - {type: rope, pts: ['@p.hand_r', [290, 340]], thick: 4}
+  - {type: box, at: [280, 320], size: [70, 50], depth: 16, faces: {front: gold}}

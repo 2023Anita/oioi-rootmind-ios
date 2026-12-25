@@ -1,0 +1,12 @@
+id: diverge
+kind: word
+root: verg
+chain: 往两边偏 → 越走越远 → 分歧；分开
+idea: 一条路分成两条，两个人各走一边，越分越开
+items:
+  - {type: line, pts: [[300, 560], [300, 380], [120, 120]], w: 5}
+  - {type: line, pts: [[300, 380], [480, 120]], w: 5}
+  - {type: person, hip: [190, 250], scale: 0.6, face: left, mood: calm, feet: {l: [180, 306], r: [200, 306]}}
+  - {type: person, hip: [410, 250], scale: 0.6, face: right, mood: calm, feet: {l: [400, 306], r: [420, 306]}}
+  - {type: arrow, pts: [[260, 420], [140, 300]], col: red, w: 4}
+  - {type: arrow, pts: [[340, 420], [460, 300]], col: red, w: 4}

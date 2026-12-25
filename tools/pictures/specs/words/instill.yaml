@@ -1,0 +1,9 @@
+id: instill
+kind: word
+chain: 一滴一滴滴进去 → 慢慢渗进心里 → 逐渐灌输
+idea: 一颗颗水滴落进一个人头顶的空瓶，瓶里慢慢积满
+items:
+  - {type: ground, y: 480, x: [100, 500]}
+  - {type: person, hip: [300, 400], face: front, mood: calm, feet: {l: [280, 476], r: [320, 476]}}
+  - {type: jug, at: [300, 180], scale: 1.0, level: 0.5}
+  - {type: drops, pts: [[300, 60], [300, 90], [300, 115]], scale: 0.25}

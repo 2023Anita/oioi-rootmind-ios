@@ -1,0 +1,14 @@
+id: commute
+kind: word
+root: mut
+chain: 把票换成月票 → 每天来回跑 → 通勤
+idea: 家和工厂之间一条来回的双向箭头，人每天坐车往返
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [100, 466], scale: 1.0}
+  - {type: factory, at: [490, 430], scale: 0.9}
+  - {type: arrow, pts: [[170, 330], [420, 330]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 380], [170, 380]], col: ink, w: 5}
+  - {type: cart, at: [250, 410], size: [90, 40], col: gold}
+  - {type: sun, at: [140, 140], scale: 0.5}
+  - {type: moon, at: [460, 140], scale: 0.5}

@@ -1,0 +1,14 @@
+id: spoil
+kind: word
+chain: 食物放久变质 → 好东西被毁了 → 变质；破坏；宠坏
+idea: 碗里的水果放坏发黑，苍蝇绕着飞，钟走过了好多圈
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: bowl, at: [300, 410], scale: 2.0}
+  - {type: ball, at: [250, 360], r: 30, col: ink, opacity: 0.6}
+  - {type: ball, at: [320, 350], r: 32, col: red}
+  - {type: ball, at: [360, 370], r: 24, col: ink, opacity: 0.6}
+  - {type: orbit, at: [310, 260], rx: 60, ry: 26, col: ink}
+  - {type: ball, at: [360, 250], r: 5}
+  - {type: clock, at: [480, 140], scale: 0.6}
+  - {type: orbit, at: [480, 140], rx: 50, ry: 50, a0: -60, a1: 240, col: red}

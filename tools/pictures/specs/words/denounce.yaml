@@ -1,0 +1,11 @@
+id: denounce
+kind: word
+root: nunc
+chain: 公开宣告别人的坏 → 当众指责 → 谴责
+idea: 台上的人指着一个低头的人，下面人群也在怒视
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 370], face: right, mood: angry, hands: {r: [260, 300], l: [110, 420]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: hand, at: [280, 300], scale: 0.7, ang: 90, curl: 0.8}
+  - {type: person, hip: [440, 390], scale: 0.85, face: left, mood: sad, feet: {l: [426, 466], r: [454, 466]}}
+  - {type: bubble, at: [210, 150], rx: 70, ry: 46, kind: speech, tail: [170, 220], fill: red, dots: [[190, 150], [210, 150], [230, 150]]}

@@ -1,0 +1,11 @@
+id: budge
+kind: word
+chain: 挪动一下 → 推也推不动 → 挪动；让步
+idea: 人用尽全力推一头坐在路中间的牛，牛纹丝不动
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ox, at: [400, 400], scale: 1.6}
+  - {type: person, hip: [200, 390], lean: 40, face: right, mood: strain, hands: {r: [290, 360], l: [285, 370]}, feet: {l: [120, 466], r: [190, 466]}}
+  - {type: effort, at: [300, 360], r: 20, angles: [-150, 180, 150], len: 14, col: red}
+  - {type: line, pts: [[460, 220], [500, 260]], w: 5, col: red}
+  - {type: line, pts: [[500, 220], [460, 260]], w: 5, col: red}

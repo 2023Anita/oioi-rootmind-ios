@@ -1,0 +1,11 @@
+id: foster
+kind: word
+chain: 喂食物 → 一口口养大 → 促进；收养的
+idea: 人蹲下来用勺子喂一只雏鸟，雏鸟张大嘴
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [240, 370], face: right, mood: happy, hands: {r: [310, 300], l: [300, 320]}, feet: {l: [220, 466], r: [260, 466]}}
+  - {type: baby, at: [320, 300], scale: 0.9}
+  - {type: bowl, at: [420, 440], scale: 0.9, food: true, steam: true}
+  - {type: heart, at: [330, 220], r: 22}
+  - {type: sprout, at: [500, 460], scale: 0.7, stage: 2}

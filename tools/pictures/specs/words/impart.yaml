@@ -1,0 +1,12 @@
+id: impart
+kind: word
+root: part
+chain: 分一部分进别人心里 → 手把手教 → 传授
+idea: 老师把手里的光点分一颗递到学生头上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: t, hip: [190, 370], scale: 1.1, face: right, mood: happy, hands: {r: [300, 250], l: [140, 420]}, feet: {l: [160, 466], r: [220, 466]}, beard: true}
+  - {type: person, hip: [420, 400], scale: 0.75, face: left, mood: happy, feet: {l: [406, 466], r: [434, 466]}}
+  - {type: star, at: [310, 230], r: 20, col: gold}
+  - {type: dashes, pts: [[330, 220], [390, 220], [415, 260]], col: gold, head: 12}
+  - {type: bulb, at: [180, 110], scale: 0.6, true: true}

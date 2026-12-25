@@ -1,0 +1,10 @@
+id: arouse
+kind: word
+chain: 把睡着的叫醒 → 心里被激起来 → 激起；唤起
+idea: 铃声大作，床上的人猛地睁大眼睛坐起
+items:
+  - {type: bed, at: [300, 420], scale: 2.0}
+  - {type: person, hip: [230, 380], lean: -20, face: right, mood: surprise, hands: {r: [300, 300], l: [180, 340]}, feet: {l: [380, 400], r: [400, 404]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: bell, at: [470, 150], scale: 1.0}
+  - {type: sound, at: [470, 170], ang: 180, n: 3, r0: 50, step: 16, col: red}
+  - {type: effort, at: [240, 200], r: 30, angles: [-150, -90, -30], len: 14, col: red}

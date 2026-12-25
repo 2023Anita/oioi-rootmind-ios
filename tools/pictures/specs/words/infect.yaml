@@ -1,0 +1,12 @@
+id: infect
+kind: word
+root: fac
+chain: 病菌钻进身体 → 在里面捣乱 → 感染
+idea: 红色小病菌从伤口钻进手臂里
+items:
+  - {type: hand, at: [300, 340], scale: 2.0, ang: 0}
+  - {type: bandage, at: [300, 380], scale: 0.6}
+  - {type: ball, at: [180, 160], r: 14, col: red}
+  - {type: ball, at: [230, 190], r: 10, col: red}
+  - {type: ball, at: [150, 220], r: 10, col: red}
+  - {type: dashes, pts: [[200, 200], [270, 300], [290, 370]], col: red, head: 12}

@@ -1,0 +1,10 @@
+id: bland
+kind: word
+chain: 柔和到没劲 → 吃着没味道 → 清淡无味的；平淡的
+idea: 人尝了一口白粥，表情平平，旁边的温度计几乎没刻度
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bowl, at: [380, 430], scale: 1.4, steam: true}
+  - {type: person, hip: [200, 380], face: right, mood: calm, hands: {r: [260, 280], l: [170, 420]}, feet: {l: [180, 466], r: [220, 466]}, bend: {r_arm: 1}}
+  - {type: line, pts: [[340, 200], [500, 200]], w: 5, col: ink}
+  - {type: thermometer, at: [500, 330], scale: 0.8, level: 0.1}

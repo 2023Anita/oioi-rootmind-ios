@@ -1,0 +1,11 @@
+id: vocation
+kind: word
+root: voc
+chain: 内心的召唤 → 一生要做的事 → 职业；使命
+idea: 画架那边传来呼唤声，人被吸引着走向它
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: easel, at: [440, 380], scale: 1.4}
+  - {type: sound, at: [380, 280], ang: 180, n: 3, r0: 24, step: 22, col: red}
+  - {type: person, hip: [170, 380], face: right, lean: 6, mood: happy, hands: {r: [240, 330], l: [140, 420]}, feet: {l: [140, 476], r: [200, 476]}}
+  - {type: heart, at: [180, 170], r: 22}

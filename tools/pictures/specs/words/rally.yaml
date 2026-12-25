@@ -1,0 +1,12 @@
+id: rally
+kind: word
+chain: 重新集合 → 散开的人又聚拢 → 集会；重整
+idea: 四面散开的人顺着箭头重新聚到一面旗下
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: flag, at: [300, 230], scale: 1.2, col: red}
+  - {type: crowd, at: [300, 440], scale: 0.9, n: 3, rows: 1, gap: 50}
+  - {type: crowd, at: [80, 300], scale: 0.6, n: 1}
+  - {type: crowd, at: [520, 300], scale: 0.6, n: 1}
+  - {type: arrow, pts: [[110, 330], [220, 400]], col: red, w: 5}
+  - {type: arrow, pts: [[490, 330], [380, 400]], col: red, w: 5}

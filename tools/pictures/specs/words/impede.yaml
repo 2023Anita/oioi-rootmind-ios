@@ -1,0 +1,11 @@
+id: impede
+kind: word
+root: ped
+chain: 把脚套进绳子里 → 迈不开步 → 阻碍
+idea: 一个人的脚被绳子缠住，往前走得很吃力
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], lean: 20, face: right, mood: strain, hands: {r: [380, 320], l: [230, 330]}, feet: {l: [260, 466], r: [340, 466]}}
+  - {type: rope, pts: [[260, 450], [300, 470], [340, 450], [300, 440], [260, 460]], thick: 5, col: red}
+  - {type: rope, pts: [[260, 460], [180, 470], [100, 460]], thick: 5, col: red}
+  - {type: stake, at: [90, 440], scale: 0.6}

@@ -1,0 +1,13 @@
+id: rampant
+kind: word
+chain: 像狮子一样跃立 → 到处疯长 → 猖獗的；蔓延的
+idea: 野草疯长，漫过篱笆爬上房子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [400, 466], scale: 1.6}
+  - {type: fence, at: [160, 430], scale: 1.1, n: 5}
+  - {type: grass, at: [90, 466], n: 8, gap: 16, h: 80, col: sage}
+  - {type: grass, at: [260, 466], n: 8, gap: 14, h: 100, col: sage}
+  - {type: grass, at: [400, 466], n: 8, gap: 14, h: 120, col: sage}
+  - {type: line, pts: [[340, 460], [350, 380], [380, 330], [430, 300], [460, 260]], w: 4, col: sage}
+  - {type: arrow, pts: [[100, 330], [220, 250]], col: red, w: 5}

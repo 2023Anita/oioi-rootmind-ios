@@ -1,0 +1,12 @@
+id: inundate
+kind: word
+root: und
+chain: 浪冲进来 → 一下子淹满 → 淹没；使应接不暇
+idea: 大浪冲进屋门，桌上的信件被冲得到处都是
+items:
+  - {type: wave, at: [180, 260], scale: 2.4}
+  - {type: house, at: [430, 466], scale: 1.6}
+  - {type: water, y: 440, x: [40, 560], rows: 3, gap: 16}
+  - {type: envelope, at: [300, 390], scale: 0.6}
+  - {type: envelope, at: [380, 360], scale: 0.6, ang: 20}
+  - {type: envelope, at: [250, 330], scale: 0.6, ang: -20}

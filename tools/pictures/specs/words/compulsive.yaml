@@ -1,0 +1,12 @@
+id: compulsive
+kind: word
+root: pel
+chain: 被一股力推着 → 忍不住一遍遍做 → 强迫性的；难以抗拒的
+idea: 一个人反复去拉门锁，身后有一只看不见的大手在推他
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [420, 250], size: [110, 220], open: 0}
+  - {type: lock, at: [440, 360], scale: 0.5}
+  - {type: person, hip: [330, 380], lean: 10, face: right, mood: strain, hands: {r: [430, 360], l: [300, 410]}, feet: {l: [310, 466], r: [350, 466]}}
+  - {type: hand, at: [200, 330], scale: 1.0, ang: 90}
+  - {type: orbit, at: [380, 200], rx: 60, ry: 30, col: red}

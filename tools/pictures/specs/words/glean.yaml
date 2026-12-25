@@ -1,0 +1,11 @@
+id: glean
+kind: word
+chain: 收割后拾遗穗 → 一点点捡起来 → 收集（信息）；拾（穗）
+idea: 收割过的田里，人弯腰一根根捡起掉落的麦穗放进篮子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: grass, at: [100, 466], n: 6, gap: 20, h: 20, col: gold}
+  - {type: person, hip: [270, 380], lean: 60, face: right, mood: calm, hands: {r: [340, 450], l: [300, 440]}, feet: {l: [230, 466], r: [280, 466]}}
+  - {type: grass, at: [370, 466], n: 3, gap: 16, h: 30, col: gold, ear: true}
+  - {type: bowl, at: [470, 440], scale: 1.0}
+  - {type: grass, at: [470, 420], n: 4, gap: 10, h: 40, col: gold, ear: true}

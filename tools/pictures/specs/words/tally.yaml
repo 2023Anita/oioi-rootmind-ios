@@ -1,0 +1,10 @@
+id: tally
+kind: word
+chain: 木签上刻痕记账 → 一笔笔数清 → 计数；符合
+idea: 一根木签上刻满了一道道痕，一只手正在刻下新的一道
+items:
+  - {type: tally, at: [300, 300], scale: 2.0, n: 7}
+  - {type: knife, at: [440, 200], scale: 0.8, ang: 135}
+  - {type: sheep, at: [130, 460], scale: 0.6}
+  - {type: sheep, at: [220, 470], scale: 0.6}
+  - {type: sheep, at: [310, 460], scale: 0.6}

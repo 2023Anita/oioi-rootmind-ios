@@ -1,0 +1,11 @@
+id: suspicious
+kind: word
+root: spect
+chain: 让人忍不住偷偷打量 → 心里起疑 → 可疑的；怀疑的
+idea: 人从柱子后探出半张脸，眯眼盯着一个戴帽子的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pillar, at: [200, 330], scale: 1.6}
+  - {type: eye, at: [270, 210], size: 44, look: [0.9, 0.2]}
+  - {type: person, hip: [450, 380], face: left, mood: calm, hands: {r: [420, 420], l: [480, 420]}, feet: {l: [430, 466], r: [470, 466]}, hat: ink}
+  - {type: sight, from: [290, 212], to: [440, 230], spread: 60, opacity: 0.2}

@@ -1,0 +1,14 @@
+id: flatter
+kind: word
+chain: 轻抚讨好 → 净拣好听的说 → 奉承；使显得好看
+idea: 一个人弯腰捧着鲜花和满嘴的爱心，对戴王冠的人说好话
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [440, 410], scale: 1.1}
+  - {type: person, name: k, hip: [446, 380], face: left, mood: happy, hands: {r: [400, 380], l: [410, 370]}, feet: {l: [380, 466], r: [366, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: crown, at: '@k.head+[0,-34]', scale: 0.4}
+  - {type: person, hip: [200, 380], lean: 30, face: right, mood: happy, hands: {r: [290, 320], l: [280, 330]}, feet: {l: [170, 466], r: [230, 466]}}
+  - {type: flower, at: [300, 300], scale: 0.5}
+  - {type: heart, at: [300, 200], r: 16}
+  - {type: heart, at: [350, 160], r: 12}
+  - {type: star, at: [250, 160], r: 12, col: gold}

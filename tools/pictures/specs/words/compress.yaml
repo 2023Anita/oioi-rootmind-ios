@@ -1,0 +1,12 @@
+id: compress
+kind: word
+root: press
+chain: 压到一起 → 体积变小 → 压缩
+idea: 两块木板从两边把一堆蓬松的棉团夹扁
+items:
+  - {type: box, at: [90, 200], size: [40, 220], depth: 0, faces: {front: gold}}
+  - {type: box, at: [470, 200], size: [40, 220], depth: 0, faces: {front: gold}}
+  - {type: cloud, at: [300, 310], scale: 1.4}
+  - {type: arrow, pts: [[40, 310], [80, 310]], col: red, w: 6}
+  - {type: arrow, pts: [[560, 310], [520, 310]], col: red, w: 6}
+  - {type: dashes, pts: [[150, 200], [450, 200], [450, 420], [150, 420], [150, 200]], col: ink}

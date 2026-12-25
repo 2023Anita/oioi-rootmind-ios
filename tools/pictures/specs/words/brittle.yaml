@@ -1,0 +1,12 @@
+id: brittle
+kind: word
+chain: 一打就碎 → 薄薄一碰就裂 → 易碎的；脆弱的
+idea: 小锤轻轻一敲，薄冰片就裂开一道道纹
+items:
+  - {type: poly, pts: [[100, 320], [500, 300], [520, 360], [90, 380]], fill: sky, opacity: 0.4}
+  - {type: line, pts: [[300, 320], [260, 360], [240, 380]], w: 3}
+  - {type: line, pts: [[300, 320], [340, 350], [350, 370]], w: 3}
+  - {type: line, pts: [[300, 320], [280, 300]], w: 3}
+  - {type: line, pts: [[300, 320], [380, 330]], w: 3}
+  - {type: hammer, at: [330, 220], scale: 0.7, ang: 30}
+  - {type: effort, at: [300, 320], r: 30, angles: [-150, -110, -40], len: 12, col: red}

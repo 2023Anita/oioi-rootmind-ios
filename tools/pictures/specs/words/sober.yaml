@@ -1,0 +1,12 @@
+id: sober
+kind: word
+chain: 没喝醉 → 头脑清清楚楚 → 清醒的；严肃的
+idea: 人推开酒瓶，手里端着一杯清水，眼神清亮
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[436, 250], [464, 250], [464, 300], [490, 330], [490, 466], [410, 466], [410, 330], [436, 300]], fill: red, opacity: 0.55}
+  - {type: line, pts: [[410, 300], [490, 380]], w: 6, col: red}
+  - {type: line, pts: [[490, 300], [410, 380]], w: 6, col: red}
+  - {type: person, name: p, hip: [220, 370], face: right, mood: calm, hands: {r: [290, 320], l: [180, 400]}, feet: {l: [200, 466], r: [240, 466]}}
+  - {type: cup, at: '@p.hand_r+[14,-20]', scale: 0.6, col: sky}
+  - {type: sun, at: [130, 110], scale: 0.6}

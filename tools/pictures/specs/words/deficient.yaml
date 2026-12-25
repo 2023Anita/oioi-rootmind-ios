@@ -1,0 +1,10 @@
+id: deficient
+kind: word
+root: fac
+chain: 做得不够 → 离满还差一截 → 不足的；缺乏的
+idea: 壶里的水只到一小半，红虚线标出该到的位置
+items:
+  - {type: ground, y: 480, x: [100, 500]}
+  - {type: jug, at: [300, 340], scale: 2.4, level: 0.25}
+  - {type: dashes, pts: [[150, 250], [450, 250]], col: red, w: 4}
+  - {type: arrow, pts: [[480, 400], [480, 260]], col: red, w: 5}

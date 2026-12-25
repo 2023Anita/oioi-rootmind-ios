@@ -1,0 +1,11 @@
+id: shallow
+kind: word
+chain: 水只没过脚踝 → 一眼见底 → 浅的；肤浅的
+idea: 人站在水里，水只没到脚踝，脚下的石子看得一清二楚
+items:
+  - {type: person, hip: [300, 330], face: front, mood: happy, hands: {r: [360, 330], l: [240, 330]}, feet: {l: [280, 440], r: [320, 440]}}
+  - {type: wash, pts: [[40, 410], [560, 410], [560, 480], [40, 480]], col: sky, opacity: 0.45}
+  - {type: water, y: 410, x: [40, 560], rows: 1, gap: 14}
+  - {type: stone, at: [150, 465], r: 12}
+  - {type: stone, at: [440, 468], r: 10}
+  - {type: ruler, at: [500, 400], scale: 0.8, ang: 90}

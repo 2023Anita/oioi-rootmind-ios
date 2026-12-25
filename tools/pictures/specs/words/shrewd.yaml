@@ -1,0 +1,10 @@
+id: shrewd
+kind: word
+chain: 心眼多 → 看得准、算得精 → 精明的；敏锐的
+idea: 人眯眼用放大镜打量一枚金币，手边拨着算盘
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 380], face: right, mood: think, hands: {r: [280, 300], l: [240, 400]}, feet: {l: [160, 466], r: [200, 466]}}
+  - {type: magnifier, at: '@p.hand_r+[30,-10]', scale: 0.8}
+  - {type: coin_face, at: [360, 280], scale: 0.7}
+  - {type: abacus, at: [420, 420], scale: 1.0}

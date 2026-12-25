@@ -1,0 +1,11 @@
+id: banish
+kind: word
+chain: 宣告放逐 → 赶出城外 → 驱逐；消除
+idea: 城堡大门口，一只手指着远方，背着包袱的人垂头离开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [140, 400], scale: 1.6}
+  - {type: hand, at: [270, 260], scale: 0.9, ang: 90, curl: 0.8}
+  - {type: person, name: p, hip: [450, 380], face: right, mood: sad, hands: {r: [470, 300], l: [420, 420]}, feet: {l: [430, 466], r: [470, 466]}}
+  - {type: sack, at: [490, 290], scale: 0.6}
+  - {type: dashes, pts: [[320, 450], [530, 450]], col: red, head: 12}

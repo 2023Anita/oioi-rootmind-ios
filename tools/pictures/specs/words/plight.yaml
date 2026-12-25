@@ -1,0 +1,9 @@
+id: plight
+kind: word
+chain: 所处的境地 → 掉进坑里出不来 → 困境
+idea: 下着雨，一个人困在深坑里向上伸手
+items:
+  - {type: cloud, at: [300, 90], scale: 1.2, dark: true, rain: true}
+  - {type: ground, y: 300, x: [40, 560]}
+  - {type: poly, pts: [[180, 300], [420, 300], [400, 520], [200, 520]], fill: ink, opacity: 0.25}
+  - {type: person, hip: [300, 440], scale: 0.8, face: front, mood: sad, hands: {r: [350, 330], l: [250, 330]}, feet: {l: [286, 516], r: [314, 516]}}

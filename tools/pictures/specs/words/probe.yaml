@@ -1,0 +1,11 @@
+id: probe
+kind: word
+root: prob
+chain: 伸进去检验 → 一点点探个究竟 → 探查；探测器
+idea: 长长的探针伸进洞里，前端亮着灯照着
+items:
+  - {type: ground, y: 300, x: [40, 560]}
+  - {type: poly, pts: [[260, 300], [340, 300], [330, 520], [270, 520]], fill: ink, opacity: 0.35}
+  - {type: line, pts: [[150, 150], [300, 300], [300, 460]], w: 5}
+  - {type: bulb, at: [300, 480], scale: 0.4, true: true}
+  - {type: hand, at: [130, 140], scale: 0.9, ang: -40, curl: 0.8}

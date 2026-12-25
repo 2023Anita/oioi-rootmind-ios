@@ -1,0 +1,10 @@
+id: surplus
+kind: word
+chain: 超过需要还多出 → 用不完的那一份 → 过剩；盈余
+idea: 篮子已经装满，多出来的苹果堆在一旁
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bowl, at: [200, 400], scale: 2.0, food: true}
+  - {type: dashes, pts: [[80, 330], [320, 330]], col: ink}
+  - {type: pile, at: [430, 440], scale: 1.1, col: red, rows: 3, r: 20}
+  - {type: arrow, pts: [[310, 300], [400, 360]], col: red, w: 5}

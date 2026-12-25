@@ -1,0 +1,13 @@
+id: ingenious
+kind: word
+root: gen
+chain: 天生的才能 → 想出妙招 → 巧妙的
+idea: 头顶灯泡一亮，人用一根长杆轻轻撬起大石头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [460, 400], r: 60}
+  - {type: ball, at: [380, 456], r: 14, col: ink}
+  - {type: line, pts: [[180, 330], [380, 440], [430, 466]], w: 7}
+  - {type: person, hip: [130, 360], face: right, mood: happy, hands: {r: [180, 330], l: [176, 336]}, feet: {l: [100, 466], r: [160, 466]}}
+  - {type: bulb, at: [130, 110], scale: 0.9, true: true}
+  - {type: arrow, pts: [[470, 300], [470, 220]], col: red, w: 5}

@@ -1,0 +1,10 @@
+id: farce
+kind: word
+chain: 硬塞进去的滑稽戏 → 荒唐可笑 → 闹剧；滑稽戏
+idea: 舞台上一个人踩到香蕉皮滑倒，帽子飞起，台下哄笑
+items:
+  - {type: curtain, at: [300, 230], scale: 2.4, open: 1}
+  - {type: ground, y: 400, x: [100, 500]}
+  - {type: person, hip: [300, 330], lean: -60, face: right, mood: surprise, hands: {r: [380, 230], l: [220, 260]}, feet: {l: [360, 300], r: [300, 396]}, hat: red}
+  - {type: crowd, at: [300, 520], scale: 0.8, n: 5, rows: 1, gap: 60, happy: true}
+  - {type: motion, at: [260, 390], ang: 180, n: 2, len: 20, gap: 10}

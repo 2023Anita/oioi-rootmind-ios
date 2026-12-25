@@ -1,0 +1,11 @@
+id: obstruct
+kind: word
+root: struct
+chain: 正对着路砌一堵墙 → 走不过去 → 阻塞
+idea: 路中间砌起一堵砖墙，走路的人被挡住
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[60, 300], [170, 300]], col: red, head: 12}
+  - {type: blocks, at: [190, 470], size: [44, 30], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [0, 2], [1, 2], [2, 2], [3, 2], [4, 2], [0, 3], [1, 3], [2, 3], [3, 3], [4, 3], [0, 4], [1, 4], [2, 4], [3, 4], [4, 4]], cols: [red, gold]}
+  - {type: person, hip: [110, 380], scale: 0.8, face: right, mood: surprise, hands: {r: [160, 330], l: [80, 400]}, feet: {l: [90, 470], r: [130, 470]}}
+  - {type: effort, at: [180, 330], r: 14, angles: [-60, 0, 60], len: 14, col: red}

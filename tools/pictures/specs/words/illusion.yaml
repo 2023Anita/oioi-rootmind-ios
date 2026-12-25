@@ -1,0 +1,13 @@
+id: illusion
+kind: word
+root: lud
+chain: 对着你玩把戏 → 眼睛被骗 → 幻觉；错觉
+idea: 沙漠里的人看见远处有一片湖，其实只是热浪
+items:
+  - {type: sun, at: [470, 90], scale: 0.9}
+  - {type: wash, pts: [[40, 380], [560, 380], [560, 520], [40, 520]], col: gold, opacity: 0.3}
+  - {type: ground, y: 380, x: [40, 560]}
+  - {type: water, y: 330, x: [320, 540], rows: 2, gap: 14}
+  - {type: dashes, pts: [[320, 360], [540, 360]], col: sky}
+  - {type: person, hip: [130, 300], face: right, mood: happy, hands: {r: [190, 240], l: [100, 330]}, feet: {l: [110, 376], r: [150, 376]}}
+  - {type: tree, at: [430, 270], scale: 0.6}

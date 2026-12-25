@@ -1,0 +1,11 @@
+id: legion
+kind: word
+root: lect
+chain: 挑选出来的兵 → 排成一大片 → 军团；大批
+idea: 一排排举着盾牌的士兵整齐站开，一眼望不到头
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: crowd, at: [300, 300], scale: 0.7, n: 8, rows: 1, gap: 60, cols: [sky]}
+  - {type: crowd, at: [300, 380], scale: 0.85, n: 7, rows: 1, gap: 72, cols: [red]}
+  - {type: crowd, at: [300, 470], scale: 1.0, n: 6, rows: 1, gap: 86, cols: [gold]}
+  - {type: flag, at: [80, 140], scale: 0.8, col: red}

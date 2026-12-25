@@ -1,0 +1,11 @@
+id: loathe
+kind: word
+chain: 恨到骨子里 → 看一眼都受不了 → 厌恶；憎恨
+idea: 人见到一盘虫子般的东西，皱眉伸手推开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 380], size: [220, 30], depth: 0, faces: {front: gold}}
+  - {type: bowl, at: [420, 360], scale: 1.0}
+  - {type: line, pts: [[390, 340], [410, 330], [430, 345], [450, 330]], w: 4, col: sage}
+  - {type: person, hip: [200, 380], lean: -15, face: right, mood: angry, hands: {r: [320, 330], l: [150, 420]}, feet: {l: [170, 466], r: [230, 466]}}
+  - {type: hand, at: [330, 320], scale: 0.7, ang: 90}

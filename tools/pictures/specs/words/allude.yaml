@@ -1,0 +1,12 @@
+id: allude
+kind: word
+root: lud
+chain: 朝它打趣一下 → 不点破只暗示 → 暗指
+idea: 人一边说话一边朝旁边的蛋糕眨眼使眼色
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [160, 380], face: right, mood: happy, hands: {r: [230, 340], l: [120, 420]}, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: bubble, at: [230, 160], rx: 70, ry: 46, kind: speech, tail: [180, 230], fill: gold, dots: [[210, 160], [230, 160], [250, 160]]}
+  - {type: dashes, pts: [[260, 240], [360, 280], [420, 340]], col: red, head: 12}
+  - {type: gift, at: [450, 420], scale: 0.9}
+  - {type: eye, at: [400, 140], size: 40, closed: true}

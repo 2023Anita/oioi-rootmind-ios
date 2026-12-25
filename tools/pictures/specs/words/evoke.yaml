@@ -1,0 +1,13 @@
+id: evoke
+kind: word
+root: voc
+chain: 一首老歌响起 → 把回忆叫出来 → 唤起
+idea: 音符飘进耳朵，人想起了小时候的家
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: note, at: [90, 200], scale: 0.8}
+  - {type: sound, at: [140, 250], ang: 10, n: 3, r0: 20, step: 18}
+  - {type: person, hip: [280, 390], face: left, look: -20, mood: happy, feet: {l: [260, 476], r: [300, 476]}}
+  - {type: bubble, at: [420, 140], rx: 110, ry: 80, kind: thought, tail: [310, 230], fill: gold}
+  - {type: house, at: [400, 190], scale: 0.7}
+  - {type: tree, at: [470, 175], scale: 0.4}

@@ -1,0 +1,10 @@
+id: redress
+kind: word
+chain: 重新弄直 → 把歪了的扶正 → 纠正；补偿
+idea: 一只手把倾斜的天平扶回水平，另一边放上补偿的金币
+items:
+  - {type: scale, at: [300, 220], arm: 140, tilt: 0, height: 260, left: {type: stone, r: 26, false: [0, -20]}, right: {type: coin, scale: 0.6, stack: 4, false: [0, -30]}}
+  - {type: dashes, pts: [[160, 280], [440, 160]], col: red}
+  - {type: hand, at: [470, 120], scale: 0.7, ang: 180, curl: 0.5}
+  - {type: arrow, pts: [[520, 160], [520, 230]], col: red, w: 4}
+  - {type: ground, y: 486, x: [60, 540]}

@@ -1,0 +1,11 @@
+id: repress
+kind: word
+root: press
+chain: 冒出来的情绪 → 又被压回去 → 压抑
+idea: 人捂住自己的嘴，心里冒出的怒火被一路按回胸口
+items:
+  - {type: ground, y: 480, x: [80, 520]}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: sad, hands: {r: [312, 236], l: [290, 300]}, feet: {l: [280, 476], r: [320, 476]}}
+  - {type: bubble, at: [430, 110], rx: 70, ry: 50, kind: thought, tail: [340, 190], fill: red}
+  - {type: bolt, at: [430, 110], scale: 0.5}
+  - {type: arrow, pts: [[520, 110], [520, 260], [370, 290]], col: ink, w: 5}

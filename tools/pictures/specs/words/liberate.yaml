@@ -1,0 +1,14 @@
+id: liberate
+kind: word
+root: liber
+chain: 给人自由 → 打开锁放出来 → 解放
+idea: 手上的锁打开掉落，人张开双臂迎向太阳
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: happy, hands: {r: [420, 240], l: [180, 240]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: lock, at: [480, 420], scale: 0.6, open: true}
+  - {type: lock, at: [120, 420], scale: 0.6, open: true}
+  - {type: dashes, pts: [[420, 260], [470, 370]], col: ink, head: 10}
+  - {type: dashes, pts: [[180, 260], [130, 370]], col: ink, head: 10}
+  - {type: sun, at: [300, 90], scale: 0.9}
+  - {type: bird, at: [470, 130], scale: 0.6}

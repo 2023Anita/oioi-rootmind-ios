@@ -1,0 +1,10 @@
+id: surge
+kind: word
+root: surg
+chain: 浪一下涌起 → 猛地冲高 → 激增；涌起
+idea: 一个大浪突然高高涌起，旁边的折线一下冲上去
+items:
+  - {type: water, y: 450, x: [40, 560], rows: 2, gap: 16}
+  - {type: wave, at: [200, 340], scale: 2.2}
+  - {type: line, pts: [[340, 420], [390, 400], [430, 410], [470, 200], [540, 160]], w: 5, col: red}
+  - {type: arrow, pts: [[470, 260], [470, 120]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: stiff
+kind: word
+chain: 落枕的脖子 → 硬邦邦转不动 → 僵硬的
+idea: 人手扶后颈，脖子直挺挺地扭不过来，旁边是根笔直的木板
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [260, 370], face: front, mood: strain, hands: {r: [290, 200], l: [210, 400]}, feet: {l: [240, 466], r: [280, 466]}}
+  - {type: effort, at: '@p.neck', r: 24, angles: [-30, 0, 30, 150, 180, 210], len: 14, col: red}
+  - {type: bold_arrow, pts: [[350, 150], [420, 150]], width: 12, col: ink}
+  - {type: line, pts: [[420, 130], [440, 170]], w: 5, col: red}
+  - {type: line, pts: [[440, 130], [420, 170]], w: 5, col: red}
+  - {type: log, at: [440, 380], scale: 1.0, ang: 90}

@@ -1,0 +1,10 @@
+id: hollow
+kind: word
+chain: 树上一个洞 → 里面空空的 → 空心的；洞
+idea: 老树干上有个大洞，里面空空的，只有一只猫头鹰
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: poly, pts: [[200, 480], [220, 120], [380, 120], [400, 480]], fill: gold, opacity: 0.5}
+  - {type: poly, pts: [[250, 260], [350, 260], [340, 380], [260, 380]], fill: ink, opacity: 0.7}
+  - {type: owl, at: [300, 330], scale: 0.6}
+  - {type: tree, at: [300, 110], scale: 1.0}

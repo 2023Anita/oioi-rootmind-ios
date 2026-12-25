@@ -1,0 +1,10 @@
+id: refine
+kind: word
+root: fin
+chain: 一遍遍打磨 → 去掉杂质 → 提炼；改进
+idea: 粗砂倒进筛子，筛下来的是细细的金粉
+items:
+  - {type: sieve, at: [300, 230], scale: 1.8, grains: true, stones: true}
+  - {type: drops, pts: [[270, 330], [300, 350], [330, 330], [300, 380]], scale: 0.2, col: gold}
+  - {type: pile, at: [300, 470], scale: 1.0, col: gold, rows: 2, r: 12}
+  - {type: gem, at: [470, 440], scale: 0.6, col: gold}

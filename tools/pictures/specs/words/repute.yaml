@@ -1,0 +1,14 @@
+id: repute
+kind: word
+root: put
+chain: 大家反复估量 → 心里公认的看法 → 名声；声誉
+idea: 一群人头顶的想法泡里都是同一个人的笑脸星星
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: crowd, at: [300, 460], scale: 1.2, n: 5, rows: 1, gap: 90}
+  - {type: bubble, at: [150, 220], rx: 50, ry: 36, kind: thought, tail: [130, 330], fill: gold}
+  - {type: star, at: [150, 220], r: 18, col: gold}
+  - {type: bubble, at: [300, 170], rx: 50, ry: 36, kind: thought, tail: [300, 330], fill: gold}
+  - {type: star, at: [300, 170], r: 18, col: gold}
+  - {type: bubble, at: [450, 220], rx: 50, ry: 36, kind: thought, tail: [470, 330], fill: gold}
+  - {type: star, at: [450, 220], r: 18, col: gold}

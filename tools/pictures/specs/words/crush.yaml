@@ -1,0 +1,10 @@
+id: crush
+kind: word
+chain: 重物压下来 → 嘎吱一声扁了 → 压碎
+idea: 大石头砸下，底下的罐子被压成扁片
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: poly, pts: [[210, 468], [390, 468], [380, 440], [220, 444]], fill: red, opacity: 0.6}
+  - {type: stone, at: [300, 360], r: 80}
+  - {type: effort, at: [300, 450], r: 100, angles: [160, 180, 0, 20], len: 20, col: red}
+  - {type: arrow, pts: [[300, 120], [300, 250]], col: red, w: 6}

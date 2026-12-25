@@ -1,0 +1,8 @@
+id: warrant
+kind: word
+chain: 给你担保 → 盖了章的许可 → 授权令；保证；使有必要
+idea: 一张盖着红章的文书递到手里，钥匙压在上面
+items:
+  - {type: paper, at: [280, 300], scale: 2.4, lines: 5, seal: true}
+  - {type: stamp, at: [430, 180], scale: 0.9}
+  - {type: key, at: [300, 470], scale: 1.0, col: gold}

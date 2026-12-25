@@ -1,0 +1,9 @@
+id: shun
+kind: word
+chain: 躲着 → 绕道走开 → 避开；回避
+idea: 一个人见到对面来的人，扭头绕了一大圈走开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [420, 380], face: left, mood: calm, feet: {l: [400, 466], r: [440, 466]}}
+  - {type: person, hip: [180, 380], face: right, look: 30, mood: sad, feet: {l: [160, 466], r: [200, 466]}}
+  - {type: dashes, pts: [[220, 440], [260, 300], [380, 180], [520, 260], [540, 440]], col: red, head: 12}

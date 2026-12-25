@@ -1,0 +1,11 @@
+id: illicit
+kind: word
+chain: 不被允许的 → 趁夜偷偷摸摸 → 非法的；不正当的
+idea: 月夜里，一个人扛着袋子偷偷翻越篱笆
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.15}
+  - {type: moon, at: [480, 90], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [300, 430], scale: 1.4, n: 6}
+  - {type: person, hip: [200, 390], lean: 20, face: right, look: -20, mood: calm, hands: {r: [230, 300], l: [170, 400]}, feet: {l: [160, 466], r: [230, 466]}, hat: ink}
+  - {type: sack, at: [220, 270], scale: 0.8}

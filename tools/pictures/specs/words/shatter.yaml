@@ -1,0 +1,12 @@
+id: shatter
+kind: word
+chain: 打散 → 碎成一地 → 粉碎；破灭
+idea: 球砸中玻璃板，碎片四散飞开
+items:
+  - {type: poly, pts: [[220, 180], [300, 240], [260, 300]], fill: sky, opacity: 0.4}
+  - {type: poly, pts: [[300, 240], [400, 180], [380, 300]], fill: sky, opacity: 0.4}
+  - {type: poly, pts: [[260, 300], [300, 240], [380, 300], [320, 380]], fill: sky, opacity: 0.4}
+  - {type: poly, pts: [[160, 300], [220, 330], [180, 390]], fill: sky, opacity: 0.4}
+  - {type: poly, pts: [[420, 340], [480, 330], [460, 400]], fill: sky, opacity: 0.4}
+  - {type: ball, at: [300, 250], r: 30, col: red}
+  - {type: effort, at: [300, 250], r: 90, angles: [-160, -110, -60, -10, 40, 140], len: 26, col: red}

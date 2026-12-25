@@ -1,0 +1,12 @@
+id: lodge
+kind: word
+chain: 林间小棚屋 → 赶路人住一晚 → 小屋；投宿
+idea: 月亮升起，背着包的人走进树林里的小木屋
+items:
+  - {type: moon, at: [480, 90], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [80, 340], scale: 1.4}
+  - {type: house, at: [330, 466], scale: 1.6}
+  - {type: person, hip: [500, 390], scale: 0.8, face: left, mood: calm, hands: {r: [480, 330], l: [520, 380]}, feet: {l: [486, 466], r: [514, 466]}}
+  - {type: sack, at: [530, 330], scale: 0.6}
+  - {type: bed, at: [330, 260], scale: 0.4}

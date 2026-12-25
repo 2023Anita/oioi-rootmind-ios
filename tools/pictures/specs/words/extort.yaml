@@ -1,0 +1,12 @@
+id: extort
+kind: word
+root: tort
+chain: 硬拧出来 → 逼着交出钱 → 敲诈；勒索
+idea: 一只大手攥住钱袋使劲拧，硬币被挤得往下掉
+items:
+  - {type: moneybag, at: [300, 280], scale: 1.6}
+  - {type: hand, at: [300, 200], scale: 1.2, ang: 180, curl: 0.8}
+  - {type: bold_arrow, pts: [[160, 220], [200, 150], [260, 130]], width: 10, col: red}
+  - {type: coin_face, at: [270, 440], scale: 0.4}
+  - {type: coin_face, at: [330, 480], scale: 0.4}
+  - {type: motion, at: [300, 400], ang: 90, n: 2, len: 20, gap: 20}

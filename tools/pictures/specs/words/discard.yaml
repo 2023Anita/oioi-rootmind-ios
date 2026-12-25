@@ -1,0 +1,11 @@
+id: discard
+kind: word
+chain: 打牌扔掉一张 → 不要了 → 丢弃
+idea: 一只手把一张牌甩进垃圾筐
+items:
+  - {type: ground, y: 480, x: [80, 520]}
+  - {type: hand, at: [160, 200], scale: 1.2, ang: 60}
+  - {type: domino, at: [300, 230], scale: 0.7, ang: 40}
+  - {type: dashes, pts: [[240, 200], [360, 260], [410, 340]], col: red, head: 12}
+  - {type: box, at: [340, 360], size: [140, 120], depth: 30, faces: {front: sky}}
+  - {type: paper, at: [390, 350], scale: 0.6, ang: -20}

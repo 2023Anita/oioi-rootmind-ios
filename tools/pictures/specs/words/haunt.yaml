@@ -1,0 +1,11 @@
+id: haunt
+kind: word
+chain: 常去的地方 → 念头一直绕着不散 → 萦绕；常去处
+idea: 月夜里一串脚印绕着一座房子转了一圈又一圈
+items:
+  - {type: moon, at: [480, 90], scale: 0.7}
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: house, at: [300, 436], scale: 1.4}
+  - {type: orbit, at: [300, 380], rx: 220, ry: 90, a0: 0, a1: 340, col: red}
+  - {type: orbit, at: [300, 380], rx: 250, ry: 120, a0: 20, a1: 330, col: red}
+  - {type: footprints, pts: [[100, 480], [500, 480]], n: 6, scale: 0.4}

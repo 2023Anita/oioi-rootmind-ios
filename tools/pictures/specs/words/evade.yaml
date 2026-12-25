@@ -1,0 +1,11 @@
+id: evade
+kind: word
+root: vad
+chain: 从困境里走出去 → 一闪身躲开 → 逃避；躲避
+idea: 球飞过来，人侧身一闪，球擦身而过
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [300, 380], lean: -30, face: right, mood: surprise, hands: {r: [240, 270], l: [200, 300]}, feet: {l: [300, 466], r: [360, 466]}}
+  - {type: dashes, pts: [[540, 260], [300, 250], [60, 250]], col: red, head: 12}
+  - {type: ball, at: [120, 250], r: 18, col: red}
+  - {type: motion, at: [170, 250], ang: 0, n: 3, len: 20, gap: 10}

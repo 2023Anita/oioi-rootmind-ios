@@ -1,0 +1,11 @@
+id: intent
+kind: word
+root: tend
+chain: 心思伸向一处 → 盯紧目标 → 意图；专注的
+idea: 人眯着眼瞄准，视线笔直地伸向靶心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [130, 380], face: right, mood: think, hands: {r: [200, 300], l: [180, 310]}, feet: {l: [110, 466], r: [150, 466]}}
+  - {type: dashes, pts: [[180, 290], [440, 290]], col: red, head: 12}
+  - {type: target, at: [480, 290], scale: 1.0}
+  - {type: heart, at: [300, 200], r: 16}

@@ -1,0 +1,12 @@
+id: nominate
+kind: word
+root: nom
+chain: 把名字报上去 → 推举出来 → 提名
+idea: 人群里一只手举起，指向一个人，头顶冒出一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [180, 450], scale: 1.0, n: 3, rows: 1, gap: 60}
+  - {type: person, hip: [430, 380], face: front, mood: happy, feet: {l: [416, 466], r: [444, 466]}, scarf: red}
+  - {type: star, at: [430, 170], r: 22, col: gold}
+  - {type: hand, at: [270, 260], scale: 0.9, ang: 70, curl: 0.8}
+  - {type: dashes, pts: [[320, 240], [400, 220]], col: red, head: 10}

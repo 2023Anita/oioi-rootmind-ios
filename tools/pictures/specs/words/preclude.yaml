@@ -1,0 +1,12 @@
+id: preclude
+kind: word
+root: clud
+chain: 提前把门关上 → 后来的进不去 → 排除；阻止
+idea: 门已经上锁，远处的人还在往这边跑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [380, 250], size: [120, 220], open: 0}
+  - {type: lock, at: [400, 360], scale: 0.6, col: red}
+  - {type: person, hip: [130, 390], scale: 0.8, lean: 14, face: right, mood: surprise, hands: {r: [180, 340], l: [90, 360]}, feet: {l: [100, 466], r: [170, 460]}}
+  - {type: motion, at: [70, 360], ang: 180, n: 3, len: 24, gap: 12}
+  - {type: clock, at: [300, 120], scale: 0.6, time: [7, 0]}

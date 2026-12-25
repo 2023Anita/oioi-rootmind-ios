@@ -1,0 +1,11 @@
+id: passive
+kind: word
+root: pati
+chain: 只是承受 → 被推着走不动手 → 被动的
+idea: 人站着不动，被后面的人推着滑走，双手垂着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [330, 380], face: right, mood: calm, hands: {r: [340, 450], l: [320, 450]}, feet: {l: [320, 466], r: [340, 466]}}
+  - {type: hand, at: [250, 330], scale: 1.0, ang: 90}
+  - {type: bold_arrow, pts: [[380, 300], [520, 300]], width: 14, col: red}
+  - {type: motion, at: [290, 440], ang: 180, n: 2, len: 30, gap: 14}

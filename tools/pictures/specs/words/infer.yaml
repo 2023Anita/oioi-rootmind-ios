@@ -1,0 +1,12 @@
+id: infer
+kind: word
+root: fer
+chain: 把线索带进结论 → 由脚印推出 → 推断
+idea: 拿放大镜看地上的爪印，心里想到是狼
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: footprints, pts: [[560, 440], [300, 450]], n: 5, scale: 0.5}
+  - {type: person, name: p, hip: [160, 370], lean: 18, face: right, mood: think, hands: {r: [260, 380], l: [200, 390]}, feet: {l: [120, 466], r: [190, 466]}}
+  - {type: magnifier, at: '@p.hand_r+[30,20]', scale: 0.7, ang: 0}
+  - {type: bubble, at: [400, 160], rx: 110, ry: 80, kind: thought, tail: [230, 260], fill: gold}
+  - {type: wolf, at: [400, 165], scale: 0.9}

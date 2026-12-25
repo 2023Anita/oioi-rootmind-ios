@@ -1,0 +1,10 @@
+id: boast
+kind: word
+chain: 拍胸脯吹嘘 → 炫耀自己有的 → 自夸；拥有
+idea: 人挺着胸、举着奖杯大声说，旁边的人捂着耳朵
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 370], lean: -10, face: right, mood: shout, hands: {r: [280, 220], l: [200, 300]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: trophy, at: '@p.hand_r+[10,-36]', scale: 0.7}
+  - {type: sound, at: [320, 260], ang: 0, n: 4, r0: 20, step: 18, col: red}
+  - {type: person, hip: [470, 390], scale: 0.8, face: left, mood: sad, hands: {r: [460, 260], l: [490, 262]}, feet: {l: [456, 466], r: [484, 466]}}

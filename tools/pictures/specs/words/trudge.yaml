@@ -1,0 +1,11 @@
+id: trudge
+kind: word
+chain: 一步一步拖着走 → 又累又远 → 跋涉；吃力地走
+idea: 背着沉重背包的人弯着腰，在深雪里一脚深一脚浅地走
+items:
+  - {type: wash, pts: [[40, 420], [560, 420], [560, 520], [40, 520]], col: sky, opacity: 0.25}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], lean: 30, face: right, mood: strain, hands: {r: [360, 400], l: [250, 400]}, feet: {l: [250, 470], r: [340, 470]}}
+  - {type: sack, at: [240, 260], scale: 1.0}
+  - {type: footprints, pts: [[60, 470], [230, 470]], n: 5, scale: 0.5}
+  - {type: mountain, at: [480, 240], scale: 0.8}

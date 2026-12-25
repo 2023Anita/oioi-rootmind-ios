@@ -1,0 +1,10 @@
+id: frail
+kind: word
+chain: 一碰就碎 → 风一吹就站不稳 → 虚弱的；脆弱的
+idea: 瘦弱的老人拄着拐杖，在风里颤颤巍巍
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 370], lean: 20, curve: 30, face: right, mood: sad, hands: {r: [370, 360], l: [250, 380]}, feet: {l: [270, 466], r: [320, 466]}, beard: true}
+  - {type: cane, at: '@p.hand_r', to: [380, 468]}
+  - {type: motion, at: [520, 260], ang: 180, n: 4, len: 40, gap: 20}
+  - {type: effort, at: [300, 250], r: 60, angles: [180, 200, 160], len: 12, col: ink}

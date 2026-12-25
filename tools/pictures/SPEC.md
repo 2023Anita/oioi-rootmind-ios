@@ -110,3 +110,18 @@ python3 tools/pictures/mock_card.py pic.png mock.png              # card-back mo
 
 Needs Python 3 + numpy, Pillow (webp), PyYAML, cairocffi (system libcairo).
 Output: 600×600 PNG + WebP (quality stepped down until ≤ 25 KB; samples are 9–17 KB).
+
+## Hard-word pictures (stage 2b)
+
+300 word specs in `specs/words/<id>.yaml` (`kind: word`, `chain:` required, `root:` = content
+rootId or absent for rootless words). Authoring flow:
+
+```
+batches/run_words.sh NN          # split batches/words-batchNN.yaml, check, render /tmp/wNN, sheet
+python3 batches/publish_words.py /tmp/wNN/words   # copy webp → Resources/Pictures/words/, rebuild words-manifest.json
+```
+
+`words-manifest.json`: `{version, kind: word-pictures, size, count, words: [{id, file, chain, idea, root?}]}`
+in content order. `--check` on a word: id exists in words/looseWords, file name = id, chain present with
+"→" and ≤ 30 Chinese characters, root = content rootId, idea present. Selection rationale:
+`words-selection.md`.

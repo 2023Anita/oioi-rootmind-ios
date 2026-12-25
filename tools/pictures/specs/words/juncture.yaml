@@ -1,0 +1,11 @@
+id: juncture
+kind: word
+root: junct
+chain: 两段连接的那一点 → 走到交汇处 → 关键时刻；接合点
+idea: 两条铁链在中间扣上的那一环发着光，旁边的沙漏正流到一半
+items:
+  - {type: chain, a: [60, 300], b: [280, 300], n: 5}
+  - {type: chain, a: [320, 300], b: [540, 300], n: 5}
+  - {type: ringshape, at: [300, 300], r: 28, fill: gold}
+  - {type: effort, at: [300, 300], r: 40, angles: [-90, -45, -135, 90, 45, 135], len: 16, col: red}
+  - {type: hourglass, at: [300, 470], scale: 0.7, top: 0.5}

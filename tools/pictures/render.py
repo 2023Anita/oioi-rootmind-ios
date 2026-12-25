@@ -15,6 +15,7 @@ import argparse
 import hashlib
 import io
 import json
+import re
 import pathlib
 import sys
 import time
@@ -89,6 +90,7 @@ def check(specs):
     seen = set()
     words = {w["id"]: w for w in data["words"] + data["looseWords"]}
     bad = 0
+    nw = 0
     for p in specs:
         s = load_spec(p)
         if s["kind"] == "root":
@@ -107,13 +109,28 @@ def check(specs):
             w = words.get(s["id"])
             if not w:
                 print(f"✗ {p}: word '{s['id']}' not in content"); bad += 1; continue
-            if not s.get("chain"):
+            nw += 1
+            if pathlib.Path(p).stem != s["id"]:
+                print(f"✗ {p}: file name ≠ word id '{s['id']}'"); bad += 1
+            ch = (s.get("chain") or "").strip()
+            if not ch:
                 print(f"✗ {p}: hard word needs a text chain"); bad += 1
+            else:
+                if "→" not in ch:
+                    print(f"✗ {p}: chain needs at least one '→' step"); bad += 1
+                n_cjk = len(re.findall(r"[\u4e00-\u9fff]", ch))
+                if n_cjk > 30:
+                    print(f"✗ {p}: chain has {n_cjk} Chinese chars (> 30)"); bad += 1
+            if (s.get("root") or "") != (w.get("rootId") or ""):
+                print(f"✗ {p}: root '{s.get('root')}' ≠ content rootId '{w.get('rootId')}'"); bad += 1
+            if not s.get("idea"):
+                print(f"✗ {p}: word needs an idea"); bad += 1
         for it in s["items"]:
             if it["type"] not in REG:
                 print(f"✗ {p}: unknown primitive {it['type']}"); bad += 1
-    missing = [f"{rid}#{i}" if len(rs) > 1 else rid for rid, rs in roots.items() for i in range(len(rs)) if (rid, i) not in seen]
-    print(f"{len(specs)} specs checked, {bad} problems; roots without a picture: {len(missing)}")
+    nroot = len(specs) - nw
+    missing = [] if not nroot else [f"{rid}#{i}" if len(rs) > 1 else rid for rid, rs in roots.items() for i in range(len(rs)) if (rid, i) not in seen]
+    print(f"{len(specs)} specs checked ({nw} words), {bad} problems; roots without a picture: {len(missing)}")
     if missing and len(missing) <= 40:
         print("  missing:", " ".join(missing))
     return bad
