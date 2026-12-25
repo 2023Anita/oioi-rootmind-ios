@@ -1,0 +1,10 @@
+id: leg
+kind: root
+meaning: 法律；委派
+gloss: law, appoint
+idea: 刻着条文的法律石板和法槌
+items:
+  - {type: ground, y: 440, x: [80, 520], shadows: [[250, 80], [440, 60]]}
+  - {type: tablet, at: [250, 310], scale: 2.4}
+  - {type: box, at: [400, 410], size: [110, 28], depth: 14, faces: {front: gold}}
+  - {type: gavel, at: [470, 330], scale: 1.1, ang: -35}

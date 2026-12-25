@@ -1,0 +1,11 @@
+id: min
+kind: root
+meaning: 小
+gloss: small
+idea: 一大一中一小三个球，箭头指着最小的那个
+items:
+  - {type: ground, y: 420, x: [60, 540]}
+  - {type: ball, at: [170, 330], r: 88, col: gold}
+  - {type: ball, at: [350, 380], r: 38, col: gold}
+  - {type: ball, at: [470, 406], r: 13}
+  - {type: arrow, pts: [[470, 250], [470, 370]], w: 5}

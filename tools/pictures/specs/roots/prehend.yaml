@@ -1,0 +1,12 @@
+id: prehend
+kind: root
+meaning: 抓住
+gloss: grasp
+idea: 一个人双手紧紧抓住横杠，整个人吊在上面
+items:
+  - {type: ground, y: 486, x: [60, 540], shadows: [[300, 40]]}
+  - {type: line, pts: [[150, 470], [150, 142]], w: 6}
+  - {type: line, pts: [[450, 470], [450, 142]], w: 6}
+  - {type: line, pts: [[140, 142], [460, 142]], w: 7}
+  - {type: person, hip: [300, 316], face: front, mood: strain, hands: {l: [282, 146], r: [318, 146]}, feet: {l: [290, 428], r: [312, 428]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: effort, at: [300, 146], r: 30, angles: [-160, -120, -60, -20], len: 14}

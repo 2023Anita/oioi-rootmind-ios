@@ -1059,10 +1059,10 @@ def chain(cv, it):
 @prim("knot")
 def knot(cv, it):
     o = O(cv, it)
-    rope_ = lambda pts: REG["rope"](cv, {"pts": [list(q) for q in o.T(pts)], "thick": 9 * o.s ** 0.6, "col": it.get("col", "gold")})
+    rope_ = lambda pts, c=None: REG["rope"](cv, {"pts": [list(q) for q in o.T(pts)], "thick": 9 * o.s ** 0.6, "col": c or it.get("col", "gold")})
     rope_([(-90, 6), (-40, 4), (-10, -6)])
     rope_([(-10, -6), (14, -30), (30, -6), (6, 14), (-20, 0)])
-    rope_([(14, 6), (50, 4), (90, 8)])
+    rope_([(14, 6), (50, 4), (90, 8)], it.get("col2"))
 
 
 @prim("thread")
@@ -1812,3 +1812,39 @@ def bowl(cv, it):
     if it.get("steam"):
         for x in (-12, 10):
             o.ink([(x, -24), (x - 6, -38), (x + 4, -52), (x - 2, -64)], 0.55)
+
+
+@prim("moon_phase")
+def moon_phase(cv, it):
+    """Moon disc with the lit part washed: phase 0 = new, 0.5 = half, 1 = full (lit on the right)."""
+    o = O(cv, it)
+    r = 40
+    ph = it.get("phase", 0.5)
+    k = math.cos(ph * math.pi)          # terminator x-radius factor (1 -> new, -1 -> full)
+    right = [(r * math.cos(math.radians(a)), r * math.sin(math.radians(a))) for a in range(-90, 91, 10)]
+    term = [(r * k * math.cos(math.radians(a)), r * math.sin(math.radians(a))) for a in range(90, -91, -10)]
+    if ph > 0.02:
+        o.fill(right + term, col=o.col or "gold", op=0.8)
+    o.ink([(r * math.cos(math.radians(a)), r * math.sin(math.radians(a))) for a in range(-95, 272, 10)], 1.0, smooth=True, overshoot=0)
+    if 0.05 < ph < 0.95:
+        o.ink(term, 0.5, overshoot=0)
+
+
+@prim("hole")
+def hole(cv, it):
+    """Dark pit in the ground (ellipse)."""
+    o = O(cv, it)
+    o.fill(C((0, 0), 60, 0, 340, 20, 16)[:-1], col="ink", op=0.55)
+    o.ink(C((0, 0), 60, 190, 350, 16, 16), 0.9, overshoot=0)
+    o.ink(C((0, 0), 60, 10, 170, 16, 16), 0.5, overshoot=0)
+
+
+@prim("pin")
+def pin(cv, it):
+    """Map pin; tip at `at`."""
+    o = O(cv, it)
+    pts = [(0, 0), (-14, -30), (-22, -52), (-16, -72), (0, -80), (16, -72), (22, -52), (14, -30)]
+    o.fill(pts, col=o.col or "red", op=0.75)
+    o.ink(pts, closed=True)
+    ring(o, (0, -52), 8, 0.6, fill="paper", op=0.95)
+    o.fill(C((0, 4), 24, 0, 340, 14, 6)[:-1], col="ink", op=0.15)

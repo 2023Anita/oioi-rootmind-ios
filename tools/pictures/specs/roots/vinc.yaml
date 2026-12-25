@@ -1,0 +1,11 @@
+id: vinc
+kind: root
+meaning: 征服
+gloss: conquer
+idea: 胜利者高举剑，对手的盾牌倒在地上——征服
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45], [430, 60]]}
+  - {type: shield, at: [430, 440], scale: 0.9, ang: 75}
+  - {type: person, hip: [250, 356], face: right, mood: happy, hands: {r: [300, 186], l: [214, 412]}, feet: {l: [210, 466], r: [292, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: sword, at: [300, 151], scale: 1.0, ang: -90}
+  - {type: star_sky, pts: [[360, 90], [230, 110], [380, 180]], r: 9}

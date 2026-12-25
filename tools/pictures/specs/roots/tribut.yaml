@@ -1,0 +1,14 @@
+id: tribut
+kind: root
+meaning: 给予；分配
+gloss: give, assign
+idea: 中间的人把钱币分给两边的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45], [110, 30], [490, 30]]}
+  - {type: person, hip: [300, 356], face: front, mood: happy, hands: {l: [228, 300], r: [372, 300]}, feet: {l: [276, 466], r: [324, 466]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: person, hip: [100, 398], scale: 0.62, face: right, mood: happy, hands: {r: [134, 340]}, feet: {l: [88, 466], r: [116, 466]}, bend: {r_arm: 1}}
+  - {type: person, hip: [500, 398], scale: 0.62, face: left, mood: happy, hands: {r: [466, 340]}, feet: {l: [512, 466], r: [484, 466]}, bend: {r_arm: -1}}
+  - {type: coin_face, at: [170, 230], scale: 0.65}
+  - {type: coin_face, at: [430, 230], scale: 0.65}
+  - {type: dashes, pts: [[222, 286], [190, 250], [150, 300]], w: 3, col: red, head: 11}
+  - {type: dashes, pts: [[378, 286], [410, 250], [450, 300]], w: 3, col: red, head: 11}

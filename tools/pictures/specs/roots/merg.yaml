@@ -1,0 +1,13 @@
+id: merg
+kind: root
+meaning: 沉；浸
+gloss: dip, sink
+idea: 石头沉进水里，冒着气泡往下沉
+items:
+  - {type: wash, pts: [[50, 232], [550, 232], [540, 500], [300, 520], [60, 500]], col: sky, opacity: 0.25}
+  - {type: water, y: 224, x: [40, 560], rows: 1}
+  - {type: ringshape, at: [282, 318], r: 9, k: 0.7}
+  - {type: ringshape, at: [306, 278], r: 7, k: 0.7}
+  - {type: ringshape, at: [290, 250], r: 5, k: 0.6}
+  - {type: stone, at: [300, 420], r: 54}
+  - {type: arrow, pts: [[420, 300], [420, 440]], w: 5}

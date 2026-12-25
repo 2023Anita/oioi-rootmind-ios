@@ -1,0 +1,8 @@
+id: temp
+kind: root
+meaning: 时间
+gloss: time
+idea: 钟表和沙漏——时间在流逝
+items:
+  - {type: clock, at: [220, 300], scale: 2.2, time: [10, 10]}
+  - {type: hourglass, at: [450, 320], scale: 1.6, top: 0.4}

@@ -1,0 +1,10 @@
+id: grad
+kind: root
+meaning: 步；走
+gloss: step, go
+idea: 一个人一步一步地走上台阶
+items:
+  - {type: ground, y: 455, x: [40, 560]}
+  - {type: stairs, at: [330, 380], n: 5, step: [44, 30]}
+  - {type: person, hip: [326, 258], lean: 10, face: right, mood: calm, hands: {l: [370, 300], r: [290, 300]}, feet: {l: [324, 363], r: [374, 333]}, scarf: red}
+  - {type: arrow, pts: [[420, 290], [460, 230], [510, 190]], w: 5}

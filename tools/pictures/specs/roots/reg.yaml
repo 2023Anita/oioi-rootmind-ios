@@ -1,0 +1,12 @@
+id: reg
+kind: root
+meaning: 统治；直
+gloss: rule, straight
+idea: 戴王冠的国王握着笔直的权杖统治
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45]]}
+  - {type: person, hip: [250, 356], face: right, mood: calm, hands: {r: [304, 310], l: [222, 420]}, feet: {l: [220, 466], r: [282, 466]}, scarf: red}
+  - {type: crown, at: [252, 204], scale: 0.55}
+  - {type: line, pts: [[306, 160], [306, 460]], w: 6, col: ink}
+  - {type: ball, at: [306, 150], r: 14, col: gold}
+  - {type: dashes, pts: [[380, 140], [380, 460]], w: 3, col: red}

@@ -1,0 +1,10 @@
+id: jus
+kind: root
+meaning: 法；正义；判断
+gloss: law, right, judge
+idea: 公正的天平和落下的法槌
+items:
+  - {type: scale, at: [220, 170], arm: 110, tilt: 0, height: 270, left: {type: ball, r: 20, col: gold, false: [0, -18]}, right: {type: ball, r: 20, col: gold, false: [0, -18]}}
+  - {type: box, at: [390, 420], size: [110, 30], depth: 14, faces: {front: gold}}
+  - {type: gavel, at: [460, 340], scale: 1.1, ang: -30}
+  - {type: effort, at: [440, 416], r: 26, angles: [-150, -120, -60, -30], len: 14}

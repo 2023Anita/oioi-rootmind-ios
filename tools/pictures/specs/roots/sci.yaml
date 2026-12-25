@@ -1,0 +1,10 @@
+id: sci
+kind: root
+meaning: 知道
+gloss: know
+idea: 一个人想通了，头顶亮起灯泡——知道
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45]]}
+  - {type: person, hip: [250, 356], face: right, mood: happy, hands: {r: [282, 254], l: [224, 420]}, feet: {l: [220, 466], r: [282, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bubble, at: [380, 140], rx: 86, ry: 76, kind: thought, tail: [290, 222], fill: gold}
+  - {type: bulb, at: [380, 150], scale: 0.85}

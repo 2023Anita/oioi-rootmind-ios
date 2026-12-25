@@ -1,0 +1,11 @@
+id: mun
+kind: root
+meaning: 公共；职责
+gloss: common, duty
+idea: 三个人一起扛着一根木头——共同的职责
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40], [300, 40], [460, 40]]}
+  - {type: poly, pts: [[60, 250], [545, 250], [545, 272], [60, 272]], fill: gold, opacity: 0.6}
+  - {type: person, hip: [140, 356], face: right, mood: strain, hands: {r: [172, 262], l: [160, 266]}, feet: {l: [110, 466], r: [170, 466]}, bend: {r_arm: 1, l_arm: 1}}
+  - {type: person, hip: [300, 356], face: right, mood: strain, hands: {r: [332, 262], l: [320, 266]}, feet: {l: [270, 466], r: [330, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: person, hip: [460, 356], face: right, mood: strain, hands: {r: [492, 262], l: [480, 266]}, feet: {l: [430, 466], r: [490, 466]}, bend: {r_arm: 1, l_arm: 1}}

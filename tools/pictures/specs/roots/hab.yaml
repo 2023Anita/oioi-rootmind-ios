@@ -1,0 +1,11 @@
+id: hab
+kind: root
+meaning: 拥有；居住
+gloss: have, dwell
+idea: 一个人拿着钥匙站在自己的房子前——拥有、居住
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [370, 110]]}
+  - {type: house, at: [380, 470], scale: 2.0}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: happy, hands: {r: [204, 300], l: [120, 420]}, feet: {l: [120, 466], r: [180, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: key, at: [222, 284], scale: 0.6, ang: -30}
+  - {type: heart, at: [380, 240], r: 18}

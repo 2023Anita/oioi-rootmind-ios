@@ -1,0 +1,16 @@
+id: lect
+kind: root
+meaning: 选；收集；读
+gloss: choose, gather, read
+idea: 从一排果子里挑出一个红的拿起来——挑选、收集
+items:
+  - {type: ground, y: 466, x: [40, 560]}
+  - {type: ball, at: [100, 440], r: 26, col: gold}
+  - {type: ball, at: [170, 440], r: 26, col: gold}
+  - {type: ball, at: [240, 440], r: 26, col: gold}
+  - {type: ball, at: [310, 440], r: 26, col: gold}
+  - {type: dashes, pts: [[420, 444], [420, 410]], w: 2.6}
+  - {type: ball, at: [500, 440], r: 26, col: gold}
+  - {type: hand, at: [420, 270], scale: 1.0, curl: 0.35}
+  - {type: ball, at: [420, 236], r: 34}
+  - {type: dashes, pts: [[350, 400], [360, 330], [390, 270]], w: 3, col: red, head: 12}

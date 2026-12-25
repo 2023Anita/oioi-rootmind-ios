@@ -1,0 +1,11 @@
+id: lev
+kind: root
+meaning: 举起；轻
+gloss: raise, light
+idea: 手掌向上一托，轻飘飘的羽毛被举起来往上飘
+items:
+  - {type: hand, at: [300, 440], scale: 1.4, spread: 4}
+  - {type: pen, at: [300, 170], scale: 1.6, ang: 70}
+  - {type: arrow, pts: [[150, 380], [150, 220]], w: 5}
+  - {type: arrow, pts: [[450, 380], [450, 220]], w: 5}
+  - {type: dashes, pts: [[300, 300], [300, 240]], w: 3, col: red, head: 11}

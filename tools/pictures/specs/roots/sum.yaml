@@ -1,0 +1,14 @@
+id: sum
+kind: root
+meaning: 拿；用
+gloss: take
+idea: 一个人拿起杯子喝水——拿来用掉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45], [420, 80]]}
+  - {type: line, pts: [[340, 380], [520, 380]], w: 7}
+  - {type: line, pts: [[356, 382], [356, 468]], w: 5}
+  - {type: line, pts: [[504, 382], [504, 468]], w: 5}
+  - {type: bread, at: [450, 356], scale: 0.7}
+  - {type: person, name: p, hip: [250, 356], face: right, mood: calm, look: -12, hands: {r: [292, 246], l: [286, 264]}, feet: {l: [216, 466], r: [282, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: cup, at: [306, 236], scale: 0.55, ang: -35, col: sky}
+  - {type: dashes, pts: [[400, 330], [360, 280], [330, 266]], w: 3, col: red, head: 12}

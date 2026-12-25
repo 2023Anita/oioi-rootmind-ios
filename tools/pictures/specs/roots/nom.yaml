@@ -1,0 +1,11 @@
+id: nom
+kind: root
+meaning: 名字
+gloss: name
+idea: 一个人胸前挂着名牌，说出自己的名字
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[260, 60]]}
+  - {type: person, hip: [260, 380], face: front, mood: happy, hands: {l: [222, 440], r: [298, 440]}, feet: {l: [238, 490], r: [284, 490]}}
+  - {type: tag, at: [262, 322], scale: 0.7}
+  - {type: bubble, at: [430, 170], rx: 100, ry: 58, kind: speech, tail: [300, 240], fill: gold}
+  - {type: line, pts: [[370, 170], [390, 160], [410, 178], [430, 162], [450, 178], [470, 164], [490, 172]], w: 4, col: red}

@@ -1,0 +1,12 @@
+id: mon
+kind: root
+meaning: 提醒；警告
+gloss: remind, warn
+idea: 后面的人大声提醒：前面有坑，小心！
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40], [350, 40]]}
+  - {type: hole, at: [480, 478], scale: 1.0}
+  - {type: person, hip: [130, 356], face: right, mood: shout, hands: {r: [186, 214], l: [100, 410]}, feet: {l: [100, 466], r: [160, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: sound, at: [166, 244], ang: -5, span: 60, n: 3, r0: 22, step: 22, w: 4.5}
+  - {type: person, hip: [350, 356], face: right, mood: surprise, look: -20, hands: {l: [320, 420], r: [390, 420]}, feet: {l: [320, 466], r: [392, 466]}}
+  - {type: effort, at: [480, 470], r: 70, angles: [-150, -120, -60, -30], len: 16, col: red}

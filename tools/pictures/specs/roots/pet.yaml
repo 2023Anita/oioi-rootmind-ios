@@ -1,0 +1,11 @@
+id: pet
+kind: root
+meaning: 追求；寻求
+gloss: seek, aim at
+idea: 弓箭瞄准靶心射出去——追求目标
+items:
+  - {type: bow, at: [120, 300], scale: 1.4, arrow: false}
+  - {type: line, pts: [[150, 300], [260, 300]], w: 4}
+  - {type: arrow, pts: [[240, 300], [262, 300]], w: 4, col: red, head: 14}
+  - {type: dashes, pts: [[280, 300], [400, 300]], w: 3, col: ink, head: 12}
+  - {type: target, at: [470, 300], scale: 1.4, arrow: false}

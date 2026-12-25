@@ -1,0 +1,10 @@
+id: fin
+kind: root
+meaning: 边界；结束
+gloss: end, limit
+idea: 一条路走到尽头被栅栏挡住，插着终点旗——边界、结束
+items:
+  - {type: path, near: [140, 460, 560], far: [300, 230], center: false}
+  - {type: fence, at: [300, 228], scale: 1.0, n: 6, gap: 32}
+  - {type: flag, at: [430, 200], scale: 1.0}
+  - {type: dashes, pts: [[300, 520], [300, 290]], w: 3, col: red, head: 14}

@@ -1,0 +1,10 @@
+id: scend
+kind: root
+meaning: 攀爬
+gloss: climb
+idea: 一个人顺着梯子往上爬
+items:
+  - {type: ground, y: 452, x: [60, 540], shadows: [[330, 50]]}
+  - {type: ladder, at: [330, 300], scale: 1.0, h: 300}
+  - {type: person, hip: [290, 322], face: right, mood: strain, hands: {r: [312, 206], l: [312, 250]}, feet: {l: [310, 404], r: [310, 362]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: arrow, pts: [[430, 380], [430, 180]], w: 5}

@@ -1,0 +1,9 @@
+id: pati
+kind: root
+meaning: 感受；忍受
+gloss: suffer, feel
+idea: 一个人在乌云和雨里难过地忍受着
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 60]]}
+  - {type: cloud, at: [300, 140], scale: 2.1, dark: true, rain: true}
+  - {type: person, hip: [300, 380], face: front, mood: sad, hands: {l: [262, 440], r: [338, 440]}, feet: {l: [278, 490], r: [322, 490]}}

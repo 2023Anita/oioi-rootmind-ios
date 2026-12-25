@@ -1,0 +1,14 @@
+id: frag
+kind: root
+meaning: 打破
+gloss: break
+idea: 罐子摔在地上碎成好几片
+items:
+  - {type: ground, y: 452, x: [60, 540]}
+  - {type: poly, pts: [[180, 446], [204, 380], [238, 392], [262, 446]], fill: red, opacity: 0.55}
+  - {type: poly, pts: [[300, 446], [316, 360], [352, 352], [380, 400], [370, 446]], fill: red, opacity: 0.55}
+  - {type: poly, pts: [[226, 330], [254, 300], [268, 330]], fill: red, opacity: 0.55}
+  - {type: poly, pts: [[400, 320], [436, 312], [430, 340]], fill: red, opacity: 0.55}
+  - {type: poly, pts: [[420, 446], [446, 420], [470, 446]], fill: red, opacity: 0.55}
+  - {type: effort, at: [300, 390], r: 70, angles: [-170, -140, -110, -70, -40, -10], len: 22}
+  - {type: motion, at: [214, 300], ang: 30, n: 2, len: 20, gap: 12}

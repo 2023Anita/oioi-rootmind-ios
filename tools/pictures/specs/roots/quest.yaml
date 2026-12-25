@@ -1,0 +1,11 @@
+id: quest
+kind: root
+meaning: 寻求；问
+gloss: seek, ask
+idea: 一个人弯腰拿着放大镜沿着脚印寻找
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
+  - {type: footprints, pts: [[380, 498], [560, 498]], n: 4, scale: 0.6, gap: 8}
+  - {type: person, hip: [220, 356], lean: 30, face: right, mood: think, hands: {r: [312, 342], l: [196, 300]}, feet: {l: [180, 466], r: [250, 466]}, scarf: red}
+  - {type: magnifier, at: [360, 392], ang: 180, scale: 0.9}
+  - {type: bubble, at: [140, 160], rx: 50, ry: 40, kind: thought, tail: [210, 230], fill: gold, dots: [[124, 160], [140, 160], [156, 160]]}

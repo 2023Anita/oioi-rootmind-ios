@@ -1,0 +1,11 @@
+id: loc
+kind: root
+meaning: 地方
+gloss: place
+idea: 一片小地图上插着定位针，标出“这个地方”
+items:
+  - {type: wash, pts: [[60, 420], [200, 330], [420, 320], [550, 400], [420, 480], [160, 480]], col: sage, opacity: 0.25}
+  - {type: tree, at: [130, 380], scale: 0.7}
+  - {type: house, at: [470, 420], scale: 0.6}
+  - {type: dashes, pts: [[240, 400], [300, 420], [360, 400]], w: 2.6}
+  - {type: pin, at: [300, 398], scale: 2.4}

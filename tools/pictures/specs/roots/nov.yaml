@@ -1,0 +1,10 @@
+id: nov
+kind: root
+meaning: 新
+gloss: new
+idea: 夜空里突然出现一颗明亮的新星（拉丁语 nova 就是“新的”）
+items:
+  - {type: moon, at: [120, 130], scale: 0.8}
+  - {type: star_sky, pts: [[220, 100], [460, 150], [140, 420], [500, 460], [260, 480], [80, 260]], r: 6}
+  - {type: star, at: [330, 290], r: 70}
+  - {type: effort, at: [330, 290], r: 96, angles: [-150, -105, -60, -15, 30, 165], len: 22, col: gold}

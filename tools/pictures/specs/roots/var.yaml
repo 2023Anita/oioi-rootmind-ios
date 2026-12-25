@@ -1,0 +1,12 @@
+id: var
+kind: root
+meaning: 变化
+gloss: change
+idea: 月亮从弯月变成半月再变成满月——一直在变化
+items:
+  - {type: moon_phase, at: [110, 300], scale: 1.3, phase: 0.18}
+  - {type: arrow, pts: [[175, 300], [225, 300]], w: 5}
+  - {type: moon_phase, at: [300, 300], scale: 1.3, phase: 0.5}
+  - {type: arrow, pts: [[365, 300], [415, 300]], w: 5}
+  - {type: moon_phase, at: [490, 300], scale: 1.3, phase: 1.0}
+  - {type: star_sky, pts: [[200, 170], [400, 200], [300, 440], [120, 430]], r: 7}

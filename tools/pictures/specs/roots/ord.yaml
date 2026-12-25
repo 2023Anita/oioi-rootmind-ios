@@ -1,0 +1,13 @@
+id: ord
+kind: root
+meaning: 顺序
+gloss: order
+idea: 一排积木从矮到高排好顺序
+items:
+  - {type: ground, y: 450, x: [60, 540]}
+  - {type: box, at: [100, 410], size: [60, 40], depth: 16, faces: {front: gold}}
+  - {type: box, at: [180, 370], size: [60, 80], depth: 16, faces: {front: red}}
+  - {type: box, at: [260, 330], size: [60, 120], depth: 16, faces: {front: gold}}
+  - {type: box, at: [340, 290], size: [60, 160], depth: 16, faces: {front: red}}
+  - {type: box, at: [420, 250], size: [60, 200], depth: 16, faces: {front: gold}}
+  - {type: arrow, pts: [[110, 350], [300, 230], [470, 160]], w: 5}

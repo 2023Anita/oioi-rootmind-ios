@@ -1,0 +1,10 @@
+id: viv
+kind: root
+meaning: 生命；活
+gloss: live
+idea: 跳动的心、心电线和长大的嫩芽——活着的生命
+items:
+  - {type: heart, at: [130, 300], r: 56}
+  - {type: line, pts: [[196, 300], [240, 300], [256, 260], [276, 350], [296, 230], [314, 320], [330, 300], [400, 300]], w: 4.5, col: red, smooth: false}
+  - {type: sprout, at: [480, 340], scale: 1.5, stage: 2}
+  - {type: sun, at: [490, 120], scale: 0.7}

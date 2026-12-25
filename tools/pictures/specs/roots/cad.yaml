@@ -1,0 +1,11 @@
+id: cad
+kind: root
+meaning: 落下；发生
+gloss: fall, happen
+idea: 果子从树上掉落下来
+items:
+  - {type: ground, y: 466, x: [40, 560], shadows: [[200, 60]]}
+  - {type: tree, at: [200, 330], scale: 2.1, fruit: [[-24, -40], [20, -26], [-6, -56]]}
+  - {type: dashes, pts: [[300, 290], [340, 330], [360, 390]], w: 3, head: 12}
+  - {type: ball, at: [364, 430], r: 20}
+  - {type: motion, at: [364, 398], ang: -90, n: 3, len: 20, gap: 10}

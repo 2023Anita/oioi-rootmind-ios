@@ -1,0 +1,12 @@
+id: prim
+kind: root
+meaning: 第一
+gloss: first
+idea: 领奖台最高处站着第一名，高举双手
+items:
+  - {type: ground, y: 482, x: [60, 540]}
+  - {type: box, at: [130, 392], size: [100, 90], depth: 20, faces: {front: gold}}
+  - {type: box, at: [250, 330], size: [100, 152], depth: 20, faces: {front: red}}
+  - {type: box, at: [370, 420], size: [100, 62], depth: 20, faces: {front: gold}}
+  - {type: person, hip: [300, 214], face: front, mood: happy, hands: {l: [258, 62], r: [342, 62]}, feet: {l: [284, 326], r: [318, 326]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: star, at: [470, 140], r: 34}

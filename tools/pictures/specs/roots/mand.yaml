@@ -1,0 +1,11 @@
+id: mand
+kind: root
+meaning: 命令；托付
+gloss: order, entrust
+idea: 一个人把卷轴交到另一人手里，托付命令
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [410, 45]]}
+  - {type: person, name: a, hip: [200, 356], face: right, mood: calm, hands: {r: [290, 300], l: [170, 420]}, feet: {l: [170, 466], r: [232, 466]}, hat: red, scarf: red}
+  - {type: person, name: b, hip: [410, 356], face: left, mood: calm, lean: -6, hands: {r: [326, 306], l: [436, 420]}, feet: {l: [440, 466], r: [380, 466]}}
+  - {type: scroll, at: [308, 300], scale: 0.55, ang: -10}
+  - {type: arrow, pts: [[260, 200], [310, 190], [360, 200]], w: 5}

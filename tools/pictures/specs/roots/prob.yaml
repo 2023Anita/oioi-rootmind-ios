@@ -1,0 +1,9 @@
+id: prob
+kind: root
+meaning: 检验；证明
+gloss: test, prove
+idea: 用放大镜仔细检验一枚钱币，确认是真的
+items:
+  - {type: coin_face, at: [250, 330], scale: 2.2}
+  - {type: magnifier, at: [300, 290], scale: 1.6}
+  - {type: line, pts: [[400, 170], [432, 210], [500, 120]], w: 8, col: red, smooth: false}

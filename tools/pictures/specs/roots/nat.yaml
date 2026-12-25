@@ -1,0 +1,11 @@
+id: nat
+kind: root
+meaning: 出生
+gloss: born
+idea: 妈妈怀里抱着刚出生的婴儿
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 380], face: front, mood: happy, dress: red, hair: long, hands: {l: [250, 318], r: [352, 312]}, feet: {l: [280, 490], r: [322, 490]}, bend: {l_arm: 1, r_arm: -1}}
+  - {type: baby, at: [306, 306], scale: 0.95}
+  - {type: heart, at: [420, 190], r: 20}
+  - {type: star_sky, pts: [[180, 200], [440, 260]], r: 8}

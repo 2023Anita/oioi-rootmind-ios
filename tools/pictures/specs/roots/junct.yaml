@@ -1,0 +1,8 @@
+id: junct
+kind: root
+meaning: 连接
+gloss: join
+idea: 两根绳子打结连接在一起
+items:
+  - {type: knot, at: [300, 300], scale: 2.6, col: gold, col2: red}
+  - {type: effort, at: [300, 290], r: 90, angles: [-130, -90, -50], len: 16}

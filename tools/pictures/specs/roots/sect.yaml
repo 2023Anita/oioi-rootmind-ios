@@ -1,0 +1,11 @@
+id: sect
+kind: root
+meaning: 切
+gloss: cut
+idea: 刀把面包切开
+items:
+  - {type: ground, y: 432, x: [100, 500], shadows: [[290, 110]]}
+  - {type: bread, at: [290, 380], scale: 2.0}
+  - {type: line, pts: [[338, 322], [332, 372], [334, 424]], w: 4, col: red}
+  - {type: knife, at: [350, 250], scale: 1.4, ang: 80}
+  - {type: effort, at: [336, 320], r: 20, angles: [-160, -120, -60, -20], len: 12}
