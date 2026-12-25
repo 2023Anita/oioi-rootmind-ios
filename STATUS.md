@@ -1,6 +1,6 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-26 (b9 / 1.0.2 (9) 画面记忆 → TestFlight Internal in progress; 1.0.1 (8) review state unchanged here)_
+_Last updated: 2026-12-26 (1.0.2 (9) 画面记忆 submitted for review, MANUAL; 1.0.1 (8) live)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
@@ -173,6 +173,12 @@ _Last updated: 2026-12-26 (b9 / 1.0.2 (9) 画面记忆 → TestFlight Internal i
   - pot sense fix: AppModel.root(for:) resolves a duplicated root id by the word's root-morpheme meaning (same matching
     as PictureLibrary.mainRootPicture) — word sheet title, 同根 N 词 / 词族树 link and the Complete-the-Words hint now
     read "词根 pot · 罐" for pottery (was the first sense 能够；有力). AppModelTests.testRootForWordPicksMatchedSense.
+  - Submission (user 2026-12-26 05:51 「送审」), asc-store 37f8fa3 (new `whatsnew` step; metadata.json 1.0.2 build 9 + whatsNew
+    zh-Hans/en-US): newversion 51853563222 created **version 1.0.2 id 7013c895-7c67-4bf5-a8fd-dd684e93f87d** (description,
+    keywords, promo, 8+8 screenshots per locale, review details copied from 1.0.1, unchanged); whatsnew,attach 51853629264
+    (whatsNew set in zh-Hans + en-US, no TOEFL mention; build 9 attached; releaseType MANUAL); submit 51853699518.
+  - **2026-12-26 submitted for review: reviewSubmission cd307a52-0b73-4f98-b5fe-3ccda6662fc3, version 1.0.2 (build 9)
+    WAITING_FOR_REVIEW, releaseType MANUAL.** Do not release without the user. 1.0.1 (8) stays live (READY_FOR_DISTRIBUTION).
 
 ## Known gaps / next
 - Listen and Repeat, Build a Sentence, Read in Daily Life: not in the app (no placeholders shown).
