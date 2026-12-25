@@ -1,0 +1,21 @@
+id: quot
+kind: root
+meaning: 多少
+gloss: how many
+idea: 一罐子的弹珠，到底有多少个？
+items:
+  - {type: ground, y: 470, x: [100, 500], shadows: [[300, 90]]}
+  - {type: poly, pts: [[220, 200], [220, 466], [380, 466], [380, 200]], fill: sky, opacity: 0.18}
+  - {type: line, pts: [[210, 200], [390, 200]], w: 5}
+  - {type: ball, at: [250, 440], r: 18}
+  - {type: ball, at: [290, 444], r: 18, col: gold}
+  - {type: ball, at: [330, 440], r: 18, col: sky}
+  - {type: ball, at: [362, 444], r: 16}
+  - {type: ball, at: [262, 404], r: 18, col: gold}
+  - {type: ball, at: [302, 406], r: 18}
+  - {type: ball, at: [342, 402], r: 18, col: gold}
+  - {type: ball, at: [278, 368], r: 18, col: sky}
+  - {type: ball, at: [318, 366], r: 18}
+  - {type: ball, at: [354, 364], r: 16, col: gold}
+  - {type: ball, at: [244, 366], r: 16}
+  - {type: bubble, at: [470, 160], rx: 70, ry: 50, kind: thought, tail: [400, 240], fill: gold, dots: [[446, 160], [470, 160], [494, 160]]}

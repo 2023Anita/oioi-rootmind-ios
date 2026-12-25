@@ -1,0 +1,14 @@
+id: radic
+kind: root
+meaning: 根
+gloss: root
+idea: 植物在地下扎着长长的根
+items:
+  - {type: wash, pts: [[60, 312], [540, 312], [540, 540], [60, 540]], col: gold, opacity: 0.3}
+  - {type: line, pts: [[60, 312], [540, 312]], w: 5}
+  - {type: sprout, at: [300, 290], scale: 1.3, stage: 2, seed: false}
+  - {type: line, pts: [[300, 320], [296, 380], [302, 440], [296, 510]], w: 5, col: red}
+  - {type: line, pts: [[298, 350], [250, 396], [210, 460]], w: 4, col: red}
+  - {type: line, pts: [[300, 350], [350, 404], [390, 466]], w: 4, col: red}
+  - {type: line, pts: [[296, 430], [256, 476]], w: 3, col: red}
+  - {type: line, pts: [[302, 430], [340, 486]], w: 3, col: red}

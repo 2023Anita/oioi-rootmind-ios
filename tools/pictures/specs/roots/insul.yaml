@@ -1,0 +1,8 @@
+id: insul
+kind: root
+meaning: 岛
+gloss: island
+idea: 海中央的一座小岛
+items:
+  - {type: island, at: [300, 330], scale: 2.6}
+  - {type: sun, at: [480, 120], scale: 0.6}

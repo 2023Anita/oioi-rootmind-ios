@@ -1,0 +1,11 @@
+id: anx
+kind: root
+meaning: 勒紧；焦虑
+gloss: choke
+idea: 一个人咬着手指，满脑子乱成一团，冒着冷汗——焦虑
+items:
+  - {type: ground, y: 504, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 390], face: front, mood: sad, hands: {l: [290, 296], r: [310, 296]}, feet: {l: [278, 500], r: [322, 500]}, bend: {l_arm: 1, r_arm: -1}}
+  - {type: line, pts: [[220, 150], [260, 110], [246, 170], [300, 116], [290, 180], [350, 118], [336, 168], [380, 130]], w: 3}
+  - {type: drops, pts: [[350, 230], [250, 240]], scale: 0.3}
+  - {type: effort, at: [300, 270], r: 40, angles: [-170, -10], len: 12}

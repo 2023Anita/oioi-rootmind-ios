@@ -1,0 +1,10 @@
+id: carb
+kind: root
+meaning: 炭
+gloss: coal
+idea: 一堆黑炭，炭火发着红光
+items:
+  - {type: ground, y: 470, x: [80, 520], shadows: [[300, 140]]}
+  - {type: pile, at: [300, 470], rows: 4, r: 24, col: ink}
+  - {type: fire, at: [300, 250], scale: 0.7, logs: false}
+  - {type: effort, at: [300, 380], r: 110, angles: [-170, -130, -50, -10], len: 16, col: red}

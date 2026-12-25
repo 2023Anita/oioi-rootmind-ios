@@ -1,0 +1,10 @@
+id: brac
+kind: root
+meaning: 手臂
+gloss: arm
+idea: 两个人张开手臂紧紧拥抱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 70]]}
+  - {type: person, hip: [266, 356], face: right, mood: happy, hands: {r: [366, 290], l: [356, 306]}, feet: {l: [234, 466], r: [292, 466]}, scarf: red}
+  - {type: person, hip: [334, 356], face: left, mood: happy, hands: {r: [234, 290], l: [244, 306]}, feet: {l: [366, 466], r: [308, 466]}, hair: bun, dress: gold}
+  - {type: heart, at: [300, 170], r: 24}

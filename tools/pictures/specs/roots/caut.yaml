@@ -1,0 +1,12 @@
+id: caut
+kind: root
+meaning: 小心
+gloss: beware
+idea: 一个人踮着脚，小心翼翼端着满满一杯水
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 45]]}
+  - {type: person, hip: [260, 352], lean: -4, face: right, mood: think, hands: {r: [312, 300], l: [302, 308]}, feet: {l: [226, 462], r: [300, 458]}, scarf: red}
+  - {type: cup, at: [326, 284], scale: 0.55, col: sky}
+  - {type: effort, at: [326, 266], r: 24, angles: [-150, -90, -30], len: 10}
+  - {type: effort, at: [226, 466], r: 10, angles: [-150, -120], len: 10}
+  - {type: hole, at: [450, 478], scale: 0.8}

@@ -1,0 +1,11 @@
+id: organ
+kind: root
+meaning: 器官；工具
+gloss: tool
+idea: 摆在一起的各种工具——工具（也指身体的器官）
+items:
+  - {type: hammer, at: [170, 300], scale: 1.2, ang: -20}
+  - {type: knife, at: [320, 220], scale: 1.1, ang: -60}
+  - {type: gear, at: [440, 300], scale: 0.9}
+  - {type: ruler, at: [300, 440], scale: 1.4}
+  - {type: heart_organ, at: [320, 330], scale: 0.6}

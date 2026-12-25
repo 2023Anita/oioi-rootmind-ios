@@ -1,0 +1,11 @@
+id: sol
+kind: root
+meaning: 单独
+gloss: alone
+idea: 一个人独自站在小山坡上，头顶一轮月亮——单独
+items:
+  - {type: wash, pts: [[60, 470], [200, 400], [300, 390], [400, 400], [540, 470]], col: sage, opacity: 0.3}
+  - {type: line, pts: [[60, 470], [200, 402], [300, 392], [400, 402], [540, 470]], w: 4}
+  - {type: person, hip: [300, 300], scale: 0.8, face: front, mood: calm, feet: {l: [290, 390], r: [310, 390]}}
+  - {type: moon, at: [460, 130], scale: 0.9}
+  - {type: star_sky, pts: [[140, 120], [220, 200], [380, 90]], r: 6}

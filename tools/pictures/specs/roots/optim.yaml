@@ -1,0 +1,8 @@
+id: optim
+kind: root
+meaning: 最好
+gloss: best
+idea: 闪闪发光的冠军奖杯——最好
+items:
+  - {type: trophy, at: [300, 300], scale: 2.6}
+  - {type: effort, at: [300, 230], r: 120, angles: [-160, -120, -60, -20], len: 22, col: gold}

@@ -1,0 +1,10 @@
+id: sacr
+kind: root
+meaning: 神圣
+gloss: holy
+idea: 神庙散发着神圣的光芒
+items:
+  - {type: ground, y: 444, x: [60, 540], shadows: [[300, 160]]}
+  - {type: temple, at: [300, 330], scale: 2.2}
+  - {type: effort, at: [300, 180], r: 60, angles: [-170, -140, -110, -70, -40, -10], len: 26, col: gold}
+  - {type: star, at: [300, 110], r: 22}

@@ -1,0 +1,14 @@
+id: rat
+kind: root
+meaning: 计算；推理
+gloss: reckon
+idea: 一个人一步一步推理：从这个推到那个，得出结论
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45]]}
+  - {type: person, hip: [150, 356], face: right, mood: think, hands: {r: [184, 254], l: [130, 420]}, feet: {l: [120, 466], r: [180, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bubble, at: [380, 190], rx: 170, ry: 92, kind: thought, tail: [196, 230], fill: gold}
+  - {type: ball, at: [280, 190], r: 18}
+  - {type: arrow, pts: [[306, 190], [346, 190]], w: 4.5, col: ink}
+  - {type: ball, at: [374, 190], r: 18, col: gold}
+  - {type: arrow, pts: [[400, 190], [440, 190]], w: 4.5, col: ink}
+  - {type: star, at: [476, 190], r: 22, sparkle: false}

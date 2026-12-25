@@ -1,0 +1,12 @@
+id: dub
+kind: root
+meaning: 二；犹豫
+gloss: two ways
+idea: 一个人在岔路口挠头，拿不定走哪条——二、犹豫
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: signpost, at: [360, 330], scale: 1.5}
+  - {type: person, hip: [170, 356], face: right, mood: think, hands: {r: [190, 214], l: [140, 420]}, feet: {l: [140, 466], r: [200, 466]}, bend: {r_arm: 1}}
+  - {type: dashes, pts: [[240, 300], [320, 220], [420, 180]], w: 3, head: 12}
+  - {type: dashes, pts: [[240, 330], [300, 380], [380, 420]], w: 3, head: 12}
+  - {type: bubble, at: [100, 140], rx: 46, ry: 36, kind: thought, tail: [150, 210], fill: gold, dots: [[86, 140], [114, 140]]}

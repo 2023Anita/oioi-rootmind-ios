@@ -1,0 +1,19 @@
+id: dec
+kind: root
+meaning: 得体；美饰
+gloss: fitting; ornament
+idea: 挂起彩旗、插好鲜花来装饰——美饰、得体
+items:
+  - {type: line, pts: [[60, 120], [300, 170], [540, 120]], w: 3}
+  - {type: poly, pts: [[82, 125], [118, 132], [100, 172]], fill: red, opacity: 0.6}
+  - {type: poly, pts: [[142, 138], [178, 146], [160, 186]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[202, 151], [238, 158], [220, 198]], fill: sky, opacity: 0.6}
+  - {type: poly, pts: [[262, 162], [298, 168], [280, 208]], fill: red, opacity: 0.6}
+  - {type: poly, pts: [[322, 166], [358, 162], [340, 206]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[382, 156], [418, 150], [400, 194]], fill: sky, opacity: 0.6}
+  - {type: poly, pts: [[442, 144], [478, 137], [460, 180]], fill: red, opacity: 0.6}
+  - {type: poly, pts: [[502, 130], [532, 124], [516, 164]], fill: gold, opacity: 0.6}
+  - {type: flower, at: [262, 300], scale: 0.75}
+  - {type: flower, at: [306, 280], scale: 0.85, col: gold}
+  - {type: flower, at: [346, 304], scale: 0.75}
+  - {type: pot, at: [300, 410], scale: 1.2, col: sky}

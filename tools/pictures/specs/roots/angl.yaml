@@ -1,0 +1,13 @@
+id: angl
+kind: root
+meaning: 角
+gloss: corner
+idea: 一个三角形，三个角都标了出来——角
+items:
+  - {type: poly, pts: [[120, 440], [480, 440], [220, 160]], fill: gold, opacity: 0.3}
+  - {type: line, pts: [[170, 440], [161, 411], [137, 393]], w: 4, col: red}
+  - {type: line, pts: [[430, 440], [434, 420], [446, 403]], w: 4, col: red}
+  - {type: line, pts: [[254, 197], [230, 209], [203, 207]], w: 4, col: red}
+  - {type: ball, at: [220, 160], r: 8}
+  - {type: ball, at: [120, 440], r: 8}
+  - {type: ball, at: [480, 440], r: 8}

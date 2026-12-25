@@ -1,0 +1,8 @@
+id: fil
+kind: root
+meaning: 线
+gloss: thread
+idea: 线轴上的线被拉出来，穿在针上
+items:
+  - {type: spool, at: [190, 300], scale: 1.8}
+  - {type: thread, pts: [[240, 300], [320, 240], [400, 330], [470, 270], [500, 230]], col: red}

@@ -1,0 +1,12 @@
+id: nutr
+kind: root
+meaning: 滋养
+gloss: nourish
+idea: 给嫩芽浇水，滋养它长大
+items:
+  - {type: ground, y: 452, x: [100, 540]}
+  - {type: sprout, at: [400, 420], scale: 1.4, stage: 2}
+  - {type: pot, at: [210, 200], scale: 0.9, ang: -115, col: gold}
+  - {type: line, pts: [[258, 234], [320, 270], [370, 330]], w: 6, col: sky}
+  - {type: drops, pts: [[350, 360], [390, 350]], scale: 0.22}
+  - {type: heart, at: [480, 200], r: 20}

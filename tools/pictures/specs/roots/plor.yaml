@@ -1,0 +1,11 @@
+id: plor
+kind: root
+meaning: 喊叫
+gloss: cry out
+idea: 一个人捂着脸放声大哭
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 380], face: front, mood: sad, hands: {l: [272, 262], r: [328, 262]}, feet: {l: [278, 490], r: [322, 490]}, bend: {l_arm: 1, r_arm: -1}}
+  - {type: sound, at: [330, 256], ang: -25, span: 60, n: 3, r0: 40, step: 26, w: 4.5}
+  - {type: sound, at: [270, 256], ang: 205, span: 60, n: 3, r0: 40, step: 26, w: 4.5}
+  - {type: drops, pts: [[250, 310], [350, 320], [240, 350]], scale: 0.32}

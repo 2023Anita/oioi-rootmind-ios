@@ -1,0 +1,16 @@
+id: circ
+kind: root
+meaning: 圆圈
+gloss: ring
+idea: 一群人手拉手围成一个圆圈
+items:
+  - {type: ringshape, at: [300, 300], r: 160, k: 1.4}
+  - {type: crowd, at: [460, 300], scale: 0.85, n: 1, cols: [red]}
+  - {type: crowd, at: [413, 413], scale: 0.85, n: 1, cols: [gold]}
+  - {type: crowd, at: [300, 460], scale: 0.85, n: 1, cols: [sky]}
+  - {type: crowd, at: [187, 413], scale: 0.85, n: 1, cols: [red]}
+  - {type: crowd, at: [140, 300], scale: 0.85, n: 1, cols: [gold]}
+  - {type: crowd, at: [187, 187], scale: 0.85, n: 1, cols: [sky]}
+  - {type: crowd, at: [300, 140], scale: 0.85, n: 1, cols: [red]}
+  - {type: crowd, at: [413, 187], scale: 0.85, n: 1, cols: [gold]}
+  - {type: orbit, at: [300, 300], rx: 90, ry: 90, a0: 200, a1: 500, col: red}

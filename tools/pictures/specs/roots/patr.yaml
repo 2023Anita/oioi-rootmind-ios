@@ -1,0 +1,10 @@
+id: patr
+kind: root
+meaning: 父亲
+gloss: father
+idea: 留胡子的爸爸牵着孩子的手往前走——父亲
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 45], [350, 30]]}
+  - {type: person, name: f, hip: [230, 356], face: right, mood: happy, beard: true, hands: {r: [300, 404], l: [200, 420]}, feet: {l: [196, 466], r: [262, 466]}}
+  - {type: person, hip: [350, 398], scale: 0.62, face: left, look: -10, mood: happy, hands: {r: '@f.hand_r+[4,0]'}, feet: {l: [362, 466], r: [336, 466]}, scarf: red}
+  - {type: heart, at: [300, 200], r: 22}

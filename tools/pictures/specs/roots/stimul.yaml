@@ -1,0 +1,13 @@
+id: stimul
+kind: root
+meaning: 刺棒
+gloss: goad
+idea: 赶牛人用尖头刺棒戳牛，催它往前走
+items:
+  - {type: ground, y: 462, x: [40, 560], shadows: [[150, 40], [380, 90]]}
+  - {type: ox, at: [390, 380], scale: 1.5}
+  - {type: person, hip: [150, 348], face: right, mood: calm, hands: {r: [214, 300], l: [204, 310]}, feet: {l: [120, 458], r: [180, 458]}, hat: gold}
+  - {type: line, pts: [[200, 284], [290, 344]], w: 4.5}
+  - {type: line, pts: [[284, 340], [298, 350]], w: 5, col: red}
+  - {type: effort, at: [298, 350], r: 12, angles: [-60, 0, 60], len: 12, col: red}
+  - {type: arrow, pts: [[420, 260], [480, 256], [540, 260]], w: 5}

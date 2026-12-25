@@ -2093,3 +2093,43 @@ def barbell(cv, it):
             pl = [(x + dx - 6, -h), (x + dx + 6, -h), (x + dx + 6, h), (x + dx - 6, h)]
             o.fill(pl, col="ink", op=0.55, smooth=False)
             o.ink(pl, closed=True, smooth=False, k=0.7)
+
+
+@prim("spool")
+def spool(cv, it):
+    o = O(cv, it)
+    for y in (-44, 44):
+        o.fill(C((0, y), 40, 0, 340, 16, 10)[:-1], col="gold", op=0.6)
+        o.ink(C((0, y), 40, -5, 365, 26, 10), 0.9, smooth=False, overshoot=0)
+    body = [(-28, -40), (28, -40), (28, 40), (-28, 40)]
+    o.fill(body, col=o.col or "red", op=0.6, smooth=False)
+    for y in range(-34, 36, 8):
+        o.ink([(-28, y), (28, y + 3)], 0.35, overshoot=0)
+    o.ink([(-28, -40), (-28, 40)], 0.9)
+    o.ink([(28, -40), (28, 40)], 0.9)
+
+
+@prim("trophy")
+def trophy(cv, it):
+    o = O(cv, it)
+    cupb = [(-36, -50), (36, -50), (32, -20), (18, 4), (0, 10), (-18, 4), (-32, -20)]
+    o.fill(cupb, col="gold", op=0.8)
+    o.ink(cupb + [(-36, -50)], 1.1)
+    o.ink(C((-38, -32), 14, 90, 270, 10), 0.9)
+    o.ink(C((38, -32), 14, -90, 90, 10), 0.9)
+    o.ink([(-6, 10), (-6, 34)], 0.9)
+    o.ink([(6, 10), (6, 34)], 0.9)
+    b = [(-26, 34), (26, 34), (30, 52), (-30, 52)]
+    o.fill(b, col="red", op=0.6, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    REG["star"](cv, {"at": tf([(0, -28)], o.at, o.s, o.ang, o.flip)[0], "r": 12 * o.s, "sparkle": False, "col": "red"})
+
+
+@prim("sponge")
+def sponge(cv, it):
+    o = O(cv, it)
+    b = [(-50, -24), (50, -28), (54, 26), (-48, 28)]
+    o.fill(b, col="gold", op=0.75)
+    o.ink(b, closed=True, k=1.0)
+    for x, y, r in ((-30, -8, 5), (-8, 8, 4), (16, -10, 6), (34, 12, 4), (-26, 14, 3), (4, -14, 3)):
+        o.ink(C((x, y), r, 0, 370, 10), 0.4, smooth=False, overshoot=0)

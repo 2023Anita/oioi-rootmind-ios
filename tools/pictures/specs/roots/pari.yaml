@@ -1,0 +1,11 @@
+id: pari
+kind: root
+meaning: 相等
+gloss: equal
+idea: 两个一样重的孩子坐在跷跷板两头，正好平衡——相等
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: seesaw, at: [300, 410], scale: 1.5, tilt: 0}
+  - {type: person, hip: [150, 342], scale: 0.6, face: right, mood: happy, feet: {l: [140, 408], r: [160, 408]}, scarf: red}
+  - {type: person, hip: [450, 342], scale: 0.6, face: left, mood: happy, feet: {l: [460, 408], r: [440, 408]}, scarf: red}
+  - {type: dashes, pts: [[110, 230], [490, 230]], w: 3}

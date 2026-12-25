@@ -1,0 +1,13 @@
+id: horiz
+kind: root
+meaning: 边界
+gloss: boundary
+idea: 远处海天相接的那条线——地平线、边界
+items:
+  - {type: wash, pts: [[40, 300], [560, 300], [560, 520], [40, 520]], col: sky, opacity: 0.25}
+  - {type: water, y: 330, x: [60, 540], rows: 3, gap: 30, col: sky}
+  - {type: dashes, pts: [[40, 298], [560, 298]], w: 4, col: red}
+  - {type: sun, at: [470, 298], scale: 0.8, half: true, rays: 6}
+  - {type: boat, at: [300, 286], scale: 0.35}
+  - {type: bird, at: [180, 180], scale: 1.0}
+  - {type: bird, at: [240, 150], scale: 0.7}

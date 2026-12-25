@@ -1,0 +1,11 @@
+id: cumul
+kind: root
+meaning: 堆
+gloss: heap
+idea: 一颗颗石子不断加上去，越堆越高
+items:
+  - {type: ground, y: 470, x: [80, 520], shadows: [[300, 120]]}
+  - {type: pile, at: [300, 470], rows: 6, r: 16, col: gold}
+  - {type: stone, at: [440, 170], r: 18, col: red, opacity: 0.6}
+  - {type: dashes, pts: [[420, 190], [360, 210], [310, 270]], w: 3, head: 12}
+  - {type: arrow, pts: [[120, 440], [120, 240]], w: 5}

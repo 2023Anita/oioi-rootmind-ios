@@ -1,0 +1,13 @@
+id: mens
+kind: root
+meaning: 测量
+gloss: measure
+idea: 箱子的长、宽、高三个方向都量出尺寸——测量
+items:
+  - {type: box, at: [170, 260], size: [210, 140], depth: 60, dang: -30, faces: {front: gold, top: gold, side: gold}, opacity: {top: 0.3, side: 0.4}}
+  - {type: arrow, pts: [[275, 440], [174, 440]], w: 4.5}
+  - {type: arrow, pts: [[275, 440], [376, 440]], w: 4.5}
+  - {type: arrow, pts: [[134, 330], [134, 264]], w: 4.5}
+  - {type: arrow, pts: [[134, 330], [134, 396]], w: 4.5}
+  - {type: arrow, pts: [[426, 404], [400, 420]], w: 4.5}
+  - {type: arrow, pts: [[426, 404], [454, 388]], w: 4.5}

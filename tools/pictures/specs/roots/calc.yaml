@@ -1,0 +1,20 @@
+id: calc
+kind: root
+meaning: 石子；石灰
+gloss: pebble, lime
+idea: 在计数板上一颗颗摆小石子来计算
+items:
+  - {type: line, pts: [[90, 250], [510, 250]], w: 2.6}
+  - {type: line, pts: [[90, 330], [510, 330]], w: 2.6}
+  - {type: line, pts: [[90, 410], [510, 410]], w: 2.6}
+  - {type: stone, at: [130, 250], r: 16, col: gold}
+  - {type: stone, at: [180, 250], r: 16, col: gold}
+  - {type: stone, at: [230, 250], r: 16, col: gold}
+  - {type: stone, at: [280, 250], r: 16, col: gold}
+  - {type: stone, at: [330, 250], r: 16, col: gold}
+  - {type: stone, at: [130, 330], r: 16, col: gold}
+  - {type: stone, at: [180, 330], r: 16, col: gold}
+  - {type: stone, at: [230, 330], r: 16, col: gold}
+  - {type: stone, at: [130, 410], r: 16, col: red}
+  - {type: pile, at: [450, 520], rows: 3, r: 12, col: gold}
+  - {type: dashes, pts: [[440, 440], [360, 400], [290, 330]], w: 3, head: 12}

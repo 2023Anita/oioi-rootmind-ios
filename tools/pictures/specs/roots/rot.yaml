@@ -1,0 +1,8 @@
+id: rot
+kind: root
+meaning: 轮子；转
+gloss: wheel
+idea: 一个车轮在转动
+items:
+  - {type: wheel, at: [300, 300], scale: 2.6, spin: true}
+  - {type: ground, y: 430, x: [100, 500]}

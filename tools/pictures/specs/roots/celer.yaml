@@ -1,0 +1,10 @@
+id: celer
+kind: root
+meaning: 快
+gloss: swift
+idea: 一支箭飞快地射过去，拖着长长的速度线——快
+items:
+  - {type: bold_arrow, pts: [[150, 300], [520, 300]], width: 30, head: 40}
+  - {type: motion, at: [140, 300], ang: 180, n: 5, len: 90, gap: 18}
+  - {type: motion, at: [330, 240], ang: 180, n: 2, len: 50, gap: 14}
+  - {type: motion, at: [330, 360], ang: 180, n: 2, len: 50, gap: 14}

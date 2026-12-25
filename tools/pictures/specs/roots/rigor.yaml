@@ -1,0 +1,11 @@
+id: rigor
+kind: root
+meaning: 僵硬
+gloss: stiff
+idea: 一个人被冻在冰块里，身体僵直不能动
+items:
+  - {type: ground, y: 470, x: [80, 520], shadows: [[300, 100]]}
+  - {type: box, at: [200, 190], size: [200, 280], depth: 30, faces: {front: sky, top: sky, side: sky}, opacity: {front: 0.25, top: 0.35, side: 0.4}}
+  - {type: person, hip: [300, 356], face: front, mood: surprise, hands: {l: [284, 444], r: [316, 444]}, feet: {l: [292, 466], r: [308, 466]}, bend: {l_arm: 1, r_arm: -1}}
+  - {type: line, pts: [[230, 200], [250, 240]], w: 3, col: paper}
+  - {type: line, pts: [[240, 196], [270, 254]], w: 2.4, col: paper}

@@ -1,0 +1,11 @@
+id: dram
+kind: root
+meaning: 做；表演
+gloss: act
+idea: 舞台上帷幕拉开，演员拿着面具表演
+items:
+  - {type: poly, pts: [[60, 440], [540, 440], [560, 490], [40, 490]], fill: gold, opacity: 0.5}
+  - {type: curtain, at: [112, 300], scale: 1.4, open: 0.55}
+  - {type: curtain, at: [488, 300], scale: 1.4, open: 0.55, flip: true}
+  - {type: person, hip: [300, 330], face: front, mood: happy, hands: {l: [236, 274], r: [362, 274]}, feet: {l: [280, 440], r: [320, 440]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: mask, at: [388, 260], scale: 0.55}

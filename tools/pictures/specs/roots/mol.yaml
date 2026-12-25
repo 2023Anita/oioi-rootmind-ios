@@ -1,0 +1,9 @@
+id: mol
+kind: root
+meaning: 大块；团
+gloss: mass
+idea: 一块巨大的岩块，旁边的人显得很小——大块、团
+items:
+  - {type: ground, y: 446, x: [40, 560], shadows: [[340, 180]]}
+  - {type: stone, at: [340, 350], r: 150, col: ink, opacity: 0.4}
+  - {type: person, hip: [90, 384], scale: 0.55, face: right, look: -20, mood: surprise, feet: {l: [82, 446], r: [100, 446]}}

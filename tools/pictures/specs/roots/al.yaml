@@ -1,0 +1,11 @@
+id: al
+kind: root
+meaning: 生长；养育
+gloss: grow, nourish
+idea: 孩子一点点长大成少年、大人——生长、养育
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 25], [260, 35], [430, 45]]}
+  - {type: person, hip: [110, 413], scale: 0.5, face: right, mood: happy, feet: {l: [102, 468], r: [122, 468]}}
+  - {type: person, hip: [260, 384], scale: 0.75, face: right, mood: happy, feet: {l: [246, 468], r: [276, 468]}}
+  - {type: person, hip: [430, 356], face: right, mood: happy, feet: {l: [410, 466], r: [452, 466]}, scarf: red}
+  - {type: arrow, pts: [[90, 510], [300, 510], [500, 510]], w: 5}

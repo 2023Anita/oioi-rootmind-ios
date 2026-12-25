@@ -1,0 +1,15 @@
+id: matur
+kind: root
+meaning: 成熟
+gloss: ripe
+idea: 枝头的果子从青到黄再到红，熟透了——成熟
+items:
+  - {type: line, pts: [[50, 180], [300, 200], [550, 170]], w: 7}
+  - {type: line, pts: [[150, 192], [150, 230]], w: 3}
+  - {type: ball, at: [150, 246], r: 16, col: sage}
+  - {type: line, pts: [[300, 200], [300, 236]], w: 3}
+  - {type: ball, at: [300, 262], r: 26, col: gold}
+  - {type: line, pts: [[450, 186], [450, 226]], w: 3}
+  - {type: ball, at: [450, 264], r: 38}
+  - {type: arrow, pts: [[150, 360], [300, 372], [450, 360]], w: 5}
+  - {type: star_sky, pts: [[500, 230], [410, 220]], r: 8}

@@ -1,0 +1,9 @@
+id: radi
+kind: root
+meaning: 光线；辐条
+gloss: ray, spoke
+idea: 车轮的辐条从中心向四周放射，像一道道光线
+items:
+  - {type: wheel, at: [300, 300], scale: 2.8, spokes: 12}
+  - {type: line, pts: [[300, 300], [300, 196]], w: 6, col: red}
+  - {type: effort, at: [300, 300], r: 150, angles: [-150, -120, -90, -60, -30, 0, 30, 60, 90, 120, 150, 180], len: 20, col: gold}

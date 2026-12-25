@@ -1,0 +1,11 @@
+id: sorb
+kind: root
+meaning: 吸
+gloss: suck in
+idea: 海绵把地上的水吸了进去
+items:
+  - {type: wash, pts: [[140, 450], [300, 424], [460, 450], [300, 476]], col: sky, opacity: 0.55}
+  - {type: sponge, at: [300, 400], scale: 1.6}
+  - {type: arrow, pts: [[180, 460], [180, 370]], w: 5, col: sky}
+  - {type: arrow, pts: [[420, 460], [420, 370]], w: 5, col: sky}
+  - {type: hand, at: [300, 236], scale: 0.9, ang: 180, sleeve_col: gold}
