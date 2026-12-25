@@ -1,0 +1,11 @@
+id: plague
+kind: word
+chain: 一次次打击 → 病到处蔓延 → 瘟疫；困扰
+idea: 老鼠到处窜，一排人脸色发红、病倒在地，黑点四处飘散
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [150, 380], scale: 0.8, face: front, mood: sad, feet: {l: [136, 466], r: [164, 466]}, head_wash: red}
+  - {type: person, hip: [330, 448], lean: 90, face: right, mood: sleep, feet: {l: [230, 466], r: [240, 464]}, head_wash: red}
+  - {type: mouse, at: [470, 450], scale: 0.8}
+  - {type: drops, pts: [[120, 200], [200, 150], [300, 210], [400, 160], [480, 230], [250, 280]], scale: 0.2, col: ink}
+  - {type: cloud, at: [300, 100], scale: 1.4, dark: true}

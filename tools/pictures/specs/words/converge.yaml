@@ -1,0 +1,11 @@
+id: converge
+kind: word
+chain: 一起往同一处倾 → 多条路汇成一点 → 汇集；趋同
+idea: 五条箭头从四面八方汇聚到中心一个点
+items:
+  - {type: dashes, pts: [[60, 80], [290, 290]], col: ink, head: 12}
+  - {type: dashes, pts: [[540, 80], [310, 290]], col: ink, head: 12}
+  - {type: dashes, pts: [[60, 520], [290, 310]], col: ink, head: 12}
+  - {type: dashes, pts: [[540, 520], [310, 310]], col: ink, head: 12}
+  - {type: dashes, pts: [[300, 40], [300, 280]], col: red, head: 12}
+  - {type: ball, at: [300, 300], r: 24, col: red}

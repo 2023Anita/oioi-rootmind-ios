@@ -1,0 +1,10 @@
+id: guise
+kind: word
+chain: 外表的样子 → 装成另一副模样 → 伪装；外表；幌子
+idea: 狼披着羊皮混在羊群里，只露出尾巴尖
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sheep, at: [130, 420], scale: 1.0}
+  - {type: sheep, at: [470, 420], scale: 1.0}
+  - {type: wolf, at: [300, 410], scale: 1.4}
+  - {type: sheep, at: [290, 400], scale: 1.6}

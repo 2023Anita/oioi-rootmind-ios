@@ -5,7 +5,7 @@
   600,
   600
  ],
- "count": 124,
+ "count": 169,
  "note": "One hand-drawn picture per hard word, in rootmind-content.json order. chain = one-line 画面链 (本义画面 → 中间一步 → 今义, or 场景 → 含义 for rootless words) shown under the picture.",
  "words": [
   {
@@ -799,6 +799,30 @@
    "idea": "一张大桌子上堆满面包和水果，绰绰有余"
   },
   {
+   "id": "plague",
+   "file": "words/plague.webp",
+   "chain": "一次次打击 → 病到处蔓延 → 瘟疫；困扰",
+   "idea": "老鼠到处窜，一排人脸色发红、病倒在地，黑点四处飘散"
+  },
+  {
+   "id": "stark",
+   "file": "words/stark.webp",
+   "chain": "硬邦邦的 → 黑白一刀切、光秃秃 → 鲜明的；荒凉的",
+   "idea": "画面一半漆黑一半雪白，中间立着一根光秃的木桩"
+  },
+  {
+   "id": "elicit",
+   "file": "words/elicit.webp",
+   "chain": "用饵引诱 → 把藏着的引出来 → 引出",
+   "idea": "人在洞口摆一块奶酪，小老鼠探头钻了出来"
+  },
+  {
+   "id": "libel",
+   "file": "words/libel.webp",
+   "chain": "写成小册子告状 → 白纸黑字抹黑人 → 诽谤",
+   "idea": "一支笔往纸上画的人像甩墨点，把他抹得黑乎乎"
+  },
+  {
    "id": "scarce",
    "file": "words/scarce.webp",
    "chain": "给得很吝啬 → 只剩一点点 → 稀少的；缺乏的",
@@ -829,10 +853,256 @@
    "idea": "手摸过一块满是颗粒的粗麻袋，被扎得缩了一下"
   },
   {
+   "id": "crumble",
+   "file": "words/crumble.webp",
+   "chain": "碎成碎屑 → 一块块往下掉 → 崩塌；破碎",
+   "idea": "一根石柱顶上裂开，碎块一块块往下掉"
+  },
+  {
+   "id": "blunt",
+   "file": "words/blunt.webp",
+   "chain": "刀口不锋利 → 怎么切也切不动 → 钝的；直率的",
+   "idea": "一把圆头刀压在面包上使劲切，面包纹丝不动"
+  },
+  {
+   "id": "excel",
+   "file": "words/excel.webp",
+   "chain": "突出出来 → 高出别人一大截 → 擅长；胜过",
+   "idea": "一排柱子里有一根高高冲出，顶上一颗星"
+  },
+  {
+   "id": "feat",
+   "file": "words/feat.webp",
+   "chain": "做成的事 → 了不起的一举 → 壮举；功绩",
+   "idea": "一个人把巨大的杠铃举过头顶，周围星光闪闪"
+  },
+  {
+   "id": "dwell",
+   "file": "words/dwell.webp",
+   "chain": "耽搁停留 → 住下，心思也老停在那 → 居住；老是想着",
+   "idea": "屋里坐着的人呆望着一个念头，那念头绕着他转圈"
+  },
+  {
+   "id": "latent",
+   "file": "words/latent.webp",
+   "chain": "藏在里面 → 还没冒出来 → 潜在的",
+   "idea": "地下埋着一颗种子，地面上用虚线画出它将来长成的大树"
+  },
+  {
+   "id": "friction",
+   "file": "words/friction.webp",
+   "chain": "两样东西来回蹭 → 蹭得发热冒火星 → 摩擦",
+   "idea": "两只手来回搓一根木棍钻木头，冒出烟和火星"
+  },
+  {
    "id": "deliberate",
    "file": "words/deliberate.webp",
    "chain": "放上天平 → 仔细称量 → 深思熟虑",
    "idea": "天平称两样东西，旁边的人在心里掂量（libra 天平）"
+  },
+  {
+   "id": "lament",
+   "file": "words/lament.webp",
+   "chain": "哭诉 → 放声悲叹 → 哀叹",
+   "idea": "人跪在墓碑前仰头哭诉，眼泪往下掉"
+  },
+  {
+   "id": "sober",
+   "file": "words/sober.webp",
+   "chain": "没喝醉 → 头脑清清楚楚 → 清醒的；严肃的",
+   "idea": "人推开酒瓶，手里端着一杯清水，眼神清亮"
+  },
+  {
+   "id": "intrinsic",
+   "file": "words/intrinsic.webp",
+   "chain": "在里面的 → 本身就藏着价值 → 内在的；固有的",
+   "idea": "一块粗糙的石头裂开，里面嵌着闪亮的宝石"
+  },
+  {
+   "id": "hinder",
+   "file": "words/hinder.webp",
+   "chain": "拖在后面 → 被拽着跑不快 → 阻碍",
+   "idea": "两人赛跑，一人脚上拴着大铁球，被远远甩在后面"
+  },
+  {
+   "id": "crave",
+   "file": "words/crave.webp",
+   "chain": "一直要 → 馋得不得了 → 渴望",
+   "idea": "沙漠里口干的人朝远处的一壶水爬过去，伸长了手"
+  },
+  {
+   "id": "brink",
+   "file": "words/brink.webp",
+   "chain": "斜坡的尽头 → 站在悬崖边上 → 边缘；濒临",
+   "idea": "人的脚尖站在悬崖边上，小石子往深渊里掉"
+  },
+  {
+   "id": "dismay",
+   "file": "words/dismay.webp",
+   "chain": "力气一下被抽走 → 心沉下去 → 沮丧；使灰心",
+   "idea": "积木塔倒了一地，人抱着头瘫坐在旁边"
+  },
+  {
+   "id": "frail",
+   "file": "words/frail.webp",
+   "chain": "一碰就碎 → 风一吹就站不稳 → 虚弱的；脆弱的",
+   "idea": "瘦弱的老人拄着拐杖，在风里颤颤巍巍"
+  },
+  {
+   "id": "overt",
+   "file": "words/overt.webp",
+   "chain": "打开的 → 摆在明面上 → 公开的",
+   "idea": "幕布拉开，舞台上的东西在聚光下一览无余"
+  },
+  {
+   "id": "succumb",
+   "file": "words/succumb.webp",
+   "chain": "往下躺倒 → 撑不住了 → 屈服；死于",
+   "idea": "被巨石压着的人终于跪倒，举起白旗"
+  },
+  {
+   "id": "converge",
+   "file": "words/converge.webp",
+   "chain": "一起往同一处倾 → 多条路汇成一点 → 汇集；趋同",
+   "idea": "五条箭头从四面八方汇聚到中心一个点"
+  },
+  {
+   "id": "mingle",
+   "file": "words/mingle.webp",
+   "chain": "混到一起 → 你中有我、我中有你 → 混合；交往",
+   "idea": "红、蓝两群人走到一块，穿插着站成一团聊天"
+  },
+  {
+   "id": "imperative",
+   "file": "words/imperative.webp",
+   "chain": "下命令 → 非做不可、刻不容缓 → 必要的；紧急的",
+   "idea": "警铃大作，一只手指坚决地指向前方的门"
+  },
+  {
+   "id": "abide",
+   "file": "words/abide.webp",
+   "chain": "停留等待 → 耐着性子守着 → 忍受；遵守；居住",
+   "idea": "下雨天，人打着伞安安静静地坐在长椅上等，钟慢慢走"
+  },
+  {
+   "id": "harness",
+   "file": "words/harness.webp",
+   "chain": "给牛套上挽具 → 让力气为我所用 → 马具；利用；控制",
+   "idea": "套着挽具的牛拉着车，赶车人握着缰绳"
+  },
+  {
+   "id": "sever",
+   "file": "words/sever.webp",
+   "chain": "分开 → 一刀两断 → 切断；断绝",
+   "idea": "两人之间连着的绳子被剪刀一下剪断"
+  },
+  {
+   "id": "hasten",
+   "file": "words/hasten.webp",
+   "chain": "匆匆忙忙 → 加快脚步赶 → 加速；催促；赶紧",
+   "idea": "人一边看表一边大步飞奔，身后速度线"
+  },
+  {
+   "id": "humane",
+   "file": "words/humane.webp",
+   "chain": "有人情味的 → 心软放生 → 人道的；仁慈的",
+   "idea": "人打开笼门，让小鸟飞回天空"
+  },
+  {
+   "id": "curtail",
+   "file": "words/curtail.webp",
+   "chain": "把马尾截短 → 剪掉一截 → 缩减；削减",
+   "idea": "一把剪刀剪掉牛尾巴长长的一段"
+  },
+  {
+   "id": "flatter",
+   "file": "words/flatter.webp",
+   "chain": "轻抚讨好 → 净拣好听的说 → 奉承；使显得好看",
+   "idea": "一个人弯腰捧着鲜花和满嘴的爱心，对戴王冠的人说好话"
+  },
+  {
+   "id": "banish",
+   "file": "words/banish.webp",
+   "chain": "宣告放逐 → 赶出城外 → 驱逐；消除",
+   "idea": "城堡大门口，一只手指着远方，背着包袱的人垂头离开"
+  },
+  {
+   "id": "guise",
+   "file": "words/guise.webp",
+   "chain": "外表的样子 → 装成另一副模样 → 伪装；外表；幌子",
+   "idea": "狼披着羊皮混在羊群里，只露出尾巴尖"
+  },
+  {
+   "id": "shrewd",
+   "file": "words/shrewd.webp",
+   "chain": "心眼多 → 看得准、算得精 → 精明的；敏锐的",
+   "idea": "人眯眼用放大镜打量一枚金币，手边拨着算盘"
+  },
+  {
+   "id": "bland",
+   "file": "words/bland.webp",
+   "chain": "柔和到没劲 → 吃着没味道 → 清淡无味的；平淡的",
+   "idea": "人尝了一口白粥，表情平平，旁边的温度计几乎没刻度"
+  },
+  {
+   "id": "rampant",
+   "file": "words/rampant.webp",
+   "chain": "像狮子一样跃立 → 到处疯长 → 猖獗的；蔓延的",
+   "idea": "野草疯长，漫过篱笆爬上房子"
+  },
+  {
+   "id": "stipulate",
+   "file": "words/stipulate.webp",
+   "chain": "订约要求担保 → 条款写得明明白白 → 规定；明确要求",
+   "idea": "一只手指着合同上用尺子划出的那一条，旁边盖着章"
+  },
+  {
+   "id": "dread",
+   "file": "words/dread.webp",
+   "chain": "害怕 → 还没碰上就发怵 → 惧怕；恐惧",
+   "idea": "人躲在树后发抖，远处乌云下有狼的影子"
+  },
+  {
+   "id": "brittle",
+   "file": "words/brittle.webp",
+   "chain": "一打就碎 → 薄薄一碰就裂 → 易碎的；脆弱的",
+   "idea": "小锤轻轻一敲，薄冰片就裂开一道道纹"
+  },
+  {
+   "id": "illicit",
+   "file": "words/illicit.webp",
+   "chain": "不被允许的 → 趁夜偷偷摸摸 → 非法的；不正当的",
+   "idea": "月夜里，一个人扛着袋子偷偷翻越篱笆"
+  },
+  {
+   "id": "falter",
+   "file": "words/falter.webp",
+   "chain": "走着走着 → 脚步迟疑、发颤 → 犹豫；动摇",
+   "idea": "人站在窄木桥中间，一只脚悬着不敢迈，冒冷汗"
+  },
+  {
+   "id": "barren",
+   "file": "words/barren.webp",
+   "chain": "荒着 → 什么都长不出来 → 贫瘠的；荒芜的",
+   "idea": "烈日下干裂的土地，只有一株枯死的小苗"
+  },
+  {
+   "id": "salvage",
+   "file": "words/salvage.webp",
+   "chain": "救出来 → 从沉船里把东西抢回 → 抢救；挽回",
+   "idea": "船沉了一半，人从水里拖出一只箱子"
+  },
+  {
+   "id": "shun",
+   "file": "words/shun.webp",
+   "chain": "躲着 → 绕道走开 → 避开；回避",
+   "idea": "一个人见到对面来的人，扭头绕了一大圈走开"
+  },
+  {
+   "id": "stray",
+   "file": "words/stray.webp",
+   "chain": "四处游荡 → 离开队伍走丢了 → 走失；流浪的；离题",
+   "idea": "一群羊挤在一起，一只羊沿着弯弯虚线走远"
   }
  ]
 }

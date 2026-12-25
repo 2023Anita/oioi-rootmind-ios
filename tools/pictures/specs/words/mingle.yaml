@@ -1,0 +1,9 @@
+id: mingle
+kind: word
+chain: 混到一起 → 你中有我、我中有你 → 混合；交往
+idea: 红、蓝两群人走到一块，穿插着站成一团聊天
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [300, 450], scale: 1.5, n: 7, rows: 2, gap: 56, cols: [red, sky, red, sky, red, sky, red]}
+  - {type: bubble, at: [200, 150], rx: 46, ry: 32, kind: speech, tail: [240, 220], fill: gold, dots: [[190, 150], [210, 150]]}
+  - {type: bubble, at: [410, 140], rx: 46, ry: 32, kind: speech, tail: [370, 210], fill: sky, dots: [[400, 140], [420, 140]]}

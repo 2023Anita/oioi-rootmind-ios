@@ -1,0 +1,10 @@
+id: humane
+kind: word
+chain: 有人情味的 → 心软放生 → 人道的；仁慈的
+idea: 人打开笼门，让小鸟飞回天空
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cage, at: [220, 360], scale: 1.4, open: true}
+  - {type: person, hip: [400, 380], face: left, mood: happy, hands: {r: [290, 330], l: [430, 420]}, feet: {l: [380, 466], r: [420, 466]}}
+  - {type: bird, at: [300, 140], scale: 1.0}
+  - {type: heart, at: [460, 200], r: 20}

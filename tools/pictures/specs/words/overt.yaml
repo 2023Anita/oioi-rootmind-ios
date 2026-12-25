@@ -1,0 +1,9 @@
+id: overt
+kind: word
+chain: 打开的 → 摆在明面上 → 公开的
+idea: 幕布拉开，舞台上的东西在聚光下一览无余
+items:
+  - {type: curtain, at: [300, 290], scale: 2.6, open: 1}
+  - {type: gift, at: [300, 400], scale: 1.0}
+  - {type: sight, from: [300, 60], to: [300, 420], spread: 160, opacity: 0.25, col: gold}
+  - {type: crowd, at: [300, 520], scale: 0.6, n: 5, rows: 1, gap: 40}

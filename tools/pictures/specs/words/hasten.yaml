@@ -1,0 +1,10 @@
+id: hasten
+kind: word
+chain: 匆匆忙忙 → 加快脚步赶 → 加速；催促；赶紧
+idea: 人一边看表一边大步飞奔，身后速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [330, 370], lean: 30, face: right, mood: strain, hands: {r: [400, 300], l: [260, 330]}, feet: {l: [270, 466], r: [400, 440]}}
+  - {type: clock, at: [440, 140], scale: 0.8}
+  - {type: motion, at: [230, 340], ang: 180, n: 4, len: 50, gap: 16}
+  - {type: drops, pts: [[300, 200]], scale: 0.25}

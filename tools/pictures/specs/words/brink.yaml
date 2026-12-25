@@ -1,0 +1,10 @@
+id: brink
+kind: word
+chain: 斜坡的尽头 → 站在悬崖边上 → 边缘；濒临
+idea: 人的脚尖站在悬崖边上，小石子往深渊里掉
+items:
+  - {type: poly, pts: [[40, 330], [330, 330], [350, 560], [40, 560]], fill: gold, opacity: 0.4}
+  - {type: person, hip: [290, 240], face: right, lean: 10, mood: surprise, hands: {r: [360, 200], l: [220, 200]}, feet: {l: [270, 328], r: [322, 328]}}
+  - {type: stone, at: [380, 400], r: 10}
+  - {type: stone, at: [400, 480], r: 8}
+  - {type: dashes, pts: [[340, 340], [390, 520]], col: red, head: 10}

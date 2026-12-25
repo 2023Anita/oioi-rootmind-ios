@@ -1,0 +1,12 @@
+id: sever
+kind: word
+chain: 分开 → 一刀两断 → 切断；断绝
+idea: 两人之间连着的绳子被剪刀一下剪断
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [110, 380], face: right, mood: sad, hands: {r: [180, 320], l: [80, 420]}, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: person, name: b, hip: [490, 380], face: left, mood: sad, hands: {r: [420, 320], l: [520, 420]}, feet: {l: [470, 466], r: [510, 466]}}
+  - {type: rope, pts: ['@a.hand_r', [280, 330]], thick: 4}
+  - {type: rope, pts: [[320, 330], '@b.hand_r'], thick: 4}
+  - {type: scissors, at: [300, 300], scale: 1.0, ang: 90}
+  - {type: effort, at: [300, 335], r: 16, angles: [60, 90, 120], len: 12, col: red}

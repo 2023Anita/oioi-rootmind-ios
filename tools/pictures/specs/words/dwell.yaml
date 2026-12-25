@@ -1,0 +1,12 @@
+id: dwell
+kind: word
+chain: 耽搁停留 → 住下，心思也老停在那 → 居住；老是想着
+idea: 屋里坐着的人呆望着一个念头，那念头绕着他转圈
+items:
+  - {type: poly, pts: [[100, 470], [100, 250], [300, 130], [500, 250], [500, 470]], fill: gold, opacity: 0.2}
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: chair, at: [260, 410], scale: 1.0}
+  - {type: person, hip: [266, 380], face: right, mood: think, hands: {r: [300, 290], l: [300, 370]}, feet: {l: [330, 466], r: [346, 466]}, bend: {l_leg: 1, r_leg: 1, r_arm: 1}}
+  - {type: bubble, at: [400, 220], rx: 50, ry: 40, kind: thought, tail: [320, 270], fill: sky}
+  - {type: stone, at: [400, 220], r: 18}
+  - {type: orbit, at: [400, 220], rx: 70, ry: 56, col: red}

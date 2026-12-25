@@ -1,0 +1,11 @@
+id: latent
+kind: word
+chain: 藏在里面 → 还没冒出来 → 潜在的
+idea: 地下埋着一颗种子，地面上用虚线画出它将来长成的大树
+items:
+  - {type: wash, pts: [[40, 380], [560, 380], [560, 540], [40, 540]], col: gold, opacity: 0.35}
+  - {type: ground, y: 380, x: [40, 560]}
+  - {type: sprout, at: [300, 470], scale: 1.0, stage: 0, seed: true}
+  - {type: dashes, pts: [[300, 380], [300, 220]], col: sage}
+  - {type: orbit, at: [300, 170], rx: 110, ry: 90, a0: 0, a1: 360, col: sage}
+  - {type: dashes, pts: [[300, 460], [300, 390]], col: red, head: 10}

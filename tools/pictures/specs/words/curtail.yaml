@@ -1,0 +1,10 @@
+id: curtail
+kind: word
+chain: 把马尾截短 → 剪掉一截 → 缩减；削减
+idea: 一把剪刀剪掉牛尾巴长长的一段
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ox, at: [380, 390], scale: 1.6}
+  - {type: rope, pts: [[290, 360], [220, 380], [170, 420]], thick: 4}
+  - {type: rope, pts: [[150, 440], [100, 470], [60, 470]], thick: 4, col: red}
+  - {type: scissors, at: [160, 410], scale: 0.7, ang: 45}

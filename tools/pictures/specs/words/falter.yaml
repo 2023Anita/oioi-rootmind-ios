@@ -1,0 +1,10 @@
+id: falter
+kind: word
+chain: 走着走着 → 脚步迟疑、发颤 → 犹豫；动摇
+idea: 人站在窄木桥中间，一只脚悬着不敢迈，冒冷汗
+items:
+  - {type: water, y: 470, x: [40, 560], rows: 2, gap: 16}
+  - {type: line, pts: [[60, 380], [540, 380]], w: 8, col: gold}
+  - {type: person, hip: [300, 290], face: right, mood: surprise, hands: {r: [370, 260], l: [230, 250]}, feet: {l: [290, 378], r: [350, 350]}}
+  - {type: drops, pts: [[250, 180]], scale: 0.25}
+  - {type: effort, at: [350, 350], r: 18, angles: [0, 40, -40], len: 10, col: red}

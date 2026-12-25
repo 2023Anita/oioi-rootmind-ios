@@ -1,0 +1,11 @@
+id: blunt
+kind: word
+chain: 刀口不锋利 → 怎么切也切不动 → 钝的；直率的
+idea: 一把圆头刀压在面包上使劲切，面包纹丝不动
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: bread, at: [300, 420], scale: 2.0}
+  - {type: knife, at: [300, 300], scale: 1.6, ang: 0}
+  - {type: hand, at: [440, 280], scale: 1.0, ang: -90, curl: 0.7}
+  - {type: effort, at: [240, 330], r: 20, angles: [-150, -120, 180], len: 14, col: red}
+  - {type: line, pts: [[180, 230], [230, 230]], w: 4, col: ink}

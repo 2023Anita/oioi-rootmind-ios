@@ -1,0 +1,10 @@
+id: stipulate
+kind: word
+chain: 订约要求担保 → 条款写得明明白白 → 规定；明确要求
+idea: 一只手指着合同上用尺子划出的那一条，旁边盖着章
+items:
+  - {type: paper, at: [280, 320], scale: 2.8, lines: 6}
+  - {type: ruler, at: [280, 300], scale: 1.4}
+  - {type: line, pts: [[200, 300], [360, 300]], w: 5, col: red}
+  - {type: hand, at: [450, 330], scale: 1.0, ang: -100, curl: 0.8}
+  - {type: stamp, at: [370, 460], scale: 0.5, print: true}

@@ -1,0 +1,10 @@
+id: succumb
+kind: word
+chain: 往下躺倒 → 撑不住了 → 屈服；死于
+idea: 被巨石压着的人终于跪倒，举起白旗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [330, 250], r: 90}
+  - {type: person, name: p, hip: [300, 414], lean: 30, face: right, mood: strain, hands: {r: [330, 330], l: [190, 260]}, feet: {l: [220, 470], r: [330, 470]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: flag, at: '@p.hand_l+[20,-40]', scale: 0.6, col: paper}
+  - {type: arrow, pts: [[470, 170], [470, 330]], col: red, w: 5}

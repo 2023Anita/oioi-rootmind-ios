@@ -1,0 +1,12 @@
+id: dismay
+kind: word
+chain: 力气一下被抽走 → 心沉下去 → 沮丧；使灰心
+idea: 积木塔倒了一地，人抱着头瘫坐在旁边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [330, 420], size: [50, 50], depth: 0, faces: {front: gold}, dang: 0}
+  - {type: box, at: [400, 430], size: [50, 40], depth: 0, faces: {front: red}}
+  - {type: box, at: [470, 420], size: [50, 50], depth: 0, faces: {front: sky}}
+  - {type: box, at: [360, 370], size: [50, 50], depth: 0, faces: {front: gold}}
+  - {type: person, hip: [180, 430], face: right, lean: 24, mood: sad, hands: {r: [250, 300], l: [230, 290]}, feet: {l: [250, 470], r: [270, 470]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: arrow, pts: [[110, 220], [110, 340]], col: ink, w: 4}

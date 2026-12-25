@@ -1,0 +1,10 @@
+id: stark
+kind: word
+chain: 硬邦邦的 → 黑白一刀切、光秃秃 → 鲜明的；荒凉的
+idea: 画面一半漆黑一半雪白，中间立着一根光秃的木桩
+items:
+  - {type: poly, pts: [[40, 40], [300, 40], [300, 560], [40, 560]], fill: ink, opacity: 0.75, w: 1}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stake, at: [300, 380], scale: 1.6}
+  - {type: sun, at: [460, 130], scale: 0.7}
+  - {type: moon, at: [150, 130], scale: 0.6}

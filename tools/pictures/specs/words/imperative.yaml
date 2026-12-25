@@ -1,0 +1,11 @@
+id: imperative
+kind: word
+chain: 下命令 → 非做不可、刻不容缓 → 必要的；紧急的
+idea: 警铃大作，一只手指坚决地指向前方的门
+items:
+  - {type: bell, at: [140, 140], scale: 1.2}
+  - {type: sound, at: [140, 150], ang: 0, n: 3, r0: 50, step: 18, col: red}
+  - {type: hand, at: [250, 380], scale: 1.4, ang: 90, curl: 0.8}
+  - {type: bold_arrow, pts: [[340, 380], [440, 380]], width: 16, col: red}
+  - {type: door, at: [450, 280], size: [100, 200], open: 0.4}
+  - {type: ground, y: 480, x: [300, 560]}

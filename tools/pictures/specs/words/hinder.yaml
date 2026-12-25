@@ -1,0 +1,11 @@
+id: hinder
+kind: word
+chain: 拖在后面 → 被拽着跑不快 → 阻碍
+idea: 两人赛跑，一人脚上拴着大铁球，被远远甩在后面
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [460, 380], lean: 20, face: right, mood: happy, hands: {r: [520, 320], l: [400, 330]}, feet: {l: [420, 466], r: [510, 450]}}
+  - {type: person, name: p, hip: [210, 380], lean: 20, face: right, mood: strain, hands: {r: [270, 320], l: [150, 330]}, feet: {l: [170, 466], r: [250, 460]}}
+  - {type: chain, a: '@p.foot_l', b: [90, 450], n: 4}
+  - {type: ball, at: [80, 440], r: 30, col: ink}
+  - {type: motion, at: [380, 370], ang: 180, n: 3, len: 24, gap: 12}

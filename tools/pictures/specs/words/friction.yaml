@@ -1,0 +1,13 @@
+id: friction
+kind: word
+chain: 两样东西来回蹭 → 蹭得发热冒火星 → 摩擦
+idea: 两只手来回搓一根木棍钻木头，冒出烟和火星
+items:
+  - {type: log, at: [300, 440], scale: 2.0}
+  - {type: line, pts: [[300, 420], [300, 200]], w: 7}
+  - {type: hand, at: [240, 280], scale: 0.9, ang: 90}
+  - {type: hand, at: [360, 300], scale: 0.9, ang: -90}
+  - {type: arrow, pts: [[180, 220], [260, 200]], col: red, w: 4}
+  - {type: arrow, pts: [[420, 360], [340, 380]], col: red, w: 4}
+  - {type: effort, at: [300, 420], r: 20, angles: [-160, -120, -60, -20], len: 16, col: gold}
+  - {type: line, pts: [[330, 410], [350, 370], [330, 330]], w: 3}
