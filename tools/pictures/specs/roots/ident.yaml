@@ -1,0 +1,10 @@
+id: ident
+kind: root
+meaning: 同一
+gloss: same
+idea: 镜子里映出一个一模一样的自己——同一
+items:
+  - {type: ground, y: 470, x: [40, 290], shadows: [[180, 40]]}
+  - {type: mirror, at: [400, 300], scale: 1.8}
+  - {type: person, hip: [180, 356], face: right, mood: happy, hands: {r: [240, 270], l: [150, 420]}, feet: {l: [150, 466], r: [210, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: person, hip: [400, 336], scale: 0.8, face: left, mood: happy, hands: {r: [352, 266], l: [424, 386]}, feet: {l: [424, 426], r: [376, 426]}, bend: {r_arm: -1}, scarf: red}

@@ -1,0 +1,10 @@
+id: astr
+kind: root
+meaning: 星
+gloss: star
+idea: 夜空里一颗大星星，旁边划过一颗流星
+items:
+  - {type: star, at: [260, 330], r: 82}
+  - {type: star_sky, pts: [[120, 160], [200, 480], [430, 420], [520, 300], [110, 360]], r: 7}
+  - {type: star, at: [440, 160], r: 22, sparkle: false}
+  - {type: motion, at: [468, 140], ang: -38, n: 3, len: 60, gap: 12}

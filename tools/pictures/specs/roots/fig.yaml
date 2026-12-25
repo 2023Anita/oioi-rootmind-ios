@@ -1,0 +1,11 @@
+id: fig
+kind: root
+meaning: 塑造；虚构
+gloss: shape, invent
+idea: 两只手在台座上捏塑一个泥人
+items:
+  - {type: box, at: [230, 400], size: [140, 60], depth: 20, faces: {front: gold}}
+  - {type: wash, pts: [[300, 188], [330, 200], [338, 262], [356, 330], [330, 336], [326, 398], [274, 398], [270, 336], [244, 330], [262, 262], [270, 200]], col: gold, opacity: 0.45}
+  - {type: person, hip: [300, 326], scale: 0.62, face: front, mood: calm, hands: {l: [272, 368], r: [328, 368]}, feet: {l: [290, 396], r: [310, 396]}}
+  - {type: hand, at: [160, 300], scale: 0.8, ang: 70, curl: 0.25}
+  - {type: hand, at: [440, 300], scale: 0.8, ang: -70, flip: true, curl: 0.25}

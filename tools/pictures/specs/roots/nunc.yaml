@@ -1,0 +1,12 @@
+id: nunc
+kind: root
+meaning: 宣告
+gloss: announce
+idea: 一个人站在台上吹号宣告，下面的人都听见了
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [110, 380], size: [130, 88], depth: 20, faces: {front: red}}
+  - {type: person, hip: [178, 266], face: right, mood: calm, hands: {r: [226, 232], l: [214, 240]}, feet: {l: [160, 378], r: [196, 378]}, bend: {r_arm: 1, l_arm: 1}}
+  - {type: trumpet, at: [262, 234], scale: 0.8}
+  - {type: sound, at: [310, 234], ang: 10, span: 60, n: 3, r0: 22, step: 22, w: 4.5}
+  - {type: crowd, at: [430, 440], scale: 0.9, n: 5, rows: 2, gap: 50, happy: true}

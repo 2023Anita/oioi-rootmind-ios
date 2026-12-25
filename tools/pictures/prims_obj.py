@@ -106,6 +106,14 @@ def hourglass(cv, it):
 def sun(cv, it):
     o = O(cv, it)
     r = 30
+    if it.get("half"):
+        o.fill(C((0, 0), r, 180, 360, 16), col=o.col or "gold", op=0.8)
+        o.ink(C((0, 0), r, 178, 362, 20), 1.0, overshoot=0)
+        n = it.get("rays", 9)
+        for i in range(n):
+            a = 180 + (i + 0.5) * 180 / n
+            o.ink([add((0, 0), unit(a), r + 9), add((0, 0), unit(a), r + 22 + (6 if i % 2 else 0))], k=0.8, overshoot=0, taper=(0.8, 0.3))
+        return
     ring(o, (0, 0), r, 1.0, fill=o.col or "gold", op=0.8)
     n = it.get("rays", 10)
     for i in range(n):
@@ -1928,3 +1936,62 @@ def log(cv, it):
     o.ink(C((50, 0), 4, 0, 370, 10, 9), 0.4, smooth=False, overshoot=0)
     for x in (-30, 0, 24):
         o.ink([(x, -10), (x + 14, -8)], 0.4, overshoot=0)
+
+
+@prim("sieve")
+def sieve(cv, it):
+    """Round sieve (tilted ellipse) with mesh; grains: falling dots below."""
+    o = O(cv, it)
+    ring(o, (0, 0), 60, 1.2, ry=20, fill="gold", op=0.35)
+    o.ink([(-60, 0), (-56, 16), (0, 26), (56, 16), (60, 0)], 0.9)
+    for x in range(-48, 49, 12):
+        h = 20 * math.sqrt(max(0, 1 - (x / 60) ** 2))
+        o.ink([(x, -h + 2), (x, h - 2)], 0.35, overshoot=0)
+    for y in (-10, 0, 10):
+        wdt = 60 * math.sqrt(max(0, 1 - (y / 20) ** 2))
+        o.ink([(-wdt + 3, y), (wdt - 3, y)], 0.35, overshoot=0)
+    if it.get("stones", True):
+        for x, y in ((-20, -4), (10, -8), (28, 0)):
+            o.fill(C((x, y - 6), 8, 0, 340, 8, 6)[:-1], col="ink", op=0.45)
+    if it.get("grains", True):
+        for k, (x, y) in enumerate(((-20, 40), (6, 52), (-8, 70), (18, 84), (-14, 96), (4, 108))):
+            o.dot((x, y), 2.6, col="ink")
+
+
+@prim("mirror")
+def mirror(cv, it):
+    o = O(cv, it)
+    fr = [(-60, -90), (60, -90), (60, 90), (-60, 90)]
+    o.fill(fr, col="sky", op=0.22, smooth=False)
+    o.ink(fr, closed=True, smooth=False, k=1.3)
+    o.ink([(-68, -98), (68, -98), (68, 98), (-68, 98), (-68, -98)], 0.7, smooth=False)
+    o.ink([(30, -70), (50, -50)], 0.5, col="paper")
+    o.ink([(20, -76), (52, -44)], 0.4, col="paper")
+
+
+@prim("board")
+def board(cv, it):
+    """Teaching board on legs with a simple drawing (triangle + circle), no text."""
+    o = O(cv, it)
+    b = [(-90, -60), (90, -60), (90, 50), (-90, 50)]
+    o.fill(b, col="sage", op=0.5, smooth=False)
+    o.ink(b, closed=True, smooth=False, k=1.2)
+    o.ink([(-70, 50), (-80, 110)], 1.0)
+    o.ink([(70, 50), (80, 110)], 1.0)
+    o.ink([(-60, 20), (-30, -30), (0, 20), (-60, 20)], 0.6, col="paper", smooth=False)
+    o.ink(C((40, -6), 22, 0, 370, 16), 0.6, col="paper", smooth=False, overshoot=0)
+    o.ink([(18, 30), (64, 30)], 0.5, col="paper")
+
+
+@prim("lever")
+def lever(cv, it):
+    """Machine box with a lever on top and a gear on its side."""
+    o = O(cv, it)
+    b = [(-60, -30), (60, -30), (60, 50), (-60, 50)]
+    o.fill(b, col="gold", op=0.45, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    o.ink([(0, -30), (-30, -90)], 1.2)
+    o.dot((-32, -94), 8, col="red")
+    o.dot((0, -30), 5)
+    gear(cv, {"at": tf([(26, 14)], o.at, o.s, o.ang, o.flip)[0], "scale": o.s * 0.45, "col": "red"})
+    ring(o, (-30, 14), 8, 0.6, fill="ink", op=0.5)

@@ -1,0 +1,14 @@
+id: scope
+kind: root
+meaning: 看；观察
+gloss: look at
+idea: 一个人弯腰透过望远镜观察远处的星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [330, 50]]}
+  - {type: line, pts: [[318, 268], [270, 468]], w: 4}
+  - {type: line, pts: [[318, 268], [328, 468]], w: 4}
+  - {type: line, pts: [[318, 268], [384, 466]], w: 4}
+  - {type: telescope, at: [330, 258], scale: 1.8}
+  - {type: person, hip: [180, 356], lean: 30, face: right, mood: calm, hands: {r: [262, 280], l: [280, 266]}, feet: {l: [146, 466], r: [214, 466]}, scarf: red}
+  - {type: dashes, pts: [[420, 190], [460, 160], [490, 140]], w: 3}
+  - {type: star, at: [512, 120], r: 22}

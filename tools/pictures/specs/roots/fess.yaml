@@ -1,0 +1,10 @@
+id: fess
+kind: root
+meaning: 承认；说
+gloss: acknowledge, speak
+idea: 一个人跪下手按胸口，说出自己的过错——承认
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 60]]}
+  - {type: person, hip: [250, 410], lean: 4, face: right, mood: sad, hands: {r: [272, 336], l: [262, 348]}, feet: {l: [180, 466], r: [308, 466]}, bend: {l_leg: 1, r_leg: 1, r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: bubble, at: [400, 190], rx: 80, ry: 54, kind: speech, tail: [300, 260], fill: gold}
+  - {type: heart, at: [400, 192], r: 22}

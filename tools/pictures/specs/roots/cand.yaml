@@ -1,0 +1,8 @@
+id: cand
+kind: root
+meaning: 发白光；燃烧
+gloss: glow white
+idea: 一支蜡烛发出白亮的光
+items:
+  - {type: wash, pts: [[300, 120], [380, 160], [400, 240], [360, 300], [240, 300], [200, 240], [220, 160]], col: gold, opacity: 0.18}
+  - {type: candle, at: [300, 330], scale: 2.6}

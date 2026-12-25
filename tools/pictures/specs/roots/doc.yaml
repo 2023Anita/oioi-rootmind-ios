@@ -1,0 +1,11 @@
+id: doc
+kind: root
+meaning: 教
+gloss: teach
+idea: 老师拿着教鞭指着黑板给学生讲课——教
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [90, 25]]}
+  - {type: board, at: [390, 280], scale: 1.5}
+  - {type: person, hip: [210, 356], face: right, mood: happy, hands: {r: [272, 284], l: [180, 420]}, feet: {l: [180, 466], r: [240, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: line, pts: [[268, 290], [330, 230]], w: 3.4}
+  - {type: person, hip: [90, 404], scale: 0.6, face: right, mood: happy, hands: {r: [120, 360]}, feet: {l: [80, 466], r: [104, 466]}}

@@ -1,0 +1,10 @@
+id: phon
+kind: root
+meaning: 声音
+gloss: sound
+idea: 号角吹出一圈圈声音和音符
+items:
+  - {type: trumpet, at: [200, 300], scale: 2.0}
+  - {type: sound, at: [300, 300], ang: 0, span: 80, n: 3, r0: 40, step: 34, w: 5}
+  - {type: note, at: [460, 190], scale: 1.2}
+  - {type: note, at: [470, 410], scale: 1.0, heads: [[0, 0]]}

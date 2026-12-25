@@ -1,0 +1,10 @@
+id: cycl
+kind: root
+meaning: 圆；循环
+gloss: circle, wheel
+idea: 三个箭头首尾相接绕成一个圆——循环
+items:
+  - {type: bold_arrow, pts: [[312, 161], [390, 193], [435, 264], [432, 348]], width: 26, head: 32}
+  - {type: bold_arrow, pts: [[415, 380], [348, 432], [264, 435], [193, 390]], width: 26, head: 32, col: gold}
+  - {type: bold_arrow, pts: [[173, 359], [162, 276], [201, 201], [276, 162]], width: 26, head: 32}
+  - {type: globe, at: [300, 300], scale: 0.8}

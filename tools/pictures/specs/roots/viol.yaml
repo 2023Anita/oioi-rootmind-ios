@@ -1,0 +1,11 @@
+id: viol
+kind: root
+meaning: 暴力
+gloss: force
+idea: 一记重拳狠狠砸在箱子上，箱子被砸裂——暴力
+items:
+  - {type: motion, at: [70, 300], ang: 180, n: 3, len: 40, gap: 18}
+  - {type: fist, at: [190, 300], scale: 2.0}
+  - {type: box, at: [270, 230], size: [150, 140], depth: 34, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: line, pts: [[272, 300], [320, 280], [300, 320], [360, 300], [340, 350]], w: 4, col: red, smooth: false}
+  - {type: effort, at: [270, 300], r: 30, angles: [-160, -120, -70, 70, 120, 160], len: 26}

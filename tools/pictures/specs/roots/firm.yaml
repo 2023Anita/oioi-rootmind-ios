@@ -1,0 +1,12 @@
+id: firm
+kind: root
+meaning: 坚固
+gloss: firm, strong
+idea: 一根粗壮的石柱，任凭大风吹也纹丝不动
+items:
+  - {type: ground, y: 484, x: [60, 540], shadows: [[340, 60]]}
+  - {type: pillar, at: [340, 330], scale: 2.2}
+  - {type: dashes, pts: [[70, 220], [240, 220]], w: 3, head: 12}
+  - {type: dashes, pts: [[90, 300], [252, 300]], w: 3, head: 12}
+  - {type: dashes, pts: [[70, 380], [240, 380]], w: 3, head: 12}
+  - {type: effort, at: [340, 300], r: 70, angles: [-170, 170, 180], len: 16}

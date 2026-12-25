@@ -1,0 +1,15 @@
+id: gno
+kind: root
+meaning: 知道
+gloss: know
+idea: 一个人认出了画像里的人——知道、认得
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: paper, at: [390, 280], scale: 1.8, lines: 0}
+  - {type: ringshape, at: [390, 262], r: 34, k: 1.0, fill: gold, opacity: 0.4}
+  - {type: line, pts: [[376, 258], [378, 260]], w: 5}
+  - {type: line, pts: [[402, 258], [404, 260]], w: 5}
+  - {type: line, pts: [[378, 276], [390, 284], [402, 276]], w: 3}
+  - {type: line, pts: [[350, 360], [390, 330], [430, 360]], w: 3.4}
+  - {type: person, hip: [170, 356], face: right, mood: surprise, hands: {r: [252, 260], l: [140, 420]}, feet: {l: [140, 466], r: [200, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: line, pts: [[470, 140], [492, 166], [530, 110]], w: 7, col: red, smooth: false}

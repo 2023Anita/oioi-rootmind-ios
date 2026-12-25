@@ -1,0 +1,10 @@
+id: priv
+kind: root
+meaning: 个人；剥夺
+gloss: single, deprive
+idea: 一个人单独站在自己的圈子里，和人群隔开——个人的
+items:
+  - {type: line, pts: [[40, 466], [290, 466]], w: 3.4}
+  - {type: crowd, at: [165, 420], scale: 1.0, n: 5, rows: 2, gap: 46}
+  - {type: dashes, pts: [[530, 330], [517, 405], [480, 460], [430, 480], [380, 460], [343, 405], [330, 330], [343, 255], [380, 200], [430, 180], [480, 200], [517, 255], [530, 330]], w: 3.2, col: red}
+  - {type: person, hip: [430, 362], scale: 0.85, face: front, mood: calm, hands: {l: [404, 420], r: [456, 420]}, feet: {l: [416, 456], r: [444, 456]}, scarf: red}

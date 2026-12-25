@@ -1,0 +1,11 @@
+id: ori
+kind: root
+meaning: 升起；开始
+gloss: rise, begin
+idea: 太阳从地平线升起——升起、开始
+items:
+  - {type: sun, at: [300, 380], scale: 2.4, half: true, rays: 9}
+  - {type: line, pts: [[50, 382], [550, 382]], w: 5}
+  - {type: water, y: 420, x: [80, 520], rows: 3, col: sky}
+  - {type: arrow, pts: [[110, 320], [110, 200]], w: 5}
+  - {type: arrow, pts: [[490, 320], [490, 200]], w: 5}

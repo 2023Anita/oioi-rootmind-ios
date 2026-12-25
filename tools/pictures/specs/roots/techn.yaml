@@ -1,0 +1,10 @@
+id: techn
+kind: root
+meaning: 技艺
+gloss: art, skill
+idea: 齿轮咬合，旁边放着锤子和尺——手艺、技术
+items:
+  - {type: gear, at: [230, 280], scale: 1.8}
+  - {type: gear, at: [366, 352], scale: 1.2, col: red, teeth: 8}
+  - {type: hammer, at: [460, 180], scale: 1.0, ang: 30}
+  - {type: ruler, at: [200, 470], scale: 1.0, ang: -8}

@@ -1,0 +1,10 @@
+id: phil
+kind: root
+meaning: 爱
+gloss: love
+idea: 两个人手拉手，头顶一颗大红心——爱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[210, 45], [390, 45]]}
+  - {type: person, name: a, hip: [210, 356], face: right, mood: happy, hands: {r: [300, 346], l: [186, 420]}, feet: {l: [178, 466], r: [240, 466]}, scarf: red}
+  - {type: person, hip: [390, 356], face: left, mood: happy, hands: {r: '@a.hand_r', l: [414, 420]}, feet: {l: [420, 466], r: [360, 466]}, hair: bun, dress: red}
+  - {type: heart, at: [300, 190], r: 56}

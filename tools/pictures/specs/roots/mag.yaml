@@ -1,0 +1,10 @@
+id: mag
+kind: root
+meaning: 大
+gloss: great
+idea: 放大镜下，小星星变成了一颗大星星
+items:
+  - {type: star, at: [120, 330], r: 14, sparkle: false}
+  - {type: dashes, pts: [[150, 320], [190, 312]], w: 3, head: 10}
+  - {type: magnifier, at: [300, 290], scale: 3.2}
+  - {type: star, at: [300, 290], r: 62, sparkle: false}

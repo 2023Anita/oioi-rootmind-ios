@@ -1,0 +1,11 @@
+id: rog
+kind: root
+meaning: 问；要求
+gloss: ask
+idea: 一个人摊开手掌，向对方开口请求、发问
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [420, 45]]}
+  - {type: person, hip: [200, 356], lean: 14, face: right, mood: think, hands: {r: [300, 320], l: [180, 420]}, feet: {l: [166, 466], r: [230, 466]}, scarf: red}
+  - {type: hand, at: [322, 316], scale: 0.42, ang: 90, spread: 4}
+  - {type: person, hip: [430, 356], face: left, mood: calm, hands: {l: [452, 420], r: [404, 420]}, feet: {l: [460, 466], r: [400, 466]}}
+  - {type: bubble, at: [250, 140], rx: 70, ry: 46, kind: speech, tail: [236, 212], fill: gold, dots: [[222, 140], [250, 140], [278, 140]]}

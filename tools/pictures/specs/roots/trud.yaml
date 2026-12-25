@@ -1,0 +1,12 @@
+id: trud
+kind: root
+meaning: 推
+gloss: thrust
+idea: 一只拳头猛地往前一推，把箱子推了出去
+items:
+  - {type: ground, y: 372, x: [260, 560]}
+  - {type: motion, at: [90, 300], ang: 180, n: 3, len: 50, gap: 18}
+  - {type: fist, at: [210, 300], scale: 2.0}
+  - {type: box, at: [300, 250], size: [120, 120], depth: 30, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: effort, at: [292, 300], r: 18, angles: [-150, -120, 120, 150], len: 16}
+  - {type: arrow, pts: [[460, 300], [520, 300]], w: 5}

@@ -1,0 +1,13 @@
+id: merc
+kind: root
+meaning: 交易；商品
+gloss: trade
+idea: 一个人用钱币换另一个人的面包——交易
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [420, 45]]}
+  - {type: person, hip: [180, 356], face: right, mood: happy, hands: {r: [262, 290], l: [150, 420]}, feet: {l: [150, 466], r: [212, 466]}, scarf: red}
+  - {type: person, hip: [420, 356], face: left, mood: happy, hands: {r: [340, 330], l: [448, 420]}, feet: {l: [450, 466], r: [390, 466]}, hat: gold}
+  - {type: coin_face, at: [280, 278], scale: 0.6}
+  - {type: bread, at: [320, 330], scale: 0.5}
+  - {type: arrow, pts: [[240, 220], [300, 206], [360, 220]], w: 4.5}
+  - {type: arrow, pts: [[360, 400], [300, 414], [240, 400]], w: 4.5, col: gold}

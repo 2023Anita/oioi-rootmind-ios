@@ -1,0 +1,8 @@
+id: text
+kind: root
+meaning: 编织
+gloss: weave
+idea: 纵横交错织成的布，旁边是针和线——编织
+items:
+  - {type: weave, at: [250, 330], scale: 2.4, n: 7}
+  - {type: thread, pts: [[370, 220], [420, 170], [470, 200], [470, 260]], col: red}

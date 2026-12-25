@@ -1,0 +1,14 @@
+id: fend
+kind: root
+meaning: 打击；挡开
+gloss: strike, ward off
+idea: 盾牌挡开射来的箭
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
+  - {type: person, hip: [190, 356], face: right, mood: strain, hands: {r: [266, 300], l: [258, 322]}, feet: {l: [150, 466], r: [222, 466]}}
+  - {type: shield, at: [292, 300], scale: 2.2}
+  - {type: arrow, pts: [[540, 230], [400, 270]], w: 4.5}
+  - {type: dashes, pts: [[390, 262], [430, 200], [460, 160]], w: 3}
+  - {type: arrow, pts: [[540, 360], [400, 330]], w: 4.5}
+  - {type: dashes, pts: [[392, 340], [440, 400], [470, 440]], w: 3}
+  - {type: effort, at: [370, 300], r: 30, angles: [-60, -20, 20, 60], len: 14}

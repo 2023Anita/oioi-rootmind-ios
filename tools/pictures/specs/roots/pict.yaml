@@ -1,0 +1,11 @@
+id: pict
+kind: root
+meaning: 画
+gloss: paint
+idea: 画家拿着画笔在画架上画画
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [370, 70]]}
+  - {type: easel, at: [370, 350], scale: 1.5}
+  - {type: person, hip: [200, 356], face: right, mood: happy, hands: {r: [276, 296], l: [170, 400]}, feet: {l: [170, 466], r: [232, 466]}, hat: red}
+  - {type: brush, at: [290, 288], scale: 0.7, ang: 60}
+  - {type: ringshape, at: [150, 400], r: 20, k: 0.6, fill: gold, opacity: 0.6}

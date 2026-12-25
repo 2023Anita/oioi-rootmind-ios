@@ -1,0 +1,10 @@
+id: oper
+kind: root
+meaning: 工作
+gloss: work
+idea: 一个人拉动机器的操纵杆，机器运转起来——工作
+items:
+  - {type: ground, y: 466, x: [40, 560], shadows: [[240, 45], [370, 110]]}
+  - {type: lever, at: [370, 380], scale: 1.7}
+  - {type: person, hip: [230, 356], lean: 10, face: right, mood: strain, hands: {r: [314, 226], l: [302, 236]}, feet: {l: [196, 466], r: [262, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: effort, at: [414, 404], r: 50, angles: [-30, 0, 30], len: 14}

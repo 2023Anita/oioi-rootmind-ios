@@ -1,0 +1,11 @@
+id: anim
+kind: root
+meaning: 生命；心灵
+gloss: life, mind
+idea: 一个人胸中有一口生气向上升腾——生命、心灵
+items:
+  - {type: ground, y: 516, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 402], face: front, mood: happy, hands: {l: [252, 470], r: [348, 470]}, feet: {l: [278, 512], r: [322, 512]}}
+  - {type: heart, at: [300, 336], r: 18}
+  - {type: nose_breath, at: [300, 230], scale: 1.8, ang: -90, col: gold}
+  - {type: star_sky, pts: [[220, 150], [380, 120], [250, 90]], r: 8}

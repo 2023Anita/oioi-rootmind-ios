@@ -1,0 +1,10 @@
+id: nomy
+kind: root
+meaning: 法则；管理
+gloss: law, management
+idea: 用算盘给一家人管账：房子、钱、算盘——法则、管理
+items:
+  - {type: ground, y: 444, x: [60, 540]}
+  - {type: house, at: [140, 444], scale: 1.0}
+  - {type: abacus, at: [320, 330], scale: 1.6}
+  - {type: coin, at: [480, 440], scale: 1.0, stack: 4}

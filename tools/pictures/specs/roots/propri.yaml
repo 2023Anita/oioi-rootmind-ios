@@ -1,0 +1,11 @@
+id: propri
+kind: root
+meaning: 自己的；适当的
+gloss: one's own
+idea: 一个人紧紧抱着属于自己的东西
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 380], face: front, mood: happy, hands: {l: [258, 322], r: [342, 322]}, feet: {l: [278, 490], r: [322, 490]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: gift, at: [300, 316], scale: 0.75}
+  - {type: heart, at: [300, 200], r: 20}
+  - {type: arrow, pts: [[470, 200], [420, 250], [380, 290]], w: 5}

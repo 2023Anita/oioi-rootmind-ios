@@ -1,0 +1,12 @@
+id: medi
+kind: root
+meaning: 中间
+gloss: middle
+idea: 尺子上三个球，箭头指着正中间那个
+items:
+  - {type: ruler, at: [300, 420], scale: 2.6}
+  - {type: ball, at: [140, 354], r: 34, col: gold}
+  - {type: ball, at: [300, 354], r: 34}
+  - {type: ball, at: [460, 354], r: 34, col: gold}
+  - {type: arrow, pts: [[300, 180], [300, 300]], w: 5}
+  - {type: dashes, pts: [[300, 440], [300, 500]], w: 3, col: red}

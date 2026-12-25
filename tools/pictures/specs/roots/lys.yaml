@@ -1,0 +1,16 @@
+id: lys
+kind: root
+meaning: 松开；分解
+gloss: loosen
+idea: 一整块积木分解成许多小块散开
+items:
+  - {type: box, at: [70, 250], size: [110, 110], depth: 30, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: bold_arrow, pts: [[220, 310], [300, 310]], width: 24, head: 30}
+  - {type: box, at: [350, 200], size: [36, 36], depth: 12, faces: {front: gold}}
+  - {type: box, at: [430, 230], size: [36, 36], depth: 12, faces: {front: red}}
+  - {type: box, at: [500, 190], size: [30, 30], depth: 10, faces: {front: gold}}
+  - {type: box, at: [380, 300], size: [36, 36], depth: 12, faces: {front: red}}
+  - {type: box, at: [470, 320], size: [36, 36], depth: 12, faces: {front: gold}}
+  - {type: box, at: [360, 400], size: [30, 30], depth: 10, faces: {front: gold}}
+  - {type: box, at: [450, 410], size: [36, 36], depth: 12, faces: {front: red}}
+  - {type: effort, at: [430, 310], r: 120, angles: [-150, -60, 0, 60, 120], len: 16}

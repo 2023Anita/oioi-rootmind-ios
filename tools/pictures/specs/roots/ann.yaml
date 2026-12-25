@@ -1,0 +1,13 @@
+id: ann
+kind: root
+meaning: 年
+gloss: year
+idea: 树桩的年轮，一圈就是一年
+items:
+  - {type: ringshape, at: [300, 300], r: 150, k: 1.5, fill: gold, opacity: 0.45}
+  - {type: ringshape, at: [302, 304], r: 120, k: 0.55}
+  - {type: ringshape, at: [304, 306], r: 92, k: 0.55}
+  - {type: ringshape, at: [305, 308], r: 66, k: 0.55}
+  - {type: ringshape, at: [306, 308], r: 42, k: 0.55}
+  - {type: ringshape, at: [306, 309], r: 18, k: 0.6, fill: red, opacity: 0.5}
+  - {type: line, pts: [[330, 330], [372, 370], [400, 380]], w: 2.4}

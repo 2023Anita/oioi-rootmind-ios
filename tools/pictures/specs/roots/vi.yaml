@@ -1,0 +1,9 @@
+id: vi
+kind: root
+meaning: 道路
+gloss: way
+idea: 一条路通向远方，路边立着路标
+items:
+  - {type: path, near: [100, 500, 590], far: [330, 190]}
+  - {type: signpost, at: [500, 360], scale: 1.2}
+  - {type: tree, at: [120, 280], scale: 0.7}

@@ -1,0 +1,17 @@
+id: sider
+kind: root
+meaning: 星
+gloss: star
+idea: 一个人仰头观察星座——看星星
+items:
+  - {type: ground, y: 486, x: [60, 540], shadows: [[150, 40]]}
+  - {type: person, hip: [150, 372], face: right, look: -30, mood: calm, hands: {l: [130, 430], r: [176, 430]}, feet: {l: [124, 482], r: [180, 482]}}
+  - {type: dashes, pts: [[330, 130], [400, 170], [470, 130]], w: 2.6, col: gold}
+  - {type: dashes, pts: [[400, 170], [450, 250], [370, 270], [400, 170]], w: 2.6, col: gold}
+  - {type: star, at: [330, 130], r: 14, sparkle: false}
+  - {type: star, at: [400, 170], r: 14, sparkle: false}
+  - {type: star, at: [470, 130], r: 14, sparkle: false}
+  - {type: star, at: [450, 250], r: 14, sparkle: false}
+  - {type: star, at: [370, 270], r: 14, sparkle: false}
+  - {type: dashes, pts: [[190, 240], [260, 220], [320, 200]], w: 3}
+  - {type: moon, at: [520, 380], scale: 0.6}

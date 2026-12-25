@@ -1,0 +1,13 @@
+id: strict
+kind: root
+meaning: 拉紧
+gloss: draw tight
+idea: 口袋的绳子两头往外使劲拉，把袋口扎得紧紧的
+items:
+  - {type: ground, y: 434, x: [120, 480], shadows: [[300, 80]]}
+  - {type: sack, at: [300, 336], scale: 2.2}
+  - {type: rope, pts: [[300, 234], [220, 214], [120, 206]], thick: 8}
+  - {type: rope, pts: [[300, 234], [380, 214], [480, 206]], thick: 8}
+  - {type: arrow, pts: [[130, 160], [70, 160]], w: 5}
+  - {type: arrow, pts: [[470, 160], [530, 160]], w: 5}
+  - {type: effort, at: [300, 234], r: 26, angles: [-120, -90, -60], len: 14}
