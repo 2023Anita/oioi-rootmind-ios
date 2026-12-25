@@ -1,0 +1,11 @@
+id: transcend
+kind: word
+root: scend
+chain: 翻越过去 → 站到更高处 → 超越
+idea: 人登上墙顶，一步跨过高墙，前方是升起的太阳
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: blocks, at: [220, 480], size: [60, 50], cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0, 2], [1, 2], [0, 3], [1, 3], [0, 4], [1, 4]], cols: [gold]}
+  - {type: person, hip: [280, 150], face: right, lean: 10, mood: happy, hands: {r: [360, 90], l: [220, 120]}, feet: {l: [250, 230], r: [330, 210]}, scarf: red}
+  - {type: sun, at: [480, 330], scale: 1.0, half: true}
+  - {type: dashes, pts: [[80, 470], [150, 260], [270, 220]], col: red, head: 12}

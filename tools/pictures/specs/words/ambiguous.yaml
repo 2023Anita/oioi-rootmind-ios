@@ -1,0 +1,12 @@
+id: ambiguous
+kind: word
+root: act
+chain: 意思被往两边赶 → 不知走哪边 → 模棱两可的
+idea: 岔路口的路牌同时指向两边，人站在中间拿不准
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: signpost, at: [300, 360], scale: 1.6}
+  - {type: bold_arrow, pts: [[260, 200], [80, 200]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[340, 200], [520, 200]], width: 16, col: red}
+  - {type: person, hip: [440, 390], scale: 0.7, face: left, mood: think, hands: {r: [470, 330], l: [420, 420]}, feet: {l: [426, 466], r: [454, 466]}}
+  - {type: bubble, at: [450, 90], rx: 40, ry: 30, kind: thought, tail: [340, 150], fill: gold, dots: [[440, 90], [460, 90]]}

@@ -1,0 +1,12 @@
+id: reclaim
+kind: word
+root: claim
+chain: 喊着要回来 → 又拿回手里 → 收回；开垦
+idea: 人朝远处喊，被拿走的旗子沿虚线回到他手里
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 380], face: right, mood: shout, hands: {r: [210, 280], l: [110, 420]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: flag, at: '@p.hand_r+[20,-40]', scale: 0.6, col: red}
+  - {type: sound, at: [230, 230], ang: 0, n: 3, r0: 20, step: 18, col: red}
+  - {type: dashes, pts: [[500, 300], [400, 180], [260, 200]], col: red, head: 14}
+  - {type: flag, at: [510, 340], scale: 0.6, col: null}

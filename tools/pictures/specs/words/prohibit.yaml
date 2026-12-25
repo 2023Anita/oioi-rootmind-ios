@@ -1,0 +1,13 @@
+id: prohibit
+kind: word
+root: hab
+chain: 把手伸到前面拦住 → 不许过去 → 禁止
+idea: 守卫伸出手掌拦在路前，后面是红色栏杆
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [430, 420], scale: 1.2, n: 4}
+  - {type: person, name: g, hip: [300, 380], face: left, mood: angry, hands: {r: [210, 280], l: [320, 420]}, feet: {l: [280, 466], r: [320, 466]}, hat: ink}
+  - {type: hand, at: [200, 260], scale: 0.9, ang: 0}
+  - {type: person, hip: [90, 390], scale: 0.75, face: right, mood: surprise, feet: {l: [76, 466], r: [104, 466]}}
+  - {type: line, pts: [[60, 120], [140, 200]], w: 6, col: red}
+  - {type: line, pts: [[140, 120], [60, 200]], w: 6, col: red}

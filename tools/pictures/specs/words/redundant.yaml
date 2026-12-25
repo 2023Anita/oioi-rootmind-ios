@@ -1,0 +1,12 @@
+id: redundant
+kind: word
+root: und
+chain: 浪一遍遍重复涌来 → 多出来了 → 多余的；被裁员的
+idea: 只需一把椅子，却挤着三把，多出的被推到一边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [200, 410], scale: 1.0}
+  - {type: chair, at: [320, 410], scale: 1.0}
+  - {type: chair, at: [460, 410], scale: 1.0, ang: 20}
+  - {type: person, hip: [206, 380], face: right, mood: calm, hands: {r: [250, 370], l: [240, 380]}, feet: {l: [270, 466], r: [286, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: arrow, pts: [[400, 300], [520, 300]], col: red, w: 5}

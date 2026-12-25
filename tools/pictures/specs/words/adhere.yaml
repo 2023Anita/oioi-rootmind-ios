@@ -1,0 +1,11 @@
+id: adhere
+kind: word
+root: hes
+chain: 紧紧粘到上面 → 一步不离 → 粘附；遵守
+idea: 人的脚粘在一条画好的线上，一步步沿线走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 472], [540, 472]], w: 8, col: red}
+  - {type: person, hip: [300, 380], face: right, mood: calm, hands: {r: [340, 420], l: [260, 420]}, feet: {l: [280, 470], r: [330, 470]}}
+  - {type: drops, pts: [[280, 480], [330, 480]], scale: 0.3, col: gold}
+  - {type: book, at: [140, 200], scale: 0.9}

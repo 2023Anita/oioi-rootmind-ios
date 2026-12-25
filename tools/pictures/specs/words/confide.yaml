@@ -1,0 +1,11 @@
+id: confide
+kind: word
+root: fid
+chain: 完全信任才说出口 → 把秘密交给你 → 吐露；倾诉
+idea: 一个人在朋友耳边说悄悄话，中间飘着一颗心
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: person, name: a, hip: [240, 380], lean: 14, face: right, mood: calm, hands: {r: [290, 250], l: [200, 420]}, feet: {l: [220, 466], r: [260, 466]}}
+  - {type: person, hip: [370, 380], face: left, mood: happy, feet: {l: [350, 466], r: [390, 466]}}
+  - {type: heart, at: [300, 160], r: 24}
+  - {type: lock, at: [440, 150], scale: 0.5, open: true}

@@ -1,0 +1,11 @@
+id: evacuate
+kind: word
+root: vac
+chain: 把人清空出去 → 屋里一个不剩 → 疏散；撤离
+idea: 一群人顺着箭头从房子里快步撤到安全处
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [130, 466], scale: 1.8}
+  - {type: fire, at: [130, 220], scale: 0.6}
+  - {type: crowd, at: [400, 420], scale: 0.8, n: 4, rows: 1, gap: 50}
+  - {type: bold_arrow, pts: [[230, 300], [500, 300]], width: 18, col: red}

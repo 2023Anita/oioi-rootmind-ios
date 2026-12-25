@@ -1,0 +1,11 @@
+id: innate
+kind: word
+root: nat
+chain: 一出生就在身体里 → 不用学 → 天生的
+idea: 刚破壳的小鸟就张开翅膀会扑腾
+items:
+  - {type: ground, y: 460, x: [100, 500]}
+  - {type: egg, at: [300, 400], scale: 1.6, cracked: true}
+  - {type: bird, at: [300, 270], scale: 1.4}
+  - {type: heart, at: [440, 160], r: 22}
+  - {type: effort, at: [300, 260], r: 70, angles: [-150, -90, -30], len: 16, col: gold}

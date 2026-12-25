@@ -1,0 +1,11 @@
+id: retort
+kind: word
+root: tort
+chain: 把话扭回去 → 立刻顶回来 → 反驳
+idea: 对方的话（箭头）刚到，就被拧个弯原路射回去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [110, 380], face: right, mood: shout, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: person, hip: [490, 380], face: left, mood: angry, hands: {r: [400, 300], l: [520, 420]}, feet: {l: [470, 466], r: [510, 466]}}
+  - {type: bubble, at: [230, 160], rx: 60, ry: 40, kind: speech, tail: [150, 230], fill: gold, dots: [[210, 160], [230, 160], [250, 160]]}
+  - {type: bold_arrow, pts: [[180, 260], [380, 260], [420, 320], [380, 360], [200, 360]], width: 14, col: red}

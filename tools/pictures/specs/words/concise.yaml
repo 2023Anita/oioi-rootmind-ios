@@ -1,0 +1,12 @@
+id: concise
+kind: word
+root: cis
+chain: 把多余的都砍掉 → 只留要紧的 → 简明的
+idea: 剪刀把长长的纸条剪短，只留一小段
+items:
+  - {type: paper, at: [160, 300], scale: 1.4, lines: 3}
+  - {type: scissors, at: [270, 300], scale: 1.0, ang: 0}
+  - {type: dashes, pts: [[250, 200], [250, 420]], col: red}
+  - {type: poly, pts: [[300, 230], [540, 230], [540, 370], [300, 370]], fill: null, opacity: 0.2}
+  - {type: line, pts: [[300, 230], [540, 370]], w: 4, col: red}
+  - {type: line, pts: [[540, 230], [300, 370]], w: 4, col: red}

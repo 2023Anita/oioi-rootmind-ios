@@ -1,0 +1,12 @@
+id: deflect
+kind: word
+root: flect
+chain: 让它弯开 → 改了方向 → 偏转；转移
+idea: 飞来的球碰到斜板，拐弯飞向一边
+items:
+  - {type: dashes, pts: [[60, 140], [300, 300]], col: ink}
+  - {type: dashes, pts: [[300, 300], [500, 160]], col: red, head: 14}
+  - {type: line, pts: [[210, 340], [390, 300]], w: 9}
+  - {type: ball, at: [510, 150], r: 22, col: red}
+  - {type: motion, at: [460, 190], ang: 210, n: 3, len: 20, gap: 10}
+  - {type: effort, at: [300, 320], r: 20, angles: [-120, -90, -60], len: 12, col: gold}

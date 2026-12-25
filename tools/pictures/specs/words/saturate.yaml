@@ -1,0 +1,11 @@
+id: saturate
+kind: word
+root: sat
+chain: 灌到足够满 → 再也吸不进 → 使饱和；浸透
+idea: 海绵吸满了水，还在往下滴，倒进的水已经溢出
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: sponge, at: [300, 340], scale: 2.0}
+  - {type: cloud, at: [300, 110], scale: 1.0, rain: true}
+  - {type: drops, pts: [[230, 430], [300, 450], [370, 430]], scale: 0.35}
+  - {type: wash, pts: [[160, 470], [440, 470], [430, 490], [170, 490]], col: sky, opacity: 0.5}

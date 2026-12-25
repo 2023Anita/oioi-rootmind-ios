@@ -1,0 +1,12 @@
+id: simulate
+kind: word
+root: simil
+chain: 做得跟真的一样 → 照着真的造个假的 → 模拟
+idea: 屋里的人在镜子前、比照着真飞机做一架模型
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper_plane, at: [160, 160], scale: 1.6, col: sky}
+  - {type: paper_plane, at: [420, 360], scale: 1.6, col: gold}
+  - {type: dashes, pts: [[220, 190], [380, 320]], col: red, head: 14}
+  - {type: person, hip: [500, 400], scale: 0.7, face: left, mood: think, hands: {r: [470, 370], l: [460, 380]}, feet: {l: [490, 466], r: [516, 466]}}
+  - {type: ruler, at: [260, 430], scale: 1.0}

@@ -1,0 +1,9 @@
+id: invaluable
+kind: word
+root: val
+chain: 价值大到无法估量 → 秤都称不出 → 极宝贵的
+idea: 一颗宝石放上天平，天平彻底压翻，另一边一堆金币也比不上
+items:
+  - {type: scale, at: [300, 200], arm: 140, tilt: -24, height: 280, left: {type: gem, scale: 0.8, false: [0, -30]}, right: {type: coin, scale: 0.8, stack: 5, false: [0, -40]}}
+  - {type: ground, y: 486, x: [60, 540]}
+  - {type: effort, at: [160, 230], r: 60, angles: [-150, -110, -70], len: 16, col: gold}

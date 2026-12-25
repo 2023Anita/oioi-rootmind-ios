@@ -1,0 +1,12 @@
+id: decay
+kind: word
+root: cad
+chain: 往下落 → 一天天烂下去 → 腐烂；衰退
+idea: 树上的苹果掉到地上，慢慢发黑腐烂，苍蝇绕着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [170, 300], scale: 1.6, fruit: [[-30, -40], [20, -60], [30, -20]]}
+  - {type: dashes, pts: [[260, 240], [300, 340], [330, 430]], col: red, head: 12}
+  - {type: ball, at: [380, 448], r: 22, col: red}
+  - {type: ball, at: [460, 450], r: 22, col: ink, opacity: 0.6}
+  - {type: orbit, at: [460, 420], rx: 30, ry: 16, col: ink}

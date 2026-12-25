@@ -1,0 +1,13 @@
+id: submerge
+kind: word
+root: merg
+chain: 沉到水下 → 整个没入 → 淹没；潜入
+idea: 潜艇般的箱子一路沉到水底，水面只剩气泡
+items:
+  - {type: water, y: 120, x: [40, 560], rows: 2, gap: 16}
+  - {type: wash, pts: [[40, 130], [560, 130], [560, 520], [40, 520]], col: sky, opacity: 0.3}
+  - {type: anchor, at: [300, 380], scale: 1.4}
+  - {type: arrow, pts: [[150, 180], [150, 420]], col: red, w: 6}
+  - {type: ringshape, at: [300, 200], r: 10}
+  - {type: ringshape, at: [320, 160], r: 8}
+  - {type: ringshape, at: [295, 130], r: 6}

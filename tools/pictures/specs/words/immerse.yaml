@@ -1,0 +1,10 @@
+id: immerse
+kind: word
+root: merg
+chain: 泡进去 → 整个人浸在里面 → 浸没；使沉浸
+idea: 人整个泡在浴缸般的水里，只露出读书的头
+items:
+  - {type: water, y: 330, x: [60, 540], rows: 4, gap: 26}
+  - {type: wash, pts: [[60, 330], [540, 330], [540, 480], [60, 480]], col: sky, opacity: 0.35}
+  - {type: person, hip: [300, 430], face: front, mood: happy, hands: {r: [340, 250], l: [260, 250]}, feet: {l: [280, 520], r: [320, 520]}}
+  - {type: book, at: [300, 230], scale: 0.9}

@@ -5,7 +5,7 @@
   600,
   600
  ],
- "count": 43,
+ "count": 83,
  "note": "One hand-drawn picture per hard word, in rootmind-content.json order. chain = one-line 画面链 (本义画面 → 中间一步 → 今义, or 场景 → 含义 for rootless words) shown under the picture.",
  "words": [
   {
@@ -294,6 +294,286 @@
    "chain": "呼出最后一口气 → 到了尽头 → 过期；终止",
    "idea": "蜡烛燃到底，最后一缕烟飘散；沙漏也流空了",
    "root": "spir"
+  },
+  {
+   "id": "ambiguous",
+   "file": "words/ambiguous.webp",
+   "chain": "意思被往两边赶 → 不知走哪边 → 模棱两可的",
+   "idea": "岔路口的路牌同时指向两边，人站在中间拿不准",
+   "root": "act"
+  },
+  {
+   "id": "reside",
+   "file": "words/reside.webp",
+   "chain": "坐下来不再离开 → 在这里住下 → 居住",
+   "idea": "人坐在自家门前的椅子上，屋顶冒着炊烟",
+   "root": "sed"
+  },
+  {
+   "id": "residue",
+   "file": "words/residue.webp",
+   "chain": "留在原地坐着的东西 → 倒完还剩一层 → 残留物",
+   "idea": "杯子倒空了，杯底还沉着一层渣",
+   "root": "sed"
+  },
+  {
+   "id": "simulate",
+   "file": "words/simulate.webp",
+   "chain": "做得跟真的一样 → 照着真的造个假的 → 模拟",
+   "idea": "屋里的人在镜子前、比照着真飞机做一架模型",
+   "root": "simil"
+  },
+  {
+   "id": "presume",
+   "file": "words/presume.webp",
+   "chain": "事先就拿定主意 → 没看就认定 → 推测；假定",
+   "idea": "礼物盒还没拆，人头顶的想法泡里已经画好了里面的球",
+   "root": "sum"
+  },
+  {
+   "id": "invaluable",
+   "file": "words/invaluable.webp",
+   "chain": "价值大到无法估量 → 秤都称不出 → 极宝贵的",
+   "idea": "一颗宝石放上天平，天平彻底压翻，另一边一堆金币也比不上",
+   "root": "val"
+  },
+  {
+   "id": "eligible",
+   "file": "words/eligible.webp",
+   "chain": "能被挑出来的 → 符合条件 → 有资格的",
+   "idea": "一排人里，正好穿过量身门框的那位被手指点中",
+   "root": "lect"
+  },
+  {
+   "id": "definitive",
+   "file": "words/definitive.webp",
+   "chain": "把边界最终定下来 → 一锤定音 → 决定性的；权威的",
+   "idea": "法槌落下，桌上的地图被画出一条清楚的红线",
+   "root": "fin"
+  },
+  {
+   "id": "prohibit",
+   "file": "words/prohibit.webp",
+   "chain": "把手伸到前面拦住 → 不许过去 → 禁止",
+   "idea": "守卫伸出手掌拦在路前，后面是红色栏杆",
+   "root": "hab"
+  },
+  {
+   "id": "inhibit",
+   "file": "words/inhibit.webp",
+   "chain": "按住在里面 → 不让它长出来 → 抑制",
+   "idea": "一只手按着盖子，盖下的嫩芽被压得弯了腰",
+   "root": "hab"
+  },
+  {
+   "id": "juncture",
+   "file": "words/juncture.webp",
+   "chain": "两段连接的那一点 → 走到交汇处 → 关键时刻；接合点",
+   "idea": "两条铁链在中间扣上的那一环发着光，旁边的沙漏正流到一半",
+   "root": "junct"
+  },
+  {
+   "id": "commend",
+   "file": "words/commend.webp",
+   "chain": "郑重托付 → 表示看重 → 称赞",
+   "idea": "一个人把奖杯郑重递到另一个人手里，周围亮晶晶",
+   "root": "mand"
+  },
+  {
+   "id": "immerse",
+   "file": "words/immerse.webp",
+   "chain": "泡进去 → 整个人浸在里面 → 浸没；使沉浸",
+   "idea": "人整个泡在浴缸般的水里，只露出读书的头",
+   "root": "merg"
+  },
+  {
+   "id": "submerge",
+   "file": "words/submerge.webp",
+   "chain": "沉到水下 → 整个没入 → 淹没；潜入",
+   "idea": "潜艇般的箱子一路沉到水底，水面只剩气泡",
+   "root": "merg"
+  },
+  {
+   "id": "diminish",
+   "file": "words/diminish.webp",
+   "chain": "分成小的 → 越变越小 → 减少",
+   "idea": "一排球从大到小依次排开，箭头指向越来越小",
+   "root": "min"
+  },
+  {
+   "id": "innate",
+   "file": "words/innate.webp",
+   "chain": "一出生就在身体里 → 不用学 → 天生的",
+   "idea": "刚破壳的小鸟就张开翅膀会扑腾",
+   "root": "nat"
+  },
+  {
+   "id": "novice",
+   "file": "words/novice.webp",
+   "chain": "刚入行的人 → 什么都还生 → 新手",
+   "idea": "一个人第一次拿锤子，手忙脚乱敲到了自己，旁边是歪钉子",
+   "root": "nov"
+  },
+  {
+   "id": "impart",
+   "file": "words/impart.webp",
+   "chain": "分一部分进别人心里 → 手把手教 → 传授",
+   "idea": "老师把手里的光点分一颗递到学生头上",
+   "root": "part"
+  },
+  {
+   "id": "compatible",
+   "file": "words/compatible.webp",
+   "chain": "能一起承受 → 拼在一起正好合 → 兼容的；相容的",
+   "idea": "两块拼图般的齿轮咬合在一起顺畅转动",
+   "root": "pati"
+  },
+  {
+   "id": "competent",
+   "file": "words/competent.webp",
+   "chain": "追得上要求 → 跳过了标杆 → 有能力的",
+   "idea": "跳高的人轻松越过横杆",
+   "root": "pet"
+  },
+  {
+   "id": "deplete",
+   "file": "words/deplete.webp",
+   "chain": "把满的倒掉 → 一点不剩 → 耗尽",
+   "idea": "倒过来的桶只滴下最后一滴，旁边的电量格空了",
+   "root": "ple"
+  },
+  {
+   "id": "complement",
+   "file": "words/complement.webp",
+   "chain": "把空缺填满 → 两半合成一整个 → 补充；补足物",
+   "idea": "缺了一角的圆，另一块正好嵌进去补完整",
+   "root": "ple"
+  },
+  {
+   "id": "transcend",
+   "file": "words/transcend.webp",
+   "chain": "翻越过去 → 站到更高处 → 超越",
+   "idea": "人登上墙顶，一步跨过高墙，前方是升起的太阳",
+   "root": "scend"
+  },
+  {
+   "id": "decay",
+   "file": "words/decay.webp",
+   "chain": "往下落 → 一天天烂下去 → 腐烂；衰退",
+   "idea": "树上的苹果掉到地上，慢慢发黑腐烂，苍蝇绕着",
+   "root": "cad"
+  },
+  {
+   "id": "concise",
+   "file": "words/concise.webp",
+   "chain": "把多余的都砍掉 → 只留要紧的 → 简明的",
+   "idea": "剪刀把长长的纸条剪短，只留一小段",
+   "root": "cis"
+  },
+  {
+   "id": "reclaim",
+   "file": "words/reclaim.webp",
+   "chain": "喊着要回来 → 又拿回手里 → 收回；开垦",
+   "idea": "人朝远处喊，被拿走的旗子沿虚线回到他手里",
+   "root": "claim"
+  },
+  {
+   "id": "confide",
+   "file": "words/confide.webp",
+   "chain": "完全信任才说出口 → 把秘密交给你 → 吐露；倾诉",
+   "idea": "一个人在朋友耳边说悄悄话，中间飘着一颗心",
+   "root": "fid"
+  },
+  {
+   "id": "deflect",
+   "file": "words/deflect.webp",
+   "chain": "让它弯开 → 改了方向 → 偏转；转移",
+   "idea": "飞来的球碰到斜板，拐弯飞向一边",
+   "root": "flect"
+  },
+  {
+   "id": "adhere",
+   "file": "words/adhere.webp",
+   "chain": "紧紧粘到上面 → 一步不离 → 粘附；遵守",
+   "idea": "人的脚粘在一条画好的线上，一步步沿线走",
+   "root": "hes"
+  },
+  {
+   "id": "coherent",
+   "file": "words/coherent.webp",
+   "chain": "彼此粘得紧 → 一节扣一节 → 连贯的；有条理的",
+   "idea": "一串环环相扣的链条，从左到右连成一线",
+   "root": "hes"
+  },
+  {
+   "id": "inherent",
+   "file": "words/inherent.webp",
+   "chain": "天生粘在里面 → 拿不出来 → 固有的",
+   "idea": "剖开的桃子里，桃核本来就在中心",
+   "root": "hes"
+  },
+  {
+   "id": "impede",
+   "file": "words/impede.webp",
+   "chain": "把脚套进绳子里 → 迈不开步 → 阻碍",
+   "idea": "一个人的脚被绳子缠住，往前走得很吃力",
+   "root": "ped"
+  },
+  {
+   "id": "saturate",
+   "file": "words/saturate.webp",
+   "chain": "灌到足够满 → 再也吸不进 → 使饱和；浸透",
+   "idea": "海绵吸满了水，还在往下滴，倒进的水已经溢出",
+   "root": "sat"
+  },
+  {
+   "id": "contagious",
+   "file": "words/contagious.webp",
+   "chain": "碰一下就染上 → 一个传一个 → 传染的",
+   "idea": "一排人手搭肩，红点从第一个传到最后一个",
+   "root": "tact"
+  },
+  {
+   "id": "retort",
+   "file": "words/retort.webp",
+   "chain": "把话扭回去 → 立刻顶回来 → 反驳",
+   "idea": "对方的话（箭头）刚到，就被拧个弯原路射回去",
+   "root": "tort"
+  },
+  {
+   "id": "redundant",
+   "file": "words/redundant.webp",
+   "chain": "浪一遍遍重复涌来 → 多出来了 → 多余的；被裁员的",
+   "idea": "只需一把椅子，却挤着三把，多出的被推到一边",
+   "root": "und"
+  },
+  {
+   "id": "inundate",
+   "file": "words/inundate.webp",
+   "chain": "浪冲进来 → 一下子淹满 → 淹没；使应接不暇",
+   "idea": "大浪冲进屋门，桌上的信件被冲得到处都是",
+   "root": "und"
+  },
+  {
+   "id": "evacuate",
+   "file": "words/evacuate.webp",
+   "chain": "把人清空出去 → 屋里一个不剩 → 疏散；撤离",
+   "idea": "一群人顺着箭头从房子里快步撤到安全处",
+   "root": "vac"
+  },
+  {
+   "id": "vanish",
+   "file": "words/vanish.webp",
+   "chain": "变得空了 → 一点点淡去 → 消失",
+   "idea": "一个人从实到虚，渐渐只剩虚线轮廓",
+   "root": "vac"
+  },
+  {
+   "id": "deprive",
+   "file": "words/deprive.webp",
+   "chain": "把属于你的拿掉 → 手里空了 → 剥夺",
+   "idea": "一只大手从孩子手里夺走了面包",
+   "root": "priv"
   },
   {
    "id": "ponder",

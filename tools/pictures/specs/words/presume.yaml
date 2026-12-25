@@ -1,0 +1,11 @@
+id: presume
+kind: word
+root: sum
+chain: 事先就拿定主意 → 没看就认定 → 推测；假定
+idea: 礼物盒还没拆，人头顶的想法泡里已经画好了里面的球
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: gift, at: [400, 400], scale: 1.4}
+  - {type: person, hip: [180, 380], face: right, mood: happy, hands: {r: [230, 320], l: [140, 420]}, feet: {l: [160, 466], r: [200, 466]}}
+  - {type: bubble, at: [330, 140], rx: 90, ry: 66, kind: thought, tail: [210, 250], fill: gold}
+  - {type: ball, at: [330, 140], r: 30, col: red}

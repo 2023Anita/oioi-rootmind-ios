@@ -1,0 +1,11 @@
+id: inhibit
+kind: word
+root: hab
+chain: 按住在里面 → 不让它长出来 → 抑制
+idea: 一只手按着盖子，盖下的嫩芽被压得弯了腰
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: sprout, at: [300, 450], scale: 1.0, stage: 1, ang: 30}
+  - {type: box, at: [190, 360], size: [220, 24], depth: 0, faces: {front: gold}}
+  - {type: hand, at: [300, 300], scale: 1.0, ang: 180}
+  - {type: arrow, pts: [[460, 220], [460, 340]], col: red, w: 5}

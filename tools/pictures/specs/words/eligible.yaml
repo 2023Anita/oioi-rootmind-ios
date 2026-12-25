@@ -1,0 +1,13 @@
+id: eligible
+kind: word
+root: lect
+chain: 能被挑出来的 → 符合条件 → 有资格的
+idea: 一排人里，正好穿过量身门框的那位被手指点中
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [250, 250], size: [110, 220], open: 1}
+  - {type: person, hip: [306, 380], scale: 0.9, face: front, mood: happy, feet: {l: [290, 466], r: [322, 466]}, scarf: red}
+  - {type: person, hip: [110, 390], scale: 0.8, face: front, mood: calm, feet: {l: [96, 466], r: [124, 466]}}
+  - {type: person, hip: [480, 390], scale: 0.8, face: front, mood: calm, feet: {l: [466, 466], r: [494, 466]}}
+  - {type: star, at: [306, 200], r: 22, col: gold}
+  - {type: hand, at: [440, 140], scale: 0.9, ang: -120}

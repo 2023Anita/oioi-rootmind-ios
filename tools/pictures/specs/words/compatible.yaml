@@ -1,0 +1,10 @@
+id: compatible
+kind: word
+root: pati
+chain: 能一起承受 → 拼在一起正好合 → 兼容的；相容的
+idea: 两块拼图般的齿轮咬合在一起顺畅转动
+items:
+  - {type: gear, at: [220, 300], scale: 1.8, col: gold}
+  - {type: gear, at: [380, 300], scale: 1.5, col: red}
+  - {type: orbit, at: [220, 300], rx: 120, ry: 120, a0: 200, a1: 300, col: ink}
+  - {type: orbit, at: [380, 300], rx: 100, ry: 100, a0: 20, a1: 120, col: ink}

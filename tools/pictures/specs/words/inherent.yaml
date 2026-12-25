@@ -1,0 +1,10 @@
+id: inherent
+kind: word
+root: hes
+chain: 天生粘在里面 → 拿不出来 → 固有的
+idea: 剖开的桃子里，桃核本来就在中心
+items:
+  - {type: ball, at: [300, 300], r: 140, col: gold}
+  - {type: nut, at: [300, 300], scale: 1.4}
+  - {type: knife, at: [480, 140], scale: 0.9, ang: 135}
+  - {type: sprout, at: [320, 140], scale: 0.6, stage: 1}

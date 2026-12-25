@@ -1,0 +1,413 @@
+id: ambiguous
+chain: 意思被往两边赶 → 不知走哪边 → 模棱两可的
+idea: 岔路口的路牌同时指向两边，人站在中间拿不准
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: signpost, at: [300, 360], scale: 1.6}
+  - {type: bold_arrow, pts: [[260, 200], [80, 200]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[340, 200], [520, 200]], width: 16, col: red}
+  - {type: person, hip: [440, 390], scale: 0.7, face: left, mood: think, hands: {r: [470, 330], l: [420, 420]}, feet: {l: [426, 466], r: [454, 466]}}
+  - {type: bubble, at: [450, 90], rx: 40, ry: 30, kind: thought, tail: [340, 150], fill: gold, dots: [[440, 90], [460, 90]]}
+---
+id: reside
+chain: 坐下来不再离开 → 在这里住下 → 居住
+idea: 人坐在自家门前的椅子上，屋顶冒着炊烟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [400, 466], scale: 2.0}
+  - {type: chair, at: [180, 400], scale: 1.1}
+  - {type: person, hip: [184, 380], face: right, mood: happy, hands: {r: [230, 370], l: [220, 380]}, feet: {l: [250, 466], r: [266, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: line, pts: [[440, 200], [460, 160], [440, 120], [460, 80]], w: 3}
+  - {type: heart, at: [130, 200], r: 18}
+---
+id: residue
+chain: 留在原地坐着的东西 → 倒完还剩一层 → 残留物
+idea: 杯子倒空了，杯底还沉着一层渣
+items:
+  - {type: ground, y: 480, x: [80, 520]}
+  - {type: cup, at: [300, 380], scale: 2.4}
+  - {type: wash, pts: [[230, 440], [370, 440], [366, 460], [234, 460]], col: ink, opacity: 0.45}
+  - {type: drops, pts: [[260, 445], [300, 448], [340, 444]], scale: 0.2, col: ink}
+  - {type: magnifier, at: [460, 220], scale: 0.9}
+---
+id: simulate
+chain: 做得跟真的一样 → 照着真的造个假的 → 模拟
+idea: 屋里的人在镜子前、比照着真飞机做一架模型
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper_plane, at: [160, 160], scale: 1.6, col: sky}
+  - {type: paper_plane, at: [420, 360], scale: 1.6, col: gold}
+  - {type: dashes, pts: [[220, 190], [380, 320]], col: red, head: 14}
+  - {type: person, hip: [500, 400], scale: 0.7, face: left, mood: think, hands: {r: [470, 370], l: [460, 380]}, feet: {l: [490, 466], r: [516, 466]}}
+  - {type: ruler, at: [260, 430], scale: 1.0}
+---
+id: presume
+chain: 事先就拿定主意 → 没看就认定 → 推测；假定
+idea: 礼物盒还没拆，人头顶的想法泡里已经画好了里面的球
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: gift, at: [400, 400], scale: 1.4}
+  - {type: person, hip: [180, 380], face: right, mood: happy, hands: {r: [230, 320], l: [140, 420]}, feet: {l: [160, 466], r: [200, 466]}}
+  - {type: bubble, at: [330, 140], rx: 90, ry: 66, kind: thought, tail: [210, 250], fill: gold}
+  - {type: ball, at: [330, 140], r: 30, col: red}
+---
+id: invaluable
+chain: 价值大到无法估量 → 秤都称不出 → 极宝贵的
+idea: 一颗宝石放上天平，天平彻底压翻，另一边一堆金币也比不上
+items:
+  - {type: scale, at: [300, 200], arm: 140, tilt: -24, height: 280, left: {type: gem, scale: 0.8, off: [0, -30]}, right: {type: coin, scale: 0.8, stack: 5, off: [0, -40]}}
+  - {type: ground, y: 486, x: [60, 540]}
+  - {type: effort, at: [160, 230], r: 60, angles: [-150, -110, -70], len: 16, col: gold}
+---
+id: eligible
+chain: 能被挑出来的 → 符合条件 → 有资格的
+idea: 一排人里，正好穿过量身门框的那位被手指点中
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [250, 250], size: [110, 220], open: 1}
+  - {type: person, hip: [306, 380], scale: 0.9, face: front, mood: happy, feet: {l: [290, 466], r: [322, 466]}, scarf: red}
+  - {type: person, hip: [110, 390], scale: 0.8, face: front, mood: calm, feet: {l: [96, 466], r: [124, 466]}}
+  - {type: person, hip: [480, 390], scale: 0.8, face: front, mood: calm, feet: {l: [466, 466], r: [494, 466]}}
+  - {type: star, at: [306, 200], r: 22, col: gold}
+  - {type: hand, at: [440, 140], scale: 0.9, ang: -120}
+---
+id: definitive
+chain: 把边界最终定下来 → 一锤定音 → 决定性的；权威的
+idea: 法槌落下，桌上的地图被画出一条清楚的红线
+items:
+  - {type: paper, at: [260, 360], scale: 2.6, lines: 0}
+  - {type: line, pts: [[170, 270], [230, 330], [290, 300], [350, 420]], w: 6, col: red}
+  - {type: gavel, at: [440, 210], scale: 1.4, ang: -20}
+  - {type: effort, at: [400, 290], r: 30, angles: [100, 140, 180], len: 16, col: red}
+---
+id: inhibit
+chain: 按住在里面 → 不让它长出来 → 抑制
+idea: 一只手按着盖子，盖下的嫩芽被压得弯了腰
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: sprout, at: [300, 450], scale: 1.0, stage: 1, ang: 30}
+  - {type: box, at: [190, 360], size: [220, 24], depth: 0, faces: {front: gold}}
+  - {type: hand, at: [300, 300], scale: 1.0, ang: 180}
+  - {type: arrow, pts: [[460, 220], [460, 340]], col: red, w: 5}
+---
+id: prohibit
+chain: 把手伸到前面拦住 → 不许过去 → 禁止
+idea: 守卫伸出手掌拦在路前，后面是红色栏杆
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [430, 420], scale: 1.2, n: 4}
+  - {type: person, name: g, hip: [300, 380], face: left, mood: angry, hands: {r: [210, 280], l: [320, 420]}, feet: {l: [280, 466], r: [320, 466]}, hat: ink}
+  - {type: hand, at: [200, 260], scale: 0.9, ang: 0}
+  - {type: person, hip: [90, 390], scale: 0.75, face: right, mood: surprise, feet: {l: [76, 466], r: [104, 466]}}
+  - {type: line, pts: [[60, 120], [140, 200]], w: 6, col: red}
+  - {type: line, pts: [[140, 120], [60, 200]], w: 6, col: red}
+---
+id: juncture
+chain: 两段连接的那一点 → 走到交汇处 → 关键时刻；接合点
+idea: 两条铁链在中间扣上的那一环发着光，旁边的沙漏正流到一半
+items:
+  - {type: chain, a: [60, 300], b: [280, 300], n: 5}
+  - {type: chain, a: [320, 300], b: [540, 300], n: 5}
+  - {type: ringshape, at: [300, 300], r: 28, fill: gold}
+  - {type: effort, at: [300, 300], r: 40, angles: [-90, -45, -135, 90, 45, 135], len: 16, col: red}
+  - {type: hourglass, at: [300, 470], scale: 0.7, top: 0.5}
+---
+id: commend
+chain: 郑重托付 → 表示看重 → 称赞
+idea: 一个人把奖杯郑重递到另一个人手里，周围亮晶晶
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [190, 380], face: right, mood: happy, hands: {r: [290, 300], l: [280, 310]}, feet: {l: [170, 466], r: [210, 466]}, hat: ink}
+  - {type: person, hip: [410, 380], face: left, mood: happy, hands: {r: [320, 316], l: [330, 320]}, feet: {l: [390, 466], r: [430, 466]}, scarf: red}
+  - {type: trophy, at: [305, 260], scale: 0.8}
+  - {type: star, at: [240, 140], r: 14, col: gold}
+  - {type: star, at: [380, 130], r: 18, col: gold}
+---
+id: immerse
+chain: 泡进去 → 整个人浸在里面 → 浸没；使沉浸
+idea: 人整个泡在浴缸般的水里，只露出读书的头
+items:
+  - {type: water, y: 330, x: [60, 540], rows: 4, gap: 26}
+  - {type: wash, pts: [[60, 330], [540, 330], [540, 480], [60, 480]], col: sky, opacity: 0.35}
+  - {type: person, hip: [300, 430], face: front, mood: happy, hands: {r: [340, 250], l: [260, 250]}, feet: {l: [280, 520], r: [320, 520]}}
+  - {type: book, at: [300, 230], scale: 0.9}
+---
+id: submerge
+chain: 沉到水下 → 整个没入 → 淹没；潜入
+idea: 潜艇般的箱子一路沉到水底，水面只剩气泡
+items:
+  - {type: water, y: 120, x: [40, 560], rows: 2, gap: 16}
+  - {type: wash, pts: [[40, 130], [560, 130], [560, 520], [40, 520]], col: sky, opacity: 0.3}
+  - {type: anchor, at: [300, 380], scale: 1.4}
+  - {type: arrow, pts: [[150, 180], [150, 420]], col: red, w: 6}
+  - {type: ringshape, at: [300, 200], r: 10}
+  - {type: ringshape, at: [320, 160], r: 8}
+  - {type: ringshape, at: [295, 130], r: 6}
+---
+id: diminish
+chain: 分成小的 → 越变越小 → 减少
+idea: 一排球从大到小依次排开，箭头指向越来越小
+items:
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: ball, at: [110, 370], r: 70, col: red}
+  - {type: ball, at: [260, 395], r: 45, col: red}
+  - {type: ball, at: [370, 412], r: 28, col: red}
+  - {type: ball, at: [445, 424], r: 16, col: red}
+  - {type: ball, at: [495, 432], r: 8, col: red}
+  - {type: arrow, pts: [[120, 200], [480, 330]], col: ink, w: 5}
+---
+id: innate
+chain: 一出生就在身体里 → 不用学 → 天生的
+idea: 刚破壳的小鸟就张开翅膀会扑腾
+items:
+  - {type: ground, y: 460, x: [100, 500]}
+  - {type: egg, at: [300, 400], scale: 1.6, cracked: true}
+  - {type: bird, at: [300, 270], scale: 1.4}
+  - {type: heart, at: [440, 160], r: 22}
+  - {type: effort, at: [300, 260], r: 70, angles: [-150, -90, -30], len: 16, col: gold}
+---
+id: novice
+chain: 刚入行的人 → 什么都还生 → 新手
+idea: 一个人第一次拿锤子，手忙脚乱敲到了自己，旁边是歪钉子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [230, 380], face: right, mood: surprise, hands: {r: [300, 300], l: [290, 380]}, feet: {l: [200, 466], r: [250, 466]}}
+  - {type: hammer, at: "@p.hand_r+[20,-20]", scale: 0.8, ang: 40}
+  - {type: nail, at: [400, 440], scale: 0.7, ang: 30}
+  - {type: sprout, at: [480, 460], scale: 0.7, stage: 0}
+  - {type: effort, at: "@p.head", r: 34, angles: [-60, -30, 0], len: 12, col: red}
+---
+id: impart
+chain: 分一部分进别人心里 → 手把手教 → 传授
+idea: 老师把手里的光点分一颗递到学生头上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: t, hip: [190, 370], scale: 1.1, face: right, mood: happy, hands: {r: [300, 250], l: [140, 420]}, feet: {l: [160, 466], r: [220, 466]}, beard: true}
+  - {type: person, hip: [420, 400], scale: 0.75, face: left, mood: happy, feet: {l: [406, 466], r: [434, 466]}}
+  - {type: star, at: [310, 230], r: 20, col: gold}
+  - {type: dashes, pts: [[330, 220], [390, 220], [415, 260]], col: gold, head: 12}
+  - {type: bulb, at: [180, 110], scale: 0.6, on: true}
+---
+id: compatible
+chain: 能一起承受 → 拼在一起正好合 → 兼容的；相容的
+idea: 两块拼图般的齿轮咬合在一起顺畅转动
+items:
+  - {type: gear, at: [220, 300], scale: 1.8, col: gold}
+  - {type: gear, at: [380, 300], scale: 1.5, col: red}
+  - {type: orbit, at: [220, 300], rx: 120, ry: 120, a0: 200, a1: 300, col: ink}
+  - {type: orbit, at: [380, 300], rx: 100, ry: 100, a0: 20, a1: 120, col: ink}
+---
+id: competent
+chain: 追得上要求 → 跳过了标杆 → 有能力的
+idea: 跳高的人轻松越过横杆
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: line, pts: [[200, 480], [200, 300]], w: 5}
+  - {type: line, pts: [[420, 480], [420, 300]], w: 5}
+  - {type: line, pts: [[200, 300], [420, 300]], w: 4, col: red}
+  - {type: person, hip: [310, 230], lean: 70, face: right, mood: happy, hands: {r: [380, 200], l: [240, 190]}, feet: {l: [220, 240], r: [240, 220]}}
+  - {type: dashes, pts: [[100, 470], [200, 260], [310, 200], [440, 260], [520, 470]], col: gold}
+---
+id: deplete
+chain: 把满的倒掉 → 一点不剩 → 耗尽
+idea: 倒过来的桶只滴下最后一滴，旁边的电量格空了
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: jug, at: [260, 220], scale: 1.6, ang: 160, level: 0}
+  - {type: drop, at: [270, 360], scale: 0.3, col: sky}
+  - {type: box, at: [400, 300], size: [100, 160], depth: 0, faces: {front: null}}
+  - {type: wash, pts: [[404, 440], [496, 440], [496, 456], [404, 456]], col: red, opacity: 0.8}
+---
+id: complement
+chain: 把空缺填满 → 两半合成一整个 → 补充；补足物
+idea: 缺了一角的圆，另一块正好嵌进去补完整
+items:
+  - {type: poly, pts: [[300, 300], [300, 160], [380, 180], [430, 240], [440, 300], [420, 380], [360, 430], [300, 440], [230, 420], [180, 370], [160, 300]], fill: gold, opacity: 0.5}
+  - {type: poly, pts: [[290, 290], [150, 290], [170, 220], [220, 170], [290, 150]], fill: red, opacity: 0.5}
+  - {type: arrow, pts: [[100, 140], [170, 200]], col: red, w: 5}
+---
+id: transcend
+chain: 翻越过去 → 站到更高处 → 超越
+idea: 人登上墙顶，一步跨过高墙，前方是升起的太阳
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: blocks, at: [220, 480], size: [60, 50], cells: [[0,0],[1,0],[0,1],[1,1],[0,2],[1,2],[0,3],[1,3],[0,4],[1,4]], cols: [gold]}
+  - {type: person, hip: [280, 150], face: right, lean: 10, mood: happy, hands: {r: [360, 90], l: [220, 120]}, feet: {l: [250, 230], r: [330, 210]}, scarf: red}
+  - {type: sun, at: [480, 330], scale: 1.0, half: true}
+  - {type: dashes, pts: [[80, 470], [150, 260], [270, 220]], col: red, head: 12}
+---
+id: decay
+chain: 往下落 → 一天天烂下去 → 腐烂；衰退
+idea: 树上的苹果掉到地上，慢慢发黑腐烂，苍蝇绕着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [170, 300], scale: 1.6, fruit: [[-30, -40], [20, -60], [30, -20]]}
+  - {type: dashes, pts: [[260, 240], [300, 340], [330, 430]], col: red, head: 12}
+  - {type: ball, at: [380, 448], r: 22, col: red}
+  - {type: ball, at: [460, 450], r: 22, col: ink, opacity: 0.6}
+  - {type: orbit, at: [460, 420], rx: 30, ry: 16, col: ink}
+---
+id: concise
+chain: 把多余的都砍掉 → 只留要紧的 → 简明的
+idea: 剪刀把长长的纸条剪短，只留一小段
+items:
+  - {type: paper, at: [160, 300], scale: 1.4, lines: 3}
+  - {type: scissors, at: [270, 300], scale: 1.0, ang: 0}
+  - {type: dashes, pts: [[250, 200], [250, 420]], col: red}
+  - {type: poly, pts: [[300, 230], [540, 230], [540, 370], [300, 370]], fill: null, opacity: 0.2}
+  - {type: line, pts: [[300, 230], [540, 370]], w: 4, col: red}
+  - {type: line, pts: [[540, 230], [300, 370]], w: 4, col: red}
+---
+id: reclaim
+chain: 喊着要回来 → 又拿回手里 → 收回；开垦
+idea: 人朝远处喊，被拿走的旗子沿虚线回到他手里
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 380], face: right, mood: shout, hands: {r: [210, 280], l: [110, 420]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: flag, at: "@p.hand_r+[20,-40]", scale: 0.6, col: red}
+  - {type: sound, at: [230, 230], ang: 0, n: 3, r0: 20, step: 18, col: red}
+  - {type: dashes, pts: [[500, 300], [400, 180], [260, 200]], col: red, head: 14}
+  - {type: flag, at: [510, 340], scale: 0.6, col: null}
+---
+id: confide
+chain: 完全信任才说出口 → 把秘密交给你 → 吐露；倾诉
+idea: 一个人在朋友耳边说悄悄话，中间飘着一颗心
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: person, name: a, hip: [240, 380], lean: 14, face: right, mood: calm, hands: {r: [290, 250], l: [200, 420]}, feet: {l: [220, 466], r: [260, 466]}}
+  - {type: person, hip: [370, 380], face: left, mood: happy, feet: {l: [350, 466], r: [390, 466]}}
+  - {type: heart, at: [300, 160], r: 24}
+  - {type: lock, at: [440, 150], scale: 0.5, open: true}
+---
+id: deflect
+chain: 让它弯开 → 改了方向 → 偏转；转移
+idea: 飞来的球碰到斜板，拐弯飞向一边
+items:
+  - {type: dashes, pts: [[60, 140], [300, 300]], col: ink}
+  - {type: dashes, pts: [[300, 300], [500, 160]], col: red, head: 14}
+  - {type: line, pts: [[210, 340], [390, 300]], w: 9}
+  - {type: ball, at: [510, 150], r: 22, col: red}
+  - {type: motion, at: [460, 190], ang: 210, n: 3, len: 20, gap: 10}
+  - {type: effort, at: [300, 320], r: 20, angles: [-120, -90, -60], len: 12, col: gold}
+---
+id: adhere
+chain: 紧紧粘到上面 → 一步不离 → 粘附；遵守
+idea: 人的脚粘在一条画好的线上，一步步沿线走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 472], [540, 472]], w: 8, col: red}
+  - {type: person, hip: [300, 380], face: right, mood: calm, hands: {r: [340, 420], l: [260, 420]}, feet: {l: [280, 470], r: [330, 470]}}
+  - {type: drops, pts: [[280, 480], [330, 480]], scale: 0.3, col: gold}
+  - {type: book, at: [140, 200], scale: 0.9}
+---
+id: coherent
+chain: 彼此粘得紧 → 一节扣一节 → 连贯的；有条理的
+idea: 一串环环相扣的链条，从左到右连成一线
+items:
+  - {type: chain, a: [60, 300], b: [540, 300], n: 9}
+  - {type: arrow, pts: [[100, 400], [500, 400]], col: red, w: 5}
+---
+id: inherent
+chain: 天生粘在里面 → 拿不出来 → 固有的
+idea: 剖开的桃子里，桃核本来就在中心
+items:
+  - {type: ball, at: [300, 300], r: 140, col: gold}
+  - {type: nut, at: [300, 300], scale: 1.4}
+  - {type: knife, at: [480, 140], scale: 0.9, ang: 135}
+  - {type: sprout, at: [320, 140], scale: 0.6, stage: 1}
+---
+id: impede
+chain: 把脚套进绳子里 → 迈不开步 → 阻碍
+idea: 一个人的脚被绳子缠住，往前走得很吃力
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], lean: 20, face: right, mood: strain, hands: {r: [380, 320], l: [230, 330]}, feet: {l: [260, 466], r: [340, 466]}}
+  - {type: rope, pts: [[260, 450], [300, 470], [340, 450], [300, 440], [260, 460]], thick: 5, col: red}
+  - {type: rope, pts: [[260, 460], [180, 470], [100, 460]], thick: 5, col: red}
+  - {type: stake, at: [90, 440], scale: 0.6}
+---
+id: saturate
+chain: 灌到足够满 → 再也吸不进 → 使饱和；浸透
+idea: 海绵吸满了水，还在往下滴，倒进的水已经溢出
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: sponge, at: [300, 340], scale: 2.0}
+  - {type: cloud, at: [300, 110], scale: 1.0, rain: true}
+  - {type: drops, pts: [[230, 430], [300, 450], [370, 430]], scale: 0.35}
+  - {type: wash, pts: [[160, 470], [440, 470], [430, 490], [170, 490]], col: sky, opacity: 0.5}
+---
+id: contagious
+chain: 碰一下就染上 → 一个传一个 → 传染的
+idea: 一排人手搭肩，红点从第一个传到最后一个
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [110, 380], scale: 0.8, face: right, mood: sad, hands: {r: [200, 320], l: [80, 420]}, feet: {l: [96, 466], r: [124, 466]}, head_wash: red}
+  - {type: person, hip: [240, 380], scale: 0.8, face: right, mood: sad, hands: {r: [330, 320], l: [210, 420]}, feet: {l: [226, 466], r: [254, 466]}, head_wash: red}
+  - {type: person, hip: [370, 380], scale: 0.8, face: right, mood: surprise, hands: {r: [460, 320], l: [340, 420]}, feet: {l: [356, 466], r: [384, 466]}, head_wash: red}
+  - {type: person, hip: [500, 380], scale: 0.8, face: left, mood: calm, feet: {l: [486, 466], r: [514, 466]}}
+  - {type: dashes, pts: [[120, 180], [250, 160], [380, 180], [480, 200]], col: red, head: 12}
+---
+id: retort
+chain: 把话扭回去 → 立刻顶回来 → 反驳
+idea: 对方的话（箭头）刚到，就被拧个弯原路射回去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [110, 380], face: right, mood: shout, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: person, hip: [490, 380], face: left, mood: angry, hands: {r: [400, 300], l: [520, 420]}, feet: {l: [470, 466], r: [510, 466]}}
+  - {type: bubble, at: [230, 160], rx: 60, ry: 40, kind: speech, tail: [150, 230], fill: gold, dots: [[210, 160], [230, 160], [250, 160]]}
+  - {type: bold_arrow, pts: [[180, 260], [380, 260], [420, 320], [380, 360], [200, 360]], width: 14, col: red}
+---
+id: redundant
+chain: 浪一遍遍重复涌来 → 多出来了 → 多余的；被裁员的
+idea: 只需一把椅子，却挤着三把，多出的被推到一边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [200, 410], scale: 1.0}
+  - {type: chair, at: [320, 410], scale: 1.0}
+  - {type: chair, at: [460, 410], scale: 1.0, ang: 20}
+  - {type: person, hip: [206, 380], face: right, mood: calm, hands: {r: [250, 370], l: [240, 380]}, feet: {l: [270, 466], r: [286, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: arrow, pts: [[400, 300], [520, 300]], col: red, w: 5}
+---
+id: inundate
+chain: 浪冲进来 → 一下子淹满 → 淹没；使应接不暇
+idea: 大浪冲进屋门，桌上的信件被冲得到处都是
+items:
+  - {type: wave, at: [180, 260], scale: 2.4}
+  - {type: house, at: [430, 466], scale: 1.6}
+  - {type: water, y: 440, x: [40, 560], rows: 3, gap: 16}
+  - {type: envelope, at: [300, 390], scale: 0.6}
+  - {type: envelope, at: [380, 360], scale: 0.6, ang: 20}
+  - {type: envelope, at: [250, 330], scale: 0.6, ang: -20}
+---
+id: evacuate
+chain: 把人清空出去 → 屋里一个不剩 → 疏散；撤离
+idea: 一群人顺着箭头从房子里快步撤到安全处
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [130, 466], scale: 1.8}
+  - {type: fire, at: [130, 220], scale: 0.6}
+  - {type: crowd, at: [400, 420], scale: 0.8, n: 4, rows: 1, gap: 50}
+  - {type: bold_arrow, pts: [[230, 300], [500, 300]], width: 18, col: red}
+---
+id: vanish
+chain: 变得空了 → 一点点淡去 → 消失
+idea: 一个人从实到虚，渐渐只剩虚线轮廓
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [120, 380], scale: 0.9, face: right, mood: calm, feet: {l: [104, 466], r: [136, 466]}}
+  - {type: dashes, pts: [[300, 230], [300, 380]], col: ink}
+  - {type: dashes, pts: [[300, 380], [280, 466]], col: ink}
+  - {type: dashes, pts: [[300, 380], [320, 466]], col: ink}
+  - {type: ringshape, at: [300, 210], r: 22, opacity: 0.2}
+  - {type: motion, at: [430, 300], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: star, at: [480, 220], r: 10, col: gold}
+---
+id: deprive
+chain: 把属于你的拿掉 → 手里空了 → 剥夺
+idea: 一只大手从孩子手里夺走了面包
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [200, 400], scale: 0.8, face: right, mood: sad, hands: {r: [260, 340], l: [170, 430]}, feet: {l: [186, 466], r: [214, 466]}}
+  - {type: bread, at: [400, 220], scale: 0.9}
+  - {type: hand, at: [470, 180], scale: 1.1, ang: -100, curl: 0.6}
+  - {type: dashes, pts: [[280, 330], [370, 240]], col: red, head: 12}

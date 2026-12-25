@@ -1,0 +1,11 @@
+id: residue
+kind: word
+root: sed
+chain: 留在原地坐着的东西 → 倒完还剩一层 → 残留物
+idea: 杯子倒空了，杯底还沉着一层渣
+items:
+  - {type: ground, y: 480, x: [80, 520]}
+  - {type: cup, at: [300, 380], scale: 2.4}
+  - {type: wash, pts: [[230, 440], [370, 440], [366, 460], [234, 460]], col: ink, opacity: 0.45}
+  - {type: drops, pts: [[260, 445], [300, 448], [340, 444]], scale: 0.2, col: ink}
+  - {type: magnifier, at: [460, 220], scale: 0.9}
