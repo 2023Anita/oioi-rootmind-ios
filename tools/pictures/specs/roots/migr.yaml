@@ -1,0 +1,15 @@
+id: migr
+kind: root
+meaning: 迁移
+gloss: move, wander
+idea: 一群鸟排成人字形，飞往远方——迁移
+items:
+  - {type: bird, at: [470, 150], scale: 1.4}
+  - {type: bird, at: [420, 120], scale: 1.2}
+  - {type: bird, at: [370, 92], scale: 1.0}
+  - {type: bird, at: [420, 182], scale: 1.2}
+  - {type: bird, at: [370, 212], scale: 1.0}
+  - {type: bird, at: [320, 240], scale: 0.9}
+  - {type: dashes, pts: [[80, 400], [250, 300], [520, 140]], w: 3, col: red, head: 14}
+  - {type: mountain, at: [160, 470], scale: 0.9}
+  - {type: sun, at: [500, 420], scale: 0.6}

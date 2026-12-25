@@ -1,0 +1,11 @@
+id: mane
+kind: root
+meaning: 停留
+gloss: stay, remain
+idea: 船抛下锚，稳稳停留在原地
+items:
+  - {type: boat, at: [300, 270], scale: 1.5}
+  - {type: water, y: 330, x: [60, 540], rows: 3, col: sky}
+  - {type: chain, a: [220, 312], b: [220, 440], n: 6}
+  - {type: anchor, at: [220, 470], scale: 0.9}
+  - {type: line, pts: [[60, 520], [540, 520]], w: 3}

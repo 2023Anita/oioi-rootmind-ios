@@ -1,0 +1,15 @@
+id: stinct
+kind: root
+meaning: 刺；标记
+gloss: prick, mark off
+idea: 尖棍在一排球里刺出一个红点，把它标记、区分出来
+items:
+  - {type: ground, y: 430, x: [60, 540]}
+  - {type: ball, at: [120, 400], r: 28, col: gold}
+  - {type: ball, at: [200, 400], r: 28, col: gold}
+  - {type: ball, at: [280, 400], r: 28, col: gold}
+  - {type: ball, at: [360, 400], r: 28, col: gold}
+  - {type: ball, at: [440, 400], r: 28, col: gold}
+  - {type: ball, at: [280, 388], r: 8, col: red}
+  - {type: stake, at: [280, 302], scale: 1.0}
+  - {type: effort, at: [280, 388], r: 20, angles: [-160, -120, -60, -20], len: 12}

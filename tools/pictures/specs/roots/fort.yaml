@@ -1,0 +1,8 @@
+id: fort
+kind: root
+meaning: 强
+gloss: strong
+idea: 一座城墙高耸的坚固城堡——强
+items:
+  - {type: ground, y: 464, x: [40, 560], shadows: [[300, 160]]}
+  - {type: castle, at: [300, 330], scale: 2.2}

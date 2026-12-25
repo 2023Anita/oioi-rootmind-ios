@@ -1,0 +1,11 @@
+id: sper
+kind: root
+meaning: 希望
+gloss: hope
+idea: 雨后出现彩虹，人抬头望着——希望
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[90, 30]]}
+  - {type: rainbow, at: [360, 470], scale: 2.0}
+  - {type: cloud, at: [150, 130], scale: 1.0}
+  - {type: sun, at: [500, 110], scale: 0.55}
+  - {type: person, hip: [90, 378], scale: 0.8, face: right, look: -25, mood: happy, hands: {l: [100, 330], r: [110, 330]}, feet: {l: [80, 468], r: [104, 468]}, bend: {l_arm: 1, r_arm: 1}, scarf: red}

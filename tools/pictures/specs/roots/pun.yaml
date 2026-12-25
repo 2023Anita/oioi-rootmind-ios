@@ -1,0 +1,12 @@
+id: pun
+kind: root
+meaning: 惩罚
+gloss: punish, penalty
+idea: 做错事的孩子被罚面壁，大人生气地指着
+items:
+  - {type: poly, pts: [[480, 120], [560, 90], [560, 500], [480, 470]], fill: gold, opacity: 0.25}
+  - {type: line, pts: [[480, 120], [480, 470]], w: 5}
+  - {type: ground, y: 470, x: [40, 480], shadows: [[180, 45], [440, 25]]}
+  - {type: person, hip: [440, 398], scale: 0.62, face: right, mood: sad, feet: {l: [430, 466], r: [454, 466]}}
+  - {type: person, hip: [180, 356], face: right, mood: angry, hands: {r: [246, 224], l: [150, 420]}, feet: {l: [150, 466], r: [212, 466]}, bend: {r_arm: 1}}
+  - {type: effort, at: [250, 210], r: 16, angles: [-120, -60, 0], len: 12, col: red}

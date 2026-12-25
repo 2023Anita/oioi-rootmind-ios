@@ -1,0 +1,14 @@
+id: terra
+kind: root
+meaning: 土地
+gloss: earth, land
+idea: 一片土地：地面上有山和树，地下是土壤和种子
+items:
+  - {type: mountain, at: [430, 250], scale: 0.9}
+  - {type: tree, at: [150, 240], scale: 0.8}
+  - {type: wash, pts: [[60, 302], [540, 302], [530, 500], [70, 500]], col: gold, opacity: 0.4}
+  - {type: line, pts: [[60, 300], [540, 300]], w: 5}
+  - {type: pile, at: [180, 480], rows: 2, r: 10, col: ink}
+  - {type: pile, at: [430, 470], rows: 1, r: 10, col: ink}
+  - {type: sprout, at: [300, 290], scale: 1.0, stage: 1, seed: false}
+  - {type: line, pts: [[300, 304], [292, 340], [306, 380]], w: 3}

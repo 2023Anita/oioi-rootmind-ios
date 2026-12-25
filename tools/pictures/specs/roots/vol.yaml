@@ -1,0 +1,10 @@
+id: vol
+kind: root
+meaning: 意愿
+gloss: wish, will
+idea: 一个人双手合十，心里想要那颗星星——意愿
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[230, 60]]}
+  - {type: person, hip: [230, 380], face: front, mood: happy, hands: {l: [222, 320], r: [240, 320]}, feet: {l: [208, 490], r: [254, 490]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: bubble, at: [420, 170], rx: 96, ry: 76, kind: thought, tail: [270, 250], fill: gold}
+  - {type: star, at: [420, 170], r: 40, sparkle: false}

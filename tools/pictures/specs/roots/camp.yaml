@@ -1,0 +1,12 @@
+id: camp
+kind: root
+meaning: 田野；战场
+gloss: field
+idea: 一片开阔的田野，上面扎着帐篷、插着旗
+items:
+  - {type: wash, pts: [[40, 342], [560, 342], [550, 480], [50, 480]], col: sage, opacity: 0.25}
+  - {type: line, pts: [[40, 340], [560, 340]], w: 3}
+  - {type: tent, at: [190, 380], scale: 1.4}
+  - {type: grass, at: [330, 440], n: 6, gap: 36, h: 26}
+  - {type: flag, at: [480, 330], scale: 1.1}
+  - {type: sun, at: [470, 120], scale: 0.6}

@@ -1,0 +1,10 @@
+id: gest
+kind: root
+meaning: 携带；做
+gloss: carry, bring
+idea: 一个人头顶着罐子往前走——携带
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50]]}
+  - {type: pot, at: [262, 176], scale: 0.8, col: gold}
+  - {type: person, hip: [260, 356], face: right, mood: calm, hands: {l: [236, 208], r: [286, 206]}, feet: {l: [222, 466], r: [304, 466]}, bend: {l_arm: -1, r_arm: 1}, scarf: red}
+  - {type: arrow, pts: [[400, 380], [460, 376], [530, 380]], w: 5}

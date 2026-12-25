@@ -1,0 +1,10 @@
+id: vot
+kind: root
+meaning: 发誓；投票
+gloss: vow
+idea: 一个人把选票投进票箱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[270, 45], [390, 70]]}
+  - {type: ballot, at: [390, 404], scale: 1.4}
+  - {type: person, hip: [270, 356], face: right, mood: calm, hands: {r: [352, 320], l: [240, 420]}, feet: {l: [240, 466], r: [300, 466]}, scarf: red}
+  - {type: arrow, pts: [[470, 250], [470, 330]], w: 5}

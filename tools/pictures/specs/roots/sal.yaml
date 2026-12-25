@@ -1,0 +1,12 @@
+id: sal
+kind: root
+meaning: 跳
+gloss: leap
+idea: 一个人纵身跳过栏杆
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: line, pts: [[268, 470], [268, 400]], w: 5}
+  - {type: line, pts: [[332, 470], [332, 400]], w: 5}
+  - {type: line, pts: [[256, 400], [344, 400]], w: 6, col: red}
+  - {type: dashes, pts: [[80, 470], [180, 330], [300, 280], [420, 330], [520, 470]], w: 3, head: 12}
+  - {type: person, hip: [300, 250], lean: 20, face: right, mood: happy, hands: {l: [350, 160], r: [250, 170]}, feet: {l: [216, 300], r: [386, 290]}, scarf: red}

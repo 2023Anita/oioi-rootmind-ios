@@ -1,0 +1,12 @@
+id: riv
+kind: root
+meaning: 溪流
+gloss: stream
+idea: 一条小溪弯弯流过草地
+items:
+  - {type: wash, pts: [[60, 170], [540, 170], [540, 510], [60, 510]], col: sage, opacity: 0.2}
+  - {type: river, from: [60, 180], to: [540, 470], w0: 26, w1: 56, bend: 50}
+  - {type: grass, at: [90, 420], n: 4, gap: 30, h: 22}
+  - {type: grass, at: [400, 220], n: 4, gap: 30, h: 22}
+  - {type: stone, at: [430, 330], r: 16}
+  - {type: stone, at: [180, 300], r: 12}

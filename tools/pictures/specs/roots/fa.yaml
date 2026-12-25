@@ -1,0 +1,13 @@
+id: fa
+kind: root
+meaning: 说
+gloss: speak
+idea: 拄拐的老人给孩子讲故事——说
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [420, 30]]}
+  - {type: person, name: o, hip: [200, 356], lean: 6, face: right, mood: happy, beard: true, hands: {l: [168, 392], r: [240, 330]}, feet: {l: [176, 466], r: [232, 466]}}
+  - {type: cane, at: [168, 392], to: [156, 470]}
+  - {type: person, hip: [420, 398], scale: 0.62, face: left, mood: surprise, feet: {l: [430, 466], r: [406, 466]}}
+  - {type: bubble, at: [340, 170], rx: 100, ry: 62, kind: speech, tail: [250, 230], fill: gold}
+  - {type: moon, at: [300, 172], scale: 0.45}
+  - {type: star, at: [370, 168], r: 18, sparkle: false}

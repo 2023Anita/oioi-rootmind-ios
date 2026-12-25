@@ -1,0 +1,13 @@
+id: bat
+kind: root
+meaning: 打
+gloss: beat
+idea: 一个人举起鼓槌用力敲鼓
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [390, 70]]}
+  - {type: drum, at: [390, 412], scale: 1.3}
+  - {type: person, hip: [220, 356], lean: 8, face: right, mood: strain, hands: {r: [290, 254], l: [200, 410]}, feet: {l: [186, 466], r: [252, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: line, pts: [[284, 250], [374, 330]], w: 5}
+  - {type: ball, at: [376, 334], r: 9, col: red}
+  - {type: effort, at: [390, 374], r: 30, angles: [-150, -110, -70, -30], len: 16}
+  - {type: sound, at: [440, 360], ang: -20, span: 60, n: 2, r0: 40, step: 26, w: 4.5}

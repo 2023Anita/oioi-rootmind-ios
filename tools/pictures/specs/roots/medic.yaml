@@ -1,0 +1,9 @@
+id: medic
+kind: root
+meaning: 治疗
+gloss: heal
+idea: 药瓶和绷带——治疗
+items:
+  - {type: bottle, at: [190, 320], scale: 1.8}
+  - {type: bandage, at: [410, 350], scale: 1.6, ang: -30}
+  - {type: heart, at: [430, 180], r: 26}

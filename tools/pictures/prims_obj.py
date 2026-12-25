@@ -1995,3 +1995,60 @@ def lever(cv, it):
     o.dot((0, -30), 5)
     gear(cv, {"at": tf([(26, 14)], o.at, o.s, o.ang, o.flip)[0], "scale": o.s * 0.45, "col": "red"})
     ring(o, (-30, 14), 8, 0.6, fill="ink", op=0.5)
+
+
+@prim("drum")
+def drum(cv, it):
+    o = O(cv, it)
+    o.fill([(-50, -30), (50, -30), (50, 40), (-50, 40)], col=o.col or "red", op=0.5, smooth=False)
+    o.fill(C((0, -30), 50, 0, 340, 20, 14)[:-1], col="paper", op=0.9)
+    o.ink(C((0, -30), 50, -5, 365, 30, 14), 1.0, smooth=False, overshoot=0)
+    o.ink([(-50, -30), (-50, 40)], 1.0)
+    o.ink([(50, -30), (50, 40)], 1.0)
+    o.ink(C((0, 40), 50, 0, 180, 16, 14), 1.0, overshoot=0)
+    for x0, x1 in ((-50, -16), (-16, 18), (18, 50)):
+        o.ink([(x0, -24), ((x0 + x1) / 2, 44), (x1, -24)], 0.45, smooth=False)
+
+
+@prim("anchor")
+def anchor(cv, it):
+    o = O(cv, it)
+    ring(o, (0, -50), 9, 0.9)
+    o.ink([(0, -41), (0, 46)], 1.2)
+    o.ink([(-22, -26), (22, -26)], 1.0)
+    o.ink(C((0, 10), 40, 20, 160, 14), 1.2, overshoot=0)
+    for sg in (-1, 1):
+        tip = add((0, 10), unit(90 - sg * 70), 40)
+        o.ink([tip, add(tip, (sg * 12, -8))], 0.9, overshoot=0)
+
+
+@prim("castle")
+def castle(cv, it):
+    o = O(cv, it)
+    wall = [(-70, 60), (-70, -10), (70, -10), (70, 60)]
+    o.fill(wall + [(-70, 60)], col="gold", op=0.45, smooth=False)
+    o.ink(wall, smooth=False)
+    o.ink([(-90, 60), (90, 60)], 1.0)
+    for tx in (-80, 80):
+        t = [(tx - 18, 60), (tx - 18, -50), (tx + 18, -50), (tx + 18, 60)]
+        o.fill(t, col="gold", op=0.6, smooth=False)
+        o.ink(t, smooth=False)
+        crn = [(tx - 18, -50), (tx - 18, -62), (tx - 8, -62), (tx - 8, -54), (tx + 2, -54), (tx + 2, -62), (tx + 12, -62), (tx + 12, -54), (tx + 18, -54), (tx + 18, -50)]
+        o.ink(crn, 0.8, smooth=False)
+    xs = list(range(-62, 63, 16))
+    for x in xs:
+        o.ink([(x, -10), (x, -20), (x + 8, -20), (x + 8, -10)], 0.7, smooth=False, overshoot=0)
+    gate = [(-18, 60), (-18, 20)] + C((0, 20), 18, 180, 360, 10) + [(18, 60)]
+    o.fill(gate, col="ink", op=0.5)
+    o.ink(gate, 0.9)
+    flag(cv, {"at": tf([(80, -90)], o.at, o.s, o.ang, o.flip)[0], "scale": o.s * 0.5})
+
+
+@prim("rainbow")
+def rainbow(cv, it):
+    o = O(cv, it)
+    for r, col in ((100, "red"), (86, "gold"), (72, "sage"), (58, "sky")):
+        band = C((0, 0), r, 180, 360, 30) + C((0, 0), r - 13, 360, 180, 30)
+        o.fill(band, col=col, op=0.6, smooth=False)
+    o.ink(C((0, 0), 100, 180, 360, 30), 0.7, overshoot=0)
+    o.ink(C((0, 0), 45, 180, 360, 20), 0.5, overshoot=0)

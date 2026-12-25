@@ -1,0 +1,13 @@
+id: surg
+kind: root
+meaning: 升起；涌起
+gloss: rise
+idea: 泉水从地下向上涌起喷出
+items:
+  - {type: wash, pts: [[170, 420], [300, 400], [430, 420], [300, 444]], col: sky, opacity: 0.5}
+  - {type: line, pts: [[60, 422], [540, 422]], w: 4}
+  - {type: line, pts: [[300, 420], [298, 300], [300, 170]], w: 7, col: sky}
+  - {type: line, pts: [[296, 420], [290, 270], [240, 210], [200, 250]], w: 5, col: sky}
+  - {type: line, pts: [[304, 420], [310, 270], [360, 210], [400, 250]], w: 5, col: sky}
+  - {type: drops, pts: [[190, 300], [410, 300], [250, 160], [350, 160]], scale: 0.35}
+  - {type: arrow, pts: [[480, 380], [480, 220]], w: 5}

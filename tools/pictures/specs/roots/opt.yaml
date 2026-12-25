@@ -1,0 +1,12 @@
+id: opt
+kind: root
+meaning: 选择
+gloss: choose
+idea: 面前两扇门，这个人指着其中一扇——选择
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40]]}
+  - {type: door, at: [210, 270], size: [110, 200], open: 0, col: gold}
+  - {type: door, at: [390, 270], size: [110, 200], open: 0, col: red}
+  - {type: person, hip: [110, 356], face: right, mood: happy, hands: {r: [190, 290], l: [90, 420]}, feet: {l: [80, 466], r: [140, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: dashes, pts: [[200, 250], [300, 200], [400, 230]], w: 3, col: red, head: 12}
+  - {type: line, pts: [[420, 180], [442, 206], [480, 150]], w: 7, col: red, smooth: false}

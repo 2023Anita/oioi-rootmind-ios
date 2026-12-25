@@ -1,0 +1,12 @@
+id: hered
+kind: root
+meaning: 继承人
+gloss: heir
+idea: 年老的父亲把王冠传给年轻的继承人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [420, 45]]}
+  - {type: person, hip: [180, 356], lean: 8, face: right, mood: happy, beard: true, hands: {r: [282, 290], l: [150, 400]}, feet: {l: [150, 466], r: [212, 466]}}
+  - {type: cane, at: [150, 400], to: [140, 470]}
+  - {type: crown, at: [300, 276], scale: 0.6}
+  - {type: person, hip: [420, 356], face: left, mood: happy, hands: {r: [322, 290], l: [440, 420]}, feet: {l: [450, 466], r: [390, 466]}, scarf: red}
+  - {type: arrow, pts: [[250, 190], [300, 176], [360, 190]], w: 5}

@@ -1,0 +1,10 @@
+id: it
+kind: root
+meaning: 走
+gloss: go
+idea: 一个人沿着路往远处走去
+items:
+  - {type: path, near: [140, 460, 590], far: [300, 200], center: false}
+  - {type: footprints, pts: [[300, 590], [300, 440]], n: 3, scale: 0.6, gap: 10}
+  - {type: person, hip: [300, 330], scale: 0.8, face: back, mood: calm, hands: {l: [278, 380], r: [324, 384]}, feet: {l: [290, 420], r: [312, 414]}, scarf: red}
+  - {type: arrow, pts: [[420, 380], [380, 300], [340, 240]], w: 5}

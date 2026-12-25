@@ -1,0 +1,10 @@
+id: ess
+kind: root
+meaning: 存在；是
+gloss: be
+idea: 一个人就站在这里——存在、是
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 70]]}
+  - {type: person, hip: [300, 380], face: front, mood: calm, hands: {l: [262, 440], r: [338, 440]}, feet: {l: [278, 490], r: [322, 490]}, scarf: red}
+  - {type: pin, at: [300, 220], scale: 1.0}
+  - {type: dashes, pts: [[180, 500], [240, 520], [360, 520], [420, 500]], w: 2.6}

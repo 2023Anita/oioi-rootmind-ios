@@ -1,0 +1,10 @@
+id: ment
+kind: root
+meaning: 心智
+gloss: mind
+idea: 侧脸的头里有一个大脑在思考——心智
+items:
+  - {type: profile_head, at: [280, 310], scale: 1.6}
+  - {type: brain, at: [236, 246], scale: 0.95}
+  - {type: gear, at: [440, 160], scale: 0.6}
+  - {type: gear, at: [490, 210], scale: 0.4, col: red, teeth: 8}

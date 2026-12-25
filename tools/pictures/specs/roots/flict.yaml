@@ -1,0 +1,10 @@
+id: flict
+kind: root
+meaning: 打击
+gloss: strike
+idea: 两把剑交锋撞在一起，迸出火花——打击
+items:
+  - {type: sword, at: [255, 305], scale: 1.6, ang: -45}
+  - {type: sword, at: [345, 305], scale: 1.6, ang: -135, flip: true}
+  - {type: effort, at: [300, 260], r: 26, angles: [-150, -120, -90, -60, -30], len: 20, col: gold}
+  - {type: star_sky, pts: [[250, 200], [360, 190]], r: 9}

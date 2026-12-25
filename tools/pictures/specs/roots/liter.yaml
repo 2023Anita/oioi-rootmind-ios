@@ -1,0 +1,9 @@
+id: liter
+kind: root
+meaning: 字母
+gloss: letter
+idea: 一封写满字迹的信和羽毛笔——字母、文字（画面里不画真实文字）
+items:
+  - {type: paper, at: [260, 320], scale: 2.4, lines: 6, ang: -4}
+  - {type: envelope, at: [450, 180], scale: 1.1, ang: 12}
+  - {type: pen, at: [430, 340], scale: 1.4, ang: 30}

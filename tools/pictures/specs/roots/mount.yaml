@@ -1,0 +1,9 @@
+id: mount
+kind: root
+meaning: 山；登上
+gloss: mountain, climb
+idea: 一个人往高山上爬，山顶插着旗——山、登上
+items:
+  - {type: mountain, at: [330, 330], scale: 3.0, flag: true}
+  - {type: person, hip: [300, 232], scale: 0.6, lean: 25, face: right, mood: strain, hands: {r: [330, 198], l: [320, 216]}, feet: {l: [292, 296], r: [322, 262]}, scarf: red}
+  - {type: arrow, pts: [[180, 220], [230, 150], [300, 110]], w: 5}

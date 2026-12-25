@@ -1,0 +1,11 @@
+id: mir
+kind: root
+meaning: 惊奇
+gloss: wonder
+idea: 一个人举起双手，惊奇地望着闪亮的东西
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[260, 60]]}
+  - {type: person, hip: [260, 380], face: right, look: -15, mood: surprise, hands: {l: [210, 240], r: [312, 236]}, feet: {l: [230, 490], r: [292, 490]}, bend: {l_arm: 1, r_arm: 1}, scarf: red}
+  - {type: star, at: [450, 170], r: 46}
+  - {type: effort, at: [450, 170], r: 66, angles: [-160, -110, -60, -10, 40, 90, 140], len: 18, col: gold}
+  - {type: effort, at: [262, 230], r: 30, angles: [-150, -90, -30], len: 12}

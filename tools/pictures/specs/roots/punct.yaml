@@ -1,0 +1,10 @@
+id: punct
+kind: root
+meaning: 刺；点
+gloss: prick, point
+idea: 针尖往纸上一刺，戳出一个点
+items:
+  - {type: paper, at: [300, 340], scale: 2.3, lines: 0}
+  - {type: ball, at: [300, 380], r: 13, col: red}
+  - {type: thread, pts: [[500, 110], [440, 160], [380, 250], [318, 350]], col: red}
+  - {type: effort, at: [300, 380], r: 26, angles: [-160, -120, -60, -20, 30, 150], len: 14}

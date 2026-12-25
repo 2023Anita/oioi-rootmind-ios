@@ -1,0 +1,12 @@
+id: lax
+kind: root
+meaning: 松开
+gloss: loosen
+idea: 绷紧的绳子被放松，软软地垂了下来
+items:
+  - {type: ground, y: 470, x: [60, 540]}
+  - {type: line, pts: [[120, 466], [120, 250]], w: 7}
+  - {type: line, pts: [[480, 466], [480, 250]], w: 7}
+  - {type: dashes, pts: [[124, 264], [476, 264]], w: 2.6}
+  - {type: rope, pts: [[124, 266], [210, 370], [300, 410], [390, 370], [476, 266]], thick: 9}
+  - {type: arrow, pts: [[300, 290], [300, 370]], w: 5}

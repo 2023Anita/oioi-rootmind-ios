@@ -1,0 +1,13 @@
+id: put
+kind: root
+meaning: 计算；修剪；思考
+gloss: reckon, prune
+idea: 用刀修剪树枝，剪下的小枝掉下来——修剪（也引申为计算、思考）
+items:
+  - {type: ground, y: 466, x: [40, 560], shadows: [[220, 60]]}
+  - {type: tree, at: [220, 330], scale: 2.0}
+  - {type: line, pts: [[300, 250], [360, 236], [400, 214]], w: 5}
+  - {type: knife, at: [356, 200], scale: 0.9, ang: 110}
+  - {type: line, pts: [[420, 330], [452, 350], [480, 344]], w: 4.5}
+  - {type: wash, pts: [[452, 350], [470, 330], [484, 342]], col: sage, opacity: 0.7}
+  - {type: dashes, pts: [[410, 240], [430, 280], [440, 310]], w: 3, head: 11}

@@ -1,0 +1,9 @@
+id: norm
+kind: root
+meaning: 规矩；标准
+gloss: carpenter's square, rule
+idea: 木匠用直角尺卡住木板的角，看它是不是方正——规矩、标准
+items:
+  - {type: box, at: [150, 260], size: [230, 160], depth: 24, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: square_tool, at: [186, 360], scale: 1.5}
+  - {type: line, pts: [[460, 180], [482, 206], [520, 150]], w: 7, col: red, smooth: false}

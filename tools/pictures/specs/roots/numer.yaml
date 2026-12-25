@@ -1,0 +1,14 @@
+id: numer
+kind: root
+meaning: 数
+gloss: number
+idea: 一组组画道计数，一个、两个、三个——数
+items:
+  - {type: tally, at: [300, 180], scale: 2.0, n: 7}
+  - {type: ground, y: 420, x: [60, 540]}
+  - {type: ball, at: [120, 396], r: 20, col: red}
+  - {type: ball, at: [220, 396], r: 20, col: gold}
+  - {type: ball, at: [264, 396], r: 20, col: gold}
+  - {type: ball, at: [360, 396], r: 20}
+  - {type: ball, at: [404, 396], r: 20}
+  - {type: ball, at: [448, 396], r: 20}

@@ -1,0 +1,11 @@
+id: terror
+kind: root
+meaning: 恐吓
+gloss: frighten
+idea: 一只狼扑过来，人吓得往后缩——恐吓
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [420, 70]]}
+  - {type: wolf, at: [410, 420], scale: 1.6, flip: true}
+  - {type: person, hip: [160, 356], lean: -14, face: right, mood: surprise, hands: {r: [210, 236], l: [196, 252]}, feet: {l: [120, 466], r: [190, 466]}, bend: {r_arm: 1, l_arm: 1}}
+  - {type: effort, at: [140, 240], r: 34, angles: [-160, -120, -90], len: 14}
+  - {type: effort, at: [290, 390], r: 20, angles: [-150, 180, 150], len: 20, col: red}

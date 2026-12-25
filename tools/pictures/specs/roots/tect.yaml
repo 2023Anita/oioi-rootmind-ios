@@ -1,0 +1,10 @@
+id: tect
+kind: root
+meaning: 遮盖
+gloss: cover
+idea: 雨伞遮住下面的人，挡住了雨
+items:
+  - {type: ground, y: 516, x: [80, 520], shadows: [[300, 60]]}
+  - {type: cloud, at: [300, 64], scale: 1.8, dark: true, rain: true}
+  - {type: umbrella, at: [300, 252], scale: 1.6}
+  - {type: person, hip: [300, 400], face: front, mood: happy, hands: {r: [306, 340], l: [262, 460]}, feet: {l: [278, 512], r: [322, 512]}}

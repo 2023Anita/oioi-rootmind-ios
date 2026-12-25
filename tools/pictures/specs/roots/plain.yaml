@@ -1,0 +1,12 @@
+id: plain
+kind: root
+meaning: 捶胸哀诉
+gloss: beat the breast, lament
+idea: 一个人捶着胸口哭诉哀叹
+items:
+  - {type: ground, y: 494, x: [80, 520], shadows: [[300, 60]]}
+  - {type: person, hip: [300, 380], face: front, mood: sad, hands: {r: [306, 318], l: [262, 440]}, feet: {l: [278, 490], r: [322, 490]}, bend: {r_arm: -1}}
+  - {type: fist, at: [312, 318], scale: 0.4, ang: 180}
+  - {type: effort, at: [306, 318], r: 22, angles: [-30, 0, 30], len: 12}
+  - {type: sound, at: [330, 268], ang: -20, span: 60, n: 3, r0: 26, step: 24, w: 4.5}
+  - {type: sound, at: [270, 268], ang: 200, span: 60, n: 3, r0: 26, step: 24, w: 4.5}

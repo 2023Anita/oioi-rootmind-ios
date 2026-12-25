@@ -1,0 +1,15 @@
+id: sert
+kind: root
+meaning: 连接；排列
+gloss: join, put in a row
+idea: 一颗颗珠子串在线上排成一行——连接、排列
+items:
+  - {type: line, pts: [[80, 250], [300, 330], [520, 250]], w: 3, col: red}
+  - {type: ball, at: [120, 276], r: 22, col: gold}
+  - {type: ball, at: [170, 302], r: 22}
+  - {type: ball, at: [220, 319], r: 22, col: gold}
+  - {type: ball, at: [270, 328], r: 22}
+  - {type: ball, at: [330, 328], r: 22, col: gold}
+  - {type: ball, at: [380, 319], r: 22}
+  - {type: ball, at: [430, 302], r: 22, col: gold}
+  - {type: thread, pts: [[480, 276], [500, 266], [510, 258]], col: red}
