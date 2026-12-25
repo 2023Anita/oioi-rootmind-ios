@@ -1,0 +1,13 @@
+id: seduce
+kind: word
+root: duc
+chain: 领到一旁 → 用好处勾引走偏 → 引诱；吸引
+idea: 一个人举着闪亮的宝石，把路上的人往岔路小道引
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[40, 500], [560, 500]], w: 3}
+  - {type: dashes, pts: [[230, 500], [300, 540], [420, 560]], col: red, head: 10}
+  - {type: person, hip: [420, 380], face: left, mood: happy, hands: {r: [360, 300], l: [450, 420]}, feet: {l: [400, 466], r: [440, 466]}, hat: red}
+  - {type: gem, at: [340, 280], scale: 0.6, col: gold}
+  - {type: person, hip: [230, 390], scale: 0.8, face: right, mood: happy, feet: {l: [216, 466], r: [244, 466]}}
+  - {type: dashes, pts: [[260, 330], [330, 290]], col: red, head: 10}

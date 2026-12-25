@@ -1,0 +1,11 @@
+id: deference
+kind: word
+root: fer
+chain: 把决定权让给别人 → 退后一步请对方先 → 尊重；顺从
+idea: 门口一个人侧身鞠躬，伸手请老人先走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [420, 250], size: [110, 220], open: 0.8}
+  - {type: person, hip: [200, 380], lean: 30, face: right, mood: happy, hands: {r: [300, 360], l: [170, 400]}, feet: {l: [170, 466], r: [220, 466]}}
+  - {type: person, name: o, hip: [360, 380], face: right, mood: happy, hands: {r: [380, 420], l: [330, 420]}, feet: {l: [340, 466], r: [380, 466]}, beard: true}
+  - {type: cane, at: '@o.hand_r', to: [400, 468]}

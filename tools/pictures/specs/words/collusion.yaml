@@ -1,0 +1,13 @@
+id: collusion
+kind: word
+root: lud
+chain: 一起玩把戏 → 背地里串通 → 共谋；勾结
+idea: 两个人在桌下偷偷握手，桌上还装作互不认识
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [180, 300], size: [240, 30], depth: 0, faces: {front: gold}}
+  - {type: line, pts: [[200, 330], [200, 470]], w: 5}
+  - {type: line, pts: [[400, 330], [400, 470]], w: 5}
+  - {type: person, hip: [120, 380], face: left, mood: calm, hands: {r: [290, 400], l: [90, 420]}, feet: {l: [100, 466], r: [140, 466]}}
+  - {type: person, hip: [480, 380], face: right, mood: calm, hands: {r: [310, 400], l: [510, 420]}, feet: {l: [460, 466], r: [500, 466]}}
+  - {type: effort, at: [300, 400], r: 20, angles: [60, 90, 120], len: 12, col: red}

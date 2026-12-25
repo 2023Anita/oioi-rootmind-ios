@@ -1,0 +1,12 @@
+id: aversion
+kind: word
+root: vert
+chain: 转身离开 → 一看就想躲 → 厌恶
+idea: 人捂着鼻子转身走开，背后是冒着臭气的垃圾
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sack, at: [430, 410], scale: 1.3}
+  - {type: line, pts: [[410, 330], [430, 300], [410, 270], [430, 240]], w: 3, col: sage}
+  - {type: line, pts: [[450, 330], [470, 300], [450, 270]], w: 3, col: sage}
+  - {type: person, hip: [200, 380], face: left, look: 10, mood: sad, hands: {r: [180, 280], l: [160, 284]}, feet: {l: [180, 466], r: [220, 466]}}
+  - {type: bold_arrow, pts: [[270, 200], [160, 200]], width: 12, col: red}

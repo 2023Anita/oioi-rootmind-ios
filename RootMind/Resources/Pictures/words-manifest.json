@@ -5,7 +5,7 @@
   600,
   600
  ],
- "count": 214,
+ "count": 254,
  "note": "One hand-drawn picture per hard word, in rootmind-content.json order. chain = one-line 画面链 (本义画面 → 中间一步 → 今义, or 场景 → 含义 for rootless words) shown under the picture.",
  "words": [
   {
@@ -793,6 +793,13 @@
    "root": "surg"
   },
   {
+   "id": "alternate",
+   "file": "words/alternate.webp",
+   "chain": "这个、另一个 → 轮着来 → 交替；轮流的",
+   "idea": "太阳和月亮在一条弧线上一个接一个轮流升起",
+   "root": "alter"
+  },
+  {
    "id": "deter",
    "file": "words/deter.webp",
    "chain": "吓得离开 → 不敢靠近 → 阻止；威慑",
@@ -856,6 +863,20 @@
    "root": "lud"
   },
   {
+   "id": "delude",
+   "file": "words/delude.webp",
+   "chain": "往坏处戏弄人 → 让他信了假的 → 欺骗；迷惑",
+   "idea": "人对着镜子里的假金币伸手，镜子外面其实什么也没有",
+   "root": "lud"
+  },
+  {
+   "id": "prelude",
+   "file": "words/prelude.webp",
+   "chain": "正戏前先奏一段 → 序曲响起 → 前奏；序幕",
+   "idea": "幕布还没拉开，台前一人先吹起小号，音符飘出",
+   "root": "lud"
+  },
+  {
    "id": "elapse",
    "file": "words/elapse.webp",
    "chain": "从手里滑出去 → 时间不知不觉溜走 → 流逝",
@@ -877,11 +898,74 @@
    "root": "mut"
   },
   {
+   "id": "aptitude",
+   "file": "words/aptitude.webp",
+   "chain": "适合做某事 → 一上手就会 → 天资；才能",
+   "idea": "小孩第一次拿画笔，画架上已经画出漂亮的山和太阳",
+   "root": "apt"
+  },
+  {
+   "id": "intent",
+   "file": "words/intent.webp",
+   "chain": "心思伸向一处 → 盯紧目标 → 意图；专注的",
+   "idea": "人眯着眼瞄准，视线笔直地伸向靶心",
+   "root": "tend"
+  },
+  {
    "id": "restrain",
    "file": "words/restrain.webp",
    "chain": "拉紧往回拽 → 不让冲出去 → 抑制；制止",
    "idea": "牵绳的人往回拽住要扑出去的狼",
    "root": "strict"
+  },
+  {
+   "id": "constrain",
+   "file": "words/constrain.webp",
+   "chain": "全部勒紧 → 被框住动不了 → 限制；强迫",
+   "idea": "一棵树被绳子一圈圈捆在架子里，只能长成方形",
+   "root": "strict"
+  },
+  {
+   "id": "contention",
+   "file": "words/contention.webp",
+   "chain": "双方一起拉扯 → 争个不停 → 争论；论点",
+   "idea": "两个人拔河抢一面旗，中间的绳子绷得紧紧的",
+   "root": "tend"
+  },
+  {
+   "id": "persistent",
+   "file": "words/persistent.webp",
+   "chain": "从头到尾站着不退 → 风吹雨打都在 → 坚持的；持续的",
+   "idea": "风雨中的人一直站着，钟走了一圈又一圈，他还在",
+   "root": "sist"
+  },
+  {
+   "id": "faction",
+   "file": "words/faction.webp",
+   "chain": "一伙一起做事的人 → 抱成小团体 → 派系",
+   "idea": "一大群人里分出几个各自围成圈的小团，各举各的旗",
+   "root": "fac"
+  },
+  {
+   "id": "enact",
+   "file": "words/enact.webp",
+   "chain": "使法案付诸行动 → 落槌生效 → 颁布；扮演",
+   "idea": "法槌敲下，卷轴上的条文变成了路上竖起的路牌",
+   "root": "act"
+  },
+  {
+   "id": "legion",
+   "file": "words/legion.webp",
+   "chain": "挑选出来的兵 → 排成一大片 → 军团；大批",
+   "idea": "一排排举着盾牌的士兵整齐站开，一眼望不到头",
+   "root": "lect"
+  },
+  {
+   "id": "tense",
+   "file": "words/tense.webp",
+   "chain": "拉伸到绷紧 → 一碰就要断 → 紧张的",
+   "idea": "一根绳子被两边拉得笔直，中间快要断开，人屏住呼吸",
+   "root": "tend"
   },
   {
    "id": "ponder",
@@ -891,11 +975,207 @@
    "root": "pend"
   },
   {
+   "id": "notorious",
+   "file": "words/notorious.webp",
+   "chain": "人人都知道 → 坏名声传开 → 臭名昭著的",
+   "idea": "墙上贴着通缉画像，下面的人都指指点点",
+   "root": "gno"
+  },
+  {
+   "id": "elusive",
+   "file": "words/elusive.webp",
+   "chain": "戏弄着溜出手心 → 怎么抓也抓不住 → 难以捉摸的",
+   "idea": "一条鱼从伸出的手中滑走，只留下一串水花",
+   "root": "lud"
+  },
+  {
    "id": "imminent",
    "file": "words/imminent.webp",
    "chain": "突出到头顶上 → 马上就要掉下来 → 即将发生的",
    "idea": "一块巨石悬在悬崖边，正下方的人还没察觉，乌云压来",
    "root": "minere"
+  },
+  {
+   "id": "contingent",
+   "file": "words/contingent.webp",
+   "chain": "碰到一起才有关联 → 要看那边怎么样 → 取决于…的",
+   "idea": "一排多米诺骨牌，第二块倒不倒全看第一块",
+   "root": "tact"
+  },
+  {
+   "id": "eminent",
+   "file": "words/eminent.webp",
+   "chain": "突出于外 → 高出众人一头 → 著名的；杰出的",
+   "idea": "人群里有一个人站在高台上，比所有人都高出一截",
+   "root": "minere"
+  },
+  {
+   "id": "renounce",
+   "file": "words/renounce.webp",
+   "chain": "往回宣告 → 当众说不要了 → 放弃；宣布断绝",
+   "idea": "人把王冠摘下放到地上，转身离开",
+   "root": "nunc"
+  },
+  {
+   "id": "subvert",
+   "file": "words/subvert.webp",
+   "chain": "从下面翻倒 → 暗中掀翻 → 颠覆；暗中破坏",
+   "idea": "地下有人推，上面的高塔被从底下掀得倾倒",
+   "root": "vert"
+  },
+  {
+   "id": "vanity",
+   "file": "words/vanity.webp",
+   "chain": "空的 → 外面光鲜里面空 → 虚荣；徒劳",
+   "idea": "人对着镜子照了又照，镜子里的自己戴满亮闪闪的饰品",
+   "root": "vac"
+  },
+  {
+   "id": "vindicate",
+   "file": "words/vindicate.webp",
+   "chain": "用力宣称自己的权利 → 证据摆出来洗清 → 证明…正确；辩护",
+   "idea": "法槌落下，原先头上画着红叉的人身上的叉被擦掉，换成一颗星",
+   "root": "dict"
+  },
+  {
+   "id": "degenerate",
+   "file": "words/degenerate.webp",
+   "chain": "脱离了原来的种类 → 一代不如一代 → 退化；恶化",
+   "idea": "从大树到小树到枯枝，箭头一路向下",
+   "root": "gen"
+  },
+  {
+   "id": "ambivalent",
+   "file": "words/ambivalent.webp",
+   "chain": "两边都有力量 → 心被两头拉扯 → 心情矛盾的",
+   "idea": "一个人被左右两根绳子同时拉着，一边是红心一边是蓝心",
+   "root": "val"
+  },
+  {
+   "id": "propensity",
+   "file": "words/propensity.webp",
+   "chain": "向前倾着悬在那 → 总往一边偏 → 倾向；癖好",
+   "idea": "一排灯泡都正着，只有一盏老往糖罐那边歪",
+   "root": "pend"
+  },
+  {
+   "id": "deference",
+   "file": "words/deference.webp",
+   "chain": "把决定权让给别人 → 退后一步请对方先 → 尊重；顺从",
+   "idea": "门口一个人侧身鞠躬，伸手请老人先走",
+   "root": "fer"
+  },
+  {
+   "id": "incite",
+   "file": "words/incite.webp",
+   "chain": "催动起来 → 煽风点火 → 煽动；激起",
+   "idea": "一个人朝火堆猛扇扇子，火苗腾地窜高",
+   "root": "cite"
+  },
+  {
+   "id": "repute",
+   "file": "words/repute.webp",
+   "chain": "大家反复估量 → 心里公认的看法 → 名声；声誉",
+   "idea": "一群人头顶的想法泡里都是同一个人的笑脸星星",
+   "root": "put"
+  },
+  {
+   "id": "exhaustive",
+   "file": "words/exhaustive.webp",
+   "chain": "把井水汲干 → 一点不剩地找遍 → 详尽的；彻底的",
+   "idea": "人把井里的水一桶桶全打了上来，井底露出了干泥",
+   "root": "haust"
+  },
+  {
+   "id": "appraise",
+   "file": "words/appraise.webp",
+   "chain": "给它定个价 → 仔细估量 → 评估；鉴定",
+   "idea": "鉴定师拿放大镜看一只花瓶，旁边挂着价签",
+   "root": "preci"
+  },
+  {
+   "id": "momentous",
+   "file": "words/momentous.webp",
+   "chain": "有推动力、有分量 → 一推改变大局 → 重大的",
+   "idea": "一只手轻推第一块骨牌，后面一大排连同巨石都要倒",
+   "root": "mov"
+  },
+  {
+   "id": "inept",
+   "file": "words/inept.webp",
+   "chain": "不合适 → 怎么做都别扭 → 无能的；笨拙的",
+   "idea": "人拿钉子当锤子用，越敲越乱，碎屑四散",
+   "root": "apt"
+  },
+  {
+   "id": "seduce",
+   "file": "words/seduce.webp",
+   "chain": "领到一旁 → 用好处勾引走偏 → 引诱；吸引",
+   "idea": "一个人举着闪亮的宝石，把路上的人往岔路小道引",
+   "root": "duc"
+  },
+  {
+   "id": "aversion",
+   "file": "words/aversion.webp",
+   "chain": "转身离开 → 一看就想躲 → 厌恶",
+   "idea": "人捂着鼻子转身走开，背后是冒着臭气的垃圾",
+   "root": "vert"
+  },
+  {
+   "id": "compulsive",
+   "file": "words/compulsive.webp",
+   "chain": "被一股力推着 → 忍不住一遍遍做 → 强迫性的；难以抗拒的",
+   "idea": "一个人反复去拉门锁，身后有一只看不见的大手在推他",
+   "root": "pel"
+  },
+  {
+   "id": "collusion",
+   "file": "words/collusion.webp",
+   "chain": "一起玩把戏 → 背地里串通 → 共谋；勾结",
+   "idea": "两个人在桌下偷偷握手，桌上还装作互不认识",
+   "root": "lud"
+  },
+  {
+   "id": "discord",
+   "file": "words/discord.webp",
+   "chain": "心不在一起 → 各弹各的调 → 不和；不协调",
+   "idea": "两个人背对背，一个敲鼓一个吹号，音符乱飞",
+   "root": "cord"
+  },
+  {
+   "id": "diverge",
+   "file": "words/diverge.webp",
+   "chain": "往两边偏 → 越走越远 → 分歧；分开",
+   "idea": "一条路分成两条，两个人各走一边，越分越开",
+   "root": "verg"
+  },
+  {
+   "id": "extort",
+   "file": "words/extort.webp",
+   "chain": "硬拧出来 → 逼着交出钱 → 敲诈；勒索",
+   "idea": "一只大手攥住钱袋使劲拧，硬币被挤得往下掉",
+   "root": "tort"
+  },
+  {
+   "id": "figment",
+   "file": "words/figment.webp",
+   "chain": "捏塑出来的 → 脑子里编出来的 → 虚构的事物",
+   "idea": "人在想法泡里捏出一个虚线画的怪物，现实中什么也没有",
+   "root": "fig"
+  },
+  {
+   "id": "auspicious",
+   "file": "words/auspicious.webp",
+   "chain": "观鸟占吉凶 → 鸟儿成群飞来 → 吉利的",
+   "idea": "晨光里一群鸟朝着太阳飞来，下面的人抬头微笑",
+   "root": "spect"
+  },
+  {
+   "id": "apathetic",
+   "file": "words/apathetic.webp",
+   "chain": "没有感情 → 什么都无所谓 → 冷漠的",
+   "idea": "旁边有人摔倒喊救命，坐着的人面无表情盯着别处",
+   "root": "path"
   },
   {
    "id": "stiff",

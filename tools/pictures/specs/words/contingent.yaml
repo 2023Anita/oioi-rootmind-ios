@@ -1,0 +1,11 @@
+id: contingent
+kind: word
+root: tact
+chain: 碰到一起才有关联 → 要看那边怎么样 → 取决于…的
+idea: 一排多米诺骨牌，第二块倒不倒全看第一块
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: domino, at: [180, 370], scale: 1.2, ang: 25}
+  - {type: domino, at: [320, 360], scale: 1.2}
+  - {type: dashes, pts: [[230, 260], [300, 270]], col: red, head: 10}
+  - {type: bubble, at: [460, 150], rx: 50, ry: 36, kind: thought, tail: [380, 230], fill: gold, dots: [[450, 150], [470, 150]]}

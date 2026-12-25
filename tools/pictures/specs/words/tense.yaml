@@ -1,0 +1,12 @@
+id: tense
+kind: word
+root: tend
+chain: 拉伸到绷紧 → 一碰就要断 → 紧张的
+idea: 一根绳子被两边拉得笔直，中间快要断开，人屏住呼吸
+items:
+  - {type: rope, pts: [[60, 240], [540, 240]], thick: 6}
+  - {type: hand, at: [60, 240], scale: 0.8, ang: -90, curl: 0.8}
+  - {type: hand, at: [540, 240], scale: 0.8, ang: 90, curl: 0.8}
+  - {type: effort, at: [300, 240], r: 16, angles: [-90, 90, -60, 60], len: 14, col: red}
+  - {type: ground, y: 480, x: [200, 400]}
+  - {type: person, hip: [300, 410], scale: 0.7, face: front, mood: surprise, hands: {r: [330, 340], l: [270, 340]}, feet: {l: [290, 476], r: [310, 476]}}

@@ -1,0 +1,13 @@
+id: vindicate
+kind: word
+root: dict
+chain: 用力宣称自己的权利 → 证据摆出来洗清 → 证明…正确；辩护
+idea: 法槌落下，原先头上画着红叉的人身上的叉被擦掉，换成一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: gavel, at: [450, 230], scale: 1.2}
+  - {type: person, hip: [220, 380], face: right, mood: happy, hands: {r: [300, 260], l: [140, 260]}, feet: {l: [200, 466], r: [240, 466]}}
+  - {type: dashes, pts: [[160, 120], [220, 180]], col: red}
+  - {type: dashes, pts: [[220, 120], [160, 180]], col: red}
+  - {type: star, at: [290, 140], r: 26, col: gold}
+  - {type: arrow, pts: [[230, 150], [260, 145]], col: ink, w: 4}

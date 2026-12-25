@@ -1,0 +1,12 @@
+id: constrain
+kind: word
+root: strict
+chain: 全部勒紧 → 被框住动不了 → 限制；强迫
+idea: 一棵树被绳子一圈圈捆在架子里，只能长成方形
+items:
+  - {type: ground, y: 470, x: [80, 520]}
+  - {type: box, at: [200, 180], size: [200, 290], depth: 0, faces: {front: null}}
+  - {type: tree, at: [300, 300], scale: 1.6}
+  - {type: rope, pts: [[200, 240], [400, 240]], thick: 4, col: red}
+  - {type: rope, pts: [[200, 330], [400, 330]], thick: 4, col: red}
+  - {type: effort, at: [300, 280], r: 130, angles: [180, 0], len: 14, col: red}

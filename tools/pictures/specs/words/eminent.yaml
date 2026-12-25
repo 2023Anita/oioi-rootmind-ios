@@ -1,0 +1,11 @@
+id: eminent
+kind: word
+root: minere
+chain: 突出于外 → 高出众人一头 → 著名的；杰出的
+idea: 人群里有一个人站在高台上，比所有人都高出一截
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: crowd, at: [300, 460], scale: 1.0, n: 6, rows: 1, gap: 80}
+  - {type: box, at: [260, 300], size: [80, 140], depth: 0, faces: {front: gold}}
+  - {type: person, hip: [300, 220], face: front, mood: happy, feet: {l: [286, 296], r: [314, 296]}, scarf: red}
+  - {type: star, at: [300, 60], r: 20, col: gold}

@@ -1,0 +1,13 @@
+id: exhaustive
+kind: word
+root: haust
+chain: 把井水汲干 → 一点不剩地找遍 → 详尽的；彻底的
+idea: 人把井里的水一桶桶全打了上来，井底露出了干泥
+items:
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: well, at: [300, 380], scale: 1.6}
+  - {type: person, hip: [140, 350], lean: -10, face: right, mood: strain, hands: {r: [220, 300], l: [210, 310]}, feet: {l: [110, 436], r: [170, 436]}}
+  - {type: jug, at: [460, 410], scale: 0.6, level: 0.8}
+  - {type: jug, at: [520, 410], scale: 0.6, level: 0.8}
+  - {type: jug, at: [490, 350], scale: 0.6, level: 0.8}
+  - {type: drop, at: [300, 500], scale: 0.3, col: gold}

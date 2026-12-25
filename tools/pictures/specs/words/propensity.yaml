@@ -1,0 +1,14 @@
+id: propensity
+kind: word
+root: pend
+chain: 向前倾着悬在那 → 总往一边偏 → 倾向；癖好
+idea: 一排灯泡都正着，只有一盏老往糖罐那边歪
+items:
+  - {type: line, pts: [[60, 100], [540, 100]], w: 4}
+  - {type: line, pts: [[150, 100], [150, 200]], w: 3}
+  - {type: bulb, at: [150, 230], scale: 0.6}
+  - {type: line, pts: [[300, 100], [360, 210]], w: 3}
+  - {type: bulb, at: [375, 240], scale: 0.6, ang: -30, true: true}
+  - {type: jug, at: [460, 420], scale: 1.2, level: 0.8}
+  - {type: dashes, pts: [[390, 290], [440, 350]], col: red, head: 10}
+  - {type: ground, y: 480, x: [60, 540]}

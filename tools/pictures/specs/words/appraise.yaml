@@ -1,0 +1,12 @@
+id: appraise
+kind: word
+root: preci
+chain: 给它定个价 → 仔细估量 → 评估；鉴定
+idea: 鉴定师拿放大镜看一只花瓶，旁边挂着价签
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: jug, at: [380, 380], scale: 1.6, level: 0}
+  - {type: tag, at: [490, 260], scale: 0.9}
+  - {type: person, name: p, hip: [160, 380], lean: 10, face: right, mood: think, hands: {r: [270, 330], l: [120, 420]}, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: magnifier, at: '@p.hand_r+[30,-10]', scale: 0.8}
+  - {type: coin, at: [500, 450], scale: 0.5, stack: 3}

@@ -1,0 +1,12 @@
+id: vanity
+kind: word
+root: vac
+chain: 空的 → 外面光鲜里面空 → 虚荣；徒劳
+idea: 人对着镜子照了又照，镜子里的自己戴满亮闪闪的饰品
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: mirror, at: [420, 330], scale: 1.6}
+  - {type: person, hip: [200, 380], face: right, mood: happy, hands: {r: [240, 290], l: [160, 300]}, feet: {l: [180, 466], r: [220, 466]}, hat: gold}
+  - {type: star, at: [420, 280], r: 16, col: gold}
+  - {type: gem, at: [400, 340], scale: 0.3, col: red}
+  - {type: bubble, at: [150, 140], rx: 50, ry: 36, kind: thought, tail: [190, 230], fill: paper}

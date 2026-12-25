@@ -1,0 +1,13 @@
+id: faction
+kind: word
+root: fac
+chain: 一伙一起做事的人 → 抱成小团体 → 派系
+idea: 一大群人里分出几个各自围成圈的小团，各举各的旗
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: crowd, at: [150, 460], scale: 0.9, n: 3, rows: 1, gap: 44, cols: [red]}
+  - {type: crowd, at: [440, 460], scale: 0.9, n: 3, rows: 1, gap: 44, cols: [sky]}
+  - {type: flag, at: [180, 300], scale: 0.7, col: red}
+  - {type: flag, at: [470, 300], scale: 0.7, col: sky}
+  - {type: orbit, at: [150, 420], rx: 100, ry: 60, col: red}
+  - {type: orbit, at: [440, 420], rx: 100, ry: 60, col: ink}

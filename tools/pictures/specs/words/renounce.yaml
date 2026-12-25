@@ -1,0 +1,12 @@
+id: renounce
+kind: word
+root: nunc
+chain: 往回宣告 → 当众说不要了 → 放弃；宣布断绝
+idea: 人把王冠摘下放到地上，转身离开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [120, 400], size: [100, 70], depth: 0, faces: {front: red}}
+  - {type: crown, at: [170, 380], scale: 0.8}
+  - {type: person, hip: [380, 380], face: right, look: -10, mood: calm, hands: {r: [420, 420], l: [350, 300]}, feet: {l: [360, 466], r: [400, 466]}}
+  - {type: bold_arrow, pts: [[260, 250], [180, 330]], width: 10, col: red}
+  - {type: sound, at: [420, 250], ang: -30, n: 2, r0: 14, step: 12}

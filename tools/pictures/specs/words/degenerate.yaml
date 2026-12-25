@@ -1,0 +1,12 @@
+id: degenerate
+kind: word
+root: gen
+chain: 脱离了原来的种类 → 一代不如一代 → 退化；恶化
+idea: 从大树到小树到枯枝，箭头一路向下
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [110, 330], scale: 1.6}
+  - {type: tree, at: [300, 390], scale: 0.9}
+  - {type: line, pts: [[480, 466], [480, 400], [460, 380]], w: 4}
+  - {type: line, pts: [[480, 420], [500, 405]], w: 3}
+  - {type: arrow, pts: [[160, 160], [470, 330]], col: red, w: 5}

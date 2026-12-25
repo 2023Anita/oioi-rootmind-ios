@@ -1,0 +1,12 @@
+id: persistent
+kind: word
+root: sist
+chain: 从头到尾站着不退 → 风吹雨打都在 → 坚持的；持续的
+idea: 风雨中的人一直站着，钟走了一圈又一圈，他还在
+items:
+  - {type: cloud, at: [200, 90], scale: 1.4, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [300, 380], face: right, mood: strain, hands: {r: [340, 420], l: [260, 420]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: motion, at: [520, 300], ang: 180, n: 4, len: 40, gap: 18}
+  - {type: clock, at: [460, 150], scale: 0.6}
+  - {type: orbit, at: [460, 150], rx: 50, ry: 50, a0: -90, a1: 260, col: red}

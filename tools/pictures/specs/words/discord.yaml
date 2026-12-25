@@ -1,0 +1,14 @@
+id: discord
+kind: word
+root: cord
+chain: 心不在一起 → 各弹各的调 → 不和；不协调
+idea: 两个人背对背，一个敲鼓一个吹号，音符乱飞
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [200, 380], face: left, mood: angry, hands: {r: [140, 330], l: [130, 340]}, feet: {l: [180, 466], r: [220, 466]}}
+  - {type: drum, at: [110, 400], scale: 0.8}
+  - {type: person, name: b, hip: [400, 380], face: right, mood: angry, hands: {r: [460, 290], l: [450, 300]}, feet: {l: [380, 466], r: [420, 466]}}
+  - {type: trumpet, at: [490, 280], scale: 0.7}
+  - {type: note, at: [250, 160], scale: 0.6}
+  - {type: note, at: [360, 120], scale: 0.6, ang: 30}
+  - {type: bolt, at: [300, 220], scale: 0.4}

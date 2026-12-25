@@ -1,0 +1,11 @@
+id: aptitude
+kind: word
+root: apt
+chain: 适合做某事 → 一上手就会 → 天资；才能
+idea: 小孩第一次拿画笔，画架上已经画出漂亮的山和太阳
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [380, 370], scale: 1.4, picture: true}
+  - {type: person, name: p, hip: [200, 400], scale: 0.75, face: right, mood: happy, hands: {r: [300, 330], l: [170, 430]}, feet: {l: [186, 466], r: [214, 466]}}
+  - {type: brush, at: '@p.hand_r+[10,-14]', scale: 0.6, ang: 40}
+  - {type: star, at: [200, 180], r: 18, col: gold}

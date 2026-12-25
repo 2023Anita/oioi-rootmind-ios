@@ -1,0 +1,12 @@
+id: enact
+kind: word
+root: act
+chain: 使法案付诸行动 → 落槌生效 → 颁布；扮演
+idea: 法槌敲下，卷轴上的条文变成了路上竖起的路牌
+items:
+  - {type: scroll, at: [170, 200], scale: 1.4}
+  - {type: gavel, at: [170, 360], scale: 1.0}
+  - {type: bold_arrow, pts: [[260, 260], [360, 300]], width: 14, col: red}
+  - {type: ground, y: 470, x: [300, 560]}
+  - {type: signpost, at: [450, 380], scale: 1.2}
+  - {type: crowd, at: [450, 460], scale: 0.6, n: 3, rows: 1, gap: 40}

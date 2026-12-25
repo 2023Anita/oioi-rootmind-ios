@@ -1,0 +1,14 @@
+id: auspicious
+kind: word
+root: spect
+chain: 观鸟占吉凶 → 鸟儿成群飞来 → 吉利的
+idea: 晨光里一群鸟朝着太阳飞来，下面的人抬头微笑
+items:
+  - {type: sun, at: [460, 160], scale: 1.2}
+  - {type: bird, at: [200, 120], scale: 0.6}
+  - {type: bird, at: [280, 90], scale: 0.7}
+  - {type: bird, at: [330, 160], scale: 0.6}
+  - {type: bird, at: [240, 190], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [150, 390], face: right, look: -40, mood: happy, hands: {r: [220, 300], l: [110, 430]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: rainbow, at: [430, 470], scale: 1.0}

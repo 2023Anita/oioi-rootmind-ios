@@ -1,0 +1,13 @@
+id: ambivalent
+kind: word
+root: val
+chain: 两边都有力量 → 心被两头拉扯 → 心情矛盾的
+idea: 一个人被左右两根绳子同时拉着，一边是红心一边是蓝心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: think, hands: {r: [400, 300], l: [200, 300]}, feet: {l: [280, 466], r: [320, 466]}}
+  - {type: rope, pts: ['@p.hand_r', [520, 300]], thick: 4}
+  - {type: rope, pts: ['@p.hand_l', [80, 300]], thick: 4}
+  - {type: heart, at: [530, 260], r: 26, col: red}
+  - {type: heart, at: [70, 260], r: 26, col: sky}
+  - {type: effort, at: '@p.head', r: 36, angles: [-60, -120], len: 12, col: ink}

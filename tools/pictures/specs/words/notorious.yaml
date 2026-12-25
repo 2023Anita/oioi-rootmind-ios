@@ -1,0 +1,12 @@
+id: notorious
+kind: word
+root: gno
+chain: 人人都知道 → 坏名声传开 → 臭名昭著的
+idea: 墙上贴着通缉画像，下面的人都指指点点
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: paper, at: [300, 190], scale: 2.0, lines: 0}
+  - {type: person, hip: [300, 210], scale: 0.4, face: front, mood: angry, feet: {l: [294, 250], r: [306, 250]}, hat: ink}
+  - {type: crowd, at: [300, 460], scale: 1.1, n: 5, rows: 1, gap: 80}
+  - {type: hand, at: [140, 320], scale: 0.6, ang: 40, curl: 0.8}
+  - {type: hand, at: [460, 320], scale: 0.6, ang: -40, curl: 0.8}

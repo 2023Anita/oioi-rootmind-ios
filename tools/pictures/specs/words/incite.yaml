@@ -1,0 +1,12 @@
+id: incite
+kind: word
+root: cite
+chain: 催动起来 → 煽风点火 → 煽动；激起
+idea: 一个人朝火堆猛扇扇子，火苗腾地窜高
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fire, at: [400, 400], scale: 1.6, logs: true}
+  - {type: person, name: p, hip: [170, 380], face: right, mood: shout, hands: {r: [260, 330], l: [110, 420]}, feet: {l: [150, 466], r: [190, 466]}}
+  - {type: fan, at: '@p.hand_r+[30,0]', scale: 0.8, ang: 90}
+  - {type: motion, at: [330, 320], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[400, 230], [400, 120]], col: red, w: 5}

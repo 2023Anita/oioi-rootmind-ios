@@ -1,0 +1,11 @@
+id: subvert
+kind: word
+root: vert
+chain: 从下面翻倒 → 暗中掀翻 → 颠覆；暗中破坏
+idea: 地下有人推，上面的高塔被从底下掀得倾倒
+items:
+  - {type: wash, pts: [[40, 380], [560, 380], [560, 540], [40, 540]], col: gold, opacity: 0.3}
+  - {type: ground, y: 380, x: [40, 560]}
+  - {type: blocks, at: [250, 380], size: [60, 50], cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0, 2], [1, 2], [0, 3], [1, 3], [0, 4]], cols: [sky]}
+  - {type: person, hip: [300, 470], scale: 0.7, face: front, mood: strain, hands: {r: [330, 390], l: [270, 390]}, feet: {l: [290, 530], r: [310, 530]}}
+  - {type: bold_arrow, pts: [[400, 300], [470, 200], [440, 120]], width: 12, col: red}
