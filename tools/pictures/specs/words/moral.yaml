@@ -1,0 +1,11 @@
+id: moral
+kind: word
+root: mor
+chain: 合乎风俗的 → 做对的事 → 道德的；寓意
+idea: 红围巾的人扶着拄拐杖的老人过路，头上一颗红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40], [320, 40]]}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, hands: {r: [290, 300]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: person, name: o, hip: [330, 364], face: right, mood: calm, lean: 20, hands: {l: [300, 300], r: [380, 360]}, feet: {l: [308, 466], r: [352, 466]}, beard: true}
+  - {type: line, pts: [[385, 360], [395, 466]], w: 4}
+  - {type: heart, at: [250, 150], r: 22, col: red}

@@ -1,0 +1,14 @@
+id: treaty
+kind: word
+root: tract
+chain: 双方拉来扯去谈成的东西 → 条约
+idea: 两位国王在桌边各执一笔，签下同一份文书
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[200, 380], [400, 380]], w: 6}
+  - {type: line, pts: [[220, 382], [220, 466]], w: 4}
+  - {type: line, pts: [[380, 382], [380, 466]], w: 4}
+  - {type: scroll, at: [300, 350], lines: 3}
+  - {type: person, name: a, hip: [130, 356], face: right, mood: calm, hands: {r: [250, 350]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red, hat: gold}
+  - {type: person, name: b, hip: [470, 356], face: left, mood: calm, hands: {l: [350, 350]}, feet: {l: [448, 466], r: [492, 466]}, hat: gold}
+  - {type: crown, at: [300, 200], scale: 0.5}

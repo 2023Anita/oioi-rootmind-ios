@@ -1,0 +1,9 @@
+id: fireplace
+kind: word
+chain: 墙里砌的炉子烧着柴取暖 → 壁炉
+idea: 墙边壁炉里柴火正旺，人坐在椅子上伸手烤火
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_fireplace, at: [380, 380], scale: 1.5}
+  - {type: chair, at: [140, 410]}
+  - {type: person, name: p, hip: [146, 380], face: right, mood: happy, hands: {r: [230, 320]}, feet: {l: [210, 466], r: [226, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}

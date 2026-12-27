@@ -1,0 +1,9 @@
+id: novel
+kind: word
+root: nov
+chain: 新的东西 → 新颖的；新故事 → 小说
+idea: 一本打开的新书冒出一颗闪亮的新星
+items:
+  - {type: book, at: [300, 400], scale: 2.0}
+  - {type: star, at: [300, 200], r: 60, col: gold}
+  - {type: effort, at: [300, 200], r: 90, angles: [-150, -90, -30, 30, 150, 210], len: 18}

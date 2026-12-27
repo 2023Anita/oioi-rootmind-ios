@@ -1,0 +1,10 @@
+id: foundation
+kind: word
+root: fund
+chain: 打下的底 → 房子下面的基础 → 基础；地基；基金会
+idea: 房子剖面，地面下是一层层石块地基，红线标出
+items:
+  - {type: house, at: [300, 300], scale: 2.0}
+  - {type: line, pts: [[40, 300], [560, 300]], w: 4}
+  - {type: blocks, at: [150, 420], size: [75, 40], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0.5, 1], [1.5, 1], [2.5, 1]], cols: [gold, ink]}
+  - {type: dashes, pts: [[130, 440], [480, 440]], w: 4, col: red}

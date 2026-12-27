@@ -1,0 +1,9 @@
+id: hopeful
+kind: word
+chain: 望着日出，心里有盼头 → 抱有希望的
+idea: 人站在山坡上望着升起的太阳，脚边小芽
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [450, 300], scale: 1.4, half: true}
+  - {type: person, name: p, hip: [220, 360], face: right, mood: happy, hands: {r: [300, 240], l: [180, 330]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red, look: -10}
+  - {type: sprout, at: [300, 440], scale: 0.6, stage: 2}

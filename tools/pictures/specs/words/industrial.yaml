@@ -1,0 +1,11 @@
+id: industrial
+kind: word
+chain: 跟工厂生产有关的 → 工业的
+idea: 一排冒着浓烟的大工厂和高高的烟囱
+items:
+  - {type: factory, at: [160, 380], scale: 1.4}
+  - {type: factory, at: [420, 380], scale: 1.4}
+  - {type: cloud, at: [240, 130], dark: true}
+  - {type: cloud, at: [500, 110], scale: 0.9, dark: true}
+  - {type: gear, at: [300, 450], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

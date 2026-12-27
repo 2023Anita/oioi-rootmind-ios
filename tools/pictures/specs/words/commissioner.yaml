@@ -1,0 +1,11 @@
+id: commissioner
+kind: word
+root: mit
+chain: 受委托的人 → 专员；长官
+idea: 戴王冠的人把一枚星章交给红围巾的人，他接下任务
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [420, 40]]}
+  - {type: person, name: k, hip: [160, 364], face: right, mood: calm, hands: {r: [250, 300]}, feet: {l: [138, 466], r: [182, 466]}}
+  - {type: crown, at: [160, 220], scale: 0.35}
+  - {type: star, at: [290, 300], r: 22, col: red}
+  - {type: person, name: p, hip: [420, 364], face: left, mood: happy, hands: {l: [320, 300]}, feet: {l: [398, 466], r: [442, 466]}, scarf: red, hat: ink}

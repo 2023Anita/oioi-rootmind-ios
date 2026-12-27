@@ -1,0 +1,14 @@
+id: discrimination
+kind: word
+root: cern
+chain: 把人分开筛 → 区别对待 → 歧视；辨别
+idea: 门口的人放戴黄帽的人进去，却拦住戴蓝帽的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [400, 200], size: [130, 270], open: 0.7}
+  - {type: person, name: p, hip: [330, 358], face: left, mood: calm, hands: {l: [260, 280]}, feet: {l: [304, 466], r: [356, 466]}, scarf: red}
+  - {type: person, name: p, hip: [140, 358], face: right, mood: sad, feet: {l: [114, 466], r: [166, 466]}, hat: sky}
+  - {type: line, pts: [[178, 138], [222, 182]], w: 7, col: red}
+  - {type: line, pts: [[222, 138], [178, 182]], w: 7, col: red}
+  - {type: person, name: p, hip: [470, 375], face: right, mood: calm, scale: 0.85, feet: {l: [448, 466], r: [492, 466]}, hat: gold}
+  - {type: bold_arrow, pts: [[420, 150], [520, 150]], width: 12, col: red}

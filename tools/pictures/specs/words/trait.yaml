@@ -1,0 +1,11 @@
+id: trait
+kind: word
+root: tract
+chain: 拉出来的一笔 → 一个人的特征 → 特点
+idea: 父亲和孩子长着一样的红色眼睛和一撮一样的头发
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50], [400, 40]]}
+  - {type: person, name: a, hip: [200, 356], face: right, mood: happy, feet: {l: [178, 466], r: [222, 466]}, scarf: red, hair: bun, beard: true}
+  - {type: person, name: b, hip: [400, 396], face: right, mood: happy, scale: 0.65, feet: {l: [386, 466], r: [414, 466]}, hair: bun}
+  - {type: dashes, pts: [[230, 230], [380, 330]], w: 3, head: 12, col: red}
+  - {type: eye_small, at: [300, 160]}

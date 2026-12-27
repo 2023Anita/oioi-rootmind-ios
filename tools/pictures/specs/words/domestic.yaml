@@ -1,0 +1,11 @@
+id: domestic
+kind: word
+root: dom
+chain: 自己家里的 → 家庭的；国内的；驯养的
+idea: 家门口一家人，身边一只养熟的羊
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [420, 470], scale: 1.6}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: happy, hands: {r: [210, 360]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: person, name: p, hip: [260, 403], face: right, mood: happy, scale: 0.6, feet: {l: [244, 466], r: [276, 466]}}
+  - {type: sheep, at: [320, 430], scale: 0.7}

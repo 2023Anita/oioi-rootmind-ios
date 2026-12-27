@@ -1,0 +1,9 @@
+id: fog
+kind: word
+chain: 清晨河面飘起白茫茫一片 → 雾
+idea: 河上方横着一层层雾带，远处的树若隐若现
+items:
+  - {type: tree, at: [160, 280], scale: 1.2, col: sage}
+  - {type: tree, at: [430, 300]}
+  - {type: water, y: 450, x: [40, 560], rows: 3, col: sky}
+  - {type: b98_fog, y: 230, x: [40, 560], rows: 6, gap: 34}

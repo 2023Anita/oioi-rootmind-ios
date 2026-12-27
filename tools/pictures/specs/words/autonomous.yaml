@@ -1,0 +1,12 @@
+id: autonomous
+kind: word
+root: nomy
+chain: 自己管理的 → 自治的；自主的
+idea: 一辆没人推的小车靠自己的齿轮转起来往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart, at: [300, 380], size: [180, 90], col: gold}
+  - {type: gear, at: [300, 330], scale: 0.8}
+  - {type: orbit, at: [300, 330], rx: 60, ry: 60, a0: 200, a1: 330, col: red}
+  - {type: motion, at: [180, 380], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[420, 250], [520, 250]], col: red, w: 5}

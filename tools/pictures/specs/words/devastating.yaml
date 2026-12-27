@@ -1,0 +1,13 @@
+id: devastating
+kind: word
+root: vast
+chain: 砸成一片空荒 → 毁灭性的
+idea: 风暴过后房子塌成废墟，只剩一片空地
+items:
+  - {type: cloud, at: [300, 110], scale: 1.6, dark: true, rain: true}
+  - {type: bolt, at: [360, 200], scale: 0.6}
+  - {type: poly, pts: [[80, 470], [140, 400], [200, 440], [260, 380], [320, 470]], fill: gold, opacity: 0.6}
+  - {type: log, at: [420, 450], scale: 0.6, ang: -20}
+  - {type: log, at: [470, 430], scale: 0.5, ang: 30}
+  - {type: bold_arrow, pts: [[520, 250], [520, 380]], width: 20, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

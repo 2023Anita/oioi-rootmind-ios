@@ -1,0 +1,13 @@
+id: aftermath
+kind: word
+chain: 地震过后一片狼藉，人住帐篷 → 后果；余波
+idea: 裂开的地面和倒塌的房子旁边，搭起一排帐篷
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[60, 466], [100, 390], [160, 420], [200, 466]], fill: ink, opacity: 0.3}
+  - {type: line, pts: [[90, 400], [190, 466]], w: 3}
+  - {type: line, pts: [[120, 380], [130, 340]], w: 3}
+  - {type: line, pts: [[220, 470], [250, 500], [240, 540]], w: 3}
+  - {type: tent, at: [320, 420], scale: 0.8}
+  - {type: tent, at: [450, 420], scale: 0.8}
+  - {type: person, name: p, hip: [390, 402], face: right, mood: sad, scale: 0.6, feet: {l: [376.8, 466], r: [403.2, 466]}, scarf: red}

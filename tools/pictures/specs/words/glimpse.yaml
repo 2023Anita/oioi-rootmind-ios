@@ -1,0 +1,11 @@
+id: glimpse
+kind: word
+chain: 从缝里匆匆看一眼 → 一瞥
+idea: 人从篱笆缝里一眼瞥见一只正飞过的鸟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [300, 400], scale: 3.0}
+  - {type: eye_small, at: [295, 340], scale: 0.7}
+  - {type: cone, from: [300, 340], to: [500, 160], spread: 8, opacity: 0.35}
+  - {type: bird, at: [500, 150], scale: 0.8}
+  - {type: motion, at: [440, 140], ang: 180, n: 3, len: 30, gap: 12}

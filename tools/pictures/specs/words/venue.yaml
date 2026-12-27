@@ -1,0 +1,13 @@
+id: venue
+kind: word
+root: ven
+chain: 大家都来的地方 → 场地
+idea: 一座老教堂似的大厅里坐满观众，台上有人在弹琴
+items:
+  - {type: poly, pts: [[80, 80], [180, 80], [150, 330], [80, 330]], fill: red, opacity: 0.5}
+  - {type: poly, pts: [[520, 80], [420, 80], [450, 330], [520, 330]], fill: red, opacity: 0.5}
+  - {type: line, pts: [[70, 80], [530, 80]], w: 6}
+  - {type: poly, pts: [[80, 330], [520, 330], [520, 350], [80, 350]], fill: gold, opacity: 0.6}
+  - {type: person, name: m, hip: [300, 239], face: right, mood: happy, scale: 0.8, hands: {r: [350, 270]}, feet: {l: [282, 326], r: [318, 326]}, scarf: red}
+  - {type: lyre, at: [360, 270], scale: 0.5}
+  - {type: crowd, at: [300, 430], scale: 1.6, n: 4, happy: true}

@@ -1,0 +1,8 @@
+id: spice
+kind: word
+chain: 胡椒肉桂这些提味的东西 → 香料；趣味
+idea: 一小堆红色香料粉、两根肉桂和几粒胡椒，远处一艘帆船
+items:
+  - {type: b98_spice, at: [300, 380], scale: 2.6}
+  - {type: water, y: 200, x: [40, 560], rows: 2, col: sky}
+  - {type: boat, at: [420, 170], scale: 0.6}

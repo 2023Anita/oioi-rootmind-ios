@@ -1,0 +1,9 @@
+id: brief
+kind: word
+chain: 沙漏一下就漏完 → 简短的；简报
+idea: 一个几乎漏完的小沙漏，旁边一张只有两行字的短纸条
+items:
+  - {type: hourglass, at: [200, 300], scale: 1.8, top: 0.1}
+  - {type: paper, at: [420, 300], scale: 1.0, lines: 2}
+  - {type: arrow, pts: [[380, 420], [460, 420]], col: red, w: 5}
+  - {type: arrow, pts: [[460, 420], [380, 420]], col: red, w: 5}

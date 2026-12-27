@@ -1,0 +1,10 @@
+id: galaxy
+kind: word
+chain: 无数星星绕成的大旋涡 → 星系
+idea: 一个旋涡形的星系，中间亮核，周围散布小星星
+items:
+  - {type: b96_galaxy, at: [300, 300], scale: 4.0}
+  - {type: star, at: [100, 110], r: 10, col: gold}
+  - {type: star, at: [500, 120], r: 8, col: gold}
+  - {type: star, at: [480, 480], r: 10, col: gold}
+  - {type: star, at: [120, 470], r: 8, col: gold}

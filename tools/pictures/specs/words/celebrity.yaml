@@ -1,0 +1,12 @@
+id: celebrity
+kind: word
+chain: 走到哪都被围着拍照的名人 → 名人
+idea: 戴墨镜的人站在中间，周围一圈人举着相机闪光
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: happy, hands: {l: [220, 240], r: [360, 420]}, feet: {l: [275, 466], r: [325, 466]}, scarf: red}
+  - {type: star, at: [300, 120], r: 30, col: gold}
+  - {type: crowd, at: [110, 460], scale: 1.0, n: 2}
+  - {type: crowd, at: [490, 460], scale: 1.0, n: 2}
+  - {type: bolt, at: [130, 250], scale: 0.5}
+  - {type: bolt, at: [470, 250], scale: 0.5}

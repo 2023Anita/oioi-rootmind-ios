@@ -1,0 +1,8 @@
+id: capital
+kind: word
+root: capit
+chain: 一国的头 → 首都；资本
+idea: 一片城市上方一颗大星，标出这是国家的“头”
+items:
+  - {type: city, at: [300, 410], scale: 1.6}
+  - {type: star, at: [300, 140], r: 40, col: red}

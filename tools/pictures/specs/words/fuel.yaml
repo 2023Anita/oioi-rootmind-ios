@@ -1,0 +1,11 @@
+id: fuel
+kind: word
+chain: 往火里添柴，火越烧越旺 → 燃料；加剧
+idea: 人把木柴丢进火堆，火焰窜高
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fire, at: [400, 380], scale: 2.0}
+  - {type: person, name: p, hip: [190, 356], lean: 15, face: right, mood: calm, hands: {r: [280, 280], l: [270, 290]}, feet: {l: [165, 466], r: [215, 466]}, scarf: red}
+  - {type: log, at: [300, 270], scale: 0.6, ang: 30}
+  - {type: dashes, pts: [[320, 250], [360, 250], [390, 300]], w: 3, head: 12}
+  - {type: bold_arrow, pts: [[520, 400], [520, 220]], width: 16, col: red}

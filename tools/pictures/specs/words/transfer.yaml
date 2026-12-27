@@ -1,0 +1,10 @@
+id: transfer
+kind: word
+root: fer
+chain: 带过去 → 从这头搬到那头 → 转移；转让
+idea: 人背着口袋走过小桥，从左岸到右岸
+items:
+  - {type: bridge, at: [300, 380], scale: 2.6}
+  - {type: person, hip: [260, 226], face: right, mood: strain, hands: {r: [222, 214], l: [204, 288]}, feet: {l: [212, 466], r: [308, 466]}, scarf: red, lean: 14, bend: {r_arm: 1, l_arm: 1}}
+  - {type: sack, at: [208, 238], scale: 1.1, ang: -20}
+  - {type: bold_arrow, pts: [[370, 150], [450, 130], [530, 170]], width: 16, col: red}

@@ -1,0 +1,13 @@
+id: intelligence
+kind: word
+root: lect
+chain: 在中间挑选的能力 → 脑子灵 → 智力；情报
+idea: 侧脸的人头里亮着灯泡，视线从一排钥匙中挑出对的那把
+items:
+  - {type: profile_head, at: [180, 300], scale: 1.2}
+  - {type: bulb, at: [170, 260], scale: 0.6, 'on': true}
+  - {type: key, at: [400, 200], scale: 0.6}
+  - {type: key, at: [420, 300], scale: 0.8, col: red}
+  - {type: key, at: [400, 400], scale: 0.6}
+  - {type: dashes, pts: [[270, 300], [360, 300]], w: 3, head: 12, col: red}
+  - {type: line, pts: [[479.0, 300], [494.4, 318.2], [525.2, 276.2]], w: 8, col: red, smooth: false}

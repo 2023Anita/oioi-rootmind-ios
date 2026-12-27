@@ -1,0 +1,13 @@
+id: branch
+kind: word
+chain: 大枝上分出的小枝 → 树枝 → 分支；分店
+idea: 一棵树从主干分出许多枝，每根枝头挂着一座小房子
+items:
+  - {type: line, pts: [[300, 470], [300, 300]], w: 8}
+  - {type: line, pts: [[300, 330], [180, 220]], w: 5}
+  - {type: line, pts: [[300, 330], [420, 220]], w: 5}
+  - {type: line, pts: [[300, 280], [300, 160]], w: 5}
+  - {type: house, at: [180, 210], scale: 0.4}
+  - {type: house, at: [420, 210], scale: 0.4}
+  - {type: house, at: [300, 150], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

@@ -1,0 +1,12 @@
+id: shiver
+kind: word
+chain: 冷得抱紧身体直哆嗦 → 发抖；颤抖
+idea: 雪花纷飞，人抱着胳膊缩着身子，两边有抖动线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [300, 110], scale: 1.2}
+  - {type: drops, pts: [[200, 190], [400, 200], [150, 300], [450, 320]], scale: 0.2, col: sky}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: strain, hands: {l: [320, 300], r: [280, 300]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red, bend: {l_arm: 1, r_arm: -1}}
+  - {type: line, pts: [[220, 260], [210, 280], [220, 300], [210, 320]], w: 3}
+  - {type: line, pts: [[380, 260], [390, 280], [380, 300], [390, 320]], w: 3}
+  - {type: thermometer, at: [470, 330], scale: 0.8, level: 0.1}

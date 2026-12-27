@@ -1,0 +1,11 @@
+id: admit
+kind: word
+root: mit
+chain: 往里放 → 放进来 → 准许进入；承认
+idea: 门开着，门里的人伸手把门外的人请进来，红箭头向里
+items:
+  - {type: door, at: [330, 190], size: [140, 280], open: 0.7}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [440, 40]]}
+  - {type: person, name: p, hip: [440, 364], face: left, mood: happy, hands: {l: [360, 320]}, feet: {l: [418, 466], r: [462, 466]}, scarf: red}
+  - {type: person, name: q, hip: [180, 364], face: right, mood: happy, feet: {l: [158, 466], r: [202, 466]}}
+  - {type: bold_arrow, pts: [[180, 140], [330, 170]], width: 18, col: red}

@@ -1,0 +1,15 @@
+id: scientific
+kind: word
+root: sci
+chain: 做学问的 → 一步步试出来 → 科学的
+idea: 人举着瓶子对着光仔细看，桌上放着望远镜和放大镜
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[260, 380], [520, 380]], w: 7, col: ink}
+  - {type: line, pts: [[276, 382], [276, 468]], w: 5, col: ink}
+  - {type: line, pts: [[504, 382], [504, 468]], w: 5, col: ink}
+  - {type: telescope, at: [450, 320], scale: 0.7}
+  - {type: magnifier, at: [330, 350], scale: 0.5}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: think, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [260, 230]}, scarf: red}
+  - {type: bottle, at: [268, 210], scale: 0.5}
+  - {type: bulb, at: [180, 100], scale: 0.5, 'on': true}

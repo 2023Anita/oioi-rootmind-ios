@@ -1,0 +1,9 @@
+id: abolition
+kind: word
+chain: 锁链一下被砸断 → 废除
+idea: 长铁链从中间断开，人双手高举挣脱
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chain, a: [80, 420], b: [520, 420], n: 8, broken: 4}
+  - {type: person, name: p, hip: [300, 294], face: front, mood: happy, hands: {l: [230, 190], r: [370, 190]}, feet: {l: [278.0, 400], r: [322.0, 400]}, scarf: red}
+  - {type: effort, at: [300, 420], r: 40, angles: [-150, -30, 30, 150], len: 14}

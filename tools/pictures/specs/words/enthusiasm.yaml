@@ -1,0 +1,11 @@
+id: enthusiasm
+kind: word
+chain: 眼睛发亮，讲得手舞足蹈 → 热情
+idea: 老师张开双臂兴奋地讲，身边火苗和星星环绕
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 346], face: front, mood: happy, hands: {l: [200, 200], r: [400, 200]}, feet: {l: [260, 466], r: [340, 466]}, scarf: red}
+  - {type: fire, at: [300, 120], scale: 0.8}
+  - {type: star, at: [150, 250], r: 16, col: gold}
+  - {type: star, at: [460, 250], r: 16, col: gold}
+  - {type: effort, at: [300, 230], r: 80, angles: [-170, -140, -40, -10], len: 18, col: red}

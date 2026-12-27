@@ -1,0 +1,9 @@
+id: currently
+kind: word
+root: cur
+chain: 此刻正在流 → 目前
+idea: 钟的指针指着现在，脚下的水正往前流
+items:
+  - {type: clock, at: [300, 200], scale: 1.6}
+  - {type: water, at: [0, 0], y: 430, x: [40, 560], rows: 3, col: sky}
+  - {type: bold_arrow, pts: [[120, 410], [480, 410]], width: 14, col: red}

@@ -1,0 +1,10 @@
+id: major
+kind: word
+root: mag
+chain: 较大的那个 → 主要的；专业
+idea: 三颗星，中间一颗最大，红箭头指着它
+items:
+  - {type: star, at: [150, 330], r: 34, col: gold}
+  - {type: star, at: [300, 300], r: 80, col: gold}
+  - {type: star, at: [450, 330], r: 34, col: gold}
+  - {type: arrow, pts: [[300, 120], [300, 200]], col: red, w: 5}

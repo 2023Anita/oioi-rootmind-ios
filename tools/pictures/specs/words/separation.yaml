@@ -1,0 +1,12 @@
+id: separation
+kind: word
+root: par
+chain: 分开 → 分离；分居
+idea: 一块木板墙把两个人隔开，两边各一间小屋
+items:
+  - {type: house, at: [110, 470], scale: 0.8}
+  - {type: house, at: [490, 470], scale: 0.8}
+  - {type: poly, pts: [[290, 180], [310, 180], [310, 470], [290, 470]], fill: ink, opacity: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 385], face: left, mood: sad, scale: 0.8, feet: {l: [202, 466], r: [238, 466]}, scarf: red}
+  - {type: person, name: q, hip: [380, 385], face: right, mood: sad, scale: 0.8, feet: {l: [362, 466], r: [398, 466]}}

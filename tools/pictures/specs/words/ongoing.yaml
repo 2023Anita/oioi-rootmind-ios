@@ -1,0 +1,10 @@
+id: ongoing
+kind: word
+root: go
+chain: 继续走 → 还在走着 → 正在进行的
+idea: 人正迈步走在路上，身后脚印，前面虚线还很长
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: footprints, pts: [[60, 470], [220, 470]], n: 3, scale: 0.5, gap: 10}
+  - {type: person, hip: [280, 360], face: right, mood: calm, hands: {l: [246, 400], r: [314, 400]}, feet: {l: [240, 466], r: [320, 460]}, scarf: red, lean: 8}
+  - {type: dashes, pts: [[350, 420], [540, 420]], w: 3, head: 12, col: red}

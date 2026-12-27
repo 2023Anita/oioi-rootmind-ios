@@ -1,0 +1,13 @@
+id: prototype
+kind: word
+root: typ
+chain: 最早的那个模子 → 原型
+idea: 工程师测试第一辆车模型，后面排着照它做出来的一辆辆车
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: cart_wagon, at: [220, 400]}
+  - {type: stamp, at: [220, 250], scale: 0.8}
+  - {type: cart_wagon, at: [380, 420], scale: 0.6}
+  - {type: cart_wagon, at: [480, 420], scale: 0.6}
+  - {type: arrow, pts: [[280, 330], [360, 390]], col: red, w: 5}
+  - {type: person, name: p, hip: [90, 356], face: right, mood: think, hands: {r: [150, 360]}, feet: {l: [68, 466], r: [112, 466]}, scarf: red, hat: sky}

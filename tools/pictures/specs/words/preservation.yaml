@@ -1,0 +1,11 @@
+id: preservation
+kind: word
+root: serv
+chain: 保存下来 → 保存；保护
+idea: 人撑着一把大伞，罩住一根古老的石柱不被雨淋
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: cloud, at: [300, 100], scale: 1.2, rain: true}
+  - {type: pillar, at: [300, 380], scale: 1.2}
+  - {type: umbrella, at: [300, 220], scale: 1.6}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: calm, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [290, 300]}, scarf: red}

@@ -1,0 +1,13 @@
+id: disposition
+kind: word
+root: pos
+chain: 分别摆放 → 各人天生的样子 → 性情；倾向
+idea: 两个人分站两边：一个头顶太阳笑着，一个头顶乌云皱眉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [440, 40]]}
+  - {type: person, name: a, hip: [160, 364], face: right, mood: happy, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {l: [110, 300], r: [210, 300]}, scarf: red}
+  - {type: person, name: b, hip: [440, 364], face: left, mood: sad, feet: {l: [422.0, 466], r: [458.0, 466]}}
+  - {type: sun, at: [160, 120], scale: 0.6}
+  - {type: cloud, at: [440, 120], scale: 0.8, dark: true, rain: true}
+  - {type: bold_arrow, pts: [[260, 330], [220, 330]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[340, 330], [380, 330]], width: 14, col: red}

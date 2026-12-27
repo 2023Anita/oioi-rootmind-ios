@@ -1,0 +1,10 @@
+id: aspiration
+kind: word
+root: spir
+chain: 朝着上面呼气使劲 → 志向；渴望
+idea: 人站在山脚，抬头望向山顶的旗子，一条虚线一路向上
+items:
+  - {type: mountain, at: [380, 300], scale: 2.4, flag: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [120, 364], face: right, mood: happy, feet: {l: [102.0, 466], r: [138.0, 466]}, hands: {r: [170, 200]}, scarf: red, look: -30}
+  - {type: dashes, pts: [[180, 420], [300, 320], [380, 160]], w: 3, col: red, head: 14}

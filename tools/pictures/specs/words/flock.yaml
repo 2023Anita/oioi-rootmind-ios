@@ -1,0 +1,24 @@
+id: flock
+kind: word
+chain: 一大群鸟一起转弯 → 群；聚集
+idea: 几十只鸟排成一片同时转向，红色弧线箭头
+items:
+  - {type: bird, at: [120, 180], scale: 0.6}
+  - {type: bird, at: [180, 194], scale: 0.6}
+  - {type: bird, at: [240, 180], scale: 0.6}
+  - {type: bird, at: [300, 194], scale: 0.6}
+  - {type: bird, at: [360, 180], scale: 0.6}
+  - {type: bird, at: [420, 194], scale: 0.6}
+  - {type: bird, at: [140, 230], scale: 0.6}
+  - {type: bird, at: [200, 244], scale: 0.6}
+  - {type: bird, at: [260, 230], scale: 0.6}
+  - {type: bird, at: [320, 244], scale: 0.6}
+  - {type: bird, at: [380, 230], scale: 0.6}
+  - {type: bird, at: [440, 244], scale: 0.6}
+  - {type: bird, at: [160, 280], scale: 0.6}
+  - {type: bird, at: [220, 294], scale: 0.6}
+  - {type: bird, at: [280, 280], scale: 0.6}
+  - {type: bird, at: [340, 294], scale: 0.6}
+  - {type: bird, at: [400, 280], scale: 0.6}
+  - {type: bird, at: [460, 294], scale: 0.6}
+  - {type: bold_arrow, pts: [[120, 460], [300, 520], [470, 420]], width: 16, col: red}

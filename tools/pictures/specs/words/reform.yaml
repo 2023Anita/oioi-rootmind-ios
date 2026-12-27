@@ -1,0 +1,12 @@
+id: reform
+kind: word
+root: form
+chain: 重新塑形 → 推倒旧样重做 → 改革
+idea: 一个裂开的旧罐子，经红色掉头箭头重新捏成一只新罐子
+items:
+  - {type: ground, y: 450, x: [40, 560], shadows: [[150, 45], [450, 45]]}
+  - {type: pot, at: [150, 390], scale: 1.3, col: gold}
+  - {type: line, pts: [[130, 340], [150, 380], [140, 420]], w: 4, col: red}
+  - {type: bold_arrow, pts: [[200, 300], [260, 200], [360, 200], [410, 300]], width: 20, col: red}
+  - {type: pot, at: [450, 390], scale: 1.3, col: gold}
+  - {type: star, at: [520, 300], r: 16, col: gold}

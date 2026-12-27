@@ -1,0 +1,14 @@
+id: mass
+kind: word
+root: mass
+chain: 一团团聚在一起 → 一大团 → 质量；大量
+idea: 许多小团块被红箭头汇拢，揉成一个大团
+items:
+  - {type: ball, at: [100, 180], r: 22, col: gold}
+  - {type: ball, at: [130, 300], r: 18, col: gold}
+  - {type: ball, at: [90, 420], r: 24, col: gold}
+  - {type: ball, at: [180, 240], r: 16, col: gold}
+  - {type: ball, at: [170, 380], r: 20, col: gold}
+  - {type: arrow, pts: [[210, 220], [310, 280]], col: red, w: 5}
+  - {type: arrow, pts: [[210, 380], [310, 320]], col: red, w: 5}
+  - {type: ball, at: [420, 300], r: 100, col: gold}

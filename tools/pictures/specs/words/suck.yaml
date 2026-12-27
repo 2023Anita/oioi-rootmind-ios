@@ -1,0 +1,10 @@
+id: suck
+kind: word
+chain: 嘴含吸管往里吸 → 吸；吮
+idea: 侧脸含着吸管，从杯子里把饮料往嘴里吸，水位下降
+items:
+  - {type: profile_head, at: [200, 260], scale: 1.4}
+  - {type: line, pts: [[268, 278], [360, 300], [420, 330]], w: 9, col: red}
+  - {type: b97_glass, at: [440, 400], scale: 1.4, level: 0.3}
+  - {type: bold_arrow, pts: [[400, 230], [330, 220]], width: 16, col: red}
+  - {type: arrow, pts: [[520, 330], [520, 420]], col: sky, w: 5}

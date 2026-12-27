@@ -1,0 +1,13 @@
+id: prime
+kind: word
+root: prim
+chain: 排第一 → 最好的 → 首要的
+idea: 领奖台最高处的人高举奖杯，两边台子矮一截
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: box, at: [240, 330], size: [120, 140], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: box, at: [120, 390], size: [120, 80], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: box, at: [360, 410], size: [120, 60], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [300, 224], face: front, mood: happy, feet: {l: [282.0, 326], r: [318.0, 326]}, hands: {l: [250, 160], r: [340, 120]}, scarf: red}
+  - {type: trophy, at: [350, 100], scale: 0.5}
+  - {type: star, at: [200, 120], r: 14, col: gold}

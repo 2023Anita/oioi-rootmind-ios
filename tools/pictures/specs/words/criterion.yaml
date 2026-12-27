@@ -1,0 +1,13 @@
+id: criterion
+kind: word
+root: crit
+chain: 判断用的工具 → 标准
+idea: 一道标准高度的横杆，够得着的打勾，够不着的打叉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 260], [540, 260]], w: 6, col: red}
+  - {type: blocks, at: [120, 470], size: [80, 70], cells: [[0, 0], [0, 1], [0, 2]], cols: [gold]}
+  - {type: blocks, at: [380, 470], size: [80, 70], cells: [[0, 0]], cols: [gold]}
+  - {type: line, pts: [[140, 180], [160, 200], [200, 150]], w: 6, col: red}
+  - {type: line, pts: [[400, 310], [440, 350]], w: 7, col: red}
+  - {type: line, pts: [[440, 310], [400, 350]], w: 7, col: red}

@@ -1,0 +1,9 @@
+id: illuminate
+kind: word
+root: luc
+chain: 把光照进去 → 黑屋变亮 → 照亮；阐明
+idea: 一支点亮的蜡烛被送进黑屋子，光芒照满屋里
+items:
+  - {type: cell_room, at: [330, 300], scale: 2.4}
+  - {type: candle, at: [330, 330], glow: true}
+  - {type: bold_arrow, pts: [[100, 300], [200, 300]], width: 20, col: red}

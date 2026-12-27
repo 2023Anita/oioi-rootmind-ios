@@ -1,0 +1,7 @@
+id: steady
+kind: word
+chain: 一步一个台阶稳稳往上 → 稳定的；使稳定
+idea: 一排高度均匀递增的柱子，像平稳的阶梯，上方一条平直斜线
+items:
+  - {type: b96_graph, at: [300, 300], scale: 3.0, kind: bars, bars: [20, 40, 60]}
+  - {type: line, pts: [[130, 400], [470, 160]], w: 4, col: red}

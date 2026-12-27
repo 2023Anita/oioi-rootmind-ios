@@ -1,0 +1,11 @@
+id: undergraduate
+kind: word
+root: grad
+chain: 学位之下的 → 还在台阶下面的学生 → 本科生
+idea: 台阶顶上一个戴方帽的人，台阶底下一个抱着书的学生往上看
+items:
+  - {type: stairs, at: [300, 380], scale: 2.4, n: 5, step: [34, 20]}
+  - {type: person, hip: [463, 184], face: right, mood: happy, hands: {l: [429, 224], r: [497, 224]}, feet: {l: [452, 260], r: [474, 260]}, scale: 0.7, hat: ink}
+  - {type: ground, y: 500, x: [40, 100], shadows: [[70, 45]]}
+  - {type: person, hip: [70, 420], face: right, mood: think, hands: {l: [90, 400], r: [100, 390]}, feet: {l: [58, 498], r: [82, 498]}, scarf: red, scale: 0.75, look: -30}
+  - {type: book, at: [100, 390], scale: 0.4}

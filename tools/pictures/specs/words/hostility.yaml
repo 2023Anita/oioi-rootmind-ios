@@ -1,0 +1,10 @@
+id: hostility
+kind: word
+root: host
+chain: 敌人一样 → 互相仇视 → 敌意
+idea: 两人背对背抱臂，互相斜眼瞪着，中间一道闪电
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [420, 45]]}
+  - {type: person, hip: [180, 360], face: left, mood: angry, hands: {l: [160, 300], r: [200, 300]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red, look: 30}
+  - {type: person, hip: [420, 360], face: right, mood: angry, hands: {l: [400, 300], r: [440, 300]}, feet: {l: [390, 466], r: [450, 466]}, look: -30}
+  - {type: bolt, at: [300, 200], scale: 1.0}

@@ -1,0 +1,11 @@
+id: possess
+kind: word
+root: sed
+chain: 坐在上面 → 占住 → 拥有
+idea: 人稳稳坐在一个装满钱币的大箱子上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: box, at: [200, 360], size: [200, 106], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: coin, at: [260, 352], scale: 0.5, stack: 2}
+  - {type: gem, at: [340, 345], scale: 0.4}
+  - {type: person, name: p, hip: [290, 340], face: right, mood: happy, feet: {l: [340, 466], r: [356, 466]}, hands: {l: [250, 350], r: [340, 350]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}

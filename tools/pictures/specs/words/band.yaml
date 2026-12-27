@@ -1,0 +1,14 @@
+id: band
+kind: word
+root: bind
+chain: 捆在一起的一群 → 乐队；带子
+idea: 三个人一起奏乐：一个吹号，一个敲鼓，一个弹琴
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [130, 358], face: right, mood: calm, hands: {r: [190, 270], l: [180, 280]}, feet: {l: [104, 466], r: [156, 466]}}
+  - {type: trumpet, at: [230, 270], scale: 0.6}
+  - {type: person, name: p, hip: [300, 358], face: right, mood: calm, hands: {r: [330, 380]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: drum, at: [340, 420], scale: 0.7}
+  - {type: person, name: p, hip: [460, 358], face: left, mood: calm, hands: {l: [410, 330]}, feet: {l: [434, 466], r: [486, 466]}}
+  - {type: lyre, at: [410, 330], scale: 0.6}
+  - {type: note, at: [300, 120], scale: 0.6}

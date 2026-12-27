@@ -1,0 +1,12 @@
+id: transformation
+kind: word
+root: form
+chain: 改变形状 → 一步步变了样 → 转变；变革
+idea: 一颗种子 → 小苗 → 大树，三个阶段由红箭头连起
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: sprout, at: [100, 430], scale: 0.7, stage: 0, seed: true}
+  - {type: arrow, pts: [[150, 400], [200, 400]], col: red, w: 5}
+  - {type: sprout, at: [260, 400], scale: 1.0, stage: 2}
+  - {type: arrow, pts: [[320, 380], [370, 380]], col: red, w: 5}
+  - {type: tree, at: [460, 330], scale: 1.6}

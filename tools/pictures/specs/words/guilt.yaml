@@ -1,0 +1,11 @@
+id: guilt
+kind: word
+chain: 打碎了东西低头不敢看 → 内疚；罪责
+idea: 人低着头手背在身后，脚边一只碎罐子，头顶一朵乌云
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 40]]}
+  - {type: cloud, at: [250, 110], scale: 0.8, dark: true}
+  - {type: person, name: p, hip: [250, 360], face: right, look: 35, mood: sad, hands: {l: [215, 360], r: [225, 370]}, feet: {l: [220, 466], r: [280, 466]}, scarf: red}
+  - {type: poly, pts: [[360, 465], [380, 420], [410, 440], [400, 465]], fill: red}
+  - {type: poly, pts: [[420, 465], [430, 430], [460, 425], [470, 465]], fill: red}
+  - {type: poly, pts: [[390, 400], [410, 395], [405, 412]], fill: red}

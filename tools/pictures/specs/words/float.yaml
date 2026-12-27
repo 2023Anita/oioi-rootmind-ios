@@ -1,0 +1,9 @@
+id: float
+kind: word
+chain: 不沉 → 托在水面上 → 漂浮
+idea: 一根木头和一只小船轻轻浮在水面，下面是水波
+items:
+  - {type: water, y: 390, x: [40, 560], rows: 4, col: sky}
+  - {type: boat, at: [380, 340], scale: 0.6}
+  - {type: log, at: [160, 372], scale: 0.6, ang: 0}
+  - {type: bold_arrow, pts: [[160, 300], [160, 230]], width: 16, col: red}

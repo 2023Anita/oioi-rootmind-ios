@@ -1,0 +1,11 @@
+id: transparent
+kind: word
+root: par
+chain: 透过去能看见的 → 透明的
+idea: 一扇玻璃窗，透过它能看见后面的鱼缸和小鱼
+items:
+  - {type: jug, at: [300, 320], scale: 2.2, level: 0.7}
+  - {type: fish, at: [280, 360], scale: 0.7}
+  - {type: eye_small, at: [100, 320], scale: 1.2}
+  - {type: dashes, pts: [[150, 320], [220, 320]], w: 3, head: 12}
+  - {type: dashes, pts: [[380, 320], [500, 320]], w: 3, head: 12}

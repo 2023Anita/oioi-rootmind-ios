@@ -1,0 +1,11 @@
+id: eject
+kind: word
+root: ject
+chain: 往外扔 → 从门里被甩出去 → 弹出；驱逐
+idea: 门一开，一个人被扔出门外，腾空带着速度线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 50]]}
+  - {type: door, at: [70, 190], size: [150, 280], open: 0.8}
+  - {type: person, name: p, hip: [380, 300], lean: 60, face: right, mood: surprise, hands: {r: [460, 220], l: [450, 280]}, feet: {l: [300, 330], r: [310, 290]}, scarf: red}
+  - {type: motion, at: [270, 300], ang: 180, n: 4, len: 40, gap: 16}
+  - {type: bold_arrow, pts: [[180, 140], [330, 120], [480, 130]], width: 20, col: red}

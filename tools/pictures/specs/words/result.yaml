@@ -1,0 +1,13 @@
+id: result
+kind: word
+root: sal
+chain: 跳回来的东西 → 一下落定的 → 结果；导致
+idea: 人把球扔向墙，球弹回来正好落进篮子里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: poly, pts: [[480, 120], [530, 120], [530, 470], [480, 470]], fill: gold}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, feet: {l: [132.0, 466], r: [168.0, 466]}, hands: {r: [230, 260]}, scarf: red}
+  - {type: dashes, pts: [[240, 250], [470, 200]], w: 3, col: red, head: 14}
+  - {type: bold_arrow, pts: [[470, 220], [380, 250], [330, 380]], width: 14, col: red}
+  - {type: bowl, at: [320, 440], scale: 0.8}
+  - {type: ball, at: [320, 420], r: 16, col: red}

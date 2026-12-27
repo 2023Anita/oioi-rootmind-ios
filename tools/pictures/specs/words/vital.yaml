@@ -1,0 +1,12 @@
+id: vital
+kind: word
+root: viv
+chain: 关乎生命的 → 至关重要的
+idea: 蜜蜂给花授粉，花结出庄稼，中间一颗跳动的红心
+items:
+  - {type: flower, at: [160, 380], scale: 1.2}
+  - {type: bird, at: [200, 210], scale: 0.6}
+  - {type: heart, at: [300, 300], r: 30}
+  - {type: bread, at: [450, 330], scale: 0.9}
+  - {type: arrow, pts: [[340, 300], [400, 310]], col: red, w: 5}
+  - {type: arrow, pts: [[200, 280], [260, 300]], col: red, w: 5}

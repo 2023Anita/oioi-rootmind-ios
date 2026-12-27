@@ -1,0 +1,15 @@
+id: exception
+kind: word
+root: cept
+chain: 被拿出去的那个 → 例外
+idea: 一排黄球里只有一个红球，被红圈圈出来
+items:
+  - {type: ball, at: [90, 300], r: 28, col: gold}
+  - {type: ball, at: [160, 300], r: 28, col: gold}
+  - {type: ball, at: [230, 300], r: 28, col: gold}
+  - {type: ball, at: [300, 300], r: 28, col: red}
+  - {type: ball, at: [370, 300], r: 28, col: gold}
+  - {type: ball, at: [440, 300], r: 28, col: gold}
+  - {type: ball, at: [510, 300], r: 28, col: gold}
+  - {type: ringshape, at: [300, 300], r: 52}
+  - {type: bold_arrow, pts: [[300, 150], [300, 230]], width: 14, col: red}

@@ -1,0 +1,11 @@
+id: ideal
+kind: word
+chain: 阳光、雨水、好土都刚刚好 → 理想的；理想
+idea: 一棵挂满果子的树，上有太阳和小雨，下有肥土，旁边一颗金星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [130, 120], scale: 0.9}
+  - {type: cloud, at: [460, 120], scale: 0.9, rain: true}
+  - {type: tree, at: [300, 330], scale: 1.8, fruit: [[-20, -30], [20, -10], [0, -50]]}
+  - {type: star, at: [470, 330], r: 24, col: gold}
+  - {type: b96_check, at: [130, 360], scale: 0.9}

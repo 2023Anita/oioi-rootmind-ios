@@ -1,0 +1,10 @@
+id: substantially
+kind: word
+root: sist
+chain: 实打实地 → 大幅地
+idea: 旁边一个小积木，这边一下子长成又高又大的一摞
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[340, 120]]}
+  - {type: blocks, at: [100, 470], size: [60, 40], cells: [[0, 0]], cols: [gold]}
+  - {type: blocks, at: [300, 470], size: [70, 50], cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0, 2], [1, 2], [0, 3], [1, 3]], cols: [red]}
+  - {type: bold_arrow, pts: [[200, 420], [260, 220]], width: 18, col: red}

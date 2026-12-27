@@ -1,0 +1,12 @@
+id: evolution
+kind: word
+root: volv
+chain: 卷着的慢慢展开 → 演变 → 进化
+idea: 一串从小到大、由爬到站立的身影，一步步往前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: fish, at: [90, 440], scale: 0.5}
+  - {type: mouse, at: [190, 440], scale: 0.6}
+  - {type: person, name: a, hip: [310, 402], lean: 40, face: right, mood: calm, scale: 0.6, feet: {l: [297, 466], r: [323, 466]}}
+  - {type: person, name: b, hip: [450, 367], face: right, mood: happy, scale: 0.9, feet: {l: [430, 466], r: [470, 466]}, scarf: red}
+  - {type: arrow, pts: [[80, 200], [520, 200]], col: red, w: 5}

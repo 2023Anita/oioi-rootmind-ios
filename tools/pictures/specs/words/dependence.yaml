@@ -1,0 +1,12 @@
+id: dependence
+kind: word
+root: pend
+chain: 靠着别的东西 → 依赖
+idea: 一株软软的藤蔓靠着一根木棍才站得住
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[300, 466], [300, 150]], w: 7}
+  - {type: line, pts: [[300, 460], [270, 400], [330, 340], [270, 280], [320, 220], [300, 170]], w: 4, col: sage}
+  - {type: sprout, at: [300, 160], scale: 0.6, stage: 2}
+  - {type: sprout, at: [450, 450], scale: 0.6, stage: 1}
+  - {type: line, pts: [[450, 450], [500, 470]], w: 2}

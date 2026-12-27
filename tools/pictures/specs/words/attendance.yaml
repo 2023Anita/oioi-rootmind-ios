@@ -1,0 +1,9 @@
+id: attendance
+kind: word
+root: tend
+chain: 来到现场的人 → 出席；出席人数
+idea: 博物馆门口挤满来参观的人，旁边记着一排计数
+items:
+  - {type: temple, at: [300, 220], scale: 1.6}
+  - {type: crowd, at: [300, 400], scale: 1.8, n: 4, rows: 2, happy: true}
+  - {type: tally, at: [110, 120], scale: 0.7, n: 5}

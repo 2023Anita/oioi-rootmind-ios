@@ -1,0 +1,13 @@
+id: enroll
+kind: word
+chain: 把名字写进名单 → 成为学校一员 → 注册；入学
+idea: 学生俯身在桌上的名单上写名字，后面是学校大门
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [440, 300], scale: 1.4}
+  - {type: line, pts: [[120, 380], [300, 380]], w: 5}
+  - {type: line, pts: [[140, 380], [140, 470]], w: 4}
+  - {type: line, pts: [[280, 380], [280, 470]], w: 4}
+  - {type: paper, at: [210, 360], scale: 0.6, ang: -80}
+  - {type: person, name: p, hip: [300, 360], lean: -15, face: left, mood: happy, hands: {l: [220, 360], r: [330, 380]}, feet: {l: [280, 466], r: [330, 466]}, scarf: red}
+  - {type: pen, at: '@p.hand_l+[-6,-16]', scale: 0.5, ang: -20}

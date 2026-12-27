@@ -1,0 +1,11 @@
+id: disclose
+kind: word
+root: clud
+chain: 不再关着 → 打开给人看 → 揭露；公开
+idea: 幕布拉开，露出后面藏着的宝石
+items:
+  - {type: gem, at: [300, 320], scale: 1.6}
+  - {type: curtain, at: [130, 320], open: 0.6}
+  - {type: curtain, at: [470, 320], open: 0.6, flip: true}
+  - {type: bold_arrow, pts: [[240, 130], [120, 130]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[360, 130], [480, 130]], width: 12, col: red}

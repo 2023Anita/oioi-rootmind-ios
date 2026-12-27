@@ -1,0 +1,9 @@
+id: regular
+kind: word
+root: reg
+chain: 合乎规则的 → 间隔一样整齐 → 规律的；常规的
+idea: 一排篱笆桩间距一模一样，下面一把尺子量着
+items:
+  - {type: ground, y: 400, x: [40, 560], shadows: []}
+  - {type: fence, at: [300, 360], scale: 1.6}
+  - {type: ruler, at: [300, 450], scale: 2.6}

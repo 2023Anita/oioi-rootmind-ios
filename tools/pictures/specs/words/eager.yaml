@@ -1,0 +1,10 @@
+id: eager
+kind: word
+chain: 身子往前探 → 恨不得马上拿到 → 渴望的；热切的
+idea: 人踮脚前倾、两手伸出、眼睛发亮，扑向桌上的面包
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
+  - {type: person, name: p, hip: [220, 340], lean: 32, face: right, mood: happy, hands: {r: [380, 290], l: [370, 270]}, feet: {l: [160, 466], r: [250, 460]}, scarf: red}
+  - {type: bread, at: [450, 300], scale: 0.9}
+  - {type: motion, at: [130, 300], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: star, at: [430, 220], r: 14, col: gold}

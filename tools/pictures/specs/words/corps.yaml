@@ -1,0 +1,16 @@
+id: corps
+kind: word
+root: corp
+chain: 成为一体的一群 → 军团；团体
+idea: 戴头盔的一排士兵步伐一致地往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [120, 386], face: right, mood: calm, scale: 0.75, feet: {l: [100, 466], r: [140, 466]}}
+  - {type: helmet, at: [120, 270], scale: 0.35}
+  - {type: person, name: p, hip: [240, 386], face: right, mood: calm, scale: 0.75, feet: {l: [220, 466], r: [260, 466]}}
+  - {type: helmet, at: [240, 270], scale: 0.35}
+  - {type: person, name: p, hip: [360, 386], face: right, mood: calm, scale: 0.75, feet: {l: [340, 466], r: [380, 466]}, scarf: red}
+  - {type: helmet, at: [360, 270], scale: 0.35}
+  - {type: person, name: p, hip: [480, 386], face: right, mood: calm, scale: 0.75, feet: {l: [460, 466], r: [500, 466]}}
+  - {type: helmet, at: [480, 270], scale: 0.35}
+  - {type: bold_arrow, pts: [[150, 160], [450, 160]], width: 12, col: red}

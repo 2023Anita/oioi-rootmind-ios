@@ -1,0 +1,13 @@
+id: squad
+kind: word
+chain: 几名消防员排成一个小队 → 小队
+idea: 四个戴头盔的人排成一排，拿着水管冲向火
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fire, at: [500, 390], scale: 1.3}
+  - {type: person, name: a, hip: [100, 370], face: right, mood: strain, hat: red, scale: 0.8, hands: {r: [150, 330]}, feet: {l: [85, 466], r: [120, 466]}}
+  - {type: person, name: b, hip: [190, 370], face: right, mood: strain, hat: red, scale: 0.8, hands: {r: [240, 330]}, feet: {l: [175, 466], r: [210, 466]}}
+  - {type: person, name: c, hip: [280, 370], face: right, mood: strain, hat: red, scale: 0.8, hands: {r: [330, 330]}, feet: {l: [265, 466], r: [300, 466]}}
+  - {type: person, name: d, hip: [370, 370], face: right, mood: strain, hat: red, scale: 0.8, hands: {r: [420, 320]}, feet: {l: [355, 466], r: [390, 466]}, scarf: red}
+  - {type: rope, pts: [[150, 330], [240, 330], [330, 330], [420, 320]], thick: 6, col: ink}
+  - {type: drops, pts: [[450, 300], [480, 320]], scale: 0.3}

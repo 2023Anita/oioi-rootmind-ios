@@ -1,0 +1,9 @@
+id: chuckle
+kind: word
+chain: 捂着嘴轻轻地笑 → 轻笑
+idea: 人一手捂嘴，眯眼轻笑，旁边几个小小的笑声弧
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {r: [312, 250], l: [250, 340]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: sound, at: [350, 230], ang: -30, span: 30, n: 2}
+  - {type: sound, at: [250, 230], ang: 210, span: 30, n: 2}

@@ -1,0 +1,13 @@
+id: siege
+kind: word
+chain: 城外四面扎营把城围住 → 围攻；包围
+idea: 城堡被一圈营帐和士兵团团围住
+items:
+  - {type: ground, y: 420, x: [40, 560]}
+  - {type: castle, at: [300, 340], scale: 1.4}
+  - {type: tent, at: [90, 460], scale: 0.6}
+  - {type: tent, at: [510, 460], scale: 0.6}
+  - {type: tent, at: [300, 520], scale: 0.6}
+  - {type: tent, at: [140, 360], scale: 0.5}
+  - {type: tent, at: [470, 360], scale: 0.5}
+  - {type: orbit, at: [300, 380], rx: 250, ry: 160, a0: 0, a1: 340, col: red}

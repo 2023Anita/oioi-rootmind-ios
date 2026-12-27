@@ -1,0 +1,12 @@
+id: consistent
+kind: word
+root: sist
+chain: 站在一起一个样 → 一致的；始终如一的
+idea: 一排人整整齐齐站着，姿势一模一样，红虚线贴着他们的头顶
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [120, 364], face: right, mood: calm, feet: {l: [102.0, 466], r: [138.0, 466]}}
+  - {type: person, name: b, hip: [240, 364], face: right, mood: calm, feet: {l: [222.0, 466], r: [258.0, 466]}}
+  - {type: person, name: p, hip: [360, 364], face: right, mood: calm, feet: {l: [342.0, 466], r: [378.0, 466]}, scarf: red}
+  - {type: person, name: d, hip: [480, 364], face: right, mood: calm, feet: {l: [462.0, 466], r: [498.0, 466]}}
+  - {type: dashes, pts: [[70, 214], [530, 214]], w: 3, col: red}

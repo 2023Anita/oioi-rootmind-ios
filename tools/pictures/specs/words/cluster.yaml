@@ -1,0 +1,10 @@
+id: cluster
+kind: word
+chain: 很多星星挤成一团 → 群；簇；聚集
+idea: 夜空里一团密密的星星聚在一起，周围只有零星几颗
+items:
+  - {type: star_sky, pts: [[280, 260], [310, 280], [330, 250], [300, 230], [260, 290], [320, 310], [290, 320], [350, 280], [270, 240]], r: 10}
+  - {type: orbit, at: [305, 275], rx: 90, ry: 80, a0: 0, a1: 360, col: red}
+  - {type: star, at: [100, 120], r: 8, col: gold}
+  - {type: star, at: [500, 460], r: 8, col: gold}
+  - {type: star, at: [480, 120], r: 8, col: gold}

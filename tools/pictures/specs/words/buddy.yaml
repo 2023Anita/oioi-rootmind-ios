@@ -1,0 +1,9 @@
+id: buddy
+kind: word
+chain: 勾肩搭背的好伙伴 → 伙伴；哥们
+idea: 两人勾着肩膀一起走，笑得很开心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: person, name: a, hip: [250, 360], face: front, mood: happy, hands: {r: [340, 270], l: [210, 380]}, feet: {l: [220, 466], r: [270, 466]}, scarf: red}
+  - {type: person, name: b, hip: [350, 360], face: front, mood: happy, hands: {l: [260, 270], r: [390, 380]}, feet: {l: [330, 466], r: [380, 466]}}
+  - {type: star, at: [300, 150], r: 18, col: gold}

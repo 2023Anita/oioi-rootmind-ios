@@ -1,0 +1,13 @@
+id: quota
+kind: word
+root: quot
+chain: 份额 → 每人一份定量 → 配额；限额
+idea: 三只碗里各放着一样多的石子，一只手正往里分
+items:
+  - {type: ground, y: 430, x: [40, 560], shadows: []}
+  - {type: bowl, at: [150, 400], scale: 0.9, food: true}
+  - {type: bowl, at: [300, 400], scale: 0.9, food: true}
+  - {type: bowl, at: [450, 400], scale: 0.9}
+  - {type: hand, at: [450, 230], ang: 180}
+  - {type: ball, at: [450, 320], r: 12, col: gold}
+  - {type: dashes, pts: [[450, 300], [450, 370]], w: 3, col: red, head: 14}

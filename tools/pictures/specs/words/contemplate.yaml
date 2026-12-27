@@ -1,0 +1,10 @@
+id: contemplate
+kind: word
+chain: 托着下巴久久地想 → 沉思；考虑
+idea: 人坐在石头上手托下巴，头上的思考泡里是两条岔路
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [220, 440], r: 50}
+  - {type: person, name: p, hip: [220, 400], face: right, mood: think, look: 10, hands: {r: [262, 290], l: [260, 380]}, feet: {l: [290, 466], r: [300, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bubble, at: [410, 150], rx: 110, ry: 70, kind: thought, tail: [300, 240], fill: gold}
+  - {type: signpost, at: [410, 165], scale: 0.6}

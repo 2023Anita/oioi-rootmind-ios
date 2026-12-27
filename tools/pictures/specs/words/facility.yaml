@@ -1,0 +1,11 @@
+id: facility
+kind: word
+root: fac
+chain: 便于做事的东西 → 建好的场所器具 → 设施；才能
+idea: 房子门口修了一道坡道，人轻松走上坡进门
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [420, 470], scale: 2.2}
+  - {type: poly, pts: [[120, 470], [330, 410], [330, 470]], fill: gold}
+  - {type: person, hip: [230, 330], face: right, mood: happy, hands: {l: [200, 370], r: [270, 360]}, feet: {l: [200, 446], r: [250, 432]}, scarf: red, lean: 10}
+  - {type: bold_arrow, pts: [[110, 230], [220, 180]], width: 14, col: red}

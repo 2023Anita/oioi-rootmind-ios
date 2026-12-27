@@ -1,0 +1,13 @@
+id: trivial
+kind: word
+root: vi
+chain: 三岔路口闲聊的话 → 无关紧要 → 琐碎的
+idea: 三岔路口两个人闲聊鸡毛蒜皮的小事，话泡里只有一颗小石子
+items:
+  - {type: line, pts: [[300, 380], [300, 540]], w: 4}
+  - {type: line, pts: [[300, 380], [110, 220]], w: 4}
+  - {type: line, pts: [[300, 380], [490, 220]], w: 4}
+  - {type: person, name: a, hip: [220, 420], face: right, mood: happy, scale: 0.7, feet: {l: [205, 496], r: [235, 496]}, scarf: red}
+  - {type: person, name: b, hip: [380, 420], face: left, mood: happy, scale: 0.7, feet: {l: [365, 496], r: [395, 496]}}
+  - {type: bubble, at: [300, 200], rx: 70, ry: 46, kind: speech, tail: [260, 300], fill: gold}
+  - {type: stone, at: [300, 200], r: 8}

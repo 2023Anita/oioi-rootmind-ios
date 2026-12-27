@@ -1,0 +1,13 @@
+id: district
+kind: word
+root: strict
+chain: 被划开的一块地 → 地区；区
+idea: 一张地图被虚线分成几块，其中一块涂上颜色
+items:
+  - {type: paper, at: [300, 300], scale: 3.4, lines: 0}
+  - {type: dashes, pts: [[150, 300], [450, 300]], w: 3, col: ink}
+  - {type: dashes, pts: [[300, 150], [300, 450]], w: 3, col: ink}
+  - {type: dashes, pts: [[150, 220], [300, 220]], w: 3, col: ink}
+  - {type: poly, pts: [[305, 305], [440, 305], [440, 440], [305, 440]], fill: red, opacity: 0.4}
+  - {type: house, at: [370, 400], scale: 0.4}
+  - {type: tree, at: [220, 380], scale: 0.4}

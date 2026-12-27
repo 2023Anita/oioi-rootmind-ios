@@ -1,0 +1,10 @@
+id: prediction
+kind: word
+root: dict
+chain: 预先说出的结果 → 预测
+idea: 一条往上走的实线，后面接一段虚线，标出接下来会怎样
+items:
+  - {type: line, pts: [[80, 140], [80, 460], [520, 460]], w: 5}
+  - {type: line, pts: [[100, 420], [180, 380], [260, 360], [320, 300]], w: 6}
+  - {type: dashes, pts: [[320, 300], [400, 250], [480, 180]], w: 4, head: 12}
+  - {type: star, at: [480, 150], r: 16, col: gold}

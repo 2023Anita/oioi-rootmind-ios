@@ -1,0 +1,10 @@
+id: preach
+kind: word
+chain: 站在箱子上对众人讲 → 劝人向善 → 布道；说教
+idea: 人站在木箱上举手高声讲话，下面一群人仰头听
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 60]]}
+  - {type: box, at: [120, 380], size: [120, 70], depth: 24}
+  - {type: person, name: p, hip: [180, 270], face: right, mood: shout, hands: {r: [250, 200], l: [220, 300]}, feet: {l: [158.0, 376], r: [202.0, 376]}, scarf: red}
+  - {type: sound, at: [270, 230], ang: -10, span: 50, n: 3}
+  - {type: crowd, at: [430, 430], scale: 1.2, n: 6, rows: 2, gap: 50}

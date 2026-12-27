@@ -1,0 +1,9 @@
+id: release
+kind: word
+root: lax
+chain: 再松开 → 放出去 → 释放；发布
+idea: 手掌一张开，小鸟飞出去，红箭头向外
+items:
+  - {type: hand, at: [220, 400], scale: 1.6, spread: 5}
+  - {type: bird, at: [450, 140], scale: 1.6}
+  - {type: bold_arrow, pts: [[260, 280], [320, 230], [380, 190]], width: 14, col: red}

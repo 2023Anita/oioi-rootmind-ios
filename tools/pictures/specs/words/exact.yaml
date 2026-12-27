@@ -1,0 +1,12 @@
+id: exact
+kind: word
+root: act
+chain: 做到不差分毫 → 正中靶心 → 精确的
+idea: 人射出的箭不偏不倚正中靶心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40]]}
+  - {type: target, at: [450, 300], scale: 1.8, arrow: true}
+  - {type: person, name: p, hip: [130, 358], face: right, mood: calm, hands: {r: [200, 260], l: [190, 250]}, feet: {l: [104, 466], r: [156, 466]}, scarf: red}
+  - {type: bow, at: [205, 255], scale: 0.6}
+  - {type: dashes, pts: [[230, 250], [330, 270], [420, 295]], w: 3, head: 12}
+  - {type: star, at: [520, 200], r: 14, col: gold}

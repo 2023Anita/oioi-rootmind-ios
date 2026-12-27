@@ -1,0 +1,15 @@
+id: bold
+kind: word
+chain: 下笔又粗又重 → 敢用浓烈的颜色 → 大胆的；醒目的
+idea: 画家挥大刷子在画布上抹出几道浓重的红黄笔触
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[270, 350], [230, 470]], w: 5}
+  - {type: line, pts: [[410, 350], [450, 470]], w: 5}
+  - {type: line, pts: [[340, 350], [340, 470]], w: 5}
+  - {type: poly, pts: [[236, 196], [444, 196], [444, 356], [236, 356]], fill: paper}
+  - {type: line, pts: [[236, 196], [444, 196], [444, 356], [236, 356], [236, 196]], w: 5, smooth: false}
+  - {type: line, pts: [[260, 240], [330, 220], [420, 250]], w: 22, col: red}
+  - {type: line, pts: [[260, 300], [350, 320], [420, 290]], w: 22, col: gold}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: happy, hands: {r: [230, 250], l: [100, 380]}, feet: {l: [100, 466], r: [160, 466]}, scarf: red}
+  - {type: brush, at: '@p.hand_r+[10,-15]', scale: 0.8, ang: 50}

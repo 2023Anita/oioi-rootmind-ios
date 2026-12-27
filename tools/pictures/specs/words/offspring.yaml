@@ -1,0 +1,19 @@
+id: offspring
+kind: word
+chain: 一条鱼身后跟着一大群小鱼 → 后代
+idea: 大鱼游在前，后面跟着许多小鱼苗
+items:
+  - {type: water, y: 80, x: [40, 560], rows: 2, col: sky}
+  - {type: fish, at: [400, 280], scale: 3.0, col: gold}
+  - {type: fish, at: [80, 220], scale: 0.4, col: gold}
+  - {type: fish, at: [130, 234], scale: 0.4, col: gold}
+  - {type: fish, at: [180, 220], scale: 0.4, col: gold}
+  - {type: fish, at: [230, 234], scale: 0.4, col: gold}
+  - {type: fish, at: [80, 270], scale: 0.4, col: gold}
+  - {type: fish, at: [130, 284], scale: 0.4, col: gold}
+  - {type: fish, at: [180, 270], scale: 0.4, col: gold}
+  - {type: fish, at: [230, 284], scale: 0.4, col: gold}
+  - {type: fish, at: [80, 320], scale: 0.4, col: gold}
+  - {type: fish, at: [130, 334], scale: 0.4, col: gold}
+  - {type: fish, at: [180, 320], scale: 0.4, col: gold}
+  - {type: fish, at: [230, 334], scale: 0.4, col: gold}

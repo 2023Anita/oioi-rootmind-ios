@@ -1,0 +1,17 @@
+id: routinely
+kind: word
+root: rupt
+chain: 按走熟的路 → 每天照常做 → 例行地
+idea: 日历般的三格里，同一个人每天同一时间在浇同一棵苗
+items:
+  - {type: line, pts: [[200, 120], [200, 480]], w: 3, col: ink}
+  - {type: line, pts: [[400, 120], [400, 480]], w: 3, col: ink}
+  - {type: sun, at: [100, 170], scale: 0.3}
+  - {type: sun, at: [300, 170], scale: 0.3}
+  - {type: sun, at: [500, 170], scale: 0.3}
+  - {type: person, name: a, hip: [90, 402], face: right, mood: calm, scale: 0.55, feet: {l: [80.1, 456], r: [99.9, 456]}, hands: {r: [130, 380]}, scarf: red}
+  - {type: sprout, at: [160, 450], scale: 0.4, stage: 1}
+  - {type: person, name: b, hip: [290, 402], face: right, mood: calm, scale: 0.55, feet: {l: [280.1, 456], r: [299.9, 456]}, hands: {r: [330, 380]}, scarf: red}
+  - {type: sprout, at: [360, 450], scale: 0.4, stage: 1}
+  - {type: person, name: c, hip: [490, 402], face: right, mood: calm, scale: 0.55, feet: {l: [480.1, 456], r: [499.9, 456]}, hands: {r: [530, 380]}, scarf: red}
+  - {type: sprout, at: [555, 450], scale: 0.35, stage: 1}

@@ -1,0 +1,13 @@
+id: detect
+kind: word
+root: tect
+chain: 揭开盖子 → 发现藏着的东西 → 察觉；探测
+idea: 一只手掀起倒扣的碗，下面露出一颗红球，眼睛看见了
+items:
+  - {type: line, pts: [[80, 440], [520, 440]], w: 4}
+  - {type: bowl, at: [320, 300], scale: 2.2, ang: 180}
+  - {type: hand, at: [330, 200], scale: 0.9, ang: 180}
+  - {type: ball, at: [320, 410], r: 28, col: red}
+  - {type: eye_small, at: [130, 300], scale: 1.4}
+  - {type: dashes, pts: [[170, 310], [260, 390]], w: 3, head: 12}
+  - {type: bold_arrow, pts: [[470, 350], [470, 250]], width: 16, col: red}

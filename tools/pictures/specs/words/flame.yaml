@@ -1,0 +1,9 @@
+id: flame
+kind: word
+chain: 火苗跳动，颜色变绿 → 火焰
+idea: 一支蜡烛和一团大火焰，其中一团火苗被撒了粉变成绿色
+items:
+  - {type: candle, at: [160, 360], scale: 1.6}
+  - {type: fire, at: [420, 360], scale: 1.6}
+  - {type: wash, pts: [[400, 260], [440, 260], [450, 320], [420, 360], [390, 320]], col: sage, opacity: 0.7}
+  - {type: drops, pts: [[440, 180], [470, 200]], scale: 0.2, col: sage}

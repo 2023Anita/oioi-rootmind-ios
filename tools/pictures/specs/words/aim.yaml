@@ -1,0 +1,9 @@
+id: aim
+kind: word
+chain: 对准一个方向 → 目标；瞄准
+idea: 人眯着一只眼举起手臂，对准远处的星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: think, hands: {r: [260, 250], l: [250, 258]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: dashes, pts: [[270, 248], [460, 150]], w: 3, head: 14, col: red}
+  - {type: star, at: [480, 140], r: 28}

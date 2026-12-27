@@ -1,0 +1,12 @@
+id: scholarship
+kind: word
+root: schol
+chain: 给读书人的钱 → 奖学金；学问
+idea: 一只手把一袋钱递给抱着书的学生
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [262, 320], l: [256, 330]}, scarf: red}
+  - {type: book, at: [250, 320], scale: 0.5}
+  - {type: hand, at: [460, 280], ang: -90, flip: true}
+  - {type: moneybag, at: [380, 280], scale: 0.7}
+  - {type: bold_arrow, pts: [[420, 200], [300, 220]], width: 14, col: red}

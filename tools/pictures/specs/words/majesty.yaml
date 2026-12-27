@@ -1,0 +1,13 @@
+id: majesty
+kind: word
+root: mag
+chain: 伟大 → 王者的气派 → 威严；陛下
+idea: 戴王冠的人坐在高台的椅子上，下面两个小人弯腰行礼
+items:
+  - {type: poly, pts: [[220, 300], [380, 300], [380, 470], [220, 470]], fill: gold, opacity: 0.5}
+  - {type: chair, at: [270, 246], scale: 0.9, flip: false}
+  - {type: person, name: p, hip: [275, 219], face: right, mood: calm, scale: 0.9, hands: {l: [300, 250], r: [330, 250]}, feet: {l: [328, 296], r: [342, 296]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: crown, at: [277, 96], scale: 0.45}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 30], [480, 30]]}
+  - {type: person, name: a, hip: [110, 396], face: right, mood: calm, scale: 0.7, lean: 40, feet: {l: [95, 466], r: [125, 466]}}
+  - {type: person, name: b, hip: [490, 396], face: left, mood: calm, scale: 0.7, lean: -40, feet: {l: [475, 466], r: [505, 466]}}

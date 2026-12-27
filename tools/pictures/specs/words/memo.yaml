@@ -1,0 +1,11 @@
+id: memo
+kind: word
+root: memor
+chain: 要记住的事 → 写张小条 → 备忘录
+idea: 一张小纸条被图钉钉在板上，旁边一支笔和一个钟
+items:
+  - {type: board, at: [300, 300], scale: 1.5}
+  - {type: paper, at: [260, 290], scale: 0.8, lines: 3}
+  - {type: pin, at: [260, 230], scale: 0.4}
+  - {type: clock, at: [400, 280], scale: 0.5}
+  - {type: pen, at: [460, 420], scale: 0.6, ang: 30}

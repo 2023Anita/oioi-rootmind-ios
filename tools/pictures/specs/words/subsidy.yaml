@@ -1,0 +1,14 @@
+id: subsidy
+kind: word
+root: sed
+chain: 坐在下面撑着 → 补贴
+idea: 人吃力地挑着担子，下面一只手托着一摞钱币帮他往上撑
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40]]}
+  - {type: person, name: p, hip: [260, 364], face: right, mood: strain, feet: {l: [242.0, 466], r: [278.0, 466]}, hands: {l: [220, 250], r: [300, 250]}, scarf: red}
+  - {type: line, pts: [[150, 250], [370, 250]], w: 8, col: gold}
+  - {type: sack, at: [160, 280], scale: 0.7}
+  - {type: sack, at: [360, 280], scale: 0.7}
+  - {type: hand, at: [460, 410], ang: 0}
+  - {type: coin, at: [460, 330], scale: 0.5, stack: 3}
+  - {type: bold_arrow, pts: [[520, 300], [520, 180]], width: 14, col: red}

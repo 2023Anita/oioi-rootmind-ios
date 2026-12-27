@@ -1,0 +1,11 @@
+id: constantly
+kind: word
+root: sist
+chain: 始终不停 → 不断地
+idea: 水龙头下面，水滴一滴接一滴不停地落在石头上，旁边钟在走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: line, pts: [[200, 120], [300, 120], [300, 150]], w: 10, col: ink}
+  - {type: drops, at: [0, 0], pts: [[300, 200], [300, 260], [300, 320], [300, 380]], scale: 0.3}
+  - {type: stone, at: [300, 440], r: 40, col: gold}
+  - {type: clock, at: [460, 200], scale: 0.7}

@@ -1,0 +1,12 @@
+id: tempt
+kind: word
+root: tempt
+chain: 拿东西试探你 → 引诱
+idea: 一只手用线吊着一块面包在孩子面前晃，孩子伸手去够
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40]]}
+  - {type: hand, at: [400, 150], scale: 0.7, ang: 180}
+  - {type: line, pts: [[400, 180], [380, 260]], w: 2.4}
+  - {type: bread, at: [380, 280], scale: 0.6}
+  - {type: person, name: c, hip: [260, 379], face: right, mood: happy, scale: 0.8, hands: {r: [340, 290]}, feet: {l: [242, 466], r: [278, 466]}}
+  - {type: bold_arrow, pts: [[480, 230], [430, 280]], width: 14, col: red}

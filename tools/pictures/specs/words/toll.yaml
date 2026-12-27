@@ -1,0 +1,12 @@
+id: toll
+kind: word
+chain: 过这道杆先交钱 → 通行费；伤亡人数
+idea: 道路上横着一根红白栏杆，车停在杆前，司机伸手递出硬币
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[380, 260], [440, 260], [440, 470], [380, 470]], fill: gold}
+  - {type: line, pts: [[380, 300], [120, 300]], w: 12, col: red}
+  - {type: dashes, pts: [[380, 300], [120, 300]], w: 12, col: paper, dash: 26, gap: 26}
+  - {type: b97_car, at: [220, 410], scale: 1.6}
+  - {type: coin_face, at: [330, 360], scale: 0.4}
+  - {type: hand, at: [290, 370], scale: 0.5, ang: 90}

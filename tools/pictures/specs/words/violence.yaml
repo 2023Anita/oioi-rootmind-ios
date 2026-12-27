@@ -1,0 +1,13 @@
+id: violence
+kind: word
+root: viol
+chain: 使用强力 → 暴力
+idea: 夜里街灯一亮，挥着的拳头被红叉拦住
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: line, pts: [[460, 470], [460, 140]], w: 6}
+  - {type: bulb, at: [440, 140], scale: 0.8, 'on': true}
+  - {type: fist, at: [240, 300], scale: 1.6}
+  - {type: motion, at: [130, 300], ang: 180, n: 3, len: 40, gap: 14}
+  - {type: line, pts: [[290, 260], [370, 340]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[370, 260], [290, 340]], w: 8, col: red, smooth: false}

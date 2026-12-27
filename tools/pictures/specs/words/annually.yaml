@@ -1,0 +1,12 @@
+id: annually
+kind: word
+root: ann
+chain: 一年一圈 → 年年如此 → 每年
+idea: 树桩上一圈圈年轮，最外面一圈是红色新长的
+items:
+  - {type: ringshape, at: [300, 320], r: 200, fill: gold}
+  - {type: ringshape, at: [300, 320], r: 150}
+  - {type: ringshape, at: [300, 320], r: 100}
+  - {type: ringshape, at: [300, 320], r: 50}
+  - {type: orbit, at: [300, 320], rx: 225, ry: 225, a0: 200, a1: 330, col: red}
+  - {type: star, at: [300, 320], r: 10, col: gold}

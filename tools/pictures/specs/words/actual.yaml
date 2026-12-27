@@ -1,0 +1,13 @@
+id: actual
+kind: word
+root: act
+chain: 真做出来的 → 不只是想的 → 实际的
+idea: 左边是想象中的虚线房子，右边人用锤子盖出了真房子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 90]]}
+  - {type: bubble, at: [150, 200], rx: 100, ry: 80, kind: thought, fill: sky}
+  - {type: house, at: [150, 250], scale: 0.9}
+  - {type: house, at: [420, 470], scale: 1.6}
+  - {type: person, name: p, hip: [250, 358], face: right, mood: calm, hands: {r: [310, 330]}, feet: {l: [224, 466], r: [276, 466]}, scarf: red}
+  - {type: hammer, at: [320, 320], scale: 0.6, ang: 30}
+  - {type: bold_arrow, pts: [[230, 130], [330, 150]], width: 16, col: red}

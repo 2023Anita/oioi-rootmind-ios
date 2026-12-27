@@ -1,0 +1,13 @@
+id: nationwide
+kind: word
+chain: 全国每个角落都插上旗 → 全国范围的
+idea: 一大块国土轮廓上，东南西北的小房子顶都插着同样的旗
+items:
+  - {type: poly, pts: [[80, 240], [180, 140], [330, 160], [470, 120], [530, 250], [480, 380], [350, 460], [200, 430], [90, 360]], fill: gold, opacity: 0.35}
+  - {type: flag, at: [180, 220], scale: 0.5}
+  - {type: flag, at: [330, 210], scale: 0.5}
+  - {type: flag, at: [460, 200], scale: 0.5}
+  - {type: flag, at: [160, 350], scale: 0.5}
+  - {type: flag, at: [300, 330], scale: 0.5}
+  - {type: flag, at: [430, 330], scale: 0.5}
+  - {type: flag, at: [330, 430], scale: 0.4}

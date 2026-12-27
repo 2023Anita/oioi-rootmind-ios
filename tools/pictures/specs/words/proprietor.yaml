@@ -1,0 +1,12 @@
+id: proprietor
+kind: word
+root: propri
+chain: 拥有它的人 → 业主；所有者
+idea: 人站在自己的小店门口，手里晃着一串钥匙
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 100]]}
+  - {type: house, at: [330, 470], scale: 1.6}
+  - {type: flag, at: [420, 150], scale: 0.6}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [230, 260]}, scarf: red}
+  - {type: key, at: [250, 250], scale: 0.6}
+  - {type: arrow, pts: [[120, 140], [160, 200]], col: red, w: 5}

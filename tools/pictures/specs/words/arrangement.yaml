@@ -1,0 +1,15 @@
+id: arrangement
+kind: word
+root: range
+chain: 排好的样子 → 安排；排列
+idea: 桌上的花盆从矮到高整整齐齐排成一行
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[80, 380], [520, 380]], w: 7, col: ink}
+  - {type: line, pts: [[96, 382], [96, 468]], w: 5, col: ink}
+  - {type: line, pts: [[504, 382], [504, 468]], w: 5, col: ink}
+  - {type: flower, at: [140, 330], scale: 0.5}
+  - {type: flower, at: [240, 320], scale: 0.6}
+  - {type: flower, at: [350, 305], scale: 0.7}
+  - {type: flower, at: [460, 290], scale: 0.8}
+  - {type: arrow, pts: [[100, 260], [500, 200]], col: red, w: 5}

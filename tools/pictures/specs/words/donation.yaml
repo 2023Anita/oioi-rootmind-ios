@@ -1,0 +1,14 @@
+id: donation
+kind: word
+root: don
+chain: 给出的东西 → 捐赠；捐款
+idea: 钱币和礼物从几只手里落进同一个箱子
+items:
+  - {type: box, at: [220, 340], size: [160, 130], depth: 30}
+  - {type: heart, at: [300, 410], r: 24}
+  - {type: hand, at: [120, 140], scale: 0.8, ang: 150}
+  - {type: hand, at: [480, 140], scale: 0.8, ang: -150, flip: true}
+  - {type: coin_face, at: [200, 230], scale: 0.35}
+  - {type: gift, at: [400, 240], scale: 0.4}
+  - {type: dashes, pts: [[200, 260], [270, 330]], w: 3, head: 12}
+  - {type: dashes, pts: [[400, 270], [330, 330]], w: 3, head: 12}

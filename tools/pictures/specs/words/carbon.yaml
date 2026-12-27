@@ -1,0 +1,9 @@
+id: carbon
+kind: word
+root: carb
+chain: 炭 → 碳
+idea: 一堆黑炭，底下的火在烧
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fire, at: [300, 400], scale: 1.6}
+  - {type: pile, at: [300, 460], rows: 3, r: 20, col: ink}

@@ -1,0 +1,12 @@
+id: term
+kind: word
+root: termin
+chain: 划定的界限 → 期限；给事物定界的名字 → 术语
+idea: 一段时间线两头各插一根界桩，中间涂成红色的一段
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[60, 380], [540, 380]], w: 4}
+  - {type: poly, pts: [[160, 370], [440, 370], [440, 390], [160, 390]], fill: red, opacity: 0.5}
+  - {type: stake, at: [160, 360]}
+  - {type: stake, at: [440, 360]}
+  - {type: clock, at: [300, 220], scale: 0.8}

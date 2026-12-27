@@ -1,0 +1,12 @@
+id: habitat
+kind: word
+root: hab
+chain: 居住的地方 → 动物住的家 → 栖息地
+idea: 树上鸟巢里有小鸟，树下水里有鱼
+items:
+  - {type: tree, at: [220, 260], scale: 2.2}
+  - {type: bowl, at: [230, 150], scale: 0.5, food: false}
+  - {type: bird, at: [230, 130], scale: 0.5}
+  - {type: water, y: 420, x: [300, 560], rows: 3, col: sky}
+  - {type: fish, at: [430, 450], scale: 0.8}
+  - {type: line, pts: [[40, 410], [300, 410]], w: 4}

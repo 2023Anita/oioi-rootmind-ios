@@ -1,0 +1,11 @@
+id: resist
+kind: word
+root: sist
+chain: 反着站 → 顶回去 → 抵抗
+idea: 一块大石头滚下来，人用双手顶住它，脚下站得死死的
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: stone, at: [400, 410], r: 90, col: gold}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: strain, lean: 26, feet: {l: [160, 466], r: [250, 466]}, hands: {r: [310, 340], l: [306, 360]}, scarf: red}
+  - {type: bold_arrow, pts: [[540, 220], [470, 260]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[200, 200], [270, 220]], width: 14, col: red}

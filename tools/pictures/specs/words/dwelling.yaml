@@ -1,0 +1,12 @@
+id: dwelling
+kind: word
+chain: 人住的地方 → 住所
+idea: 田边几座泥墙茅顶的小屋，屋顶冒着炊烟，门口有人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_hut, at: [180, 470], scale: 1.6}
+  - {type: b97_hut, at: [400, 470], scale: 1.2}
+  - {type: cloud, at: [200, 110], scale: 0.5}
+  - {type: dashes, pts: [[180, 300], [190, 200], [200, 140]], w: 3}
+  - {type: person, name: p, hip: [510, 420], scale: 0.5, face: left, mood: happy, hands: {l: [490, 430], r: [525, 430]}, feet: {l: [500, 468], r: [520, 468]}, scarf: red}
+  - {type: grass, at: [300, 465], n: 4}

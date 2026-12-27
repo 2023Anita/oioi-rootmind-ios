@@ -1,0 +1,13 @@
+id: discourage
+kind: word
+root: cord
+chain: 把心气泄掉 → 使泄气；劝阻
+idea: 一只手伸出拦住，人垂头丧气，心形瘪了
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 358], lean: 20, face: right, mood: sad, hands: {r: [260, 400], l: [200, 400]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: hand, at: [380, 280], ang: -90, flip: true}
+  - {type: heart, at: [220, 140], r: 26}
+  - {type: bold_arrow, pts: [[300, 120], [300, 200]], width: 12, col: red}
+  - {type: line, pts: [[202, 122], [238, 158]], w: 5, col: red}
+  - {type: line, pts: [[238, 122], [202, 158]], w: 5, col: red}

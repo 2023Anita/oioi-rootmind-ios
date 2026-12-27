@@ -1,0 +1,11 @@
+id: rely
+kind: word
+root: lig
+chain: 绑回去 → 拴着才放心 → 依赖；依靠
+idea: 攀岩的人挂在峭壁上，全靠一根绑在上面的绳子
+items:
+  - {type: poly, pts: [[40, 80], [260, 80], [240, 560], [40, 560]], fill: gold}
+  - {type: anchor, at: [250, 110], scale: 0.5}
+  - {type: rope, pts: [[250, 120], [330, 250], [350, 280]], thick: 5}
+  - {type: person, hip: [360, 360], face: left, mood: calm, hands: {l: [350, 290], r: [355, 280]}, feet: {l: [250, 450], r: [260, 400]}, scarf: red, lean: -20}
+  - {type: line, pts: [[440.0, 160], [462.0, 186.0], [506.0, 126.0]], w: 8, col: red, smooth: false}

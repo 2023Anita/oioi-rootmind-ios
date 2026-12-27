@@ -1,0 +1,12 @@
+id: concerned
+kind: word
+root: cern
+chain: 心里反复筛着放不下 → 担心的；有关的
+idea: 母亲皱眉看着发烧的孩子，手里拿着体温计
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bed, at: [360, 420], scale: 1.6}
+  - {type: person, name: p, hip: [380, 405], lean: 90, face: right, mood: sleep, scale: 0.6, feet: {l: [300, 410], r: [300, 420]}}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: sad, hands: {r: [260, 340]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red, hair: bun}
+  - {type: thermometer, at: [275, 320], scale: 0.5}
+  - {type: drops, at: [0, 0], pts: [[220, 200]], scale: 0.2}

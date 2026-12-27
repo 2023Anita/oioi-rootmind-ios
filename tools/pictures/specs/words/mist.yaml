@@ -1,0 +1,14 @@
+id: mist
+kind: word
+chain: 清晨山谷里飘的一层白气 → 薄雾
+idea: 清晨的山谷里几层淡淡白雾，只露出树梢，太阳刚升起
+items:
+  - {type: sun, at: [470, 140], scale: 0.7}
+  - {type: mountain, at: [150, 300], scale: 1.6}
+  - {type: mountain, at: [430, 320], scale: 1.4}
+  - {type: tree, at: [220, 380], scale: 0.8}
+  - {type: tree, at: [380, 400], scale: 0.7}
+  - {type: wash, pts: [[40, 340], [560, 330], [560, 400], [40, 410]], col: paper, opacity: 0.85}
+  - {type: wash, pts: [[40, 420], [560, 430], [560, 500], [40, 490]], col: sky, opacity: 0.25}
+  - {type: dashes, pts: [[80, 370], [300, 360], [520, 370]], w: 3, col: sky}
+  - {type: dashes, pts: [[60, 460], [280, 470], [540, 460]], w: 3, col: sky}

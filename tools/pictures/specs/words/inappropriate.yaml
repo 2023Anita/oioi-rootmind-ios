@@ -1,0 +1,10 @@
+id: inappropriate
+kind: word
+root: propri
+chain: 不合适 → 钥匙对不上锁 → 不合适的
+idea: 一把大钥匙对着小锁孔怎么也插不进，画个红叉
+items:
+  - {type: lock, at: [380, 320], scale: 1.6}
+  - {type: key, at: [160, 330], scale: 2.0}
+  - {type: line, pts: [[350, 130], [410, 190]], w: 9, col: red}
+  - {type: line, pts: [[410, 130], [350, 190]], w: 9, col: red}

@@ -1,0 +1,10 @@
+id: relevance
+kind: word
+root: lev
+chain: 对得上的程度 → 相关性
+idea: 放大镜把问题泡和一本书用红线连起来
+items:
+  - {type: bubble, at: [160, 170], rx: 80, ry: 56, kind: speech, fill: gold, tail: [140, 240], dots: [[138, 170], [160, 170], [182, 170]]}
+  - {type: book, at: [430, 380], scale: 1.4}
+  - {type: line, pts: [[210, 220], [300, 300], [390, 340]], w: 5, col: red}
+  - {type: magnifier, at: [300, 300], scale: 1.0}

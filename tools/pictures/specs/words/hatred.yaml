@@ -1,0 +1,9 @@
+id: hatred
+kind: word
+chain: 两人背对背怒目而视 → 仇恨
+idea: 两个人背靠背，皱眉握拳，中间一道红色锯齿裂缝
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [180, 360], face: left, mood: angry, hands: {l: [120, 320], r: [200, 330]}, feet: {l: [202.0, 466], r: [158.0, 466]}, scarf: gold}
+  - {type: person, name: p, hip: [420, 360], face: right, mood: angry, hands: {r: [480, 320], l: [400, 330]}, feet: {l: [398.0, 466], r: [442.0, 466]}, scarf: red}
+  - {type: line, pts: [[300, 120], [280, 180], [320, 240], [280, 300], [320, 360], [290, 430]], w: 7, col: red}

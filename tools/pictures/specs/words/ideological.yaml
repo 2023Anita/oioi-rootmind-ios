@@ -1,0 +1,13 @@
+id: ideological
+kind: word
+chain: 脑子里装的观念不同 → 意识形态的
+idea: 两人面对面，一人脑袋里是圆，一人脑袋里是方，中间一道裂缝
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [150, 360], face: right, mood: angry, hands: {r: [200, 360], l: [120, 380]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: person, name: b, hip: [450, 360], face: left, mood: angry, hands: {l: [400, 360], r: [480, 380]}, feet: {l: [420, 466], r: [480, 466]}}
+  - {type: bubble, at: [180, 120], rx: 70, ry: 50, kind: thought, tail: [160, 210], fill: gold}
+  - {type: ringshape, at: [180, 120], r: 26, col: red}
+  - {type: bubble, at: [420, 120], rx: 70, ry: 50, kind: thought, tail: [440, 210], fill: sky}
+  - {type: poly, pts: [[396, 96], [444, 96], [444, 144], [396, 144]], fill: ink}
+  - {type: line, pts: [[300, 140], [290, 220], [310, 300], [295, 380], [305, 470]], w: 4, col: red}

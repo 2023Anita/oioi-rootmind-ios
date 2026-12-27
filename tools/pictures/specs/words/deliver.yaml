@@ -1,0 +1,12 @@
+id: deliver
+kind: word
+root: liber
+chain: 放手交出去 → 送到对方手里 → 递送；发表
+idea: 送货的人抱着箱子交到门口的人手里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [430, 45]]}
+  - {type: door, at: [460, 180], size: [100, 290], open: 0.6}
+  - {type: person, hip: [200, 360], face: right, mood: happy, hands: {r: [300, 320], l: [290, 330]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: box, at: [270, 290], size: [70, 50], depth: 12, faces: {front: gold, top: gold}}
+  - {type: person, hip: [420, 360], face: left, mood: happy, hands: {l: [350, 320], r: [440, 400]}, feet: {l: [390, 466], r: [450, 466]}}
+  - {type: bold_arrow, pts: [[120, 200], [220, 180]], width: 12, col: red}

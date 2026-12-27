@@ -1,0 +1,11 @@
+id: ray
+kind: word
+chain: 一根根直直射出的光 → 光线；射线
+idea: 太阳射出一道道笔直的光线照到地上的小苗
+items:
+  - {type: sun, at: [130, 130], scale: 1.2}
+  - {type: arrow, pts: [[200, 190], [380, 400]], col: gold, w: 5}
+  - {type: arrow, pts: [[220, 160], [480, 380]], col: gold, w: 5}
+  - {type: arrow, pts: [[170, 220], [280, 420]], col: gold, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [400, 440], scale: 0.8, stage: 2}

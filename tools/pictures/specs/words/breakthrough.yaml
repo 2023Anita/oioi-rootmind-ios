@@ -1,0 +1,13 @@
+id: breakthrough
+kind: word
+root: break
+chain: 打破并穿过 → 突破；重大进展
+idea: 人撞穿一面砖墙，砖块飞散，红箭头穿墙而过
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [270, 470], size: [60, 40], cells: [[0, 0], [0, 1], [0, 4], [0, 5], [0, 6]], cols: [gold]}
+  - {type: blocks, at: [200, 290], size: [40, 30], cells: [[0, 0]], cols: [gold]}
+  - {type: blocks, at: [380, 220], size: [40, 30], cells: [[0, 0]], cols: [gold]}
+  - {type: person, name: p, hip: [370, 358], lean: 25, face: right, mood: strain, hands: {r: [440, 300], l: [430, 280]}, feet: {l: [320, 466], r: [400, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[100, 340], [480, 340]], width: 18, col: red}
+  - {type: effort, at: [300, 340], r: 50, angles: [-150, -30, 150, 30], len: 18}

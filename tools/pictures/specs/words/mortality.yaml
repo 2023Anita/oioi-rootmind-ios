@@ -1,0 +1,11 @@
+id: mortality
+kind: word
+root: mort
+chain: 死亡的比率 → 死亡率
+idea: 一排墓碑旁边一排计数刻痕，红箭头指着数
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tombstone, at: [120, 420], scale: 0.7}
+  - {type: tombstone, at: [220, 420], scale: 0.7}
+  - {type: tombstone, at: [320, 420], scale: 0.7}
+  - {type: tally, at: [460, 330], scale: 2.2, n: 5}

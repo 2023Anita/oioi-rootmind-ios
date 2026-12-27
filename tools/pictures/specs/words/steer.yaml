@@ -1,0 +1,11 @@
+id: steer
+kind: word
+chain: 转动舵轮控制方向 → 驾驶；引导
+idea: 船长握住船舵转动，抬头看着星星辨方向
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 300], [40, 300]], col: ink, opacity: 0.2}
+  - {type: star, at: [450, 90], r: 22, col: gold}
+  - {type: helm, at: [300, 330], scale: 1.6}
+  - {type: person, name: p, hip: [180, 380], face: right, look: -30, mood: calm, hat: ink, hands: {r: [260, 300], l: [250, 360]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[380, 230], [430, 280], [420, 360]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}

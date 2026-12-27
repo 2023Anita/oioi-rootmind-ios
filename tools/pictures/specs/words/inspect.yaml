@@ -1,0 +1,11 @@
+id: inspect
+kind: word
+root: spect
+chain: 向里看 → 检查；视察
+idea: 人蹲下用放大镜往一个洞里细看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: hole, at: [380, 470]}
+  - {type: person, name: p, hip: [220, 410], face: right, mood: think, lean: 40, feet: {l: [170, 466], r: [260, 466]}, hands: {r: [330, 430]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: magnifier, at: [350, 440], scale: 0.7, ang: -40}
+  - {type: bold_arrow, pts: [[380, 300], [380, 420]], width: 14, col: red}

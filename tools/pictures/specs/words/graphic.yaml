@@ -1,0 +1,10 @@
+id: graphic
+kind: word
+root: graph
+chain: 画出来的 → 像画一样生动 → 图像的；生动的
+idea: 画架上一幅色彩鲜艳的画，太阳、彩虹和山，星星闪
+items:
+  - {type: easel, at: [300, 300], scale: 2.6}
+  - {type: rainbow, at: [300, 260], scale: 0.8}
+  - {type: star, at: [470, 130], r: 16, col: gold}
+  - {type: star, at: [140, 170], r: 12, col: gold}

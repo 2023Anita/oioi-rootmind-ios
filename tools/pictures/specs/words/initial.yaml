@@ -1,0 +1,12 @@
+id: initial
+kind: word
+root: it
+chain: 走进去 → 走第一步 → 最初的；首字母
+idea: 起跑线上插着小旗，人迈出第一步，第一个脚印标红
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[200, 470], [200, 400]], w: 5, col: red}
+  - {type: flag, at: [180, 380], scale: 0.8}
+  - {type: person, hip: [280, 360], face: right, mood: happy, hands: {l: [246, 400], r: [314, 400]}, feet: {l: [240, 466], r: [320, 456]}, scarf: red, lean: 10}
+  - {type: ringshape, at: [330, 470], r: 16, fill: red}
+  - {type: dashes, pts: [[370, 420], [530, 420]], w: 3, head: 12}

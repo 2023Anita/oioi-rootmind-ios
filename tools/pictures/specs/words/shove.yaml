@@ -1,0 +1,11 @@
+id: shove
+kind: word
+chain: 用身子硬往前挤 → 推挤
+idea: 车门口，一人用肩膀把前面的人往车厢里推
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[380, 120], [560, 120], [560, 470], [380, 470]], fill: sky}
+  - {type: crowd, at: [470, 300], scale: 0.9}
+  - {type: person, name: a, hip: [320, 360], lean: 15, face: right, mood: surprise, hands: {r: [380, 300], l: [290, 330]}, feet: {l: [290, 466], r: [350, 466]}}
+  - {type: person, name: b, hip: [180, 360], lean: 30, face: right, mood: strain, hands: {r: [290, 280], l: [280, 300]}, feet: {l: [120, 466], r: [210, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[150, 180], [300, 180]], width: 16, col: red}

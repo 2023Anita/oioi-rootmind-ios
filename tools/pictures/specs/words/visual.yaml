@@ -1,0 +1,12 @@
+id: visual
+kind: word
+root: vis
+chain: 和看有关的 → 视觉的
+idea: 一只大眼睛，前面是一排人脸图片，眼睛一下认出来
+items:
+  - {type: eye_small, at: [130, 300], scale: 2.4}
+  - {type: sight, from: [170, 300], to: [430, 300], spread: 50, opacity: 0.2}
+  - {type: ball, at: [430, 200], r: 30, col: gold}
+  - {type: ball, at: [430, 300], r: 30, col: red}
+  - {type: ball, at: [430, 400], r: 30, col: gold}
+  - {type: line, pts: [[488, 300], [503.4, 315.4], [532, 282.4]], w: 9, col: red, smooth: false}

@@ -1,0 +1,9 @@
+id: mental
+kind: word
+root: ment
+chain: 心智的 → 脑子里的 → 精神的；智力的
+idea: 侧脸里一颗大脑在发光，周围一圈小星
+items:
+  - {type: profile_head, at: [300, 330], scale: 1.8}
+  - {type: brain, at: [290, 250], scale: 0.9}
+  - {type: effort, at: [290, 250], r: 80, angles: [-150, -90, -30], len: 14, col: red}

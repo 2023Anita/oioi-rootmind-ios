@@ -1,0 +1,12 @@
+id: contrary
+kind: word
+chain: 方向正好拧着 → 相反的
+idea: 一群人朝右走，一个红围巾的人偏偏朝左走，两支箭头方向相反
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [120, 380], scale: 0.8, face: right, mood: calm, hands: {r: [150, 400], l: [90, 400]}, feet: {l: [100, 468], r: [140, 468]}}
+  - {type: person, name: b, hip: [230, 380], scale: 0.8, face: right, mood: calm, hands: {r: [260, 400], l: [200, 400]}, feet: {l: [210, 468], r: [250, 468]}}
+  - {type: person, name: c, hip: [340, 380], scale: 0.8, face: right, mood: calm, hands: {r: [370, 400], l: [310, 400]}, feet: {l: [320, 468], r: [360, 468]}}
+  - {type: person, name: d, hip: [470, 380], scale: 0.8, face: left, mood: happy, hands: {l: [440, 400], r: [500, 400]}, feet: {l: [450, 468], r: [490, 468]}, scarf: red}
+  - {type: bold_arrow, pts: [[100, 200], [340, 200]], width: 16, col: ink}
+  - {type: bold_arrow, pts: [[520, 200], [400, 200]], width: 16, col: red}

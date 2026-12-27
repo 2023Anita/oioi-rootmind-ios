@@ -1,0 +1,11 @@
+id: implication
+kind: word
+root: plic
+chain: 折在里面的东西 → 含义；牵连
+idea: 一张折起的纸半掀开，里面藏着一把钥匙
+items:
+  - {type: poly, pts: [[134, 146], [260, 146], [260, 454], [134, 454]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[260, 146], [260, 454], [316, 426], [324, 118]], fill: red, opacity: 0.45}
+  - {type: dashes, pts: [[260, 135], [260, 465]], w: 3, col: red}
+  - {type: key, at: [230, 300], scale: 0.7}
+  - {type: magnifier, at: [430, 320]}

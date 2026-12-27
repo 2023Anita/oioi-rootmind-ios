@@ -1,0 +1,10 @@
+id: swear
+kind: word
+chain: 举起右手郑重发誓 → 发誓；骂人
+idea: 证人站在法庭上，举起一只手，另一只手按在书上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [260, 356], face: right, mood: calm, hands: {r: [300, 190], l: [340, 330]}, feet: {l: [235, 466], r: [285, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: book, at: [360, 340], scale: 0.7}
+  - {type: gavel, at: [480, 200], scale: 0.8}
+  - {type: effort, at: [300, 170], r: 30, angles: [-150, -90, -30], len: 12, col: red}

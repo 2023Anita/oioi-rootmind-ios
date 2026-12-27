@@ -1,0 +1,11 @@
+id: incidentally
+kind: word
+root: cad
+chain: 顺带落进来的事 → 顺便说一下
+idea: 人正说着大段话，旁边又顺带冒出一个小气泡
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [210, 330]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: bubble, at: [330, 170], rx: 110, ry: 60, kind: speech, fill: gold, tail: [230, 240], dots: [[300, 170], [330, 170], [360, 170]]}
+  - {type: bubble, at: [480, 320], rx: 40, ry: 30, kind: speech, fill: sky, tail: [430, 290], dots: [[480, 320]]}
+  - {type: dashes, pts: [[440, 230], [480, 280]], w: 3, head: 12}

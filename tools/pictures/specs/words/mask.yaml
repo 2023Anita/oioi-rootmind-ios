@@ -1,0 +1,9 @@
+id: mask
+kind: word
+chain: 戴上面具，看不见真脸 → 面具；掩盖
+idea: 一只手举着笑脸面具挡在脸前，面具后露出一点愁眉
+items:
+  - {type: profile_head, at: [280, 300], scale: 1.4}
+  - {type: mask, at: [400, 280], scale: 1.8}
+  - {type: hand, at: [430, 420], scale: 0.8, ang: 0}
+  - {type: line, pts: [[420, 340], [430, 390]], w: 4}

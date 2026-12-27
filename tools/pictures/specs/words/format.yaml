@@ -1,0 +1,15 @@
+id: format
+kind: word
+root: form
+chain: 排成的形状 → 版面怎么摆 → 格式
+idea: 一张纸上，几个色块整整齐齐排成固定的版式
+items:
+  - {type: paper, at: [300, 300], scale: 3.6, lines: 0}
+  - {type: poly, pts: [[200, 160], [400, 160], [400, 200], [200, 200]], fill: red}
+  - {type: poly, pts: [[200, 220], [290, 220], [290, 320], [200, 320]], fill: sky}
+  - {type: line, pts: [[310, 230], [400, 230]], w: 3}
+  - {type: line, pts: [[310, 260], [400, 260]], w: 3}
+  - {type: line, pts: [[310, 290], [400, 290]], w: 3}
+  - {type: line, pts: [[200, 350], [400, 350]], w: 3}
+  - {type: line, pts: [[200, 380], [400, 380]], w: 3}
+  - {type: line, pts: [[200, 410], [360, 410]], w: 3}

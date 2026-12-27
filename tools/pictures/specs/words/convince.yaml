@@ -1,0 +1,13 @@
+id: convince
+kind: word
+root: vinc
+chain: 彻底征服对方的想法 → 说服 → 使信服
+idea: 人摆出一块块化石证据，对面的人终于点头，头上灯泡亮起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [440, 40]]}
+  - {type: person, name: a, hip: [160, 356], face: right, mood: happy, hands: {r: [250, 360]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
+  - {type: bone, at: [290, 440], scale: 0.6}
+  - {type: stone, at: [350, 450], r: 16}
+  - {type: person, name: b, hip: [440, 356], face: left, mood: happy, feet: {l: [418, 466], r: [462, 466]}}
+  - {type: bulb, at: [440, 120], scale: 0.7, 'on': true}
+  - {type: line, pts: [[496, 200], [512.8, 216.8], [544, 180.8]], w: 9, col: red, smooth: false}

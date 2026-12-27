@@ -1,0 +1,10 @@
+id: faithful
+kind: word
+root: fid
+chain: 充满信任 → 一直守着不变 → 忠实的
+idea: 两只手紧紧打了个结的绳子，上面一颗红心
+items:
+  - {type: hand, at: [140, 330], scale: 1.1, ang: 80}
+  - {type: hand, at: [460, 330], scale: 1.1, ang: -80, flip: true}
+  - {type: knot, at: [300, 330], scale: 2.0}
+  - {type: heart, at: [300, 200], r: 26}

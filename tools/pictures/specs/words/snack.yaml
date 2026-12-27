@@ -1,0 +1,12 @@
+id: snack
+kind: word
+chain: 两顿饭之间吃点小东西 → 零食
+idea: 小碗里装着坚果和水果，人拈一颗放进嘴
+items:
+  - {type: bowl, at: [300, 420], scale: 1.8, food: false}
+  - {type: nut, at: [260, 380], scale: 0.4}
+  - {type: nut, at: [300, 372], scale: 0.4}
+  - {type: b98_fruit, at: [350, 370], scale: 0.4, kind: cherry}
+  - {type: profile_head, at: [170, 200], scale: 0.8}
+  - {type: hand, at: [300, 240], scale: 0.5, ang: -60}
+  - {type: nut, at: [280, 210], scale: 0.3}

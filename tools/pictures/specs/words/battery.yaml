@@ -1,0 +1,10 @@
+id: battery
+kind: word
+root: bat
+chain: 一连串击打 → 储电装置 → 电池
+idea: 一节电池连着灯泡，闪电从电池跳到灯泡，灯亮了
+items:
+  - {type: box, at: [120, 320], size: [160, 100], depth: 30, faces: {front: gold}}
+  - {type: bolt, at: [200, 370], scale: 0.5}
+  - {type: line, pts: [[280, 340], [400, 340], [430, 300]], w: 4}
+  - {type: bulb, at: [440, 230], 'on': true}

@@ -1,0 +1,9 @@
+id: rookie
+kind: word
+chain: 头盔太大的新兵跟着老手学 → 新手；新兵
+idea: 高个老兵在前带路，后面小个子戴着过大的头盔跟着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [380, 360], face: right, mood: calm, hands: {l: [330, 330]}, feet: {l: [358.0, 466], r: [402.0, 466]}, hat: sage}
+  - {type: person, name: p, hip: [220, 386], face: right, mood: surprise, scale: 0.75, feet: {l: [203.5, 466], r: [236.5, 466]}, scarf: red}
+  - {type: helmet, at: [222, 268], scale: 1.5}

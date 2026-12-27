@@ -1,0 +1,12 @@
+id: vary
+kind: word
+root: var
+chain: 一直在变 → 变化；不同
+idea: 沙漠白天烈日、夜里月亮结霜，温度计一高一低
+items:
+  - {type: sun, at: [140, 140], scale: 0.9}
+  - {type: moon, at: [460, 140], scale: 0.9}
+  - {type: thermometer, at: [140, 340], scale: 1.2, level: 0.9}
+  - {type: thermometer, at: [460, 340], scale: 1.2, level: 0.15}
+  - {type: arrow, pts: [[200, 300], [400, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[400, 360], [200, 360]], col: red, w: 5}

@@ -1,0 +1,10 @@
+id: volcano
+kind: word
+root: volcan
+chain: 火神的山 → 火山
+idea: 火山顶喷出火和浓烟，熔岩顺着山坡流下来
+items:
+  - {type: volcano, at: [300, 360], scale: 2.6}
+  - {type: fire, at: [300, 170], scale: 0.8, logs: false}
+  - {type: cloud, at: [380, 100], dark: true}
+  - {type: ground, y: 492, x: [40, 560], shadows: []}

@@ -1,0 +1,10 @@
+id: cooperate
+kind: word
+root: oper
+chain: 一起工作 → 合作
+idea: 两个人一起把大箱子抬上台阶
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [240, 250], size: [120, 90], depth: 30, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: strain, hands: {l: [230, 310], r: [240, 300]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: person, name: q, hip: [430, 364], face: left, mood: strain, hands: {l: [380, 300], r: [390, 310]}, feet: {l: [408, 466], r: [452, 466]}}

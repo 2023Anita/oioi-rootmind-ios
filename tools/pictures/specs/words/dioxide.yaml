@@ -1,0 +1,12 @@
+id: dioxide
+kind: word
+chain: 一个碳带着两个氧 → 二氧化物
+idea: 中间一颗深色球两边各连一颗红球，旁边的树把它吸进叶子
+items:
+  - {type: line, pts: [[150, 250], [350, 250]], w: 8}
+  - {type: ball, at: [250, 250], r: 40, col: ink}
+  - {type: ball, at: [140, 250], r: 34, col: red}
+  - {type: ball, at: [360, 250], r: 34, col: red}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: tree, at: [430, 380], scale: 1.4}
+  - {type: dashes, pts: [[300, 300], [380, 340]], w: 3, head: 12}

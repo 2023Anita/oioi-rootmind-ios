@@ -1,0 +1,9 @@
+id: copper
+kind: word
+chain: 红亮亮的金属 → 打成锅、铜线和钱币 → 铜
+idea: 一口红铜锅、一卷铜线和一摞铜钱摆在一起
+items:
+  - {type: pot, at: [200, 320], scale: 1.6, col: red}
+  - {type: spool, at: [420, 300], scale: 1.1}
+  - {type: coin, at: [400, 450], scale: 0.9, stack: 3}
+  - {type: line, pts: [[60, 470], [540, 470]], w: 4}

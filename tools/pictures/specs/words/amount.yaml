@@ -1,0 +1,11 @@
+id: amount
+kind: word
+root: mount
+chain: 往上堆成山 → 一共多少 → 数量；总计
+idea: 钱币一摞摞往上堆，最后堆成一座小山，红箭头往上
+items:
+  - {type: ground, y: 450, x: [40, 560]}
+  - {type: coin, at: [120, 430], scale: 0.8, stack: 2}
+  - {type: coin, at: [230, 430], scale: 0.8, stack: 5}
+  - {type: pile, at: [400, 430], scale: 1.6, rows: 5}
+  - {type: arrow, pts: [[520, 430], [520, 200]], col: red, w: 5}

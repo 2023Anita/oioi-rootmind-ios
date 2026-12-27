@@ -1,0 +1,16 @@
+id: particle
+kind: word
+root: part
+chain: 小小的一部分 → 微粒；粒子
+idea: 光束里飘着许多极小的颗粒
+items:
+  - {type: sun, at: [90, 100], scale: 0.6}
+  - {type: cone, from: [110, 120], to: [480, 420], spread: 40, opacity: 0.15}
+  - {type: ball, at: [250, 250], r: 4, col: ink}
+  - {type: ball, at: [300, 300], r: 3, col: ink}
+  - {type: ball, at: [350, 280], r: 4, col: ink}
+  - {type: ball, at: [380, 360], r: 3, col: ink}
+  - {type: ball, at: [320, 380], r: 4, col: ink}
+  - {type: ball, at: [420, 330], r: 3, col: ink}
+  - {type: ball, at: [270, 320], r: 3, col: ink}
+  - {type: magnifier, at: [350, 320], scale: 1.2}

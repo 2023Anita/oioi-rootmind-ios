@@ -1,0 +1,11 @@
+id: average
+kind: word
+chain: 高低拉平 → 平均；普通的
+idea: 高矮不一的几摞积木，一条红线画在中间高度
+items:
+  - {type: blocks, at: [60, 470], size: [70, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [gold, ink]}
+  - {type: blocks, at: [160, 470], size: [70, 40], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: blocks, at: [260, 470], size: [70, 40], cells: [[0, 0], [0, 1], [0, 2]], cols: [gold, ink]}
+  - {type: blocks, at: [360, 470], size: [70, 40], cells: [[0, 0], [0, 1]], cols: [gold, ink]}
+  - {type: line, pts: [[50, 370], [460, 370]], w: 5, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

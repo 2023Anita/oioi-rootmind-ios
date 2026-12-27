@@ -1,0 +1,11 @@
+id: athlete
+kind: word
+chain: 跑道上冲刺的人 → 运动员
+idea: 一个人在跑道上奋力奔跑，冲向终点线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [280, 340], lean: 25, face: right, mood: strain, hands: {r: [360, 260], l: [210, 330]}, feet: {l: [200, 440], r: [340, 466]}, bend: {r_leg: 1}, scarf: red}
+  - {type: motion, at: [150, 300], ang: 180, n: 4, len: 40, gap: 16}
+  - {type: line, pts: [[470, 470], [470, 250]], w: 4}
+  - {type: flag, at: [490, 240], scale: 0.8}
+  - {type: trophy, at: [520, 420], scale: 0.5}

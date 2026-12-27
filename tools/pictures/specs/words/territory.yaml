@@ -1,0 +1,12 @@
+id: territory
+kind: word
+root: terra
+chain: 属于一方的土地 → 领地 → 领土
+idea: 狼站在一片用界桩圈起来的土地上，守着自己的地盘
+items:
+  - {type: poly, pts: [[60, 340], [540, 340], [520, 500], [80, 500]], fill: gold, opacity: 0.35}
+  - {type: dashes, pts: [[80, 340], [520, 340], [520, 500], [80, 500], [80, 340]], w: 3, col: red, head: 0}
+  - {type: wolf, at: [300, 400], scale: 1.4}
+  - {type: stake, at: [80, 320], scale: 0.8}
+  - {type: stake, at: [520, 320], scale: 0.8}
+  - {type: tree, at: [140, 330], scale: 0.4}

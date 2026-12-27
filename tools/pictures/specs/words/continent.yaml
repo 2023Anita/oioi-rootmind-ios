@@ -1,0 +1,13 @@
+id: continent
+kind: word
+root: tain
+chain: 连成一大片的陆地 → 大陆
+idea: 海中一大块连成一片的陆地，上面有山和树，红箭头向中间合拢
+items:
+  - {type: water, y: 440, x: [85, 515], rows: 3, col: sky}
+  - {type: wash, pts: [[66, 160], [534, 160], [534, 500], [66, 500]], col: sky, opacity: 0.2}
+  - {type: poly, pts: [[120, 260], [200, 190], [330, 200], [440, 240], [480, 330], [400, 400], [260, 420], [150, 380]], fill: gold, opacity: 0.7}
+  - {type: mountain, at: [340, 300], scale: 0.7}
+  - {type: tree, at: [220, 320], scale: 0.4}
+  - {type: arrow, pts: [[60, 120], [140, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[540, 120], [460, 200]], col: red, w: 5}

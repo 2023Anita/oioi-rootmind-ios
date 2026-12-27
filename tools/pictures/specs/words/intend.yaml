@@ -1,0 +1,12 @@
+id: intend
+kind: word
+root: tend
+chain: 把心思伸向一件事 → 打算
+idea: 人坐着想，思想气泡里是他举杠铃的样子，红箭头从头伸向气泡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 60]]}
+  - {type: chair, at: [200, 400], scale: 1.2}
+  - {type: person, name: p, hip: [206, 372], face: right, mood: think, hands: {r: [240, 250], l: [260, 330]}, feet: {l: [270, 466], r: [286, 466]}, bend: {r_arm: 1, l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bubble, at: [410, 160], rx: 110, ry: 80, kind: thought, tail: [260, 230], fill: gold}
+  - {type: barbell, at: [410, 160], scale: 0.8}
+  - {type: arrow, pts: [[240, 220], [320, 180]], col: red, w: 5}

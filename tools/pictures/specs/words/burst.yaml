@@ -1,0 +1,12 @@
+id: burst
+kind: word
+chain: 气球“砰”一下炸开 → 爆裂；突然发生
+idea: 一个气球炸开，碎片和爆裂线向四周飞散
+items:
+  - {type: effort, at: [300, 280], r: 80, angles: [0, 45, 90, 135, 180, 225, 270, 315], len: 50, col: red}
+  - {type: poly, pts: [[280, 260], [320, 250], [310, 290]], fill: red}
+  - {type: poly, pts: [[200, 180], [230, 170], [220, 200]], fill: red}
+  - {type: poly, pts: [[400, 200], [420, 220], [390, 230]], fill: red}
+  - {type: poly, pts: [[380, 380], [410, 390], [390, 410]], fill: red}
+  - {type: poly, pts: [[190, 370], [210, 400], [180, 400]], fill: red}
+  - {type: line, pts: [[300, 300], [300, 500]], w: 2}

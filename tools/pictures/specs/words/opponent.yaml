@@ -1,0 +1,16 @@
+id: opponent
+kind: word
+root: pos
+chain: 放在对面的人 → 对手
+idea: 棋盘桌两边各坐一人，对面那人被红箭头点出来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: line, pts: [[220, 390], [380, 390]], w: 7, col: ink}
+  - {type: line, pts: [[236, 392], [236, 468]], w: 5, col: ink}
+  - {type: line, pts: [[364, 392], [364, 468]], w: 5, col: ink}
+  - {type: pile, at: [300, 388], scale: 0.6, rows: 2}
+  - {type: chair, at: [140, 420], scale: 1.0}
+  - {type: person, name: p, hip: [146, 410], face: right, mood: think, feet: {l: [204, 466], r: [220, 466]}, hands: {l: [240, 372], r: [246, 380]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: chair, at: [460, 420], scale: 1.0, flip: true}
+  - {type: person, name: b, hip: [454, 410], face: left, mood: angry, feet: {l: [396, 466], r: [380, 466]}, hands: {l: [356, 372], r: [362, 380]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: arrow, pts: [[470, 160], [466, 220]], col: red, w: 6}

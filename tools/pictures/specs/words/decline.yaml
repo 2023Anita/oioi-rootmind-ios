@@ -1,0 +1,10 @@
+id: decline
+kind: word
+root: clin
+chain: 往下倾斜 → 下降；衰退；谢绝
+idea: 球沿着斜坡往下滚，红箭头一路朝下
+items:
+  - {type: poly, pts: [[40, 160], [40, 470], [560, 470]], fill: gold}
+  - {type: ball, at: [150, 230], r: 30, col: red}
+  - {type: motion, at: [110, 190], ang: 200, n: 3, len: 30, gap: 14}
+  - {type: bold_arrow, pts: [[250, 200], [450, 350]], width: 18, col: red}

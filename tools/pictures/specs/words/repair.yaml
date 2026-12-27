@@ -1,0 +1,11 @@
+id: repair
+kind: word
+root: par
+chain: 重新准备好 → 修理
+idea: 红围巾的人蹲着用锤子把断了的椅子腿重新钉好
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [400, 370], scale: 1.6}
+  - {type: person, name: p, hip: [220, 414], face: right, mood: strain, hands: {r: [330, 380]}, feet: {l: [150, 466], r: [260, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: hammer, at: [354, 366], scale: 0.7, ang: 60}
+  - {type: bold_arrow, pts: [[450, 240], [500, 180], [440, 140]], width: 14, col: red}

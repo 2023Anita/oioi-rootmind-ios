@@ -1,0 +1,14 @@
+id: convert
+kind: word
+root: vert
+chain: 完全转过来 → 变成另一种 → 转变；转换
+idea: 阳光照到太阳能板上，转成电点亮灯泡
+items:
+  - {type: sun, at: [110, 120]}
+  - {type: poly, pts: [[180, 360], [340, 330], [360, 400], [200, 430]], fill: sky, opacity: 0.6}
+  - {type: line, pts: [[200, 430], [200, 470]], w: 4}
+  - {type: line, pts: [[350, 400], [350, 470]], w: 4}
+  - {type: dashes, pts: [[150, 170], [260, 340]], w: 3, head: 12, col: gold}
+  - {type: bold_arrow, pts: [[380, 360], [420, 300], [470, 300]], width: 16, col: red}
+  - {type: bulb, at: [490, 220], scale: 0.9, 'on': true}
+  - {type: line, pts: [[40, 470], [560, 470]], w: 3}

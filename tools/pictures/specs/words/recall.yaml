@@ -1,0 +1,10 @@
+id: recall
+kind: word
+chain: 把过去的叫回来 → 回想；召回
+idea: 人闭眼回想，思想气泡里是从前的家，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: think, hands: {r: [200, 230]}, feet: {l: [148, 466], r: [192, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bubble, at: [390, 190], rx: 120, ry: 90, kind: thought, tail: [250, 250], fill: gold}
+  - {type: house, at: [390, 240], scale: 0.6}
+  - {type: bold_arrow, pts: [[500, 330], [530, 420], [440, 440]], width: 14, col: red}

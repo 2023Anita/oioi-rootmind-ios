@@ -1,0 +1,8 @@
+id: rainbow
+kind: word
+chain: 雨后天上的七色弯桥 → 彩虹
+idea: 雨云边阳光照出一道彩虹，下面还有雨滴
+items:
+  - {type: rainbow, at: [300, 400], scale: 3.0}
+  - {type: sun, at: [90, 120], scale: 0.7}
+  - {type: cloud, at: [480, 130], rain: true}

@@ -1,0 +1,10 @@
+id: appendix
+kind: word
+root: pend
+chain: 挂在后面的部分 → 附录；阑尾
+idea: 一本书后面用夹子另外挂了几页
+items:
+  - {type: book, at: [230, 300], scale: 2.0}
+  - {type: paper, at: [450, 330], scale: 0.8, lines: 3}
+  - {type: paper, at: [470, 350], scale: 0.8, lines: 3}
+  - {type: line, pts: [[380, 300], [420, 300]], w: 5, col: red}

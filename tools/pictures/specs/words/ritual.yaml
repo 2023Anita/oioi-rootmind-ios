@@ -1,0 +1,13 @@
+id: ritual
+kind: word
+root: rit
+chain: 照规矩一遍遍做 → 仪式；惯例
+idea: 一圈人围着火堆举起双手，一起行礼
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: fire, at: [300, 440], scale: 1.1}
+  - {type: person, name: a, hip: [150, 385], face: right, mood: happy, scale: 0.8, feet: {l: [135.6, 466], r: [164.4, 466]}, hands: {l: [120, 200], r: [180, 200]}}
+  - {type: person, name: p, hip: [450, 385], face: left, mood: happy, scale: 0.8, feet: {l: [435.6, 466], r: [464.4, 466]}, hands: {l: [420, 200], r: [480, 200]}, scarf: red}
+  - {type: star, at: [300, 220], r: 14, col: gold}
+  - {type: star, at: [220, 150], r: 10, col: gold}
+  - {type: star, at: [380, 150], r: 10, col: gold}

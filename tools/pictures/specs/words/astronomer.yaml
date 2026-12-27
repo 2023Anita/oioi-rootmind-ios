@@ -1,0 +1,11 @@
+id: astronomer
+kind: word
+root: nomy
+chain: 研究星辰规律的人 → 天文学家
+idea: 夜里红围巾的人用望远镜看星星和月亮
+items:
+  - {type: star_sky, pts: [[350, 90], [450, 140], [520, 80], [400, 210]], r: 12}
+  - {type: moon, at: [500, 200], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: telescope, at: [270, 330], scale: 1.4}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: think, hands: {l: [230, 290], r: [240, 300]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}

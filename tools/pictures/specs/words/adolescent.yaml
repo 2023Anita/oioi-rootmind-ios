@@ -1,0 +1,10 @@
+id: adolescent
+kind: word
+root: al
+chain: 正朝成人长 → 半大不小 → 青少年
+idea: 半大孩子站在身高尺旁，头顶红箭头往上冒
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ruler, at: [220, 330], scale: 2.2, ang: 90}
+  - {type: person, name: p, hip: [330, 380], face: right, mood: happy, scale: 0.8, feet: {l: [309, 466], r: [351, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[420, 300], [420, 180]], width: 16, col: red}

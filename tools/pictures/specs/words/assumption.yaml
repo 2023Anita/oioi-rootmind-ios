@@ -1,0 +1,15 @@
+id: assumption
+kind: word
+root: sum
+chain: 先拿来当作真的 → 假设
+idea: 人伸手把一颗星从桌上拿进脑中的思想气泡里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: think, hands: {r: [250, 330], l: [140, 400]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: line, pts: [[230, 380], [430, 380]], w: 6}
+  - {type: line, pts: [[250, 382], [250, 466]], w: 4}
+  - {type: line, pts: [[410, 382], [410, 466]], w: 4}
+  - {type: ball, at: [330, 360], r: 20, col: gold}
+  - {type: bubble, at: [380, 150], rx: 110, ry: 70, kind: thought, tail: [220, 230], fill: gold}
+  - {type: star, at: [380, 150], r: 34}
+  - {type: dashes, pts: [[330, 340], [360, 260], [380, 200]], w: 3, head: 12, col: red}

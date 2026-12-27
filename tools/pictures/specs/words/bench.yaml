@@ -1,0 +1,13 @@
+id: bench
+kind: word
+chain: 树下两人并坐的长条凳 → 长凳；法官席
+idea: 大树下一条长凳，两位老人坐着下棋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [300, 220], scale: 2.0}
+  - {type: line, pts: [[120, 390], [480, 390]], w: 9, col: ink}
+  - {type: line, pts: [[150, 390], [150, 470]], w: 6}
+  - {type: line, pts: [[450, 390], [450, 470]], w: 6}
+  - {type: person, name: a, hip: [190, 380], face: right, mood: happy, beard: true, scale: 0.8, hands: {r: [270, 370]}, feet: {l: [240, 466], r: [250, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: person, name: b, hip: [410, 380], face: left, mood: think, scale: 0.8, hands: {l: [330, 370]}, feet: {l: [360, 466], r: [350, 466]}, bend: {l_leg: -1, r_leg: -1}, scarf: red}
+  - {type: board, at: [300, 375], scale: 0.4}

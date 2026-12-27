@@ -1,0 +1,10 @@
+id: crawl
+kind: word
+chain: 手脚着地往前挪 → 爬行；缓慢行进
+idea: 小宝宝手膝着地趴在地上，一点点往前爬向一个球
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 80]]}
+  - {type: person, name: p, hip: [230, 400], lean: 75, scale: 0.8, face: right, mood: happy, hands: {r: [330, 466], l: [310, 466]}, feet: {l: [160, 466], r: [175, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: ball, at: [470, 440], r: 26, col: red}
+  - {type: dashes, pts: [[360, 440], [430, 440]], w: 3, head: 12}
+  - {type: motion, at: [130, 400], ang: 180, n: 2, len: 20, gap: 12}

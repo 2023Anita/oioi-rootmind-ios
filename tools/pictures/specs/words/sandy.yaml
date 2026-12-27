@@ -1,0 +1,27 @@
+id: sandy
+kind: word
+chain: 全是细沙的海滩 → 沙质的
+idea: 长长的沙滩上一串脚印，海浪轻拍
+items:
+  - {type: water, y: 160, x: [40, 560], rows: 3, col: sky}
+  - {type: poly, pts: [[40, 240], [560, 220], [560, 540], [40, 540]], fill: gold}
+  - {type: ball, at: [80, 280], r: 2, col: ink}
+  - {type: ball, at: [153, 327], r: 2, col: ink}
+  - {type: ball, at: [226, 374], r: 2, col: ink}
+  - {type: ball, at: [299, 421], r: 2, col: ink}
+  - {type: ball, at: [372, 468], r: 2, col: ink}
+  - {type: ball, at: [445, 515], r: 2, col: ink}
+  - {type: ball, at: [518, 322], r: 2, col: ink}
+  - {type: ball, at: [111, 369], r: 2, col: ink}
+  - {type: ball, at: [184, 416], r: 2, col: ink}
+  - {type: ball, at: [257, 463], r: 2, col: ink}
+  - {type: ball, at: [330, 510], r: 2, col: ink}
+  - {type: ball, at: [403, 317], r: 2, col: ink}
+  - {type: ball, at: [476, 364], r: 2, col: ink}
+  - {type: ball, at: [549, 411], r: 2, col: ink}
+  - {type: ball, at: [142, 458], r: 2, col: ink}
+  - {type: ball, at: [215, 505], r: 2, col: ink}
+  - {type: ball, at: [288, 312], r: 2, col: ink}
+  - {type: ball, at: [361, 359], r: 2, col: ink}
+  - {type: footprints, pts: [[120, 500], [440, 300]], n: 6, scale: 0.5}
+  - {type: sun, at: [480, 80], scale: 0.5}

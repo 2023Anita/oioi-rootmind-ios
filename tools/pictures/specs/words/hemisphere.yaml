@@ -1,0 +1,9 @@
+id: hemisphere
+kind: word
+root: sphere
+chain: 半个球 → 半球
+idea: 地球仪被一条红线从中间分成两半，上半边涂了颜色
+items:
+  - {type: globe, at: [300, 300], scale: 2.6}
+  - {type: poly, pts: [[170, 300], [180, 230], [230, 180], [300, 165], [370, 180], [420, 230], [430, 300]], fill: red, opacity: 0.35}
+  - {type: line, pts: [[120, 300], [480, 300]], w: 6, col: red}

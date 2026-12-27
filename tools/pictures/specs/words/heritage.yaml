@@ -1,0 +1,11 @@
+id: heritage
+kind: word
+root: hered
+chain: 继承来的东西 → 祖辈传下的 → 遗产；传统
+idea: 老人把一卷古书递给孩子，身后是一座古老的城堡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [400, 45]]}
+  - {type: castle, at: [300, 210], scale: 1.0}
+  - {type: person, hip: [160, 360], face: right, mood: happy, hands: {r: [240, 340], l: [140, 400]}, feet: {l: [130, 466], r: [190, 466]}, beard: true}
+  - {type: scroll, at: [260, 340], scale: 0.6}
+  - {type: person, hip: [400, 394], face: left, mood: happy, hands: {l: [290, 350], r: [420, 410]}, feet: {l: [370, 500], r: [430, 500]}, scarf: red, scale: 0.7}

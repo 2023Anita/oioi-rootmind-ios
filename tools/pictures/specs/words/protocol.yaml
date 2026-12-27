@@ -1,0 +1,18 @@
+id: protocol
+kind: word
+chain: 一步一步照规定来 → 协议；规程
+idea: 一张清单上列着几步，前几步都打了红勾，手正勾下一步
+items:
+  - {type: poly, pts: [[140, 80], [460, 80], [460, 520], [140, 520]], fill: paper}
+  - {type: line, pts: [[140, 80], [460, 80], [460, 520], [140, 520], [140, 80]], w: 5, smooth: false}
+  - {type: line, pts: [[180, 150], [210, 150], [210, 180], [180, 180], [180, 150]], w: 3, smooth: false}
+  - {type: line, pts: [[180, 250], [210, 250], [210, 280], [180, 280], [180, 250]], w: 3, smooth: false}
+  - {type: line, pts: [[180, 350], [210, 350], [210, 380], [180, 380], [180, 350]], w: 3, smooth: false}
+  - {type: line, pts: [[180, 450], [210, 450], [210, 480], [180, 480], [180, 450]], w: 3, smooth: false}
+  - {type: line, pts: [[182, 162], [195, 178], [220, 140]], w: 5, col: red, smooth: false}
+  - {type: line, pts: [[182, 262], [195, 278], [220, 240]], w: 5, col: red, smooth: false}
+  - {type: line, pts: [[240, 165], [420, 165]], w: 3}
+  - {type: line, pts: [[240, 265], [420, 265]], w: 3}
+  - {type: line, pts: [[240, 365], [420, 365]], w: 3}
+  - {type: line, pts: [[240, 465], [420, 465]], w: 3}
+  - {type: pen, at: [230, 330], scale: 0.7, ang: 30}

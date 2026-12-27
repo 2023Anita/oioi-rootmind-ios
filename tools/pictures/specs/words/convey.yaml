@@ -1,0 +1,12 @@
+id: convey
+kind: word
+root: vi
+chain: 一起上路送过去 → 运送 → 传达
+idea: 人推着车把一颗红心送到另一个人手里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 60], [470, 40]]}
+  - {type: cart, at: [220, 360], size: [110, 70]}
+  - {type: heart, at: [275, 340], r: 26}
+  - {type: person, name: a, hip: [120, 356], lean: 20, face: right, mood: strain, hands: {r: [220, 380]}, feet: {l: [98, 466], r: [142, 466]}, scarf: red}
+  - {type: person, name: b, hip: [470, 356], face: left, mood: happy, hands: {l: [400, 330]}, feet: {l: [448, 466], r: [492, 466]}}
+  - {type: arrow, pts: [[360, 300], [420, 300]], col: red, w: 5}

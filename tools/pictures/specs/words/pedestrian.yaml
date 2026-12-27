@@ -1,0 +1,12 @@
+id: pedestrian
+kind: word
+root: ped
+chain: 用脚走路的人 → 行人
+idea: 斑马线上一个人步行过马路，脚下一串脚印
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[100, 440], [160, 440], [160, 470], [100, 470]], fill: ink, opacity: 0.2}
+  - {type: poly, pts: [[200, 440], [260, 440], [260, 470], [200, 470]], fill: ink, opacity: 0.2}
+  - {type: poly, pts: [[300, 440], [360, 440], [360, 470], [300, 470]], fill: ink, opacity: 0.2}
+  - {type: poly, pts: [[400, 440], [460, 440], [460, 470], [400, 470]], fill: ink, opacity: 0.2}
+  - {type: person, name: p, hip: [280, 338], face: right, mood: calm, feet: {l: [250, 440], r: [310, 440]}, scarf: red}

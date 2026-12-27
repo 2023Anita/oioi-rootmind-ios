@@ -1,0 +1,11 @@
+id: appetite
+kind: word
+root: pet
+chain: 朝着去追求 → 欲望 → 食欲
+idea: 饿肚子的人盯着一碗热饭，口水直流，伸手去拿
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, lean: 15, hands: {l: [300, 330], r: [320, 340]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: bowl, at: [380, 360], scale: 1.2, food: true, steam: true}
+  - {type: drops, pts: [[245, 270]], scale: 0.12}
+  - {type: arrow, pts: [[250, 180], [350, 260]], col: red, w: 5}

@@ -1,0 +1,9 @@
+id: yield
+kind: word
+chain: 同一块地打出的稻谷更多 → 产出；屈服；收益
+idea: 一株稻子穗沉甸甸弯下，下面堆着高高的谷堆
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: grass, at: [180, 470], n: 4, gap: 40, h: 160, ear: true}
+  - {type: pile, at: [420, 420], scale: 1.6, col: gold}
+  - {type: bold_arrow, pts: [[300, 400], [300, 240]], width: 14, col: red}

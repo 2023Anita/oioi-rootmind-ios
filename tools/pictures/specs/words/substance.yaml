@@ -1,0 +1,11 @@
+id: substance
+kind: word
+root: sist
+chain: 站在底下撑着的 → 实在的东西 → 物质；实质
+idea: 一块石头、一滴水、一团水汽排在一起，都是实实在在的东西
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: stone, at: [150, 420], r: 50, col: gold}
+  - {type: drop, at: [300, 410], scale: 0.8}
+  - {type: cloud, at: [450, 400], scale: 0.9}
+  - {type: bold_arrow, pts: [[80, 220], [520, 220]], width: 12, col: red}

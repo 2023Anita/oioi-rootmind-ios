@@ -1,0 +1,11 @@
+id: comply
+kind: word
+root: plic
+chain: 叠合一致 → 照着办 → 遵守；遵从
+idea: 一张纸对折后边对边严丝合缝，旁边一枚印章
+items:
+  - {type: poly, pts: [[154, 146], [280, 146], [280, 454], [154, 454]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[280, 146], [280, 454], [336, 426], [344, 118]], fill: gold, opacity: 0.45}
+  - {type: dashes, pts: [[280, 135], [280, 465]], w: 3, col: red}
+  - {type: arrow, pts: [[400, 200], [320, 180]], col: red, w: 5}
+  - {type: stamp, at: [460, 380], scale: 0.6}

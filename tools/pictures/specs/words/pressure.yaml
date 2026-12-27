@@ -1,0 +1,10 @@
+id: pressure
+kind: word
+root: press
+chain: 往下压的力 → 压力
+idea: 一块大石头压在人举起的双手上，人膝盖弯下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: stone, at: [300, 190], r: 70, col: gold}
+  - {type: person, name: p, hip: [300, 384], face: front, mood: strain, feet: {l: [250, 466], r: [350, 466]}, hands: {l: [262, 250], r: [338, 250]}, scarf: red}
+  - {type: bold_arrow, pts: [[460, 110], [460, 260]], width: 20, col: red}

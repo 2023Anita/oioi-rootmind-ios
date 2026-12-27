@@ -1,0 +1,11 @@
+id: mention
+kind: word
+root: ment
+chain: 唤起心里的念头 → 顺口说起 → 提到
+idea: 红围巾的人说话的泡里冒出一个亮灯泡，旁边人回头听
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, hands: {r: [230, 330]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: bubble, at: [290, 190], rx: 80, ry: 56, kind: speech, tail: [220, 240], fill: gold}
+  - {type: bulb, at: [290, 190], scale: 0.5, 'on': true}
+  - {type: person, name: q, hip: [430, 364], face: left, mood: surprise, feet: {l: [408, 466], r: [452, 466]}}

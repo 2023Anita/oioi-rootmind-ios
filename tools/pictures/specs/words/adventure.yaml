@@ -1,0 +1,12 @@
+id: adventure
+kind: word
+root: ven
+chain: 朝着将要来的未知走去 → 冒险
+idea: 背着包的人沿着小路走向远方的高山和太阳
+items:
+  - {type: path, near: [180, 420, 555], far: [320, 330]}
+  - {type: mountain, at: [330, 300], scale: 1.4}
+  - {type: sun, at: [470, 130], scale: 0.7}
+  - {type: person, name: p, hip: [300, 454], face: back, mood: happy, scale: 0.75, feet: {l: [284, 536], r: [316, 536]}, scarf: red}
+  - {type: sack, at: [285, 430], scale: 0.5}
+  - {type: arrow, pts: [[180, 380], [270, 340]], col: red, w: 5}

@@ -1,0 +1,10 @@
+id: latter
+kind: word
+chain: 两个里排后面的 → 后者；后半的
+idea: 两个人排成一队，后面那个被红圈圈出来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [200, 356], face: right, mood: calm, feet: {l: [178, 466], r: [222, 466]}}
+  - {type: person, name: b, hip: [380, 356], face: right, mood: happy, feet: {l: [358, 466], r: [402, 466]}, scarf: red}
+  - {type: dashes, pts: [[320, 150], [450, 150], [450, 480], [320, 480], [320, 150]], w: 4, head: 0, col: red}
+  - {type: arrow, pts: [[100, 120], [520, 120]], col: ink, w: 3}

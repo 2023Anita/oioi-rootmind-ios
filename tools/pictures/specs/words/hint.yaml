@@ -1,0 +1,11 @@
+id: hint
+kind: word
+chain: 不直说，只露一点 → 让你自己想到 → 暗示
+idea: 一个人捂着嘴，用手指悄悄指向藏着的钥匙，另一个人头上灯泡将亮
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [160, 360], face: right, mood: happy, hands: {r: [260, 330], l: [200, 230]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: key, at: [300, 440], scale: 0.6}
+  - {type: dashes, pts: ['@a.hand_r+[10,10]', [300, 420]], w: 3, head: 12}
+  - {type: person, name: b, hip: [440, 360], face: left, mood: think, hands: {l: [400, 260], r: [490, 360]}, feet: {l: [420, 466], r: [470, 466]}}
+  - {type: bulb, at: [440, 120], scale: 0.7, true: false}

@@ -1,0 +1,11 @@
+id: testify
+kind: word
+root: test
+chain: 当见证人 → 作证 → 证明
+idea: 证人站在证人席上举手发誓，面对委员会
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[120, 380], [280, 380], [280, 470], [120, 470]], fill: gold, opacity: 0.6}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: calm, hands: {r: [230, 230], l: [250, 380]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: hand, at: [232, 210], scale: 0.45}
+  - {type: crowd, at: [440, 400], scale: 1.2, n: 3}

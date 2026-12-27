@@ -1,0 +1,14 @@
+id: social
+kind: word
+root: soci
+chain: 同伴之间的 → 社交的；社会的
+idea: 几个人端着杯子围在一起说说笑笑
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, feet: {l: [132.0, 466], r: [168.0, 466]}, hands: {r: [200, 320]}, scarf: red}
+  - {type: cup, at: [205, 315], scale: 0.35}
+  - {type: person, name: b, hip: [300, 364], face: front, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [260, 330], r: [340, 330]}}
+  - {type: person, name: c, hip: [450, 364], face: left, mood: happy, feet: {l: [432.0, 466], r: [468.0, 466]}, hands: {l: [400, 320]}}
+  - {type: cup, at: [395, 315], scale: 0.35}
+  - {type: sound, at: [190, 230], ang: -60, span: 50, n: 2}
+  - {type: sound, at: [410, 230], ang: -120, span: 50, n: 2}

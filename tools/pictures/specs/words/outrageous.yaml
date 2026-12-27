@@ -1,0 +1,11 @@
+id: outrageous
+kind: word
+chain: 旅馆价签贵得吓人 → 骇人的；离谱的
+idea: 巨大的价签上一长串硬币，游客吓得往后仰
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [420, 468], scale: 1.4}
+  - {type: tag, at: [380, 200], scale: 1.8}
+  - {type: coin, at: [380, 200], scale: 0.5, stack: 5}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: surprise, lean: -20, hands: {l: [100, 240], r: [200, 240]}, feet: {l: [128.0, 466], r: [172.0, 466]}, scarf: red}
+  - {type: effort, at: [150, 230], r: 50, angles: [-150, -90, -30], len: 14}

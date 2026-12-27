@@ -1,0 +1,12 @@
+id: province
+kind: word
+chain: 国家地图上划出的一块 → 省；领域
+idea: 一张地图被分成几块，其中一块涂红，里面有学校和医院小房子
+items:
+  - {type: poly, pts: [[80, 100], [520, 90], [540, 450], [100, 500]], fill: gold, opacity: 0.35}
+  - {type: poly, pts: [[300, 95], [520, 90], [530, 280], [310, 300]], fill: red, opacity: 0.45}
+  - {type: line, pts: [[300, 95], [310, 300], [530, 280]], w: 3}
+  - {type: line, pts: [[90, 300], [310, 300], [320, 490]], w: 3}
+  - {type: house, at: [380, 240], scale: 0.5}
+  - {type: house, at: [460, 220], scale: 0.4}
+  - {type: pin, at: [420, 160], scale: 0.6}

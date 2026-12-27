@@ -1,0 +1,14 @@
+id: marketing
+kind: word
+root: merc
+chain: 做买卖 → 吆喝推销 → 营销
+idea: 红围巾的人举着喇叭吆喝，手边一摞货，人们被吸引过来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: shout, hands: {l: [120, 380], r: [240, 260]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: megaphone, at: [261, 260], scale: 0.7}
+  - {type: sound, at: [300, 250], ang: 0, span: 50, n: 3}
+  - {type: box, at: [80, 400], size: [60, 60], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: person, name: a, hip: [430, 390], face: left, mood: surprise, scale: 0.75, feet: {l: [414, 466], r: [446, 466]}}
+  - {type: person, name: b, hip: [510, 390], face: left, mood: happy, scale: 0.75, feet: {l: [494, 466], r: [526, 466]}}
+  - {type: arrow, pts: [[400, 200], [320, 220]], col: red, w: 5}

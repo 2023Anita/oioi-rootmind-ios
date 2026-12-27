@@ -1,0 +1,10 @@
+id: pony
+kind: word
+chain: 个子矮小但结实的马 → 小马
+idea: 小矮马驮着两袋货走在山路上，旁边人牵着
+items:
+  - {type: poly, pts: [[40, 470], [560, 400], [560, 540], [40, 540]], fill: gold, opacity: 0.3}
+  - {type: line, pts: [[40, 470], [560, 400]], w: 4}
+  - {type: b98_horse, at: [300, 380]}
+  - {type: sack, at: [280, 340], scale: 0.7}
+  - {type: person, name: p, hip: [450, 319], face: left, mood: calm, scale: 0.95, hands: {l: [370, 330]}, feet: {l: [470.9, 420], r: [429.1, 420]}, scarf: red}

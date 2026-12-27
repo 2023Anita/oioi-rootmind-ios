@@ -1,0 +1,7 @@
+id: lately
+kind: word
+chain: 就在这几天 → 最近
+idea: 月历上最后几天被圈红，旁边一个箭头指向“今天”那一格
+items:
+  - {type: b97_calendar, at: [300, 280], scale: 3.0, mark: [16, 17, 18]}
+  - {type: arrow, pts: [[520, 470], [420, 400]], col: red, w: 6}

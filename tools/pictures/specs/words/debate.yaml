@@ -1,0 +1,14 @@
+id: debate
+kind: word
+root: bat
+chain: 你来我往地打 → 嘴上交锋 → 辩论
+idea: 两人站在台后对着说，中间气泡对撞
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 360], size: [100, 110], depth: 20}
+  - {type: box, at: [440, 360], size: [100, 110], depth: 20}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [220, 270]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: person, name: p, hip: [440, 358], face: left, mood: calm, hands: {l: [380, 270]}, feet: {l: [414, 466], r: [466, 466]}}
+  - {type: bubble, at: [230, 160], rx: 55, ry: 38, kind: speech, fill: gold, tail: [190, 220], dots: [[215, 160], [245, 160]]}
+  - {type: bubble, at: [370, 160], rx: 55, ry: 38, kind: speech, fill: sky, tail: [410, 220], dots: [[355, 160], [385, 160]]}
+  - {type: bolt, at: [300, 160], scale: 0.4}

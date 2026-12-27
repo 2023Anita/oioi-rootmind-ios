@@ -1,0 +1,19 @@
+id: smoothly
+kind: word
+chain: 列车平平稳稳往前开 → 平稳地；顺利地
+idea: 列车在笔直的轨道上开，车厢里杯子里的水纹丝不动
+items:
+  - {type: line, pts: [[40, 440], [560, 440]], w: 4}
+  - {type: line, pts: [[40, 456], [560, 456]], w: 4}
+  - {type: poly, pts: [[100, 300], [230, 300], [230, 420], [100, 420]], fill: gold}
+  - {type: poly, pts: [[250, 300], [380, 300], [380, 420], [250, 420]], fill: gold}
+  - {type: poly, pts: [[400, 300], [530, 300], [530, 420], [400, 420]], fill: gold}
+  - {type: wheel, at: [120, 430], scale: 0.22}
+  - {type: wheel, at: [195, 430], scale: 0.22}
+  - {type: wheel, at: [270, 430], scale: 0.22}
+  - {type: wheel, at: [345, 430], scale: 0.22}
+  - {type: wheel, at: [420, 430], scale: 0.22}
+  - {type: wheel, at: [495, 430], scale: 0.22}
+  - {type: cup, at: [165, 350], scale: 0.6}
+  - {type: motion, at: [70, 360], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[300, 260], [500, 260]], col: red, w: 5}

@@ -1,0 +1,13 @@
+id: parallel
+kind: word
+chain: 两条线并排走 → 永远不相交 → 平行的；类似的
+idea: 两条笔直的铁轨并排伸向远方，中间的枕木一样长
+items:
+  - {type: line, pts: [[50, 300], [550, 300]], w: 6, wobble: 0.3}
+  - {type: line, pts: [[50, 470], [550, 470]], w: 6, wobble: 0.3}
+  - {type: person, name: a, hip: [250, 194], scale: 1.0, face: right, mood: happy, hands: {r: [290, 220], l: [210, 220]}, feet: {l: [220, 298], r: [280, 298]}, scarf: red}
+  - {type: person, name: b, hip: [350, 364], scale: 1.0, face: right, mood: happy, hands: {r: [390, 390], l: [310, 390]}, feet: {l: [320, 468], r: [380, 468]}}
+  - {type: arrow, pts: [[480, 300], [480, 470]], col: red, w: 4}
+  - {type: arrow, pts: [[480, 470], [480, 300]], col: red, w: 4}
+  - {type: arrow, pts: [[110, 300], [110, 470]], col: red, w: 4}
+  - {type: arrow, pts: [[110, 470], [110, 300]], col: red, w: 4}

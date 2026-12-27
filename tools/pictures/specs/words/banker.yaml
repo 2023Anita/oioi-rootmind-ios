@@ -1,0 +1,12 @@
+id: banker
+kind: word
+chain: 管着一屋子钱的人 → 银行家
+idea: 戴礼帽的人坐在高柱子大楼前的桌边，面前一摞摞钱币
+items:
+  - {type: temple, at: [420, 300], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[100, 380], [320, 380]], w: 5}
+  - {type: line, pts: [[120, 380], [120, 470]], w: 4}
+  - {type: line, pts: [[300, 380], [300, 470]], w: 4}
+  - {type: coin, at: [250, 360], scale: 0.6, stack: 4}
+  - {type: person, name: p, hip: [170, 330], scale: 0.9, face: right, mood: happy, hat: ink, hands: {r: [220, 370], l: [210, 375]}, feet: {l: [150, 418], r: [190, 418]}, scarf: red}

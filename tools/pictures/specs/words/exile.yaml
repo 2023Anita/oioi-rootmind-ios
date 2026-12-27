@@ -1,0 +1,12 @@
+id: exile
+kind: word
+chain: 被赶出家乡远走他乡 → 流放；流亡者
+idea: 人背着包袱走出城门，回头看，箭头指向远方
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [120, 380], scale: 1.4}
+  - {type: person, name: p, hip: [340, 360], face: right, mood: sad, hands: {r: [380, 250], l: [300, 340]}, feet: {l: [318.0, 466], r: [362.0, 466]}, scarf: red, look: -15}
+  - {type: line, pts: [[380, 250], [330, 230]], w: 4}
+  - {type: sack, at: [320, 240], scale: 0.6}
+  - {type: bold_arrow, pts: [[400, 420], [540, 420]], width: 16, col: red}
+  - {type: dashes, pts: [[200, 470], [300, 470]], w: 3, head: 0}

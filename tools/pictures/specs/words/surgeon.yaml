@@ -1,0 +1,12 @@
+id: surgeon
+kind: word
+chain: 戴口罩手拿刀为人动手术的医生 → 外科医生
+idea: 戴帽子口罩的医生举着手术刀，身前是手术台
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: d, hip: [200, 356], face: right, mood: calm, hat: sky, hands: {r: [280, 280], l: [270, 300]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: knife, at: [300, 270], scale: 0.6, ang: -30}
+  - {type: line, pts: [[320, 380], [540, 380]], w: 7}
+  - {type: line, pts: [[340, 380], [340, 470]], w: 4}
+  - {type: line, pts: [[520, 380], [520, 470]], w: 4}
+  - {type: bulb, at: [430, 100], scale: 0.7, true: true, ang: 180}

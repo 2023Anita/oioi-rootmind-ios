@@ -1,0 +1,10 @@
+id: hover
+kind: word
+chain: 翅膀飞快扇动，停在半空不动 → 盘旋；徘徊
+idea: 蜂鸟停在花前，翅膀两侧有快速扇动的线
+items:
+  - {type: flower, at: [380, 330], scale: 1.4}
+  - {type: line, pts: [[380, 360], [380, 520]], w: 5, col: sage}
+  - {type: b98_pigeon, at: [250, 260], scale: 1.1, col: sage}
+  - {type: effort, at: [235, 245], r: 40, angles: [-150, -120, -90, -60], len: 14}
+  - {type: dashes, pts: [[200, 330], [250, 350], [300, 330], [250, 310], [200, 330]], w: 3, head: 0}

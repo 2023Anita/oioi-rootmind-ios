@@ -1,0 +1,11 @@
+id: marine
+kind: word
+root: mar
+chain: 海的 → 和大海有关的 → 海洋的
+idea: 大海里有鱼、海浪和帆船，水下一只海龟般的大鱼
+items:
+  - {type: water, y: 250, x: [40, 560], rows: 6, col: sky, gap: 36}
+  - {type: boat, at: [380, 220], scale: 0.8}
+  - {type: fish, at: [200, 360]}
+  - {type: fish, at: [400, 440], scale: 0.8, flip: true}
+  - {type: wave, at: [130, 230], scale: 0.6}

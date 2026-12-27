@@ -1,0 +1,12 @@
+id: tend
+kind: word
+root: tend
+chain: 身子伸向一边 → 倾向；伸手照料
+idea: 一棵嫩芽歪向太阳伸过去，人伸手给它浇水
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 50]]}
+  - {type: sun, at: [480, 120], scale: 0.8}
+  - {type: sprout, at: [330, 420], scale: 1.2, stage: 2, seed: false}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: happy, hands: {r: [260, 270]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: jug, at: [280, 280], scale: 0.5, ang: 60}
+  - {type: arrow, pts: [[340, 300], [430, 200]], col: red, w: 5}

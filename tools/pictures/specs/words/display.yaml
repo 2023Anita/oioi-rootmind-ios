@@ -1,0 +1,13 @@
+id: display
+kind: word
+root: plic
+chain: 展开折叠 → 展示；显示
+idea: 一张折着的画被两只手完全展开，露出整幅山水
+items:
+  - {type: poly, pts: [[130, 150], [470, 150], [470, 430], [130, 430]], fill: gold, opacity: 0.3}
+  - {type: mountain, at: [300, 400], scale: 1.6}
+  - {type: sun, at: [400, 210], scale: 0.4}
+  - {type: hand, at: [100, 290], scale: 1.0, ang: -90}
+  - {type: hand, at: [500, 290], scale: 1.0, ang: 90, flip: true}
+  - {type: arrow, pts: [[200, 480], [110, 480]], col: red, w: 5}
+  - {type: arrow, pts: [[400, 480], [490, 480]], col: red, w: 5}

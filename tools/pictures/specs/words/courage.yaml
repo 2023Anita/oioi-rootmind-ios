@@ -1,0 +1,11 @@
+id: courage
+kind: word
+root: cord
+chain: 心里有胆 → 勇气
+idea: 人举着盾牌站在大狼面前，一步不退
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wolf, at: [420, 400], scale: 1.6}
+  - {type: person, name: p, hip: [180, 358], face: right, mood: angry, hands: {r: [250, 330]}, feet: {l: [154, 466], r: [206, 466]}, scarf: red}
+  - {type: shield, at: [260, 320], scale: 0.8}
+  - {type: heart, at: [180, 140], r: 22}

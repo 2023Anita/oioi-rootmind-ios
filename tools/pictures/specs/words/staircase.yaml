@@ -1,0 +1,7 @@
+id: staircase
+kind: word
+chain: 一级级往上的整段楼梯 → 楼梯
+idea: 宽大的楼梯带扶手往右上延伸，人正往上走
+items:
+  - {type: b98_staircase, at: [300, 380], scale: 2.2}
+  - {type: person, name: p, hip: [280, 218], face: right, mood: calm, lean: 10, scale: 0.7, feet: {l: [264.6, 292], r: [295.4, 292]}, scarf: red}

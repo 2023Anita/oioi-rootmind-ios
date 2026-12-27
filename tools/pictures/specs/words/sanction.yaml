@@ -1,0 +1,13 @@
+id: sanction
+kind: word
+root: sacr
+chain: 神圣的命令 → 准或罚 → 批准；制裁
+idea: 法槌落在盖着红印的文件上，一锤定音
+items:
+  - {type: ground, y: 430, x: [40, 560], shadows: []}
+  - {type: line, pts: [[120, 360], [480, 360]], w: 7, col: ink}
+  - {type: line, pts: [[136, 362], [136, 468]], w: 5, col: ink}
+  - {type: line, pts: [[464, 362], [464, 468]], w: 5, col: ink}
+  - {type: paper, at: [260, 340], scale: 0.8, ang: -90, seal: true, lines: 2}
+  - {type: gavel, at: [380, 260], scale: 1.4, ang: -30}
+  - {type: effort, at: [360, 340], r: 40, angles: [-150, -90, -30], len: 16, col: ink}

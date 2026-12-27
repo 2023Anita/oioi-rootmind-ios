@@ -1,0 +1,11 @@
+id: structure
+kind: word
+root: struct
+chain: 一块块砌起来 → 搭成的整体 → 结构
+idea: 砖块一层层搭成房子的骨架，人站在旁边把最后一块放上去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [380, 130]]}
+  - {type: blocks, at: [260, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [3, 1], [0, 2], [1, 2], [2, 2], [3, 2], [1, 3], [2, 3]], cols: [gold, ink]}
+  - {type: box, at: [357, 270], size: [60, 44], depth: 14, faces: {front: red}}
+  - {type: person, name: p, hip: [170, 356], lean: 10, face: right, mood: happy, hands: {l: [300, 300], r: [340, 290]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: dashes, pts: [[388, 240], [388, 262]], w: 3, head: 10}

@@ -1,0 +1,13 @@
+id: coral
+kind: word
+chain: 海底一丛丛像树枝的珊瑚 → 珊瑚
+idea: 海底几丛红色珊瑚，小鱼在中间穿梭
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: sky, opacity: 0.2}
+  - {type: poly, pts: [[40, 480], [560, 470], [560, 560], [40, 560]], fill: gold}
+  - {type: b98_coral, at: [180, 380], scale: 2.0}
+  - {type: b98_coral, at: [380, 400], scale: 1.6, col: gold}
+  - {type: b98_coral, at: [480, 420]}
+  - {type: fish, at: [280, 220], scale: 0.6, col: gold}
+  - {type: fish, at: [440, 260], scale: 0.5}
+  - {type: fish, at: [120, 200], scale: 0.4, col: sky}

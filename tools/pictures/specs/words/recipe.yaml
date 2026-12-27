@@ -1,0 +1,11 @@
+id: recipe
+kind: word
+root: cept
+chain: 拿来照着做 → 做菜的单子 → 食谱；秘诀
+idea: 人一手拿着单子，一手往冒气的锅里放菜
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 400], size: [200, 70], depth: 20}
+  - {type: pot, at: [400, 350], scale: 0.9, steam: true}
+  - {type: person, name: p, hip: [220, 358], face: right, mood: calm, hands: {r: [370, 300], l: [150, 280]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: paper, at: [130, 280], scale: 0.6, lines: 4}

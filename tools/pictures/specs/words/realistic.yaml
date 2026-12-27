@@ -1,0 +1,10 @@
+id: realistic
+kind: word
+root: real
+chain: 讲真实的 → 画得跟真的一样 → 逼真的；现实的
+idea: 画架上的山和后面真的山一模一样
+items:
+  - {type: mountain, at: [430, 230], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: easel, at: [220, 360], scale: 1.6}
+  - {type: dashes, pts: [[290, 300], [380, 250]], w: 3, col: red}

@@ -1,0 +1,12 @@
+id: liquor
+kind: word
+chain: 架子上一瓶瓶烈性酒 → 烈酒；液体
+idea: 木架上排着几只装着琥珀色液体的酒瓶，前面一个小酒杯
+items:
+  - {type: poly, pts: [[80, 300], [520, 300], [520, 316], [80, 316]], fill: gold}
+  - {type: poly, pts: [[80, 460], [520, 460], [520, 476], [80, 476]], fill: gold}
+  - {type: b98_liqbottle, at: [150, 236], scale: 1.1}
+  - {type: b98_liqbottle, at: [250, 236], scale: 1.1, col: red}
+  - {type: b98_liqbottle, at: [350, 236], scale: 1.1, level: 0.3}
+  - {type: b98_liqbottle, at: [450, 236], scale: 1.1, col: red, level: 0.8}
+  - {type: b98_drink_glass, at: [300, 420], scale: 0.8, level: 0.4}

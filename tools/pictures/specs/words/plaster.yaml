@@ -1,0 +1,10 @@
+id: plaster
+kind: word
+chain: 断了的胳膊打上白石膏 → 石膏；灰泥
+idea: 孩子的手臂裹着厚厚白石膏，用吊带挂在胸前
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: sad, hands: {r: [340, 320], l: [240, 360]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red, bend: {r_arm: -1}}
+  - {type: poly, pts: [[300, 300], [360, 290], [368, 330], [306, 340]], fill: paper, opacity: 0.95}
+  - {type: line, pts: [[300, 300], [360, 290], [368, 330], [306, 340], [300, 300]], w: 3}
+  - {type: line, pts: [[296, 240], [330, 340]], w: 3, col: sky}

@@ -1,0 +1,12 @@
+id: spirit
+kind: word
+root: spir
+chain: 呼吸、气息 → 一股精气神 → 精神；情绪
+idea: 人挺胸深吸一口气，张开双臂，周身冒出一圈圈气息
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [200, 220], r: [400, 220]}, scarf: red}
+  - {type: nose_breath, at: [360, 200], scale: 0.8}
+  - {type: nose_breath, at: [240, 200], scale: 0.8, flip: true}
+  - {type: star, at: [300, 110], r: 18, col: gold}
+  - {type: effort, at: [300, 243], r: 60, angles: [-150, -120, -60, -30], len: 16, col: gold}

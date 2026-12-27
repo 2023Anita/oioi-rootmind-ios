@@ -1,0 +1,14 @@
+id: entertain
+kind: word
+root: tain
+chain: 把客人留在中间 → 款待 → 娱乐；考虑
+idea: 主人端着冒热气的碗走向桌边坐着的客人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [420, 60]]}
+  - {type: person, name: h, hip: [150, 356], face: right, mood: happy, hands: {r: [230, 280], l: [220, 290]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: bowl, at: [240, 270], scale: 0.6, steam: true, food: true}
+  - {type: line, pts: [[320, 380], [520, 380]], w: 6}
+  - {type: line, pts: [[340, 382], [340, 466]], w: 4}
+  - {type: line, pts: [[500, 382], [500, 466]], w: 4}
+  - {type: person, name: g, hip: [440, 380], face: left, mood: happy, scale: 0.85, feet: {l: [400, 466], r: [410, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: cup, at: [470, 365], scale: 0.4}

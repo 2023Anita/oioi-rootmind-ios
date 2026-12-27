@@ -1,0 +1,10 @@
+id: manifest
+kind: word
+root: manu
+chain: 用手摸得到 → 明摆在眼前 → 显示；明显的
+idea: 一只手伸过去摸到一个大球，阳光照着它，看得清清楚楚
+items:
+  - {type: sun, at: [460, 110], scale: 0.6}
+  - {type: cone, from: [440, 140], to: [330, 330], spread: 24, opacity: 0.15}
+  - {type: ball, at: [330, 340], r: 70, col: gold}
+  - {type: hand, at: [200, 340], scale: 1.2, ang: 80}

@@ -1,0 +1,11 @@
+id: incentive
+kind: word
+chain: 前面吊根胡萝卜，驴就肯走 → 激励；动机
+idea: 驴车前方用杆子吊着一颗金币，赶车的人往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ox, at: [300, 380], scale: 1.4}
+  - {type: line, pts: [[240, 330], [300, 220], [470, 200]], w: 4}
+  - {type: line, pts: [[470, 200], [470, 260]], w: 2}
+  - {type: coin_face, at: [470, 290], scale: 0.5}
+  - {type: arrow, pts: [[380, 470], [520, 470]], col: red, w: 6}

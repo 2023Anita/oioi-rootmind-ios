@@ -1,0 +1,11 @@
+id: injury
+kind: word
+root: jus
+chain: 不合法的伤害 → 受伤 → 伤害；损伤
+idea: 人手臂缠着绷带吊在胸前，表情痛苦
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: front, mood: sad, hands: {l: [260, 300], r: [340, 300]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: bandage, at: [300, 300], scale: 0.8}
+  - {type: line, pts: [[260, 300], [300, 240], [340, 300]], w: 4}
+  - {type: effort, at: [300, 300], r: 60, angles: [-30, 30], len: 12, col: red}

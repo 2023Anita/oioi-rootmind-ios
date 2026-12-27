@@ -1,0 +1,12 @@
+id: cellar
+kind: word
+root: cell
+chain: 地下的小房间 → 地窖
+idea: 房子底下有一间小地窖，人沿梯子下去放坛子
+items:
+  - {type: house, at: [300, 280], scale: 1.6}
+  - {type: line, pts: [[40, 280], [560, 280]], w: 5}
+  - {type: wash, pts: [[140, 300], [460, 300], [460, 500], [140, 500]], col: ink, opacity: 0.25}
+  - {type: ladder, at: [200, 390], h: 200}
+  - {type: pot, at: [380, 450], scale: 0.6}
+  - {type: pot, at: [300, 460], scale: 0.5}

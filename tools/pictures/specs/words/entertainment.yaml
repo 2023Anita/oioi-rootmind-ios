@@ -1,0 +1,13 @@
+id: entertainment
+kind: word
+root: tain
+chain: 把人留在中间 → 逗人开心 → 娱乐
+idea: 红围巾的人在中间抛接三个球，周围观众笑着看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: happy, hands: {l: [240, 250], r: [360, 250]}, feet: {l: [278, 466], r: [322, 466]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: ball, at: [250, 150], r: 18, col: red}
+  - {type: ball, at: [300, 110], r: 18, col: gold}
+  - {type: ball, at: [350, 150], r: 18, col: sky}
+  - {type: crowd, at: [110, 420], scale: 1.1, n: 2, happy: true}
+  - {type: crowd, at: [490, 420], scale: 1.1, n: 2, happy: true}

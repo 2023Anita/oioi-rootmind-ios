@@ -1,0 +1,8 @@
+id: fabric
+kind: word
+chain: 经纬线织成的一匹布 → 织物；结构
+idea: 一卷布展开，表面是交错编织的纹理
+items:
+  - {type: weave, at: [260, 300], scale: 2.6, col: red}
+  - {type: log, at: [440, 300], scale: 0.8, ang: 90}
+  - {type: spool, at: [480, 460], scale: 0.7}

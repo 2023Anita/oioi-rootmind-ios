@@ -1,0 +1,9 @@
+id: sheriff
+kind: word
+chain: 胸前别星徽、骑马执法的人 → 县治安官
+idea: 戴宽边帽的人胸口别着金星徽章，身后一匹马
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_horse, at: [420, 400], scale: 1.3, flip: true}
+  - {type: person, name: p, hip: [220, 360], face: right, mood: calm, hands: {l: [190, 340], r: [260, 340]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red, hat: gold}
+  - {type: star, at: [232, 300], r: 14, col: gold}

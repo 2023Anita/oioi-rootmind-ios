@@ -1,0 +1,9 @@
+id: billion
+kind: word
+root: llion
+chain: 二 + 百万 → 百万的二次方 → 十亿
+idea: 两座高高的硬币塔，每座都堆得很高
+items:
+  - {type: line, pts: [[80, 470], [520, 470]], w: 4}
+  - {type: coin, at: [220, 440], scale: 1.4, stack: 12}
+  - {type: coin, at: [380, 440], scale: 1.4, stack: 12}

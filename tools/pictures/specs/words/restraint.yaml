@@ -1,0 +1,13 @@
+id: restraint
+kind: word
+root: strict
+chain: 往回拉住自己 → 克制；约束
+idea: 人一只手伸向面包，另一只手把自己的胳膊拉了回来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[320, 380], [520, 380]], w: 7, col: ink}
+  - {type: line, pts: [[336, 382], [336, 468]], w: 5, col: ink}
+  - {type: line, pts: [[504, 382], [504, 468]], w: 5, col: ink}
+  - {type: bread, at: [420, 350], scale: 0.9}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: strain, lean: 10, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [320, 300], l: [290, 310]}, scarf: red}
+  - {type: bold_arrow, pts: [[330, 150], [230, 150]], width: 12, col: red}

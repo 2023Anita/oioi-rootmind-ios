@@ -1,0 +1,15 @@
+id: semester
+kind: word
+chain: 从秋天开学到冬天放假的一段 → 学期
+idea: 一排月份小格，红括号框住前半段，左端落叶右端雪云，下面一本书
+items:
+  - {type: poly, pts: [[60, 200], [130, 200], [130, 270], [60, 270]], fill: paper}
+  - {type: poly, pts: [[140, 200], [210, 200], [210, 270], [140, 270]], fill: paper}
+  - {type: poly, pts: [[220, 200], [290, 200], [290, 270], [220, 270]], fill: paper}
+  - {type: poly, pts: [[300, 200], [370, 200], [370, 270], [300, 270]], fill: paper}
+  - {type: poly, pts: [[380, 200], [450, 200], [450, 270], [380, 270]], fill: paper}
+  - {type: poly, pts: [[460, 200], [530, 200], [530, 270], [460, 270]], fill: paper}
+  - {type: line, pts: [[60, 300], [60, 320], [300, 320], [300, 300]], w: 6, col: red}
+  - {type: b98_leaf, at: [95, 140], scale: 0.5}
+  - {type: cloud, at: [260, 140], scale: 0.5}
+  - {type: book, at: [300, 400]}

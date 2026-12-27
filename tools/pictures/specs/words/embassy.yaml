@@ -1,0 +1,12 @@
+id: embassy
+kind: word
+chain: 一国派驻在别国的大楼 → 大使馆
+idea: 带旗杆的大楼，门口的人拿着护照走进去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [320, 330], scale: 2.0}
+  - {type: line, pts: [[500, 470], [500, 100]], w: 4}
+  - {type: flag, at: [535, 130], scale: 0.6}
+  - {type: person, name: p, hip: [120, 360], face: right, mood: happy, hands: {r: [180, 310], l: [100, 380]}, feet: {l: [90, 466], r: [150, 466]}, scarf: red}
+  - {type: book, at: [190, 300], scale: 0.4, col: red}
+  - {type: dashes, pts: [[180, 420], [260, 420]], w: 3, head: 12}

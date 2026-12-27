@@ -1,0 +1,12 @@
+id: voltage
+kind: word
+chain: 高压电线把电送得很远 → 电压
+idea: 两座铁塔之间拉着电线，线上画着电流闪电
+items:
+  - {type: b98_pylon, at: [140, 360], scale: 1.4}
+  - {type: b98_pylon, at: [460, 360], scale: 1.4}
+  - {type: line, pts: [[80, 280], [300, 320], [520, 280]], w: 3}
+  - {type: line, pts: [[90, 230], [300, 270], [510, 230]], w: 3}
+  - {type: bolt, at: [300, 360], scale: 0.6}
+  - {type: arrow, pts: [[180, 200], [420, 200]], col: red, w: 5}
+  - {type: ground, y: 500, x: [40, 560]}

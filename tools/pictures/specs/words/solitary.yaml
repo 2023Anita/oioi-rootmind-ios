@@ -1,0 +1,13 @@
+id: solitary
+kind: word
+root: sol
+chain: 独自一个 → 孤独的；独自的
+idea: 月光下，一个人独自坐在山坡的长椅上
+items:
+  - {type: moon, at: [460, 120], scale: 0.9}
+  - {type: poly, pts: [[40, 470], [200, 360], [420, 400], [560, 470]], fill: sage, opacity: 0.4}
+  - {type: line, pts: [[230, 400], [330, 400]], w: 7, col: ink}
+  - {type: line, pts: [[240, 400], [240, 430]], w: 5, col: ink}
+  - {type: line, pts: [[320, 400], [320, 430]], w: 5, col: ink}
+  - {type: person, name: p, hip: [270, 390], face: right, mood: sad, feet: {l: [320, 430], r: [330, 430]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

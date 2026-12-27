@@ -1,0 +1,10 @@
+id: insert
+kind: word
+root: sert
+chain: 放进去 → 插入
+idea: 一只手把一张纸塞进信封里，红箭头向里
+items:
+  - {type: envelope, at: [330, 360], scale: 2.0}
+  - {type: paper, at: [300, 220], lines: 3, ang: 10}
+  - {type: hand, at: [200, 200], ang: 60}
+  - {type: bold_arrow, pts: [[460, 120], [400, 260]], width: 16, col: red}

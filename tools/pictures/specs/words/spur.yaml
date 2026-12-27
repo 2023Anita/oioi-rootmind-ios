@@ -1,0 +1,11 @@
+id: spur
+kind: word
+chain: 靴跟马刺一踢，马就飞奔 → 马刺；刺激
+idea: 骑手靴跟上的马刺碰马肚，马撒开蹄子跑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_horse, at: [300, 400], scale: 2.0, gallop: true}
+  - {type: person, name: p, hip: [270, 290], face: right, mood: happy, lean: 15, hands: {r: [360, 270], l: [350, 276]}, feet: {l: [250, 380], r: [262, 384]}, scarf: red}
+  - {type: star, at: [248, 388], r: 10, col: red}
+  - {type: motion, at: [120, 330], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[230, 410], [270, 380]], col: red, w: 5}

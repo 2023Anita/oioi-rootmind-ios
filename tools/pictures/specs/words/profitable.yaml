@@ -1,0 +1,12 @@
+id: profitable
+kind: word
+root: fac
+chain: 向前做成能赚的 → 有利可图的
+idea: 一棵小树上结的不是果子而是金币，红箭头向上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: tree, at: [300, 280], scale: 2.0}
+  - {type: coin_face, at: [250, 220], scale: 0.4}
+  - {type: coin_face, at: [330, 190], scale: 0.4}
+  - {type: coin_face, at: [360, 260], scale: 0.4}
+  - {type: bold_arrow, pts: [[480, 420], [480, 200]], width: 18, col: red}

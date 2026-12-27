@@ -1,0 +1,10 @@
+id: narrow
+kind: word
+chain: 两座大山夹着一条细缝 → 狭窄的；缩小
+idea: 两座高山挤在一起，中间只留一条窄窄的小路
+items:
+  - {type: mountain, at: [170, 300], scale: 2.8}
+  - {type: mountain, at: [430, 300], scale: 2.8}
+  - {type: path, near: [280, 320, 540], far: [300, 300]}
+  - {type: arrow, pts: [[90, 480], [260, 480]], col: red, w: 6}
+  - {type: arrow, pts: [[510, 480], [340, 480]], col: red, w: 6}

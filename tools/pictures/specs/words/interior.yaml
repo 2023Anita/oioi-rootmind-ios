@@ -1,0 +1,10 @@
+id: interior
+kind: word
+chain: 剖开大陆，里面干、外沿湿 → 内部；内陆；室内的
+idea: 一块大陆，海岸边绿色，内陆中央是黄色沙漠，箭头指向中心
+items:
+  - {type: water, y: 60, x: [40, 560], rows: 14, gap: 36, col: sky}
+  - {type: poly, pts: [[100, 120], [480, 100], [530, 300], [460, 480], [140, 500], [70, 300]], fill: sage}
+  - {type: poly, pts: [[180, 200], [400, 190], [440, 300], [380, 400], [200, 400], [160, 300]], fill: gold}
+  - {type: sun, at: [300, 300], scale: 0.6}
+  - {type: bold_arrow, pts: [[560, 560], [470, 450], [400, 380]], width: 12, col: red}

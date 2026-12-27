@@ -1,0 +1,11 @@
+id: merchant
+kind: word
+root: merc
+chain: 做买卖的人 → 商人
+idea: 红围巾的商人推着装满货的车，腰间挂着钱袋
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [370, 90]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {l: [260, 370], r: [270, 360]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: cart, at: [380, 380], size: [150, 90], col: gold}
+  - {type: moneybag, at: [160, 380], scale: 0.4}
+  - {type: sack, at: [380, 330], scale: 0.6}

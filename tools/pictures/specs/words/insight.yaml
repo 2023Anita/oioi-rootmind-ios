@@ -1,0 +1,11 @@
+id: insight
+kind: word
+root: see
+chain: 看到里面 → 看透 → 洞察力；见解
+idea: 一只眼睛的视线穿过半透明的箱子，看见里面藏着的宝石
+items:
+  - {type: sight, from: [200, 300], to: [440, 300], spread: 120, opacity: 0.25, rays: [0.5]}
+  - {type: eye, at: [130, 300], size: 90, look: [0.6, 0]}
+  - {type: box, at: [340, 220], size: [160, 160], depth: 24, faces: {front: gold, top: gold}, opacity: {front: 0.25, top: 0.3}}
+  - {type: gem, at: [420, 310], scale: 0.6}
+  - {type: bold_arrow, pts: [[260, 180], [380, 220]], width: 14, col: red}

@@ -1,0 +1,10 @@
+id: illustration
+kind: word
+root: luc
+chain: 把内容照亮的画 → 书里的配图 → 插图；例证
+idea: 一本打开的书，一页是字行，一页是一幅山与太阳的小画
+items:
+  - {type: book, at: [300, 330], scale: 2.6}
+  - {type: mountain, at: [380, 320], scale: 0.6}
+  - {type: sun, at: [420, 250], scale: 0.3}
+  - {type: sun, at: [90, 90], scale: 0.5}

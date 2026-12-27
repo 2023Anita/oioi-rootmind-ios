@@ -1,0 +1,8 @@
+id: crowd
+kind: word
+chain: 挤在一起的很多人 → 人群；挤满
+idea: 广场上挤满了人，抬头看第一盏亮起的电灯
+items:
+  - {type: crowd, at: [300, 400], scale: 2.6, n: 5, rows: 2, happy: true}
+  - {type: bulb, at: [300, 130], 'on': true}
+  - {type: line, pts: [[300, 160], [300, 240]], w: 4}

@@ -1,0 +1,9 @@
+id: parliamentary
+kind: word
+chain: 议会大厅里一排排人辩论 → 议会的
+idea: 一座带圆顶的议会大楼，里面两排人相对举手发言
+items:
+  - {type: temple, at: [300, 240], scale: 2.4}
+  - {type: crowd, at: [180, 470], scale: 1.2, n: 3}
+  - {type: crowd, at: [420, 470], scale: 1.2, n: 3}
+  - {type: sound, at: [300, 420], ang: -90, span: 60, n: 3, r0: 18, step: 14}

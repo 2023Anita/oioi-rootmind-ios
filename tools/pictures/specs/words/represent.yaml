@@ -1,0 +1,10 @@
+id: represent
+kind: word
+root: ess
+chain: 再次呈现 → 替大家站出来 → 代表；表现
+idea: 一群人后面，一个红围巾的人举手站到前面替他们说话
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [400, 400], scale: 2.0, n: 5, rows: 2}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {l: [130, 400], r: [230, 200]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[350, 250], [260, 220]], width: 16, col: red}

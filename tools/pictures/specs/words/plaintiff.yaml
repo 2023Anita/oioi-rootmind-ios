@@ -1,0 +1,13 @@
+id: plaintiff
+kind: word
+root: plain
+chain: 诉苦的人 → 告状的一方 → 原告
+idea: 法庭上，红围巾的人站起来指着对面，法官举着木槌
+items:
+  - {type: poly, pts: [[220, 180], [380, 180], [380, 300], [220, 300]], fill: gold, opacity: 0.4}
+  - {type: person, name: j, hip: [300, 226], face: front, mood: calm, scale: 0.7, hands: {r: [340, 220]}, feet: {l: [285, 296], r: [315, 296]}}
+  - {type: gavel, at: [340, 200], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: angry, hands: {r: [220, 330]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: person, name: q, hip: [480, 364], face: left, mood: sad, feet: {l: [458, 466], r: [502, 466]}}
+  - {type: bubble, at: [130, 160], rx: 50, ry: 30, kind: speech, tail: [140, 200], fill: gold}

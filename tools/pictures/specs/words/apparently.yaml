@@ -1,0 +1,10 @@
+id: apparently
+kind: word
+root: par
+chain: 露在眼前地 → 显然；似乎
+idea: 帘子拉开一半，露出后面的人，前面的人睁大眼睛看
+items:
+  - {type: curtain, at: [350, 290], scale: 2.0, open: 0.5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 40], [150, 40]]}
+  - {type: person, name: q, hip: [430, 364], face: left, mood: happy, feet: {l: [408, 466], r: [452, 466]}}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: surprise, feet: {l: [128, 466], r: [172, 466]}, scarf: red}

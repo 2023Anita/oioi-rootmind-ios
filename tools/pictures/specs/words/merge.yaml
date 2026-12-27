@@ -1,0 +1,10 @@
+id: merge
+kind: word
+root: merg
+chain: 沉入一起 → 两股融为一股 → 合并
+idea: 两条小河从左边汇成一条大河，往右流
+items:
+  - {type: line, pts: [[50, 150], [180, 200], [300, 300]], w: 22, col: sky}
+  - {type: line, pts: [[50, 450], [180, 400], [300, 300]], w: 22, col: sky}
+  - {type: line, pts: [[300, 300], [420, 300], [550, 300]], w: 44, col: sky}
+  - {type: arrow, pts: [[370, 220], [500, 220]], col: red, w: 5}

@@ -1,0 +1,11 @@
+id: mentor
+kind: word
+chain: 有经验的人带着新人走 → 导师；指导
+idea: 年长的人一手搭在年轻人肩上，一手指着前方的路
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[320, 470], [420, 400], [520, 330]], w: 4, col: gold}
+  - {type: person, name: a, hip: [200, 360], face: right, mood: happy, beard: true, hands: {r: [280, 260], l: [250, 290]}, feet: {l: [170, 466], r: [230, 466]}}
+  - {type: person, name: b, hip: [300, 390], scale: 0.8, face: right, mood: happy, hands: {r: [340, 380], l: [270, 390]}, feet: {l: [280, 468], r: [320, 468]}, scarf: red}
+  - {type: dashes, pts: [[290, 250], [480, 300]], w: 3, head: 12}
+  - {type: star, at: [520, 260], r: 16, col: gold}

@@ -1,0 +1,12 @@
+id: deem
+kind: word
+chain: 看过之后下判断 → 认为
+idea: 检查员拿放大镜看过工厂，在报告上盖下红色印章
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [440, 380], scale: 1.4}
+  - {type: person, name: p, hip: [180, 360], face: right, mood: think, hands: {r: [260, 280], l: [200, 330]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: magnifier, at: [280, 260], scale: 0.6}
+  - {type: paper, at: [230, 360], scale: 0.6}
+  - {type: stamp, at: [300, 420], scale: 0.7}
+  - {type: dashes, pts: [[300, 250], [370, 300]], w: 3}

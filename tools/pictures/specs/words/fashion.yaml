@@ -1,0 +1,12 @@
+id: fashion
+kind: word
+root: fac
+chain: 做出来的样子 → 大家跟着穿 → 时尚；方式
+idea: 一件新潮外套挂在衣架上闪闪发光，红围巾的人戴礼帽指着它
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {l: [140, 400], r: [270, 250]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, hat: red}
+  - {type: coat, at: [400, 280], scale: 1.6}
+  - {type: star, at: [520, 160], r: 18, col: gold}
+  - {type: star, at: [300, 140], r: 14, col: gold}
+  - {type: star, at: [520, 400], r: 10, col: gold}

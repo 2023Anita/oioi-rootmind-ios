@@ -1,0 +1,9 @@
+id: crab
+kind: word
+chain: 横着走的螃蟹 → 螃蟹
+idea: 沙滩上一只大螃蟹举着钳子横着走
+items:
+  - {type: ground, y: 450, x: [40, 560]}
+  - {type: b98_crab, at: [300, 330], scale: 2.6}
+  - {type: arrow, pts: [[180, 500], [100, 500]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 500], [500, 500]], col: red, w: 5}

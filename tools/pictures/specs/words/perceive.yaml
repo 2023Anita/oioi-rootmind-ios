@@ -1,0 +1,11 @@
+id: perceive
+kind: word
+root: cept
+chain: 完全抓住 → 察觉；认为
+idea: 人走着突然停住，侧耳察觉到墙角一只小老鼠
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 358], face: right, mood: surprise, hands: {r: [220, 230]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red, look: 10}
+  - {type: mouse, at: [450, 440], scale: 0.9}
+  - {type: dashes, pts: [[240, 250], [430, 420]], w: 3, head: 12}
+  - {type: effort, at: [200, 200], r: 50, angles: [-150, -90, -30], len: 12}

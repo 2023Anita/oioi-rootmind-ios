@@ -1,0 +1,16 @@
+id: correlation
+kind: word
+root: fer
+chain: 互相带回 → 一个涨另一个也涨 → 相关性；关联
+idea: 图纸上的点一路往右上排，红线穿过它们
+items:
+  - {type: paper, at: [300, 300], scale: 3.0, lines: 0}
+  - {type: line, pts: [[180, 420], [180, 180]], w: 4}
+  - {type: line, pts: [[180, 420], [440, 420]], w: 4}
+  - {type: ball, at: [220, 390], r: 9}
+  - {type: ball, at: [260, 370], r: 9}
+  - {type: ball, at: [290, 330], r: 9}
+  - {type: ball, at: [330, 310], r: 9}
+  - {type: ball, at: [360, 270], r: 9}
+  - {type: ball, at: [400, 240], r: 9}
+  - {type: line, pts: [[200, 410], [420, 220]], w: 5, col: red}

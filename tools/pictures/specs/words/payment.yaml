@@ -1,0 +1,12 @@
+id: payment
+kind: word
+chain: 把钱交出去 → 付款
+idea: 人把手机贴近收款机，硬币“叮”地一声付好
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, hands: {r: [300, 300]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: poly, pts: [[290, 280], [320, 280], [320, 330], [290, 330]], fill: ink, opacity: 0.6}
+  - {type: poly, pts: [[360, 330], [480, 330], [480, 470], [360, 470]], fill: gold, opacity: 0.6}
+  - {type: sound, at: [330, 300], ang: 0, span: 40, n: 2, r0: 16, step: 14}
+  - {type: coin_face, at: [420, 280], scale: 0.5}
+  - {type: line, pts: [[460, 220], [474.0, 234.0], [500, 204.0]], w: 9, col: red, smooth: false}

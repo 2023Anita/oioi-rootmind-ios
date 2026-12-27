@@ -1,0 +1,10 @@
+id: vigorous
+kind: word
+chain: 满头大汗使劲地跑 → 剧烈的；精力充沛的
+idea: 人大步奔跑、手臂用力摆，汗珠飞出，身后速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 340], face: right, mood: strain, lean: 20, hands: {l: [360, 230], r: [220, 300]}, feet: {l: [210, 450], r: [380, 440]}, scarf: red, bend: {r_leg: 1}}
+  - {type: drops, pts: [[260, 190], [380, 180]], scale: 0.25}
+  - {type: motion, at: [170, 280], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: effort, at: [320, 210], r: 50, angles: [-120, -60, -20], len: 14}

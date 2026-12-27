@@ -1,0 +1,10 @@
+id: equilibrium
+kind: word
+root: equ
+chain: 天平两边一样重 → 稳住不倒 → 平衡
+idea: 走钢丝的人张开双臂，两手各提一样重的球，稳稳站住
+items:
+  - {type: line, pts: [[40, 400], [560, 400]], w: 4}
+  - {type: person, name: p, hip: [300, 296], face: front, mood: calm, hands: {l: [210, 290], r: [390, 290]}, feet: {l: [290, 400], r: [310, 400]}, scarf: red}
+  - {type: ball, at: '@p.hand_l+[0,28]', r: 26, col: gold}
+  - {type: ball, at: '@p.hand_r+[0,28]', r: 26, col: gold}

@@ -1,0 +1,12 @@
+id: arbitrary
+kind: word
+root: arbitr
+chain: 裁判一个人说了算 → 随手就定 → 任意的；专断的
+idea: 裁判把骰子一扔就判谁赢，两名选手愣住
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: calm, hands: {r: [360, 240], l: [250, 360]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: die, at: [380, 160], scale: 1.1}
+  - {type: motion, at: [380, 220], ang: 90, n: 2, len: 20, gap: 14}
+  - {type: person, name: p, hip: [110, 386], face: right, mood: surprise, scale: 0.75, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: person, name: p, hip: [490, 386], face: left, mood: surprise, scale: 0.75, feet: {l: [470, 466], r: [510, 466]}}

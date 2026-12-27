@@ -1,0 +1,13 @@
+id: memoir
+kind: word
+root: memor
+chain: 记住的往事 → 写成一本书 → 回忆录
+idea: 留胡子的老人坐着写书，思考泡里是年轻时的自己和小房子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: chair, at: [170, 410], flip: false}
+  - {type: person, name: p, hip: [176, 380], face: right, mood: think, hands: {l: [250, 380], r: [260, 370]}, feet: {l: [234, 466], r: [250, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}, beard: true}
+  - {type: book, at: [290, 380], scale: 0.7}
+  - {type: bubble, at: [400, 160], rx: 130, ry: 90, kind: thought, tail: [250, 230], fill: gold}
+  - {type: person, name: y, hip: [360, 172], face: right, mood: happy, scale: 0.45, feet: {l: [350, 216], r: [370, 216]}, scarf: red}
+  - {type: house, at: [450, 220], scale: 0.45}

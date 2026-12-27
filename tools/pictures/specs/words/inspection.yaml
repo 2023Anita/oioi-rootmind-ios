@@ -1,0 +1,13 @@
+id: inspection
+kind: word
+root: spect
+chain: 往里看的动作 → 检查；视察
+idea: 放大镜对着打开的机器里的齿轮，旁边清单一项项打勾
+items:
+  - {type: box, at: [80, 200], size: [260, 220], depth: 18, faces: {front: ink, top: ink}, opacity: {top: 0.35}}
+  - {type: gear, at: [170, 290], scale: 0.9}
+  - {type: gear, at: [260, 340], scale: 0.6}
+  - {type: magnifier, at: [230, 300], scale: 1.6, ang: -30}
+  - {type: paper, at: [450, 300], scale: 1.4, lines: 0}
+  - {type: line, pts: [[410, 250], [425, 265], [445, 240]], w: 5, col: red}
+  - {type: line, pts: [[410, 310], [425, 325], [445, 300]], w: 5, col: red}

@@ -1,0 +1,10 @@
+id: challenge
+kind: word
+chain: 摆在面前的难关 → 挑战；质疑
+idea: 人面对一座陡峭的高墙，卷起袖子准备攀爬
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: poly, pts: [[300, 100], [460, 100], [460, 470], [300, 470]], fill: gold, opacity: 0.6}
+  - {type: ladder, at: [270, 370], scale: 1.2}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: strain, hands: {r: [200, 240], l: [100, 240]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1, l_arm: -1}, scarf: red}
+  - {type: flag, at: [400, 80], scale: 0.5}

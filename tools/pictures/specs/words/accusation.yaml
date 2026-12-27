@@ -1,0 +1,13 @@
+id: accusation
+kind: word
+root: caus
+chain: 提出诉讼 → 指控
+idea: 一群人一齐指向中间那个人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: sad, feet: {l: [274, 466], r: [326, 466]}}
+  - {type: bold_arrow, pts: [[110, 260], [230, 280]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[490, 260], [370, 280]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[300, 80], [300, 180]], width: 14, col: red}
+  - {type: crowd, at: [110, 440], scale: 0.96, n: 2, rows: 1}
+  - {type: crowd, at: [490, 440], scale: 0.96, n: 2, rows: 1}

@@ -1,0 +1,11 @@
+id: invent
+kind: word
+root: ven
+chain: 碰上、来到一个新东西 → 发明
+idea: 人头上灯泡一亮，手里做出一张新纸
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 50]]}
+  - {type: person, name: p, hip: [250, 356], face: right, mood: happy, hands: {r: [330, 300], l: [320, 310]}, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
+  - {type: bulb, at: [250, 140], scale: 0.8, 'on': true}
+  - {type: paper, at: [360, 300], scale: 0.7, lines: 0}
+  - {type: arrow, pts: [[270, 190], [330, 260]], col: red, w: 5}

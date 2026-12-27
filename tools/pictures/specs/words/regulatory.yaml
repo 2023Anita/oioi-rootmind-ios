@@ -1,0 +1,11 @@
+id: regulatory
+kind: word
+root: reg
+chain: 管着规则的 → 监管的
+idea: 人拿着检查单站在工厂门口仔细核对
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 100]]}
+  - {type: factory, at: [400, 380], scale: 1.4}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: think, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [240, 320], l: [232, 330]}, scarf: red}
+  - {type: paper, at: [250, 300], scale: 0.5, lines: 3}
+  - {type: magnifier, at: [290, 220], scale: 0.6}

@@ -1,0 +1,11 @@
+id: hydrogen
+kind: word
+root: gen
+chain: 生成水的元素 → 氢
+idea: 两个小球加一个大球，经红箭头合成一滴水
+items:
+  - {type: ball, at: [120, 250], r: 20, col: sky}
+  - {type: ball, at: [120, 350], r: 20, col: sky}
+  - {type: ball, at: [230, 300], r: 36, col: red}
+  - {type: bold_arrow, pts: [[290, 300], [370, 300]], width: 16, col: red}
+  - {type: drop, at: [450, 300], scale: 1.6}

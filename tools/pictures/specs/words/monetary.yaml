@@ -1,0 +1,9 @@
+id: monetary
+kind: word
+chain: 央行调节钱的多少 → 货币的
+idea: 一枚大硬币放在天平一端，一只手拧着旁边的旋钮
+items:
+  - {type: coin_face, at: [220, 280], scale: 2.2}
+  - {type: coin, at: [420, 420], scale: 1.0, stack: 4}
+  - {type: temple, at: [440, 200], scale: 0.9}
+  - {type: bold_arrow, pts: [[330, 380], [380, 420]], width: 12, col: red}

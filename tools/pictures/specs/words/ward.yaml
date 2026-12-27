@@ -1,0 +1,13 @@
+id: ward
+kind: word
+root: ward
+chain: 有人看守的地方 → 病房；选区
+idea: 医院里一间隔开的病房，几张病床，护士在门口守着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[60, 120], [540, 120]], w: 4}
+  - {type: line, pts: [[300, 120], [300, 470]], w: 4}
+  - {type: bed, at: [170, 420]}
+  - {type: bed, at: [430, 420]}
+  - {type: person, name: n, hip: [300, 379], face: front, mood: calm, scale: 0.8, feet: {l: [282, 466], r: [318, 466]}, scarf: red, hat: red}
+  - {type: eye_small, at: [300, 170], scale: 0.8}

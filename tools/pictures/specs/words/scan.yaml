@@ -1,0 +1,9 @@
+id: scan
+kind: word
+chain: 一道光从上到下扫过去 → 扫描；浏览
+idea: 侧脸外一道红色光带从头顶往下扫，扫过的地方显出大脑
+items:
+  - {type: profile_head, at: [280, 300], scale: 2.0}
+  - {type: brain, at: [250, 240], scale: 0.9}
+  - {type: line, pts: [[80, 300], [480, 300]], w: 6, col: red, wobble: 0.2}
+  - {type: bold_arrow, pts: [[520, 140], [520, 330]], width: 16, col: red}

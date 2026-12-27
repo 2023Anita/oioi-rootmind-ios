@@ -1,0 +1,12 @@
+id: variant
+kind: word
+root: var
+chain: 变出来的另一个样子 → 变体
+idea: 一个病毒小球分出一个带红刺的新样子
+items:
+  - {type: ball, at: [180, 300], r: 50, col: sage}
+  - {type: effort, at: [180, 300], r: 50, angles: [0, 45, 90, 135, 180, 225, 270, 315], len: 14}
+  - {type: bold_arrow, pts: [[250, 300], [330, 300]], width: 18, col: red}
+  - {type: ball, at: [420, 300], r: 50, col: sage}
+  - {type: effort, at: [420, 300], r: 50, angles: [0, 45, 90, 135, 180, 225, 270, 315], len: 14, col: red}
+  - {type: motion, at: [500, 300], ang: 0, n: 3, len: 30, gap: 14}

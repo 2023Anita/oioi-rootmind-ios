@@ -1,0 +1,11 @@
+id: reverse
+kind: word
+root: vert
+chain: 转回去 → 倒过来 → 颠倒；反向的
+idea: 指南针的红针掉头指向相反方向，红色掉头箭头
+items:
+  - {type: ringshape, at: [300, 300], r: 140, fill: gold, opacity: 0.4}
+  - {type: line, pts: [[300, 300], [300, 180]], w: 10, col: ink}
+  - {type: line, pts: [[300, 300], [300, 420]], w: 10, col: red}
+  - {type: ball, at: [300, 300], r: 12, col: ink}
+  - {type: bold_arrow, pts: [[470, 180], [520, 300], [470, 420]], width: 20, col: red}

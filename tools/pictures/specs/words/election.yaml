@@ -1,0 +1,12 @@
+id: election
+kind: word
+root: lect
+chain: 选出来 → 大家投票选人 → 选举
+idea: 人们把选票投进票箱，旁边一个举手的候选人站在台上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: ballot, at: [180, 380], scale: 1.4}
+  - {type: crowd, at: [180, 460], scale: 1.2, n: 3, rows: 1}
+  - {type: box, at: [360, 380], size: [140, 90], depth: 14, faces: {front: gold, top: gold}}
+  - {type: person, hip: [430, 274], face: front, mood: happy, hands: {l: [380, 320], r: [480, 180]}, feet: {l: [415, 380], r: [445, 380]}, scarf: red}
+  - {type: bold_arrow, pts: [[240, 270], [340, 230]], width: 14, col: red}

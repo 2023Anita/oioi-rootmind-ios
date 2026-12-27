@@ -1,0 +1,13 @@
+id: hypothesis
+kind: word
+root: thes
+chain: 放在下面的设想 → 假说
+idea: 人头上的思想气泡里一个球被放在底座上，他正准备拿蜜蜂花朵做实验
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: think, hands: {r: [200, 250]}, feet: {l: [148, 466], r: [192, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bubble, at: [380, 170], rx: 120, ry: 90, kind: thought, tail: [230, 230], fill: gold}
+  - {type: line, pts: [[320, 210], [440, 210]], w: 5}
+  - {type: ball, at: [380, 175], r: 30, col: gold}
+  - {type: arrow, pts: [[380, 300], [380, 225]], col: red, w: 5}
+  - {type: flower, at: [420, 420], scale: 0.9}

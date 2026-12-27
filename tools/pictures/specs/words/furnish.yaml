@@ -1,0 +1,12 @@
+id: furnish
+kind: word
+chain: 把空屋摆上床椅灯 → 装备家具；提供
+idea: 屋子里两人抬着椅子进门，里面已摆好床和桌
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 470], [60, 130], [540, 130], [540, 470]], w: 5, smooth: false}
+  - {type: bed, at: [430, 420]}
+  - {type: b98_stool, at: [320, 430], scale: 0.6}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: strain, hands: {r: [210, 340], l: [200, 350]}, feet: {l: [108.0, 466], r: [152.0, 466]}, scarf: red}
+  - {type: chair, at: [230, 360], scale: 0.9}
+  - {type: person, name: a, hip: [260, 371], face: left, mood: strain, scale: 0.9, hands: {l: [240, 340]}, feet: {l: [279.8, 466], r: [240.2, 466]}, scarf: gold}

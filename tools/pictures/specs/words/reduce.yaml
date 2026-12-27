@@ -1,0 +1,10 @@
+id: reduce
+kind: word
+root: duc
+chain: 往回引 → 变少 → 减少
+idea: 一大堆石子被搬走，只剩一小堆，红箭头往回
+items:
+  - {type: pile, at: [170, 460], rows: 5, r: 18, col: gold}
+  - {type: bold_arrow, pts: [[290, 380], [360, 380]], width: 14, col: red}
+  - {type: pile, at: [460, 460], rows: 2, r: 18, col: gold}
+  - {type: bold_arrow, pts: [[440, 280], [380, 244.0], [422.0, 202.0], [476.0, 220.0]], width: 18, col: red}

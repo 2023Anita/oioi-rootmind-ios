@@ -1,0 +1,11 @@
+id: therapy
+kind: word
+root: therap
+chain: 照料治疗 → 疗法
+idea: 康复师扶着运动员的膝盖，帮他慢慢迈步
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [340, 50]]}
+  - {type: person, name: a, hip: [340, 356], face: right, mood: strain, hands: {r: [380, 280]}, feet: {l: [310, 466], r: [390, 430]}}
+  - {type: bandage, at: [365, 400], scale: 0.4, ang: -40}
+  - {type: person, name: t, hip: [200, 356], lean: 20, face: right, mood: happy, hands: {r: [340, 390], l: [330, 300]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red, hair: bun}
+  - {type: heart, at: [270, 140], r: 18}

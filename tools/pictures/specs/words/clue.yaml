@@ -1,0 +1,11 @@
+id: clue
+kind: word
+chain: 碎片上的花纹透露出产地 → 线索
+idea: 放大镜照着一块陶片上的花纹，虚线连到地图上的一个点
+items:
+  - {type: poly, pts: [[120, 300], [230, 270], [260, 360], [150, 400]], fill: red, opacity: 0.6}
+  - {type: line, pts: [[140, 330], [230, 310]], w: 3}
+  - {type: line, pts: [[150, 360], [240, 340]], w: 3}
+  - {type: magnifier, at: [200, 330], scale: 1.6}
+  - {type: dashes, pts: [[280, 300], [380, 220], [440, 220]], w: 3, head: 12, col: red}
+  - {type: pin, at: [470, 200], scale: 1.0}

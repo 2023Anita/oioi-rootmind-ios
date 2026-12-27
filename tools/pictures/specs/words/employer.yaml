@@ -1,0 +1,11 @@
+id: employer
+kind: word
+root: plic
+chain: 雇人的人 → 雇主
+idea: 戴帽子的老板把钱币付给干完活的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [420, 40]]}
+  - {type: person, name: b, hip: [150, 364], face: right, mood: happy, hands: {r: [260, 320]}, feet: {l: [128, 466], r: [172, 466]}, hat: ink}
+  - {type: coin, at: [275, 315], scale: 0.5, stack: 2}
+  - {type: person, name: p, hip: [420, 364], face: left, mood: happy, hands: {l: [300, 320]}, feet: {l: [398, 466], r: [442, 466]}, scarf: red}
+  - {type: box, at: [480, 420], size: [60, 50], depth: 16, faces: {front: gold, top: gold}, opacity: {top: 0.3}}

@@ -1,0 +1,12 @@
+id: fee
+kind: word
+chain: 进健身房先交一笔钱 → 费用
+idea: 人把硬币投进门口的小盒子，门后是杠铃
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [350, 190], size: [150, 280], open: 0.5}
+  - {type: barbell, at: [460, 430], scale: 0.8}
+  - {type: box, at: [270, 330], size: [60, 50], depth: 16}
+  - {type: person, name: p, hip: [160, 356], face: right, mood: calm, hands: {r: [250, 310], l: [140, 400]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}
+  - {type: coin, at: [285, 300], scale: 0.5}
+  - {type: tag, at: [290, 220], scale: 0.7}

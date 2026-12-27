@@ -1,0 +1,17 @@
+id: obsession
+kind: word
+root: sed
+chain: 坐在对面围住 → 脑子被占满 → 着迷；困扰
+idea: 人坐着抱头，周围一圈想法泡里全是同一颗宝石
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [280, 420], scale: 1.0}
+  - {type: person, name: p, hip: [286, 410], face: right, mood: think, feet: {l: [344, 466], r: [360, 466]}, hands: {l: [270, 240], r: [300, 240]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bubble, at: [120, 160], rx: 50, ry: 34, kind: thought, fill: paper}
+  - {type: gem, at: [120, 160], scale: 0.3}
+  - {type: bubble, at: [280, 100], rx: 50, ry: 34, kind: thought, fill: paper}
+  - {type: gem, at: [280, 100], scale: 0.3}
+  - {type: bubble, at: [450, 160], rx: 50, ry: 34, kind: thought, fill: paper}
+  - {type: gem, at: [450, 160], scale: 0.3}
+  - {type: bubble, at: [480, 300], rx: 50, ry: 34, kind: thought, fill: paper}
+  - {type: gem, at: [480, 300], scale: 0.3}

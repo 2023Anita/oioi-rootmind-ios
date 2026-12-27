@@ -1,0 +1,10 @@
+id: stumble
+kind: word
+chain: 脚下一绊 → 身子往前栽 → 绊倒；偶然碰到
+idea: 走路时脚踢到一块石头，人往前扑，双手乱挥
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: stone, at: [250, 452], r: 22, col: gold}
+  - {type: person, name: p, hip: [300, 350], lean: 40, face: right, mood: surprise, hands: {r: [420, 260], l: [400, 220]}, feet: {l: [240, 440], r: [330, 466]}, scarf: red}
+  - {type: effort, at: [250, 440], r: 30, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: motion, at: [180, 330], ang: 180, n: 3, len: 30, gap: 14}

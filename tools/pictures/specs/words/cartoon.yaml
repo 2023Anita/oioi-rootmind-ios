@@ -1,0 +1,10 @@
+id: cartoon
+kind: word
+root: chart
+chain: 大张纸上的画 → 漫画；动画片
+idea: 画板上一张夸张的笑脸，旁边一个小人哈哈笑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [300, 330], scale: 2.2}
+  - {type: mask, at: [300, 290], scale: 1.1}
+  - {type: person, name: p, hip: [500, 392], face: left, mood: happy, scale: 0.7, feet: {l: [482, 466], r: [518, 466]}, scarf: red}

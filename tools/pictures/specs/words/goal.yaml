@@ -1,0 +1,11 @@
+id: goal
+kind: word
+chain: 想要到达的那个点 → 目标；球门
+idea: 球飞进球门，射门的人举手庆祝
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50], [440, 90]]}
+  - {type: line, pts: [[360, 470], [360, 250], [520, 250], [520, 470]], w: 6, smooth: false}
+  - {type: weave, at: [440, 360], scale: 1.2, n: 4}
+  - {type: ball, at: [430, 330], r: 22, col: red}
+  - {type: dashes, pts: [[210, 450], [320, 300], [410, 320]], w: 3, head: 10}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: happy, hands: {r: [200, 200], l: [130, 200]}, feet: {l: [148, 466], r: [192, 466]}, bend: {r_arm: 1, l_arm: -1}, scarf: red}

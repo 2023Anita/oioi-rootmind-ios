@@ -1,0 +1,11 @@
+id: chronic
+kind: word
+chain: 病拖了一年又一年 → 天天吃药 → 慢性的；长期的
+idea: 拄拐的老人身边是一页页翻过的月历和一瓶药
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40]]}
+  - {type: person, name: p, hip: [170, 370], lean: 15, face: right, mood: sad, beard: true, hands: {r: [230, 340], l: [150, 380]}, feet: {l: [140, 466], r: [190, 466]}}
+  - {type: cane, at: [230, 340], to: [240, 466]}
+  - {type: b97_calendar, at: [360, 180], scale: 0.9, ang: -8, mark: [3, 8, 12]}
+  - {type: b97_calendar, at: [470, 200], scale: 0.9, ang: 6, mark: [1, 6, 16]}
+  - {type: bottle, at: [420, 400], scale: 0.9}

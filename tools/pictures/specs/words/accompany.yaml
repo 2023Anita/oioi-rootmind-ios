@@ -1,0 +1,12 @@
+id: accompany
+kind: word
+root: pan
+chain: 来到身边作伴 → 一路陪着 → 陪伴；伴随
+idea: 两个人并肩走在路上，各拿半块面包
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40], [340, 40]]}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, hands: {l: [230, 310], r: [260, 360]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: person, name: q, hip: [340, 364], face: right, mood: happy, hands: {l: [310, 320]}, feet: {l: [318, 466], r: [362, 466]}}
+  - {type: bread, at: [260, 355], scale: 0.4}
+  - {type: footprints, pts: [[60, 462], [160, 462]], n: 4, scale: 0.5}
+  - {type: arrow, pts: [[400, 300], [520, 300]], col: red, w: 5}

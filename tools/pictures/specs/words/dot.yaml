@@ -1,0 +1,16 @@
+id: dot
+kind: word
+chain: 一个个小点 → 散落在大地上 → 点；散布
+idea: 从高处看，一片绿地上散落着许多小湖，像一个个小圆点
+items:
+  - {type: poly, pts: [[60, 120], [540, 120], [540, 480], [60, 480]], fill: sage}
+  - {type: ball, at: [140, 190], r: 20, col: sky}
+  - {type: ball, at: [260, 160], r: 14, col: sky}
+  - {type: ball, at: [400, 200], r: 24, col: sky}
+  - {type: ball, at: [190, 300], r: 16, col: sky}
+  - {type: ball, at: [330, 290], r: 22, col: sky}
+  - {type: ball, at: [480, 320], r: 15, col: sky}
+  - {type: ball, at: [120, 410], r: 18, col: sky}
+  - {type: ball, at: [270, 420], r: 14, col: sky}
+  - {type: ball, at: [420, 420], r: 20, col: sky}
+  - {type: bird, at: [470, 80], scale: 0.5}

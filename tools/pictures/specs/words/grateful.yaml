@@ -1,0 +1,11 @@
+id: grateful
+kind: word
+root: grat
+chain: 充满感激 → 收到心里暖 → 感激的
+idea: 人双手接过礼物深深鞠躬，头上冒出红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [420, 45]]}
+  - {type: person, hip: [420, 360], face: left, mood: happy, hands: {l: [330, 320], r: [450, 400]}, feet: {l: [390, 466], r: [450, 466]}}
+  - {type: gift, at: [300, 320], scale: 0.7}
+  - {type: person, hip: [200, 360], face: right, mood: happy, hands: {r: [280, 330], l: [275, 340]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 40}
+  - {type: heart, at: [220, 160], r: 22}

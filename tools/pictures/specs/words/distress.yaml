@@ -1,0 +1,12 @@
+id: distress
+kind: word
+root: strict
+chain: 勒得四分五裂 → 痛苦；危难
+idea: 暴风雨里小船倾斜，船上的人挥着红旗求救
+items:
+  - {type: cloud, at: [300, 110], scale: 1.4, dark: true, rain: true}
+  - {type: bolt, at: [420, 200], scale: 0.6}
+  - {type: water, y: 420, x: [40, 560], rows: 4, col: sky}
+  - {type: boat, at: [300, 390], ang: -20}
+  - {type: person, name: p, hip: [280, 316], face: right, mood: shout, scale: 0.6, feet: {l: [269.2, 376], r: [290.8, 376]}, hands: {r: [320, 250]}, scarf: red}
+  - {type: flag, at: [340, 230], scale: 0.5}

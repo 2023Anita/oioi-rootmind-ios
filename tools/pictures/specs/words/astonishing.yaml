@@ -1,0 +1,12 @@
+id: astonishing
+kind: word
+root: ton
+chain: 像被雷劈得一愣 → 令人惊讶的
+idea: 望远镜对着夜空，人看见星系惊得往后仰
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 60]]}
+  - {type: telescope, at: [300, 360], scale: 1.5}
+  - {type: person, name: p, hip: [170, 356], lean: -15, face: right, mood: surprise, hands: {r: [230, 230], l: [220, 240]}, feet: {l: [148, 466], r: [192, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: star_sky, pts: [[400, 100], [460, 150], [520, 90], [430, 200]], r: 10}
+  - {type: bolt, at: [330, 100], scale: 0.5}
+  - {type: effort, at: [160, 220], r: 40, angles: [-170, -130, -90], len: 14}

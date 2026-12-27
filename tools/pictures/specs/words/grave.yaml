@@ -1,0 +1,11 @@
+id: grave
+kind: word
+root: grav
+chain: 沉重的 → 压得人喘不过气 → 严重的；坟墓
+idea: 一块墓碑前，人低头站着，头顶压着一块沉重的乌云
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 45], [200, 45]]}
+  - {type: tombstone, at: [400, 380], scale: 1.6}
+  - {type: cloud, at: [300, 110], scale: 1.6, dark: true}
+  - {type: person, hip: [200, 360], face: right, mood: sad, hands: {l: [190, 400], r: [220, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, look: 30}
+  - {type: bold_arrow, pts: [[300, 170], [300, 250]], width: 16, col: red}

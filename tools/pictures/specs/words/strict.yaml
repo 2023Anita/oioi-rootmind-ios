@@ -1,0 +1,13 @@
+id: strict
+kind: word
+root: strict
+chain: 拉得紧紧的 → 严格的
+idea: 老师拿着尺子站得笔直，学生们一排排站得整整齐齐
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: angry, feet: {l: [112.0, 466], r: [148.0, 466]}, hands: {r: [190, 260]}, scarf: red}
+  - {type: ruler, at: [220, 250], scale: 0.6, ang: -30}
+  - {type: person, name: a, hip: [320, 396], face: right, mood: calm, scale: 0.7, feet: {l: [307.4, 466], r: [332.6, 466]}}
+  - {type: person, name: b, hip: [400, 396], face: right, mood: calm, scale: 0.7, feet: {l: [387.4, 466], r: [412.6, 466]}}
+  - {type: person, name: c, hip: [480, 396], face: right, mood: calm, scale: 0.7, feet: {l: [467.4, 466], r: [492.6, 466]}}
+  - {type: dashes, pts: [[280, 300], [530, 300]], w: 3, col: red}

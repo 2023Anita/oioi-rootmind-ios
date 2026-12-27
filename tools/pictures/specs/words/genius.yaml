@@ -1,0 +1,12 @@
+id: genius
+kind: word
+root: gen
+chain: 天生带来的 → 天赋 → 天才
+idea: 人头上一个特别亮的灯泡，周围星星环绕
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: front, mood: happy, hands: {l: [240, 330], r: [370, 220]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: bulb, at: [300, 110], scale: 1.2, 'on': true}
+  - {type: star, at: [200, 120], r: 16, col: gold}
+  - {type: star, at: [400, 120], r: 16, col: gold}
+  - {type: star, at: [420, 220], r: 10, col: gold}

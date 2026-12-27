@@ -1,0 +1,11 @@
+id: prey
+kind: word
+root: pred
+chain: 被追着抓的东西 → 猎物；捕食
+idea: 羊拼命往前逃，身后的狼紧追不舍，红箭头指着羊
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 50], [170, 60]]}
+  - {type: sheep, at: [420, 410], scale: 1.1}
+  - {type: wolf, at: [170, 410]}
+  - {type: motion, at: [340, 400], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: bold_arrow, pts: [[420, 220], [420, 320]], width: 18, col: red}

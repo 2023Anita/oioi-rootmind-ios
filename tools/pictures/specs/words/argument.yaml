@@ -1,0 +1,11 @@
+id: argument
+kind: word
+chain: 有理有据地讲 → 论点；争论
+idea: 一个论点放在三根证据柱子上，稳稳立着
+items:
+  - {type: poly, pts: [[150, 200], [450, 200], [450, 240], [150, 240]], fill: red, opacity: 0.6}
+  - {type: pillar, at: [180, 340], scale: 0.9}
+  - {type: pillar, at: [300, 340], scale: 0.9}
+  - {type: pillar, at: [420, 340], scale: 0.9}
+  - {type: book, at: [300, 170], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

@@ -1,0 +1,11 @@
+id: continuation
+kind: word
+root: tain
+chain: 断开处接着往下 → 继续
+idea: 第一本书接着一个红箭头连到第二本，人捧着第二本继续读
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 60]]}
+  - {type: book, at: [140, 300], scale: 0.9}
+  - {type: bold_arrow, pts: [[220, 300], [300, 300]], width: 22, col: red}
+  - {type: person, name: p, hip: [420, 356], face: left, mood: happy, hands: {l: [350, 290], r: [360, 300]}, feet: {l: [398, 466], r: [442, 466]}, scarf: red}
+  - {type: book, at: [350, 300], scale: 0.7}

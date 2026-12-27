@@ -1,0 +1,12 @@
+id: tuition
+kind: word
+root: tut
+chain: 照看教学 → 教学 → 学费
+idea: 学生把一袋钱交进学校大门，换来老师的教学
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 50]]}
+  - {type: temple, at: [420, 260], scale: 1.4}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: calm, hands: {r: [260, 330]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: moneybag, at: [280, 330], scale: 0.6}
+  - {type: arrow, pts: [[310, 330], [360, 330]], col: red, w: 5}
+  - {type: book, at: [420, 420], scale: 0.6}

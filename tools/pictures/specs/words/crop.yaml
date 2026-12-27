@@ -1,0 +1,10 @@
+id: crop
+kind: word
+chain: 地里成排长着的庄稼 → 庄稼；收成
+idea: 一块田里整齐地长着几排麦穗，镰刀在旁边
+items:
+  - {type: poly, pts: [[40, 380], [560, 380], [560, 520], [40, 520]], fill: gold, opacity: 0.4}
+  - {type: grass, at: [300, 400], n: 9, gap: 55, h: 90, ear: true}
+  - {type: grass, at: [300, 480], n: 9, gap: 55, h: 110, ear: true}
+  - {type: sun, at: [470, 120], scale: 0.8}
+  - {type: bundle, at: [120, 250], scale: 0.8}

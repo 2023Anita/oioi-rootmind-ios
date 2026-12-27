@@ -1,0 +1,9 @@
+id: hug
+kind: word
+chain: 张开双臂把对方搂住 → 拥抱
+idea: 两个人紧紧抱在一起，头顶一颗红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 70]]}
+  - {type: person, name: a, hip: [270, 360], lean: 5, face: right, mood: happy, hands: {r: [340, 300], l: [330, 290]}, feet: {l: [230, 466], r: [280, 466]}, scarf: red}
+  - {type: person, name: b, hip: [330, 360], lean: -5, face: left, mood: happy, hair: long, hands: {l: [260, 300], r: [270, 290]}, feet: {l: [320, 466], r: [370, 466]}}
+  - {type: heart, at: [300, 150], r: 30}

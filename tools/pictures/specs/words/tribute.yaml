@@ -1,0 +1,12 @@
+id: tribute
+kind: word
+root: tribut
+chain: 献出来的东西 → 贡品 → 致敬
+idea: 人跪下把一袋金币献给戴王冠的国王
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50], [430, 50]]}
+  - {type: person, name: a, hip: [150, 414], face: right, mood: sad, hands: {r: [240, 360], l: [230, 370]}, feet: {l: [80, 466], r: [180, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: moneybag, at: [280, 370], scale: 0.7}
+  - {type: person, name: k, hip: [430, 356], face: left, mood: calm, feet: {l: [408, 466], r: [452, 466]}, scarf: red, hat: gold}
+  - {type: crown, at: [430, 216], scale: 0.5}
+  - {type: arrow, pts: [[300, 300], [380, 300]], col: red, w: 5}

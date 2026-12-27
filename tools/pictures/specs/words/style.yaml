@@ -1,0 +1,11 @@
+id: style
+kind: word
+chain: 做东西的一种样子 → 风格；方式
+idea: 一座教堂式建筑有高高的尖窗和尖顶，旁边是方顶的房子对比
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[150, 470], [150, 240], [220, 110], [290, 240], [290, 470]], fill: gold, opacity: 0.5}
+  - {type: line, pts: [[150, 470], [150, 240], [220, 110], [290, 240], [290, 470]], w: 5, smooth: false}
+  - {type: poly, pts: [[195, 400], [195, 290], [220, 250], [245, 290], [245, 400]], fill: sky, opacity: 0.6}
+  - {type: house, at: [440, 470]}
+  - {type: brush, at: [520, 200], scale: 0.6, ang: 40}

@@ -1,0 +1,11 @@
+id: repetition
+kind: word
+root: pet
+chain: 一次次去追 → 重复
+idea: 靶子上插满了一支又一支的箭，红色循环箭头
+items:
+  - {type: target, at: [380, 300], scale: 2.0}
+  - {type: line, pts: [[180, 240], [360, 290]], w: 3}
+  - {type: line, pts: [[170, 320], [370, 310]], w: 3}
+  - {type: line, pts: [[190, 390], [380, 330]], w: 3}
+  - {type: orbit, at: [130, 320], rx: 70, ry: 70, a0: 200, a1: 520, col: red}

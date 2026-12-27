@@ -1,0 +1,11 @@
+id: convenience
+kind: word
+root: ven
+chain: 一起来得刚刚好 → 便利
+idea: 外卖员把热饭送到门口，屋里的人伸手就接到
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 40]]}
+  - {type: door, at: [330, 190], size: [140, 280], open: 0.7}
+  - {type: person, name: d, hip: [200, 356], face: right, mood: happy, hands: {r: [300, 300]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red, hat: red}
+  - {type: bowl, at: [310, 290], scale: 0.5, steam: true}
+  - {type: person, name: c, hip: [420, 356], face: left, mood: happy, hands: {l: [330, 300]}, feet: {l: [398, 466], r: [442, 466]}}

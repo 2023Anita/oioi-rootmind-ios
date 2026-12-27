@@ -1,0 +1,11 @@
+id: potent
+kind: word
+root: pot
+chain: 能举起重物 → 劲很大 → 强有力的；有效的
+idea: 人喝了一口药水，轻松把杠铃举过头顶
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [230, 196], r: [370, 196]}, scarf: red}
+  - {type: barbell, at: [300, 186], scale: 1.6}
+  - {type: bottle, at: [440, 440], scale: 0.5}
+  - {type: effort, at: [300, 186], r: 110, angles: [-160, -20, 160, 20], len: 18, col: ink}

@@ -1,0 +1,9 @@
+id: affiliation
+kind: word
+chain: 名字后面连着所属的单位 → 隶属关系；联系
+idea: 论文纸上一个小人头像用线连到右边的大学楼
+items:
+  - {type: paper, at: [160, 300], scale: 2.2, lines: 6}
+  - {type: ringshape, at: [140, 180], r: 18}
+  - {type: dashes, pts: [[160, 180], [400, 300]], w: 3, head: 12}
+  - {type: temple, at: [440, 360], scale: 1.4}

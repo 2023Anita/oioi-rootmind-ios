@@ -1,0 +1,10 @@
+id: amend
+kind: word
+root: emend
+chain: 去掉毛病 → 把错处改掉 → 修改
+idea: 纸上一处写错被笔划掉，旁边改好打勾
+items:
+  - {type: paper, at: [280, 300], scale: 2.6, lines: 4}
+  - {type: line, pts: [[200, 300], [330, 300]], w: 8, col: red}
+  - {type: pen, at: [400, 250], scale: 1.8, ang: 35}
+  - {type: line, pts: [[440.0, 400], [462.0, 426.0], [506.0, 366.0]], w: 8, col: red, smooth: false}

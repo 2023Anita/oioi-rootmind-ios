@@ -1,0 +1,10 @@
+id: tight
+kind: word
+chain: 绳子勒得紧紧的 → 紧的；严格的
+idea: 钱袋口被绳子紧紧勒住，两只手用力往两边拉
+items:
+  - {type: moneybag, at: [300, 330], scale: 2.2}
+  - {type: rope, pts: [[150, 240], [300, 250], [450, 240]], thick: 6}
+  - {type: hand, at: [130, 240], scale: 0.9, ang: 80}
+  - {type: hand, at: [470, 240], scale: 0.9, ang: -80, flip: true}
+  - {type: effort, at: [300, 250], r: 40, angles: [-120, -90, -60], len: 14, col: red}

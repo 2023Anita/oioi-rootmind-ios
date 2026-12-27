@@ -1,0 +1,12 @@
+id: recount
+kind: word
+root: count
+chain: 再数一遍 → 重新计算；讲述
+idea: 手又从头数起一排钱币，红色掉头箭头
+items:
+  - {type: coin_face, at: [120, 400], scale: 0.5}
+  - {type: coin_face, at: [220, 400], scale: 0.5}
+  - {type: coin_face, at: [320, 400], scale: 0.5}
+  - {type: coin_face, at: [420, 400], scale: 0.5}
+  - {type: hand, at: [420, 300], scale: 0.8, ang: 180}
+  - {type: bold_arrow, pts: [[380, 230], [290, 176.0], [353.0, 113.0], [434.0, 140.0]], width: 18, col: red}

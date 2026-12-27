@@ -1,0 +1,11 @@
+id: odor
+kind: word
+chain: 一股味飘过来直冲鼻子 → 气味
+idea: 垃圾桶冒出弯弯的气味线，人捏着鼻子往后躲
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_bin, at: [420, 410], scale: 1.2}
+  - {type: line, pts: [[400, 330], [380, 290], [400, 250], [380, 210]], w: 3, col: sage}
+  - {type: line, pts: [[440, 330], [460, 290], [440, 250], [460, 210]], w: 3, col: sage}
+  - {type: line, pts: [[380, 210], [300, 200], [240, 230]], w: 3, col: sage}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: angry, lean: -12, hands: {r: [196, 240], l: [130, 330]}, feet: {l: [148.0, 466], r: [192.0, 466]}, scarf: red}

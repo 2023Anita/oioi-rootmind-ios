@@ -1,0 +1,9 @@
+id: dessert
+kind: word
+chain: 吃完饭最后上的甜点 → 甜点
+idea: 空盘子旁边端上来一块夹着果酱的蛋糕和一杯茶
+items:
+  - {type: line, pts: [[60, 420], [540, 420]], w: 4}
+  - {type: ringshape, at: [140, 390], r: 50}
+  - {type: b97_cake, at: [320, 350], scale: 1.8}
+  - {type: cup, at: [480, 360], scale: 0.7, steam: true}

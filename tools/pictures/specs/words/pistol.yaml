@@ -1,0 +1,7 @@
+id: pistol
+kind: word
+chain: 博物馆玻璃柜里的旧短枪 → 手枪
+idea: 展台玻璃罩里摆着一把老式短枪
+items:
+  - {type: b98_pistol, at: [300, 260], scale: 1.6}
+  - {type: b98_gem_case, at: [300, 300], scale: 2.2}

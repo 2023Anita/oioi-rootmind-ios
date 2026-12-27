@@ -1,0 +1,11 @@
+id: suitcase
+kind: word
+chain: 出门前装好衣物的箱子 → 手提箱
+idea: 人提着一只鼓鼓的手提箱，旁边另一只打开装着叠好的衣服
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: happy, hands: {r: [230, 380]}, feet: {l: [148.0, 466], r: [192.0, 466]}, scarf: red}
+  - {type: b98_suitcase, at: [240, 420], scale: 0.8}
+  - {type: poly, pts: [[340, 420], [520, 420], [520, 466], [340, 466]], fill: red}
+  - {type: poly, pts: [[340, 420], [520, 420], [500, 350], [360, 350]], fill: red, opacity: 0.3}
+  - {type: b98_shirt, at: [430, 440], scale: 0.4, col: sky}

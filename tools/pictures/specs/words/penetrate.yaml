@@ -1,0 +1,10 @@
+id: penetrate
+kind: word
+chain: 一根箭穿透木板 → 穿透；渗入
+idea: 一块厚木板被红色粗箭从左到右扎透，木屑飞出
+items:
+  - {type: poly, pts: [[230, 150], [370, 150], [370, 470], [230, 470]], fill: gold}
+  - {type: line, pts: [[250, 200], [350, 210]], w: 2}
+  - {type: line, pts: [[250, 260], [340, 268]], w: 2}
+  - {type: bold_arrow, pts: [[60, 400], [200, 400], [400, 400], [530, 400]], width: 22, col: red}
+  - {type: effort, at: [380, 400], r: 40, angles: [-60, -30, 30, 60], len: 14}

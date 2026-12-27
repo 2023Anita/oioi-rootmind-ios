@@ -1,0 +1,12 @@
+id: tighten
+kind: word
+chain: 两头用力往外拉 → 绑得更紧 → 收紧
+idea: 一只袋口缠着绳子，两只手拽住绳头往两边一拉，袋口勒紧
+items:
+  - {type: sack, at: [300, 360], scale: 2.4}
+  - {type: rope, pts: [[150, 260], [240, 270], [300, 275], [360, 270], [450, 260]], thick: 6}
+  - {type: hand, at: [130, 255], scale: 0.9, ang: 90, curl: 0.8}
+  - {type: hand, at: [470, 255], scale: 0.9, ang: -90, flip: true, curl: 0.8}
+  - {type: arrow, pts: [[110, 180], [60, 180]], col: red, w: 5}
+  - {type: arrow, pts: [[490, 180], [540, 180]], col: red, w: 5}
+  - {type: effort, at: [300, 270], r: 30, angles: [-120, -90, -60], len: 14, col: red}

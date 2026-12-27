@@ -1,0 +1,10 @@
+id: testament
+kind: word
+root: test
+chain: 留下的见证 → 证明；遗嘱
+idea: 一座古老的石桥稳稳立了几百年，桥上一位老人拄杖走过
+items:
+  - {type: bridge, at: [300, 360], scale: 2.0}
+  - {type: water, y: 470, x: [85, 515], rows: 3, col: sky}
+  - {type: person, name: p, hip: [300, 220], face: right, mood: calm, scale: 0.7, feet: {l: [285, 296], r: [315, 296]}, beard: true}
+  - {type: hourglass, at: [500, 130], scale: 0.8, top: 0.1}

@@ -1,0 +1,11 @@
+id: factory
+kind: word
+root: fac
+chain: 做东西的地方 → 工厂
+idea: 一座冒烟的工厂，门口传送出一个个木箱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: factory, at: [250, 330], scale: 2.4}
+  - {type: box, at: [420, 420], size: [50, 40], depth: 12, faces: {front: gold, top: gold}}
+  - {type: box, at: [490, 420], size: [50, 40], depth: 12, faces: {front: gold, top: gold}}
+  - {type: bold_arrow, pts: [[380, 380], [530, 380]], width: 14, col: red}

@@ -1,0 +1,10 @@
+id: wander
+kind: word
+chain: 没目的地东走西走 → 漫游；走神
+idea: 一个人沿着弯弯绕绕的虚线随意走着，头上蝴蝶般的小鸟
+items:
+  - {type: dashes, pts: [[60, 480], [160, 380], [100, 280], [240, 240], [200, 140], [360, 160], [320, 300], [460, 340]], w: 3}
+  - {type: ground, y: 470, x: [380, 560]}
+  - {type: person, name: p, hip: [480, 370], face: right, mood: think, look: -20, scale: 0.85, feet: {l: [465, 466], r: [500, 466]}, scarf: red}
+  - {type: bird, at: [470, 180], scale: 0.8}
+  - {type: cloud, at: [130, 100], scale: 0.6}

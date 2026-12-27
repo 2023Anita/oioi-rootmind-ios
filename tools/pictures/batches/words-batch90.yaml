@@ -1,0 +1,205 @@
+id: attract
+chain: 往自己这边拉 → 把人拉过来 → 吸引
+idea: 红围巾的人捧着一颗红心，几根绳把远处的小鸟和行人都拉向他
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[430, 50], [120, 30]]}
+  - {type: person, name: p, hip: [430, 360], face: left, mood: happy, hands: {l: [380, 290], r: [390, 300]}, feet: {l: [400, 466], r: [460, 466]}, scarf: red}
+  - {type: heart, at: [372, 276], r: 30}
+  - {type: person, name: q, hip: [130, 380], lean: 22, face: right, mood: surprise, scale: 0.75, hands: {r: [190, 330], l: [175, 340]}, feet: {l: [100, 466], r: [160, 466]}}
+  - {type: rope, pts: ["@q.hand_r", [260, 320], [350, 290]], thick: 5}
+  - {type: bird, at: [150, 150], scale: 0.7}
+  - {type: rope, pts: [[180, 160], [270, 210], [350, 262]], thick: 5}
+  - {type: arrow, pts: [[150, 240], [230, 246], [300, 250]], col: red, w: 5}
+---
+id: extract
+chain: 往外拉 → 从土里拔出来 → 提取；摘录
+idea: 人后仰用绳子把一棵连根的小树从土里拔出来，根须带着泥
+items:
+  - {type: ground, y: 450, x: [40, 560], shadows: [[170, 50]]}
+  - {type: hole, at: [400, 452], scale: 0.8}
+  - {type: tree, at: [400, 250], scale: 0.9, roots: true}
+  - {type: person, name: p, hip: [160, 340], lean: -30, face: right, mood: strain, hands: {l: [225, 290], r: [242, 296]}, feet: {l: [122, 446], r: [206, 446]}, scarf: red}
+  - {type: rope, pts: ["@p.hand_l+[-6,-2]", "@p.hand_r", [390, 250]], thick: 7}
+  - {type: bold_arrow, pts: [[470, 380], [480, 260], [480, 160]], width: 20, col: red}
+---
+id: subtract
+chain: 从下面拉走 → 抽掉一块 → 减去
+idea: 一摞砖，人用绳子从最底层抽走一块，上面的少了一格
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: blocks, at: [330, 470], size: [60, 44], cells: [[0, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0.5, 2], [1.5, 2]], cols: [gold, ink]}
+  - {type: blocks, at: [250, 470], size: [60, 44], cells: [[0, 0]], cols: [red]}
+  - {type: person, name: p, hip: [130, 360], lean: -28, face: right, mood: strain, hands: {l: [190, 330], r: [205, 336]}, feet: {l: [95, 466], r: [175, 466]}, scarf: red}
+  - {type: rope, pts: ["@p.hand_r", [250, 446]], thick: 6}
+  - {type: arrow, pts: [[300, 400], [240, 400]], col: red, w: 5}
+---
+id: retract
+chain: 往回拉 → 把说出口的话拽回来 → 撤回；缩回
+idea: 侧脸张嘴，一个说出去的气泡被绳子拽回嘴里，红色掉头箭头
+items:
+  - {type: profile_head, at: [200, 320], scale: 1.4}
+  - {type: bubble, at: [440, 200], rx: 80, ry: 52, kind: speech, tail: [380, 250], fill: gold, dots: [[410, 200], [440, 200], [470, 200]]}
+  - {type: rope, pts: [[290, 340], [360, 300], [400, 245]], thick: 6}
+  - {type: bold_arrow, pts: [[470, 300], [500, 380], [420, 430], [330, 420]], width: 22, col: red}
+---
+id: distract
+chain: 拉向别处 → 注意力被拽开 → 使分心
+idea: 人正看书，一只小鸟用绳子把他的视线拽向另一边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [200, 410], scale: 1.0}
+  - {type: person, name: p, hip: [206, 380], face: right, mood: surprise, look: -25, hands: {r: [270, 320], l: [262, 330]}, feet: {l: [270, 466], r: [286, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: book, at: [280, 318], scale: 0.8}
+  - {type: bird, at: [90, 130], scale: 0.8}
+  - {type: rope, pts: ["@p.head+[-10,0]", [150, 170], [110, 140]], thick: 5}
+  - {type: bold_arrow, pts: [[330, 140], [240, 110], [160, 90]], width: 18, col: red}
+---
+id: inject
+chain: 往里投 → 把药液打进身体 → 注射；注入
+idea: 人把红色水滴一颗颗投进一个大罐里，红箭头向里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 70], [150, 40]]}
+  - {type: jug, at: [400, 360], scale: 1.6, level: 0.5}
+  - {type: person, name: p, hip: [150, 362], lean: 10, face: right, mood: calm, hands: {r: [230, 250], l: [90, 330]}, feet: {l: [110, 466], r: [190, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: dashes, pts: ["@p.hand_r+[10,-6]", [320, 170], [390, 260]], w: 3, head: 14}
+  - {type: drops, pts: [[300, 190], [350, 200], [390, 290]], scale: 0.3}
+  - {type: bold_arrow, pts: [[400, 120], [400, 220]], width: 20, col: red}
+---
+id: eject
+chain: 往外扔 → 从门里被甩出去 → 弹出；驱逐
+idea: 门一开，一个人被扔出门外，腾空带着速度线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 50]]}
+  - {type: door, at: [70, 190], size: [150, 280], open: 0.8}
+  - {type: person, name: p, hip: [380, 300], lean: 60, face: right, mood: surprise, hands: {r: [460, 220], l: [450, 280]}, feet: {l: [300, 330], r: [310, 290]}, scarf: red}
+  - {type: motion, at: [270, 300], ang: 180, n: 4, len: 40, gap: 16}
+  - {type: bold_arrow, pts: [[180, 140], [330, 120], [480, 130]], width: 20, col: red}
+---
+id: reject
+chain: 扔回去 → 原样退回 → 拒绝
+idea: 左边的人递来一封信，右边的人把信扔回去，掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40], [460, 40]]}
+  - {type: person, name: a, hip: [120, 370], face: right, mood: sad, scale: 0.85, hands: {r: [180, 320], l: [90, 380]}, feet: {l: [100, 466], r: [140, 466]}}
+  - {type: person, name: b, hip: [460, 360], face: left, mood: angry, hands: {l: [390, 260], r: [500, 360]}, feet: {l: [430, 466], r: [490, 466]}, bend: {l_arm: 1}, scarf: red}
+  - {type: envelope, at: [300, 220], scale: 1.0, ang: -15}
+  - {type: bold_arrow, pts: [[380, 290], [300, 140], [200, 170], [180, 280]], width: 20, col: red}
+---
+id: squeeze
+chain: 用力一攥 → 水被挤出来 → 挤压
+idea: 拳头攥紧一块海绵，水滴四下挤出来
+items:
+  - {type: sponge, at: [300, 320], scale: 1.6}
+  - {type: hand, at: [190, 320], scale: 1.1, ang: 80, curl: 0.7}
+  - {type: hand, at: [410, 320], scale: 1.1, ang: -80, flip: true, curl: 0.7}
+  - {type: effort, at: [300, 300], r: 110, angles: [-160, -20, 160, 20], len: 18}
+  - {type: drops, pts: [[200, 380], [400, 380], [260, 440], [340, 440], [300, 480]], scale: 0.3}
+---
+id: stumble
+chain: 脚下一绊 → 身子往前栽 → 绊倒；偶然碰到
+idea: 走路时脚踢到一块石头，人往前扑，双手乱挥
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: stone, at: [250, 452], r: 22, col: gold}
+  - {type: person, name: p, hip: [300, 350], lean: 40, face: right, mood: surprise, hands: {r: [420, 260], l: [400, 220]}, feet: {l: [240, 440], r: [330, 466]}, scarf: red}
+  - {type: effort, at: [250, 440], r: 30, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: motion, at: [180, 330], ang: 180, n: 3, len: 30, gap: 14}
+---
+id: wrap
+chain: 一层层裹起来 → 包好 → 包裹
+idea: 两只手用纸把礼物盒一圈圈包起来，红丝带绕过
+items:
+  - {type: gift, at: [300, 320], scale: 1.4}
+  - {type: hand, at: [160, 330], scale: 1.1, ang: 70}
+  - {type: hand, at: [440, 330], scale: 1.1, ang: -70, flip: true}
+  - {type: bold_arrow, pts: [[200, 180], [300, 140], [400, 180]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[400, 470], [300, 500], [200, 470]], width: 16, col: red}
+---
+id: leap
+chain: 双脚离地一跃 → 跨过去 → 跳跃；飞跃
+idea: 人从一处崖边腾空跃过中间的缺口，跳到另一边
+items:
+  - {type: poly, pts: [[40, 380], [230, 380], [230, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[370, 380], [560, 380], [560, 560], [370, 560]], fill: gold}
+  - {type: person, name: p, hip: [300, 230], lean: 20, face: right, mood: happy, hands: {r: [380, 160], l: [230, 170]}, feet: {l: [230, 290], r: [360, 280]}, bend: {r_leg: 1}, scarf: red}
+  - {type: dashes, pts: [[180, 370], [250, 200], [350, 190], [430, 370]], w: 3, head: 14}
+---
+id: float
+chain: 不沉 → 托在水面上 → 漂浮
+idea: 一根木头和一只小船轻轻浮在水面，下面是水波
+items:
+  - {type: water, y: 390, x: [40, 560], rows: 4, col: sky}
+  - {type: boat, at: [380, 340], scale: 0.6}
+  - {type: log, at: [160, 372], scale: 0.6, ang: 0}
+  - {type: bold_arrow, pts: [[160, 300], [160, 230]], width: 16, col: red}
+---
+id: cliff
+chain: 地面突然断掉 → 直上直下的石壁 → 悬崖
+idea: 人站在高高的石壁边上往下看，下面是海浪
+items:
+  - {type: poly, pts: [[40, 200], [320, 200], [300, 300], [330, 420], [300, 560], [40, 560]], fill: gold}
+  - {type: water, y: 500, x: [320, 560], rows: 3, col: sky}
+  - {type: person, name: p, hip: [250, 110], lean: 15, face: right, mood: surprise, look: 35, scale: 0.7, hands: {r: [300, 80], l: [210, 120]}, feet: {l: [235, 196], r: [275, 196]}, scarf: red}
+  - {type: dashes, pts: [[350, 220], [360, 460]], w: 3, head: 14}
+---
+id: hint
+chain: 不直说，只露一点 → 让你自己想到 → 暗示
+idea: 一个人捂着嘴，用手指悄悄指向藏着的钥匙，另一个人头上灯泡将亮
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [160, 360], face: right, mood: happy, hands: {r: [260, 330], l: [200, 230]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: key, at: [300, 440], scale: 0.6}
+  - {type: dashes, pts: ["@a.hand_r+[10,10]", [300, 420]], w: 3, head: 12}
+  - {type: person, name: b, hip: [440, 360], face: left, mood: think, hands: {l: [400, 260], r: [490, 360]}, feet: {l: [420, 466], r: [470, 466]}}
+  - {type: bulb, at: [440, 120], scale: 0.7, on: false}
+---
+id: eager
+chain: 身子往前探 → 恨不得马上拿到 → 渴望的；热切的
+idea: 人踮脚前倾、两手伸出、眼睛发亮，扑向桌上的面包
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
+  - {type: person, name: p, hip: [220, 340], lean: 32, face: right, mood: happy, hands: {r: [380, 290], l: [370, 270]}, feet: {l: [160, 466], r: [250, 460]}, scarf: red}
+  - {type: bread, at: [450, 300], scale: 0.9}
+  - {type: motion, at: [130, 300], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: star, at: [430, 220], r: 14, col: gold}
+---
+id: bias
+chain: 手指偷偷压秤 → 天平偏向一边 → 偏见；偏差
+idea: 天平两边一样重，一根手指偷偷按下左盘，天平歪了
+items:
+  - {type: scale, at: [300, 170], arm: 150, tilt: -18, height: 290, left: {type: ball, r: 28, col: gold, false: [0, -24]}, right: {type: ball, r: 28, col: gold, false: [0, -24]}}
+  - {type: hand, at: [150, 160], scale: 0.9, ang: 180}
+  - {type: arrow, pts: [[70, 120], [70, 230]], col: red, w: 5}
+---
+id: dilemma
+chain: 两条路都不好走 → 选哪个都为难 → 进退两难
+idea: 人站在岔路口的路牌下，左边路上有狼，右边路通向悬崖
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[300, 470], [200, 330], [110, 250]], w: 4}
+  - {type: line, pts: [[300, 470], [400, 330], [490, 250]], w: 4}
+  - {type: signpost, at: [300, 330], scale: 1.1}
+  - {type: person, name: p, hip: [300, 410], face: front, mood: think, scale: 0.7, hands: {r: [330, 360], l: [270, 360]}, feet: {l: [285, 470], r: [315, 470]}, scarf: red}
+  - {type: wolf, at: [120, 190], scale: 1.0}
+  - {type: mountain, at: [490, 240], scale: 0.6}
+  - {type: dashes, pts: [[530, 240], [540, 320]], w: 3, head: 12}
+---
+id: burden
+chain: 背上压着重物 → 喘不过气 → 负担
+idea: 人弓着腰背一个巨大的麻袋，膝盖发软，汗珠往下掉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 70]]}
+  - {type: person, name: p, hip: [300, 370], lean: 45, face: right, mood: strain, hands: {r: [330, 240], l: [310, 250]}, feet: {l: [260, 466], r: [340, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: sack, at: [270, 210], scale: 1.6, ang: -20}
+  - {type: drops, pts: [[390, 300], [400, 340]], scale: 0.2}
+  - {type: arrow, pts: [[150, 120], [150, 230]], col: red, w: 6}
+---
+id: panic
+chain: 吓得乱了阵脚 → 抱头乱跑 → 恐慌
+idea: 身后着火，人双手抱头尖叫着往前狂奔，汗珠飞出
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[360, 50]]}
+  - {type: fire, at: [150, 380], scale: 1.6}
+  - {type: person, name: p, hip: [360, 350], lean: 20, face: right, mood: shout, hands: {r: [380, 220], l: [350, 220]}, feet: {l: [300, 460], r: [430, 440]}, bend: {r_leg: 1}, scarf: red}
+  - {type: drops, pts: [[310, 200], [440, 200]], scale: 0.2}
+  - {type: motion, at: [250, 330], ang: 180, n: 3, len: 34, gap: 16}

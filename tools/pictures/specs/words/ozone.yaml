@@ -1,0 +1,12 @@
+id: ozone
+kind: word
+chain: 地球外裹一层保护罩 → 挡住刺眼的紫外线 → 臭氧
+idea: 地球外一圈蓝色保护层，太阳的光线射来被弹开
+items:
+  - {type: globe, at: [360, 380], scale: 1.8}
+  - {type: ringshape, at: [360, 380], r: 140, fill: sky, opacity: 0.15}
+  - {type: sun, at: [90, 100], scale: 0.8}
+  - {type: arrow, pts: [[140, 150], [230, 240]], col: red, w: 5}
+  - {type: arrow, pts: [[230, 240], [170, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[170, 120], [260, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[260, 200], [270, 120]], col: red, w: 5}

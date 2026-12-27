@@ -1,0 +1,12 @@
+id: expansion
+kind: word
+root: pand
+chain: 向外展开 → 扩张；膨胀
+idea: 一个小圆（虚线）胀成一个大圆，四周红箭头向外
+items:
+  - {type: ball, at: [300, 300], r: 60, col: gold}
+  - {type: ringshape, at: [300, 300], r: 180, fill: false}
+  - {type: arrow, pts: [[300, 230], [300, 140]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 370], [300, 460]], col: red, w: 5}
+  - {type: arrow, pts: [[230, 300], [140, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[370, 300], [460, 300]], col: red, w: 5}

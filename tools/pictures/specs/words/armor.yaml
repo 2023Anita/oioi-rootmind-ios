@@ -1,0 +1,13 @@
+id: armor
+kind: word
+chain: 全身裹着金属的保护壳 → 盔甲
+idea: 人戴头盔、拿盾牌，身上画着金属甲片
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: calm, hands: {l: [230, 360], r: [380, 340]}, feet: {l: [278.0, 466], r: [322.0, 466]}}
+  - {type: helmet, at: [300, 228]}
+  - {type: poly, pts: [[268, 270], [332, 270], [328, 360], [272, 360]], fill: ink, opacity: 0.45}
+  - {type: line, pts: [[270, 300], [330, 300]], w: 2}
+  - {type: line, pts: [[272, 330], [328, 330]], w: 2}
+  - {type: b98_shield, at: [220, 340], scale: 0.9}
+  - {type: spear, at: [390, 300], scale: 2.0, ang: -90}

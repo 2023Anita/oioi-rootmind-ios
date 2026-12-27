@@ -1,0 +1,12 @@
+id: constraint
+kind: word
+root: strict
+chain: 全部勒紧 → 约束；限制
+idea: 人被几圈绳子捆住双臂，想动也动不了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: sad, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [276, 360], r: [324, 360]}, scarf: red}
+  - {type: line, pts: [[260, 300], [340, 310]], w: 6, col: gold}
+  - {type: line, pts: [[260, 330], [340, 340]], w: 6, col: gold}
+  - {type: line, pts: [[262, 360], [338, 368]], w: 6, col: gold}
+  - {type: effort, at: [300, 330], r: 70, angles: [180, 0], len: 14, col: red}

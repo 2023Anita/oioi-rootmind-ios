@@ -1,0 +1,12 @@
+id: source
+kind: word
+root: surg
+chain: 水从地下涌起的地方 → 河的源头 → 来源
+idea: 山上的小泉眼往上冒水，汇成小河一路流下山
+items:
+  - {type: mountain, at: [210, 300], scale: 2.2}
+  - {type: line, pts: [[210, 210], [206, 150]], w: 5, col: sky}
+  - {type: line, pts: [[206, 210], [180, 160]], w: 4, col: sky}
+  - {type: line, pts: [[214, 210], [240, 160]], w: 4, col: sky}
+  - {type: river, at: [0, 0], from: [210, 220], to: [470, 500], w0: 8, w1: 44, bend: 50}
+  - {type: arrow, pts: [[330, 160], [240, 190]], col: red, w: 5}

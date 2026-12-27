@@ -1,0 +1,11 @@
+id: deprivation
+kind: word
+root: priv
+chain: 被拿走 → 什么都不剩 → 剥夺；匮乏
+idea: 一只大手把人面前的饭碗拿走，人伸手够不着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: sad, lean: 10, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [290, 330], l: [280, 340]}, scarf: red}
+  - {type: bowl, at: [420, 250], scale: 0.8, food: true}
+  - {type: hand, at: [470, 270], ang: -90, flip: true}
+  - {type: bold_arrow, pts: [[330, 400], [500, 400]], width: 18, col: red}

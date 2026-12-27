@@ -1,0 +1,11 @@
+id: usage
+kind: word
+root: us
+chain: 使用的方式和量 → 用法；使用量
+idea: 一排水龙头下面的量杯，水量一杯比一杯多
+items:
+  - {type: jug, at: [130, 380], scale: 0.9, level: 0.2}
+  - {type: jug, at: [300, 380], scale: 0.9, level: 0.5}
+  - {type: jug, at: [470, 380], scale: 0.9, level: 0.85}
+  - {type: arrow, pts: [[180, 200], [420, 200]], col: red, w: 5}
+  - {type: ground, y: 470, x: [60, 540], shadows: []}

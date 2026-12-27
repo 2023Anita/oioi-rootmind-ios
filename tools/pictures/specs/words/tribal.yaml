@@ -1,0 +1,10 @@
+id: tribal
+kind: word
+root: tribut
+chain: 部落的 → 部落之间的
+idea: 几个部落首领围着一条河商量怎么分水
+items:
+  - {type: river, at: [0, 0], from: [300, 100], to: [300, 520], w0: 30, w1: 60, bend: 30}
+  - {type: person, name: a, hip: [150, 356], face: right, mood: think, feet: {l: [128, 466], r: [172, 466]}, scarf: red, hat: red}
+  - {type: person, name: b, hip: [450, 356], face: left, mood: think, feet: {l: [428, 466], r: [472, 466]}, hat: gold}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}

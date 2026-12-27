@@ -1,0 +1,14 @@
+id: specimen
+kind: word
+root: spect
+chain: 拿来看的东西 → 标本；样品
+idea: 玻璃罐里放着一片叶子样品，人拿放大镜仔细看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[240, 380], [520, 380]], w: 7, col: ink}
+  - {type: line, pts: [[256, 382], [256, 468]], w: 5, col: ink}
+  - {type: line, pts: [[504, 382], [504, 468]], w: 5, col: ink}
+  - {type: jug, at: [380, 320], level: 0.8}
+  - {type: sprout, at: [380, 330], scale: 0.5, stage: 2}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: think, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [290, 300]}, scarf: red}
+  - {type: magnifier, at: [310, 290], scale: 0.7}

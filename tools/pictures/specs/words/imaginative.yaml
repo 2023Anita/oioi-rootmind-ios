@@ -1,0 +1,12 @@
+id: imaginative
+kind: word
+root: imit
+chain: 像在心里成画 → 想得很多很奇 → 富有想象力的
+idea: 孩子托腮，想法泡里有彩虹、飞鱼和城堡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45]]}
+  - {type: person, hip: [160, 386], face: right, mood: happy, hands: {r: [180, 300], l: [130, 420]}, feet: {l: [130, 492], r: [190, 492]}, scarf: red, scale: 0.75}
+  - {type: bubble, at: [370, 190], rx: 160, ry: 120, kind: thought, fill: gold, tail: [200, 290]}
+  - {type: rainbow, at: [340, 170], scale: 0.8}
+  - {type: fish, at: [450, 220], scale: 0.6}
+  - {type: castle, at: [300, 230], scale: 0.5}

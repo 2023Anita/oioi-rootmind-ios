@@ -1,0 +1,14 @@
+id: thesis
+kind: word
+root: thes
+chain: 放出来的观点 → 论点 → 论文
+idea: 人把一叠厚厚的论文放到桌上，最上面一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
+  - {type: line, pts: [[260, 380], [500, 380]], w: 6}
+  - {type: line, pts: [[280, 382], [280, 466]], w: 4}
+  - {type: line, pts: [[480, 382], [480, 466]], w: 4}
+  - {type: paper, at: [380, 340], scale: 0.9, lines: 5}
+  - {type: paper, at: [384, 330], scale: 0.9, lines: 5}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: happy, hands: {r: [320, 320]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: star, at: [390, 230], r: 22}

@@ -1,0 +1,16 @@
+id: interpreter
+kind: word
+chain: 中间人把一种话转成另一种 → 口译员；解释者
+idea: 左右两人说着不同的话（三角和圆形气泡），中间戴耳机的人转达
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [100, 376], face: right, mood: shout, scale: 0.85, feet: {l: [81.3, 466], r: [118.7, 466]}}
+  - {type: bubble, at: [130, 140], rx: 50, ry: 36, kind: speech, tail: [110, 220]}
+  - {type: poly, pts: [[110, 158], [150, 158], [130, 120]], fill: red}
+  - {type: person, name: b, hip: [500, 376], face: left, mood: happy, scale: 0.85, feet: {l: [518.7, 466], r: [481.3, 466]}, scarf: gold}
+  - {type: bubble, at: [470, 140], rx: 50, ry: 36, kind: speech, tail: [490, 220]}
+  - {type: ringshape, at: [470, 140], r: 18, fill: sky}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: think, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: line, pts: [[276, 236], [280, 212], [300, 206], [320, 212], [324, 236]], w: 4}
+  - {type: arrow, pts: [[180, 280], [260, 280]], col: red, w: 5}
+  - {type: arrow, pts: [[340, 280], [420, 280]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: resident
+kind: word
+root: sed
+chain: 留下来一直坐着的人 → 居民
+idea: 人坐在自家门口的椅子上喝茶，屋顶冒着炊烟
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [400, 470], scale: 1.6}
+  - {type: dashes, pts: [[440, 220], [460, 150]], w: 3, col: ink, head: 14}
+  - {type: chair, at: [200, 420], scale: 1.0}
+  - {type: person, name: p, hip: [206, 410], face: right, mood: happy, feet: {l: [264, 466], r: [280, 466]}, hands: {r: [260, 340]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: cup, at: [270, 330], scale: 0.4, steam: true}

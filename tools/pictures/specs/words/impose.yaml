@@ -1,0 +1,11 @@
+id: impose
+kind: word
+root: pos
+chain: 放到别人身上 → 强加；征收
+idea: 一只大手把一块大石头压到人的背上，人被压弯了腰
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: strain, lean: 40, feet: {l: [278, 466], r: [322, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: stone, at: [330, 225], r: 45, col: gold}
+  - {type: hand, at: [330, 120], scale: 0.9, ang: 180}
+  - {type: arrow, pts: [[420, 140], [420, 250]], col: red, w: 5}

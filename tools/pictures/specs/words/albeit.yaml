@@ -1,0 +1,11 @@
+id: albeit
+kind: word
+chain: 虽然慢了很多 → 还是到了终点 → 尽管
+idea: 一只蜗牛终于爬到了插旗的终点，旁边的钟已经转了好几圈
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flag, at: [480, 360], scale: 1.0}
+  - {type: b97_snail, at: [400, 440], scale: 1.0}
+  - {type: dashes, pts: [[60, 462], [330, 462]], w: 3}
+  - {type: clock, at: [160, 200], scale: 1.0}
+  - {type: orbit, at: [160, 200], rx: 80, ry: 80, a0: -90, a1: 200, col: red}

@@ -1,0 +1,13 @@
+id: bubble
+kind: word
+chain: 一吹就鼓起的薄泡 → 一碰就破 → 泡沫；气泡
+idea: 孩子拿吹泡泡圈一吹，大大小小的泡泡往上飘，一个正在破
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 400], scale: 0.7, face: right, mood: happy, hands: {r: [200, 330], l: [130, 410]}, feet: {l: [135, 468], r: [165, 468]}, scarf: red}
+  - {type: ringshape, at: [215, 320], r: 12}
+  - {type: ringshape, at: [300, 280], r: 40, col: sky}
+  - {type: ringshape, at: [390, 200], r: 30, col: sky}
+  - {type: ringshape, at: [300, 150], r: 20, col: sky}
+  - {type: ringshape, at: [470, 290], r: 24, col: sky}
+  - {type: effort, at: [460, 130], r: 20, angles: [0, 60, 120, 180, 240, 300], len: 12, col: red}

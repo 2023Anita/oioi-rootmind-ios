@@ -1,0 +1,10 @@
+id: locality
+kind: word
+root: loc
+chain: 某个地方 → 一片区域 → 地区；所在地
+idea: 地图上一片区域被红色虚线圈起，中间插着定位针
+items:
+  - {type: paper, at: [300, 300], scale: 4.0, lines: 0}
+  - {type: line, pts: [[160, 200], [260, 240], [340, 210], [440, 260]], w: 4, col: sky}
+  - {type: dashes, pts: [[200, 280], [400, 270], [430, 400], [230, 420], [200, 280]], w: 4, col: red}
+  - {type: pin, at: [310, 330], scale: 0.9}

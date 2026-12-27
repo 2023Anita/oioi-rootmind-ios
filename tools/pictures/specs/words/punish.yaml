@@ -1,0 +1,13 @@
+id: punish
+kind: word
+root: pun
+chain: 施以惩罚 → 指着犯错的人 → 惩罚
+idea: 大人生气地伸手指着打碎罐子的孩子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [400, 30]]}
+  - {type: pot, at: [470, 450], scale: 0.6, col: red}
+  - {type: line, pts: [[440, 440], [460, 420]], w: 3, col: ink}
+  - {type: line, pts: [[490, 430], [500, 410]], w: 3, col: ink}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: angry, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [270, 270]}, scarf: red}
+  - {type: person, name: c, hip: [380, 401], face: left, mood: sad, scale: 0.65, feet: {l: [368.3, 466], r: [391.7, 466]}}
+  - {type: bold_arrow, pts: [[290, 200], [340, 230]], width: 14, col: red}

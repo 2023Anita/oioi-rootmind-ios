@@ -1,0 +1,8 @@
+id: flaw
+kind: word
+chain: 金属上一条细细的裂纹 → 缺陷
+idea: 一根粗钢梁中间有道小裂缝，放大镜把它照出来
+items:
+  - {type: poly, pts: [[60, 300], [540, 300], [540, 360], [60, 360]], fill: ink, opacity: 0.3}
+  - {type: line, pts: [[290, 300], [300, 320], [292, 336], [304, 360]], w: 4, col: red}
+  - {type: magnifier, at: [310, 220], scale: 1.6, ang: -20}

@@ -1,0 +1,10 @@
+id: entry
+kind: word
+root: entr
+chain: 进入 → 进门的那一步 → 进入；入口；条目
+idea: 人一脚迈进敞开的门，红箭头指向门里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[240, 45]]}
+  - {type: door, at: [330, 180], size: [150, 290], open: 0.7}
+  - {type: person, hip: [250, 360], face: right, mood: happy, hands: {l: [220, 390], r: [330, 300]}, feet: {l: [210, 466], r: [320, 466]}, scarf: red, lean: 10}
+  - {type: bold_arrow, pts: [[120, 200], [260, 200], [380, 230]], width: 20, col: red}

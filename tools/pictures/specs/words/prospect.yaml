@@ -1,0 +1,12 @@
+id: prospect
+kind: word
+root: spect
+chain: 向前看 → 看到前面的路 → 前景；可能性
+idea: 人站在山坡上向前远望，前方太阳正在升起，一条路通过去
+items:
+  - {type: poly, pts: [[40, 330], [200, 300], [260, 560], [40, 560]], fill: sage, opacity: 0.5}
+  - {type: sun, at: [470, 300], half: true}
+  - {type: line, pts: [[260, 300], [560, 300]], w: 3, col: ink}
+  - {type: person, name: p, hip: [140, 210], face: right, mood: happy, feet: {l: [122.0, 312], r: [158.0, 312]}, hands: {r: [180, 200]}, scarf: red}
+  - {type: dashes, pts: [[220, 260], [400, 240]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[260, 520], [400, 380], [460, 310]], w: 3, col: red, head: 14}

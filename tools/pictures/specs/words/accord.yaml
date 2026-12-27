@@ -1,0 +1,12 @@
+id: accord
+kind: word
+root: cord
+chain: 心朝一处 → 一致；协议
+idea: 两人共同按住一张纸，两颗心在上方并在一起
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: happy, hands: {r: [270, 330]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: person, name: p, hip: [440, 358], face: left, mood: happy, hands: {l: [330, 330]}, feet: {l: [414, 466], r: [466, 466]}}
+  - {type: paper, at: [300, 330], scale: 0.7, seal: true}
+  - {type: heart, at: [270, 150], r: 22}
+  - {type: heart, at: [330, 150], r: 22}

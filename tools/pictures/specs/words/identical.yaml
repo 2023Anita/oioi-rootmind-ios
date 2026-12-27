@@ -1,0 +1,11 @@
+id: identical
+kind: word
+root: ident
+chain: 同一的 → 完全一样 → 完全相同的
+idea: 两只一模一样的花瓶并排，中间两道红色等号线
+items:
+  - {type: pot, at: [180, 330], scale: 1.6, col: gold}
+  - {type: pot, at: [420, 330], scale: 1.6, col: gold}
+  - {type: line, pts: [[270, 300], [330, 300]], w: 6, col: red}
+  - {type: line, pts: [[270, 330], [330, 330]], w: 6, col: red}
+  - {type: line, pts: [[80, 430], [520, 430]], w: 4}

@@ -1,0 +1,14 @@
+id: stabilize
+kind: word
+root: sist
+chain: 让它站稳 → 使稳定
+idea: 桌子一条腿短了在晃，人蹲下往腿底垫了一块木头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[260, 340], [520, 330]], w: 8, col: ink}
+  - {type: line, pts: [[280, 344], [280, 440]], w: 6, col: ink}
+  - {type: line, pts: [[500, 334], [500, 470]], w: 6, col: ink}
+  - {type: blocks, at: [256, 470], size: [48, 30], cells: [[0, 0]], cols: [red]}
+  - {type: cup, at: [380, 310], scale: 0.5}
+  - {type: person, name: p, hip: [160, 410], face: right, mood: calm, lean: 55, feet: {l: [100, 466], r: [200, 466]}, hands: {r: [252, 452], l: [246, 446]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: effort, at: [280, 400], r: 30, angles: [-20, 20], len: 12, col: red}

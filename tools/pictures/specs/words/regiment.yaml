@@ -1,0 +1,15 @@
+id: regiment
+kind: word
+root: reg
+chain: 统辖的一队人 → 军队的团；管制
+idea: 一队戴帽子的人排成整齐的方阵，前面一人举着旗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [110, 366], face: right, mood: calm, scale: 0.6, feet: {l: [99.2, 426], r: [120.8, 426]}, hat: ink}
+  - {type: person, name: b, hip: [200, 366], face: right, mood: calm, scale: 0.6, feet: {l: [189.2, 426], r: [210.8, 426]}, hat: ink}
+  - {type: person, name: c, hip: [290, 366], face: right, mood: calm, scale: 0.6, feet: {l: [279.2, 426], r: [300.8, 426]}, hat: ink}
+  - {type: person, name: d, hip: [150, 406], face: right, mood: calm, scale: 0.6, feet: {l: [139.2, 466], r: [160.8, 466]}, hat: ink}
+  - {type: person, name: e, hip: [240, 406], face: right, mood: calm, scale: 0.6, feet: {l: [229.2, 466], r: [250.8, 466]}, hat: ink}
+  - {type: person, name: f, hip: [330, 406], face: right, mood: calm, scale: 0.6, feet: {l: [319.2, 466], r: [340.8, 466]}, hat: ink}
+  - {type: person, name: p, hip: [450, 390], face: right, mood: calm, scale: 0.75, feet: {l: [436.5, 466], r: [463.5, 466]}, hands: {r: [500, 320]}, scarf: red}
+  - {type: flag, at: [520, 290], scale: 0.6}

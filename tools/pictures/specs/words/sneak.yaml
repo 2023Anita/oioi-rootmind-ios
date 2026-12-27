@@ -1,0 +1,12 @@
+id: sneak
+kind: word
+chain: 压低身子偷偷溜进去 → 偷偷溜走
+idea: 月夜里一只狼压低身子踮脚溜向鸡舍，身后一串脚印
+items:
+  - {type: moon, at: [480, 100], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [460, 470], scale: 1.0}
+  - {type: bird, at: [470, 340], scale: 0.4}
+  - {type: wolf, at: [260, 440], scale: 1.4}
+  - {type: footprints, pts: [[60, 462], [180, 462]], n: 4, scale: 0.4}
+  - {type: dashes, pts: [[340, 400], [400, 400]], w: 3, head: 10}

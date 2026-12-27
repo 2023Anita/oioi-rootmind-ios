@@ -1,0 +1,10 @@
+id: meaningful
+kind: word
+chain: 帮别人一把，心里暖暖的 → 有意义的
+idea: 年轻人搀扶拄拐的老人过路，两人头顶一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 40], [350, 40]]}
+  - {type: person, name: a, hip: [230, 360], face: right, mood: happy, hands: {r: [330, 310], l: [210, 380]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
+  - {type: person, name: b, hip: [360, 375], lean: 15, face: right, mood: happy, beard: true, hands: {l: [335, 310], r: [420, 350]}, feet: {l: [340, 466], r: [390, 466]}}
+  - {type: cane, at: [420, 350], to: [430, 466]}
+  - {type: heart, at: [300, 150], r: 30}

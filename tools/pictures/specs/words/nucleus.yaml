@@ -1,0 +1,10 @@
+id: nucleus
+kind: word
+root: nucle
+chain: 小坚果 → 里面的核 → 核；细胞核
+idea: 一个大细胞里有一个圆圆的核，旁边敲开的坚果露出果仁
+items:
+  - {type: ringshape, at: [260, 300], r: 170, fill: sky}
+  - {type: ball, at: [280, 300], r: 50, col: red}
+  - {type: nut, at: [490, 430], scale: 0.8}
+  - {type: arrow, pts: [[450, 180], [340, 260]], col: red, w: 5}

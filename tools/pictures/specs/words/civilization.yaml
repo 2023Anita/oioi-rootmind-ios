@@ -1,0 +1,10 @@
+id: civilization
+kind: word
+root: civ
+chain: 城市生活 → 文明
+idea: 有柱子的殿堂、书和车轮，代表人类的文明
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [300, 400], scale: 2.0}
+  - {type: book, at: [110, 200], scale: 0.8}
+  - {type: wheel, at: [490, 200], scale: 0.8}

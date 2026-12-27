@@ -1,0 +1,12 @@
+id: invisible
+kind: word
+root: vis
+chain: 不能被看见的 → 看不见的
+idea: 紫外光从灯里照出来，人眼看不见，蜜蜂却看得见
+items:
+  - {type: bulb, at: [120, 200], 'on': true}
+  - {type: dashes, pts: [[180, 220], [500, 220]], w: 3, head: 12, col: sky}
+  - {type: eye_small, at: [300, 360], scale: 1.4}
+  - {type: bird, at: [470, 360], scale: 0.8}
+  - {type: line, pts: [[272, 332], [328, 388]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[328, 332], [272, 388]], w: 8, col: red, smooth: false}

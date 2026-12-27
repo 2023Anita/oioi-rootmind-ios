@@ -1,0 +1,11 @@
+id: helicopter
+kind: word
+chain: 头顶旋翼转着，垂直升降 → 直升机
+idea: 一架直升机吊着一箱物资飞过被水淹的村子
+items:
+  - {type: b96_heli, at: [300, 150], scale: 2.0}
+  - {type: line, pts: [[300, 220], [300, 320]], w: 3}
+  - {type: box, at: [260, 320], size: [80, 60], depth: 16, tape: true}
+  - {type: water, y: 450, x: [40, 560], rows: 3, col: sky}
+  - {type: house, at: [150, 450], scale: 0.7}
+  - {type: house, at: [470, 450], scale: 0.7}

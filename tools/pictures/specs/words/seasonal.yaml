@@ -1,0 +1,14 @@
+id: seasonal
+kind: word
+chain: 只在一年中某个季节忙 → 季节性的
+idea: 春夏秋冬四个小图里只有夏天亮起，工人在夏天摘果
+items:
+  - {type: flower, at: [90, 120], scale: 0.5}
+  - {type: sun, at: [220, 120], scale: 0.6}
+  - {type: b98_leaf, at: [350, 120], scale: 0.5}
+  - {type: cloud, at: [480, 120], scale: 0.5}
+  - {type: ringshape, at: [220, 120], r: 54, fill: red, opacity: 0.15}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [400, 330], scale: 1.6, fruit: [[-20, -30], [10, -20]]}
+  - {type: person, name: p, hip: [260, 360], face: right, mood: happy, hands: {r: [340, 260]}, feet: {l: [238.0, 466], r: [282.0, 466]}, scarf: red}
+  - {type: bowl, at: [230, 440], scale: 0.6}

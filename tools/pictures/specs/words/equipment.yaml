@@ -1,0 +1,11 @@
+id: equipment
+kind: word
+root: equip
+chain: 装备 → 配齐的一套器材 → 设备
+idea: 地上整齐摆着头盔、铁锹、绳圈、手电筒，一套装备
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: helmet, at: [130, 420], scale: 0.8}
+  - {type: shovel, at: [260, 380], scale: 1.4, ang: 20}
+  - {type: knot, at: [390, 430], scale: 0.9}
+  - {type: sack, at: [500, 410], scale: 0.9}

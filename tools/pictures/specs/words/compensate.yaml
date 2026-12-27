@@ -1,0 +1,11 @@
+id: compensate
+kind: word
+root: pend
+chain: 放在一起称平 → 补偿；弥补
+idea: 天平一边重一边轻，人往轻的那边添一块，天平平了
+items:
+  - {type: scale, at: [300, 170], arm: 150, tilt: 0, height: 290, left: {type: stone, r: 30}, right: {type: ball, r: 20, col: gold}}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[510, 30]]}
+  - {type: person, name: p, hip: [510, 390], face: left, mood: calm, scale: 0.75, hands: {l: [460, 250]}, feet: {l: [494, 466], r: [526, 466]}, scarf: red}
+  - {type: ball, at: [460, 240], r: 14, col: red}
+  - {type: arrow, pts: [[470, 150], [460, 220]], col: red, w: 5}

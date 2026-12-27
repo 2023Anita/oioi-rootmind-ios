@@ -1,0 +1,17 @@
+id: identity
+kind: word
+root: ident
+chain: 同一个人 → 你是谁 → 身份；同一性
+idea: 一张证件卡片，上面一张脸和几行线，旁边是同一个人
+items:
+  - {type: poly, pts: [[120, 200], [380, 200], [380, 380], [120, 380]], fill: paper}
+  - {type: line, pts: [[120, 200], [380, 200], [380, 380], [120, 380], [120, 200]], w: 5, smooth: false}
+  - {type: ringshape, at: [190, 270], r: 40, fill: gold}
+  - {type: line, pts: [[150, 350], [230, 350]], w: 3}
+  - {type: line, pts: [[260, 250], [350, 250]], w: 3}
+  - {type: line, pts: [[260, 290], [350, 290]], w: 3}
+  - {type: line, pts: [[260, 330], [330, 330]], w: 3}
+  - {type: ground, y: 470, x: [400, 560], shadows: [[470, 45]]}
+  - {type: person, hip: [470, 376], face: front, mood: happy, hands: {l: [436, 416], r: [504, 416]}, feet: {l: [440, 482], r: [500, 482]}, scarf: red, scale: 0.85}
+  - {type: line, pts: [[395, 280], [420, 280]], w: 4, col: red}
+  - {type: line, pts: [[395, 300], [420, 300]], w: 4, col: red}

@@ -1,0 +1,12 @@
+id: artifact
+kind: word
+root: fac
+chain: 用技艺做的东西 → 留下来的旧物 → 人工制品；文物
+idea: 玻璃罩里摆着一个古陶罐，人拿放大镜细看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [380, 45]]}
+  - {type: box, at: [300, 400], size: [160, 70], depth: 16, faces: {front: gold, top: gold}}
+  - {type: pot, at: [380, 350], scale: 1.1, col: gold}
+  - {type: line, pts: [[300, 400], [300, 250], [460, 250], [460, 400]], w: 3, col: sky, smooth: false}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: think, hands: {l: [150, 400], r: [250, 300]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: magnifier, at: '@p.hand_r+[26,-10]', scale: 0.8}

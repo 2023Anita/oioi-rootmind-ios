@@ -1,0 +1,10 @@
+id: doubtless
+kind: word
+root: dub
+chain: 没有犹豫 → 无疑
+idea: 人毫不犹豫指向一条路，旁边打个大红勾
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 358], face: right, mood: happy, hands: {r: [330, 260]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[340, 260], [500, 260]], width: 16, col: red}
+  - {type: line, pts: [[380, 140], [410, 170], [470, 100]], w: 8, col: red}

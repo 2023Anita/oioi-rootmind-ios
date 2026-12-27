@@ -1,0 +1,12 @@
+id: complication
+kind: word
+root: plic
+chain: 叠在一起的问题 → 并发症；复杂情况
+idea: 病床上的人缠着绷带，旁边又冒出几团乱线般的新麻烦
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 100]]}
+  - {type: bed, at: [220, 412], scale: 1.5}
+  - {type: person, name: p, hip: [320, 352], face: right, mood: sad, lean: -90, feet: {l: [130, 372], r: [130, 362]}, scarf: red}
+  - {type: bandage, at: [300, 330], scale: 0.5}
+  - {type: rope, pts: [[400, 200], [470, 150], [440, 240], [520, 220]], thick: 3}
+  - {type: cloud, at: [420, 120], scale: 0.6, dark: true}

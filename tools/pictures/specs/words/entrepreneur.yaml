@@ -1,0 +1,11 @@
+id: entrepreneur
+kind: word
+chain: 揣着点子和本钱开店 → 企业家
+idea: 头顶亮着灯泡的人站在自己的小摊前，钱袋旁箭头一路向上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tent, at: [200, 420], scale: 1.6}
+  - {type: person, name: p, hip: [380, 360], face: left, mood: happy, hair: long, hands: {l: [320, 300], r: [420, 300]}, feet: {l: [350, 466], r: [410, 466]}, scarf: red}
+  - {type: bulb, at: [380, 140], scale: 0.7, true: true}
+  - {type: moneybag, at: [480, 420], scale: 0.6}
+  - {type: bold_arrow, pts: [[500, 360], [520, 260], [540, 170]], width: 14, col: red}

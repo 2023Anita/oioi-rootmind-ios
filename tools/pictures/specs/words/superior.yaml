@@ -1,0 +1,9 @@
+id: superior
+kind: word
+chain: 比别人高出一截、更胜一筹 → 更好的；上级
+idea: 两根柱子，一根高出一截并顶着星，一根矮的是钢块
+items:
+  - {type: blocks, at: [140, 480], size: [100, 180], cells: [[0, 0]], cols: [sky]}
+  - {type: blocks, at: [340, 480], size: [100, 320], cells: [[0, 0]], cols: [red]}
+  - {type: star, at: [390, 120], r: 24, col: gold}
+  - {type: bold_arrow, pts: [[300, 300], [300, 180]], width: 12, col: red}

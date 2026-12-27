@@ -1,0 +1,11 @@
+id: sociology
+kind: word
+root: soci
+chain: 研究同伴群体的学问 → 社会学
+idea: 人拿着放大镜研究一大群人，旁边摊着书
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [400, 440], n: 6, rows: 2, gap: 50}
+  - {type: book, at: [180, 440], scale: 0.6}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: think, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [260, 330]}, scarf: red}
+  - {type: magnifier, at: [300, 320], ang: -20}

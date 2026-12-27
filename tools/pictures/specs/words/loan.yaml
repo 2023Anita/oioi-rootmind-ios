@@ -1,0 +1,12 @@
+id: loan
+kind: word
+chain: 银行先把钱借给你买机器 → 贷款；借出
+idea: 柜台后的人把钱袋递给农民，农民身后是一辆拖车
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: b, hip: [470, 356], face: left, mood: happy, hands: {l: [380, 270], r: [500, 300]}, feet: {l: [450, 466], r: [490, 466]}}
+  - {type: box, at: [380, 330], size: [170, 140], depth: 26}
+  - {type: moneybag, at: [340, 270], scale: 0.8}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: happy, hands: {r: [305, 290], l: [295, 300]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
+  - {type: cart_wagon, at: [100, 430], scale: 0.8}
+  - {type: dashes, pts: [[440, 200], [330, 180], [270, 230]], w: 3, head: 12, col: red}

@@ -1,0 +1,11 @@
+id: bond
+kind: word
+root: bind
+chain: 绑在一起 → 牢牢相连 → 纽带；结合
+idea: 两个人的手腕被一根绳子打了结连在一起，中间一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: happy, hands: {r: [270, 340]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: person, name: p, hip: [440, 358], face: left, mood: happy, hands: {l: [330, 340]}, feet: {l: [414, 466], r: [466, 466]}}
+  - {type: knot, at: [300, 344], scale: 0.8}
+  - {type: heart, at: [300, 200], r: 26}

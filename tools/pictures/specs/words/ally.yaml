@@ -1,0 +1,12 @@
+id: ally
+kind: word
+root: lig
+chain: 绑在一起的人 → 站在同一边 → 盟友
+idea: 两个人背靠背，各举一面盾，腰间一根绳把两人拴在一起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 45], [370, 45]]}
+  - {type: person, hip: [230, 360], face: left, mood: strain, hands: {l: [160, 300], r: [190, 320]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
+  - {type: shield, at: [140, 300], scale: 1.6}
+  - {type: person, hip: [370, 360], face: right, mood: strain, hands: {r: [440, 300], l: [410, 320]}, feet: {l: [340, 466], r: [400, 466]}}
+  - {type: shield, at: [460, 300], scale: 1.6}
+  - {type: rope, pts: [[240, 360], [300, 370], [360, 360]], thick: 4}

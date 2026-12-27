@@ -1,0 +1,12 @@
+id: incidence
+kind: word
+root: cad
+chain: 落下来的次数 → 多常发生 → 发生率
+idea: 树下落了一地果子，旁边一排计数的竖线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 60]]}
+  - {type: tree, at: [180, 330], scale: 2.0, fruit: [[-24, -40], [20, -26], [-6, -56]]}
+  - {type: ball, at: [260, 455], r: 14, col: gold}
+  - {type: ball, at: [300, 458], r: 14, col: gold}
+  - {type: ball, at: [340, 455], r: 14, col: gold}
+  - {type: tally, at: [450, 300], scale: 1.2, n: 6}

@@ -1,0 +1,10 @@
+id: certainty
+kind: word
+root: cern
+chain: 筛到只剩确定的 → 确定；必然的事
+idea: 筛子里沙子漏光，只剩一颗宝石，旁边一个红勾
+items:
+  - {type: sieve, at: [280, 300], scale: 2.0}
+  - {type: gem, at: [280, 270], scale: 0.7}
+  - {type: motion, at: [280, 360], ang: 90, n: 3, len: 20, gap: 14}
+  - {type: line, pts: [[430, 300], [460, 340], [520, 250]], w: 10, col: red}

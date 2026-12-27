@@ -1,0 +1,13 @@
+id: aisle
+kind: word
+chain: 两排座位中间那条走道 → 过道
+idea: 机舱里左右两排座椅，中间一条窄过道，一人沿过道走
+items:
+  - {type: poly, pts: [[60, 140], [230, 140], [230, 200], [60, 200]], fill: sky}
+  - {type: poly, pts: [[60, 240], [230, 240], [230, 300], [60, 300]], fill: sky}
+  - {type: poly, pts: [[60, 340], [230, 340], [230, 400], [60, 400]], fill: sky}
+  - {type: poly, pts: [[370, 140], [540, 140], [540, 200], [370, 200]], fill: sky}
+  - {type: poly, pts: [[370, 240], [540, 240], [540, 300], [370, 300]], fill: sky}
+  - {type: poly, pts: [[370, 340], [540, 340], [540, 400], [370, 400]], fill: sky}
+  - {type: dashes, pts: [[300, 120], [300, 500]], w: 3, col: red}
+  - {type: person, name: p, hip: [300, 400], scale: 0.7, face: front, mood: happy, hands: {l: [270, 420], r: [330, 420]}, feet: {l: [290, 474], r: [310, 474]}, scarf: red}

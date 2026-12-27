@@ -1,0 +1,13 @@
+id: vertical
+kind: word
+root: vert
+chain: 转到朝着头顶 → 直上直下的 → 垂直的
+idea: 陡峭石壁上一道道竖直的裂缝，旁边一根铅垂线
+items:
+  - {type: poly, pts: [[120, 100], [400, 100], [400, 480], [120, 480]], fill: gold, opacity: 0.55}
+  - {type: line, pts: [[180, 130], [182, 300]], w: 4}
+  - {type: line, pts: [[260, 150], [258, 420]], w: 4}
+  - {type: line, pts: [[340, 120], [342, 360]], w: 4}
+  - {type: line, pts: [[470, 100], [470, 380]], w: 2.4}
+  - {type: stone, at: [470, 400], r: 16}
+  - {type: bold_arrow, pts: [[520, 440], [520, 160]], width: 16, col: red}

@@ -1,0 +1,10 @@
+id: harvest
+kind: word
+chain: 稻子熟了割下来捆好 → 收获
+idea: 人抱着一捆金黄稻穗，地里是成熟的稻子，车上堆满
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: grass, at: [60, 468], n: 7, gap: 26, h: 60, ear: true, col: gold}
+  - {type: person, name: p, hip: [330, 360], face: right, mood: happy, hands: {l: [370, 290], r: [380, 300]}, feet: {l: [308.0, 466], r: [352.0, 466]}, scarf: red}
+  - {type: bundle, at: [380, 280], scale: 0.9}
+  - {type: cart_wagon, at: [480, 410]}

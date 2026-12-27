@@ -1,0 +1,14 @@
+id: omit
+kind: word
+root: mit
+chain: 放掉 → 漏了一项 → 省略；遗漏
+idea: 清单上有一行空着，那一项（一个球）掉出纸外滚走了
+items:
+  - {type: paper, at: [250, 300], scale: 2.0, lines: 0}
+  - {type: line, pts: [[190, 220], [320, 220]], w: 4}
+  - {type: line, pts: [[190, 270], [320, 270]], w: 4}
+  - {type: dashes, pts: [[190, 320], [320, 320]], w: 3}
+  - {type: line, pts: [[190, 370], [320, 370]], w: 4}
+  - {type: ball, at: [430, 420], r: 22, col: red}
+  - {type: dashes, pts: [[330, 320], [400, 390]], w: 3, head: 12}
+  - {type: motion, at: [470, 420], ang: 0, n: 3, len: 30, gap: 14}

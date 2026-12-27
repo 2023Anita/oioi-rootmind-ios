@@ -1,0 +1,11 @@
+id: definition
+kind: word
+root: fin
+chain: 划定边界 → 说清它是什么 → 定义
+idea: 一圈红栅栏把一棵树围起来，旁边插着标签
+items:
+  - {type: ground, y: 440, x: [40, 560], shadows: []}
+  - {type: tree, at: [300, 300], scale: 1.6}
+  - {type: dashes, pts: [[160, 450], [160, 200], [440, 200], [440, 450]], w: 4, col: red}
+  - {type: fence, at: [300, 440], scale: 1.2, n: 8, gap: 36}
+  - {type: tag, at: [500, 300], scale: 0.8}

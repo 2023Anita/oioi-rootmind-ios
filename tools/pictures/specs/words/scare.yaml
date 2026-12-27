@@ -1,0 +1,12 @@
+id: scare
+kind: word
+chain: 突然跳出来一吼 → 吓得往后跳 → 惊吓
+idea: 一人从树后跳出张牙舞爪大喊，另一人吓得跳起来，鸟儿四散飞走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [170, 300], scale: 1.7}
+  - {type: person, name: a, hip: [240, 360], face: right, mood: shout, hands: {r: [300, 240], l: [280, 230]}, feet: {l: [210, 466], r: [280, 466]}, scarf: red}
+  - {type: person, name: b, hip: [450, 330], lean: -20, face: left, mood: surprise, hands: {l: [420, 210], r: [510, 220]}, feet: {l: [430, 430], r: [480, 440]}}
+  - {type: effort, at: [450, 220], r: 70, angles: [-150, -90, -30], len: 18, col: red}
+  - {type: bird, at: [380, 100], scale: 0.6}
+  - {type: bird, at: [470, 80], scale: 0.5}

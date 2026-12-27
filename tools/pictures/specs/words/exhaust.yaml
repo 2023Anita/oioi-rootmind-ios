@@ -1,0 +1,11 @@
+id: exhaust
+kind: word
+root: haust
+chain: 抽干 → 耗尽 → 耗尽；使疲惫；废气
+idea: 人一勺勺把罐子舀空，自己累得瘫坐在地上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 45]]}
+  - {type: jug, at: [420, 410], scale: 1.4, level: 0.0}
+  - {type: person, hip: [260, 420], face: right, mood: strain, hands: {r: [340, 440], l: [220, 440]}, feet: {l: [300, 466], r: [320, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: drops, pts: [[230, 280], [300, 270]], scale: 0.25}
+  - {type: bold_arrow, pts: [[520, 200], [520, 330]], width: 14, col: red}

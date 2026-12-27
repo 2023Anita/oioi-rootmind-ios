@@ -1,0 +1,10 @@
+id: split
+kind: word
+chain: 一块大陆裂开分成几块 → 分裂；分开
+idea: 一块大陆中间裂开，两半往两边漂开
+items:
+  - {type: water, y: 120, x: [40, 560], rows: 12, gap: 34, col: sky}
+  - {type: poly, pts: [[80, 160], [270, 140], [240, 260], [280, 360], [230, 470], [100, 440]], fill: sage}
+  - {type: poly, pts: [[330, 150], [520, 170], [510, 430], [350, 460], [310, 360], [350, 260]], fill: sage}
+  - {type: bold_arrow, pts: [[200, 300], [70, 300]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[400, 300], [530, 300]], width: 14, col: red}

@@ -1,0 +1,12 @@
+id: emotion
+kind: word
+root: mov
+chain: 从心里涌出的波动 → 情绪
+idea: 一颗红心往外冒出波浪线，一边是笑脸，一边是哭脸
+items:
+  - {type: heart, at: [300, 320], r: 60, col: red}
+  - {type: arrow, pts: [[300, 230], [300, 140]], col: red, w: 5}
+  - {type: mask, at: [140, 200], scale: 0.8}
+  - {type: mask, at: [460, 200], scale: 0.8, sad: true}
+  - {type: sound, at: [360, 300], ang: 0, span: 60, n: 3}
+  - {type: sound, at: [240, 300], ang: 180, span: 60, n: 3}

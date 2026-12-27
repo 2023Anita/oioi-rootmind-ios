@@ -1,0 +1,13 @@
+id: basin
+kind: word
+chain: 四周高、中间低的一大片 → 盆地；流域；盆
+idea: 一圈群山围着中间一块低地，河流从四面汇入中间的大河
+items:
+  - {type: mountain, at: [120, 260], scale: 1.4}
+  - {type: mountain, at: [480, 260], scale: 1.4}
+  - {type: mountain, at: [300, 160], scale: 1.2}
+  - {type: poly, pts: [[100, 330], [500, 330], [440, 480], [160, 480]], fill: sage}
+  - {type: line, pts: [[150, 340], [260, 400], [300, 470]], w: 4, col: sky}
+  - {type: line, pts: [[450, 340], [340, 400], [300, 470]], w: 4, col: sky}
+  - {type: line, pts: [[300, 220], [300, 470]], w: 4, col: sky}
+  - {type: bowl, at: [300, 530], scale: 0.6}

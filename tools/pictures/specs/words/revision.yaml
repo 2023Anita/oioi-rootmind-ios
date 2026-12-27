@@ -1,0 +1,10 @@
+id: revision
+kind: word
+root: vis
+chain: 回头再看一遍 → 修订
+idea: 人回头看一遍稿子，用红笔把一行划掉重写
+items:
+  - {type: paper, at: [300, 300], scale: 2.0, lines: 5}
+  - {type: line, pts: [[230, 300], [370, 300]], w: 5, col: red}
+  - {type: pen, at: [410, 280], ang: 30}
+  - {type: bold_arrow, pts: [[140, 200], [100, 280], [140, 360]], width: 14, col: red}

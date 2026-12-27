@@ -1,0 +1,11 @@
+id: divine
+kind: word
+chain: 天上来的力量 → 不是凡人能有 → 神的；极好的
+idea: 厚云缝里射下金色光柱照在地上，小人仰头惊叹
+items:
+  - {type: cloud, at: [300, 110], scale: 2.4}
+  - {type: wash, pts: [[260, 160], [340, 160], [430, 470], [170, 470]], col: gold, opacity: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 400], scale: 0.65, face: front, look: -10, mood: surprise, hands: {l: [250, 330], r: [350, 330]}, feet: {l: [285, 468], r: [315, 468]}, scarf: red}
+  - {type: star, at: [160, 260], r: 14, col: gold}
+  - {type: star, at: [450, 250], r: 16, col: gold}

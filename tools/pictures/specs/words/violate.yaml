@@ -1,0 +1,11 @@
+id: violate
+kind: word
+root: viol
+chain: 用强力冲破 → 违反；侵犯
+idea: 人一拳打破了围栏冲进去，栏杆断成两截
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[350, 50]]}
+  - {type: fence, at: [300, 400], scale: 1.2, n: 6}
+  - {type: line, pts: [[280, 380], [320, 420]], w: 6, col: red, smooth: false}
+  - {type: person, name: p, hip: [380, 356], lean: -20, face: left, mood: angry, hands: {l: [300, 380]}, feet: {l: [358, 466], r: [402, 466]}, scarf: red}
+  - {type: effort, at: [300, 380], r: 30, angles: [-150, 150, 180], len: 16, col: red}

@@ -1,0 +1,11 @@
+id: handful
+kind: word
+chain: 一只手抓起的那么一小把 → 一把；少数
+idea: 一只手捧着一小把豆子，地上是一大堆
+items:
+  - {type: pile, at: [180, 420], scale: 1.6}
+  - {type: hand, at: [400, 300], scale: 1.6, ang: -10, curl: 0.3}
+  - {type: ball, at: [380, 250], r: 12, col: gold}
+  - {type: ball, at: [405, 245], r: 12, col: gold}
+  - {type: ball, at: [395, 225], r: 12, col: gold}
+  - {type: dashes, pts: [[260, 360], [340, 280]], w: 2, head: 10, col: red}

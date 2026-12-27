@@ -1,0 +1,11 @@
+id: quantitative
+kind: word
+root: quant
+chain: 量出多少 → 用尺子量 → 定量的
+idea: 人拿尺子量一只箱子的高度，旁边温度计也在量
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: box, at: [260, 330], size: [120, 140], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: ruler, at: [220, 400], ang: 90}
+  - {type: thermometer, at: [470, 380], scale: 0.8, level: 0.5}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: think, feet: {l: [112.0, 466], r: [148.0, 466]}, hands: {r: [214, 340]}, scarf: red}

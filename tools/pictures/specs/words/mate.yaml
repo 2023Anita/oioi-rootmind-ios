@@ -1,0 +1,10 @@
+id: mate
+kind: word
+chain: 春夜池塘边找对象的青蛙 → 伴侣；配偶
+idea: 两只鸟面对面站在枝头，中间一颗红心
+items:
+  - {type: line, pts: [[60, 380], [540, 360]], w: 8, col: ink}
+  - {type: owl, at: [220, 310], scale: 0.9}
+  - {type: owl, at: [380, 305], scale: 0.8, flip: true}
+  - {type: heart, at: [300, 200], r: 30}
+  - {type: moon, at: [500, 100], scale: 0.5}

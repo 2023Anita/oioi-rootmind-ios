@@ -1,0 +1,11 @@
+id: declare
+kind: word
+root: clar
+chain: 彻底说清楚 → 宣布；申报
+idea: 人站在台上举着喇叭大声宣布
+items:
+  - {type: box, at: [140, 380], size: [180, 90], depth: 26}
+  - {type: person, name: p, hip: [230, 268], face: right, mood: calm, hands: {r: [300, 260]}, feet: {l: [204, 376], r: [256, 376]}, scarf: red}
+  - {type: megaphone, at: [330, 250], scale: 0.8}
+  - {type: sound, at: [380, 250], ang: 0, span: 80, n: 3, r0: 30, step: 24}
+  - {type: ground, y: 470, x: [40, 560]}

@@ -1,0 +1,10 @@
+id: linguistic
+kind: word
+root: lingu
+chain: 研究语言的 → 语言的；语言学的
+idea: 放大镜对着几个形状不同的说话泡细看
+items:
+  - {type: bubble, at: [150, 160], rx: 70, ry: 46, kind: speech, fill: gold, dots: [[132, 160], [150, 160], [168, 160]]}
+  - {type: bubble, at: [420, 160], rx: 70, ry: 46, kind: speech, fill: sky}
+  - {type: bubble, at: [280, 400], rx: 80, ry: 50, kind: speech, fill: red, dots: [[260, 400], [300, 400]]}
+  - {type: magnifier, at: [310, 260], scale: 1.4}

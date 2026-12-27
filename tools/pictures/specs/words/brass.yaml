@@ -1,0 +1,9 @@
+id: brass
+kind: word
+chain: 铜加锌的黄亮金属 → 做成号 → 黄铜；铜管乐器
+idea: 一只金灿灿的大号和一只铜铃摆在一起，闪着光
+items:
+  - {type: trumpet, at: [260, 260], scale: 2.6}
+  - {type: bell, at: [430, 400], scale: 1.0}
+  - {type: effort, at: [390, 250], r: 50, angles: [-60, -20, 20], len: 16, col: gold}
+  - {type: note, at: [480, 160], scale: 0.6}

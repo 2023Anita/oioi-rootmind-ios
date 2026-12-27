@@ -1,0 +1,10 @@
+id: barrel
+kind: word
+chain: 装石油的大圆木桶 → 桶
+idea: 两只圆鼓鼓的大木桶，一只里流出黑色的油
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_barrel, at: [200, 380], scale: 1.6}
+  - {type: b96_barrel, at: [400, 400], scale: 1.2, ang: 0}
+  - {type: drops, pts: [[470, 430], [500, 460]], scale: 0.3, col: ink}
+  - {type: coin, at: [500, 260], scale: 0.7, stack: 3}

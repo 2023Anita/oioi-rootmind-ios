@@ -1,0 +1,13 @@
+id: detector
+kind: word
+root: tect
+chain: 揭开遮盖的东西 → 探测器
+idea: 天花板上的警报铃一闻到冒起的烟就大声响
+items:
+  - {type: line, pts: [[80, 80], [520, 80]], w: 5}
+  - {type: bell, at: [300, 140]}
+  - {type: sound, at: [300, 140], ang: 0, span: 60, n: 3, r0: 70, step: 24}
+  - {type: sound, at: [300, 140], ang: 180, span: 60, n: 3, r0: 70, step: 24}
+  - {type: cloud, at: [300, 300]}
+  - {type: fire, at: [300, 440], scale: 0.8}
+  - {type: bold_arrow, pts: [[450, 400], [450, 250]], width: 16, col: red}

@@ -1,0 +1,10 @@
+id: depressed
+kind: word
+root: press
+chain: 被压下去的 → 垂头丧气 → 沮丧的；萧条的
+idea: 一只大手从上面按着人的头，人弯腰垂头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: hand, at: [300, 120], scale: 1.2, ang: 180}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: sad, lean: 30, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [340, 410], r: [350, 420]}, scarf: red, curve: 14}
+  - {type: bold_arrow, pts: [[460, 120], [460, 300]], width: 20, col: red}

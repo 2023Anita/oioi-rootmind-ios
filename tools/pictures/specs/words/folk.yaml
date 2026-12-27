@@ -1,0 +1,10 @@
+id: folk
+kind: word
+chain: 村里人围坐唱老调 → 民间的；人们
+idea: 一群村民并排拍手唱歌，头顶飘着音符
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [300, 400], scale: 2.2, happy: true}
+  - {type: note, at: [180, 170], scale: 0.9}
+  - {type: note, at: [420, 150], scale: 0.9}
+  - {type: sound, at: [300, 250], ang: -90, span: 70, n: 3, r0: 40, step: 22}

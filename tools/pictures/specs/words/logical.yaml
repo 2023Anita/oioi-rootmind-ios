@@ -1,0 +1,13 @@
+id: logical
+kind: word
+root: log
+chain: 讲道理的 → 一步推一步 → 合逻辑的
+idea: 一排骨牌按顺序依次倒下，最后推亮一只灯泡
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: domino, at: [100, 400], scale: 0.8, ang: 60}
+  - {type: domino, at: [180, 400], scale: 0.8, ang: 40}
+  - {type: domino, at: [260, 400], scale: 0.8, ang: 20}
+  - {type: domino, at: [340, 400], scale: 0.8}
+  - {type: bulb, at: [460, 360], scale: 1.0, 'on': true}
+  - {type: bold_arrow, pts: [[100, 260], [380, 260]], width: 14, col: red}

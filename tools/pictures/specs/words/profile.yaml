@@ -1,0 +1,9 @@
+id: profile
+kind: word
+root: fil
+chain: 向前画出轮廓线 → 侧面像 → 简介；概况
+idea: 笔沿着一个侧脸画出红色轮廓线
+items:
+  - {type: profile_head, at: [280, 300], scale: 1.4}
+  - {type: dashes, pts: [[340, 150], [400, 210], [410, 300], [380, 360], [360, 440]], w: 3.5, col: red}
+  - {type: pen, at: [470, 380], scale: 1.6, ang: 30}

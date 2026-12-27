@@ -1,0 +1,11 @@
+id: flick
+kind: word
+chain: 手指轻轻一拨开关 → 灯全亮了 → 轻弹
+idea: 手指拨动墙上的开关，上方一排灯一下全亮
+items:
+  - {type: b98_switch, at: [300, 400], scale: 2.0}
+  - {type: hand, at: [400, 470], scale: 0.8, ang: -40}
+  - {type: bulb, at: [140, 150], scale: 0.9}
+  - {type: bulb, at: [300, 130], scale: 0.9}
+  - {type: bulb, at: [460, 150], scale: 0.9}
+  - {type: arrow, pts: [[300, 320], [300, 220]], col: red, w: 5}

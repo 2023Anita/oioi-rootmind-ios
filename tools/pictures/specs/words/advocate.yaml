@@ -1,0 +1,11 @@
+id: advocate
+kind: word
+root: voc
+chain: 朝着大家喊出支持 → 提倡；拥护者
+idea: 人对着人群大声喊，手指着身后的珊瑚礁
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: a, hip: [180, 356], face: right, mood: shout, hands: {r: [210, 230], l: [120, 300]}, feet: {l: [158, 466], r: [202, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: sound, at: [216, 236], ang: 0, span: 60, n: 3, r0: 26, step: 26}
+  - {type: crowd, at: [430, 400], scale: 1.4, n: 3}
+  - {type: tree, at: [70, 420], scale: 0.5, col: red}

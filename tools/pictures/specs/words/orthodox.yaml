@@ -1,0 +1,11 @@
+id: orthodox
+kind: word
+chain: 走大家公认的那条大路 → 正统的；传统的
+idea: 一条宽直大路上脚印密密，人沿着走，岔出的小路打红叉
+items:
+  - {type: path, near: [180, 420, 560], far: [300, 180]}
+  - {type: person, name: p, hip: [300, 396], face: right, mood: calm, scale: 0.7, feet: {l: [284.6, 470], r: [315.4, 470]}, scarf: red}
+  - {type: line, pts: [[180, 400], [90, 300], [60, 250]], w: 3}
+  - {type: line, pts: [[82, 282], [118, 318]], w: 6, col: red}
+  - {type: line, pts: [[118, 282], [82, 318]], w: 6, col: red}
+  - {type: footprints, pts: [[300, 540], [300, 300]], n: 5, scale: 0.5}

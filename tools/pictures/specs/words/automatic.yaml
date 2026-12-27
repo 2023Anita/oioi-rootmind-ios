@@ -1,0 +1,12 @@
+id: automatic
+kind: word
+root: automat
+chain: 自己会动 → 不用人管 → 自动的
+idea: 人走近，门自己滑开，门边齿轮在转
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [320, 200], size: [150, 260], open: 0.8}
+  - {type: gear, at: [300, 150], scale: 0.6}
+  - {type: motion, at: [300, 220], ang: -90, n: 2, len: 20, gap: 14}
+  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [200, 380]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
+  - {type: arrow, pts: [[360, 130], [440, 130]], col: red, w: 5}

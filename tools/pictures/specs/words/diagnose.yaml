@@ -1,0 +1,11 @@
+id: diagnose
+kind: word
+root: gno
+chain: 看透病情 → 查出什么病 → 诊断
+idea: 医生用放大镜照病人身上，照出里面的骨头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [400, 45]]}
+  - {type: person, hip: [400, 360], face: left, mood: sad, hands: {l: [366, 400], r: [434, 400]}, feet: {l: [370, 466], r: [430, 466]}}
+  - {type: spine, at: [400, 300], scale: 0.8}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: think, hands: {r: [260, 300], l: [140, 400]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: magnifier, at: [330, 290], scale: 1.4}

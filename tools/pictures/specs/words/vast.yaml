@@ -1,0 +1,14 @@
+id: vast
+kind: word
+root: vast
+chain: 空旷荒凉 → 一眼望不到边 → 巨大的；广阔的
+idea: 一望无际的沙漠，只有一个很小的人和一座小沙丘
+items:
+  - {type: wash, pts: [[66, 300], [534, 300], [534, 500], [66, 500]], col: gold, opacity: 0.35}
+  - {type: line, pts: [[40, 300], [560, 300]], w: 3}
+  - {type: line, pts: [[80, 400], [220, 380], [360, 400]], w: 2.4}
+  - {type: line, pts: [[260, 470], [420, 450], [540, 470]], w: 2.4}
+  - {type: person, hip: [300, 296], face: right, mood: calm, scale: 0.3, feet: {l: [293, 326], r: [307, 326]}, scarf: red}
+  - {type: sun, at: [470, 140], scale: 0.7}
+  - {type: arrow, pts: [[260, 230], [60, 230]], col: red, w: 5}
+  - {type: arrow, pts: [[340, 230], [540, 230]], col: red, w: 5}

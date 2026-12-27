@@ -1,0 +1,11 @@
+id: concrete
+kind: word
+root: cre
+chain: 长到一起变硬 → 混凝土；具体的
+idea: 人用铲子拌一槽泥浆，旁边砌好一面硬硬的砖墙
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[60, 420], [260, 420], [240, 470], [80, 470]], fill: ink}
+  - {type: person, name: p, hip: [170, 358], lean: 20, face: right, mood: calm, hands: {r: [220, 390], l: [210, 370]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: shovel, at: [220, 400], scale: 0.8, ang: -20}
+  - {type: blocks, at: [330, 470], size: [70, 40], cells: [[0, 0], [1, 0], [2, 0], [0.5, 1], [1.5, 1], [0, 2], [1, 2], [2, 2]], cols: [sky, ink]}

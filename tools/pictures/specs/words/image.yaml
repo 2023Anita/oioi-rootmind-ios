@@ -1,0 +1,11 @@
+id: image
+kind: word
+root: imit
+chain: 像 → 照出来的样子 → 形象；图像
+idea: 画框里画着一个人，旁边站着真人，样子一样
+items:
+  - {type: poly, pts: [[100, 140], [300, 140], [300, 380], [100, 380]], fill: paper}
+  - {type: line, pts: [[100, 140], [300, 140], [300, 380], [100, 380], [100, 140]], w: 6, smooth: false}
+  - {type: person, hip: [200, 290], face: front, mood: happy, hands: {l: [166, 330], r: [234, 330]}, feet: {l: [190, 370], r: [210, 370]}, scarf: red, scale: 0.7}
+  - {type: ground, y: 470, x: [340, 560], shadows: [[430, 45]]}
+  - {type: person, hip: [430, 360], face: front, mood: happy, hands: {l: [396, 400], r: [464, 400]}, feet: {l: [400, 466], r: [460, 466]}, scarf: red}

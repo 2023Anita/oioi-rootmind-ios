@@ -1,0 +1,13 @@
+id: nonsense
+kind: word
+root: sent
+chain: 没有意义 → 胡说；废话
+idea: 一人的话泡里满是乱麻一样的乱线，听的人一脸迷惑，红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: shout, feet: {l: [132.0, 466], r: [168.0, 466]}, scarf: red}
+  - {type: person, name: b, hip: [450, 364], face: left, mood: think, feet: {l: [432.0, 466], r: [468.0, 466]}}
+  - {type: bubble, at: [260, 160], rx: 110, ry: 70, kind: speech, fill: paper, tail: [180, 220]}
+  - {type: line, pts: [[180, 150], [230, 130], [210, 190], [280, 140], [250, 190], [330, 150], [300, 190]], w: 4}
+  - {type: line, pts: [[428, 118], [472, 162]], w: 8, col: red}
+  - {type: line, pts: [[472, 118], [428, 162]], w: 8, col: red}

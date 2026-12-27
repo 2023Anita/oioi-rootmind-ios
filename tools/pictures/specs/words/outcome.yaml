@@ -1,0 +1,8 @@
+id: outcome
+kind: word
+root: come
+chain: 出来的东西 → 结果
+idea: 蛋壳裂开，一只小鸡探出头来
+items:
+  - {type: egg, at: [300, 330], scale: 2.8, cracked: true}
+  - {type: bold_arrow, pts: [[300, 140], [300, 60]], width: 14, col: red}

@@ -1,0 +1,11 @@
+id: quest
+kind: word
+root: quest
+chain: 寻求 → 走远路去找 → 探索；追求
+idea: 人背着包沿着小路走向远处插旗的山顶
+items:
+  - {type: mountain, at: [420, 200], scale: 1.4, flag: true}
+  - {type: dashes, pts: [[230, 440], [320, 400], [380, 330]], w: 3, col: red, head: 14}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [180, 375], face: right, mood: calm, scale: 0.9, feet: {l: [163.8, 466], r: [196.2, 466]}, scarf: red}
+  - {type: sack, at: [150, 330], scale: 0.5}

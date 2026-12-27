@@ -1,0 +1,10 @@
+id: endless
+kind: word
+chain: 路一直伸到天边 → 望不到头 → 无尽的
+idea: 平原上一条笔直的路一直伸向地平线，路上一个小人
+items:
+  - {type: line, pts: [[40, 260], [560, 260]], w: 3}
+  - {type: path, near: [180, 420, 560], far: [300, 262]}
+  - {type: person, name: p, hip: [330, 490], scale: 0.5, face: back, mood: calm, hands: {l: [315, 505], r: [345, 505]}, feet: {l: [322, 541], r: [338, 541]}, scarf: red}
+  - {type: sun, at: [300, 250], scale: 0.5, half: true}
+  - {type: dashes, pts: [[300, 230], [300, 120]], w: 3, col: red, head: 12}

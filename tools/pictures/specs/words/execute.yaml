@@ -1,0 +1,12 @@
+id: execute
+kind: word
+root: sequ
+chain: 跟着计划做到底 → 执行；处决
+idea: 人一手拿着图纸，一手把最后一块积木照图搭上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: paper, at: [100, 260], scale: 0.7, lines: 3}
+  - {type: blocks, at: [280, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [0.5, 1], [1.5, 1]], cols: [gold]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: calm, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [340, 360], l: [130, 270]}, scarf: red}
+  - {type: blocks, at: [330, 370], size: [60, 44], cells: [[0, 0]], cols: [red]}
+  - {type: dashes, pts: [[364, 340], [364, 360]], w: 3, col: red, head: 14}

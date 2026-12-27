@@ -1,0 +1,11 @@
+id: mysterious
+kind: word
+root: myst
+chain: 像秘仪一样的 → 看不透 → 神秘的
+idea: 戴面具的人披着长衣站在月光下，身后烛光摇曳
+items:
+  - {type: moon, at: [460, 110], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: calm, feet: {l: [278, 466], r: [322, 466]}, dress: ink, hat: ink}
+  - {type: mask, at: [300, 240], scale: 0.45}
+  - {type: candle, at: [140, 400], scale: 0.9, glow: true}

@@ -1,0 +1,9 @@
+id: complexity
+kind: word
+root: plic
+chain: 折在一起 → 复杂性
+idea: 一座迷宫般弯弯绕绕的线路图，一个小人在入口
+items:
+  - {type: line, pts: [[80, 100], [520, 100], [520, 500], [80, 500], [80, 100]], w: 4, smooth: false}
+  - {type: line, pts: [[140, 160], [460, 160], [460, 440], [200, 440], [200, 220], [400, 220], [400, 380], [260, 380], [260, 280], [340, 280]], w: 4, smooth: false}
+  - {type: person, name: p, hip: [110, 463], face: right, mood: think, scale: 0.35, feet: {l: [102, 496], r: [118, 496]}, scarf: red}

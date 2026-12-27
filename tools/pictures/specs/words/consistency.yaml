@@ -1,0 +1,10 @@
+id: consistency
+kind: word
+root: sist
+chain: 站在一起不散 → 一致性；黏稠度
+idea: 一碗稠糊糊的粥，一根勺子直直插在里面不倒
+items:
+  - {type: ground, y: 440, x: [40, 560], shadows: []}
+  - {type: bowl, at: [300, 400], scale: 2.0, food: true}
+  - {type: line, pts: [[310, 380], [300, 160]], w: 8, col: gold}
+  - {type: bold_arrow, pts: [[480, 160], [480, 300]], width: 12, col: red}

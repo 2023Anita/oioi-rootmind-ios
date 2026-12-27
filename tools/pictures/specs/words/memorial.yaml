@@ -1,0 +1,11 @@
+id: memorial
+kind: word
+root: memor
+chain: 让人记住的东西 → 纪念碑 → 纪念的
+idea: 一座石碑前摆着花，红围巾的人低头静立
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 80]]}
+  - {type: tombstone, at: [340, 390], scale: 1.6}
+  - {type: flower, at: [260, 440], scale: 0.5}
+  - {type: flower, at: [420, 440], scale: 0.5}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: sad, feet: {l: [108, 466], r: [152, 466]}, scarf: red, look: 20}

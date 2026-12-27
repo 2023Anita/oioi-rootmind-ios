@@ -1,0 +1,12 @@
+id: distort
+kind: word
+root: tort
+chain: 往两边拧歪 → 变形 → 扭曲
+idea: 镜子里人的样子被拧成弯弯扭扭的形状
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: surprise, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: mirror, at: [400, 320], scale: 1.4}
+  - {type: line, pts: [[400, 240], [380, 280], [420, 320], [380, 360], [410, 400]], w: 5, col: red}
+  - {type: ball, at: [410, 215], r: 16, col: red}
+  - {type: arrow, pts: [[110, 160], [70, 200], [80, 250]], col: red, w: 5}

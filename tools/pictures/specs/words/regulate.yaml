@@ -1,0 +1,12 @@
+id: regulate
+kind: word
+root: reg
+chain: 使合规则 → 拧阀门控制 → 调节；管理
+idea: 人转动水管上的阀门轮，水滴变得均匀
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[60, 260], [540, 260]], w: 14, col: sky}
+  - {type: helm, at: [300, 200], scale: 0.8}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: calm, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [270, 180], l: [276, 210]}, scarf: red}
+  - {type: drops, at: [0, 0], pts: [[520, 300], [520, 350], [520, 400]], scale: 0.3}
+  - {type: orbit, at: [300, 200], rx: 80, ry: 80, a0: 200, a1: 330, w: 4, col: red}

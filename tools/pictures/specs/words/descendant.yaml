@@ -1,0 +1,14 @@
+id: descendant
+kind: word
+root: scend
+chain: 往下传的人 → 后代
+idea: 白胡子老人在上，下面是他的儿子，再下面是小孙子，红箭头一路向下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: g, hip: [140, 176], face: right, mood: happy, scale: 0.7, feet: {l: [127.4, 246], r: [152.6, 246]}, beard: true}
+  - {type: line, pts: [[90, 250], [190, 250]], w: 4, col: ink}
+  - {type: person, name: f, hip: [300, 286], face: right, mood: happy, scale: 0.7, feet: {l: [287.4, 356], r: [312.6, 356]}}
+  - {type: line, pts: [[250, 360], [350, 360]], w: 4, col: ink}
+  - {type: person, name: p, hip: [460, 406], face: right, mood: happy, scale: 0.6, feet: {l: [449.2, 466], r: [470.8, 466]}, scarf: red}
+  - {type: dashes, pts: [[190, 200], [260, 270]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[350, 310], [420, 380]], w: 3, col: red, head: 14}

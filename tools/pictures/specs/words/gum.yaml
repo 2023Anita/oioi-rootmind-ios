@@ -1,0 +1,9 @@
+id: gum
+kind: word
+chain: 包着牙根的那圈肉 → 牙龈；口香糖
+idea: 一颗牙下面红色的牙龈，牙刷沿牙龈线轻刷
+items:
+  - {type: b98_tooth, at: [260, 320], scale: 3.6}
+  - {type: line, pts: [[380, 380], [540, 280]], w: 8, col: sky}
+  - {type: poly, pts: [[350, 360], [400, 330], [410, 350], [360, 380]], fill: paper}
+  - {type: arrow, pts: [[200, 480], [320, 480]], col: red, w: 5}

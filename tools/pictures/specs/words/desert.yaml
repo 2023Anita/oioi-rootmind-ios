@@ -1,0 +1,10 @@
+id: desert
+kind: word
+root: sert
+chain: 断开不连 → 被丢下的荒地 → 沙漠；抛弃
+idea: 烈日下的沙丘上一截断开的锁链，一串脚印走远了
+items:
+  - {type: sun, at: [460, 120], scale: 0.9}
+  - {type: poly, pts: [[40, 400], [180, 340], [320, 390], [440, 330], [560, 380], [560, 560], [40, 560]], fill: gold}
+  - {type: chain, at: [0, 0], a: [160, 420], b: [300, 440], n: 5, broken: true}
+  - {type: footprints, at: [0, 0], pts: [[330, 460], [520, 440]], n: 4, scale: 0.5, gap: 8}

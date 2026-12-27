@@ -1,0 +1,12 @@
+id: adoption
+kind: word
+root: opt
+chain: 选来归自己 → 收养；采用
+idea: 大人和孩子手牵手走向小屋，屋顶一颗红心
+items:
+  - {type: house, at: [450, 470], scale: 1.4}
+  - {type: heart, at: [450, 250], r: 22, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: happy, hands: {r: [230, 370]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
+  - {type: person, name: c, hip: [260, 406], face: right, mood: happy, scale: 0.6, hands: {l: [230, 370]}, feet: {l: [247, 466], r: [273, 466]}}
+  - {type: arrow, pts: [[300, 320], [360, 320]], col: red, w: 5}

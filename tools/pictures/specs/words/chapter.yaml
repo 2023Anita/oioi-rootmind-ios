@@ -1,0 +1,8 @@
+id: chapter
+kind: word
+root: capit
+chain: 一段的开头 → 书里分出的一章 → 章；篇章
+idea: 打开的书，一条红色书签夹在新一章开头
+items:
+  - {type: book, at: [300, 320], scale: 3.0}
+  - {type: line, pts: [[300, 200], [300, 470]], w: 8, col: red}

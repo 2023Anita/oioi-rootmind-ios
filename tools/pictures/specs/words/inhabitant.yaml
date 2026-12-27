@@ -1,0 +1,12 @@
+id: inhabitant
+kind: word
+root: hab
+chain: 住在里面的人 → 居民；栖息者
+idea: 几座房子门口各站着一个人，是这里的居民
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [150, 470], scale: 1.6}
+  - {type: house, at: [420, 470], scale: 1.6}
+  - {type: person, hip: [150, 402], face: front, mood: happy, hands: {l: [116, 442], r: [184, 442]}, feet: {l: [120, 508], r: [180, 508]}, scarf: red, scale: 0.6}
+  - {type: person, hip: [420, 402], face: front, mood: happy, hands: {l: [386, 442], r: [454, 442]}, feet: {l: [390, 508], r: [450, 508]}, scale: 0.6}
+  - {type: pin, at: [290, 200], scale: 0.6}

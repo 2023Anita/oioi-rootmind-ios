@@ -1,0 +1,16 @@
+id: confer
+kind: word
+root: fer
+chain: 拿到一起 → 凑在一块商量 → 商讨；授予
+idea: 两人围着桌子，把各自的纸放到一起，头上一个共同的想法泡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45], [450, 45]]}
+  - {type: box, at: [220, 340], size: [160, 26], depth: 10, faces: {front: gold, top: gold}}
+  - {type: line, pts: [[240, 366], [240, 470]], w: 5}
+  - {type: line, pts: [[360, 366], [360, 470]], w: 5}
+  - {type: person, hip: [150, 360], face: right, mood: think, hands: {r: [260, 320], l: [120, 400]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: person, hip: [450, 360], face: left, mood: think, hands: {l: [340, 320], r: [480, 400]}, feet: {l: [420, 466], r: [480, 466]}}
+  - {type: paper, at: [275, 316], scale: 0.5, lines: 2}
+  - {type: paper, at: [325, 316], scale: 0.5, lines: 2}
+  - {type: bubble, at: [300, 140], rx: 70, ry: 46, kind: thought, fill: gold, tail: [300, 210]}
+  - {type: bulb, at: [300, 140], scale: 0.5}

@@ -1,0 +1,14 @@
+id: nursery
+kind: word
+root: nutr
+chain: 喂养的地方 → 托儿所；苗圃
+idea: 一排小苗整整齐齐，红围巾的人提壶给它们浇水
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [260, 440], scale: 0.6}
+  - {type: sprout, at: [340, 440], scale: 0.6}
+  - {type: sprout, at: [420, 440], scale: 0.6}
+  - {type: sprout, at: [500, 440], scale: 0.6}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: happy, hands: {r: [210, 300]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: jug, at: [240, 290], scale: 0.6, ang: 40}
+  - {type: drops, pts: [[270, 330], [280, 370]], scale: 0.2}

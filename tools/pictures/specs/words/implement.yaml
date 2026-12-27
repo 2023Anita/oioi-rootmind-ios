@@ -1,0 +1,12 @@
+id: implement
+kind: word
+root: ple
+chain: 把计划填进去做 → 实施；工具
+idea: 人拿着图纸，抡起锤子一钉一钉把它变成真的小屋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper, at: [120, 250], scale: 0.8, lines: 3}
+  - {type: person, name: p, hip: [230, 364], face: right, mood: strain, hands: {r: [300, 280]}, feet: {l: [208, 466], r: [252, 466]}, scarf: red}
+  - {type: hammer, at: [325, 259], scale: 0.8, ang: 50}
+  - {type: house, at: [430, 470], scale: 1.2}
+  - {type: arrow, pts: [[170, 190], [230, 190]], col: red, w: 5}

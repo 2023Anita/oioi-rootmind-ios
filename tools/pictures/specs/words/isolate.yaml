@@ -1,0 +1,13 @@
+id: isolate
+kind: word
+root: insul
+chain: 使成孤岛 → 单独隔开 → 隔离；孤立
+idea: 一个红球被一圈栅栏隔开，其余的球在远处，红箭头拉开
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: ball, at: [120, 440], r: 26, col: gold}
+  - {type: ball, at: [180, 440], r: 26, col: gold}
+  - {type: ball, at: [150, 400], r: 26, col: gold}
+  - {type: fence, at: [420, 470], scale: 1.0, n: 6, gap: 28}
+  - {type: ball, at: [420, 400], r: 30, col: red}
+  - {type: bold_arrow, pts: [[220, 300], [340, 300]], width: 16, col: red}

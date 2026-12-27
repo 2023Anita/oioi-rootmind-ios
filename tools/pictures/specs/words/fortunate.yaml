@@ -1,0 +1,12 @@
+id: fortunate
+kind: word
+root: fortun
+chain: 有运气的 → 好事正好落到头上 → 幸运的
+idea: 天上掉下一枚金币，正好落进人张开的手里，旁边星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: front, mood: happy, hands: {l: [250, 230], r: [350, 230]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: coin_face, at: [300, 190], scale: 0.5}
+  - {type: dashes, pts: [[330, 60], [300, 160]], w: 3, head: 12}
+  - {type: star, at: [420, 120], r: 20, col: gold}
+  - {type: star, at: [180, 150], r: 14, col: gold}

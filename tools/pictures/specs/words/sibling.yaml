@@ -1,0 +1,9 @@
+id: sibling
+kind: word
+chain: 同一对爸妈生的孩子 → 兄弟姐妹
+idea: 一高一矮两个孩子手拉手，长得很像，系着同样的红围巾
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [240, 380], scale: 0.85, face: front, mood: happy, hands: {l: [200, 400], r: [295, 410]}, feet: {l: [220, 468], r: [260, 468]}, scarf: red}
+  - {type: person, name: b, hip: [350, 410], scale: 0.6, face: front, mood: happy, hands: {l: [300, 412], r: [380, 420]}, feet: {l: [340, 468], r: [362, 468]}, scarf: red}
+  - {type: heart, at: [300, 200], r: 20}

@@ -1,0 +1,13 @@
+id: dismiss
+kind: word
+root: mit
+chain: 分开送走 → 让大家散去 → 解散；打发
+idea: 教室门口，人们朝四面散开，红箭头向外
+items:
+  - {type: house, at: [300, 330], scale: 1.2}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 30], [480, 30]]}
+  - {type: person, name: a, hip: [120, 396], face: left, mood: happy, scale: 0.7, lean: -15, feet: {l: [105, 466], r: [135, 466]}}
+  - {type: person, name: b, hip: [480, 396], face: right, mood: happy, scale: 0.7, lean: 15, feet: {l: [465, 466], r: [495, 466]}}
+  - {type: person, name: p, hip: [300, 406], face: front, mood: calm, scale: 0.6, feet: {l: [287, 466], r: [313, 466]}, scarf: red}
+  - {type: arrow, pts: [[240, 420], [180, 420]], col: red, w: 5}
+  - {type: arrow, pts: [[360, 420], [420, 420]], col: red, w: 5}

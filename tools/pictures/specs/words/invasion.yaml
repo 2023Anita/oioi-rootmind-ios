@@ -1,0 +1,13 @@
+id: invasion
+kind: word
+root: vad
+chain: 走进别人家 → 闯入 → 入侵
+idea: 天刚亮，一队士兵举盾登上海岛，红箭头往岛里冲
+items:
+  - {type: wash, pts: [[66, 400], [534, 400], [534, 500], [66, 500]], col: sky, opacity: 0.35}
+  - {type: island, at: [390, 395], scale: 1.3}
+  - {type: boat, at: [150, 390], scale: 0.9}
+  - {type: sun, at: [80, 150], scale: 0.6, half: true}
+  - {type: shield, at: [250, 330], scale: 0.5}
+  - {type: shield, at: [300, 320], scale: 0.5}
+  - {type: bold_arrow, pts: [[200, 230], [380, 260]], width: 22, col: red}

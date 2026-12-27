@@ -1,0 +1,7 @@
+id: jaw
+kind: word
+chain: 嘴上下两块能张合的骨头 → 颌；下巴
+idea: 一张大开的鲨鱼嘴，上下两排尖牙，下颌用红圈标出
+items:
+  - {type: b97_jaws, at: [300, 300], scale: 3.0}
+  - {type: ringshape, at: [380, 400], r: 60, col: red}

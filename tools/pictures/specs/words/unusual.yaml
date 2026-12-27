@@ -1,0 +1,13 @@
+id: unusual
+kind: word
+root: us
+chain: 不常用的 → 不寻常的
+idea: 炎热沙漠里的仙人掌上落着雪
+items:
+  - {type: wash, pts: [[66, 380], [534, 380], [534, 500], [66, 500]], col: gold, opacity: 0.4}
+  - {type: line, pts: [[40, 380], [560, 380]], w: 3}
+  - {type: sun, at: [120, 110], scale: 0.8}
+  - {type: cloud, at: [400, 120], scale: 1.2}
+  - {type: star_sky, pts: [[340, 220], [420, 200], [460, 260], [380, 280]], r: 8, col: sky}
+  - {type: sprout, at: [400, 360], scale: 1.4, stage: 2, seed: false}
+  - {type: mountain, at: [200, 360], scale: 0.5}

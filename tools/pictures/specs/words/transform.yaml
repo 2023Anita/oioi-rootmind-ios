@@ -1,0 +1,11 @@
+id: transform
+kind: word
+root: form
+chain: 改变形状 → 变成另一样东西 → 改变；转化
+idea: 一根木头经过红色大箭头，变成了一把椅子
+items:
+  - {type: ground, y: 450, x: [40, 560], shadows: [[150, 45], [440, 45]]}
+  - {type: log, at: [140, 410], scale: 1.4}
+  - {type: bold_arrow, pts: [[220, 330], [300, 280], [380, 330]], width: 22, col: red}
+  - {type: chair, at: [440, 380], scale: 1.6}
+  - {type: star, at: [520, 250], r: 14, col: gold}

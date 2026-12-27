@@ -1,0 +1,11 @@
+id: subsequent
+kind: word
+root: sequ
+chain: 跟在后面来的 → 随后的
+idea: 闪电先劈下来，紧接着雷声的声波跟着传开
+items:
+  - {type: cloud, at: [200, 130], scale: 1.2, dark: true}
+  - {type: bolt, at: [200, 270]}
+  - {type: sound, at: [330, 200], ang: 0, span: 60, n: 4}
+  - {type: bold_arrow, pts: [[240, 420], [420, 420]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

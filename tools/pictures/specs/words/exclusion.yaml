@@ -1,0 +1,10 @@
+id: exclusion
+kind: word
+root: clud
+chain: 关到外面去 → 排除
+idea: 一圈人手拉手，一个人被推到圈外，红箭头向外
+items:
+  - {type: orbit, at: [260, 380], rx: 160, ry: 60, a0: 0, a1: 360}
+  - {type: crowd, at: [260, 380], scale: 0.96, n: 4, rows: 1}
+  - {type: person, name: p, hip: [500, 380], face: left, mood: sad, scale: 0.8, feet: {l: [479, 466], r: [521, 466]}}
+  - {type: bold_arrow, pts: [[380, 300], [460, 260]], width: 14, col: red}

@@ -1,0 +1,12 @@
+id: speculation
+kind: word
+root: spect
+chain: 反复观望 → 猜一猜 → 推测；投机
+idea: 人望着远处的天边琢磨，头上的想法泡里一边太阳一边下雨
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: think, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [200, 230]}, scarf: red}
+  - {type: bubble, at: [380, 160], rx: 120, ry: 70, kind: thought, fill: paper, tail: [220, 220]}
+  - {type: sun, at: [330, 160], scale: 0.4}
+  - {type: cloud, at: [430, 160], scale: 0.4, rain: true}
+  - {type: line, pts: [[380, 110], [380, 210]], w: 3, col: ink}

@@ -1,0 +1,10 @@
+id: nominal
+kind: word
+root: nom
+chain: 只有名字的 → 有名无实 → 名义上的；很少的
+idea: 小个子戴着大王冠，手里却只有一枚小小的钱币
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 396], face: front, mood: surprise, scale: 0.7, hands: {l: [250, 390], r: [350, 370]}, feet: {l: [285, 466], r: [315, 466]}, scarf: red}
+  - {type: crown, at: [300, 284], scale: 0.55}
+  - {type: coin, at: [356, 372], scale: 0.3}

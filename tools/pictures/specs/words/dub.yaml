@@ -1,0 +1,12 @@
+id: dub
+kind: word
+chain: 给屏幕里的人配上声音 → 配音；起绰号
+idea: 电视里的人张嘴，旁边的人对着话筒替他说话
+items:
+  - {type: b98_tv, at: [180, 280], scale: 2.0}
+  - {type: profile_head, at: [180, 270], scale: 0.5}
+  - {type: person, name: p, hip: [440, 360], face: left, mood: shout, hands: {l: [380, 270]}, feet: {l: [462.0, 466], r: [418.0, 466]}, scarf: red}
+  - {type: line, pts: [[370, 300], [370, 466]], w: 4}
+  - {type: ringshape, at: [370, 290], r: 14, fill: ink, opacity: 0.6}
+  - {type: sound, at: [350, 250], ang: 180, span: 40, n: 3}
+  - {type: ground, y: 470, x: [40, 560]}

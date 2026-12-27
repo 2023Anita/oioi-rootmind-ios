@@ -1,0 +1,14 @@
+id: paradigm
+kind: word
+chain: 地球绕太阳的新框架取代旧框架 → 范式；典范
+idea: 左边太阳绕地球的旧图打红叉，箭头指向右边地球绕太阳的新图
+items:
+  - {type: globe, at: [140, 300], scale: 0.6}
+  - {type: sun, at: [140, 210], scale: 0.4}
+  - {type: orbit, at: [140, 300], rx: 90, ry: 90, a0: 0, a1: 330}
+  - {type: line, pts: [[70, 230], [210, 370]], w: 7, col: red}
+  - {type: line, pts: [[210, 230], [70, 370]], w: 7, col: red}
+  - {type: bold_arrow, pts: [[250, 300], [330, 300]], width: 16, col: red}
+  - {type: sun, at: [460, 300], scale: 0.6}
+  - {type: globe, at: [460, 190], scale: 0.35}
+  - {type: orbit, at: [460, 300], rx: 110, ry: 110, a0: 280, a1: 600, col: red}

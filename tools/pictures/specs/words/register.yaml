@@ -1,0 +1,14 @@
+id: register
+kind: word
+root: gest
+chain: 带回来记下 → 登记；注册
+idea: 人在桌前的大本子上写下名字，另一人在旁边等
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [200, 330], size: [200, 24], depth: 10, faces: {front: gold, top: gold}}
+  - {type: line, pts: [[220, 354], [220, 470]], w: 5}
+  - {type: line, pts: [[380, 354], [380, 470]], w: 5}
+  - {type: book, at: [300, 310], scale: 1.0}
+  - {type: person, hip: [140, 360], face: right, mood: calm, hands: {r: [270, 310], l: [250, 320]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red, lean: 15}
+  - {type: pen, at: [280, 290], scale: 0.7, ang: 30}
+  - {type: person, hip: [470, 360], face: left, mood: calm, hands: {l: [436, 400], r: [504, 400]}, feet: {l: [440, 466], r: [500, 466]}}

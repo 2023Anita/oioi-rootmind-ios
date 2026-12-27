@@ -1,0 +1,10 @@
+id: slight
+kind: word
+chain: 温度计只高了一丁点 → 轻微的；怠慢
+idea: 人额头贴小纱布，温度计只比正常线高出一点点
+items:
+  - {type: thermometer, at: [380, 300], scale: 2.4, level: 0.55}
+  - {type: line, pts: [[340, 300], [420, 300]], w: 3}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: calm, hands: {r: [200, 240]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 300]}
+  - {type: arrow, pts: [[450, 290], [450, 270]], col: red, w: 4}

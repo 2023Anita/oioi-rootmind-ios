@@ -1,0 +1,20 @@
+id: foam
+kind: word
+chain: 肥皂一搓冒出一堆白泡 → 泡沫
+idea: 盆里的水上堆满白泡泡，两只手在里面搓
+items:
+  - {type: bowl, at: [300, 420], scale: 2.4, food: false}
+  - {type: ringshape, at: [200, 340], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [240, 350], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [280, 340], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [320, 350], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [360, 340], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [400, 350], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [200, 310], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [240, 320], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [280, 310], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [320, 320], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [360, 310], r: 20, fill: paper, opacity: 0.9}
+  - {type: ringshape, at: [400, 320], r: 20, fill: paper, opacity: 0.9}
+  - {type: hand, at: [160, 320], scale: 0.6, ang: 60}
+  - {type: hand, at: [440, 320], scale: 0.6, ang: -60, flip: true}

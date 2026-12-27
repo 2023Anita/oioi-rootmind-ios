@@ -1,0 +1,12 @@
+id: shield
+kind: word
+chain: 挡在前面护住自己 → 盾；保护
+idea: 人举着大盾，一排箭打在盾上纷纷落地
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: strain, hands: {r: [280, 300], l: [270, 320]}, feet: {l: [150, 466], r: [230, 466]}, scarf: red}
+  - {type: shield, at: [300, 300], scale: 1.4}
+  - {type: arrow, pts: [[540, 240], [390, 260]], w: 4}
+  - {type: arrow, pts: [[540, 320], [390, 320]], w: 4}
+  - {type: line, pts: [[380, 420], [420, 460]], w: 4}
+  - {type: effort, at: [370, 290], r: 30, angles: [-30, 0, 30], len: 14, col: red}

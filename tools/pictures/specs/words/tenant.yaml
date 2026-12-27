@@ -1,0 +1,12 @@
+id: tenant
+kind: word
+root: tain
+chain: 占着房子住的人 → 租户
+idea: 人拿着钥匙站在房子门口，把一枚硬币递给房东
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 120], [140, 40]]}
+  - {type: house, at: [400, 460], scale: 1.4}
+  - {type: person, name: p, hip: [260, 356], face: left, mood: happy, hands: {l: [200, 300], r: [300, 350]}, feet: {l: [238, 466], r: [282, 466]}, scarf: red}
+  - {type: key, at: [300, 360], scale: 0.4}
+  - {type: coin_face, at: [190, 290], scale: 0.4}
+  - {type: person, name: l, hip: [110, 367], face: right, mood: calm, scale: 0.9, hands: {r: [180, 300]}, feet: {l: [90, 466], r: [130, 466]}}

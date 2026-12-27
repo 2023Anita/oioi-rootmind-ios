@@ -1,0 +1,11 @@
+id: myth
+kind: word
+chain: 古老传说里会飞的神兽 → 神话；谬论
+idea: 一本打开的古书上，飞出一匹长翅膀的马，旁边一个问号状的红叉
+items:
+  - {type: book, at: [250, 420], scale: 1.6}
+  - {type: sheep, at: [300, 220], scale: 1.2}
+  - {type: b96_wing, at: [310, 190], scale: 1.0, ang: 30}
+  - {type: dashes, pts: [[250, 380], [280, 280]], w: 2}
+  - {type: cloud, at: [460, 140], scale: 0.7}
+  - {type: b96_cross_x, at: [480, 330], scale: 0.6}

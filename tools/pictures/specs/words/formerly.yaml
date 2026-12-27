@@ -1,0 +1,10 @@
+id: formerly
+kind: word
+chain: 从前住着国王 → 现在是博物馆 → 以前
+idea: 一座城堡，上方的回忆气泡里浮着王冠和沙漏
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [300, 380], scale: 2.0}
+  - {type: bubble, at: [300, 130], rx: 120, ry: 60, kind: thought, tail: [300, 240], fill: gold}
+  - {type: crown, at: [260, 130], scale: 0.7}
+  - {type: hourglass, at: [360, 130], scale: 0.5}

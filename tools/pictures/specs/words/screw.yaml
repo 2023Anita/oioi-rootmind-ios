@@ -1,0 +1,10 @@
+id: screw
+kind: word
+chain: 一圈圈拧进去 → 螺丝；拧
+idea: 一把螺丝刀把螺丝一圈圈拧进木板，旁边弧形箭头
+items:
+  - {type: poly, pts: [[80, 400], [520, 400], [520, 470], [80, 470]], fill: gold}
+  - {type: b97_screw, at: [300, 350], scale: 1.2}
+  - {type: line, pts: [[300, 270], [300, 160]], w: 8}
+  - {type: poly, pts: [[280, 60], [320, 60], [320, 160], [280, 160]], fill: red}
+  - {type: bold_arrow, pts: [[200, 210], [230, 160], [300, 140], [370, 160], [400, 210]], width: 14, col: red}

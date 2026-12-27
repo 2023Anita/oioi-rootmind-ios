@@ -1,0 +1,9 @@
+id: geographic
+kind: word
+root: graph
+chain: 描绘大地的 → 地理的
+idea: 放大镜对着地球仪看，地球上插着一枚定位针
+items:
+  - {type: globe, at: [280, 320], scale: 2.4}
+  - {type: pin, at: [250, 280], scale: 0.6}
+  - {type: magnifier, at: [420, 200], scale: 1.4}

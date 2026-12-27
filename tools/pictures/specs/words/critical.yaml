@@ -1,0 +1,10 @@
+id: critical
+kind: word
+root: crit
+chain: 分出生死的关头 → 关键的；批评的
+idea: 球停在尖尖的山顶上，往哪边滚都可能
+items:
+  - {type: poly, pts: [[60, 470], [300, 220], [540, 470]], fill: gold}
+  - {type: ball, at: [300, 192], r: 28, col: red}
+  - {type: bold_arrow, pts: [[250, 160], [150, 220]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[350, 160], [450, 220]], width: 12, col: red}

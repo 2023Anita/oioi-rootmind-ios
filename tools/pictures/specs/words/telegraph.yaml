@@ -1,0 +1,15 @@
+id: telegraph
+kind: word
+root: graph
+chain: 远距离写字 → 电报
+idea: 两根电线杆之间一根电线，一封信沿着线飞到很远的地方
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[100, 470], [100, 200]], w: 6}
+  - {type: line, pts: [[70, 210], [130, 210]], w: 5}
+  - {type: line, pts: [[500, 470], [500, 200]], w: 6}
+  - {type: line, pts: [[470, 210], [530, 210]], w: 5}
+  - {type: line, pts: [[100, 215], [300, 250], [500, 215]], w: 3}
+  - {type: envelope, at: [300, 200], scale: 0.7}
+  - {type: bold_arrow, pts: [[220, 150], [380, 150]], width: 14, col: red}
+  - {type: bolt, at: [300, 300], scale: 0.4}

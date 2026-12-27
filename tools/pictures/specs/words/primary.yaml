@@ -1,0 +1,12 @@
+id: primary
+kind: word
+root: prim
+chain: 排在第一位 → 主要的；初级的
+idea: 三个人排成一队，最前面那人头上一颗金星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 40], [270, 30], [160, 30]]}
+  - {type: person, name: p, hip: [420, 364], face: right, mood: happy, feet: {l: [402.0, 466], r: [438.0, 466]}, scarf: red}
+  - {type: person, name: b, hip: [290, 380], face: right, mood: calm, scale: 0.85, feet: {l: [274.7, 466], r: [305.3, 466]}}
+  - {type: person, name: c, hip: [170, 396], face: right, mood: calm, scale: 0.7, feet: {l: [157.4, 466], r: [182.6, 466]}}
+  - {type: star, at: [420, 200], r: 20, col: gold}
+  - {type: bold_arrow, pts: [[300, 120], [480, 120]], width: 16, col: red}

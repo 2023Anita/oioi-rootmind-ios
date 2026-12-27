@@ -1,0 +1,12 @@
+id: dispute
+kind: word
+root: put
+chain: 各算各的 → 争得面红耳赤 → 争论；争端
+idea: 两个人生气地互相指着，各自头上的话泡撞在一起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [440, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: shout, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [250, 260]}, scarf: red}
+  - {type: person, name: b, hip: [440, 364], face: left, mood: shout, feet: {l: [422.0, 466], r: [458.0, 466]}, hands: {l: [350, 260]}}
+  - {type: bubble, at: [220, 140], rx: 70, ry: 44, kind: speech, fill: gold, tail: [180, 200]}
+  - {type: bubble, at: [380, 140], rx: 70, ry: 44, kind: speech, fill: sky, tail: [420, 200]}
+  - {type: effort, at: [300, 140], r: 20, angles: [-90, 90], len: 16, col: red}

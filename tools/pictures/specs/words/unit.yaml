@@ -1,0 +1,10 @@
+id: unit
+kind: word
+root: uni
+chain: 一个 → 计量的一份 → 单位；单元
+idea: 一把尺子上标出红色的一格，一个小方块正好占一格
+items:
+  - {type: ruler, at: [300, 380], scale: 3.0}
+  - {type: poly, pts: [[250, 360], [310, 360], [310, 400], [250, 400]], fill: red, opacity: 0.5}
+  - {type: box, at: [250, 250], size: [60, 60], depth: 14, faces: {front: gold}}
+  - {type: dashes, pts: [[280, 320], [280, 355]], w: 3, head: 10}

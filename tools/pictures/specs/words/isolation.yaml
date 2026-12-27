@@ -1,0 +1,9 @@
+id: isolation
+kind: word
+root: insul
+chain: 像孤岛 → 一个人被隔开 → 隔离；孤立
+idea: 茫茫大海中一座小岛，岛上一个人抱膝坐着
+items:
+  - {type: water, y: 380, x: [40, 560], rows: 5, col: sky, gap: 30}
+  - {type: island, at: [300, 380], scale: 1.8}
+  - {type: person, hip: [300, 300], face: right, mood: sad, hands: {r: [330, 290], l: [320, 300]}, feet: {l: [340, 336], r: [350, 336]}, scarf: red, bend: {l_leg: 1, r_leg: 1}, scale: 0.7}

@@ -1,0 +1,13 @@
+id: survey
+kind: word
+root: vis
+chain: 站在高处往下看 → 勘测 → 调查
+idea: 人站在山顶俯瞰下面的田地，手里拿着记录板
+items:
+  - {type: poly, pts: [[40, 470], [150, 230], [260, 470]], fill: gold, opacity: 0.6}
+  - {type: person, name: p, hip: [150, 162], face: right, mood: calm, scale: 0.6, hands: {r: [180, 160]}, feet: {l: [137, 226], r: [163, 226]}, bend: {r_arm: 1}, scarf: red}
+  - {type: sight, from: [170, 160], to: [420, 420], spread: 60, opacity: 0.25}
+  - {type: house, at: [380, 470], scale: 0.6}
+  - {type: house, at: [480, 470], scale: 0.6}
+  - {type: tree, at: [430, 440], scale: 0.4}
+  - {type: line, pts: [[40, 470], [560, 470]], w: 3}

@@ -1,0 +1,12 @@
+id: syndrome
+kind: word
+chain: 几种症状总是一起出现 → 综合征
+idea: 疲惫的人被虚线圈着，圈上挂着几种症状：沙漏、体温计、床和乌云
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], lean: 15, face: right, look: 25, mood: sad, hands: {r: [320, 420], l: [280, 420]}, feet: {l: [270, 466], r: [320, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: orbit, at: [300, 300], rx: 220, ry: 200, a0: 0, a1: 360, col: red}
+  - {type: hourglass, at: [110, 200], scale: 0.5}
+  - {type: thermometer, at: [490, 200], scale: 0.6, level: 0.8}
+  - {type: cloud, at: [300, 90], scale: 0.6, dark: true}
+  - {type: bed, at: [120, 430], scale: 0.7}

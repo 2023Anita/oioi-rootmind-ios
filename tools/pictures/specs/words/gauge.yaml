@@ -1,0 +1,8 @@
+id: gauge
+kind: word
+chain: 量雨的刻度筒 → 量规；测量；判断
+idea: 雨云下立着一个带刻度的量雨筒，接了一半水
+items:
+  - {type: cloud, at: [300, 100], scale: 1.2, rain: true}
+  - {type: b98_gauge, at: [300, 360], scale: 2.0, level: 0.45}
+  - {type: ground, y: 490, x: [40, 560]}

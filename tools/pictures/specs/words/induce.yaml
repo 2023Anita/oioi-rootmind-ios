@@ -1,0 +1,12 @@
+id: induce
+kind: word
+root: duc
+chain: 往里引 → 引起；诱导
+idea: 人举着一把青草，把羊引进围栏
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [420, 420], scale: 1.2}
+  - {type: sheep, at: [180, 420]}
+  - {type: person, name: p, hip: [330, 358], lean: -10, face: left, mood: calm, hands: {l: [250, 330]}, feet: {l: [304, 466], r: [356, 466]}, scarf: red}
+  - {type: grass, at: [245, 330], scale: 0.5}
+  - {type: bold_arrow, pts: [[180, 300], [300, 300]], width: 12, col: red}

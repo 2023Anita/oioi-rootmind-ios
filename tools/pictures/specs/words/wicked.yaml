@@ -1,0 +1,11 @@
+id: wicked
+kind: word
+chain: 坏心的人把孩子赶进黑森林 → 邪恶的
+idea: 皱眉的人指着黑森林，小孩低头往里走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [430, 300], scale: 1.8, col: ink}
+  - {type: tree, at: [520, 330], scale: 1.4, col: ink}
+  - {type: person, name: a, hip: [140, 360], face: right, mood: angry, hands: {r: [230, 270]}, feet: {l: [118.0, 466], r: [162.0, 466]}, hat: ink}
+  - {type: person, name: p, hip: [330, 397], face: right, mood: sad, scale: 0.65, feet: {l: [315.7, 466], r: [344.3, 466]}, scarf: red}
+  - {type: arrow, pts: [[260, 230], [380, 280]], col: red, w: 5}

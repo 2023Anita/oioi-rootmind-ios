@@ -1,0 +1,10 @@
+id: slightly
+kind: word
+chain: 只多了一点点 → 稍微
+idea: 冰块比水块稍微大一点，中间小红箭头只差一点
+items:
+  - {type: box, at: [100, 280], size: [150, 150], depth: 24, faces: {front: sky}}
+  - {type: box, at: [330, 270], size: [160, 160], depth: 24, faces: {front: paper}}
+  - {type: line, pts: [[330, 250], [490, 250]], w: 2, col: red}
+  - {type: line, pts: [[100, 260], [250, 260]], w: 2, col: red}
+  - {type: arrow, pts: [[495, 270], [495, 250]], col: red, w: 5}

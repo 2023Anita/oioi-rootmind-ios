@@ -1,0 +1,9 @@
+id: domination
+kind: word
+root: dom
+chain: 当主人统治 → 统治；支配
+idea: 一只大手罩在地球上方，把它按在掌下
+items:
+  - {type: globe, at: [300, 380], scale: 1.6}
+  - {type: hand, at: [300, 210], scale: 1.4, ang: 180, spread: 4}
+  - {type: bold_arrow, pts: [[470, 140], [470, 280]], width: 14, col: red}

@@ -1,0 +1,8 @@
+id: chin
+kind: word
+chain: 嘴下面突出来的那块 → 下巴
+idea: 一个大侧脸，嘴下方突出的下巴上沾着食物，红圈圈出
+items:
+  - {type: profile_head, at: [260, 280], scale: 2.0}
+  - {type: ringshape, at: [378, 395], r: 38, col: red}
+  - {type: drops, pts: [[380, 395], [368, 388]], scale: 0.18, col: gold}

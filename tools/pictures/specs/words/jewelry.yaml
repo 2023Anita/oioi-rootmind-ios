@@ -1,0 +1,15 @@
+id: jewelry
+kind: word
+root: jewel
+chain: 宝石做的 → 戴的首饰 → 珠宝
+idea: 一串珠子项链和一枚镶宝石的戒指放在一起
+items:
+  - {type: line, pts: [[150, 160], [180, 300], [300, 360], [420, 300], [450, 160]], w: 3}
+  - {type: ball, at: [170, 240], r: 12, col: gold}
+  - {type: ball, at: [210, 320], r: 12, col: gold}
+  - {type: ball, at: [260, 350], r: 12, col: gold}
+  - {type: ball, at: [340, 350], r: 12, col: gold}
+  - {type: ball, at: [390, 320], r: 12, col: gold}
+  - {type: ball, at: [430, 240], r: 12, col: gold}
+  - {type: gem, at: [300, 380], scale: 0.6}
+  - {type: rings, at: [300, 210], scale: 1.2}

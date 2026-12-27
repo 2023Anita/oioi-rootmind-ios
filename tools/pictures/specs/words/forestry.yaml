@@ -1,0 +1,13 @@
+id: forestry
+kind: word
+chain: 种树、管理树林 → 林业；林学
+idea: 人扶着刚种下的小树苗，身后是一排排整齐的树
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [280, 330], scale: 0.8}
+  - {type: tree, at: [360, 330], scale: 0.8}
+  - {type: tree, at: [440, 330], scale: 0.8}
+  - {type: tree, at: [520, 330], scale: 0.8}
+  - {type: sprout, at: [200, 440], scale: 0.8, stage: 2}
+  - {type: person, name: p, hip: [120, 360], face: right, mood: happy, lean: 20, hands: {r: [196, 420]}, feet: {l: [98.0, 466], r: [142.0, 466]}, scarf: red}
+  - {type: shovel, at: [80, 400], scale: 0.7, ang: -20}

@@ -1,0 +1,10 @@
+id: drain
+kind: word
+chain: 水打着旋往下流走 → 排水；耗尽
+idea: 一池水打着漩涡往中间的出水口流下去
+items:
+  - {type: wash, pts: [[80, 300], [300, 230], [520, 300], [300, 380]], col: sky, opacity: 0.55}
+  - {type: hole, at: [300, 305], scale: 0.8}
+  - {type: orbit, at: [300, 305], rx: 150, ry: 50, a0: 0, a1: 300}
+  - {type: orbit, at: [300, 305], rx: 90, ry: 30, a0: 90, a1: 380}
+  - {type: bold_arrow, pts: [[300, 360], [300, 520]], width: 18, col: red}

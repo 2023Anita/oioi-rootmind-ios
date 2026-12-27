@@ -1,0 +1,11 @@
+id: snatch
+kind: word
+chain: 一伸手抢了就跑 → 抢夺；一把抓
+idea: 人从另一个人手里一把抢过包，边跑边带速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [160, 360], face: right, mood: surprise, hands: {r: [230, 300], l: [120, 330]}, feet: {l: [138.0, 466], r: [182.0, 466]}}
+  - {type: person, name: p, hip: [380, 360], face: right, mood: angry, lean: 25, hands: {l: [290, 310], r: [460, 300]}, feet: {l: [320, 466], r: [430, 450]}, scarf: red}
+  - {type: b98_backpack, at: [280, 320], scale: 0.6, ang: -20}
+  - {type: motion, at: [250, 380], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[300, 230], [420, 230]], col: red, w: 5}

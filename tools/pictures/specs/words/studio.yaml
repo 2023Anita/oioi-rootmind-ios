@@ -1,0 +1,12 @@
+id: studio
+kind: word
+chain: 朝北开大窗的小屋 → 工作室；演播室
+idea: 画家在开着大窗的小屋里对着画架作画
+items:
+  - {type: poly, pts: [[80, 90], [520, 90], [520, 470], [80, 470]], fill: gold, opacity: 0.2}
+  - {type: poly, pts: [[110, 120], [260, 120], [260, 280], [110, 280]], fill: sky, opacity: 0.5}
+  - {type: line, pts: [[185, 120], [185, 280]], w: 4}
+  - {type: line, pts: [[110, 200], [260, 200]], w: 4}
+  - {type: easel, at: [380, 360], scale: 1.2}
+  - {type: person, name: p, hip: [250, 356], face: right, mood: think, hands: {r: [340, 330]}, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [80, 520], shadows: []}

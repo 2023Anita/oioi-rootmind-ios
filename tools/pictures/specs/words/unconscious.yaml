@@ -1,0 +1,11 @@
+id: unconscious
+kind: word
+root: sci
+chain: 不知道 → 失去知觉 → 无意识的；昏迷的
+idea: 人闭眼躺倒在地上，头上灯泡熄着，画个红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: person, name: p, hip: [220, 430], face: right, mood: sleep, lean: 90, feet: {l: [110, 466], r: [120, 456]}, hands: {l: [300, 460], r: [320, 456]}, scarf: red}
+  - {type: bulb, at: [420, 260], scale: 0.6, 'on': false}
+  - {type: line, pts: [[398, 138], [442, 182]], w: 8, col: red}
+  - {type: line, pts: [[442, 138], [398, 182]], w: 8, col: red}

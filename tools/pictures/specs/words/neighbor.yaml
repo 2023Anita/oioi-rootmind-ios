@@ -1,0 +1,11 @@
+id: neighbor
+kind: word
+chain: 隔着篱笆打招呼的隔壁人家 → 邻居
+idea: 两栋房子挨着，中间一道矮篱笆，两人隔着篱笆挥手
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [110, 470], scale: 0.9}
+  - {type: house, at: [490, 470], scale: 0.9}
+  - {type: fence, at: [300, 440], scale: 0.8}
+  - {type: person, name: a, hip: [230, 360], face: right, mood: happy, scale: 0.85, hands: {r: [260, 240], l: [210, 400]}, feet: {l: [215, 466], r: [250, 466]}, scarf: red}
+  - {type: person, name: b, hip: [370, 360], face: left, mood: happy, scale: 0.85, hands: {l: [340, 240], r: [390, 400]}, feet: {l: [350, 466], r: [385, 466]}}

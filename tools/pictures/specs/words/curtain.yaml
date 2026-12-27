@@ -1,0 +1,8 @@
+id: curtain
+kind: word
+chain: 舞台前垂下的大布 → 窗帘；幕
+idea: 一幅厚重的红幕正被拉开，后面露出窗户
+items:
+  - {type: b96_window, at: [300, 280], scale: 2.4}
+  - {type: curtain, at: [160, 280], scale: 1.6, open: 0.2}
+  - {type: bold_arrow, pts: [[330, 500], [130, 500]], width: 16, col: red}

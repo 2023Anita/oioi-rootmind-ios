@@ -1,0 +1,12 @@
+id: material
+kind: word
+chain: 做东西用的料子 → 材料；物质
+idea: 一块木头、一块石头、一卷布和一块铁板，工匠拿起其中一块
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: log, at: [270, 450], scale: 0.6}
+  - {type: stone, at: [370, 445], r: 24}
+  - {type: spool, at: [460, 430], scale: 0.6}
+  - {type: poly, pts: [[300, 360], [380, 350], [390, 380], [310, 390]], fill: sky, opacity: 0.7}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: think, hands: {r: [230, 330]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: hammer, at: [240, 320], scale: 0.5, ang: 30}

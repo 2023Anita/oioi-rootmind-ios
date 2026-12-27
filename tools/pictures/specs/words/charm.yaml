@@ -1,0 +1,13 @@
+id: charm
+kind: word
+chain: 让人一见就喜欢 → 魅力；吸引
+idea: 老街窄巷里小店门口摆满花，路人停下脚步笑着看，心飘起来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [150, 470], scale: 1.1}
+  - {type: house, at: [400, 470], scale: 1.3}
+  - {type: flower, at: [250, 440], scale: 0.5}
+  - {type: flower, at: [520, 440], scale: 0.5}
+  - {type: person, name: p, hip: [290, 380], scale: 0.85, face: right, look: -10, mood: happy, hands: {r: [320, 390], l: [270, 400]}, feet: {l: [270, 468], r: [310, 468]}, scarf: red}
+  - {type: heart, at: [300, 170], r: 20}
+  - {type: heart, at: [340, 120], r: 14}

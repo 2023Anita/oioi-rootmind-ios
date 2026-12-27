@@ -1,0 +1,11 @@
+id: emperor
+kind: word
+chain: 戴龙袍王冠坐在宝座上的人 → 皇帝
+idea: 戴王冠的人坐在高背宝座上，手持权杖，下面跪着臣子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [300, 400], scale: 1.6}
+  - {type: person, name: e, hip: [306, 360], face: right, mood: calm, beard: true, dress: gold, hands: {r: [360, 300], l: [270, 340]}, feet: {l: [360, 466], r: [370, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: crown, at: [312, 200], scale: 0.6}
+  - {type: cane, at: [362, 220], to: [362, 460]}
+  - {type: person, name: s, hip: [480, 414], lean: -30, face: left, mood: calm, scale: 0.7, feet: {l: [450, 466], r: [510, 466]}, bend: {l_leg: -1, r_leg: -1}, scarf: red}

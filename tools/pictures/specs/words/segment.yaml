@@ -1,0 +1,12 @@
+id: segment
+kind: word
+root: sect
+chain: 切下的一段 → 部分；段
+idea: 一根长木头被锯成几节，其中一节滚到旁边
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 160]]}
+  - {type: log, at: [160, 440], scale: 0.8}
+  - {type: log, at: [280, 440], scale: 0.8}
+  - {type: log, at: [400, 440], scale: 0.8}
+  - {type: log, at: [500, 300], scale: 0.7}
+  - {type: dashes, pts: [[400, 400], [490, 330]], w: 3, col: red, head: 14}

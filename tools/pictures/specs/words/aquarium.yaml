@@ -1,0 +1,13 @@
+id: aquarium
+kind: word
+chain: 大玻璃缸里养鱼给人看 → 水族馆；鱼缸
+idea: 巨大的玻璃水缸里鲨鱼和小鱼在游，前面孩子贴着玻璃看
+items:
+  - {type: poly, pts: [[60, 80], [540, 80], [540, 400], [60, 400]], fill: sky, opacity: 0.35}
+  - {type: fish, at: [300, 200], scale: 2.6, col: ink}
+  - {type: poly, pts: [[290, 160], [310, 120], [320, 165]], fill: ink, opacity: 0.5}
+  - {type: fish, at: [140, 320], scale: 0.6, col: gold}
+  - {type: fish, at: [450, 330], scale: 0.6}
+  - {type: b98_coral, at: [480, 360], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [250, 392], face: back, mood: surprise, scale: 0.7, hands: {l: [230, 380], r: [270, 380]}, feet: {l: [234.6, 466], r: [265.4, 466]}, scarf: red}

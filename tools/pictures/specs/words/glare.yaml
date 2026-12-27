@@ -1,0 +1,11 @@
+id: glare
+kind: word
+chain: 雪地反射刺眼的强光 → 强光；怒视
+idea: 太阳照在雪坡上，强光反射到人脸上，人眯眼抬手挡
+items:
+  - {type: sun, at: [480, 100]}
+  - {type: poly, pts: [[40, 420], [560, 300], [560, 540], [40, 540]], fill: sky, opacity: 0.15}
+  - {type: line, pts: [[40, 420], [560, 300]], w: 4}
+  - {type: arrow, pts: [[440, 140], [360, 360]], col: red, w: 5}
+  - {type: arrow, pts: [[360, 360], [240, 240]], col: red, w: 5}
+  - {type: person, name: p, hip: [160, 324], face: right, mood: strain, hands: {r: [200, 250]}, feet: {l: [138.0, 430], r: [182.0, 430]}, scarf: red}

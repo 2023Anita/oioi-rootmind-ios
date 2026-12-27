@@ -1,0 +1,11 @@
+id: pot
+kind: word
+root: pot
+chain: 陶罐 → 罐；锅；花盆
+idea: 一只陶罐架在火上冒着热气，旁边一只花盆种着花
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 60], [440, 40]]}
+  - {type: fire, at: [220, 430]}
+  - {type: pot, at: [220, 330], scale: 1.2, steam: true}
+  - {type: flower, at: [440, 380]}
+  - {type: pot, at: [440, 440], scale: 0.6, col: red}

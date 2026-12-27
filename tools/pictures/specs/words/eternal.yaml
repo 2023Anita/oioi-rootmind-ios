@@ -1,0 +1,8 @@
+id: eternal
+kind: word
+chain: 沙漏翻了又翻，永远不停 → 永恒的
+idea: 一个沙漏，外面红色箭头绕成一圈不断转
+items:
+  - {type: hourglass, at: [300, 300], scale: 2.4}
+  - {type: orbit, at: [300, 300], rx: 190, ry: 190, a0: 0, a1: 340, col: red}
+  - {type: star, at: [300, 70], r: 14, col: gold}

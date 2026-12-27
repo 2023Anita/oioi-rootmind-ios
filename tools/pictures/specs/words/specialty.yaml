@@ -1,0 +1,12 @@
+id: specialty
+kind: word
+root: spect
+chain: 特别的拿手样子 → 专长；特产
+idea: 厨师端出一盘拿手的面包，盘子上闪着金星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [320, 320], l: [312, 330]}, scarf: red, hat: paper}
+  - {type: bowl, at: [350, 320], scale: 0.8}
+  - {type: bread, at: [350, 290], scale: 0.6}
+  - {type: star, at: [360, 220], r: 22, col: gold}
+  - {type: star, at: [430, 260], r: 12, col: gold}

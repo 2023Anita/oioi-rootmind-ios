@@ -1,0 +1,11 @@
+id: fund
+kind: word
+root: fund
+chain: 底子 → 存下的本钱 → 基金；资金；资助
+idea: 一只罐子底下垫着厚厚的硬币，手又往里放一枚
+items:
+  - {type: jug, at: [300, 330], scale: 2.0, level: 0.0}
+  - {type: coin, at: [300, 400], scale: 1.2, stack: 4}
+  - {type: hand, at: [320, 110], scale: 0.9, ang: 180}
+  - {type: coin_face, at: [305, 190], scale: 0.35}
+  - {type: arrow, pts: [[380, 150], [380, 220]], col: red, w: 5}

@@ -1,0 +1,11 @@
+id: inclined
+kind: word
+root: clin
+chain: 向某边倾斜 → 倾向于…的
+idea: 人身子不自觉地斜向桌上的面包那边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 358], lean: 25, face: right, mood: happy, hands: {r: [330, 360]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: box, at: [330, 380], size: [150, 90], depth: 20}
+  - {type: bread, at: [400, 370], scale: 0.7}
+  - {type: bold_arrow, pts: [[140, 200], [330, 280]], width: 14, col: red}

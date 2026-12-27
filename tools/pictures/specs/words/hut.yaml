@@ -1,0 +1,9 @@
+id: hut
+kind: word
+chain: 树枝茅草搭的小屋 → 小屋
+idea: 树林边一座茅草顶的圆木小屋，门口站着人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_hut, at: [270, 470], scale: 2.2}
+  - {type: tree, at: [480, 330], scale: 1.0}
+  - {type: cloud, at: [120, 110], scale: 0.8, rain: true}

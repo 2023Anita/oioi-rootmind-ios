@@ -1,0 +1,11 @@
+id: integrate
+kind: word
+root: tact
+chain: 没缺口的整块 → 把缺的拼上 → 整合；融入
+idea: 一面砖墙缺了一块，一只手把红砖推进缺口，墙就完整了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: blocks, at: [150, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [3, 1], [0, 2], [1, 2], [2, 2], [3, 2]], cols: [gold, ink]}
+  - {type: box, at: [360, 200], size: [60, 44], depth: 14, faces: {front: red}}
+  - {type: hand, at: [470, 230], scale: 0.8, ang: -90, flip: true}
+  - {type: arrow, pts: [[350, 270], [300, 360]], col: red, w: 5}

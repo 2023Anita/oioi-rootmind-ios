@@ -1,0 +1,15 @@
+id: contradiction
+kind: word
+root: dict
+chain: 说反了 → 前后对不上 → 矛盾
+idea: 两个人背对着各说各的，一个说出太阳，一个说出月亮
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 358], face: left, mood: calm, hands: {l: [180, 300]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: person, name: p, hip: [380, 358], face: right, mood: calm, feet: {l: [354, 466], r: [406, 466]}}
+  - {type: bubble, at: [120, 160], rx: 60, ry: 44, kind: speech, fill: gold, tail: [180, 230]}
+  - {type: sun, at: [120, 160], scale: 0.4}
+  - {type: bubble, at: [480, 160], rx: 60, ry: 44, kind: speech, fill: sky, tail: [420, 230]}
+  - {type: moon, at: [480, 160], scale: 0.4}
+  - {type: line, pts: [[280, 100], [320, 140]], w: 7, col: red}
+  - {type: line, pts: [[320, 100], [280, 140]], w: 7, col: red}

@@ -1,0 +1,10 @@
+id: lightning
+kind: word
+chain: 云里劈下的一道亮光 → 闪电
+idea: 乌云里劈下一道锯齿形闪电，正打在一棵树上
+items:
+  - {type: cloud, at: [300, 100], scale: 2.0, dark: true}
+  - {type: line, pts: [[300, 150], [260, 250], [320, 260], [260, 390]], w: 10, col: gold, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [260, 400], scale: 0.8}
+  - {type: effort, at: [260, 380], r: 60, angles: [-150, -120, -60, -30], len: 16, col: red}

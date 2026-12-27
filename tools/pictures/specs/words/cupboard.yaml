@@ -1,0 +1,16 @@
+id: cupboard
+kind: word
+chain: 有门有隔板的木柜 → 放碗碟和吃的 → 橱柜
+idea: 一只开着门的木柜，隔板上摆着盘子、碗和罐子
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: poly, pts: [[180, 120], [420, 120], [420, 470], [180, 470]], fill: gold}
+  - {type: line, pts: [[180, 240], [420, 240]], w: 4}
+  - {type: line, pts: [[180, 360], [420, 360]], w: 4}
+  - {type: poly, pts: [[420, 120], [500, 140], [500, 450], [420, 470]], fill: gold}
+  - {type: ringshape, at: [230, 200], r: 30}
+  - {type: ringshape, at: [300, 200], r: 30}
+  - {type: bowl, at: [370, 215], scale: 0.6}
+  - {type: jug, at: [240, 315], scale: 0.4}
+  - {type: pot, at: [340, 315], scale: 0.45}
+  - {type: bread, at: [300, 440], scale: 0.6}

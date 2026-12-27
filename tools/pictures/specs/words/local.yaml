@@ -1,0 +1,12 @@
+id: local
+kind: word
+root: loc
+chain: 某个地方的 → 本地的 → 当地的
+idea: 一枚定位针插在小村子中间，周围是村里的房子和树
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [150, 470], scale: 1.0}
+  - {type: house, at: [450, 470], scale: 1.0}
+  - {type: tree, at: [300, 410], scale: 0.8}
+  - {type: pin, at: [300, 220], scale: 1.2}
+  - {type: dashes, pts: [[70, 480], [70, 300], [530, 300], [530, 480]], w: 3, col: red}

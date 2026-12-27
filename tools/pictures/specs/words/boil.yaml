@@ -1,0 +1,10 @@
+id: boil
+kind: word
+chain: 水烧到翻滚冒泡 → 沸腾；煮
+idea: 火上一口锅，水翻滚冒泡，蒸汽直往上冒
+items:
+  - {type: fire, at: [300, 450], scale: 1.4}
+  - {type: pot, at: [300, 320], scale: 1.8, steam: true}
+  - {type: ringshape, at: [270, 250], r: 12, col: sky}
+  - {type: ringshape, at: [320, 240], r: 9, col: sky}
+  - {type: thermometer, at: [480, 280], scale: 1.0, level: 0.9}

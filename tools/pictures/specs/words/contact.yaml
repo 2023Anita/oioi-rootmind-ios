@@ -1,0 +1,11 @@
+id: contact
+kind: word
+root: tact
+chain: 两边碰到一起 → 接触 → 联系
+idea: 两只手从两边伸来，指尖碰在一起，红箭头向中间
+items:
+  - {type: hand, at: [170, 300], scale: 1.2, ang: 90, curl: 0.1}
+  - {type: hand, at: [430, 300], scale: 1.2, ang: -90, flip: true, curl: 0.1, sleeve_col: gold}
+  - {type: effort, at: [300, 298], r: 22, angles: [-150, -110, -70, -30, 30, 70, 110, 150], len: 14, col: gold}
+  - {type: arrow, pts: [[90, 180], [220, 220]], col: red, w: 5}
+  - {type: arrow, pts: [[510, 180], [380, 220]], col: red, w: 5}

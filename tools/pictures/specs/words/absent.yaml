@@ -1,0 +1,12 @@
+id: absent
+kind: word
+root: ess
+chain: 离开而不在 → 位子空着 → 缺席的
+idea: 一排椅子上坐着人，中间一张空着，一个人走开离去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [160, 400], scale: 1.0}
+  - {type: chair, at: [300, 400], scale: 1.0}
+  - {type: person, hip: [166, 370], face: right, mood: calm, hands: {l: [200, 330], r: [206, 340]}, feet: {l: [220, 466], r: [232, 466]}, scale: 0.9, bend: {l_leg: 1, r_leg: 1}}
+  - {type: person, hip: [480, 380], face: right, mood: calm, hands: {l: [446, 420], r: [514, 420]}, feet: {l: [450, 466], r: [510, 466]}, scarf: red, scale: 0.8, lean: 10}
+  - {type: dashes, pts: [[310, 330], [370, 270], [430, 300]], w: 3, head: 12, col: red}

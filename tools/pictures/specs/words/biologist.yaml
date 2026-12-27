@@ -1,0 +1,11 @@
+id: biologist
+kind: word
+root: log
+chain: 研究生命的人 → 生物学家
+idea: 红围巾的人蹲着用放大镜看一朵小花，身边放着打开的书
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 60]]}
+  - {type: person, name: p, hip: [200, 414], face: right, mood: think, hands: {l: [280, 350], r: [300, 330]}, feet: {l: [130, 466], r: [240, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: magnifier, at: [268, 298], scale: 0.8}
+  - {type: flower, at: [360, 410], scale: 0.8}
+  - {type: book, at: [90, 450], scale: 0.6}

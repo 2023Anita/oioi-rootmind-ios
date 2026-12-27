@@ -1,0 +1,12 @@
+id: relief
+kind: word
+root: lev
+chain: 再举起来 → 重担卸下 → 缓解；救济；浮雕
+idea: 人把背上的大口袋卸到地上，伸直腰长出一口气
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [400, 45]]}
+  - {type: sack, at: [410, 420], scale: 1.3}
+  - {type: person, hip: [220, 360], face: front, mood: happy, hands: {l: [150, 200], r: [290, 200]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[360, 300], [400, 360]], width: 12, col: red}
+  - {type: line, pts: [[240, 130], [260, 110]], w: 3}
+  - {type: line, pts: [[200, 130], [180, 110]], w: 3}

@@ -1,0 +1,12 @@
+id: standardized
+kind: word
+chain: 每个都照同一个模子印 → 标准化的
+idea: 一枚印章往下压，下面印出一排一模一样的图案
+items:
+  - {type: stamp, at: [140, 220], scale: 1.4}
+  - {type: star, at: [200, 430], r: 26, col: red}
+  - {type: star, at: [290, 430], r: 26, col: red}
+  - {type: star, at: [380, 430], r: 26, col: red}
+  - {type: star, at: [470, 430], r: 26, col: red}
+  - {type: arrow, pts: [[160, 300], [180, 380]], col: red, w: 5}
+  - {type: line, pts: [[150, 470], [500, 470]], w: 3}

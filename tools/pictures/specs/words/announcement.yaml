@@ -1,0 +1,10 @@
+id: announcement
+kind: word
+root: nunc
+chain: 宣告的事 → 公告；宣布
+idea: 告示板上贴着一张盖印的公告，旁边一支号角
+items:
+  - {type: board, at: [300, 260], scale: 1.8}
+  - {type: paper, at: [300, 250], lines: 4, seal: true}
+  - {type: trumpet, at: [460, 450], scale: 0.8, ang: -20}
+  - {type: sound, at: [520, 420], ang: -20, span: 40, n: 2}

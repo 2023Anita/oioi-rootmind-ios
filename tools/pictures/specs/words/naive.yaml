@@ -1,0 +1,10 @@
+id: naive
+kind: word
+chain: 以为一张创可贴就能补好大裂缝 → 天真的；幼稚的
+idea: 高墙上一道大裂缝，小人踮脚贴上一小块创可贴，开心地笑
+items:
+  - {type: poly, pts: [[200, 60], [540, 60], [540, 470], [200, 470]], fill: gold, opacity: 0.4}
+  - {type: line, pts: [[380, 60], [350, 160], [400, 260], [340, 360], [380, 470]], w: 6}
+  - {type: bandage, at: [360, 250], scale: 0.4, ang: 60}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 386], face: right, mood: happy, scale: 0.75, hands: {r: [340, 260]}, feet: {l: [143.5, 466], r: [176.5, 466]}, scarf: red}

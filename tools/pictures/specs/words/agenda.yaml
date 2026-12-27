@@ -1,0 +1,12 @@
+id: agenda
+kind: word
+root: act
+chain: 应该做的事 → 一条条列出来 → 议程；待办事项
+idea: 墙上一张纸列着几条事项，人用笔把做完的勾掉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper, at: [220, 240], scale: 2.2, lines: 5}
+  - {type: person, name: p, hip: [430, 358], face: left, mood: calm, hands: {l: [290, 220]}, feet: {l: [404, 466], r: [456, 466]}, scarf: red}
+  - {type: pen, at: [285, 215], scale: 0.6, ang: -30}
+  - {type: line, pts: [[160, 186], [172, 200], [196, 172]], w: 5, col: red}
+  - {type: line, pts: [[160, 226], [172, 240], [196, 212]], w: 5, col: red}

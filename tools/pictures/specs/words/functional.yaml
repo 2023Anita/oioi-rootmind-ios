@@ -1,0 +1,10 @@
+id: functional
+kind: word
+chain: 齿轮一转灯就亮 → 东西真能用 → 功能的；实用的
+idea: 两个咬合的齿轮带着电线，另一头的灯泡亮了
+items:
+  - {type: gear, at: [200, 330], scale: 1.6}
+  - {type: gear, at: [315, 250], scale: 1.0}
+  - {type: orbit, at: [200, 330], rx: 110, ry: 110, a0: 200, a1: 300}
+  - {type: line, pts: [[330, 300], [400, 360], [460, 300], [460, 240]], w: 4}
+  - {type: bulb, at: [460, 170], scale: 1.0, true: true}

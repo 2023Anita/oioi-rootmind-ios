@@ -1,0 +1,11 @@
+id: enclose
+kind: word
+root: clud
+chain: 使关在里面 → 围住；附上
+idea: 一圈篱笆把几只羊围在里面
+items:
+  - {type: fence, at: [160, 400]}
+  - {type: fence, at: [440, 400]}
+  - {type: sheep, at: [250, 360], scale: 0.8}
+  - {type: sheep, at: [360, 370], scale: 0.8}
+  - {type: orbit, at: [300, 370], rx: 240, ry: 110, a0: 0, a1: 360, col: red}

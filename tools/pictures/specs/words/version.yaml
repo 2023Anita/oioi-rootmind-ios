@@ -1,0 +1,11 @@
+id: version
+kind: word
+root: vert
+chain: 转一转换个样子 → 版本
+idea: 同一张纸转了几次，变成三个样子不同的版本
+items:
+  - {type: paper, at: [130, 300], lines: 3}
+  - {type: paper, at: [300, 300], lines: 5, ang: -8}
+  - {type: paper, at: [470, 300], lines: 2, seal: true}
+  - {type: bold_arrow, pts: [[170, 180], [215, 140], [255, 180]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[340, 180], [385, 140], [425, 180]], width: 14, col: red}

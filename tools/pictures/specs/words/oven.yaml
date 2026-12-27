@@ -1,0 +1,10 @@
+id: oven
+kind: word
+chain: 泥土垒的烤炉里烤面包 → 烤箱
+idea: 一个圆顶泥炉，炉口里火光，旁边木铲上托着面包
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_oven, at: [260, 410], scale: 2.6}
+  - {type: bread, at: [480, 380], scale: 0.7}
+  - {type: line, pts: [[380, 470], [480, 400]], w: 5}
+  - {type: b96_steam, at: [260, 150], scale: 0.8, col: ink}

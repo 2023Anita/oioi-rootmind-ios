@@ -1,0 +1,10 @@
+id: familiar
+kind: word
+chain: 回到认识的家和熟人身边 → 熟悉的
+idea: 孩子扑向自家门口的妈妈，房子、门都很亲切
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [430, 470], scale: 1.2}
+  - {type: person, name: m, hip: [330, 356], face: left, mood: happy, hair: long, hands: {l: [270, 320], r: [280, 330]}, feet: {l: [310, 466], r: [350, 466]}}
+  - {type: person, name: c, hip: [200, 396], face: right, mood: happy, scale: 0.65, hands: {r: [265, 330], l: [255, 340]}, feet: {l: [180, 466], r: [220, 466]}, scarf: red}
+  - {type: heart, at: [255, 220], r: 20}

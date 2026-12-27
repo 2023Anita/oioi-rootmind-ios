@@ -1,0 +1,11 @@
+id: rod
+kind: word
+chain: 屋顶上一根细长铁杆 → 把闪电引进地里 → 杆；棒
+idea: 房顶竖着一根铁杆，闪电劈在杆尖，顺着虚线导入地下
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 470], scale: 1.8}
+  - {type: line, pts: [[300, 300], [300, 160]], w: 7}
+  - {type: bolt, at: [330, 90], scale: 0.8}
+  - {type: cloud, at: [400, 60], scale: 0.8, dark: true}
+  - {type: dashes, pts: [[310, 170], [440, 300], [440, 520]], w: 3, col: red, head: 12}

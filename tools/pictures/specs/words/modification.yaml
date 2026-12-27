@@ -1,0 +1,11 @@
+id: modification
+kind: word
+root: mod
+chain: 按尺度改过 → 改过的地方 → 修改；改变
+idea: 一把椅子，一条腿换成了新的红色腿，旁边有锤子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [280, 370], scale: 2.0}
+  - {type: poly, pts: [[333, 384], [347, 384], [347, 468], [333, 468]], fill: red, opacity: 0.7}
+  - {type: hammer, at: [460, 420], scale: 0.8, ang: 60}
+  - {type: arrow, pts: [[420, 330], [360, 380]], col: red, w: 5}

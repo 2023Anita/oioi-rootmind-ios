@@ -1,0 +1,13 @@
+id: momentum
+kind: word
+root: mov
+chain: 运动的力量 → 越滚越快 → 动量；势头
+idea: 一个球顺坡往下滚，越往下速度线越多，球也越大
+items:
+  - {type: line, pts: [[40, 160], [560, 470]], w: 5}
+  - {type: poly, pts: [[40, 160], [560, 470], [40, 470]], fill: gold, opacity: 0.3}
+  - {type: ball, at: [150, 190], r: 16, col: gold}
+  - {type: ball, at: [300, 260], r: 26, col: gold}
+  - {type: ball, at: [460, 350], r: 40, col: gold}
+  - {type: motion, at: [410, 320], ang: 200, n: 4, len: 40, gap: 14}
+  - {type: arrow, pts: [[200, 140], [420, 260]], col: red, w: 5}

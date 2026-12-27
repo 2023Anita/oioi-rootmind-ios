@@ -1,0 +1,12 @@
+id: stun
+kind: word
+root: ton
+chain: 像被雷击中 → 打晕 → 使震惊
+idea: 科学家看着月亮背面的照片，惊得张大嘴，头上冒星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: cloud, at: [200, 80], dark: true}
+  - {type: bolt, at: [230, 150], scale: 0.6}
+  - {type: person, name: p, hip: [200, 356], face: front, mood: surprise, hands: {l: [150, 300], r: [250, 300]}, feet: {l: [178, 466], r: [222, 466]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: star_sky, pts: [[160, 200], [240, 200]], r: 8}
+  - {type: moon, at: [450, 250], scale: 1.2}

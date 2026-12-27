@@ -1,0 +1,13 @@
+id: comparative
+kind: word
+root: pari
+chain: 相互比着的 → 比较的；相对的
+idea: 两根柱子并排，一高一矮，中间红色双向箭头量差距
+items:
+  - {type: ground, y: 470, x: [100, 500]}
+  - {type: poly, pts: [[160, 200], [240, 200], [240, 466], [160, 466]], fill: gold}
+  - {type: poly, pts: [[340, 320], [420, 320], [420, 466], [340, 466]], fill: red}
+  - {type: arrow, pts: [[290, 260], [290, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[290, 260], [290, 320]], col: red, w: 5}
+  - {type: dashes, pts: [[240, 200], [420, 200]], w: 3}
+  - {type: dashes, pts: [[240, 320], [340, 320]], w: 3}

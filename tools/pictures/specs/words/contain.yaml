@@ -1,0 +1,12 @@
+id: contain
+kind: word
+root: tain
+chain: 合拢握在一起不漏 → 装在里面 → 包含；控制
+idea: 一大罐海水里沉着几粒金子，两边红箭头向内合拢
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 110]]}
+  - {type: jug, at: [300, 330], scale: 2.0, level: 0.7, col: sky}
+  - {type: ball, at: [280, 420], r: 10, col: gold}
+  - {type: ball, at: [320, 410], r: 8, col: gold}
+  - {type: arrow, pts: [[80, 300], [160, 320]], col: red, w: 5}
+  - {type: arrow, pts: [[520, 300], [440, 320]], col: red, w: 5}

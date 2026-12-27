@@ -1,0 +1,11 @@
+id: pursue
+kind: word
+root: sequ
+chain: 一路往前跟 → 追求；从事
+idea: 人张着手往前跑，追着前面飘着的一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, lean: 20, feet: {l: [160, 466], r: [270, 440]}, hands: {r: [320, 220], l: [150, 300]}, scarf: red}
+  - {type: star, at: [440, 160], r: 30, col: gold}
+  - {type: dashes, pts: [[360, 220], [410, 180]], w: 3, col: red, head: 14}
+  - {type: motion, at: [120, 300], ang: 180, n: 3, len: 30, gap: 14}

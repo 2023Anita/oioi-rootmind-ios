@@ -1,0 +1,10 @@
+id: title
+kind: word
+root: titl
+chain: 贴上的标签 → 名称；标题 → 头衔
+idea: 画框上挂着一张标签，旁边奖杯上也系着标签
+items:
+  - {type: easel, at: [230, 330], scale: 1.4}
+  - {type: tag, at: [330, 200], ang: 20}
+  - {type: trophy, at: [450, 400]}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}

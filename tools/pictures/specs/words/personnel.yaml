@@ -1,0 +1,16 @@
+id: personnel
+kind: word
+root: person
+chain: 全体人员 → 人员；人事部门
+idea: 一排戴工牌的员工整齐站着，旁边挂着名册
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [110, 390], face: front, mood: calm, scale: 0.75, feet: {l: [94, 466], r: [126, 466]}}
+  - {type: person, name: b, hip: [200, 390], face: front, mood: calm, scale: 0.75, feet: {l: [184, 466], r: [216, 466]}}
+  - {type: person, name: p, hip: [290, 390], face: front, mood: happy, scale: 0.75, feet: {l: [274, 466], r: [306, 466]}, scarf: red}
+  - {type: person, name: c, hip: [380, 390], face: front, mood: calm, scale: 0.75, feet: {l: [364, 466], r: [396, 466]}}
+  - {type: tag, at: [110, 330], scale: 0.25}
+  - {type: tag, at: [200, 330], scale: 0.25}
+  - {type: tag, at: [290, 330], scale: 0.25}
+  - {type: tag, at: [380, 330], scale: 0.25}
+  - {type: paper, at: [490, 280], scale: 0.9, lines: 5}

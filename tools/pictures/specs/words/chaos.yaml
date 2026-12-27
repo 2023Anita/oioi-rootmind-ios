@@ -1,0 +1,15 @@
+id: chaos
+kind: word
+chain: 东西乱飞人乱跑 → 混乱
+idea: 椅子、书、杯子在空中乱飞，两人抱头往不同方向跑，箭头四散
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [160, 180], scale: 0.7, ang: 40}
+  - {type: book, at: [420, 140], scale: 0.6, ang: -30}
+  - {type: cup, at: [300, 230], scale: 0.5, ang: 120}
+  - {type: paper, at: [490, 260], scale: 0.4, ang: 30}
+  - {type: person, name: a, hip: [150, 370], lean: -20, face: left, mood: shout, hands: {l: [140, 250], r: [170, 250]}, feet: {l: [100, 460], r: [180, 466]}}
+  - {type: person, name: b, hip: [440, 370], lean: 20, face: right, mood: shout, hands: {r: [450, 250], l: [420, 250]}, feet: {l: [400, 466], r: [490, 455]}, scarf: red}
+  - {type: arrow, pts: [[300, 330], [230, 290]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 330], [370, 280]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 330], [300, 420]], col: red, w: 5}

@@ -1,0 +1,9 @@
+id: shrub
+kind: word
+chain: 矮矮一丛、没有高树干的植物 → 灌木
+idea: 一丛圆圆的矮灌木，根往地下扎得很深
+items:
+  - {type: ground, y: 320, x: [40, 560]}
+  - {type: poly, pts: [[40, 320], [560, 320], [560, 540], [40, 540]], fill: gold, opacity: 0.3}
+  - {type: b98_shrub, at: [300, 280], scale: 2.4, roots: true}
+  - {type: drops, pts: [[300, 520]], scale: 0.3}

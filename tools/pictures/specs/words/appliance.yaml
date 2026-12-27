@@ -1,0 +1,12 @@
+id: appliance
+kind: word
+root: plic
+chain: 贴近手边用的东西 → 电器；器具
+idea: 厨房台面上一排电器：电扇、电灯、热水壶，插头都连着
+items:
+  - {type: line, pts: [[60, 400], [540, 400]], w: 6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fan, at: [140, 340], scale: 0.7}
+  - {type: bulb, at: [300, 310], scale: 0.8, 'on': true}
+  - {type: pot, at: [450, 350], scale: 0.8, steam: true}
+  - {type: line, pts: [[140, 400], [140, 440], [450, 440], [450, 400]], w: 2}

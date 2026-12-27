@@ -1,0 +1,13 @@
+id: admire
+kind: word
+root: mir
+chain: 对着惊叹 → 打心底佩服 → 钦佩；欣赏
+idea: 人仰头望着台上举奖杯的人，双手举起，眼里冒星
+items:
+  - {type: poly, pts: [[330, 330], [530, 330], [530, 470], [330, 470]], fill: gold, opacity: 0.4}
+  - {type: person, name: q, hip: [430, 224], face: front, mood: happy, hands: {l: [400, 190], r: [470, 190]}, feet: {l: [408, 326], r: [452, 326]}}
+  - {type: trophy, at: [470, 170], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 330], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: surprise, hands: {l: [120, 250], r: [210, 250]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red, look: -20}
+  - {type: star, at: [230, 200], r: 12, col: gold}
+  - {type: star, at: [250, 240], r: 10, col: gold}

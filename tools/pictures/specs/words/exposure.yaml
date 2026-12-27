@@ -1,0 +1,13 @@
+id: exposure
+kind: word
+root: pos
+chain: 放到外面 → 被太阳晒着 → 暴露；接触
+idea: 人站在空地上，太阳的光线一道道直直照在他身上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[360, 40]]}
+  - {type: sun, at: [140, 130]}
+  - {type: person, name: p, hip: [360, 364], face: left, mood: surprise, feet: {l: [342.0, 466], r: [378.0, 466]}, hands: {l: [330, 230], r: [400, 350]}, scarf: red}
+  - {type: dashes, pts: [[200, 170], [320, 250]], w: 3, col: gold}
+  - {type: dashes, pts: [[190, 200], [320, 320]], w: 3, col: gold}
+  - {type: dashes, pts: [[210, 150], [340, 200]], w: 3, col: gold}
+  - {type: bold_arrow, pts: [[440, 140], [540, 140]], width: 16, col: red}

@@ -1,0 +1,10 @@
+id: historical
+kind: word
+chain: 博物馆里泛黄的古地图和文书 → 历史的
+idea: 玻璃展台里摆着卷轴和古地图，旁边一个沙漏
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [120, 300], size: [300, 160], depth: 40, opacity: {front: 0.2}}
+  - {type: scroll, at: [210, 340], scale: 1.1}
+  - {type: paper, at: [340, 350], scale: 0.9, ang: 8}
+  - {type: hourglass, at: [500, 360], scale: 1.0}

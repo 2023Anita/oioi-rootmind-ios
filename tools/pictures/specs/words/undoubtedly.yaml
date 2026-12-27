@@ -1,0 +1,9 @@
+id: undoubtedly
+kind: word
+chain: 板上钉钉，确定无疑 → 无疑地
+idea: 锤子把一根钉子稳稳钉进木板，旁边一个大勾
+items:
+  - {type: poly, pts: [[80, 380], [400, 380], [400, 440], [80, 440]], fill: gold}
+  - {type: nail, at: [240, 340], scale: 1.4}
+  - {type: hammer, at: [300, 220], scale: 1.2, ang: -50}
+  - {type: b96_check, at: [470, 200], scale: 1.6}

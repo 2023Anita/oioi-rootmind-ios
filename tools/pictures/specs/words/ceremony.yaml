@@ -1,0 +1,13 @@
+id: ceremony
+kind: word
+chain: 鼓乐齐鸣、人人盛装的典礼 → 典礼；仪式
+idea: 一对新人站在花拱下，两边人奏乐撒花
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: orbit, at: [300, 300], rx: 140, ry: 200, a0: 180, a1: 360, col: sage}
+  - {type: person, name: a, hip: [260, 356], face: front, mood: happy, dress: paper, hair: long, feet: {l: [245, 466], r: [275, 466]}}
+  - {type: person, name: b, hip: [340, 356], face: front, mood: happy, feet: {l: [325, 466], r: [355, 466]}, scarf: red}
+  - {type: flower, at: [180, 130], scale: 0.5}
+  - {type: flower, at: [420, 130], scale: 0.5}
+  - {type: drum, at: [90, 420], scale: 0.7}
+  - {type: trumpet, at: [500, 300], scale: 0.8}

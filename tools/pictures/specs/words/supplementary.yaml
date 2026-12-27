@@ -1,0 +1,10 @@
+id: supplementary
+kind: word
+root: ple
+chain: 补充的 → 额外加上的
+idea: 一大壶水旁边，又多放了一小杯，红箭头指着这一杯
+items:
+  - {type: jug, at: [230, 330], scale: 1.6, level: 0.8}
+  - {type: cup, at: [420, 410], scale: 0.8, col: sky}
+  - {type: arrow, pts: [[420, 250], [420, 340]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}

@@ -1,0 +1,11 @@
+id: exciting
+kind: word
+root: cite
+chain: 唤出心里的劲 → 令人兴奋的
+idea: 夜空里烟花炸开，一群人举手欢呼
+items:
+  - {type: star_sky, pts: [[405, 115], [246, 122], [129, 152], [155, 107], [139, 174], [216, 196], [337, 209], [194, 77]], r: 8}
+  - {type: star, at: [200, 120], r: 30, col: red}
+  - {type: star, at: [380, 90], r: 26, col: gold}
+  - {type: star, at: [300, 200], r: 20, col: red}
+  - {type: crowd, at: [300, 445], scale: 1.12, n: 5, happy: true, rows: 1}

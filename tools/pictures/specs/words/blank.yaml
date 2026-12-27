@@ -1,0 +1,14 @@
+id: blank
+kind: word
+chain: 留着空等人填 → 空白的；空白
+idea: 一张练习纸上有几道空格，笔尖正要往第一个空里填
+items:
+  - {type: poly, pts: [[120, 100], [480, 100], [480, 500], [120, 500]], fill: paper}
+  - {type: line, pts: [[120, 100], [480, 100], [480, 500], [120, 500], [120, 100]], w: 5, smooth: false}
+  - {type: line, pts: [[160, 180], [260, 180]], w: 3}
+  - {type: dashes, pts: [[280, 180], [440, 180]], w: 3, col: red}
+  - {type: line, pts: [[160, 280], [320, 280]], w: 3}
+  - {type: dashes, pts: [[340, 280], [440, 280]], w: 3, col: red}
+  - {type: line, pts: [[160, 380], [220, 380]], w: 3}
+  - {type: dashes, pts: [[240, 380], [440, 380]], w: 3, col: red}
+  - {type: pen, at: [330, 130], scale: 0.9, ang: 30}

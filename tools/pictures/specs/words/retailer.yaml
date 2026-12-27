@@ -1,0 +1,12 @@
+id: retailer
+kind: word
+root: tail
+chain: 把货切成小份卖的人 → 零售商
+idea: 店主站在柜台后，用剪刀剪下一段布递给顾客
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [460, 40]]}
+  - {type: poly, pts: [[230, 360], [380, 360], [380, 470], [230, 470]], fill: gold, opacity: 0.6}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: happy, hands: {r: [260, 330], l: [250, 350]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: scissors, at: [300, 320], scale: 0.7}
+  - {type: poly, pts: [[300, 330], [360, 330], [360, 360], [300, 360]], fill: red, opacity: 0.5}
+  - {type: person, name: c, hip: [470, 367], face: left, mood: happy, scale: 0.9, hands: {l: [380, 340]}, feet: {l: [450, 466], r: [490, 466]}}

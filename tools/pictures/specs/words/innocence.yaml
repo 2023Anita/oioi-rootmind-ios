@@ -1,0 +1,10 @@
+id: innocence
+kind: word
+chain: 新证据打开了牢门 → 无辜；天真
+idea: 牢门敞开，人举手走出来，手里拿着盖章的文件
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cell_room, at: [170, 330], scale: 1.6}
+  - {type: person, name: p, hip: [400, 360], face: right, mood: happy, hands: {l: [340, 220], r: [460, 220]}, feet: {l: [378.0, 466], r: [422.0, 466]}, scarf: red}
+  - {type: paper, at: [470, 190], scale: 0.5, seal: true}
+  - {type: arrow, pts: [[280, 470], [480, 470]], col: red, w: 5}

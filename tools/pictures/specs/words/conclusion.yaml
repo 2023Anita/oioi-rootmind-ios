@@ -1,0 +1,12 @@
+id: conclusion
+kind: word
+root: clud
+chain: 全部合上 → 最后得出的判断 → 结论；结束
+idea: 几条红箭头汇到一个箱子里，箱子合盖上锁，上面一颗星
+items:
+  - {type: box, at: [240, 330], size: [120, 100], depth: 30}
+  - {type: lock, at: [300, 380], scale: 0.5}
+  - {type: bold_arrow, pts: [[90, 150], [230, 320]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[300, 120], [300, 300]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[510, 150], [370, 320]], width: 12, col: red}
+  - {type: star, at: [300, 470], r: 20, col: gold}

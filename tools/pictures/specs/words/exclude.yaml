@@ -1,0 +1,13 @@
+id: exclude
+kind: word
+root: clud
+chain: 关在外面 → 排除
+idea: 门关上了，一个人被挡在门外，红叉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [300, 200], size: [140, 270], open: 0.0}
+  - {type: crowd, at: [500, 445], scale: 0.8, n: 2, rows: 1}
+  - {type: person, name: p, hip: [180, 358], face: right, mood: sad, feet: {l: [154, 466], r: [206, 466]}}
+  - {type: line, pts: [[218, 128], [262, 172]], w: 7, col: red}
+  - {type: line, pts: [[262, 128], [218, 172]], w: 7, col: red}
+  - {type: bold_arrow, pts: [[260, 300], [140, 300]], width: 14, col: red}

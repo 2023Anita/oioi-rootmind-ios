@@ -1,0 +1,11 @@
+id: object
+kind: word
+root: ject
+chain: 扔在面前的东西 → 看得见摸得着 → 物体；目标；反对
+idea: 一个箱子被扔到人面前落地，人低头看着它
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [380, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: surprise, hands: {l: [140, 400], r: [200, 400]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, look: 30}
+  - {type: box, at: [320, 390], size: [100, 80], depth: 18, faces: {front: gold, top: gold}}
+  - {type: dashes, pts: [[520, 120], [450, 200], [380, 360]], w: 3, head: 12}
+  - {type: effort, at: [370, 470], r: 40, angles: [-160, -20], len: 14}

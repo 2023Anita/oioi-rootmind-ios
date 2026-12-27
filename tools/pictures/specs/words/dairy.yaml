@@ -1,0 +1,10 @@
+id: dairy
+kind: word
+chain: 奶牛产的奶做成奶酪黄油 → 乳制品；奶牛场
+idea: 一头奶牛，旁边奶桶、奶酪块和黄油
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ox, at: [200, 380], scale: 2.0}
+  - {type: jug, at: [410, 410], scale: 0.6, level: 0.8}
+  - {type: poly, pts: [[460, 466], [540, 466], [540, 430], [460, 400]], fill: gold}
+  - {type: ringshape, at: [490, 440], r: 6}

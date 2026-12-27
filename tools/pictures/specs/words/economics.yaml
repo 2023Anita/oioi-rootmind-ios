@@ -1,0 +1,10 @@
+id: economics
+kind: word
+root: nomy
+chain: 管家的学问 → 经济学
+idea: 一本打开的书上冒出气泡，里面是算盘和钱币
+items:
+  - {type: book, at: [300, 450], scale: 1.4}
+  - {type: bubble, at: [300, 220], rx: 180, ry: 120, kind: speech, tail: [300, 390], fill: gold}
+  - {type: abacus, at: [240, 220], scale: 0.8}
+  - {type: coin, at: [380, 240], scale: 0.6, stack: 3}

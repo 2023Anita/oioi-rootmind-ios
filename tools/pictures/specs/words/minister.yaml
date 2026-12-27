@@ -1,0 +1,12 @@
+id: minister
+kind: word
+root: min
+chain: 地位低的仆人 → 侍奉的人 → 部长；牧师
+idea: 红围巾的小个子弯腰，把卷轴双手呈给坐着戴王冠的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [420, 40]]}
+  - {type: chair, at: [420, 410], flip: true}
+  - {type: person, name: k, hip: [414, 380], face: left, mood: calm, hands: {l: [350, 320]}, feet: {l: [356, 466], r: [340, 466]}, scarf: red, bend: {l_leg: -1, r_leg: -1}}
+  - {type: crown, at: [414, 236], scale: 0.4}
+  - {type: person, name: p, hip: [200, 385], face: right, mood: calm, scale: 0.8, lean: 30, hands: {l: [290, 330], r: [300, 335]}, feet: {l: [182, 466], r: [218, 466]}, scarf: red}
+  - {type: scroll, at: [320, 320], scale: 0.5}

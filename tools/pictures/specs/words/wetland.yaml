@@ -1,0 +1,16 @@
+id: wetland
+kind: word
+chain: 长满芦苇的浅水地 → 湿地
+idea: 浅水里立着芦苇，白鹭站在水里，小鱼游动
+items:
+  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
+  - {type: grass, at: [80, 400], n: 5, gap: 24, h: 90, ear: true, col: sage}
+  - {type: grass, at: [420, 400], n: 5, gap: 24, h: 80, ear: true, col: sage}
+  - {type: line, pts: [[300, 400], [300, 330]], w: 3}
+  - {type: line, pts: [[310, 400], [310, 330]], w: 3}
+  - {type: wash, pts: [[280, 300], [340, 290], [350, 330], [290, 340]], col: paper, opacity: 0.95}
+  - {type: line, pts: [[280, 300], [340, 290], [350, 330], [290, 340], [280, 300]], w: 3}
+  - {type: line, pts: [[340, 292], [350, 250], [370, 240]], w: 3}
+  - {type: line, pts: [[370, 240], [400, 250]], w: 2, col: gold}
+  - {type: fish, at: [230, 460], scale: 0.4}
+  - {type: bird, at: [450, 150], scale: 0.8}

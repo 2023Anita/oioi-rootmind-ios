@@ -1,0 +1,13 @@
+id: expedition
+kind: word
+root: ped
+chain: 迈开脚出发 → 远征；探险
+idea: 一队背着包的人踩着脚印翻山前进
+items:
+  - {type: mountain, at: [430, 380], scale: 1.8, flag: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: strain, lean: 15, hands: {r: [200, 300]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: sack, at: [120, 270], scale: 0.6}
+  - {type: person, name: a, hip: [260, 380], face: right, mood: strain, scale: 0.85, lean: 15, feet: {l: [241, 466], r: [279, 466]}}
+  - {type: footprints, pts: [[60, 462], [130, 462]], n: 3, scale: 0.5}
+  - {type: arrow, pts: [[310, 250], [400, 200]], col: red, w: 5}

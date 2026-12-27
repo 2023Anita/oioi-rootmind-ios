@@ -1,0 +1,11 @@
+id: repay
+kind: word
+chain: 把借来的钱还回去 → 偿还；报答
+idea: 左边人递出金币，红色掉头箭头把钱送回给右边借钱给他的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: happy, hands: {r: [230, 290]}, feet: {l: [128.0, 466], r: [172.0, 466]}, scarf: red}
+  - {type: coin, at: [250, 280], scale: 0.8}
+  - {type: person, name: a, hip: [450, 360], face: left, mood: happy, hands: {l: [380, 300]}, feet: {l: [472.0, 466], r: [428.0, 466]}, scarf: gold}
+  - {type: bold_arrow, pts: [[300, 220], [380, 140], [460, 180], [420, 250]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[190, 360], [300, 380], [400, 360]], width: 12, col: ink}

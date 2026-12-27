@@ -1,0 +1,10 @@
+id: favorable
+kind: word
+chain: 风调雨顺正合适 → 有利的；赞同的
+idea: 太阳和一朵小雨云一起照着麦田，麦穗长得又高又密，旁边竖着大拇指
+items:
+  - {type: sun, at: [140, 110], scale: 0.8}
+  - {type: cloud, at: [330, 100], scale: 0.7, rain: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: grass, at: [240, 450], n: 10, gap: 24, h: 90, ear: true}
+  - {type: b97_thumbsup, at: [470, 330], scale: 1.2}

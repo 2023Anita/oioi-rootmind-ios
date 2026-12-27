@@ -2235,3 +2235,505 @@ def domino(cv, it):
     o.ink([(-14, 0), (14, 0)], 0.5)
     for p in ((0, -22), (-6, 18), (6, 30)):
         o.dot(p, 3)
+
+
+import prims_b98  # noqa: E402,F401  (batch 98 objects, prefixed b98_)
+
+
+import prims_b97  # noqa: E402,F401  (batch 97 objects, all b97_*)
+
+
+# ===================================================== batch 96 additions (P1 chunk 6)
+@prim("b96_rocket")
+def b96_rocket(cv, it):
+    """Rocket pointing up (ang rotates), optional flame."""
+    o = O(cv, it)
+    body = [(0, -70), (18, -40), (18, 34), (-18, 34), (-18, -40)]
+    o.fill(body, col=o.col or "paper", op=0.95)
+    o.fill(body, col="gold", op=0.25)
+    o.ink(body, closed=True)
+    ring(o, (0, -16), 8, 0.8, fill="sky", op=0.6)
+    for sg in (-1, 1):
+        fin = [(sg * 18, 8), (sg * 36, 40), (sg * 18, 34)]
+        o.fill(fin, col="red", op=0.6, smooth=False)
+        o.ink(fin, closed=True, smooth=False, k=0.8)
+    if it.get("flame", True):
+        fl = [(-12, 36), (0, 80), (12, 36)]
+        o.fill(fl, col="red", op=0.6)
+        o.fill([(-6, 36), (0, 60), (6, 36)], col="gold", op=0.8)
+
+
+@prim("b96_plane")
+def b96_plane(cv, it):
+    """Airliner seen from the side, nose to the right."""
+    o = O(cv, it)
+    body = [(-70, -6), (60, -10), (78, 0), (60, 10), (-66, 8)]
+    o.fill(body, col=o.col or "paper", op=0.95)
+    o.fill(body, col="sky", op=0.3)
+    o.ink(body, closed=True)
+    wing = [(-10, 2), (20, 2), (-24, 44), (-36, 44)]
+    o.fill(wing, col="sky", op=0.5, smooth=False)
+    o.ink(wing, closed=True, smooth=False, k=0.9)
+    tail = [(-58, -6), (-72, -40), (-62, -40), (-40, -8)]
+    o.fill(tail, col="red", op=0.6, smooth=False)
+    o.ink(tail, closed=True, smooth=False, k=0.9)
+    for x in range(-40, 50, 14):
+        o.dot((x, -2), 2.4)
+
+
+@prim("b96_heli")
+def b96_heli(cv, it):
+    """Helicopter, nose right."""
+    o = O(cv, it)
+    body = [(-30, -20), (24, -22), (46, 0), (30, 20), (-30, 18), (-40, 0)]
+    o.fill(body, col=o.col or "red", op=0.55)
+    o.ink(body, closed=True)
+    o.fill([(10, -18), (30, -16), (40, -2), (10, -2)], col="sky", op=0.6, smooth=False)
+    o.ink([(-40, -2), (-96, -8)], 1.1)
+    o.ink([(-96, -20), (-96, 6)], 0.9)
+    o.ink([(0, -22), (0, -34)], 1.0)
+    o.ink([(-70, -36), (70, -34)], 1.1)
+    o.ink([(-24, 20), (-24, 32)], 0.8)
+    o.ink([(16, 20), (16, 32)], 0.8)
+    o.ink([(-40, 34), (36, 34)], 1.0)
+
+
+@prim("b96_satellite")
+def b96_satellite(cv, it):
+    o = O(cv, it)
+    b = [(-16, -16), (16, -16), (16, 16), (-16, 16)]
+    o.fill(b, col="gold", op=0.6, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    for sg in (-1, 1):
+        pnl = [(sg * 22, -12), (sg * 70, -12), (sg * 70, 12), (sg * 22, 12)]
+        o.fill(pnl, col="sky", op=0.6, smooth=False)
+        o.ink(pnl, closed=True, smooth=False, k=0.8)
+        for x in (38, 54):
+            o.ink([(sg * x, -12), (sg * x, 12)], 0.5)
+        o.ink([(sg * 16, 0), (sg * 22, 0)], 0.8)
+    o.ink([(0, -16), (0, -34)], 0.8)
+    o.ink(C((0, -40), 10, 200, 340, 10), 0.8)
+
+
+@prim("b96_sofa")
+def b96_sofa(cv, it):
+    o = O(cv, it)
+    back = [(-90, -50), (90, -50), (90, 10), (-90, 10)]
+    o.fill(back, col=o.col or "red", op=0.5)
+    o.ink(back, closed=True)
+    seat = [(-80, 4), (80, 4), (80, 30), (-80, 30)]
+    o.fill(seat, col=o.col or "red", op=0.4, smooth=False)
+    o.ink(seat, closed=True, smooth=False)
+    for sg in (-1, 1):
+        arm = [(sg * 80, -14), (sg * 104, -14), (sg * 104, 34), (sg * 80, 34)]
+        o.fill(arm, col=o.col or "red", op=0.6)
+        o.ink(arm, closed=True)
+        o.ink([(sg * 96, 34), (sg * 96, 48)], 1.0)
+    o.ink([(0, 4), (0, 30)], 0.6)
+
+
+@prim("b96_car")
+def b96_car(cv, it):
+    """Car, nose right; wheels at y=+20."""
+    o = O(cv, it)
+    body = [(-70, 20), (-72, -6), (-40, -12), (-22, -38), (26, -38), (46, -12), (72, -6), (72, 20)]
+    o.fill(body, col=o.col or "red", op=0.55, smooth=False)
+    o.ink(body, closed=True, smooth=False)
+    o.fill([(-16, -32), (2, -32), (2, -14), (-32, -14)], col="sky", op=0.6, smooth=False)
+    o.fill([(8, -32), (22, -32), (38, -14), (8, -14)], col="sky", op=0.6, smooth=False)
+    for x in (-40, 42):
+        ring(o, (x, 20), 14, 1.0, fill="ink", op=0.75)
+        o.dot((x, 20), 4, col="paper")
+
+
+@prim("b96_tube")
+def b96_tube(cv, it):
+    """Test tube with liquid (level 0..1)."""
+    o = O(cv, it)
+    lv = it.get("level", 0.5)
+    y = 50 - 110 * lv
+    o.fill([(-14, y), (14, y), (14, 50)] + C((0, 50), 14, 0, 180, 10)[1:] + [(-14, 50)], col=o.col or "sky", op=0.6, smooth=False)
+    o.ink([(-14, -60), (-14, 50)] + C((0, 50), 14, 180, 0, 14)[1:] + [(14, -60)], 1.0, smooth=False)
+    o.ink([(-20, -60), (20, -60)], 1.0)
+
+
+@prim("b96_syringe")
+def b96_syringe(cv, it):
+    """Syringe pointing right (needle tip at +80)."""
+    o = O(cv, it)
+    b = [(-40, -12), (40, -12), (40, 12), (-40, 12)]
+    o.fill([(0, -12), (40, -12), (40, 12), (0, 12)], col="sky", op=0.6, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    o.ink([(40, -6), (50, 0), (40, 6)], 0.9, smooth=False)
+    o.ink([(50, 0), (82, 0)], 0.5)
+    o.ink([(-40, 0), (-70, 0)], 1.0)
+    o.ink([(-70, -14), (-70, 14)], 1.2)
+    for x in (-20, 0, 20):
+        o.ink([(x, -12), (x, -4)], 0.5)
+
+
+@prim("b96_pill")
+def b96_pill(cv, it):
+    """Capsule pill."""
+    o = O(cv, it)
+    o.fill(C((-14, 0), 14, 90, 270, 10) + [(0, -14), (0, 14)], col="red", op=0.65)
+    o.fill([(0, -14), (14, -14)] + C((14, 0), 14, -90, 90, 10) + [(0, 14)], col="paper", op=0.95)
+    o.ink(C((-14, 0), 14, 90, 270, 12) + [(14, -14)] + C((14, 0), 14, -90, 90, 12) + [(-14, 14)], 0.8, smooth=False)
+    o.ink([(0, -14), (0, 14)], 0.6)
+
+
+@prim("b96_oven")
+def b96_oven(cv, it):
+    """Clay dome oven with an arched mouth and a glow."""
+    o = O(cv, it)
+    dome = C((0, 30), 70, 180, 360, 24) + [(70, 30), (-70, 30)]
+    o.fill(dome, col=o.col or "gold", op=0.55)
+    o.ink(C((0, 30), 70, 180, 360, 24), 1.1, smooth=False)
+    o.ink([(-80, 30), (80, 30)], 1.0)
+    mouth = C((0, 30), 26, 180, 360, 14)
+    o.fill(mouth + [(26, 30)], col="red", op=0.6)
+    o.ink(mouth, 0.9, smooth=False)
+
+
+@prim("b96_barrel")
+def b96_barrel(cv, it):
+    o = O(cv, it)
+    b = [(-34, -50), (34, -50), (44, 0), (34, 50), (-34, 50), (-44, 0)]
+    o.fill(b, col=o.col or "gold", op=0.6)
+    o.ink(b, closed=True)
+    for y, x in ((-30, 38), (30, 38)):
+        o.ink([(-x, y), (0, y + 4), (x, y)], 0.8)
+    for x in (-14, 14):
+        o.ink([(x, -50), (x * 1.3, 0), (x, 50)], 0.5)
+    o.ink(C((0, -50), 34, 0, 360, 20, ry=8), 0.8, smooth=False)
+
+
+@prim("b96_tank")
+def b96_tank(cv, it):
+    """Glass water tank (aquarium), local -80..80 x -50..50."""
+    o = O(cv, it)
+    o.fill([(-80, -30), (80, -30), (80, 50), (-80, 50)], col=o.col or "sky", op=0.4, smooth=False)
+    o.ink([(-80, -50), (-80, 50), (80, 50), (80, -50)], 1.0, smooth=False)
+    o.ink([(-80, -30), (80, -30)], 0.5, col="sky")
+
+
+@prim("b96_corn")
+def b96_corn(cv, it):
+    """Ear of corn with husk leaves, pointing up."""
+    o = O(cv, it)
+    cob = [(0, -70), (18, -40), (18, 30), (0, 40), (-18, 30), (-18, -40)]
+    o.fill(cob, col="gold", op=0.8)
+    o.ink(cob, closed=True, k=0.9)
+    for y in range(-48, 30, 12):
+        o.ink([(-16, y), (16, y)], 0.35)
+    for x in (-8, 0, 8):
+        o.ink([(x, -60), (x, 34)], 0.35)
+    for sg in (-1, 1):
+        lf = [(0, 60), (sg * 34, 20), (sg * 30, -40), (sg * 16, 10)]
+        o.fill(lf, col="sage", op=0.6)
+        o.ink(lf, closed=True, k=0.8)
+
+
+@prim("b96_pod")
+def b96_pod(cv, it):
+    """Open bean pod with beans."""
+    o = O(cv, it)
+    pod = [(-70, 0), (-40, -20), (40, -20), (74, -4), (40, 22), (-40, 22)]
+    o.fill(pod, col="sage", op=0.55)
+    o.ink(pod, closed=True)
+    for x in (-36, -12, 12, 36):
+        ring(o, (x, 0), 11, 0.7, fill="gold", op=0.8)
+
+
+@prim("b96_pine")
+def b96_pine(cv, it):
+    """Pine tree (tiers), base at y=+90."""
+    o = O(cv, it)
+    o.fill([(-8, 60), (8, 60), (8, 90), (-8, 90)], col="gold", op=0.7, smooth=False)
+    o.ink([(-8, 60), (-8, 90)], 0.8)
+    o.ink([(8, 60), (8, 90)], 0.8)
+    for k, (y0, hw) in enumerate(((-90, 30), (-50, 44), (-10, 58))):
+        t = [(0, y0), (hw, y0 + 70), (-hw, y0 + 70)]
+        o.fill(t, col=o.col or "sage", op=0.65, smooth=False)
+        o.ink(t, closed=True, smooth=False, k=0.9)
+
+
+@prim("b96_palm")
+def b96_palm(cv, it):
+    """Palm tree, base at y=+100, crown at top-ish."""
+    o = O(cv, it)
+    tr = [(-6, 100), (6, 100), (14, 0), (26, -70), (18, -72), (2, 0)]
+    o.fill(tr, col="gold", op=0.7)
+    o.ink([(-6, 100), (2, 0), (18, -72)], 1.0)
+    o.ink([(6, 100), (14, 0), (26, -70)], 1.0)
+    c = (22, -74)
+    for a in (-170, -130, -60, -20, 30, 150):
+        tip = add(c, unit(a), 70)
+        mid = add(add(c, unit(a), 36), (0, -14))
+        lf = [c, mid, tip, add(add(c, unit(a), 40), (0, 6))]
+        o.fill(lf, col="sage", op=0.65)
+        o.ink([c, mid, tip], 0.9)
+    for p in ((10, -60), (30, -58)):
+        ring(o, p, 8, 0.7, fill="gold", op=0.8)
+
+
+@prim("b96_bush")
+def b96_bush(cv, it):
+    """Round leafy bush sitting on y=+40."""
+    o = O(cv, it)
+    pts = []
+    for (cx, cy, r, a0, a1) in ((-50, 10, 32, 100, 250), (-20, -20, 36, 180, 300), (24, -22, 36, 230, 350), (54, 8, 30, 280, 430)):
+        pts += C((cx, cy), r, a0, a1, 10)
+    pts += [(60, 40), (-60, 40)]
+    o.fill(pts, col=o.col or "sage", op=0.6)
+    o.ink(pts, closed=True, k=1.0)
+    for p in ((-30, 0), (10, -10), (30, 16), (-6, 20)):
+        o.ink([p, add(p, (8, -6))], 0.5)
+
+
+@prim("b96_cabinet")
+def b96_cabinet(cv, it):
+    """Two-door cabinet with shelves showing when open (open 0/1)."""
+    o = O(cv, it)
+    b = [(-60, -80), (60, -80), (60, 80), (-60, 80)]
+    o.fill(b, col=o.col or "gold", op=0.55, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    o.ink([(0, -80), (0, 80)], 0.8)
+    o.ink([(-60, 40), (60, 40)], 0.8)
+    for x in (-10, 10):
+        o.dot((x, -10), 4)
+    for x in (-30, 30):
+        o.ink([(x - 10, 60), (x + 10, 60)], 0.9)
+    o.ink([(-56, 80), (-56, 92)], 1.0)
+    o.ink([(56, 80), (56, 92)], 1.0)
+
+
+@prim("b96_screen")
+def b96_screen(cv, it):
+    """Computer monitor/device on a stand; content: code|chart|none."""
+    o = O(cv, it)
+    b = [(-70, -50), (70, -50), (70, 40), (-70, 40)]
+    o.fill(b, col="sky", op=0.35, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    o.ink([(0, 40), (0, 60)], 1.0)
+    o.ink([(-30, 62), (30, 62)], 1.1)
+    c = it.get("content", "code")
+    if c == "code":
+        for k, (x0, x1) in enumerate(((-56, -10), (-44, 20), (-44, 4), (-56, -24), (-44, 30))):
+            o.ink([(x0, -34 + k * 14), (x1, -34 + k * 14)], 0.55, col="red" if k == 2 else "ink")
+    elif c == "chart":
+        o.ink([(-56, 28), (-30, 6), (-6, 14), (22, -18), (56, -32)], 0.8, col="red")
+
+
+@prim("b96_switch")
+def b96_switch(cv, it):
+    """Wall light switch plate; on true = toggle up."""
+    o = O(cv, it)
+    b = [(-30, -44), (30, -44), (30, 44), (-30, 44)]
+    o.fill(b, col="paper", op=0.95, smooth=False)
+    o.fill(b, col="gold", op=0.25, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    tg = [(-10, -24), (10, -24), (10, 24), (-10, 24)]
+    o.ink(tg, closed=True, smooth=False, k=0.8)
+    y = -10 if it.get("on", True) else 10
+    o.fill([(-10, y - 14), (10, y - 14), (10, y + 14), (-10, y + 14)], col="red", op=0.7, smooth=False)
+
+
+@prim("b96_plug")
+def b96_plug(cv, it):
+    """Plug on a cable end; pins point right."""
+    o = O(cv, it)
+    b = [(-24, -18), (14, -18), (14, 18), (-24, 18)]
+    o.fill(b, col="ink", op=0.6, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    for y in (-8, 8):
+        o.ink([(14, y), (34, y)], 0.9)
+
+
+@prim("b96_galaxy")
+def b96_galaxy(cv, it):
+    """Spiral galaxy with a bright core."""
+    o = O(cv, it)
+    for arm in (0, 180):
+        pts = []
+        for k in range(30):
+            a = arm + k * 14
+            r = 8 + k * 2.6
+            pts.append((math.cos(math.radians(a)) * r, math.sin(math.radians(a)) * r * 0.55))
+        o.ink(pts, 0.9, col="sky")
+        for k in range(4, 30, 5):
+            p = pts[k]
+            o.dot(p, 2.4, col="gold")
+    o.fill(C((0, 0), 16, 0, 340, 16, ry=10), col="gold", op=0.8)
+
+
+@prim("b96_crystal")
+def b96_crystal(cv, it):
+    """Cluster of three prism crystals."""
+    o = O(cv, it)
+    for dx, h, w, a in ((-26, 60, 14, -16), (0, 90, 18, 0), (26, 56, 14, 16)):
+        pts = [(-w, 40), (-w, 40 - h), (0, 40 - h - 20), (w, 40 - h), (w, 40)]
+        pts = [add(_b96_rot2(p, a), (dx, 0)) for p in pts]
+        o.fill(pts, col=o.col or "sky", op=0.55, smooth=False)
+        o.ink(pts, closed=True, smooth=False, k=0.9)
+        o.ink([pts[2], add(_b96_rot2((0, 40), a), (dx, 0))], 0.4)
+
+
+def _b96_rot2(p, a):
+    c, s = math.cos(math.radians(a)), math.sin(math.radians(a))
+    return (p[0] * c - p[1] * s, p[0] * s + p[1] * c)
+
+
+@prim("b96_lungs")
+def b96_lungs(cv, it):
+    o = O(cv, it)
+    o.ink([(0, -70), (0, -30)], 1.2)
+    for sg in (-1, 1):
+        o.ink([(0, -30), (sg * 20, -14)], 1.0)
+        lob = [(sg * 8, -30), (sg * 40, -50), (sg * 60, -10), (sg * 62, 50), (sg * 30, 60), (sg * 10, 40)]
+        o.fill(lob, col=o.col or "red", op=0.5)
+        o.ink(lob, closed=True)
+        o.ink([(sg * 20, -14), (sg * 34, 10), (sg * 40, 30)], 0.5)
+
+
+@prim("b96_needle")
+def b96_needle(cv, it):
+    """Sewing needle with thread (pointing right)."""
+    o = O(cv, it)
+    o.ink([(-60, 0), (60, 0)], 0.8)
+    o.ink(C((-52, 0), 5, 0, 360, 10, ry=3), 0.5, smooth=False)
+    o.ink([(-52, 0), (-70, 20), (-60, 40), (-80, 50)], 0.6, col="red")
+
+
+@prim("b96_shell")
+def b96_shell(cv, it):
+    """Scallop seashell."""
+    o = O(cv, it)
+    pts = C((0, 20), 60, 190, 350, 20) + [(16, 40), (-16, 40)]
+    o.fill(pts, col=o.col or "gold", op=0.6)
+    o.ink(pts, closed=True)
+    for a in (205, 235, 270, 305, 335):
+        o.ink([(0, 40), add((0, 20), unit(a), 56)], 0.5)
+
+
+@prim("b96_turtle")
+def b96_turtle(cv, it):
+    """Turtle facing right."""
+    o = O(cv, it)
+    sh = C((0, 10), 56, 180, 360, 20, ry=44)
+    o.fill(sh + [(56, 10)], col=o.col or "sage", op=0.6)
+    o.ink(sh + [(56, 10), (-56, 10)], 1.0, smooth=False)
+    o.ink([(-30, 10), (-20, -18), (20, -18), (30, 10)], 0.6, smooth=False)
+    o.ink([(-20, -18), (-10, -34)], 0.5)
+    o.ink([(20, -18), (10, -34)], 0.5)
+    ring(o, (72, 2), 14, 0.9, fill="sage", op=0.4)
+    o.dot((76, -2), 2.4)
+    for x in (-34, 30):
+        o.ink([(x, 10), (x, 26)], 1.3)
+    o.ink([(-56, 8), (-70, 14)], 0.9)
+
+
+@prim("b96_window")
+def b96_window(cv, it):
+    """Window with frame and cross bars (no curtains)."""
+    o = O(cv, it)
+    b = [(-50, -60), (50, -60), (50, 60), (-50, 60)]
+    o.fill(b, col="sky", op=0.35, smooth=False)
+    o.ink(b, closed=True, smooth=False, k=1.1)
+    o.ink([(0, -60), (0, 60)], 0.8)
+    o.ink([(-50, 0), (50, 0)], 0.8)
+
+
+@prim("b96_graph")
+def b96_graph(cv, it):
+    """Axes with a line: kind up|curve|steady|down|peak|bars."""
+    o = O(cv, it)
+    o.ink([(-70, -70), (-70, 60), (80, 60)], 1.0, smooth=False)
+    k = it.get("kind", "up")
+    pts = {"up": [(-60, 40), (-30, 30), (0, 10), (30, -10), (60, -50)],
+           "curve": [(-60, 50), (-40, 10), (-20, -20), (10, -40), (40, -46), (70, -48)],
+           "steady": [(-60, 40), (-30, 25), (0, 10), (30, -5), (60, -20)],
+           "down": [(-60, -50), (-30, -40), (0, -10), (30, 20), (60, 40)],
+           "peak": [(-60, 40), (-30, 10), (0, -50), (30, 10), (60, 40)]}.get(k)
+    if pts:
+        o.ink(pts, 1.1, col=it.get("line", "red"), smooth=k in ("curve", "peak"))
+    if k == "bars":
+        for i, h in enumerate(it.get("bars", [30, 60, 90])):
+            x = -50 + i * 40
+            b = [(x, 60), (x + 26, 60), (x + 26, 60 - h), (x, 60 - h)]
+            o.fill(b, col="red" if i == len(it.get("bars", [30, 60, 90])) - 1 else "gold", op=0.6, smooth=False)
+            o.ink(b, closed=True, smooth=False, k=0.7)
+
+
+@prim("b96_pie")
+def b96_pie(cv, it):
+    """Pie chart with one slice (frac 0..1) in red."""
+    o = O(cv, it)
+    f = it.get("frac", 0.3)
+    ring(o, (0, 0), 50, 1.0, fill="gold", op=0.4)
+    sl = [(0, 0)] + C((0, 0), 50, -90, -90 + 360 * f, 16)
+    o.fill(sl, col="red", op=0.65, smooth=False)
+    o.ink([add((0, 0), unit(-90), 50), (0, 0), add((0, 0), unit(-90 + 360 * f), 50)], 0.9, smooth=False)
+
+
+@prim("b96_cross_x")
+def b96_cross_x(cv, it):
+    """Red X mark (wrong / not allowed)."""
+    o = O(cv, it)
+    o.ink([(-30, -30), (30, 30)], 1.6, col=o.col or "red")
+    o.ink([(30, -30), (-30, 30)], 1.6, col=o.col or "red")
+
+
+@prim("b96_check")
+def b96_check(cv, it):
+    """Tick mark."""
+    o = O(cv, it)
+    o.ink([(-30, 0), (-8, 24), (34, -30)], 1.6, col=o.col or "sage", smooth=False)
+
+
+@prim("b96_noentry")
+def b96_noentry(cv, it):
+    """Prohibition circle with slash."""
+    o = O(cv, it)
+    ring(o, (0, 0), 50, 1.4)
+    o.ink(C((0, 0), 50, 0, 360, 30), 2.2, col="red", smooth=False)
+    o.ink([(-35, -35), (35, 35)], 2.2, col="red")
+
+
+@prim("b96_wing")
+def b96_wing(cv, it):
+    """Feathered wing (bird/angel style) pointing up-left."""
+    o = O(cv, it)
+    pts = [(0, 0), (-30, -40), (-70, -60), (-60, -30), (-74, -24), (-56, -6), (-64, 4), (-40, 10)]
+    o.fill(pts, col=o.col or "paper", op=0.95)
+    o.fill(pts, col="sky", op=0.3)
+    o.ink(pts, closed=True, k=0.8)
+
+
+@prim("b96_crack")
+def b96_crack(cv, it):
+    """Zig-zag crack line, length ~ 140 units along x."""
+    o = O(cv, it)
+    o.ink([(-70, 0), (-40, -10), (-20, 8), (6, -6), (30, 10), (50, -4), (70, 4)], 1.0, smooth=False)
+
+
+@prim("b96_steam")
+def b96_steam(cv, it):
+    """Three rising steam curls."""
+    o = O(cv, it)
+    for x in (-24, 0, 24):
+        o.ink([(x, 40), (x + 10, 20), (x - 6, 0), (x + 8, -20), (x - 4, -40)], 0.8, col=o.col or "sky")
+
+
+@prim("b96_carpet")
+def b96_carpet(cv, it):
+    """Rug seen in perspective with a fringe."""
+    o = O(cv, it)
+    b = [(-80, -24), (80, -24), (100, 24), (-100, 24)]
+    o.fill(b, col=o.col or "red", op=0.55, smooth=False)
+    o.ink(b, closed=True, smooth=False)
+    o.ink([(-60, -14), (60, -14), (74, 14), (-74, 14)] + [(-60, -14)], 0.5, smooth=False, col="gold")
+    for x in range(-96, 100, 12):
+        o.ink([(x, 24), (x, 32)], 0.4)
+    for x in range(-78, 80, 12):
+        o.ink([(x, -24), (x * 0.98, -32)], 0.4)

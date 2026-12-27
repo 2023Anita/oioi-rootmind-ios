@@ -1,0 +1,14 @@
+id: uncomfortable
+kind: word
+root: fort
+chain: 不能使人安稳 → 坐着扎人 → 不舒服的；不自在的
+idea: 人坐在一把钉满钉子的椅子上皱眉扭动，红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [260, 410], scale: 1.4}
+  - {type: nail, at: [240, 380], scale: 0.4}
+  - {type: nail, at: [270, 380], scale: 0.4}
+  - {type: person, hip: [266, 370], face: right, mood: strain, hands: {r: [320, 300], l: [220, 300]}, feet: {l: [330, 466], r: [350, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: effort, at: [266, 330], r: 40, angles: [-160, -20], len: 14, col: red}
+  - {type: line, pts: [[440, 140], [500, 200]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[500, 140], [440, 200]], w: 9, col: red, smooth: false}

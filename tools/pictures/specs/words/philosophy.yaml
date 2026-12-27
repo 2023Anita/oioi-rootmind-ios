@@ -1,0 +1,9 @@
+id: philosophy
+kind: word
+root: phil
+chain: 爱智慧 → 哲学
+idea: 一颗红心捧着一本书，书上冒出一个亮灯泡
+items:
+  - {type: book, at: [300, 420], scale: 1.4}
+  - {type: heart, at: [300, 270], r: 60, col: red}
+  - {type: bulb, at: [300, 130], scale: 0.7, 'on': true}

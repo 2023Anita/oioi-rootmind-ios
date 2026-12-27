@@ -1,0 +1,12 @@
+id: sample
+kind: word
+chain: 取出一小份 → 样本；样品
+idea: 科学家从冰层里钻出一小根冰芯，装进瓶子
+items:
+  - {type: poly, pts: [[60, 320], [540, 320], [540, 490], [60, 490]], fill: sky, opacity: 0.35}
+  - {type: line, pts: [[60, 320], [540, 320]], w: 3}
+  - {type: dashes, pts: [[300, 320], [300, 470]], w: 3, head: 0}
+  - {type: poly, pts: [[285, 260], [315, 260], [315, 320], [285, 320]], fill: sky, opacity: 0.8}
+  - {type: person, name: p, hip: [180, 223], face: right, mood: think, scale: 0.85, hands: {r: [280, 260]}, feet: {l: [161, 316], r: [199, 316]}, scarf: red}
+  - {type: bottle, at: [440, 270], scale: 0.6}
+  - {type: arrow, pts: [[330, 270], [410, 270]], col: red, w: 5}

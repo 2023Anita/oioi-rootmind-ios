@@ -1,0 +1,17 @@
+id: secular
+kind: word
+chain: 管的是吃饭过日子的事 → 世俗的
+idea: 热闹的集市上，人们买面包、数铜钱，房前晾着衣服
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [470, 470], scale: 1.0}
+  - {type: poly, pts: [[100, 360], [280, 360], [280, 380], [100, 380]], fill: gold}
+  - {type: line, pts: [[110, 380], [110, 470]], w: 4}
+  - {type: line, pts: [[270, 380], [270, 470]], w: 4}
+  - {type: bread, at: [150, 340], scale: 0.5}
+  - {type: bowl, at: [230, 345], scale: 0.5, food: true}
+  - {type: person, name: a, hip: [190, 280], scale: 0.7, face: right, mood: happy, hands: {r: [230, 300], l: [170, 300]}, feet: {l: [180, 356], r: [200, 356]}}
+  - {type: person, name: b, hip: [340, 380], scale: 0.85, face: left, mood: happy, hands: {l: [290, 340], r: [360, 390]}, feet: {l: [325, 468], r: [355, 468]}, scarf: red}
+  - {type: coin, at: [280, 330], scale: 0.3}
+  - {type: line, pts: [[300, 140], [420, 160]], w: 2}
+  - {type: coat, at: [360, 190], scale: 0.4}

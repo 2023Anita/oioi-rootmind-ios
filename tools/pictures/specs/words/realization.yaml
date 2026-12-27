@@ -1,0 +1,12 @@
+id: realization
+kind: word
+root: real
+chain: 一下子成真 → 心里明白了 → 认识到；实现
+idea: 人头上的灯泡亮了，面前的虚线箱子变成了实心箱子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [400, 70]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: surprise, feet: {l: [162.0, 466], r: [198.0, 466]}, scarf: red}
+  - {type: bulb, at: [180, 130], scale: 0.6, 'on': true}
+  - {type: dashes, pts: [[330, 340], [430, 340], [430, 460], [330, 460], [330, 340]], w: 3, col: ink}
+  - {type: box, at: [360, 360], size: [110, 106], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: bold_arrow, pts: [[250, 380], [320, 380]], width: 12, col: red}

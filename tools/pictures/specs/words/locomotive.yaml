@@ -1,0 +1,16 @@
+id: locomotive
+kind: word
+root: mov
+chain: 从一地移到另一地的 → 火车头 → 机车
+idea: 火车头冒着白烟在铁轨上向前开
+items:
+  - {type: line, pts: [[40, 470], [560, 470]], w: 4}
+  - {type: line, pts: [[40, 490], [560, 490]], w: 3}
+  - {type: poly, pts: [[180, 300], [400, 300], [400, 440], [180, 440]], fill: red, opacity: 0.6}
+  - {type: poly, pts: [[180, 240], [260, 240], [260, 300], [180, 300]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[330, 220], [360, 220], [360, 300], [330, 300]], fill: ink, opacity: 0.5}
+  - {type: wheel, at: [230, 450], scale: 0.5}
+  - {type: wheel, at: [350, 450], scale: 0.5}
+  - {type: cloud, at: [380, 140], scale: 0.8}
+  - {type: motion, at: [140, 370], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[420, 370], [520, 370]], col: red, w: 5}

@@ -1,0 +1,15 @@
+id: counterpart
+kind: word
+root: part
+chain: 相对的那一部分 → 对应的人/物
+idea: 两个人隔着桌子相对而坐，动作一模一样，像照镜子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[220, 390], [380, 390], [380, 402], [220, 402]], fill: gold}
+  - {type: line, pts: [[240, 402], [240, 466]], w: 4}
+  - {type: line, pts: [[360, 402], [360, 466]], w: 4}
+  - {type: chair, at: [130, 410], flip: false}
+  - {type: person, name: p, hip: [136, 380], face: right, mood: calm, hands: {r: [230, 360]}, feet: {l: [194, 466], r: [210, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: chair, at: [470, 410], flip: true}
+  - {type: person, name: q, hip: [464, 380], face: left, mood: calm, hands: {l: [370, 360]}, feet: {l: [406, 466], r: [390, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: dashes, pts: [[300, 140], [300, 380]], w: 3, col: red}

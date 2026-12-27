@@ -1,0 +1,14 @@
+id: virtually
+kind: word
+root: virt
+chain: 差不多有那样的力量 → 几乎 → 实际上
+idea: 河里的鱼几乎都没了，只剩最后一条小鱼
+items:
+  - {type: wash, pts: [[66, 300], [534, 300], [534, 500], [66, 500]], col: sky, opacity: 0.35}
+  - {type: water, y: 320, x: [85, 515], rows: 4, col: sky}
+  - {type: fish, at: [300, 420], scale: 0.7}
+  - {type: dashes, pts: [[120, 400], [200, 400]], w: 2, head: 0}
+  - {type: dashes, pts: [[400, 380], [480, 380]], w: 2, head: 0}
+  - {type: poly, pts: [[100, 120], [500, 120], [500, 160], [100, 160]], fill: paper}
+  - {type: poly, pts: [[100, 120], [480, 120], [480, 160], [100, 160]], fill: red, opacity: 0.5}
+  - {type: line, pts: [[100, 120], [500, 120], [500, 160], [100, 160], [100, 120]], w: 3, smooth: false}

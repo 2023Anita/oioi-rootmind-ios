@@ -1,0 +1,11 @@
+id: damage
+kind: word
+chain: 被弄坏了 → 损害
+idea: 暴风雨过后，房顶被掀掉一角，墙上一道裂缝
+items:
+  - {type: cloud, at: [150, 110], scale: 1.2, dark: true, rain: true}
+  - {type: house, at: [330, 470], scale: 2.0}
+  - {type: poly, pts: [[380, 270], [440, 330], [420, 300]], fill: paper}
+  - {type: line, pts: [[300, 360], [320, 400], [300, 440]], w: 5, col: red, smooth: false}
+  - {type: log, at: [500, 450], scale: 0.4, ang: 30}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

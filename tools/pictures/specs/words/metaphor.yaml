@@ -1,0 +1,11 @@
+id: metaphor
+kind: word
+chain: 把时间说成一条河 → 拿一样比另一样 → 隐喻
+idea: 一条河弯弯流过，河面上漂着一只钟，岸边的人若有所思
+items:
+  - {type: river, from: [80, 100], to: [520, 500], w0: 40, w1: 110, bend: 60}
+  - {type: clock, at: [320, 320], scale: 0.8}
+  - {type: ground, y: 480, x: [40, 300]}
+  - {type: person, name: p, hip: [120, 370], face: right, mood: think, hands: {r: [150, 250], l: [90, 380]}, feet: {l: [90, 476], r: [150, 476]}, scarf: red}
+  - {type: bubble, at: [180, 120], rx: 60, ry: 36, kind: thought, tail: [150, 200], fill: sky}
+  - {type: hourglass, at: [180, 120], scale: 0.35}

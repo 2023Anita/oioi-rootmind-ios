@@ -1,0 +1,8 @@
+id: memorandum
+kind: word
+root: memor
+chain: 应当被记住的事 → 正式写下 → 备忘录
+idea: 一份盖了红印的正式文书，一只手正把它递过去
+items:
+  - {type: paper, at: [320, 290], scale: 1.8, lines: 5, seal: true}
+  - {type: hand, at: [150, 380], scale: 1.1, ang: 60}

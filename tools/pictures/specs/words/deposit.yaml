@@ -1,0 +1,13 @@
+id: deposit
+kind: word
+root: pos
+chain: 放下去 → 存进罐里；沉到底 → 存款；沉积
+idea: 人把一枚钱币放进大罐子里，罐底已经攒了一层，红箭头向下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 60]]}
+  - {type: jug, at: [400, 380], scale: 1.5, level: 0.25}
+  - {type: coin, at: [396, 410], scale: 0.5, stack: 3}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [362, 240], l: [180, 360]}, scarf: red}
+  - {type: coin, at: [380, 236], scale: 0.45}
+  - {type: dashes, pts: [[384, 260], [392, 330]], w: 3, col: red, head: 14}
+  - {type: bold_arrow, pts: [[500, 160], [500, 280]], width: 18, col: red}

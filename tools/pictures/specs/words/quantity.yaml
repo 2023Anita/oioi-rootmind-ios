@@ -1,0 +1,10 @@
+id: quantity
+kind: word
+root: quant
+chain: 到底有多少 → 一堆东西的量 → 数量
+idea: 一大堆石子旁边，人数着手指在点数
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: pile, at: [400, 466], scale: 1.4, rows: 5, col: gold}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: think, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [250, 260]}, scarf: red}
+  - {type: tally, at: [400, 200], scale: 0.8, n: 4}

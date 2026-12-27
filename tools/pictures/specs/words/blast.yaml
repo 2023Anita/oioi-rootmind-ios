@@ -1,0 +1,13 @@
+id: blast
+kind: word
+chain: 轰的一下炸开 → 爆炸；一阵强风
+idea: 山脚爆开一团火光，碎石飞溅，山里露出一个隧道口
+items:
+  - {type: mountain, at: [300, 300], scale: 3.6}
+  - {type: hole, at: [300, 420], scale: 1.4}
+  - {type: star, at: [300, 400], r: 50, col: red}
+  - {type: effort, at: [300, 400], r: 70, angles: [-170, -130, -90, -50, -10], len: 30, col: gold}
+  - {type: stone, at: [140, 250], r: 14}
+  - {type: stone, at: [460, 240], r: 16}
+  - {type: stone, at: [200, 180], r: 10}
+  - {type: ground, y: 470, x: [40, 560]}

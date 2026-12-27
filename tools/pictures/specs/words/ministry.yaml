@@ -1,0 +1,11 @@
+id: ministry
+kind: word
+root: min
+chain: 部长办事的地方 → 政府的一个部
+idea: 带柱子的政府大楼，门前一面旗，几个人拿着文件进出
+items:
+  - {type: temple, at: [300, 300], scale: 2.2}
+  - {type: flag, at: [470, 180], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40]]}
+  - {type: person, name: p, hip: [110, 396], face: right, mood: calm, scale: 0.7, hands: {r: [150, 390]}, feet: {l: [95, 466], r: [125, 466]}, scarf: red}
+  - {type: paper, at: [160, 390], scale: 0.4}

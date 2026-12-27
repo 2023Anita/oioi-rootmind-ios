@@ -1,0 +1,9 @@
+id: pillow
+kind: word
+chain: 睡觉时垫在头下的软包 → 枕头
+idea: 一个人侧躺，头枕在鼓鼓的软枕头上睡得正香
+items:
+  - {type: bed, at: [300, 420], scale: 2.4, flip: true}
+  - {type: b97_pillow, at: [150, 360], scale: 1.2}
+  - {type: person, name: p, hip: [330, 370], lean: -90, face: left, mood: sleep, hands: {l: [280, 380], r: [290, 380]}, feet: {l: [460, 380], r: [460, 375]}}
+  - {type: moon, at: [480, 110], scale: 0.5}

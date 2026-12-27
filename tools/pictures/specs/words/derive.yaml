@@ -1,0 +1,11 @@
+id: derive
+kind: word
+root: riv
+chain: 从溪流引水 → 由此得来 → 得到；源于
+idea: 一条小溪旁挖了一道水渠，把水引到田里的小苗那儿
+items:
+  - {type: river, at: [0, 0], from: [120, 60], to: [140, 540], w0: 30, w1: 60}
+  - {type: channel, at: [330, 300], scale: 1.4}
+  - {type: sprout, at: [500, 320], scale: 0.7, stage: 2}
+  - {type: sprout, at: [520, 380], scale: 0.6, stage: 2}
+  - {type: bold_arrow, pts: [[220, 200], [420, 200]], width: 16, col: red}

@@ -1,0 +1,10 @@
+id: antibiotic
+kind: word
+chain: 药丸打倒细菌 → 抗生素
+idea: 一颗大胶囊撞过来，旁边的细菌被打上红叉
+items:
+  - {type: b98_pill, at: [170, 300], scale: 3.0, ang: -20}
+  - {type: b98_germ, at: [380, 220], scale: 1.4, dead: true}
+  - {type: b98_germ, at: [440, 380], scale: 1.4, dead: true}
+  - {type: motion, at: [70, 320], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[260, 280], [330, 240]], col: red, w: 5}

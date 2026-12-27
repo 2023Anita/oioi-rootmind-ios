@@ -1,0 +1,10 @@
+id: arc
+kind: word
+root: arcus
+chain: 弓的弯 → 弧线
+idea: 球被抛出，划出一道弯弯的虚线弧落下
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [100, 358], face: right, mood: calm, hands: {r: [150, 250]}, feet: {l: [74, 466], r: [126, 466]}, scarf: red}
+  - {type: dashes, pts: [[160, 240], [300, 110], [440, 240], [480, 420]], w: 3, head: 12}
+  - {type: ball, at: [482, 440], r: 18, col: gold}

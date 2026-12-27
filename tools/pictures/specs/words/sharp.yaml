@@ -1,0 +1,11 @@
+id: sharp
+kind: word
+root: sharp
+chain: 刀刃锋利 → 一下就切开 → 锋利的；急剧的；敏锐的
+idea: 锋利的刀一划，一张纸干净利落地分成两半
+items:
+  - {type: paper, at: [210, 320], scale: 1.4, lines: 0, ang: -8}
+  - {type: paper, at: [390, 320], scale: 1.4, lines: 0, ang: 8}
+  - {type: knife, at: [300, 180], scale: 1.4, ang: 90}
+  - {type: effort, at: [300, 260], r: 40, angles: [-160, -20], len: 14, col: red}
+  - {type: star, at: [360, 130], r: 12, col: gold}

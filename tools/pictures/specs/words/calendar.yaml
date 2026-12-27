@@ -1,0 +1,8 @@
+id: calendar
+kind: word
+chain: 一年的日子一页页排好 → 日历
+idea: 一本大挂历，日子排成格子，左上角太阳、右上角月亮
+items:
+  - {type: b97_calendar, at: [300, 320], scale: 3.4, mark: [12]}
+  - {type: sun, at: [90, 90], scale: 0.5}
+  - {type: moon, at: [510, 90], scale: 0.5}

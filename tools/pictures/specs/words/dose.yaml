@@ -1,0 +1,10 @@
+id: dose
+kind: word
+chain: 小孩用小一号的量 → 剂量
+idea: 两个量杯，大人的药水满一点，孩子的只到一小格
+items:
+  - {type: jug, at: [200, 340], scale: 1.4, level: 0.7}
+  - {type: jug, at: [420, 370], scale: 1.0, level: 0.3}
+  - {type: person, name: c, hip: [530, 420], face: left, scale: 0.45, feet: {l: [520, 466], r: [540, 466]}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_pill, at: [300, 150], scale: 1.0}

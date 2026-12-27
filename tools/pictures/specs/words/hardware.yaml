@@ -1,0 +1,12 @@
+id: hardware
+kind: word
+chain: 硬邦邦的铁家伙 → 锤子钉子螺丝齿轮 → 五金；硬件
+idea: 桌面上摆着锤子、钉子、螺丝、齿轮和钥匙
+items:
+  - {type: line, pts: [[60, 470], [540, 470]], w: 5}
+  - {type: hammer, at: [170, 330], scale: 1.6, ang: -20}
+  - {type: gear, at: [440, 260], scale: 1.4}
+  - {type: b97_screw, at: [330, 380], scale: 1.1}
+  - {type: nail, at: [270, 410], scale: 0.9}
+  - {type: nail, at: [480, 420], scale: 0.7, ang: 70}
+  - {type: key, at: [420, 440], scale: 0.8}

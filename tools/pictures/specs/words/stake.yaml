@@ -1,0 +1,10 @@
+id: stake
+kind: word
+chain: 钉进地里拴东西的木桩 → 桩；赌注；利害
+idea: 锤子把一根尖木桩敲进地里，绳子拴在桩上
+items:
+  - {type: ground, y: 420, x: [40, 560]}
+  - {type: stake, at: [300, 360], scale: 2.4}
+  - {type: hammer, at: [380, 180], scale: 1.4, ang: -40}
+  - {type: rope, pts: [[300, 380], [400, 400], [520, 380]], thick: 5}
+  - {type: effort, at: [300, 240], r: 40, angles: [-150, -90, -30], len: 14, col: red}

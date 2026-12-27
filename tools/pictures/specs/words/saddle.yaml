@@ -1,0 +1,8 @@
+id: saddle
+kind: word
+chain: 放在马背上让人坐的座 → 马鞍；使承担
+idea: 马背上放着一副红色马鞍，脚蹬垂在两边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_horse, at: [300, 370], scale: 2.0}
+  - {type: b98_saddle, at: [290, 316], scale: 1.2}

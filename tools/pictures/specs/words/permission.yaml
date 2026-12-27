@@ -1,0 +1,11 @@
+id: permission
+kind: word
+root: mit
+chain: 放行通过 → 许可
+idea: 守门人点头，把门打开，人从门里穿过去
+items:
+  - {type: door, at: [260, 190], size: [140, 280], open: 0.8}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [460, 40]]}
+  - {type: person, name: g, hip: [150, 364], face: right, mood: happy, hands: {r: [230, 300]}, feet: {l: [128, 466], r: [172, 466]}}
+  - {type: person, name: p, hip: [460, 364], face: right, mood: happy, feet: {l: [438, 466], r: [482, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[280, 140], [420, 140]], width: 16, col: red}

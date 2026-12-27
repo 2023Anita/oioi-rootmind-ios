@@ -1,0 +1,11 @@
+id: justification
+kind: word
+root: fac
+chain: 使成为正当 → 拿得出的理由 → 正当理由
+idea: 人举着一张证据纸，天平随之摆平
+items:
+  - {type: scale, at: [380, 170], arm: 110, tilt: 0, height: 280, left: {type: ball, r: 22, col: gold, 'off': [0, -18]}, right: {type: ball, r: 22, col: gold, 'off': [0, -18]}}
+  - {type: ground, y: 470, x: [40, 300], shadows: [[150, 45]]}
+  - {type: person, hip: [150, 360], face: right, mood: calm, hands: {l: [120, 400], r: [210, 230]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: paper, at: [230, 200], scale: 0.9, lines: 3}
+  - {type: bold_arrow, pts: [[260, 120], [320, 140]], width: 12, col: red}

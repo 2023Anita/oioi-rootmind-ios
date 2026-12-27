@@ -1,0 +1,9 @@
+id: abolish
+kind: word
+chain: 镣铐被砸开 → 旧制度作废 → 废除
+idea: 人高举双手，手腕间的铁链断成两截，碎环往下掉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: happy, hands: {l: [210, 220], r: [390, 220]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: chain, a: [210, 220], b: [390, 220], n: 7, broken: true}
+  - {type: effort, at: [300, 220], r: 30, angles: [-150, -90, -30, 90], len: 16, col: red}

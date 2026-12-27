@@ -1,0 +1,10 @@
+id: grab
+kind: word
+chain: 鹰爪一把抓起水面的鱼 → 抓取；抢
+idea: 大鸟俯冲，一只手从上面一把攥住水面上的鱼
+items:
+  - {type: water, y: 450, x: [40, 560], rows: 3, col: sky}
+  - {type: bird, at: [300, 130], scale: 3.0}
+  - {type: fish, at: [300, 410], scale: 1.5}
+  - {type: hand, at: [300, 360], scale: 0.9, ang: 180, curl: 0.8}
+  - {type: bold_arrow, pts: [[460, 430], [470, 300], [430, 200]], width: 16, col: red}

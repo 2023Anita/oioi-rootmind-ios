@@ -1,0 +1,12 @@
+id: frontier
+kind: word
+root: front
+chain: 最前沿 → 走到最前面的边上 → 边境；前沿
+idea: 人站在最前面的栅栏边，眺望远处没去过的群山
+items:
+  - {type: ground, y: 470, x: [40, 300], shadows: [[150, 45]]}
+  - {type: fence, at: [290, 440], scale: 1.0, n: 3, gap: 30}
+  - {type: person, hip: [160, 360], face: right, mood: think, hands: {l: [130, 400], r: [210, 240]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red, look: -10}
+  - {type: mountain, at: [460, 320], scale: 1.6}
+  - {type: flag, at: [320, 380], scale: 0.8}
+  - {type: bold_arrow, pts: [[200, 140], [330, 140]], width: 14, col: red}

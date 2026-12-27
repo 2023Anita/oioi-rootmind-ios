@@ -1,0 +1,11 @@
+id: maple
+kind: word
+chain: 五个尖角的红叶树；树干流出甜汁 → 枫树
+idea: 一棵大树旁边飘落一片红枫叶，树干上插着管子往桶里滴糖汁
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [220, 280], scale: 2.4, col: red}
+  - {type: b98_leaf, at: [450, 200], scale: 1.4}
+  - {type: line, pts: [[230, 380], [280, 390]], w: 4}
+  - {type: drops, pts: [[285, 410]], scale: 0.2, col: gold}
+  - {type: b98_bin, at: [290, 450], scale: 0.4, col: gold}

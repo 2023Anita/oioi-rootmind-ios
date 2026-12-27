@@ -1,0 +1,14 @@
+id: sum
+kind: word
+root: summ
+chain: 一层层堆到最上面 → 合起来的总数 → 总和；金额
+idea: 三小摞硬币顺着箭头合成一大摞，最上面一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 200]]}
+  - {type: coin, at: [100, 450], scale: 0.8, stack: 2}
+  - {type: coin, at: [180, 450], scale: 0.8, stack: 3}
+  - {type: coin, at: [100, 340], scale: 0.8, stack: 1}
+  - {type: arrow, pts: [[220, 400], [330, 380]], col: red, w: 5}
+  - {type: arrow, pts: [[140, 300], [330, 300]], col: red, w: 5}
+  - {type: coin, at: [420, 450], scale: 1.1, stack: 8}
+  - {type: star, at: [420, 170], r: 26}

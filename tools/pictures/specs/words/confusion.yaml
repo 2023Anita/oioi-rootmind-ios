@@ -1,0 +1,13 @@
+id: confusion
+kind: word
+root: fus
+chain: 倒在一起 → 乱成一团 → 困惑；混乱
+idea: 人头上绕着一团乱线，四周箭头指向不同方向
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: front, mood: think, hands: {l: [260, 240], r: [350, 400]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: line, pts: [[240, 110], [300, 80], [350, 120], [280, 140], [330, 60], [370, 100], [260, 90]], w: 3}
+  - {type: arrow, pts: [[150, 300], [80, 250]], col: red, w: 5}
+  - {type: arrow, pts: [[450, 300], [520, 250]], col: red, w: 5}
+  - {type: arrow, pts: [[150, 380], [80, 420]], col: red, w: 5}
+  - {type: arrow, pts: [[450, 380], [520, 420]], col: red, w: 5}

@@ -1,0 +1,8 @@
+id: peach
+kind: word
+chain: 粉红带绒毛、中间一道沟的水果 → 桃子
+idea: 枝头挂着两个大桃子，叶子尖尖
+items:
+  - {type: line, pts: [[40, 120], [300, 180], [560, 150]], w: 8, col: gold}
+  - {type: b98_fruit, at: [220, 290], scale: 2.6, kind: peach}
+  - {type: b98_fruit, at: [420, 270], scale: 2.0, kind: peach}

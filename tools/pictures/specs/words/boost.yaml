@@ -1,0 +1,10 @@
+id: boost
+kind: word
+chain: 在下面托一把 → 往上送一截 → 提高；推动
+idea: 一人蹲着用双手托起同伴的脚，把他送上高墙
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50]]}
+  - {type: poly, pts: [[360, 200], [560, 200], [560, 470], [360, 470]], fill: gold}
+  - {type: person, name: a, hip: [260, 410], face: right, mood: strain, hands: {r: [320, 320], l: [305, 325]}, feet: {l: [210, 466], r: [300, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: person, name: b, hip: [330, 230], lean: 10, face: right, mood: happy, hands: {r: [380, 196], l: [370, 160]}, feet: {l: [315, 320], r: [360, 300]}, scarf: red}
+  - {type: bold_arrow, pts: [[150, 400], [150, 200]], width: 18, col: red}

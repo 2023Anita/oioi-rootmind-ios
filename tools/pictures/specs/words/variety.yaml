@@ -1,0 +1,13 @@
+id: variety
+kind: word
+root: var
+chain: 不停变化 → 多种多样 → 多样；品种
+idea: 一排形状、颜色、大小都不同的土豆
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: stone, at: [100, 440], r: 24, col: gold}
+  - {type: stone, at: [180, 430], r: 36, col: red}
+  - {type: stone, at: [280, 445], r: 20, col: ink}
+  - {type: stone, at: [360, 430], r: 34, col: gold}
+  - {type: stone, at: [460, 440], r: 26, col: sky}
+  - {type: sprout, at: [300, 280], stage: 2}

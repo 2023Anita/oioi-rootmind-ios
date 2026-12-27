@@ -1,0 +1,12 @@
+id: superb
+kind: word
+chain: 一流的藏品让人竖起拇指 → 极好的
+idea: 展台上一件精美的陶罐闪着光，人竖起大拇指
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[300, 400], [480, 400], [480, 470], [300, 470]], fill: gold}
+  - {type: pot, at: [390, 320], scale: 1.4}
+  - {type: star, at: [470, 220], r: 16, col: gold}
+  - {type: star, at: [320, 210], r: 12, col: gold}
+  - {type: person, name: p, hip: [160, 356], face: right, mood: happy, hands: {r: [230, 270]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}
+  - {type: hand, at: [240, 250], scale: 0.6, ang: 0, curl: 0.6}

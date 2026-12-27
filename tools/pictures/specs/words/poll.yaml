@@ -1,0 +1,9 @@
+id: poll
+kind: word
+chain: 挨个问大家赞不赞成 → 民意调查；投票
+idea: 一个人举着带勾叉的板子，几个人排队往投票箱里投纸
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ballot, at: [400, 380], scale: 1.4}
+  - {type: crowd, at: [180, 400], scale: 1.6, n: 4}
+  - {type: b96_pie, at: [440, 160], scale: 1.0, frac: 0.7}

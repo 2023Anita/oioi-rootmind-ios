@@ -1,0 +1,13 @@
+id: outrage
+kind: word
+chain: 唯一的医院被关，大家气炸了 → 愤怒；暴行
+idea: 门上贴着红叉的医院前，一群人举拳怒吼
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [420, 420], scale: 1.4}
+  - {type: line, pts: [[390, 350], [450, 410]], w: 6, col: red}
+  - {type: line, pts: [[450, 350], [390, 410]], w: 6, col: red}
+  - {type: crowd, at: [160, 430], scale: 1.4, n: 4, rows: 2, gap: 60}
+  - {type: fist, at: [120, 220], scale: 0.6, ang: -90}
+  - {type: fist, at: [220, 210], scale: 0.6, ang: -90}
+  - {type: effort, at: [170, 260], r: 80, angles: [-150, -90, -30], len: 14, col: red}

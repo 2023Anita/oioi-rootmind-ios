@@ -1,0 +1,7 @@
+id: carpet
+kind: word
+chain: 铺在地上的厚毯子 → 地毯
+idea: 客厅地上铺着一块带流苏的花纹地毯，上方是窗户
+items:
+  - {type: b96_carpet, at: [300, 420], scale: 2.4}
+  - {type: b96_window, at: [300, 170], scale: 1.0}

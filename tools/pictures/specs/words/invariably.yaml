@@ -1,0 +1,14 @@
+id: invariably
+kind: word
+root: var
+chain: 一直不变地 → 总是 → 一贯地
+idea: 彗星每次靠近太阳，尾巴总是朝向背离太阳的一边
+items:
+  - {type: sun, at: [300, 300], scale: 1.2}
+  - {type: orbit, at: [300, 300], rx: 220, ry: 150, a0: 0, a1: 360}
+  - {type: ball, at: [520, 300], r: 12, col: sky}
+  - {type: line, pts: [[532, 300], [570, 300]], w: 6, col: sky}
+  - {type: ball, at: [300, 150], r: 12, col: sky}
+  - {type: line, pts: [[300, 138], [300, 90]], w: 6, col: sky}
+  - {type: ball, at: [80, 300], r: 12, col: sky}
+  - {type: line, pts: [[68, 300], [40, 300]], w: 6, col: sky}

@@ -1,0 +1,9 @@
+id: rattle
+kind: word
+chain: 蛇尾一摇嘎嘎直响 → 发嘎嘎声；使紧张
+idea: 盘着的蛇抬头吐信，尾巴尖的响环在摇，旁边声波
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_snake, at: [330, 380], scale: 2.4}
+  - {type: sound, at: [80, 320], ang: 180, span: 50, n: 3}
+  - {type: line, pts: [[60, 440], [80, 430], [70, 410]], w: 2}

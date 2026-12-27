@@ -1,0 +1,11 @@
+id: motion
+kind: word
+root: mov
+chain: 移动 → 动起来 → 运动
+idea: 一个球从左往右滚，后面拖着速度线和虚线
+items:
+  - {type: ground, y: 420, x: [40, 560]}
+  - {type: dashes, pts: [[80, 398], [300, 398]], w: 3}
+  - {type: ball, at: [370, 380], r: 38, col: gold}
+  - {type: motion, at: [300, 380], ang: 180, n: 4, len: 40, gap: 14}
+  - {type: arrow, pts: [[440, 300], [540, 300]], col: red, w: 5}

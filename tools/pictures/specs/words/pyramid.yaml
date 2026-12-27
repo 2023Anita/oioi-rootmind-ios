@@ -1,0 +1,9 @@
+id: pyramid
+kind: word
+chain: 沙漠里四面三角的巨大石堆 → 金字塔；锥体
+idea: 烈日下的沙漠里立着一座大金字塔，脚下一个小小的人
+items:
+  - {type: sun, at: [470, 110], scale: 0.9}
+  - {type: b98_dune, at: [300, 480], scale: 2.4}
+  - {type: b98_pyramid, at: [300, 320], scale: 2.6}
+  - {type: person, name: p, hip: [100, 428], face: right, mood: calm, scale: 0.4, feet: {l: [91.2, 470], r: [108.8, 470]}, scarf: red}

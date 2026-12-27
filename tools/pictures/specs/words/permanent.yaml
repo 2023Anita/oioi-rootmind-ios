@@ -1,0 +1,11 @@
+id: permanent
+kind: word
+root: mane
+chain: 一直停留 → 永远不走 → 永久的
+idea: 一座山上的石柱稳稳站着，太阳和月亮绕着它一圈圈转
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pillar, at: [300, 360], scale: 1.5}
+  - {type: sun, at: [140, 160], scale: 0.5}
+  - {type: moon, at: [460, 160], scale: 0.5}
+  - {type: orbit, at: [300, 240], rx: 200, ry: 110, a0: 200, a1: 520, col: red}

@@ -1,0 +1,11 @@
+id: incredible
+kind: word
+root: cred
+chain: 不能相信的 → 难以置信的
+idea: 小个子单手举起一块大石头，旁边的人惊得张大嘴
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 392], face: right, mood: happy, scale: 0.7, hands: {r: [240, 220]}, feet: {l: [202, 466], r: [238, 466]}, scarf: red}
+  - {type: stone, at: [250, 160], r: 70}
+  - {type: person, name: p, hip: [450, 358], face: left, mood: surprise, feet: {l: [424, 466], r: [476, 466]}}
+  - {type: effort, at: [450, 230], r: 50, angles: [-150, -90, -30], len: 14}

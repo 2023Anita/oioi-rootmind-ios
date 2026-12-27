@@ -1,0 +1,10 @@
+id: poverty
+kind: word
+chain: 破屋、空碗、补丁衣 → 贫困
+idea: 穿补丁衣服的人捧着空碗坐在破屋前
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [430, 470], scale: 1.3}
+  - {type: b96_crack, at: [430, 400], scale: 0.4, ang: 70}
+  - {type: person, name: p, hip: [230, 410], face: right, mood: sad, hands: {r: [280, 390], l: [270, 395]}, feet: {l: [150, 466], r: [300, 466]}, bend: {l_leg: -1}, scarf: red}
+  - {type: bowl, at: [290, 380], scale: 0.7}

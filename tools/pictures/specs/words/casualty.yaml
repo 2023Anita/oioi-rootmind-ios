@@ -1,0 +1,10 @@
+id: casualty
+kind: word
+root: cad
+chain: 倒下的人 → 伤亡人员
+idea: 一个人头缠绷带躺在地上，另一个人跪着照顾他
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 440], lean: 90, face: right, mood: sad, hands: {l: [250, 466], r: [280, 466]}, feet: {l: [70, 450], r: [80, 462]}}
+  - {type: bandage, at: [330, 412], scale: 0.5, ang: 90}
+  - {type: person, name: p, hip: [440, 410], lean: -25, face: left, mood: calm, hands: {l: [350, 430], r: [360, 440]}, feet: {l: [420, 466], r: [510, 466]}, scarf: red, bend: {l_leg: -1, r_leg: -1}}

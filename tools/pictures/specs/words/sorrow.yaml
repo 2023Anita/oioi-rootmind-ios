@@ -1,0 +1,12 @@
+id: sorrow
+kind: word
+chain: 离开家乡，心里沉甸甸的 → 悲伤；悲痛
+idea: 人坐在路边回头望着远处的小村，眼角流泪
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [480, 468], scale: 0.5}
+  - {type: house, at: [530, 468], scale: 0.4}
+  - {type: stone, at: [200, 446], r: 30}
+  - {type: person, name: p, hip: [200, 410], face: right, mood: sad, hands: {r: [240, 380]}, feet: {l: [250, 466], r: [260, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: drops, pts: [[230, 320]], scale: 0.25}
+  - {type: cloud, at: [300, 120], dark: true}

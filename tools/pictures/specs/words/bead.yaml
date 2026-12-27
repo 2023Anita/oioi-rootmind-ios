@@ -1,0 +1,9 @@
+id: bead
+kind: word
+chain: 中间有孔、能穿成串的小珠 → 珠子
+idea: 一串彩色珠子项链，线头上还穿着一颗正要串上的
+items:
+  - {type: b98_beads, at: [300, 260], scale: 3.2}
+  - {type: line, pts: [[140, 450], [460, 450]], w: 2}
+  - {type: ringshape, at: [380, 450], r: 18, fill: gold, opacity: 0.8}
+  - {type: ringshape, at: [200, 450], r: 16, fill: red, opacity: 0.8}

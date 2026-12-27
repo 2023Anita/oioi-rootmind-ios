@@ -1,0 +1,8 @@
+id: wrist
+kind: word
+chain: 手掌和小臂连着的地方 → 手腕
+idea: 一只大手掌立起，掌根下面一圈红线标出手腕
+items:
+  - {type: hand, at: [300, 250], scale: 2.4, ang: 0, sleeve: true}
+  - {type: ringshape, at: [300, 412], r: 46, col: red}
+  - {type: effort, at: [300, 412], r: 62, angles: [-20, 20, 160, 200], len: 18, col: red}

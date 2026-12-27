@@ -1,0 +1,16 @@
+id: nitrogen
+kind: word
+root: gen
+chain: 生出硝石的元素 → 氮
+idea: 空中的小粒子落进土里，被植物的根吸收，苗长高
+items:
+  - {type: line, pts: [[40, 380], [560, 380]], w: 4}
+  - {type: sprout, at: [300, 300], scale: 1.6, stage: 2}
+  - {type: ball, at: [150, 140], r: 8}
+  - {type: ball, at: [200, 180], r: 8}
+  - {type: ball, at: [420, 140], r: 8}
+  - {type: ball, at: [470, 190], r: 8}
+  - {type: dashes, pts: [[200, 200], [280, 380]], w: 3, head: 12}
+  - {type: dashes, pts: [[420, 200], [320, 380]], w: 3, head: 12}
+  - {type: line, pts: [[300, 380], [270, 440]], w: 4}
+  - {type: line, pts: [[300, 380], [330, 450]], w: 4}

@@ -1,0 +1,16 @@
+id: pesticide
+kind: word
+root: cis
+chain: 杀害虫的东西 → 杀虫剂
+idea: 喷瓶对着叶子上的小虫喷药，虫子上一个红叉
+items:
+  - {type: sprout, at: [380, 420], scale: 2.0, stage: 2}
+  - {type: ball, at: [420, 250], r: 16, col: ink}
+  - {type: line, pts: [[398, 242], [442, 258]], w: 3}
+  - {type: line, pts: [[398, 258], [442, 242]], w: 3}
+  - {type: line, pts: [[414, 234], [408, 222]], w: 3}
+  - {type: line, pts: [[426, 234], [432, 222]], w: 3}
+  - {type: bottle, at: [150, 300], scale: 1.2, ang: 30}
+  - {type: drops, at: [0, 0], pts: [[250, 260], [300, 250], [340, 260]], scale: 0.25}
+  - {type: line, pts: [[390, 220], [450, 280]], w: 7, col: red}
+  - {type: line, pts: [[450, 220], [390, 280]], w: 7, col: red}

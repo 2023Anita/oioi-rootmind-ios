@@ -1,0 +1,11 @@
+id: diabetes
+kind: word
+chain: 血里的糖降不下来 → 糖尿病
+idea: 一堆方糖旁，一滴血里挤满小糖块，红箭头一直向上
+items:
+  - {type: blocks, at: [90, 450], size: [44, 44], cells: [[0, 0], [1, 0], [2, 0], [0.5, 1], [1.5, 1], [1, 2]], cols: [paper, paper]}
+  - {type: drop, at: [360, 300], scale: 2.4, col: red}
+  - {type: poly, pts: [[340, 320], [360, 320], [360, 340], [340, 340]], fill: paper}
+  - {type: poly, pts: [[370, 290], [390, 290], [390, 310], [370, 310]], fill: paper}
+  - {type: poly, pts: [[330, 270], [350, 270], [350, 290], [330, 290]], fill: paper}
+  - {type: bold_arrow, pts: [[500, 440], [500, 160]], width: 18, col: red}

@@ -1,0 +1,16 @@
+id: subscription
+kind: word
+root: scrib
+chain: 签上名定好 → 按期送来 → 订阅；订购费
+idea: 一封封信像排队一样，按着日子一封接一封飞进家门口的信箱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [470, 470], scale: 1.2}
+  - {type: box, at: [340, 380], size: [50, 40], depth: 18, faces: {front: red, top: red}, opacity: {top: 0.35}}
+  - {type: envelope, at: [100, 200], scale: 0.5}
+  - {type: envelope, at: [190, 240], scale: 0.5}
+  - {type: envelope, at: [280, 290], scale: 0.5}
+  - {type: sun, at: [100, 110], scale: 0.3}
+  - {type: sun, at: [190, 150], scale: 0.3}
+  - {type: sun, at: [280, 200], scale: 0.3}
+  - {type: dashes, pts: [[300, 310], [350, 370]], w: 3, col: red, head: 14}

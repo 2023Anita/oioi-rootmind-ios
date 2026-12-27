@@ -1,0 +1,12 @@
+id: effectiveness
+kind: word
+root: fac
+chain: 做出结果的程度 → 管不管用 → 有效性
+idea: 人喝了药，从愁眉苦脸变成精神十足，中间红箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 45], [450, 45]]}
+  - {type: person, hip: [130, 360], face: right, mood: sad, hands: {l: [100, 400], r: [170, 300]}, feet: {l: [100, 466], r: [160, 466]}, lean: 10}
+  - {type: bottle, at: [180, 280], scale: 0.6}
+  - {type: bold_arrow, pts: [[230, 260], [340, 260]], width: 18, col: red}
+  - {type: person, hip: [450, 360], face: front, mood: happy, hands: {l: [390, 220], r: [510, 220]}, feet: {l: [420, 466], r: [480, 466]}, scarf: red}
+  - {type: line, pts: [[420.0, 110], [442.0, 136.0], [486.0, 76.0]], w: 8, col: red, smooth: false}

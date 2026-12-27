@@ -1,0 +1,10 @@
+id: microphone
+kind: word
+root: phon
+chain: 把小声音放大 → 麦克风
+idea: 小鸟一声轻叫，经过喇叭变成一圈圈大声波
+items:
+  - {type: bird, at: [120, 300], scale: 0.8}
+  - {type: sound, at: [150, 300], ang: 0, span: 20, n: 1, r0: 10, step: 8}
+  - {type: megaphone, at: [300, 300], scale: 1.5}
+  - {type: sound, at: [380, 300], ang: 0, span: 60, n: 4}

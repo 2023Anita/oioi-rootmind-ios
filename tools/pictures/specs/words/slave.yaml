@@ -1,0 +1,10 @@
+id: slave
+kind: word
+chain: 被锁链拴住、被迫干活的人 → 奴隶
+idea: 一个人手腕上拴着沉重锁链，弯腰扛着货物
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 366], lean: 30, face: right, mood: sad, hands: {r: [340, 260], l: [320, 250]}, feet: {l: [250, 466], r: [340, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: box, at: [270, 160], size: [110, 80], depth: 20}
+  - {type: chain, a: [340, 270], b: [150, 450], n: 7}
+  - {type: stake, at: [140, 440], scale: 0.8}

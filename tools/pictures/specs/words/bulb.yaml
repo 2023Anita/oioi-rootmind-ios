@@ -1,0 +1,11 @@
+id: bulb
+kind: word
+chain: 亮起的灯泡；土里圆鼓鼓的球茎 → 灯泡；球茎
+idea: 左边一个发亮的灯泡，右边土里的球茎冒出郁金香芽
+items:
+  - {type: bulb, at: [170, 230], scale: 1.6}
+  - {type: ground, y: 380, x: [320, 560]}
+  - {type: poly, pts: [[320, 380], [560, 380], [560, 520], [320, 520]], fill: gold, opacity: 0.35}
+  - {type: ringshape, at: [440, 450], r: 40, fill: gold, opacity: 0.7}
+  - {type: line, pts: [[440, 410], [440, 280]], w: 5, col: sage}
+  - {type: flower, at: [440, 250], scale: 0.7}

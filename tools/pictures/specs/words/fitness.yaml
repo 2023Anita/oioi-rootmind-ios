@@ -1,0 +1,9 @@
+id: fitness
+kind: word
+chain: 游泳锻炼，身体更强健 → 健康；健身；适合
+idea: 一个人在泳池里自由泳，旁边有心形和向上的箭头
+items:
+  - {type: water, y: 300, x: [40, 560], rows: 5, col: sky}
+  - {type: person, name: p, hip: [260, 310], lean: 90, face: right, mood: happy, hands: {r: [360, 250], l: [200, 330]}, feet: {l: [150, 320], r: [160, 300]}, scarf: red}
+  - {type: heart, at: [460, 140], r: 30}
+  - {type: bold_arrow, pts: [[540, 220], [540, 100]], width: 12, col: red}

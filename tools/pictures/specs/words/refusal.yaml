@@ -1,0 +1,12 @@
+id: refusal
+kind: word
+chain: 摆手推开递来的东西 → 拒绝
+idea: 一人递过一杯水，另一人竖起手掌摇头，杯旁一个红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: a, hip: [150, 360], face: right, mood: happy, hands: {r: [240, 300], l: [120, 380]}, feet: {l: [120, 466], r: [180, 466]}}
+  - {type: cup, at: [258, 290], scale: 0.4}
+  - {type: person, name: b, hip: [450, 360], lean: -10, face: left, mood: angry, look: 10, hands: {l: [370, 250], r: [490, 360]}, feet: {l: [420, 466], r: [480, 466]}, scarf: red}
+  - {type: hand, at: [360, 245], scale: 0.7, ang: 0, flip: true}
+  - {type: line, pts: [[270, 200], [320, 250]], w: 6, col: red}
+  - {type: line, pts: [[320, 200], [270, 250]], w: 6, col: red}

@@ -1,0 +1,9 @@
+id: editorial
+kind: word
+root: don
+chain: 编辑写的 → 社论；编辑的
+idea: 一张报纸上一栏文字被红框框出，旁边一支笔
+items:
+  - {type: paper, at: [270, 300], scale: 3.4, lines: 8}
+  - {type: line, pts: [[180, 180], [360, 180], [360, 420], [180, 420], [180, 180]], w: 5, col: red}
+  - {type: pen, at: [470, 380], scale: 0.9, ang: -30}

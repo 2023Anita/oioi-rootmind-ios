@@ -1,0 +1,11 @@
+id: focus
+kind: word
+chain: 光聚在一点 → 焦点 → 集中
+idea: 放大镜把阳光聚成一个亮点，点上冒出火苗
+items:
+  - {type: sun, at: [110, 110], scale: 0.9}
+  - {type: magnifier, at: [300, 260], scale: 2.0}
+  - {type: dashes, pts: [[170, 150], [280, 240]], w: 3, head: 0, col: gold}
+  - {type: dashes, pts: [[280, 270], [330, 430]], w: 3, head: 10, col: red}
+  - {type: fire, at: [330, 440], scale: 0.4, logs: false}
+  - {type: paper, at: [330, 470], lines: 0}

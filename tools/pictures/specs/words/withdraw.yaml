@@ -1,0 +1,11 @@
+id: withdraw
+kind: word
+root: draw
+chain: 往后拉回来 → 撤回；取款；退出
+idea: 人从箱子里把钱币拉回自己手里，身子后退
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [320, 330], size: [160, 140], depth: 30}
+  - {type: person, name: p, hip: [190, 358], lean: -15, face: right, mood: calm, hands: {r: [310, 360]}, feet: {l: [164, 466], r: [216, 466]}, scarf: red}
+  - {type: coin_face, at: [320, 360], scale: 0.4}
+  - {type: bold_arrow, pts: [[400, 260], [260, 260]], width: 14, col: red}

@@ -1,0 +1,10 @@
+id: dwarf
+kind: word
+chain: 比旁边的星球小一大截 → 矮人；矮小的；使相形见绌
+idea: 几颗大行星排开，最边上一颗小小的星球
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.15}
+  - {type: sphere, at: [160, 300], scale: 2.0}
+  - {type: sphere, at: [340, 300], scale: 1.4}
+  - {type: ringshape, at: [480, 300], r: 18, fill: gold, opacity: 0.7}
+  - {type: arrow, pts: [[480, 200], [480, 260]], col: red, w: 5}

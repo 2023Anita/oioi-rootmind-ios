@@ -1,0 +1,19 @@
+id: paragraph
+kind: word
+root: graph
+chain: 旁边做记号 → 一段一段分开 → 段落
+idea: 一张纸上文字分成三块，每块开头旁边一个红记号
+items:
+  - {type: paper, at: [300, 300], scale: 3.8, lines: 0}
+  - {type: line, pts: [[220, 170], [400, 170]], w: 3}
+  - {type: line, pts: [[220, 195], [400, 195]], w: 3}
+  - {type: line, pts: [[220, 220], [400, 220]], w: 3}
+  - {type: line, pts: [[220, 280], [400, 280]], w: 3}
+  - {type: line, pts: [[220, 305], [400, 305]], w: 3}
+  - {type: line, pts: [[220, 330], [400, 330]], w: 3}
+  - {type: line, pts: [[220, 355], [400, 355]], w: 3}
+  - {type: line, pts: [[220, 410], [380, 410]], w: 3}
+  - {type: line, pts: [[220, 435], [380, 435]], w: 3}
+  - {type: line, pts: [[180, 165], [200, 175]], w: 8, col: red}
+  - {type: line, pts: [[180, 275], [200, 285]], w: 8, col: red}
+  - {type: line, pts: [[180, 405], [200, 415]], w: 8, col: red}

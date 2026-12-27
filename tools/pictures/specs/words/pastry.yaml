@@ -1,0 +1,13 @@
+id: pastry
+kind: word
+chain: 一层黄油一层面叠出的酥皮点心 → 糕点；油酥面团
+idea: 一只金黄的牛角面包，旁边切开的酥皮露出一层层
+items:
+  - {type: b98_croissant, at: [220, 300], scale: 2.4}
+  - {type: line, pts: [[380, 300], [520, 300]], w: 4, col: ink}
+  - {type: line, pts: [[380, 316], [520, 316]], w: 4, col: gold}
+  - {type: line, pts: [[380, 332], [520, 332]], w: 4, col: ink}
+  - {type: line, pts: [[380, 348], [520, 348]], w: 4, col: gold}
+  - {type: line, pts: [[380, 364], [520, 364]], w: 4, col: ink}
+  - {type: line, pts: [[380, 380], [520, 380]], w: 4, col: gold}
+  - {type: line, pts: [[380, 396], [520, 396]], w: 4, col: ink}

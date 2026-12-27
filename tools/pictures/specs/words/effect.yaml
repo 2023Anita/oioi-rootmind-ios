@@ -1,0 +1,14 @@
+id: effect
+kind: word
+root: fac
+chain: 做出来 → 做出的结果 → 效果；影响
+idea: 人钉好木箱，一把做好的椅子从箱旁“出来”，红箭头向外，星星闪
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45], [460, 45]]}
+  - {type: box, at: [230, 380], size: [130, 86], depth: 26, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: nail, at: [320, 350], scale: 0.8}
+  - {type: person, hip: [140, 356], face: right, mood: strain, hands: {r: [202, 292], l: [168, 340]}, feet: {l: [100, 466], r: [172, 466]}, scarf: red, lean: 8}
+  - {type: hammer, at: [240, 252], scale: 0.9, ang: 45}
+  - {type: bold_arrow, pts: [[300, 200], [380, 180], [440, 230]], width: 18, col: red}
+  - {type: chair, at: [470, 400], scale: 1.2}
+  - {type: star, at: [520, 260], r: 16, col: gold}

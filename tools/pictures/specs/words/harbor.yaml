@@ -1,0 +1,13 @@
+id: harbor
+kind: word
+chain: 傍晚船只都回到港湾 → 港口；怀有
+idea: 两道防波堤围成港湾，渔船陆续开进来，太阳快落了
+items:
+  - {type: sun, at: [300, 200], half: true}
+  - {type: water, y: 240, x: [40, 560], rows: 6, gap: 40, col: sky}
+  - {type: poly, pts: [[40, 380], [240, 380], [240, 400], [40, 400]], fill: gold}
+  - {type: poly, pts: [[360, 380], [560, 380], [560, 400], [360, 400]], fill: gold}
+  - {type: boat, at: [200, 480], scale: 0.5}
+  - {type: boat, at: [400, 480], scale: 0.5}
+  - {type: boat, at: [300, 340], scale: 0.4}
+  - {type: arrow, pts: [[300, 300], [300, 420]], col: red, w: 4}

@@ -1,0 +1,12 @@
+id: drift
+kind: word
+chain: 随着水慢慢漂走 → 越离越远 → 漂移；趋势
+idea: 两块陆地在水上缓缓分开，各自带着小树，红箭头指向两边
+items:
+  - {type: water, y: 330, x: [40, 560], rows: 5, col: sky}
+  - {type: poly, pts: [[60, 330], [100, 290], [190, 280], [240, 310], [230, 350], [150, 370], [80, 360]], fill: gold}
+  - {type: poly, pts: [[340, 320], [390, 280], [480, 285], [540, 320], [520, 360], [420, 370], [350, 355]], fill: gold}
+  - {type: tree, at: [150, 230], scale: 0.6}
+  - {type: tree, at: [440, 230], scale: 0.6}
+  - {type: bold_arrow, pts: [[240, 440], [120, 450]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[360, 440], [480, 450]], width: 16, col: red}

@@ -1,0 +1,10 @@
+id: evaluate
+kind: word
+root: val
+chain: 把价值估出来 → 评估
+idea: 人把两样东西放上天平称一称，旁边写下估值的硬币
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: scale, at: [300, 200], arm: 130, tilt: -8, height: 260, left: {type: gem, scale: 0.5}, right: {type: book, scale: 0.4}}
+  - {type: coin, at: [480, 450], scale: 0.8, stack: 3}
+  - {type: person, name: p, hip: [110, 367], face: right, mood: think, scale: 0.9, hands: {r: [140, 250]}, feet: {l: [90, 466], r: [130, 466]}, bend: {r_arm: 1}, scarf: red}

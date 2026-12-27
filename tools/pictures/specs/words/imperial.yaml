@@ -1,0 +1,8 @@
+id: imperial
+kind: word
+chain: 皇帝住的宫殿，戴着王冠 → 帝国的
+idea: 一座宏大的宫殿屋顶上悬着一顶金王冠
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [300, 330], scale: 3.0}
+  - {type: crown, at: [300, 100], scale: 1.2}

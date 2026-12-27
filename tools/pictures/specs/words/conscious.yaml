@@ -1,0 +1,12 @@
+id: conscious
+kind: word
+root: sci
+chain: 心里清楚知道 → 醒着 → 有意识的；意识到
+idea: 人睁大眼睛坐起身，头顶灯泡亮着，旁边闹钟在响
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: bed, at: [320, 430], scale: 1.2}
+  - {type: person, name: p, hip: [280, 410], face: right, mood: surprise, feet: {l: [380, 410], r: [400, 410]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bulb, at: [280, 140], scale: 0.6, 'on': true}
+  - {type: clock, at: [500, 330], scale: 0.5}
+  - {type: sound, at: [500, 300], ang: -90, span: 60, n: 2}

@@ -1,0 +1,11 @@
+id: support
+kind: word
+root: port
+chain: 在下面托着 → 支持；支撑
+idea: 红围巾的人在下面用双手托起一块大石板，石板上站着人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: strain, hands: {l: [230, 230], r: [370, 230]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: poly, pts: [[180, 200], [420, 200], [420, 230], [180, 230]], fill: gold, opacity: 0.6}
+  - {type: person, name: q, hip: [300, 136], face: front, mood: happy, scale: 0.6, feet: {l: [287, 196], r: [313, 196]}}
+  - {type: arrow, pts: [[300, 520], [300, 470]], col: red, w: 5}

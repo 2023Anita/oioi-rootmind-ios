@@ -1,0 +1,11 @@
+id: competence
+kind: word
+root: pet
+chain: 追得到 → 做得来 → 能力；胜任
+idea: 弓箭手轻松一箭正中靶心，红星闪亮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40]]}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: happy, hands: {l: [210, 250], r: [160, 250]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: bow, at: [215, 250], scale: 0.9, arrow: false}
+  - {type: target, at: [460, 280], scale: 1.6, arrow: true}
+  - {type: star, at: [460, 170], r: 18, col: red}

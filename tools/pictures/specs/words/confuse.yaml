@@ -1,0 +1,16 @@
+id: confuse
+kind: word
+root: fus
+chain: 倒在一起 → 分不清了 → 使困惑；混淆
+idea: 两罐不同颜色的球倒进同一个碗里搅成一团，人挠头
+items:
+  - {type: jug, at: [150, 170], scale: 0.9, ang: -60, level: 0.4}
+  - {type: jug, at: [450, 170], scale: 0.9, ang: 60, level: 0.4}
+  - {type: bowl, at: [300, 350], scale: 1.6}
+  - {type: ball, at: [280, 320], r: 12, col: red}
+  - {type: ball, at: [310, 315], r: 12, col: gold}
+  - {type: ball, at: [330, 325], r: 12, col: red}
+  - {type: ball, at: [295, 300], r: 12, col: gold}
+  - {type: dashes, pts: [[200, 190], [260, 280]], w: 3, head: 12}
+  - {type: dashes, pts: [[400, 190], [340, 280]], w: 3, head: 12}
+  - {type: effort, at: [300, 330], r: 90, angles: [-160, -20], len: 16}

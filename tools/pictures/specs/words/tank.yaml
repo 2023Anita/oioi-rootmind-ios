@@ -1,0 +1,12 @@
+id: tank
+kind: word
+chain: 大玻璃缸里养小鱼 → 罐；水箱
+idea: 一个大玻璃水箱里游着几条小鱼，冒着气泡
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: b96_tank, at: [300, 370], scale: 2.8}
+  - {type: fish, at: [240, 380], scale: 0.9, col: red}
+  - {type: fish, at: [380, 340], scale: 0.7, col: gold}
+  - {type: fish, at: [320, 420], scale: 0.6, col: red}
+  - {type: ringshape, at: [420, 300], r: 8}
+  - {type: ringshape, at: [430, 270], r: 6}

@@ -1,0 +1,10 @@
+id: modify
+kind: word
+root: mod
+chain: 调整尺度 → 改一改 → 修改；改良
+idea: 罐子的旧轮廓是虚线，红笔把它改成新形状
+items:
+  - {type: ringshape, at: [260, 300], r: 110, fill: false}
+  - {type: pot, at: [260, 320], scale: 1.6}
+  - {type: pen, at: [432, 219], scale: 1.2, ang: 30}
+  - {type: arrow, pts: [[400, 400], [340, 370]], col: red, w: 5}

@@ -1,0 +1,14 @@
+id: symphony
+kind: word
+root: phon
+chain: 一起发声 → 交响乐
+idea: 鼓、号、琴一起响起，满天音符汇成一片
+items:
+  - {type: drum, at: [150, 400]}
+  - {type: trumpet, at: [300, 380], scale: 1.2, ang: -20}
+  - {type: lyre, at: [450, 370]}
+  - {type: note, at: [150, 200], scale: 0.7}
+  - {type: note, at: [250, 150], scale: 0.7}
+  - {type: note, at: [350, 180], scale: 0.7}
+  - {type: note, at: [450, 140], scale: 0.7}
+  - {type: orbit, at: [300, 200], rx: 220, ry: 80, a0: 180, a1: 360, col: red}

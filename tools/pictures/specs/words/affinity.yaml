@@ -1,0 +1,12 @@
+id: affinity
+kind: word
+root: fin
+chain: 边界挨着 → 靠得近合得来 → 亲近；相似
+idea: 两座一模一样的小房子挨在一起，中间一颗心
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: house, at: [200, 460], scale: 1.6}
+  - {type: house, at: [400, 460], scale: 1.6}
+  - {type: heart, at: [300, 170], r: 24}
+  - {type: bold_arrow, pts: [[120, 120], [200, 150]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[480, 120], [400, 150]], width: 12, col: red}

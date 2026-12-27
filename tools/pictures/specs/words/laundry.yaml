@@ -1,0 +1,14 @@
+id: laundry
+kind: word
+chain: 绳上晾满洗好的衣服 → 要洗的衣服；洗衣房
+idea: 两根杆之间拉着绳，上面挂着衬衫，地上一篮脏衣服
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[80, 470], [80, 130]], w: 6}
+  - {type: line, pts: [[520, 470], [520, 130]], w: 6}
+  - {type: line, pts: [[80, 140], [300, 170], [520, 140]], w: 3}
+  - {type: b98_shirt, at: [170, 210], col: sky}
+  - {type: b98_shirt, at: [300, 225], col: red}
+  - {type: b98_shirt, at: [430, 210], col: gold}
+  - {type: b98_bin, at: [300, 420], scale: 0.9, col: gold}
+  - {type: b98_rag, at: [300, 360], scale: 0.7}

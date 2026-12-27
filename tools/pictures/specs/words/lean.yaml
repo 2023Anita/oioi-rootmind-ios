@@ -1,0 +1,9 @@
+id: lean
+kind: word
+chain: 身子斜着靠在墙上 → 倾斜；倚靠
+idea: 人斜着身体用肩膀靠在一面墙上，墙边一座歪塔
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[100, 150], [180, 150], [180, 470], [100, 470]], fill: gold}
+  - {type: person, name: p, hip: [250, 360], lean: -18, face: left, mood: calm, hands: {l: [185, 270], r: [270, 330]}, feet: {l: [270, 466], r: [300, 466]}, scarf: red}
+  - {type: pillar, at: [450, 330], scale: 1.4, ang: 12}

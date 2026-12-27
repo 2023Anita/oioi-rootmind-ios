@@ -1,0 +1,11 @@
+id: universal
+kind: word
+root: vert
+chain: 转成一个整体的 → 全体的 → 普遍的
+idea: 一个大圈把地球上各处的人都围起来
+items:
+  - {type: globe, at: [300, 300], scale: 2.0}
+  - {type: dashes, pts: [[300, 70], [490, 150], [530, 300], [490, 450], [300, 530], [110, 450], [70, 300], [110, 150], [300, 70]], w: 3, head: 0, col: red}
+  - {type: person, hip: [300, 140], face: right, mood: happy, scale: 0.35, feet: {l: [292, 176], r: [308, 176]}}
+  - {type: person, hip: [200, 290], face: right, mood: happy, scale: 0.35, feet: {l: [192, 326], r: [208, 326]}, scarf: red}
+  - {type: person, hip: [400, 290], face: right, mood: happy, scale: 0.35, feet: {l: [392, 326], r: [408, 326]}}

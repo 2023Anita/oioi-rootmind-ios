@@ -1,0 +1,10 @@
+id: merit
+kind: word
+chain: 卷子考得好拿到奖 → 凭本事 → 优点；值得
+idea: 人举着盖了红章的满分卷子，另一只手捧着奖杯
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: happy, hands: {l: [220, 260], r: [380, 280]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: paper, at: [200, 230], scale: 0.8, seal: true}
+  - {type: trophy, at: [400, 250], scale: 0.8}
+  - {type: star, at: [300, 140], r: 22, col: gold}

@@ -1,0 +1,10 @@
+id: honesty
+kind: word
+chain: 捡到钱包原样交还 → 诚实
+idea: 孩子双手把捡到的钱包递还给失主，失主笑了
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 392], face: right, mood: happy, scale: 0.7, hands: {r: [280, 360], l: [272, 366]}, feet: {l: [184.6, 466], r: [215.4, 466]}, scarf: red}
+  - {type: moneybag, at: [300, 350], scale: 0.5}
+  - {type: person, name: a, hip: [430, 360], face: left, mood: happy, hands: {l: [330, 340]}, feet: {l: [452.0, 466], r: [408.0, 466]}, scarf: gold}
+  - {type: heart, at: [300, 160], r: 24}

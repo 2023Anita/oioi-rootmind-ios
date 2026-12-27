@@ -1,0 +1,11 @@
+id: throne
+kind: word
+chain: 国王坐的那把高椅子 → 王位
+idea: 台阶顶上一把高背大椅，椅上放着王冠，年轻人正一步步登上去
+items:
+  - {type: stairs, at: [300, 470], scale: 1.6, n: 4}
+  - {type: poly, pts: [[380, 120], [460, 120], [460, 300], [380, 300]], fill: red}
+  - {type: line, pts: [[380, 120], [460, 120], [460, 300], [380, 300], [380, 120]], w: 5, smooth: false}
+  - {type: poly, pts: [[370, 280], [470, 280], [470, 310], [370, 310]], fill: gold}
+  - {type: crown, at: [420, 250], scale: 0.5}
+  - {type: person, name: p, hip: [250, 330], scale: 0.7, lean: 10, face: right, mood: happy, hands: {r: [290, 310], l: [230, 330]}, feet: {l: [230, 400], r: [270, 380]}, scarf: red}

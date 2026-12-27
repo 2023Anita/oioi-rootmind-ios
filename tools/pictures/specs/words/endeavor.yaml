@@ -1,0 +1,10 @@
+id: endeavor
+kind: word
+root: deb
+chain: 尽到自己的本分 → 努力
+idea: 人用尽全力把一块大石头往坡上推
+items:
+  - {type: poly, pts: [[40, 470], [560, 260], [560, 470]], fill: gold}
+  - {type: stone, at: [390, 280], r: 60}
+  - {type: person, name: p, hip: [260, 340], lean: 45, face: right, mood: strain, hands: {r: [340, 270], l: [335, 290]}, feet: {l: [180, 430], r: [250, 400]}, scarf: red}
+  - {type: effort, at: [360, 280], r: 80, angles: [-160, 180, 160], len: 16}

@@ -1,0 +1,11 @@
+id: approach
+kind: word
+root: prox
+chain: 向这边靠 → 一步步走近 → 接近；方法
+idea: 人沿着脚印一步步走向一棵大树，红箭头指向大树
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40], [460, 60]]}
+  - {type: tree, at: [460, 330], scale: 1.4}
+  - {type: footprints, at: [0, 0], pts: [[60, 490], [230, 490]], n: 4, scale: 0.7, gap: 8}
+  - {type: person, name: p, hip: [270, 364], face: right, mood: calm, feet: {l: [252.0, 466], r: [288.0, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[300, 160], [400, 190]], width: 18, col: red}

@@ -1,0 +1,7 @@
+id: ban
+kind: word
+chain: 一个红圈斜杠，不许用塑料袋 → 禁令；禁止
+idea: 一个塑料袋被红色禁止标志压住
+items:
+  - {type: sack, at: [300, 300], scale: 1.8, col: sky}
+  - {type: b96_noentry, at: [300, 300], scale: 2.6}

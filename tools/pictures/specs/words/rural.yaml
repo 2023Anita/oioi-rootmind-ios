@@ -1,0 +1,11 @@
+id: rural
+kind: word
+chain: 田野、麦捆和小农舍 → 农村的
+idea: 起伏的田地里有一座农舍、一棵树和一捆麦子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [150, 470], scale: 0.9}
+  - {type: tree, at: [300, 380], scale: 0.9}
+  - {type: bundle, at: [440, 410], scale: 0.9}
+  - {type: grass, at: [300, 470], n: 8, gap: 50}
+  - {type: sun, at: [480, 130], scale: 0.7}

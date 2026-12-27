@@ -1,0 +1,10 @@
+id: consequently
+kind: word
+root: sequ
+chain: 随之而来 → 所以 → 因此
+idea: 乌云下雨，紧跟着地上的小苗长高了，红箭头连起两件事
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: cloud, at: [160, 140], scale: 1.2, rain: true}
+  - {type: sprout, at: [420, 430], scale: 1.2, stage: 2}
+  - {type: bold_arrow, pts: [[220, 300], [360, 360]], width: 16, col: red}

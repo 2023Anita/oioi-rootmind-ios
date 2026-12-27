@@ -1,0 +1,11 @@
+id: identify
+kind: word
+root: ident
+chain: 认定是同一个 → 认出是谁 → 识别；确认
+idea: 放大镜下，地上的脚印和一只鞋底花纹一模一样，红勾
+items:
+  - {type: footprints, pts: [[100, 460], [260, 460]], n: 2, scale: 1.0, gap: 20}
+  - {type: magnifier, at: [200, 360], scale: 1.4}
+  - {type: poly, pts: [[380, 300], [420, 260], [480, 270], [500, 320], [470, 380], [400, 380]], fill: ink, opacity: 0.4}
+  - {type: bold_arrow, pts: [[280, 300], [360, 300]], width: 12, col: red}
+  - {type: line, pts: [[410.0, 180], [432.0, 206.0], [476.0, 146.0]], w: 8, col: red, smooth: false}

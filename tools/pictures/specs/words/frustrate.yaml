@@ -1,0 +1,12 @@
+id: frustrate
+kind: word
+root: frustr
+chain: 徒劳 → 怎么做都落空 → 使沮丧；挫败
+idea: 人往筛子里倒水，水全漏下去，人垂头丧气
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45]]}
+  - {type: person, hip: [180, 360], face: right, mood: sad, hands: {r: [250, 250], l: [240, 260]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red, lean: 10}
+  - {type: jug, at: [270, 230], scale: 0.8, ang: -60, level: 0.4}
+  - {type: sieve, at: [370, 320], scale: 1.4}
+  - {type: drops, pts: [[350, 380], [380, 410], [360, 440]], scale: 0.25}
+  - {type: bold_arrow, pts: [[500, 300], [500, 430]], width: 14, col: red}

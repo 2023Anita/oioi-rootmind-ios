@@ -1,0 +1,12 @@
+id: adjustment
+kind: word
+root: jus
+chain: 对准 → 微微调一下 → 调整
+idea: 扳手拧动一个齿轮，旁边刻度指针对到红线
+items:
+  - {type: gear, at: [230, 320], scale: 1.8}
+  - {type: line, pts: [[230, 320], [380, 200]], w: 10}
+  - {type: line, pts: [[370, 180], [400, 210]], w: 10}
+  - {type: ringshape, at: [440, 420], r: 60, fill: paper}
+  - {type: line, pts: [[440, 420], [470, 370]], w: 4, col: red}
+  - {type: bold_arrow, pts: [[120, 160], [180, 120], [240, 140]], width: 12, col: red}

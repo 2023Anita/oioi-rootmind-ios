@@ -1,0 +1,8 @@
+id: embed
+kind: word
+chain: 贝壳被牢牢压在岩层里 → 嵌入
+idea: 几层岩石的剖面里嵌着一枚贝壳化石
+items:
+  - {type: b98_layers, y: 160, x: [40, 560], rows: 5, h: 70}
+  - {type: b98_oyster, at: [300, 330], scale: 1.4}
+  - {type: arrow, pts: [[480, 120], [360, 300]], col: red, w: 5}

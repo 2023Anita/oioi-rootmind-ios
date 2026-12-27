@@ -1,0 +1,11 @@
+id: artificial
+kind: word
+root: fac
+chain: 用手艺做出来 → 不是天然长的 → 人造的
+idea: 两只手用剪刀把纸剪成一朵花
+items:
+  - {type: paper, at: [230, 330], scale: 1.6, lines: 0}
+  - {type: scissors, at: [310, 330], scale: 1.4, ang: -30}
+  - {type: hand, at: [180, 430], scale: 1.0, ang: 20}
+  - {type: flower, at: [440, 260], scale: 1.2}
+  - {type: bold_arrow, pts: [[340, 230], [400, 220]], width: 14, col: red}

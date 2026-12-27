@@ -1,0 +1,12 @@
+id: anticipate
+kind: word
+root: cept
+chain: 提前去接 → 预料；期望
+idea: 球还在半空，人已经把手伸到它要落的地方等着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [380, 358], face: left, mood: happy, hands: {l: [300, 330], r: [310, 340]}, feet: {l: [354, 466], r: [406, 466]}, scarf: red}
+  - {type: ball, at: [120, 160], r: 20, col: red}
+  - {type: dashes, pts: [[140, 170], [240, 200], [300, 300]], w: 3, head: 12}
+  - {type: ringshape, at: [300, 330], r: 30}
+  - {type: bold_arrow, pts: [[440, 140], [330, 200]], width: 12, col: red}

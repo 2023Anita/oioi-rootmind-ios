@@ -1,0 +1,11 @@
+id: mostly
+kind: word
+chain: 多半时间都这样 → 大多；主要地
+idea: 一只小动物抱着树枝呼呼大睡，钟表大半圈被涂成红色
+items:
+  - {type: line, pts: [[60, 380], [320, 300]], w: 7}
+  - {type: mouse, at: [200, 320], scale: 1.6, col: ink}
+  - {type: bubble, at: [260, 230], rx: 30, ry: 20, kind: thought, tail: [220, 290], fill: paper}
+  - {type: ball, at: [450, 230], r: 90, col: red}
+  - {type: poly, pts: [[450, 230], [450, 140], [520, 175]], fill: paper}
+  - {type: clock, at: [450, 230], scale: 0.2}

@@ -1,0 +1,11 @@
+id: host
+kind: word
+root: host
+chain: 招待客人的人 → 主人；主持；宿主
+idea: 主人打开门笑着迎客，手里端着一碗热汤
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 45], [480, 45]]}
+  - {type: door, at: [160, 180], size: [130, 290], open: 0.6}
+  - {type: person, hip: [330, 360], face: right, mood: happy, hands: {r: [390, 330], l: [380, 340]}, feet: {l: [300, 466], r: [360, 466]}, scarf: red}
+  - {type: bowl, at: [400, 330], scale: 0.7, steam: true}
+  - {type: person, hip: [500, 376], face: left, mood: happy, hands: {l: [466, 416], r: [534, 416]}, feet: {l: [470, 482], r: [530, 482]}, scale: 0.85}

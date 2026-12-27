@@ -1,0 +1,16 @@
+id: command
+kind: word
+root: mand
+chain: 用力下令 → 大家照办 → 命令；指挥
+idea: 红围巾的人举手大喊，三个戴头盔的小兵排队朝前走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 45]]}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: shout, hands: {l: [110, 370], r: [200, 180]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: sound, at: [180, 210], ang: 0, span: 40, n: 3}
+  - {type: person, name: a, hip: [330, 396], face: right, mood: calm, scale: 0.7, feet: {l: [315, 466], r: [345, 466]}}
+  - {type: person, name: b, hip: [420, 396], face: right, mood: calm, scale: 0.7, feet: {l: [405, 466], r: [435, 466]}}
+  - {type: person, name: c, hip: [510, 396], face: right, mood: calm, scale: 0.7, feet: {l: [495, 466], r: [525, 466]}}
+  - {type: helmet, at: [330, 300], scale: 0.35}
+  - {type: helmet, at: [420, 300], scale: 0.35}
+  - {type: helmet, at: [510, 300], scale: 0.35}
+  - {type: arrow, pts: [[300, 230], [540, 230]], col: red, w: 5}

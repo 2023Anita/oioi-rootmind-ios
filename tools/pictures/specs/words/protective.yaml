@@ -1,0 +1,13 @@
+id: protective
+kind: word
+root: tect
+chain: 挡在前面的 → 起保护作用的
+idea: 人戴着头盔举着盾牌，落下的石子被挡住
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: person, name: p, hip: [300, 356], face: right, mood: calm, hands: {r: [370, 250], l: [250, 400]}, feet: {l: [278, 466], r: [322, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: helmet, at: [300, 230]}
+  - {type: shield, at: [380, 260], col: gold}
+  - {type: stone, at: [420, 120], r: 14}
+  - {type: stone, at: [340, 100], r: 10}
+  - {type: dashes, pts: [[420, 140], [430, 190]], w: 3, head: 10}

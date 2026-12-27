@@ -1,0 +1,10 @@
+id: lawn
+kind: word
+chain: 房前修剪整齐的草地 → 草坪
+idea: 房子前一片平整的草地，洒水器在喷水
+items:
+  - {type: house, at: [140, 330], scale: 1.0}
+  - {type: poly, pts: [[40, 340], [560, 340], [560, 520], [40, 520]], fill: sage}
+  - {type: grass, at: [300, 520], n: 10, gap: 50, h: 30}
+  - {type: line, pts: [[380, 430], [380, 400]], w: 5}
+  - {type: drops, pts: [[330, 360], [360, 340], [400, 340], [430, 360], [450, 390]], scale: 0.25}

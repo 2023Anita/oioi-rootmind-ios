@@ -1,0 +1,14 @@
+id: apparatus
+kind: word
+root: par
+chain: 准备好的器械 → 仪器；机构
+idea: 实验桌上摆着瓶子、望远镜和一台带齿轮的仪器
+items:
+  - {type: poly, pts: [[60, 400], [540, 400], [540, 412], [60, 412]], fill: gold}
+  - {type: line, pts: [[80, 412], [80, 466]], w: 4}
+  - {type: line, pts: [[520, 412], [520, 466]], w: 4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bottle, at: [130, 350], scale: 0.6}
+  - {type: jug, at: [230, 345], scale: 0.6, level: 0.4}
+  - {type: lever, at: [370, 350], scale: 0.8}
+  - {type: telescope, at: [480, 320], scale: 0.6}

@@ -1,0 +1,13 @@
+id: technique
+kind: word
+root: techn
+chain: 手艺的门道 → 做法 → 技巧；技术
+idea: 画家不用笔，用小刀在画布上抹颜料
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 50], [380, 60]]}
+  - {type: easel, at: [380, 330], scale: 1.4}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: think, hands: {r: [300, 280], l: [180, 380]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: knife, at: [320, 270], scale: 0.5, ang: -30}
+  - {type: brush, at: [110, 440], scale: 0.4, ang: 90}
+  - {type: line, pts: [[92, 412], [128, 448]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[128, 412], [92, 448]], w: 8, col: red, smooth: false}

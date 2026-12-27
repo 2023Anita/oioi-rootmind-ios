@@ -1,0 +1,13 @@
+id: hostage
+kind: word
+chain: 被绑住扣下当筹码的人 → 人质
+idea: 一人被绳子绑在椅子上，愁眉苦脸，门外有人举着喇叭喊话
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [200, 410], scale: 1.0}
+  - {type: person, name: p, hip: [206, 380], face: right, mood: sad, hands: {r: [230, 360], l: [190, 370]}, feet: {l: [270, 466], r: [286, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: rope, pts: [[170, 330], [250, 330]], thick: 6}
+  - {type: rope, pts: [[170, 360], [250, 360]], thick: 6}
+  - {type: person, name: q, hip: [470, 360], face: left, mood: shout, hands: {l: [420, 270], r: [500, 370]}, feet: {l: [440, 466], r: [500, 466]}, scarf: red}
+  - {type: megaphone, at: [400, 260], scale: 0.6, flip: true}
+  - {type: sound, at: [360, 255], ang: 180, span: 40, n: 2}

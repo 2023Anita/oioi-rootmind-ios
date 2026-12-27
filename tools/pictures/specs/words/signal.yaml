@@ -1,0 +1,12 @@
+id: signal
+kind: word
+root: sign
+chain: 做标记 → 发信号
+idea: 人在岸边挥着红旗，远处的小船看到了信号
+items:
+  - {type: ground, y: 470, x: [40, 300], shadows: [[160, 40]]}
+  - {type: water, y: 440, x: [300, 560], rows: 3, col: sky}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: shout, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [220, 180]}, scarf: red}
+  - {type: flag, at: [240, 150], scale: 0.9}
+  - {type: boat, at: [470, 400], scale: 0.6}
+  - {type: sound, at: [270, 150], ang: 0, span: 60, n: 3}

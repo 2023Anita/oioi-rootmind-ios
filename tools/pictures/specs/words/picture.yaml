@@ -1,0 +1,11 @@
+id: picture
+kind: word
+root: pict
+chain: 画出来的 → 图画；设想
+idea: 一幅装框的画：山、太阳和一棵树
+items:
+  - {type: poly, pts: [[120, 140], [480, 140], [480, 440], [120, 440]], fill: paper, opacity: 0.6}
+  - {type: line, pts: [[120, 140], [480, 140], [480, 440], [120, 440], [120, 140]], w: 8, smooth: false}
+  - {type: mountain, at: [300, 380], scale: 1.6}
+  - {type: sun, at: [400, 200], scale: 0.5}
+  - {type: tree, at: [190, 370], scale: 0.6}

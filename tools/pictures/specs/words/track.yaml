@@ -1,0 +1,11 @@
+id: track
+kind: word
+chain: 留下的一道道痕 → 足迹；轨道 → 跟踪
+idea: 沙滩上海龟的爬痕，研究者举着天线追踪信号
+items:
+  - {type: wash, pts: [[66, 360], [534, 360], [534, 500], [66, 500]], col: gold, opacity: 0.35}
+  - {type: footprints, pts: [[300, 480], [380, 420], [460, 380]], n: 4, scale: 0.5, gap: 8}
+  - {type: stone, at: [480, 370], r: 26, col: sage}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: think, hands: {r: [200, 220]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: line, pts: [[200, 220], [200, 160]], w: 4}
+  - {type: sound, at: [200, 160], ang: 0, span: 60, n: 3, r0: 16, step: 16}

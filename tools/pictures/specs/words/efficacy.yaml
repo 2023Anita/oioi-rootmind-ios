@@ -1,0 +1,11 @@
+id: efficacy
+kind: word
+root: fac
+chain: 做出效果的能力 → 药真能治病 → 功效
+idea: 药瓶里滴出一滴药，旁边的体温计红柱从高降到正常
+items:
+  - {type: bottle, at: [200, 260], scale: 1.6}
+  - {type: drops, pts: [[200, 360], [200, 400]], scale: 0.35}
+  - {type: thermometer, at: [400, 280], scale: 1.8, level: 0.35}
+  - {type: bold_arrow, pts: [[480, 160], [480, 330]], width: 16, col: red}
+  - {type: line, pts: [[270.0, 470], [292.0, 496.0], [336.0, 436.0]], w: 8, col: red, smooth: false}

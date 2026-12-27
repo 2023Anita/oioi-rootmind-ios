@@ -1,0 +1,10 @@
+id: imprisonment
+kind: word
+root: prehend
+chain: 抓进去关起来 → 监禁
+idea: 人被关进笼子里，红箭头向里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 70]]}
+  - {type: cage, at: [300, 340], scale: 2.0}
+  - {type: person, name: p, hip: [300, 398], face: front, mood: sad, scale: 0.6, feet: {l: [289.2, 458], r: [310.8, 458]}, hands: {l: [276, 400], r: [324, 400]}}
+  - {type: bold_arrow, pts: [[110, 300], [210, 300]], width: 18, col: red}

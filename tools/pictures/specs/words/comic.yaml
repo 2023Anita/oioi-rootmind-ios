@@ -1,0 +1,13 @@
+id: comic
+kind: word
+root: comed
+chain: 狂欢逗乐的 → 喜剧的；漫画
+idea: 画板上画着一格格小图，中间一张笑脸
+items:
+  - {type: poly, pts: [[80, 120], [520, 120], [520, 480], [80, 480]], fill: gold}
+  - {type: line, pts: [[300, 120], [300, 480]], w: 5}
+  - {type: line, pts: [[80, 300], [520, 300]], w: 5}
+  - {type: mask, at: [190, 210], scale: 0.7}
+  - {type: bolt, at: [410, 210], scale: 0.5}
+  - {type: star, at: [190, 390], r: 26, col: gold}
+  - {type: bubble, at: [410, 390], rx: 60, ry: 40, kind: speech, fill: gold, dots: [[390, 390], [430, 390]]}

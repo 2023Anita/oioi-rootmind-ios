@@ -1,0 +1,11 @@
+id: traditionally
+kind: word
+root: don
+chain: 一代代交下去 → 传统上
+idea: 老人把灯火交给孩子，身后一串脚印
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 358], face: right, mood: calm, hands: {r: [300, 330]}, feet: {l: [174, 466], r: [226, 466]}, beard: true}
+  - {type: candle, at: [310, 300], scale: 0.5}
+  - {type: person, name: p, hip: [400, 397], face: left, mood: happy, scale: 0.65, hands: {l: [320, 340]}, feet: {l: [383, 466], r: [417, 466]}, scarf: red}
+  - {type: footprints, pts: [[50, 500], [180, 500]], n: 3, scale: 0.5, gap: 8}

@@ -1,0 +1,11 @@
+id: spectacle
+kind: word
+root: spect
+chain: 值得看的东西 → 奇观；景象
+idea: 高山之间挂着一道彩虹，人张大嘴仰头看
+items:
+  - {type: mountain, at: [160, 300], scale: 1.4}
+  - {type: mountain, at: [440, 300], scale: 1.4}
+  - {type: rainbow, at: [300, 230], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [300, 385], face: right, mood: surprise, scale: 0.8, feet: {l: [285.6, 466], r: [314.4, 466]}, scarf: red, look: -30}

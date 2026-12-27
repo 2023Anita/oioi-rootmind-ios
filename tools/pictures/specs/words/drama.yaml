@@ -1,0 +1,11 @@
+id: drama
+kind: word
+root: dram
+chain: 表演 → 戏剧；戏剧性事件
+idea: 舞台上一张笑脸面具和一张哭脸面具
+items:
+  - {type: curtain, at: [120, 300], scale: 0.9}
+  - {type: curtain, at: [480, 300], scale: 0.9, flip: true}
+  - {type: mask, at: [240, 280]}
+  - {type: mask, at: [360, 300], sad: true}
+  - {type: line, pts: [[60, 470], [540, 470]], w: 5}

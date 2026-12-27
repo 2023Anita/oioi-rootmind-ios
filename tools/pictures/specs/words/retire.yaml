@@ -1,0 +1,11 @@
+id: retire
+kind: word
+chain: 交出工具回家坐摇椅 → 退休；就寝
+idea: 老人把工作用的锤子放下，坐在椅子上晒太阳看书
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [300, 410], scale: 1.1}
+  - {type: person, name: p, hip: [306, 380], face: right, mood: happy, beard: true, hands: {r: [370, 330], l: [360, 335]}, feet: {l: [370, 466], r: [385, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: book, at: [380, 325], scale: 0.6}
+  - {type: hammer, at: [140, 440], scale: 0.8, ang: 80}
+  - {type: sun, at: [500, 110], scale: 0.7, half: true}

@@ -1,0 +1,10 @@
+id: gap
+kind: word
+chain: 两块地之间断开一道口 → 缺口；差距
+idea: 两段地面中间断开，一个人站在左边看着中间的空缺
+items:
+  - {type: poly, pts: [[40, 360], [240, 360], [240, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[360, 300], [560, 300], [560, 560], [360, 560]], fill: gold}
+  - {type: person, name: p, hip: [170, 250], face: right, mood: surprise, scale: 0.9, feet: {l: [150, 356], r: [190, 356]}, scarf: red}
+  - {type: arrow, pts: [[250, 220], [350, 220]], col: red, w: 5}
+  - {type: arrow, pts: [[350, 220], [250, 220]], col: red, w: 5}

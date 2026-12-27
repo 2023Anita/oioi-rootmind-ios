@@ -1,0 +1,12 @@
+id: range
+kind: word
+root: range
+chain: 排成一排 → 一排山 → 范围；山脉
+idea: 一排连绵的山，下面一支红色双头箭头从这头到那头
+items:
+  - {type: mountain, at: [150, 300], scale: 1.2}
+  - {type: mountain, at: [300, 270], scale: 1.5}
+  - {type: mountain, at: [450, 300], scale: 1.2}
+  - {type: ground, y: 400, x: [40, 560], shadows: []}
+  - {type: bold_arrow, pts: [[300, 470], [80, 470]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[300, 470], [520, 470]], width: 16, col: red}

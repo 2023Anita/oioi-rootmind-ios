@@ -1,0 +1,11 @@
+id: incur
+kind: word
+root: cur
+chain: 跑进去 → 自己招来 → 招致；承担
+idea: 人一头冲进雨云底下，被淋得湿透
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [400, 140], scale: 1.6, dark: true, rain: true}
+  - {type: person, name: p, hip: [380, 358], lean: 20, face: right, mood: surprise, hands: {r: [420, 260], l: [410, 250]}, feet: {l: [330, 466], r: [420, 460]}, scarf: red}
+  - {type: bold_arrow, pts: [[120, 300], [280, 300]], width: 16, col: red}
+  - {type: drops, at: [0, 0], pts: [[350, 260], [440, 300]], scale: 0.25}

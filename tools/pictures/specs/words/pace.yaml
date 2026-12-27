@@ -1,0 +1,10 @@
+id: pace
+kind: word
+chain: 脚步一下快一下慢的速度 → 步速；节奏
+idea: 人大步跑，脚印间距越来越大，节拍器在旁边摆动
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [420, 346], lean: 20, face: right, mood: strain, hands: {r: [480, 290], l: [370, 320]}, feet: {l: [360, 450], r: [480, 466]}, bend: {r_leg: 1}, scarf: red}
+  - {type: footprints, pts: [[60, 480], [330, 480]], n: 6, scale: 0.4}
+  - {type: clock, at: [150, 160], scale: 0.9}
+  - {type: motion, at: [300, 320], ang: 180, n: 3, len: 30, gap: 14}

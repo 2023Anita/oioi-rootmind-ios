@@ -1,0 +1,12 @@
+id: attractive
+kind: word
+root: tract
+chain: 能把人拉过来的 → 有吸引力的
+idea: 一块大磁石般的红心发着光，几个人被绳子拉着走过来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[440, 60]]}
+  - {type: heart, at: [440, 260], r: 60}
+  - {type: effort, at: [440, 260], r: 80, angles: [-160, -120, -60, -20], len: 18, col: gold}
+  - {type: person, name: q, hip: [150, 379], lean: 20, face: right, mood: happy, scale: 0.8, hands: {r: [220, 310]}, feet: {l: [132, 466], r: [168, 466]}}
+  - {type: rope, pts: ['@q.hand_r', [300, 290], [380, 270]], thick: 5}
+  - {type: arrow, pts: [[150, 180], [300, 210]], col: red, w: 5}

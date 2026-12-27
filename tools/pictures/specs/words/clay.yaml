@@ -1,0 +1,11 @@
+id: clay
+kind: word
+chain: 湿软的泥 → 一捏就成形 → 黏土
+idea: 两只手在转盘上捏一团湿泥，泥正慢慢变成一只罐子
+items:
+  - {type: poly, pts: [[180, 420], [420, 420], [400, 450], [200, 450]], fill: ink}
+  - {type: pot, at: [300, 350], scale: 1.2, col: gold}
+  - {type: hand, at: [180, 340], scale: 1.0, ang: 70, curl: 0.4}
+  - {type: hand, at: [420, 340], scale: 1.0, ang: -70, flip: true, curl: 0.4}
+  - {type: orbit, at: [300, 435], rx: 140, ry: 30, a0: 20, a1: 160, col: red}
+  - {type: drops, pts: [[250, 240], [350, 250]], scale: 0.2, col: gold}

@@ -1,0 +1,10 @@
+id: trench
+kind: word
+chain: 海底深深裂开的一条沟 → 沟；战壕；海沟
+idea: 海底剖面上一道又窄又深的沟，红箭头一直指到沟底
+items:
+  - {type: water, y: 100, x: [40, 560], rows: 2, col: sky}
+  - {type: wash, pts: [[40, 100], [560, 100], [560, 300], [40, 300]], col: sky, opacity: 0.2}
+  - {type: poly, pts: [[40, 300], [250, 300], [280, 540], [320, 540], [350, 300], [560, 300], [560, 560], [40, 560]], fill: gold}
+  - {type: arrow, pts: [[300, 160], [300, 500]], col: red, w: 6}
+  - {type: b98_whale, at: [140, 200], scale: 0.5}

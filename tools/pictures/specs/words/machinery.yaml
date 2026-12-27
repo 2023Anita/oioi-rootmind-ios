@@ -1,0 +1,13 @@
+id: machinery
+kind: word
+chain: 很多齿轮连杆一起转的大机器 → 机器；机构
+idea: 一台拖拉机般的机器，内部几个齿轮联动
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [120, 220], size: [320, 180], depth: 30}
+  - {type: gear, at: [210, 300], scale: 0.9}
+  - {type: gear, at: [300, 280], scale: 0.6}
+  - {type: gear, at: [370, 320], scale: 0.8}
+  - {type: wheel, at: [170, 430], scale: 0.7}
+  - {type: wheel, at: [400, 430], scale: 0.7}
+  - {type: b96_steam, at: [460, 160], scale: 0.6, col: ink}

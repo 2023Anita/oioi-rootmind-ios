@@ -1,0 +1,13 @@
+id: bald
+kind: word
+chain: 头顶光光没有头发 → 秃头的
+idea: 正面的大头像头顶光亮，只两侧一点头发，头上闪着光
+items:
+  - {type: ringshape, at: [300, 300], r: 140, fill: gold, opacity: 0.25}
+  - {type: line, pts: [[170, 280], [160, 330]], w: 8}
+  - {type: line, pts: [[430, 280], [440, 330]], w: 8}
+  - {type: eye, at: [250, 300], size: 16}
+  - {type: eye, at: [350, 300], size: 16}
+  - {type: line, pts: [[270, 380], [300, 392], [330, 380]], w: 4}
+  - {type: star, at: [250, 190], r: 16, col: gold}
+  - {type: line, pts: [[200, 230], [230, 200]], w: 4, col: paper}

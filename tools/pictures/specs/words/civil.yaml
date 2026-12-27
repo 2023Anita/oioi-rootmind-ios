@@ -1,0 +1,10 @@
+id: civil
+kind: word
+root: civ
+chain: 公民之间的 → 民用的；文明的
+idea: 城里两个市民客客气气地握手
+items:
+  - {type: city, at: [300, 300], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 358], face: right, mood: happy, hands: {r: [300, 360]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: person, name: p, hip: [380, 358], face: left, mood: happy, hands: {l: [300, 360]}, feet: {l: [354, 466], r: [406, 466]}, hair: bun}

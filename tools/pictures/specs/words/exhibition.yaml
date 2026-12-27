@@ -1,0 +1,17 @@
+id: exhibition
+kind: word
+root: hab
+chain: 拿出来给人看 → 展览
+idea: 展厅墙上挂着几幅画，两个人站在前面观看
+items:
+  - {type: line, pts: [[40, 470], [560, 470]], w: 4}
+  - {type: poly, pts: [[80, 120], [200, 120], [200, 220], [80, 220]], fill: sky}
+  - {type: line, pts: [[80, 120], [200, 120], [200, 220], [80, 220], [80, 120]], w: 4, smooth: false}
+  - {type: poly, pts: [[240, 100], [380, 100], [380, 230], [240, 230]], fill: gold}
+  - {type: line, pts: [[240, 100], [380, 100], [380, 230], [240, 230], [240, 100]], w: 4, smooth: false}
+  - {type: poly, pts: [[420, 120], [530, 120], [530, 220], [420, 220]], fill: red, opacity: 0.5}
+  - {type: line, pts: [[420, 120], [530, 120], [530, 220], [420, 220], [420, 120]], w: 4, smooth: false}
+  - {type: mountain, at: [310, 190], scale: 0.5}
+  - {type: sun, at: [140, 160], scale: 0.3}
+  - {type: person, hip: [220, 390], face: back, mood: calm, hands: {l: [186, 430], r: [254, 430]}, feet: {l: [190, 496], r: [250, 496]}, scarf: red, scale: 0.75}
+  - {type: person, hip: [400, 390], face: back, mood: calm, hands: {l: [366, 430], r: [434, 430]}, feet: {l: [370, 496], r: [430, 496]}, scale: 0.75}

@@ -1,0 +1,19 @@
+id: systematic
+kind: word
+chain: 按步骤一格一格来 → 不漏一个 → 系统的；有条理的
+idea: 九个格子排成方阵，红线按顺序一格接一格蛇形走过，每格打上红点
+items:
+  - {type: poly, pts: [[120, 120], [480, 120], [480, 480], [120, 480]], fill: paper}
+  - {type: line, pts: [[120, 120], [480, 120], [480, 480], [120, 480], [120, 120]], w: 5, smooth: false}
+  - {type: line, pts: [[240, 120], [240, 480]], w: 3}
+  - {type: line, pts: [[360, 120], [360, 480]], w: 3}
+  - {type: line, pts: [[120, 240], [480, 240]], w: 3}
+  - {type: line, pts: [[120, 360], [480, 360]], w: 3}
+  - {type: arrow, pts: [[180, 180], [420, 180], [420, 300], [180, 300], [180, 420], [420, 420]], col: red, w: 5}
+  - {type: ball, at: [180, 180], r: 10, col: red}
+  - {type: ball, at: [300, 180], r: 10, col: red}
+  - {type: ball, at: [420, 180], r: 10, col: red}
+  - {type: ball, at: [420, 300], r: 10, col: red}
+  - {type: ball, at: [300, 300], r: 10, col: red}
+  - {type: ball, at: [180, 300], r: 10, col: red}
+  - {type: ball, at: [180, 420], r: 10, col: red}

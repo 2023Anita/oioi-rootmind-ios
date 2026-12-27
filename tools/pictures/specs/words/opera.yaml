@@ -1,0 +1,11 @@
+id: opera
+kind: word
+root: oper
+chain: 大作品 → 唱出来的大戏 → 歌剧
+idea: 舞台大幕拉开，演员张开双臂高歌，音符飘起
+items:
+  - {type: curtain, at: [300, 300], scale: 2.6, open: 0.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [420, 364], face: front, mood: happy, hands: {l: [350, 220], r: [490, 220]}, feet: {l: [398, 466], r: [442, 466]}, dress: red}
+  - {type: note, at: [220, 150], scale: 0.6}
+  - {type: note, at: [390, 130], scale: 0.6}

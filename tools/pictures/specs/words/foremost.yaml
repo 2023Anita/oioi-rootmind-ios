@@ -1,0 +1,13 @@
+id: foremost
+kind: word
+chain: 排在最前面、最出色的那位 → 最重要的
+idea: 一排画家里最前面那人头上有金星，后面的人跟着学
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [450, 360], face: right, mood: happy, hands: {r: [520, 300]}, feet: {l: [428.0, 466], r: [472.0, 466]}, scarf: red}
+  - {type: brush, at: [520, 290], scale: 0.5, ang: -30}
+  - {type: star, at: [450, 130], r: 20, col: gold}
+  - {type: person, name: a, hip: [320, 381], face: right, mood: think, scale: 0.8, feet: {l: [302.4, 466], r: [337.6, 466]}, scarf: gold}
+  - {type: person, name: b, hip: [210, 392], face: right, mood: think, scale: 0.7, feet: {l: [194.6, 466], r: [225.4, 466]}, scarf: sky}
+  - {type: person, name: c, hip: [110, 402], face: right, mood: think, scale: 0.6, feet: {l: [96.8, 466], r: [123.2, 466]}, scarf: sage}
+  - {type: arrow, pts: [[100, 500], [420, 500]], col: red, w: 5}

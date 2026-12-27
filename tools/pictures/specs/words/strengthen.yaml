@@ -1,0 +1,12 @@
+id: strengthen
+kind: word
+chain: 坚持锻炼，骨头肌肉变结实 → 加强
+idea: 老人举着小哑铃锻炼，旁边一根骨头从细变粗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, beard: true, hands: {r: [260, 230], l: [140, 230]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: barbell, at: [260, 220], scale: 0.4}
+  - {type: barbell, at: [140, 220], scale: 0.4}
+  - {type: bone, at: [420, 200], scale: 0.6}
+  - {type: bone, at: [420, 380], scale: 1.2}
+  - {type: bold_arrow, pts: [[500, 230], [500, 350]], width: 14, col: red}

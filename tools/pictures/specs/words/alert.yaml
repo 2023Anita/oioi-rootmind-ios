@@ -1,0 +1,9 @@
+id: alert
+kind: word
+chain: 站到高处瞪眼四望 → 一有动静就警觉 → 警觉的
+idea: 人站在石头上踮脚张望，天上一只老鹰飞来
+items:
+  - {type: stone, at: [260, 440], r: 70}
+  - {type: person, name: p, hip: [260, 269], face: right, mood: surprise, hands: {r: [300, 230], l: [230, 300]}, feet: {l: [238.0, 375], r: [282.0, 375]}, scarf: red, look: -20}
+  - {type: bird, at: [470, 120], scale: 1.2}
+  - {type: effort, at: [260, 140], r: 40, angles: [-150, -90, -30], len: 14, col: red}

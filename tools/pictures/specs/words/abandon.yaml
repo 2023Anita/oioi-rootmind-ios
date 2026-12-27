@@ -1,0 +1,11 @@
+id: abandon
+kind: word
+chain: 河干了，大家把村子丢下走了 → 抛弃；放弃
+idea: 一座破屋留在原地，一串脚印远去，人背着包走向远方
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [140, 470], scale: 1.2}
+  - {type: b96_crack, at: [140, 410], scale: 0.4, ang: 60}
+  - {type: footprints, pts: [[230, 475], [420, 475]], n: 5, scale: 0.4}
+  - {type: person, name: p, hip: [470, 360], face: right, mood: sad, hands: {r: [500, 400]}, feet: {l: [450, 466], r: [490, 466]}, scarf: red}
+  - {type: sack, at: [440, 280], scale: 0.6}

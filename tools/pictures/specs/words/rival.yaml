@@ -1,0 +1,15 @@
+id: rival
+kind: word
+root: riv
+chain: 共用一条溪的人 → 对手；比得上
+idea: 小溪两岸各有一人提桶打水，互相瞪着
+items:
+  - {type: river, at: [0, 0], from: [300, 60], to: [300, 540], w0: 60, w1: 80}
+  - {type: ground, y: 470, x: [40, 250], shadows: []}
+  - {type: ground, y: 470, x: [350, 560], shadows: []}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: angry, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [226, 420]}, scarf: red}
+  - {type: jug, at: [236, 440], scale: 0.5}
+  - {type: person, name: b, hip: [430, 364], face: left, mood: angry, feet: {l: [412.0, 466], r: [448.0, 466]}, hands: {l: [374, 420]}}
+  - {type: jug, at: [364, 440], scale: 0.5}
+  - {type: bold_arrow, pts: [[210, 180], [280, 180]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[390, 180], [320, 180]], width: 12, col: red}

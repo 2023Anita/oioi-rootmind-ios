@@ -1,0 +1,9 @@
+id: slice
+kind: word
+chain: 刀切下薄薄的一片 → 薄片；切片
+idea: 一条面包被刀切下一片，薄片倒在一边
+items:
+  - {type: bread, at: [250, 320], scale: 2.4}
+  - {type: knife, at: [380, 220], scale: 1.4, ang: 100}
+  - {type: poly, pts: [[420, 300], [450, 290], [470, 400], [440, 410]], fill: gold}
+  - {type: arrow, pts: [[500, 260], [500, 320]], col: red, w: 5}

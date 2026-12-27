@@ -1,0 +1,13 @@
+id: membrane
+kind: word
+chain: 细胞外包一层薄膜 → 挑着放东西进出 → 膜
+idea: 大细胞外圈是一层膜，蓝点被放进来，红叉挡住另一个
+items:
+  - {type: b98_cell, at: [300, 310], scale: 3.4}
+  - {type: arrow, pts: [[60, 220], [150, 260]], col: red, w: 5}
+  - {type: ball, at: [60, 210], r: 12, col: sky}
+  - {type: ball, at: [520, 450], r: 14, col: ink}
+  - {type: line, pts: [[464, 404], [496, 436]], w: 6, col: red}
+  - {type: line, pts: [[496, 404], [464, 436]], w: 6, col: red}
+  - {type: arrow, pts: [[530, 180], [460, 210]], col: red, w: 5}
+  - {type: ball, at: [540, 170], r: 10, col: sky}

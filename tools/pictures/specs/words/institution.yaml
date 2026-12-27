@@ -1,0 +1,11 @@
+id: institution
+kind: word
+root: sist
+chain: 立起来的大机构 → 机构；制度
+idea: 一座立着高柱子的大楼，人们排队走进去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[340, 160]]}
+  - {type: temple, at: [340, 330], scale: 1.9}
+  - {type: person, name: a, hip: [90, 406], face: right, mood: calm, scale: 0.6, feet: {l: [79.2, 466], r: [100.8, 466]}}
+  - {type: person, name: b, hip: [150, 406], face: right, mood: calm, scale: 0.6, feet: {l: [139.2, 466], r: [160.8, 466]}}
+  - {type: bold_arrow, pts: [[100, 260], [200, 260]], width: 12, col: red}

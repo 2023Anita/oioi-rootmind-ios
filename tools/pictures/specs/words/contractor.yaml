@@ -1,0 +1,11 @@
+id: contractor
+kind: word
+root: tract
+chain: 签下合同承包的人 → 承包商
+idea: 戴安全帽的承包商拿着卷好的合同，身后是修了一半的石桥
+items:
+  - {type: bridge, at: [380, 360], scale: 1.4}
+  - {type: water, y: 470, x: [240, 515], rows: 3, col: sky}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: happy, hands: {r: [210, 290]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red, hat: gold}
+  - {type: scroll, at: [230, 280], scale: 0.6, lines: 2}
+  - {type: ground, y: 470, x: [40, 260], shadows: [[150, 40]]}

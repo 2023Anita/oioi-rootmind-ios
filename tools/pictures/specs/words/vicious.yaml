@@ -1,0 +1,9 @@
+id: vicious
+kind: word
+chain: 狼龇着牙恶狠狠扑过来 → 凶狠的；恶毒的
+idea: 一只狼弓身龇牙低吼，眼睛发红，周围有怒气线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wolf, at: [300, 380], scale: 2.6}
+  - {type: effort, at: [470, 300], r: 60, angles: [-60, -20, 20], len: 14, col: red}
+  - {type: line, pts: [[470, 330], [480, 344], [490, 330], [500, 344]], w: 3, col: paper}

@@ -1,0 +1,10 @@
+id: scheme
+kind: word
+chain: 定好的一套做法 → 计划；方案
+idea: 桌上摊开一张规划图，上面画着房子和箭头路线
+items:
+  - {type: paper, at: [300, 300], scale: 3.0, lines: 0}
+  - {type: house, at: [220, 290], scale: 0.5}
+  - {type: house, at: [380, 360], scale: 0.5}
+  - {type: dashes, pts: [[240, 300], [300, 260], [380, 340]], w: 3, head: 10, col: red}
+  - {type: pen, at: [470, 200], scale: 0.9, ang: 30}

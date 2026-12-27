@@ -1,0 +1,11 @@
+id: notice
+kind: word
+root: gno
+chain: 知道了 → 一眼瞧见 → 注意到；通知
+idea: 走路的人突然看到地上一枚亮闪闪的硬币，头边冒出惊讶线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: surprise, hands: {l: [170, 400], r: [230, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, look: 30}
+  - {type: sight, from: '@p.head', to: [380, 455], spread: 10}
+  - {type: coin_face, at: [380, 455], scale: 0.4}
+  - {type: effort, at: '@p.head', r: 40, angles: [-150, -110, -70, -30], len: 14, col: red}

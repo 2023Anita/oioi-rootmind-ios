@@ -1,0 +1,11 @@
+id: comedy
+kind: word
+root: comed
+chain: 欢唱狂欢 → 逗人笑的戏 → 喜剧
+idea: 舞台上戴笑脸面具的人在表演，台下观众笑开了
+items:
+  - {type: curtain, at: [130, 250], scale: 0.9}
+  - {type: curtain, at: [470, 250], scale: 0.9, flip: true}
+  - {type: person, name: p, hip: [300, 268], face: front, mood: happy, hands: {r: [360, 260], l: [240, 260]}, feet: {l: [274, 376], r: [326, 376]}, scarf: red}
+  - {type: mask, at: [300, 160], scale: 0.6}
+  - {type: crowd, at: [300, 470], scale: 1.12, n: 5, happy: true, rows: 1}

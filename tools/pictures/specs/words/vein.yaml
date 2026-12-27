@@ -1,0 +1,9 @@
+id: vein
+kind: word
+chain: 皮下青色的血管 → 静脉；矿脉
+idea: 手臂内侧几条青色的血管，针头对准其中一条抽血
+items:
+  - {type: poly, pts: [[60, 260], [540, 250], [540, 360], [60, 370]], fill: gold}
+  - {type: line, pts: [[80, 320], [200, 300], [320, 320], [440, 300], [540, 310]], w: 6, col: sky}
+  - {type: line, pts: [[200, 300], [280, 280], [380, 270]], w: 4, col: sky}
+  - {type: b97_syringe, at: [380, 180], scale: 1.4, ang: 130}

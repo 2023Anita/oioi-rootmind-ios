@@ -1,0 +1,12 @@
+id: metropolitan
+kind: word
+root: polit
+chain: 母城 → 大都市的
+idea: 一座高楼林立的大城市，周围连着几座小镇
+items:
+  - {type: city, at: [300, 380], scale: 2.0}
+  - {type: house, at: [80, 460], scale: 0.4}
+  - {type: house, at: [520, 460], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[120, 450], [180, 440]], w: 2}
+  - {type: line, pts: [[480, 450], [420, 440]], w: 2}

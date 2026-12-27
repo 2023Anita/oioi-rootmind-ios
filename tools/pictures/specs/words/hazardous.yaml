@@ -1,0 +1,14 @@
+id: hazardous
+kind: word
+root: hazard
+chain: 有风险的 → 碰了会出事 → 危险的
+idea: 几只桶旁着火冒烟，前面立着红色三角警示牌
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: drum, at: [330, 420], scale: 0.9}
+  - {type: drum, at: [430, 420], scale: 0.9}
+  - {type: fire, at: [380, 330], scale: 0.8}
+  - {type: poly, pts: [[120, 400], [170, 300], [220, 400]], fill: red}
+  - {type: line, pts: [[170, 400], [170, 470]], w: 5}
+  - {type: line, pts: [[170, 330], [170, 370]], w: 6}
+  - {type: line, pts: [[170, 382], [170, 386]], w: 6}

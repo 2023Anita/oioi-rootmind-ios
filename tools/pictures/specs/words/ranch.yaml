@@ -1,0 +1,15 @@
+id: ranch
+kind: word
+chain: 栅栏围着大片草地放牛 → 大牧场
+idea: 长长的木栅栏围着一大片草场，几头牛在吃草，远处一座小屋
+items:
+  - {type: poly, pts: [[40, 300], [560, 300], [560, 540], [40, 540]], fill: sage}
+  - {type: house, at: [480, 300], scale: 0.6}
+  - {type: mountain, at: [180, 270], scale: 0.9}
+  - {type: ox, at: [170, 400], scale: 1.0}
+  - {type: ox, at: [380, 380], scale: 0.8, flip: true}
+  - {type: ox, at: [300, 470], scale: 0.9}
+  - {type: fence, at: [120, 530], scale: 0.7}
+  - {type: fence, at: [240, 530], scale: 0.7}
+  - {type: fence, at: [360, 530], scale: 0.7}
+  - {type: fence, at: [480, 530], scale: 0.7}

@@ -1,0 +1,13 @@
+id: performer
+kind: word
+chain: 站到人前耍一手 → 表演者
+idea: 街头艺人抛接三个彩球，围观的人在拍手
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hat: red, hands: {l: [240, 270], r: [360, 270]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: ball, at: [250, 160], r: 18, col: red}
+  - {type: ball, at: [300, 120], r: 18, col: gold}
+  - {type: ball, at: [350, 160], r: 18, col: sky}
+  - {type: dashes, pts: [[240, 250], [240, 190], [300, 130], [360, 190], [360, 250]], w: 2}
+  - {type: crowd, at: [110, 440], scale: 0.8, happy: true}
+  - {type: crowd, at: [490, 440], scale: 0.8, happy: true}

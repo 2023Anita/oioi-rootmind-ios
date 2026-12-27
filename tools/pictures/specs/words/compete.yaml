@@ -1,0 +1,14 @@
+id: compete
+kind: word
+root: pet
+chain: 一起追同一个目标 → 竞争
+idea: 两个弓箭手同时瞄准同一个靶子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [120, 364], face: right, mood: strain, hands: {l: [200, 250], r: [150, 250]}, feet: {l: [98, 466], r: [142, 466]}, scarf: red}
+  - {type: bow, at: [205, 250], scale: 0.9, arrow: true}
+  - {type: person, name: q, hip: [230, 385], face: right, mood: strain, scale: 0.8, hands: {l: [300, 330], r: [260, 330]}, feet: {l: [212, 466], r: [248, 466]}}
+  - {type: bow, at: [305, 330], scale: 0.7, arrow: true}
+  - {type: target, at: [490, 300], scale: 1.3}
+  - {type: dashes, pts: [[230, 250], [420, 280]], w: 3, head: 12}
+  - {type: dashes, pts: [[320, 330], [420, 310]], w: 3, head: 12}

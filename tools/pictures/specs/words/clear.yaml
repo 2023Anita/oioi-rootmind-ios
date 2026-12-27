@@ -1,0 +1,9 @@
+id: clear
+kind: word
+root: clar
+chain: 明亮透亮 → 一眼看清 → 清楚的；清除
+idea: 一杯清水透亮，能看清里面的小鱼
+items:
+  - {type: jug, at: [300, 330], scale: 2.4, level: 0.8}
+  - {type: fish, at: [290, 380], scale: 0.8}
+  - {type: sun, at: [480, 110], scale: 0.6}

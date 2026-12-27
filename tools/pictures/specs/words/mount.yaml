@@ -1,0 +1,11 @@
+id: mount
+kind: word
+root: mount
+chain: 往上登 → 登上；增加
+idea: 红围巾的人沿山坡往上爬，红箭头指向山顶
+items:
+  - {type: poly, pts: [[40, 470], [480, 120], [560, 470]], fill: gold, opacity: 0.5}
+  - {type: line, pts: [[40, 470], [480, 120], [560, 470]], w: 5}
+  - {type: person, name: p, hip: [260, 194], face: right, mood: strain, lean: 30, hands: {r: [330, 240]}, feet: {l: [230, 320], r: [290, 272]}, scarf: red}
+  - {type: arrow, pts: [[330, 330], [430, 250]], col: red, w: 5}
+  - {type: flag, at: [490, 90], scale: 0.6}

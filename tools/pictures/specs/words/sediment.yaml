@@ -1,0 +1,11 @@
+id: sediment
+kind: word
+root: sed
+chain: 沉坐到底的东西 → 沉积物
+idea: 一罐浑水静放，泥沙一层层沉到罐底
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: jug, at: [300, 320], scale: 2.4, level: 0.75}
+  - {type: pile, at: [290, 456], scale: 0.9, rows: 2, col: gold}
+  - {type: dashes, pts: [[230, 220], [230, 380]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[350, 220], [350, 380]], w: 3, col: red, head: 14}

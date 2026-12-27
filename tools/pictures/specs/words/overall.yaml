@@ -1,0 +1,9 @@
+id: overall
+kind: word
+chain: 退后一步看整幅画 → 总体的；总的来说
+idea: 人站远一点看墙上一大幅拼图，视线罩住整张
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [400, 300], scale: 2.0}
+  - {type: person, name: p, hip: [140, 356], face: right, mood: think, hands: {r: [170, 300], l: [120, 300]}, feet: {l: [115, 466], r: [165, 466]}, scarf: red}
+  - {type: sight, from: [160, 236], to: [400, 290], spread: 140, opacity: 0.25}

@@ -1,0 +1,11 @@
+id: relieve
+kind: word
+root: lev
+chain: 再举起来 → 把压着的挪开 → 缓解；解除
+idea: 一个人帮弯腰的人把背上的石头举起来，红箭头向上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [380, 45]]}
+  - {type: person, hip: [240, 360], face: right, mood: strain, hands: {r: [300, 360], l: [280, 370]}, feet: {l: [210, 466], r: [270, 466]}, lean: 40}
+  - {type: stone, at: [260, 200], scale: 0.9, r: 46}
+  - {type: person, hip: [380, 360], face: left, mood: strain, hands: {l: [290, 200], r: [300, 190]}, feet: {l: [350, 466], r: [410, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[160, 260], [160, 140]], width: 16, col: red}

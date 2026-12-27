@@ -1,0 +1,11 @@
+id: crude
+kind: word
+chain: 随手敲出来，粗粗糙糙 → 粗糙的；天然的
+idea: 一把用石头和树枝绑成的粗糙石斧，石头边缘坑坑洼洼
+items:
+  - {type: line, pts: [[200, 480], [360, 140]], w: 14, col: gold}
+  - {type: stone, at: [360, 170], r: 60, col: ink}
+  - {type: rope, pts: [[320, 180], [380, 220]], thick: 6}
+  - {type: rope, pts: [[330, 210], [370, 160]], thick: 6}
+  - {type: effort, at: [400, 160], r: 70, angles: [-60, -20, 20], len: 12}
+  - {type: poly, pts: [[440, 420], [470, 400], [480, 430], [455, 445]], fill: ink}

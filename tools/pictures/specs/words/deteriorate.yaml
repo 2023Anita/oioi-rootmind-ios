@@ -1,0 +1,13 @@
+id: deteriorate
+kind: word
+chain: 一天比一天差 → 恶化
+idea: 三朵花从挺立到低垂到倒下，下面红箭头往下
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[130, 466], [130, 300]], w: 4, col: sage}
+  - {type: flower, at: [130, 280], scale: 0.8}
+  - {type: line, pts: [[300, 466], [300, 360], [330, 320]], w: 4, col: sage}
+  - {type: flower, at: [340, 320], scale: 0.7, col: gold}
+  - {type: line, pts: [[470, 466], [520, 440]], w: 4, col: sage}
+  - {type: flower, at: [530, 440], scale: 0.6, col: ink}
+  - {type: arrow, pts: [[120, 160], [300, 200], [480, 300]], col: red, w: 6}

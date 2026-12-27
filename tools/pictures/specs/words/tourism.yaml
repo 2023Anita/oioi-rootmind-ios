@@ -1,0 +1,12 @@
+id: tourism
+kind: word
+chain: 背包拍照游四方 → 带来生意 → 旅游业
+idea: 背包客拎着行李箱、举相机拍远处的高塔，头顶飞机飞过
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_tower, at: [460, 470], scale: 1.4}
+  - {type: paper_plane, at: [250, 90], scale: 0.9}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: happy, hat: gold, hands: {r: [270, 270], l: [160, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: b97_camera, at: [280, 265], scale: 0.5}
+  - {type: box, at: [120, 400], size: [50, 60], depth: 14}
+  - {type: coin, at: [340, 440], scale: 0.4}

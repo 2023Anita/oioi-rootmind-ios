@@ -1,0 +1,11 @@
+id: thoughtful
+kind: word
+chain: 邻居病了，提着饭菜上门 → 体贴的；深思的
+idea: 人提着冒热气的汤碗敲门，门里病人躺在床上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [360, 200], size: [110, 270], open: 0.6}
+  - {type: bed, at: [480, 430], scale: 0.6}
+  - {type: person, name: p, hip: [230, 360], face: right, mood: happy, hands: {r: [300, 330]}, feet: {l: [208.0, 466], r: [252.0, 466]}, scarf: red}
+  - {type: bowl, at: [310, 330], scale: 0.6, steam: true}
+  - {type: heart, at: [230, 120], r: 20}

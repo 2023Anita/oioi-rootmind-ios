@@ -1,0 +1,9 @@
+id: balance
+kind: word
+chain: 两边一样重 → 平衡；余额
+idea: 人张开双臂站在一根细绳上，身子稳稳不倒
+items:
+  - {type: line, pts: [[60, 380], [540, 380]], w: 4}
+  - {type: person, name: p, hip: [300, 266], face: front, mood: calm, hands: {l: [200, 250], r: [400, 250]}, feet: {l: [290, 376], r: [310, 376]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: line, pts: [[60, 380], [60, 470]], w: 5}
+  - {type: line, pts: [[540, 380], [540, 470]], w: 5}

@@ -1,0 +1,14 @@
+id: guild
+kind: word
+chain: 同一行的手艺人聚成一伙 → 行会；协会
+idea: 三个拿锤子的工匠站在挂着锤子招牌的铺子下，手搭在一起
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[300, 100], [300, 150]], w: 4}
+  - {type: poly, pts: [[220, 150], [380, 150], [380, 210], [220, 210]], fill: gold}
+  - {type: hammer, at: [300, 180], scale: 0.4, ang: 90}
+  - {type: person, name: a, hip: [160, 360], face: right, mood: happy, hands: {r: [290, 300], l: [130, 330]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: gold}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [292, 300], r: [308, 300]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: person, name: b, hip: [440, 360], face: left, mood: happy, hands: {l: [312, 300], r: [470, 330]}, feet: {l: [462.0, 466], r: [418.0, 466]}, scarf: sky}
+  - {type: hammer, at: [120, 340], scale: 0.4}
+  - {type: hammer, at: [480, 340], scale: 0.4, flip: true}

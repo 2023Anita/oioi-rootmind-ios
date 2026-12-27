@@ -1,0 +1,11 @@
+id: bid
+kind: word
+chain: 举牌喊出愿意付的价钱 → 出价；努力
+idea: 拍卖场上几个人举起号牌，最高处的一只手举着金币
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: gavel, at: [480, 160], scale: 0.9}
+  - {type: crowd, at: [250, 420], scale: 1.8, n: 4}
+  - {type: hand, at: [260, 180], scale: 0.9, ang: 0}
+  - {type: coin, at: [260, 110], scale: 0.8}
+  - {type: hand, at: [130, 240], scale: 0.7, ang: -10}

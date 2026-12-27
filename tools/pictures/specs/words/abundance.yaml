@@ -1,0 +1,15 @@
+id: abundance
+kind: word
+root: und
+chain: 波浪满得溢出来 → 很多 → 丰富
+idea: 海湾里鱼多得跳出水面，渔船满载
+items:
+  - {type: wash, pts: [[66, 330], [534, 330], [534, 500], [66, 500]], col: sky, opacity: 0.35}
+  - {type: water, y: 350, x: [85, 515], rows: 4, col: sky}
+  - {type: fish, at: [150, 300], scale: 0.8}
+  - {type: fish, at: [260, 280], scale: 0.8, flip: true}
+  - {type: fish, at: [380, 300], scale: 0.8}
+  - {type: fish, at: [200, 420], scale: 0.8}
+  - {type: fish, at: [340, 440], scale: 0.8, flip: true}
+  - {type: fish, at: [470, 420], scale: 0.8}
+  - {type: boat, at: [450, 250], scale: 0.9}

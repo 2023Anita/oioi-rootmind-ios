@@ -1,0 +1,15 @@
+id: satisfy
+kind: word
+root: sat
+chain: 做够了 → 填满需要 → 满足；使满意
+idea: 水壶把杯子倒得满满的，口渴的人笑着伸手
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: line, pts: [[260, 380], [520, 380]], w: 7, col: ink}
+  - {type: line, pts: [[276, 382], [276, 468]], w: 5, col: ink}
+  - {type: line, pts: [[504, 382], [504, 468]], w: 5, col: ink}
+  - {type: cup, at: [330, 340], scale: 0.8}
+  - {type: jug, at: [420, 250], scale: 0.8, ang: -50, level: 0.4}
+  - {type: drops, at: [0, 0], pts: [[360, 290]], scale: 0.25}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [300, 340]}, scarf: red}
+  - {type: dashes, pts: [[290, 310], [370, 310]], w: 3, col: red}

@@ -1,0 +1,11 @@
+id: desperately
+kind: word
+root: sper
+chain: 没希望了还拼命 → 拼命地；极度地
+idea: 船已经开走，人在岸边拼尽全力往前跑，伸手去追
+items:
+  - {type: ground, y: 470, x: [40, 340], shadows: []}
+  - {type: water, y: 460, x: [340, 560], rows: 3, col: sky}
+  - {type: boat, at: [470, 420], scale: 0.7}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: shout, lean: 30, feet: {l: [150, 466], r: [270, 440]}, hands: {r: [330, 280], l: [140, 320]}, scarf: red}
+  - {type: motion, at: [110, 320], ang: 180, n: 4, len: 30, gap: 14}

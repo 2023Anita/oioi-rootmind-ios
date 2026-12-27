@@ -1,0 +1,12 @@
+id: decorative
+kind: word
+root: dec
+chain: 用来美饰的 → 装饰性的
+idea: 一只罐子身上画满花纹，插着一束花
+items:
+  - {type: pot, at: [300, 360], scale: 2.4}
+  - {type: flower, at: [260, 170], scale: 0.9}
+  - {type: flower, at: [340, 170], scale: 0.9}
+  - {type: star, at: [300, 380], r: 18, col: red}
+  - {type: star, at: [220, 370], r: 12, col: gold}
+  - {type: star, at: [380, 370], r: 12, col: gold}

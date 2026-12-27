@@ -1,0 +1,10 @@
+id: plasma
+kind: word
+chain: 血抽出来静置分层，上面淡黄那层 → 血浆；等离子体
+idea: 一根试管里的血分成两层：上面淡黄色液体，下面红色，箭头指向上层
+items:
+  - {type: line, pts: [[260, 80], [260, 460], [340, 460], [340, 80]], w: 5, smooth: false}
+  - {type: poly, pts: [[262, 140], [338, 140], [338, 300], [262, 300]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[262, 300], [338, 300], [338, 458], [262, 458]], fill: red, opacity: 0.7}
+  - {type: arrow, pts: [[480, 200], [360, 220]], col: red, w: 6}
+  - {type: drops, pts: [[300, 110]], scale: 0.25, col: red}

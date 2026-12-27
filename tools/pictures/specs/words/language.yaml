@@ -1,0 +1,9 @@
+id: language
+kind: word
+root: lingu
+chain: 舌头说出的话 → 语言
+idea: 侧脸张嘴露出舌头，嘴边冒出说话泡
+items:
+  - {type: profile_head, at: [220, 320], scale: 1.4}
+  - {type: line, pts: [[320, 350], [350, 360]], w: 10, col: red}
+  - {type: bubble, at: [440, 200], rx: 90, ry: 60, kind: speech, fill: gold, tail: [360, 270], dots: [[414, 200], [440, 200], [466, 200]]}

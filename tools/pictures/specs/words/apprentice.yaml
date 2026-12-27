@@ -1,0 +1,11 @@
+id: apprentice
+kind: word
+chain: 跟在师傅身边学手艺 → 学徒
+idea: 老工匠在铁砧上锤打，小学徒站在旁边认真看
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[260, 380], [400, 380], [370, 410], [290, 410]], fill: ink, opacity: 0.5}
+  - {type: line, pts: [[330, 410], [330, 466]], w: 12}
+  - {type: person, name: m, hip: [180, 360], face: right, mood: strain, hands: {r: [260, 220], l: [270, 370]}, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: gold, beard: true}
+  - {type: hammer, at: [280, 240], scale: 0.8, ang: 60}
+  - {type: person, name: p, hip: [470, 392], face: left, mood: think, scale: 0.7, feet: {l: [485.4, 466], r: [454.6, 466]}, scarf: red}

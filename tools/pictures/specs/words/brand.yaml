@@ -1,0 +1,9 @@
+id: brand
+kind: word
+chain: 鞋上印的那个记号 → 品牌；打上烙印
+idea: 一只鞋侧面印着一颗红星，旁边印章正在盖
+items:
+  - {type: poly, pts: [[100, 400], [140, 300], [240, 300], [300, 360], [470, 380], [500, 420], [100, 420]], fill: sky}
+  - {type: star, at: [330, 390], r: 22, col: red}
+  - {type: stamp, at: [330, 200], scale: 1.2}
+  - {type: tag, at: [480, 240], scale: 0.9}

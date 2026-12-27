@@ -1,0 +1,12 @@
+id: commentator
+kind: word
+root: ment
+chain: 把心里想的说出来的人 → 解说员 → 评论员
+idea: 红围巾的人拿着喇叭，对着场上的比赛讲解，场上一人在踢球
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40], [420, 40]]}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: shout, hands: {l: [190, 290], r: [200, 270]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: megaphone, at: [218, 270], scale: 0.6}
+  - {type: sound, at: [250, 260], ang: 0, span: 40, n: 3}
+  - {type: person, name: q, hip: [420, 364], face: right, mood: happy, feet: {l: [398, 466], r: [470, 440]}}
+  - {type: ball, at: [500, 440], r: 16, col: gold}

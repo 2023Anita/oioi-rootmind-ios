@@ -1,0 +1,11 @@
+id: mineral
+kind: word
+root: mine
+chain: 矿里挖出的东西 → 矿石 → 矿物；矿物质
+idea: 一堆矿石里闪着几颗宝石和金块
+items:
+  - {type: ground, y: 450, x: [40, 560]}
+  - {type: pile, at: [300, 430], scale: 1.8, rows: 4}
+  - {type: gem, at: [220, 250], scale: 0.7}
+  - {type: gem, at: [380, 240], scale: 0.6}
+  - {type: coin, at: [300, 200], scale: 0.6, stack: 1}

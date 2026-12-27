@@ -1,0 +1,11 @@
+id: retirement
+kind: word
+chain: 工作一辈子，终于歇下来享清闲 → 退休
+idea: 老人在海边躺椅上晒太阳，身旁放着一个存钱罐
+items:
+  - {type: water, y: 400, x: [40, 560], rows: 2, col: sky}
+  - {type: poly, pts: [[40, 420], [560, 420], [560, 560], [40, 560]], fill: gold}
+  - {type: person, name: p, hip: [300, 430], lean: 70, face: right, mood: happy, beard: true, feet: {l: [210, 455], r: [215, 450]}, hands: {l: [330, 400], r: [320, 395]}, scarf: red}
+  - {type: line, pts: [[190, 460], [400, 440]], w: 5}
+  - {type: pot, at: [460, 440], scale: 0.5}
+  - {type: sun, at: [130, 130], scale: 0.9}

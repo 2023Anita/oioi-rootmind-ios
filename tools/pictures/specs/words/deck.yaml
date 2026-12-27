@@ -1,0 +1,10 @@
+id: deck
+kind: word
+chain: 船上铺开的那层平板 → 甲板；一副（牌）
+idea: 一艘大船，上层甲板被红色描出，人站在甲板上
+items:
+  - {type: water, y: 450, x: [40, 560], rows: 2, col: sky}
+  - {type: poly, pts: [[60, 340], [540, 340], [480, 440], [120, 440]], fill: gold}
+  - {type: line, pts: [[60, 340], [540, 340]], w: 8, col: red}
+  - {type: poly, pts: [[200, 260], [400, 260], [400, 340], [200, 340]], fill: sky}
+  - {type: person, name: p, hip: [470, 280], face: left, mood: happy, scale: 0.55, feet: {l: [460, 336], r: [480, 336]}, scarf: red}

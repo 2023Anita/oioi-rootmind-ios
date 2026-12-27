@@ -1,0 +1,11 @@
+id: scale
+kind: word
+chain: 量大小的尺度 → 比例；刻度；规模
+idea: 地图上一段比例尺，一小格对着远处的一大段山路
+items:
+  - {type: paper, at: [300, 280], scale: 3.0, lines: 0}
+  - {type: mountain, at: [240, 260], scale: 0.6}
+  - {type: house, at: [380, 300], scale: 0.4}
+  - {type: dashes, pts: [[200, 300], [380, 300]], w: 3, head: 0}
+  - {type: ruler, at: [300, 450], scale: 1.4}
+  - {type: poly, pts: [[230, 440], [280, 440], [280, 460], [230, 460]], fill: red, opacity: 0.6}

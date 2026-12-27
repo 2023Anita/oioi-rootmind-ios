@@ -1,0 +1,8 @@
+id: palm
+kind: word
+chain: 张开手掌；海边的棕榈树 → 手掌；棕榈
+idea: 一只张开的手掌，旁边一棵长着椰子的棕榈树，叶子也像张开的手指
+items:
+  - {type: hand, at: [180, 300], scale: 2.0, spread: 1.0}
+  - {type: b96_palm, at: [430, 300], scale: 1.8}
+  - {type: poly, pts: [[340, 480], [540, 480], [540, 500], [340, 500]], fill: gold}

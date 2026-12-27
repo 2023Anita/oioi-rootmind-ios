@@ -1,0 +1,10 @@
+id: soar
+kind: word
+chain: 一下冲上高空 → 高飞；猛增
+idea: 一只鹰展翅直冲云霄，旁边一条猛然上扬的红线
+items:
+  - {type: cloud, at: [120, 100], scale: 0.8}
+  - {type: b97_eagle, at: [300, 160], scale: 1.8, ang: -15}
+  - {type: line, pts: [[60, 500], [200, 480], [300, 460], [380, 380], [430, 240], [470, 90]], w: 6, col: red}
+  - {type: ground, y: 520, x: [40, 560]}
+  - {type: house, at: [500, 520], scale: 0.6}

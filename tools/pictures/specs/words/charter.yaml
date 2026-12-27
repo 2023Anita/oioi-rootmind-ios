@@ -1,0 +1,9 @@
+id: charter
+kind: word
+root: chart
+chain: 盖印的一纸文书 → 宪章；特许状
+idea: 一卷展开的长卷，盖着红印，上面放着王冠
+items:
+  - {type: scroll, at: [300, 320], scale: 3.0}
+  - {type: ball, at: [380, 360], r: 22, col: red}
+  - {type: crown, at: [300, 140], scale: 0.7}

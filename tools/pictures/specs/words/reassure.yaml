@@ -1,0 +1,12 @@
+id: reassure
+kind: word
+root: sure
+chain: 一再说没事 → 让人重新安心 → 使放心
+idea: 病人坐在床上发抖，医生轻拍他，头上冒出红心，掉头箭头示意再一次
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: bed, at: [320, 420], scale: 1.6}
+  - {type: person, name: pt, hip: [340, 392], face: left, mood: sad, scale: 0.8, hands: {l: [300, 380]}, feet: {l: [280, 466], r: [296, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: person, name: d, hip: [150, 356], face: right, mood: happy, hands: {r: [310, 270], l: [130, 400]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: heart, at: [330, 150], r: 20}
+  - {type: bold_arrow, pts: [[440, 160], [480, 100], [420, 70], [380, 120]], width: 14, col: red}

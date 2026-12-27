@@ -1,0 +1,12 @@
+id: midst
+kind: word
+chain: 四面都是风雨，人在正中 → 中间；当中
+idea: 一人撑着伞站在中央，四周风雨环绕
+items:
+  - {type: cloud, at: [150, 100], scale: 1.0, rain: true, dark: true}
+  - {type: cloud, at: [450, 100], scale: 1.0, rain: true, dark: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: calm, hands: {r: [330, 270], l: [260, 380]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: umbrella, at: [330, 200], scale: 1.4}
+  - {type: motion, at: [100, 300], ang: 0, n: 3, len: 50, gap: 20}
+  - {type: motion, at: [500, 300], ang: 180, n: 3, len: 50, gap: 20}

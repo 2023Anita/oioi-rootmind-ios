@@ -1,0 +1,12 @@
+id: diet
+kind: word
+root: diet
+chain: 一种生活方式 → 每天吃什么 → 饮食；节食
+idea: 一碗蔬菜、一个苹果，人用软尺量腰围
+items:
+  - {type: box, at: [60, 400], size: [300, 20], depth: 10}
+  - {type: bowl, at: [140, 380], scale: 0.9, food: true}
+  - {type: ball, at: [260, 375], r: 26, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [450, 358], face: left, mood: calm, hands: {l: [410, 360], r: [490, 360]}, feet: {l: [424, 466], r: [476, 466]}, scarf: red}
+  - {type: line, pts: [[410, 360], [450, 368], [490, 360]], w: 4, col: red}

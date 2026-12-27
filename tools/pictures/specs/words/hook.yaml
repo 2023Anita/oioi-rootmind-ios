@@ -1,0 +1,10 @@
+id: hook
+kind: word
+chain: 末端弯尖的铁钩 → 一下勾住 → 钩子；钩住
+idea: 一根线垂下来，末端的弯钩勾住了一条鱼
+items:
+  - {type: line, pts: [[300, 40], [300, 220]], w: 3}
+  - {type: b97_hook, at: [300, 280], scale: 1.6}
+  - {type: fish, at: [300, 400], scale: 1.6, ang: -70}
+  - {type: water, y: 330, x: [40, 560], rows: 4, col: sky}
+  - {type: bold_arrow, pts: [[450, 430], [450, 260]], width: 16, col: red}

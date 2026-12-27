@@ -1,0 +1,10 @@
+id: ribbon
+kind: word
+chain: 剪彩时拉开的长红带 → 缎带
+idea: 门前拉着一条红缎带，人拿剪刀剪断
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [220, 190], size: [160, 280], open: 0.0}
+  - {type: b98_ribbon, at: [300, 340], scale: 1.6, len: 300, cut: false}
+  - {type: person, name: p, hip: [470, 360], face: left, mood: happy, hands: {l: [400, 330], r: [500, 340]}, feet: {l: [492.0, 466], r: [448.0, 466]}, scarf: red}
+  - {type: scissors, at: [375, 340], scale: 0.6, flip: true, ang: 180}

@@ -1,0 +1,14 @@
+id: council
+kind: word
+chain: 一群人围坐商量 → 委员会；理事会
+idea: 几个人围着长桌开会，一个人举手投票
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[150, 380], [450, 380]], w: 6}
+  - {type: line, pts: [[170, 382], [170, 466]], w: 4}
+  - {type: line, pts: [[430, 382], [430, 466]], w: 4}
+  - {type: person, name: a, hip: [110, 379], face: right, mood: calm, scale: 0.8, hands: {r: [140, 220]}, feet: {l: [92, 466], r: [128, 466]}, bend: {r_arm: 1}}
+  - {type: person, name: b, hip: [250, 312], face: right, mood: think, scale: 0.6, feet: {l: [237, 376], r: [263, 376]}}
+  - {type: person, name: c, hip: [350, 312], face: left, mood: happy, scale: 0.6, feet: {l: [337, 376], r: [363, 376]}, scarf: red}
+  - {type: person, name: d, hip: [490, 379], face: left, mood: calm, scale: 0.8, hands: {l: [460, 220]}, feet: {l: [472, 466], r: [508, 466]}, bend: {l_arm: -1}}
+  - {type: paper, at: [300, 360], scale: 0.4, lines: 2}

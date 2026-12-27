@@ -1,0 +1,12 @@
+id: assault
+kind: word
+root: sal
+chain: 猛地跳向 → 扑上去 → 攻击
+idea: 狼腾空扑向羊圈的围栏，围栏里的羊吓得往后缩
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[460, 60]]}
+  - {type: fence, at: [420, 430]}
+  - {type: sheep, at: [500, 440], scale: 0.7}
+  - {type: wolf, at: [220, 310], scale: 1.2, ang: -20}
+  - {type: motion, at: [100, 320], ang: 180, n: 4, len: 36, gap: 14}
+  - {type: bold_arrow, pts: [[200, 180], [360, 260]], width: 18, col: red}

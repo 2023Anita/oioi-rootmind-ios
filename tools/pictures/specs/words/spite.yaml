@@ -1,0 +1,13 @@
+id: spite
+kind: word
+root: spect
+chain: 轻蔑地看 → 存心使坏 → 恶意
+idea: 一人斜眼冷笑，故意推倒别人搭好的积木塔
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [460, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: angry, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [300, 340]}, scarf: red}
+  - {type: blocks, at: [310, 470], size: [50, 40], cells: [[0, 0], [0, 1]], cols: [gold]}
+  - {type: blocks, at: [330, 400], size: [50, 40], cells: [[0, 0]], cols: [gold]}
+  - {type: box, at: [380, 360], size: [50, 40], depth: 10, dang: 30, faces: {front: gold}}
+  - {type: person, name: b, hip: [470, 396], face: left, mood: sad, scale: 0.7, feet: {l: [457.4, 466], r: [482.6, 466]}}
+  - {type: motion, at: [420, 350], ang: 0, n: 3, len: 30, gap: 14}

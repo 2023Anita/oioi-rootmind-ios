@@ -1,0 +1,12 @@
+id: medical
+kind: word
+root: medic
+chain: 治疗的 → 跟看病有关的 → 医学的；医疗的
+idea: 病人躺在床上，旁边医生拿着药瓶和绷带
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 100]]}
+  - {type: bed, at: [220, 410], scale: 1.5}
+  - {type: person, name: s, hip: [290, 360], face: right, mood: sad, lean: -90, feet: {l: [110, 370], r: [110, 360]}}
+  - {type: person, name: p, hip: [450, 364], face: left, mood: calm, hands: {l: [380, 330], r: [400, 320]}, feet: {l: [428, 466], r: [472, 466]}, scarf: red}
+  - {type: bottle, at: [380, 300], scale: 0.5}
+  - {type: bandage, at: [450, 180], scale: 0.6}

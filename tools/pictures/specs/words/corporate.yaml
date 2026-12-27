@@ -1,0 +1,10 @@
+id: corporate
+kind: word
+root: corp
+chain: 结成一个身体的 → 公司的；团体的
+idea: 一栋办公楼，一群人从同一扇门走进去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: city, at: [300, 330], scale: 1.2}
+  - {type: crowd, at: [300, 445], scale: 0.96, n: 5, rows: 1}
+  - {type: bold_arrow, pts: [[300, 120], [300, 60]], width: 10, col: red}

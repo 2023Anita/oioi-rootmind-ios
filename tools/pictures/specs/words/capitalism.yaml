@@ -1,0 +1,11 @@
+id: capitalism
+kind: word
+root: capit
+chain: 资本当头 → 钱生钱 → 资本主义
+idea: 一座工厂顶上压着一个大钱袋，钱币往上叠
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [260, 400], scale: 2.0}
+  - {type: moneybag, at: [420, 220], scale: 1.4}
+  - {type: coin, at: [480, 440], scale: 0.6, stack: 4}
+  - {type: bold_arrow, pts: [[500, 360], [500, 300]], width: 12, col: red}

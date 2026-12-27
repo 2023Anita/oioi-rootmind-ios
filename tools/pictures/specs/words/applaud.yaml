@@ -1,0 +1,12 @@
+id: applaud
+kind: word
+root: plaud
+chain: 对着拍手 → 鼓掌；称赞
+idea: 红围巾的人对着台上的歌手啪啪拍手
+items:
+  - {type: poly, pts: [[340, 300], [540, 300], [540, 470], [340, 470]], fill: gold, opacity: 0.4}
+  - {type: person, name: s, hip: [440, 215], face: front, mood: happy, scale: 0.8, hands: {l: [400, 190], r: [480, 190]}, feet: {l: [422, 296], r: [458, 296]}}
+  - {type: note, at: [510, 150], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 340]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, hands: {l: [240, 260], r: [245, 270]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: sound, at: [270, 250], ang: -30, span: 40, n: 3}

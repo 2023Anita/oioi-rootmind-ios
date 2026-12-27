@@ -1,0 +1,25 @@
+id: freight
+kind: word
+chain: 火车拉着一车车货物 → 货运；货物
+idea: 火车头拉着几节装满箱子的车皮
+items:
+  - {type: line, pts: [[40, 440], [560, 440]], w: 4}
+  - {type: poly, pts: [[440, 300], [540, 300], [540, 420], [440, 420]], fill: red}
+  - {type: poly, pts: [[480, 260], [510, 260], [510, 300], [480, 300]], fill: ink, opacity: 0.6}
+  - {type: poly, pts: [[60, 360], [180, 360], [180, 420], [60, 420]], fill: gold}
+  - {type: poly, pts: [[190, 360], [310, 360], [310, 420], [190, 420]], fill: gold}
+  - {type: poly, pts: [[320, 360], [440, 360], [440, 420], [320, 420]], fill: gold}
+  - {type: box, at: [70, 310], size: [50, 50], depth: 12}
+  - {type: box, at: [200, 310], size: [50, 50], depth: 12}
+  - {type: box, at: [330, 310], size: [50, 50], depth: 12}
+  - {type: box, at: [125, 320], size: [44, 40], depth: 10}
+  - {type: box, at: [255, 320], size: [44, 40], depth: 10}
+  - {type: box, at: [385, 320], size: [44, 40], depth: 10}
+  - {type: wheel, at: [80, 430], scale: 0.2}
+  - {type: wheel, at: [145, 430], scale: 0.2}
+  - {type: wheel, at: [210, 430], scale: 0.2}
+  - {type: wheel, at: [275, 430], scale: 0.2}
+  - {type: wheel, at: [340, 430], scale: 0.2}
+  - {type: wheel, at: [405, 430], scale: 0.2}
+  - {type: wheel, at: [470, 430], scale: 0.2}
+  - {type: wheel, at: [535, 430], scale: 0.2}

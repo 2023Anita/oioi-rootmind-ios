@@ -1,0 +1,10 @@
+id: judgement
+kind: word
+root: jus
+chain: 判断 → 判决
+idea: 天平倾向一边，法槌重重落下
+items:
+  - {type: scale, at: [240, 170], arm: 120, tilt: 14, height: 280, left: {type: ball, r: 22, col: gold, 'off': [0, -18]}, right: {type: ball, r: 30, col: red, 'off': [0, -26]}}
+  - {type: box, at: [380, 420], size: [130, 30], depth: 14, faces: {front: gold, top: gold}}
+  - {type: gavel, at: [450, 360], scale: 1.2, ang: -60}
+  - {type: effort, at: [440, 420], r: 30, angles: [-160, -120, -60, -20], len: 14, col: red}

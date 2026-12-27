@@ -1,0 +1,12 @@
+id: heap
+kind: word
+chain: 落叶菜叶堆成一大堆 → 一堆；堆积
+idea: 人用叉子把落叶往一大堆上堆
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pile, at: [380, 420], scale: 1.6, rows: 4, r: 16}
+  - {type: b98_leaf, at: [360, 320], scale: 0.4, col: gold}
+  - {type: b98_leaf, at: [440, 350], scale: 0.4}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: strain, hands: {r: [250, 360], l: [230, 340]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red}
+  - {type: line, pts: [[200, 300], [300, 420]], w: 4}
+  - {type: arrow, pts: [[240, 220], [340, 300]], col: red, w: 5}

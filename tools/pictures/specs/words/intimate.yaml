@@ -1,0 +1,12 @@
+id: intimate
+kind: word
+root: intim
+chain: 最里面的 → 心贴着心 → 亲密的；暗示
+idea: 两个人靠在一起说悄悄话，周围套着一层层圈，最里面一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 45], [340, 45]]}
+  - {type: ringshape, at: [300, 280], r: 200, opacity: 0.1}
+  - {type: ringshape, at: [300, 280], r: 140, opacity: 0.15}
+  - {type: person, hip: [260, 360], face: right, mood: happy, hands: {r: [300, 320], l: [240, 400]}, feet: {l: [230, 466], r: [290, 466]}, scarf: red, lean: 10}
+  - {type: person, hip: [340, 360], face: left, mood: happy, hands: {l: [300, 330], r: [360, 400]}, feet: {l: [310, 466], r: [370, 466]}, lean: 10}
+  - {type: heart, at: [300, 150], r: 20}

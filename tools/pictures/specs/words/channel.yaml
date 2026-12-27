@@ -1,0 +1,8 @@
+id: channel
+kind: word
+root: can
+chain: 水渠 → 引着东西流过去 → 频道；渠道
+idea: 一条笔直的水渠，水顺着箭头从一头流到另一头
+items:
+  - {type: channel, at: [300, 300], scale: 3.0}
+  - {type: bold_arrow, pts: [[80, 200], [520, 200]], width: 16, col: red}

@@ -1,0 +1,11 @@
+id: strategy
+kind: word
+chain: 先想好怎么走每一步 → 战略；策略
+idea: 棋盘上一颗棋子沿红色虚线绕开对手，走向旗子
+items:
+  - {type: board, at: [300, 300], scale: 2.2}
+  - {type: ball, at: [160, 400], r: 20, col: red}
+  - {type: ball, at: [300, 300], r: 20, col: ink}
+  - {type: ball, at: [250, 220], r: 20, col: ink}
+  - {type: dashes, pts: [[170, 380], [380, 380], [420, 250], [420, 190]], w: 3, head: 12, col: red}
+  - {type: flag, at: [440, 170], scale: 0.6}

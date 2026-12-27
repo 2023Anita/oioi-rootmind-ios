@@ -1,0 +1,10 @@
+id: brow
+kind: word
+chain: 站上山坡的顶 → 坡顶；额头；眉
+idea: 人站在山坡最高处，下望山谷
+items:
+  - {type: poly, pts: [[40, 300], [200, 280], [320, 330], [400, 460], [560, 540], [40, 540]], fill: sage, opacity: 0.35}
+  - {type: person, name: p, hip: [220, 199], face: right, mood: surprise, scale: 0.8, feet: {l: [202.4, 284], r: [237.6, 284]}, scarf: red, look: 30}
+  - {type: house, at: [480, 520], scale: 0.5}
+  - {type: tree, at: [400, 500], scale: 0.4}
+  - {type: dashes, pts: [[260, 260], [440, 440]], w: 3, head: 12}

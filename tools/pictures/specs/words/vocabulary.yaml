@@ -1,0 +1,14 @@
+id: vocabulary
+kind: word
+root: voc
+chain: 叫出东西的名字 → 一堆词 → 词汇
+idea: 一本打开的书里飞出许多小卡片，每张对着一个东西
+items:
+  - {type: book, at: [200, 380], scale: 1.4}
+  - {type: poly, pts: [[300, 150], [350, 150], [350, 190], [300, 190]], fill: gold}
+  - {type: poly, pts: [[380, 220], [430, 220], [430, 260], [380, 260]], fill: red, opacity: 0.5}
+  - {type: poly, pts: [[290, 260], [340, 260], [340, 300], [290, 300]], fill: sky, opacity: 0.6}
+  - {type: tree, at: [480, 150], scale: 0.4}
+  - {type: fish, at: [500, 260], scale: 0.5}
+  - {type: dashes, pts: [[240, 330], [300, 200]], w: 3, head: 10}
+  - {type: dashes, pts: [[260, 340], [380, 260]], w: 3, head: 10}

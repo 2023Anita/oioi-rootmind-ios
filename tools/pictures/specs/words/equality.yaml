@@ -1,0 +1,14 @@
+id: equality
+kind: word
+root: equ
+chain: 相等 → 人人站在同一高度 → 平等
+idea: 高矮不同的三个人各站在高度不同的箱子上，头顶齐平，一条红线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [80, 318], size: [90, 152], depth: 14, faces: {front: gold, top: gold}}
+  - {type: person, hip: [125, 244], face: front, mood: calm, hands: {l: [105, 280], r: [145, 280]}, feet: {l: [112, 318], r: [138, 318]}, scarf: red, scale: 0.7}
+  - {type: box, at: [250, 352], size: [100, 118], depth: 14, faces: {front: gold, top: gold}}
+  - {type: person, hip: [300, 262], face: front, mood: calm, hands: {l: [275, 305], r: [325, 305]}, feet: {l: [285, 352], r: [315, 352]}, scale: 0.85}
+  - {type: box, at: [425, 386], size: [110, 84], depth: 14, faces: {front: gold, top: gold}}
+  - {type: person, hip: [480, 280], face: front, mood: calm, hands: {l: [450, 330], r: [510, 330]}, feet: {l: [462, 386], r: [498, 386]}, scale: 1.0}
+  - {type: line, pts: [[60, 140], [540, 140]], w: 4, col: red}

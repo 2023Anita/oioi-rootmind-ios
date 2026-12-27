@@ -1,0 +1,11 @@
+id: dynamic
+kind: word
+root: dyn
+chain: 充满力量 → 动态的；有活力的
+idea: 人蹬地起跑，身边闪着电光和速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], lean: 35, face: right, mood: happy, hands: {r: [390, 260], l: [220, 320]}, feet: {l: [220, 460], r: [350, 430]}, scarf: red, bend: {r_leg: 1}}
+  - {type: bolt, at: [450, 180], scale: 0.8}
+  - {type: motion, at: [180, 300], ang: 180, n: 4, len: 40, gap: 14}
+  - {type: star, at: [440, 300], r: 14, col: gold}

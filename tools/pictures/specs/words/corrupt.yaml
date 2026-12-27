@@ -1,0 +1,15 @@
+id: corrupt
+kind: word
+root: rupt
+chain: 彻底坏掉 → 偷偷收钱办事 → 腐败的；使堕落
+idea: 桌子底下一只手偷偷把一袋钱递给另一只手
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[140, 260], [460, 260]], w: 7, col: ink}
+  - {type: line, pts: [[156, 262], [156, 468]], w: 5, col: ink}
+  - {type: line, pts: [[444, 262], [444, 468]], w: 5, col: ink}
+  - {type: hand, at: [190, 380], ang: 90}
+  - {type: moneybag, at: [300, 380], scale: 0.7}
+  - {type: hand, at: [410, 380], ang: -90, flip: true}
+  - {type: line, pts: [[274, 134], [326, 186]], w: 9, col: red}
+  - {type: line, pts: [[326, 134], [274, 186]], w: 9, col: red}

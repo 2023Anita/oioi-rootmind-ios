@@ -1,0 +1,9 @@
+id: largely
+kind: word
+chain: 大部分都靠它 → 主要地；大部分
+idea: 一个圆分成两块，绝大部分是红色，标着太阳和沙滩
+items:
+  - {type: ball, at: [280, 300], r: 150, col: red}
+  - {type: poly, pts: [[280, 300], [280, 150], [380, 190]], fill: paper}
+  - {type: sun, at: [230, 330], scale: 0.6}
+  - {type: umbrella, at: [320, 380], scale: 0.5}

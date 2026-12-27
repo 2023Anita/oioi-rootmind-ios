@@ -1,0 +1,10 @@
+id: precise
+kind: word
+root: cis
+chain: 预先切得整整齐齐 → 精确的
+idea: 剪刀正好沿着纸上的虚线剪下去
+items:
+  - {type: paper, at: [280, 320], scale: 3.0, lines: 0}
+  - {type: dashes, pts: [[100, 320], [460, 320]], w: 3, head: 0}
+  - {type: scissors, at: [330, 320], scale: 1.2}
+  - {type: bold_arrow, pts: [[150, 220], [300, 220]], width: 12, col: red}

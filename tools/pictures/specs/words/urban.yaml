@@ -1,0 +1,11 @@
+id: urban
+kind: word
+root: urb
+chain: 城里的 → 城市的
+idea: 高楼林立的街道上人来人往
+items:
+  - {type: city, at: [300, 300], scale: 1.7}
+  - {type: wash, pts: [[66, 392], [534, 392], [534, 470], [66, 470]], col: ink, opacity: 0.12}
+  - {type: line, pts: [[50, 470], [550, 470]], w: 3.4}
+  - {type: person, name: a, hip: [150, 407], face: right, mood: calm, scale: 0.55, feet: {l: [138, 466], r: [162, 466]}, scarf: red}
+  - {type: person, name: b, hip: [420, 407], face: left, mood: calm, scale: 0.55, feet: {l: [408, 466], r: [432, 466]}}

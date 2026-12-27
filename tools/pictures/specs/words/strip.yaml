@@ -1,0 +1,13 @@
+id: strip
+kind: word
+chain: 山和海之间窄窄的一长条地 → 条；剥去
+idea: 上面是山，下面是海，中间一条细长的陆地上住着小房子
+items:
+  - {type: mountain, at: [150, 170], scale: 1.8}
+  - {type: mountain, at: [400, 160], scale: 2.0}
+  - {type: poly, pts: [[40, 280], [560, 270], [560, 340], [40, 350]], fill: gold}
+  - {type: house, at: [180, 330], scale: 0.4}
+  - {type: house, at: [330, 325], scale: 0.4}
+  - {type: house, at: [460, 320], scale: 0.4}
+  - {type: water, y: 400, x: [40, 560], rows: 4, col: sky}
+  - {type: bold_arrow, pts: [[80, 230], [80, 380]], width: 10, col: red}

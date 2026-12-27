@@ -1,0 +1,11 @@
+id: household
+kind: word
+root: hold
+chain: 房子 + 握在一起 → 一家人 → 家庭；家用的
+idea: 一座房子前，一家三口手拉手站着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [300, 300], scale: 1.6}
+  - {type: person, hip: [200, 360], face: front, mood: happy, hands: {l: [170, 400], r: [260, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: person, hip: [310, 402], face: front, mood: happy, hands: {l: [260, 400], r: [350, 400]}, feet: {l: [280, 508], r: [340, 508]}, scale: 0.6}
+  - {type: person, hip: [410, 360], face: front, mood: happy, hands: {l: [350, 400], r: [440, 400]}, feet: {l: [380, 466], r: [440, 466]}, hair: long}

@@ -1,0 +1,11 @@
+id: combat
+kind: word
+root: bat
+chain: 一起打 → 对打 → 战斗；对抗
+idea: 两只拳头从左右对撞在一起，迸出短线
+items:
+  - {type: fist, at: [190, 300], scale: 1.6}
+  - {type: fist, at: [410, 300], scale: 1.6, flip: true}
+  - {type: effort, at: [300, 300], r: 40, angles: [-120, -60, 60, 120, 0, 180], len: 20}
+  - {type: bold_arrow, pts: [[60, 200], [180, 230]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[540, 200], [420, 230]], width: 14, col: red}

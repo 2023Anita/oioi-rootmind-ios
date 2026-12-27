@@ -1,0 +1,12 @@
+id: accident
+kind: word
+root: cad
+chain: 东西冷不防落到身上 → 意外发生 → 事故；偶然
+idea: 人从树下走过，一个果子正砸在头上，他吓了一跳
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: tree, at: [170, 330], scale: 2.0, fruit: [[-24, -40], [20, -26]]}
+  - {type: person, name: p, hip: [300, 358], face: right, mood: surprise, hands: {r: [340, 330], l: [260, 330]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: ball, at: [304, 196], r: 16, col: gold}
+  - {type: effort, at: [300, 230], r: 40, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: dashes, pts: [[260, 150], [300, 175]], w: 3, head: 12}

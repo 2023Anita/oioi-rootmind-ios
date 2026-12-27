@@ -1,0 +1,9 @@
+id: signature
+kind: word
+root: sign
+chain: 自己做的记号 → 签名；特征
+idea: 笔尖在纸的底部划出一个弯弯的签名
+items:
+  - {type: paper, at: [300, 300], scale: 2.6, lines: 3}
+  - {type: line, pts: [[200, 420], [230, 390], [250, 430], [280, 380], [300, 430], [340, 400], [390, 410]], w: 5}
+  - {type: pen, at: [410, 370], scale: 1.2, ang: 30}

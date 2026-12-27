@@ -1,0 +1,9 @@
+id: sniff
+kind: word
+chain: 狗低头沿着地面闻 → 嗅；抽鼻子
+idea: 狗把鼻子贴在地上，沿着一串小脚印嗅，鼻前有气流线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_dog, at: [220, 400], scale: 1.6, nose_down: true}
+  - {type: footprints, pts: [[360, 465], [540, 465]], n: 4, scale: 0.4}
+  - {type: line, pts: [[330, 430], [350, 420], [330, 410]], w: 2, col: sky}

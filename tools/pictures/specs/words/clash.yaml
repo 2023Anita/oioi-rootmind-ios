@@ -1,0 +1,11 @@
+id: clash
+kind: word
+chain: 两边迎面撞上 → 冲突；不协调
+idea: 两人各举盾牌迎面顶在一起，中间迸出红色火花
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50], [400, 50]]}
+  - {type: person, name: a, hip: [200, 360], lean: 25, face: right, mood: angry, hands: {r: [280, 290], l: [270, 300]}, feet: {l: [130, 466], r: [230, 466]}, scarf: red}
+  - {type: person, name: b, hip: [400, 360], lean: -25, face: left, mood: angry, hands: {l: [320, 290], r: [330, 300]}, feet: {l: [370, 466], r: [470, 466]}}
+  - {type: shield, at: [285, 290], scale: 0.6}
+  - {type: shield, at: [318, 290], scale: 0.6, flip: true}
+  - {type: effort, at: [300, 250], r: 40, angles: [-150, -120, -90, -60, -30], len: 22, col: red}

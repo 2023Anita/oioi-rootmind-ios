@@ -1,0 +1,13 @@
+id: correspond
+kind: word
+root: spond
+chain: 互相回应 → 通信；相符
+idea: 两座房子之间，两封信一来一回
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [110, 470], scale: 0.9}
+  - {type: house, at: [490, 470], scale: 0.9}
+  - {type: envelope, at: [300, 220], scale: 0.6}
+  - {type: envelope, at: [300, 330], scale: 0.6}
+  - {type: bold_arrow, pts: [[180, 250], [420, 250]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[420, 360], [180, 360]], width: 12, col: red}

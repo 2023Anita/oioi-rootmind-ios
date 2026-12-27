@@ -1,0 +1,10 @@
+id: mountain
+kind: word
+root: mount
+chain: 高高的山 → 山
+idea: 连绵的高山，最高的一座山顶插着旗，山脚一个小人
+items:
+  - {type: mountain, at: [380, 350], scale: 2.4, flag: true}
+  - {type: mountain, at: [150, 400], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [520, 417], face: left, mood: happy, scale: 0.5, feet: {l: [509, 466], r: [531, 466]}, scarf: red}

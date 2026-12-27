@@ -1,0 +1,11 @@
+id: heroic
+kind: word
+chain: 冲进火场把人背出来 → 英勇的
+idea: 着火的房子前，红围巾的人背着一个孩子跑出来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [440, 468], scale: 1.4}
+  - {type: fire, at: [440, 260], scale: 1.4, logs: false}
+  - {type: person, name: p, hip: [220, 360], face: right, mood: strain, lean: 15, hands: {l: [190, 300], r: [200, 290]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red}
+  - {type: person, name: c, hip: [190, 250], face: right, mood: sad, scale: 0.5, hands: {r: [230, 220]}, feet: {l: [170, 290], r: [180, 296]}}
+  - {type: motion, at: [340, 360], ang: 0, n: 3, len: 30, gap: 14}

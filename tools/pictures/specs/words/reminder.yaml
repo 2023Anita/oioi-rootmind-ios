@@ -1,0 +1,10 @@
+id: reminder
+kind: word
+chain: 手指系根红线 → 提醒自己别忘 → 提醒；提醒物
+idea: 一只手的食指上系着红线，旁边的思考泡里是要办的事（钥匙）
+items:
+  - {type: hand, at: [260, 380], scale: 2.0, ang: 0}
+  - {type: rope, pts: [[230, 190], [270, 196]], thick: 6, col: red}
+  - {type: line, pts: [[270, 196], [300, 230]], w: 4, col: red}
+  - {type: bubble, at: [450, 150], rx: 90, ry: 60, kind: thought, tail: [330, 220], fill: gold}
+  - {type: key, at: [450, 150], scale: 0.8}

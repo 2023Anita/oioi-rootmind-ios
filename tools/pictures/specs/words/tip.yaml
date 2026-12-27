@@ -1,0 +1,11 @@
+id: tip
+kind: word
+chain: 大陆最南端那个尖儿 → 尖端；小费；提示
+idea: 一块向下收尖的陆地，尖端被红圈圈出，一条船从旁绕过
+items:
+  - {type: water, y: 520, x: [40, 560], rows: 2, col: sky}
+  - {type: poly, pts: [[120, 60], [480, 60], [470, 200], [400, 330], [330, 440], [290, 470], [270, 400], [200, 280], [130, 160]], fill: sage}
+  - {type: ringshape, at: [295, 450], r: 40}
+  - {type: orbit, at: [295, 450], rx: 40, ry: 40, a0: 0, a1: 360, col: red}
+  - {type: boat, at: [460, 470], scale: 0.5}
+  - {type: dashes, pts: [[440, 500], [360, 530], [210, 500]], w: 3, head: 12}

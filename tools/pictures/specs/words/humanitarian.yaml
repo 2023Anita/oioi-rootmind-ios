@@ -1,0 +1,11 @@
+id: humanitarian
+kind: word
+chain: 把粮食帐篷送给受灾的人 → 人道主义的
+idea: 卡车卸下粮食箱和帐篷，受灾的人接过，上方一颗红心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart, at: [110, 400], size: [150, 80]}
+  - {type: box, at: [260, 400], size: [60, 50], depth: 16}
+  - {type: tent, at: [470, 420], scale: 0.9}
+  - {type: person, name: p, hip: [340, 376], face: right, mood: happy, scale: 0.85, hands: {l: [300, 380], r: [310, 380]}, feet: {l: [321.3, 466], r: [358.7, 466]}, scarf: red}
+  - {type: heart, at: [300, 150], r: 34}

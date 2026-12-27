@@ -1,0 +1,14 @@
+id: telephone
+kind: word
+root: phon
+chain: 远方的声音 → 电话
+idea: 两个人隔着很远，各拿一只话筒，中间一根线连着声音波
+items:
+  - {type: house, at: [90, 470], scale: 0.7}
+  - {type: house, at: [510, 470], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 385], face: right, mood: happy, scale: 0.8, hands: {r: [200, 280]}, feet: {l: [162, 466], r: [198, 466]}, scarf: red}
+  - {type: person, name: q, hip: [420, 385], face: left, mood: happy, scale: 0.8, hands: {l: [400, 280]}, feet: {l: [402, 466], r: [438, 466]}}
+  - {type: line, pts: [[200, 280], [300, 230], [400, 280]], w: 2}
+  - {type: sound, at: [230, 250], ang: -20, span: 30, n: 2}
+  - {type: sound, at: [370, 250], ang: 200, span: 30, n: 2}

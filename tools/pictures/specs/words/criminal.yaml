@@ -1,0 +1,10 @@
+id: criminal
+kind: word
+root: cern
+chain: 被判有罪的人 → 罪犯；犯罪的
+idea: 关在笼子般铁栏后面的人，脚边放着偷来的麻袋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: sad, feet: {l: [274, 466], r: [326, 466]}}
+  - {type: sack, at: [220, 430], scale: 0.6}
+  - {type: cage, at: [300, 340], scale: 2.6}

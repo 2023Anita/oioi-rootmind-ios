@@ -1,0 +1,10 @@
+id: laser
+kind: word
+chain: 一束很细很亮的光 → 激光
+idea: 一台小仪器射出一道笔直的红光，打在远处一点上迸出亮光
+items:
+  - {type: box, at: [60, 270], size: [120, 60], depth: 20}
+  - {type: line, pts: [[180, 300], [480, 300]], w: 5, col: red, wobble: 0.1}
+  - {type: star, at: [490, 300], r: 18, col: red}
+  - {type: effort, at: [490, 300], r: 30, angles: [0, 60, 120, 180, 240, 300], len: 14, col: red}
+  - {type: target, at: [520, 300], scale: 0.4}

@@ -1,0 +1,11 @@
+id: liberal
+kind: word
+root: liber
+chain: 自由人的 → 心胸开阔 → 开明的；大方的
+idea: 人张开双臂站在敞开的大门口，门外的人都可以进来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: door, at: [180, 170], size: [240, 300], open: 1.0}
+  - {type: person, hip: [300, 360], face: front, mood: happy, hands: {l: [190, 250], r: [410, 250]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[80, 360], [160, 360]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[520, 360], [440, 360]], width: 12, col: red}

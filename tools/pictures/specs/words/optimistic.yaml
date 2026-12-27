@@ -1,0 +1,11 @@
+id: optimistic
+kind: word
+root: optim
+chain: 总往最好处想 → 乐观的
+idea: 半杯水，红围巾的人笑着说“还有一半”，指着水
+items:
+  - {type: jug, at: [380, 340], scale: 1.6, level: 0.5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, hands: {r: [300, 330]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: sun, at: [150, 110], scale: 0.5}
+  - {type: arrow, pts: [[480, 300], [480, 250]], col: red, w: 5}

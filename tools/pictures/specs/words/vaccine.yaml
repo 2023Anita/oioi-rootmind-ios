@@ -1,0 +1,11 @@
+id: vaccine
+kind: word
+chain: 先打一针 → 身体学会抵抗 → 疫苗
+idea: 一支针筒扎进手臂，旁边立起一面盾挡住几个病菌
+items:
+  - {type: poly, pts: [[60, 330], [320, 300], [330, 360], [60, 380]], fill: gold}
+  - {type: b97_syringe, at: [330, 220], scale: 1.6, ang: 120}
+  - {type: shield, at: [440, 330], scale: 1.1}
+  - {type: b97_bug, at: [530, 230], scale: 0.4, ang: -60, col: sage}
+  - {type: b97_bug, at: [540, 420], scale: 0.4, ang: -120, col: sage}
+  - {type: arrow, pts: [[520, 250], [500, 290]], w: 3}

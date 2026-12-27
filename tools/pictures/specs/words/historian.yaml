@@ -1,0 +1,11 @@
+id: historian
+kind: word
+chain: 翻读旧信研究过去的人 → 历史学家
+idea: 戴眼镜的人坐在桌前用放大镜读一封旧信，旁边沙漏
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [200, 410], scale: 1.0}
+  - {type: person, name: p, hip: [206, 380], face: right, mood: think, hands: {r: [300, 320], l: [290, 330]}, feet: {l: [280, 466], r: [290, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: scroll, at: [360, 330], scale: 0.9}
+  - {type: magnifier, at: [320, 300], scale: 0.8}
+  - {type: hourglass, at: [480, 200], scale: 0.8}

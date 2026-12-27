@@ -1,0 +1,13 @@
+id: mobilize
+kind: word
+root: mov
+chain: 使动起来 → 召集出动 → 动员
+idea: 领头的人挥旗大喊，一群人跟着站起来往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: shout, hands: {r: [210, 230]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: flag, at: [210, 190]}
+  - {type: person, name: a, hip: [300, 385], face: right, mood: calm, scale: 0.8, feet: {l: [282, 466], r: [318, 466]}}
+  - {type: person, name: b, hip: [380, 385], face: right, mood: calm, scale: 0.8, feet: {l: [362, 466], r: [398, 466]}}
+  - {type: person, name: c, hip: [460, 385], face: right, mood: calm, scale: 0.8, feet: {l: [442, 466], r: [478, 466]}}
+  - {type: arrow, pts: [[300, 190], [480, 190]], col: red, w: 5}

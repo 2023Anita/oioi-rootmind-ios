@@ -1,0 +1,10 @@
+id: express
+kind: word
+root: press
+chain: 压出来 → 把心里话说出口 → 表达
+idea: 侧脸张嘴，一个装着红心的话泡被挤出来，红箭头向外
+items:
+  - {type: profile_head, at: [190, 320], scale: 1.4}
+  - {type: bubble, at: [430, 200], rx: 90, ry: 60, kind: speech, fill: paper, tail: [300, 300]}
+  - {type: heart, at: [430, 200], r: 30}
+  - {type: bold_arrow, pts: [[330, 380], [480, 380]], width: 20, col: red}

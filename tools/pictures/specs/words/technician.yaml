@@ -1,0 +1,16 @@
+id: technician
+kind: word
+root: techn
+chain: 懂手艺的人 → 技术员
+idea: 技术员拿放大镜看一排样品瓶，墙上挂着齿轮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: line, pts: [[250, 380], [520, 380]], w: 6}
+  - {type: line, pts: [[270, 382], [270, 466]], w: 4}
+  - {type: line, pts: [[500, 382], [500, 466]], w: 4}
+  - {type: bottle, at: [320, 340], scale: 0.6}
+  - {type: bottle, at: [390, 340], scale: 0.6}
+  - {type: bottle, at: [460, 340], scale: 0.6}
+  - {type: person, name: p, hip: [160, 356], face: right, mood: think, hands: {r: [250, 280], l: [140, 400]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red, hat: sky}
+  - {type: magnifier, at: [300, 300], scale: 0.8}
+  - {type: gear, at: [450, 160], scale: 0.7}

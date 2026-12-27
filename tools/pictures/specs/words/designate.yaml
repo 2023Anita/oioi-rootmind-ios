@@ -1,0 +1,13 @@
+id: designate
+kind: word
+root: sign
+chain: 做标记指出来 → 指定；命名
+idea: 几块空地里，人把红旗插在其中一块上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: dashes, pts: [[60, 440], [180, 440]], w: 3, col: ink}
+  - {type: dashes, pts: [[220, 440], [340, 440]], w: 3, col: ink}
+  - {type: dashes, pts: [[380, 440], [500, 440]], w: 3, col: ink}
+  - {type: flag, at: [300, 360], scale: 0.9}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: calm, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [276, 380]}, scarf: red}
+  - {type: arrow, pts: [[440, 300], [340, 340]], col: red, w: 5}

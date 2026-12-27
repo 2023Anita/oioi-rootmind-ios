@@ -1,0 +1,12 @@
+id: elaborate
+kind: word
+root: labor
+chain: 费力做出来 → 一笔一笔精心做 → 精心制作的；详述
+idea: 人用细笔在画布上一点点描出一座细节繁多的城堡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45]]}
+  - {type: easel, at: [380, 320], scale: 2.6}
+  - {type: castle, at: [380, 280], scale: 0.9}
+  - {type: person, hip: [160, 360], face: right, mood: think, hands: {r: [290, 280], l: [130, 400]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red, lean: 10}
+  - {type: brush, at: [300, 260], scale: 0.8, ang: 60}
+  - {type: star, at: [520, 140], r: 14, col: gold}

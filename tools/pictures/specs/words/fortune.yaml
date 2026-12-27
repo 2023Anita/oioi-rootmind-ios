@@ -1,0 +1,12 @@
+id: fortune
+kind: word
+root: fortun
+chain: 运气 → 走运得来的 → 财富；运气
+idea: 人抱着一袋钱，脚边骰子和硬币，头上一颗幸运星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45]]}
+  - {type: person, hip: [250, 360], face: right, mood: happy, hands: {l: [220, 320], r: [280, 320]}, feet: {l: [220, 466], r: [280, 466]}, scarf: red}
+  - {type: moneybag, at: [250, 330], scale: 0.9}
+  - {type: die, at: [400, 440], scale: 0.6}
+  - {type: coin, at: [470, 450], scale: 0.7, stack: 3}
+  - {type: star, at: [250, 120], r: 24, col: gold}

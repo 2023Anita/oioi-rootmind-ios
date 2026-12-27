@@ -1,0 +1,12 @@
+id: religion
+kind: word
+root: lig
+chain: 一说：把人重新绑在一起 → 共同的信仰 → 宗教
+idea: 一圈人手拉手围成环，中间一根点亮的蜡烛
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: candle, at: [300, 340], scale: 1.2, glow: true}
+  - {type: person, hip: [130, 376], face: right, mood: calm, hands: {r: [200, 360], l: [100, 400]}, feet: {l: [100, 482], r: [160, 482]}, scarf: red, scale: 0.85}
+  - {type: person, hip: [470, 376], face: left, mood: calm, hands: {l: [400, 360], r: [500, 400]}, feet: {l: [440, 482], r: [500, 482]}, scale: 0.85}
+  - {type: crowd, at: [300, 470], scale: 1.2, n: 3, rows: 1}
+  - {type: rope, pts: [[200, 360], [300, 420], [400, 360]], thick: 3}

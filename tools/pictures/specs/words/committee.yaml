@@ -1,0 +1,18 @@
+id: committee
+kind: word
+root: mit
+chain: 被一起托付的人们 → 委员会
+idea: 几个人围坐在长桌旁，一架纸飞机（托付的任务）落到桌上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 150]]}
+  - {type: person, name: p, hip: [250, 375], face: front, mood: calm, scale: 0.9, hands: {l: [230, 380], r: [270, 380]}, feet: {l: [230, 466], r: [270, 466]}, scarf: red}
+  - {type: person, name: c, hip: [350, 375], face: front, mood: think, scale: 0.9, hands: {l: [330, 380], r: [370, 380]}, feet: {l: [330, 466], r: [370, 466]}}
+  - {type: poly, pts: [[150, 380], [450, 380], [450, 392], [150, 392]], fill: gold}
+  - {type: line, pts: [[170, 392], [170, 466]], w: 4}
+  - {type: line, pts: [[430, 392], [430, 466]], w: 4}
+  - {type: chair, at: [90, 422], scale: 0.8, flip: false}
+  - {type: person, name: a, hip: [95, 398], face: right, mood: calm, scale: 0.8, hands: {r: [170, 370]}, feet: {l: [141, 466], r: [154, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: chair, at: [510, 422], scale: 0.8, flip: true}
+  - {type: person, name: b, hip: [505, 398], face: left, mood: calm, scale: 0.8, hands: {l: [430, 370]}, feet: {l: [459, 466], r: [446, 466]}, scarf: red, bend: {l_leg: -1, r_leg: -1}}
+  - {type: paper_plane, at: [300, 160]}
+  - {type: dashes, pts: [[440, 90], [360, 130], [320, 150]], w: 3, head: 12}

@@ -1,0 +1,9 @@
+id: crust
+kind: word
+chain: 地球最外面那层薄壳 → 外壳；地壳
+idea: 地球剖开一角，最外一圈薄薄的硬壳被红箭头指出
+items:
+  - {type: ringshape, at: [300, 320], r: 220, fill: gold, opacity: 0.6}
+  - {type: ringshape, at: [300, 320], r: 200, fill: red, opacity: 0.3}
+  - {type: ringshape, at: [300, 320], r: 90, fill: red, opacity: 0.6}
+  - {type: arrow, pts: [[560, 100], [460, 170]], col: red, w: 6}

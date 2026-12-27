@@ -1,0 +1,12 @@
+id: petition
+kind: word
+root: pet
+chain: 寻求 → 联名请求 → 请愿；请愿书
+idea: 一群人一起把一张长长的签名纸举给台上的官员
+items:
+  - {type: poly, pts: [[380, 300], [560, 300], [560, 470], [380, 470]], fill: gold, opacity: 0.4}
+  - {type: person, name: o, hip: [470, 194], face: left, mood: calm, hands: {l: [400, 250]}, feet: {l: [448, 296], r: [492, 296]}}
+  - {type: ground, y: 470, x: [40, 380]}
+  - {type: person, name: p, hip: [140, 364], face: right, mood: happy, hands: {r: [300, 240]}, feet: {l: [118, 466], r: [162, 466]}, scarf: red}
+  - {type: crowd, at: [240, 450], scale: 0.8, n: 3}
+  - {type: scroll, at: [320, 250], scale: 0.8}

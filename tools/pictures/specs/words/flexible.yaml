@@ -1,0 +1,11 @@
+id: flexible
+kind: word
+root: flect
+chain: 能弯的 → 能屈能伸 → 灵活的；柔韧的
+idea: 强风里一根竹竿弯成弧形却不断，红色弯箭头
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: []}
+  - {type: line, pts: [[300, 480], [310, 380], [350, 270], [420, 190]], w: 8, col: sage}
+  - {type: line, pts: [[300, 480], [300, 380], [300, 270], [300, 180]], w: 4, col: sage}
+  - {type: motion, at: [140, 230], ang: 0, n: 4, len: 50, gap: 18}
+  - {type: bold_arrow, pts: [[330, 160], [400, 180], [440, 230]], width: 14, col: red}

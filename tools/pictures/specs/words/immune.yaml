@@ -1,0 +1,15 @@
+id: immune
+kind: word
+root: mun
+chain: 免除义务 → 不受侵扰 → 免疫的；不受影响的
+idea: 人举着盾牌，一个个小病菌撞上盾牌被弹开
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, hands: {r: [270, 300]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: shield, at: [290, 300], scale: 1.2}
+  - {type: ball, at: [430, 240], r: 14, col: sage}
+  - {type: ball, at: [460, 320], r: 14, col: sage}
+  - {type: ball, at: [420, 380], r: 14, col: sage}
+  - {type: arrow, pts: [[400, 250], [340, 270]], col: red, w: 5}
+  - {type: arrow, pts: [[360, 320], [420, 330]], col: red, w: 5}
+  - {type: arrow, pts: [[350, 370], [400, 390]], col: red, w: 5}

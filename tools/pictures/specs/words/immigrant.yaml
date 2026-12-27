@@ -1,0 +1,11 @@
+id: immigrant
+kind: word
+root: migr
+chain: 迁进来的人 → 外来的移民
+idea: 提着箱子的人顺着红箭头走进一座城的大门
+items:
+  - {type: city, at: [420, 390], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: happy, hands: {r: [200, 400]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
+  - {type: box, at: [195, 400], size: [40, 36], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: bold_arrow, pts: [[220, 280], [330, 300]], width: 18, col: red}

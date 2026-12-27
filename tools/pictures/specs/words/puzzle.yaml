@@ -1,0 +1,13 @@
+id: puzzle
+kind: word
+chain: 拼不上的那一块 → 想不通 → 谜；使困惑
+idea: 一幅拼图缺了一块，人捏着最后一块歪头苦想放哪
+items:
+  - {type: b97_puzzle, at: [160, 200], scale: 1.0}
+  - {type: b97_puzzle, at: [250, 200], scale: 1.0, col: sky}
+  - {type: b97_puzzle, at: [160, 290], scale: 1.0, col: sky}
+  - {type: dashes, pts: [[210, 250], [290, 250], [290, 330], [210, 330], [210, 250]], w: 3, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [450, 360], face: left, look: -15, mood: think, hands: {l: [380, 290], r: [470, 240]}, feet: {l: [420, 466], r: [480, 466]}, scarf: red}
+  - {type: b97_puzzle, at: [370, 280], scale: 0.6}
+  - {type: bubble, at: [480, 120], rx: 40, ry: 28, kind: thought, tail: [470, 200]}

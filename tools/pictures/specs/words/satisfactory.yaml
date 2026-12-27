@@ -1,0 +1,10 @@
+id: satisfactory
+kind: word
+root: sat
+chain: 够格的 → 刚好到线 → 令人满意的
+idea: 量杯里的水正好到红色刻度线，旁边一个红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: jug, at: [280, 340], scale: 2.0, level: 0.6}
+  - {type: dashes, pts: [[160, 320], [400, 320]], w: 3, col: red}
+  - {type: line, pts: [[430, 200], [460, 230], [520, 150]], w: 10, col: red}

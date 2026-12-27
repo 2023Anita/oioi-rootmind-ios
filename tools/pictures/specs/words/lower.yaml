@@ -1,0 +1,11 @@
+id: lower
+kind: word
+chain: 把杆子往下压低 → 较低的；降低
+idea: 一只手把一根横杆往下压，红箭头向下
+items:
+  - {type: line, pts: [[120, 120], [120, 480]], w: 6}
+  - {type: line, pts: [[480, 120], [480, 480]], w: 6}
+  - {type: dashes, pts: [[120, 200], [480, 200]], w: 3}
+  - {type: line, pts: [[120, 340], [480, 340]], w: 8, col: red}
+  - {type: hand, at: [300, 300], scale: 0.9, ang: 180}
+  - {type: bold_arrow, pts: [[540, 200], [540, 340]], width: 14, col: red}

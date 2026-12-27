@@ -1,0 +1,14 @@
+id: construction
+kind: word
+root: struct
+chain: 大家一起往上砌 → 建造 → 建筑
+idea: 两个人从两边一起把砖块搬上正在建的墙，红箭头向中间合拢
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40], [480, 40]]}
+  - {type: blocks, at: [210, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [0.5, 1], [1.5, 1]], cols: [gold, ink]}
+  - {type: person, name: a, hip: [110, 356], lean: 12, face: right, mood: strain, hands: {l: [190, 360], r: [196, 366]}, feet: {l: [88, 466], r: [132, 466]}, scarf: red}
+  - {type: box, at: [180, 330], size: [50, 36], depth: 12, faces: {front: red}}
+  - {type: person, name: b, hip: [490, 356], lean: -12, face: left, mood: strain, hands: {l: [410, 360], r: [404, 366]}, feet: {l: [468, 466], r: [512, 466]}}
+  - {type: box, at: [372, 330], size: [50, 36], depth: 12, faces: {front: gold}}
+  - {type: arrow, pts: [[120, 170], [230, 220]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 170], [370, 220]], col: red, w: 5}

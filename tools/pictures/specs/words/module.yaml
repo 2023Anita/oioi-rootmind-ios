@@ -1,0 +1,9 @@
+id: module
+kind: word
+root: mod
+chain: 一个个小尺度单元 → 拼起来用 → 模块；单元
+idea: 几块一样大的方块单元，一块正被红箭头推进去拼成整体
+items:
+  - {type: blocks, at: [120, 420], size: [80, 70], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1]], cols: [gold, ink]}
+  - {type: blocks, at: [420, 320], size: [80, 70], cells: [[0, 0]], cols: [red]}
+  - {type: arrow, pts: [[410, 290], [320, 330]], col: red, w: 5}

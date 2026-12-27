@@ -1,0 +1,11 @@
+id: upgrade
+kind: word
+root: grad
+chain: 向上走一级 → 升级
+idea: 一个箱子从下一级台阶升到上一级，红箭头向上，星星闪
+items:
+  - {type: stairs, at: [300, 380], scale: 2.4, n: 3, step: [50, 30]}
+  - {type: box, at: [150, 366], size: [60, 50], depth: 12, faces: {front: gold, top: gold}, opacity: {front: 0.3, top: 0.3}}
+  - {type: box, at: [270, 294], size: [60, 50], depth: 14, faces: {front: red, top: red}}
+  - {type: bold_arrow, pts: [[180, 340], [200, 270], [260, 250]], width: 16, col: red}
+  - {type: star, at: [420, 190], r: 18, col: gold}

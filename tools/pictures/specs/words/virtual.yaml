@@ -1,0 +1,14 @@
+id: virtual
+kind: word
+root: virt
+chain: 有实效但不是实物 → 虚拟的
+idea: 人戴着眼镜般的头罩，眼前浮现一座虚线画出的博物馆
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: happy, hands: {r: [200, 230], l: [190, 240]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: poly, pts: [[160, 215], [200, 215], [200, 235], [160, 235]], fill: ink, opacity: 0.7}
+  - {type: dashes, pts: [[300, 400], [300, 260], [400, 180], [500, 260], [500, 400], [300, 400]], w: 3, head: 0, col: sky}
+  - {type: dashes, pts: [[340, 400], [340, 300]], w: 3, head: 0, col: sky}
+  - {type: dashes, pts: [[400, 400], [400, 300]], w: 3, head: 0, col: sky}
+  - {type: dashes, pts: [[460, 400], [460, 300]], w: 3, head: 0, col: sky}
+  - {type: dashes, pts: [[210, 225], [290, 260]], w: 3, head: 10, col: red}

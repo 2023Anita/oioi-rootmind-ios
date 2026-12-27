@@ -1,0 +1,13 @@
+id: compost
+kind: word
+root: pos
+chain: 放在一起 → 落叶果皮堆着慢慢烂 → 堆肥
+idea: 人用铲子把落叶和果皮堆成一堆，旁边冒出一棵新芽
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[190, 40]]}
+  - {type: pile, at: [360, 466], rows: 4, col: sage}
+  - {type: shovel, at: [270, 380], ang: 30}
+  - {type: person, name: p, hip: [190, 364], face: right, mood: calm, lean: 16, feet: {l: [172.0, 466], r: [208.0, 466]}, hands: {l: [250, 330], r: [262, 350]}, scarf: red}
+  - {type: sprout, at: [500, 430], scale: 0.7, stage: 2}
+  - {type: arrow, pts: [[300, 250], [340, 290]], col: red, w: 5}
+  - {type: arrow, pts: [[430, 250], [390, 290]], col: red, w: 5}

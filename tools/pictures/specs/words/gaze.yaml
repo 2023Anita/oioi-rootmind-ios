@@ -1,0 +1,11 @@
+id: gaze
+kind: word
+chain: 目不转睛长久地看 → 凝视
+idea: 婴儿顺着妈妈的长长视线一起看向远处的鸟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: m, hip: [180, 356], face: right, mood: calm, hair: long, hands: {r: [210, 300], l: [190, 305]}, feet: {l: [160, 466], r: [200, 466]}}
+  - {type: baby, at: [215, 290], scale: 0.6}
+  - {type: sight, from: [200, 236], to: [460, 150], spread: 30, opacity: 0.3}
+  - {type: bird, at: [470, 140], scale: 1.2}
+  - {type: dashes, pts: [[220, 280], [450, 160]], w: 2, col: red}

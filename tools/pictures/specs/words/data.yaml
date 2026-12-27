@@ -1,0 +1,14 @@
+id: data
+kind: word
+root: don
+chain: 给出来的东西 → 数据
+idea: 一张纸上记满小点和柱子，放大镜在看
+items:
+  - {type: paper, at: [260, 300], scale: 3.0, lines: 0}
+  - {type: blocks, at: [170, 400], size: [30, 24], cells: [[0, 0], [1.5, 0], [1.5, 1], [3, 0], [3, 1], [3, 2], [4.5, 0], [4.5, 1]], cols: [red]}
+  - {type: ball, at: [180, 220], r: 6, col: ink}
+  - {type: ball, at: [220, 200], r: 6, col: ink}
+  - {type: ball, at: [260, 230], r: 6, col: ink}
+  - {type: ball, at: [300, 190], r: 6, col: ink}
+  - {type: ball, at: [340, 210], r: 6, col: ink}
+  - {type: magnifier, at: [460, 380]}

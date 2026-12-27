@@ -1,0 +1,8 @@
+id: affordable
+kind: word
+chain: 手里的钱刚好够买 → 负担得起的
+idea: 天平一边是钱袋，一边是小房子，两边持平
+items:
+  - {type: scale, at: [300, 170], arm: 160, tilt: 0, height: 290}
+  - {type: moneybag, at: [140, 220], scale: 0.6}
+  - {type: house, at: [460, 250], scale: 0.45}

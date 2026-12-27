@@ -1,0 +1,9 @@
+id: stroke
+kind: word
+root: strike
+chain: 一下 → 一笔；一击；抚摸；中风
+idea: 一支毛笔在纸上一挥，留下长长一笔
+items:
+  - {type: paper, at: [300, 320], scale: 3.0, lines: 0}
+  - {type: line, pts: [[160, 360], [240, 320], [340, 330], [440, 280]], w: 18}
+  - {type: brush, at: [460, 250], scale: 1.4, ang: 40}

@@ -1,0 +1,12 @@
+id: anxious
+kind: word
+root: anx
+chain: 心里勒得紧 → 坐立不安 → 焦虑的
+idea: 人盯着钟来回踱步，额头冒汗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: clock, at: [440, 160]}
+  - {type: person, name: p, hip: [260, 358], lean: 8, face: right, mood: strain, hands: {r: [285, 240], l: [230, 380]}, feet: {l: [234, 466], r: [286, 466]}, scarf: red, look: -15}
+  - {type: drops, at: [0, 0], pts: [[310, 200], [200, 210]], scale: 0.2}
+  - {type: bold_arrow, pts: [[150, 490], [90, 500]], width: 12, col: ink}
+  - {type: bold_arrow, pts: [[350, 490], [420, 500]], width: 12, col: ink}

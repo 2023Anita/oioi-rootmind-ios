@@ -1,0 +1,9 @@
+id: choir
+kind: word
+chain: 一排排人跟着指挥合唱 → 合唱团；唱诗班
+idea: 两排歌手张嘴唱，前面指挥举手
+items:
+  - {type: crowd, at: [330, 400], scale: 1.6, n: 8, rows: 2, gap: 56, happy: true}
+  - {type: person, name: p, hip: [100, 360], face: right, mood: happy, hands: {r: [160, 220], l: [70, 250]}, feet: {l: [78.0, 466], r: [122.0, 466]}, scarf: red}
+  - {type: note, at: [300, 160], scale: 0.9}
+  - {type: note, at: [460, 130], scale: 0.8}

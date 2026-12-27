@@ -1,0 +1,11 @@
+id: designer
+kind: word
+root: sign
+chain: 画出样子的人 → 设计师
+idea: 设计师拿着直角尺，对着画架上的衣服草图修改
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: easel, at: [380, 370], scale: 1.4, picture: false}
+  - {type: coat, at: [380, 300], scale: 0.6}
+  - {type: person, name: p, hip: [190, 364], face: right, mood: think, feet: {l: [172.0, 466], r: [208.0, 466]}, hands: {r: [290, 280]}, scarf: red}
+  - {type: square_tool, at: [300, 270], scale: 0.4}

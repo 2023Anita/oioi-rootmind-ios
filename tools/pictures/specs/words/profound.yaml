@@ -1,0 +1,10 @@
+id: profound
+kind: word
+root: fund
+chain: 远远到底 → 深不见底 → 深刻的；深远的
+idea: 人趴在一口深井边往下看，红虚线一直伸到很深的底
+items:
+  - {type: well, at: [300, 240], scale: 1.6}
+  - {type: poly, pts: [[250, 300], [350, 300], [350, 560], [250, 560]], fill: ink, opacity: 0.25}
+  - {type: dashes, pts: [[300, 300], [300, 540]], w: 3, head: 14, col: red}
+  - {type: person, hip: [140, 280], face: right, mood: surprise, hands: {r: [240, 250], l: [220, 260]}, feet: {l: [60, 300], r: [110, 300]}, scarf: red, look: 30, lean: 40}

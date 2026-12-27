@@ -1,0 +1,9 @@
+id: tissue
+kind: word
+root: text
+chain: 细细编织成的 → 组织；纸巾
+idea: 放大镜下的肌肉像一根根丝线交织在一起
+items:
+  - {type: weave, at: [220, 300], scale: 1.8, n: 6}
+  - {type: magnifier, at: [250, 290], scale: 2.6}
+  - {type: thread, pts: [[390, 160], [470, 200], [420, 260], [500, 300]], col: red}

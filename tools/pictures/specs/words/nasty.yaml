@@ -1,0 +1,10 @@
+id: nasty
+kind: word
+chain: 淋雨着凉，又冷又难受 → 令人不快的；恶劣的
+idea: 下着冷雨，人没穿外套缩着身子打喷嚏
+items:
+  - {type: cloud, at: [280, 100], scale: 1.3, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 40]]}
+  - {type: person, name: p, hip: [280, 370], lean: 15, face: right, mood: strain, hands: {r: [320, 250], l: [300, 290]}, feet: {l: [260, 466], r: [300, 466]}, bend: {l_leg: 1}, scarf: red}
+  - {type: drops, pts: [[360, 260], [380, 280], [370, 230]], scale: 0.2}
+  - {type: effort, at: [280, 320], r: 70, angles: [180, 0], len: 14}

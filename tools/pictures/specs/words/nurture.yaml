@@ -1,0 +1,11 @@
+id: nurture
+kind: word
+root: nutr
+chain: 滋养 → 一点点养大 → 培养；养育
+idea: 大人蹲着给孩子喂饭，孩子身边的小苗也在长
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: person, name: p, hip: [220, 414], face: right, mood: happy, hands: {r: [300, 330]}, feet: {l: [150, 466], r: [260, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bowl, at: [230, 350], scale: 0.4}
+  - {type: person, name: c, hip: [360, 406], face: left, mood: happy, scale: 0.6, feet: {l: [347, 466], r: [373, 466]}}
+  - {type: sprout, at: [470, 440], scale: 0.8, stage: 2}

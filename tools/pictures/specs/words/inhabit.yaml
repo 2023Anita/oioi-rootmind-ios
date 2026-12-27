@@ -1,0 +1,11 @@
+id: inhabit
+kind: word
+root: hab
+chain: 住在里面 → 居住于
+idea: 一座小房子烟囱冒烟、窗里亮灯，人沿红箭头走进去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [360, 470], scale: 2.4}
+  - {type: cloud, at: [420, 150], scale: 0.5}
+  - {type: person, hip: [140, 360], face: right, mood: happy, hands: {l: [106, 400], r: [174, 400]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[180, 280], [270, 340]], width: 14, col: red}

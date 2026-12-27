@@ -1,0 +1,10 @@
+id: financial
+kind: word
+root: fin
+chain: 管钱的 → 跟钱有关的 → 金融的；财务的
+idea: 桌上一把算盘、一摞硬币和一个钱袋
+items:
+  - {type: box, at: [80, 390], size: [440, 40], depth: 14, faces: {front: gold, top: gold}}
+  - {type: abacus, at: [200, 330], scale: 1.4}
+  - {type: coin, at: [350, 370], scale: 1.0, stack: 5}
+  - {type: moneybag, at: [450, 330], scale: 1.0}

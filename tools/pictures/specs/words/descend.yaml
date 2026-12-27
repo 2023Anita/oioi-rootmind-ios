@@ -1,0 +1,10 @@
+id: descend
+kind: word
+root: scend
+chain: 往下爬 → 下降；遗传
+idea: 人顺着梯子一级级往下爬，红箭头向下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: ladder, at: [300, 300], h: 340}
+  - {type: person, name: p, hip: [300, 290], face: back, mood: calm, feet: {l: [278, 370], r: [322, 340]}, hands: {l: [278, 190], r: [322, 220]}, scarf: red}
+  - {type: bold_arrow, pts: [[440, 140], [440, 400]], width: 20, col: red}

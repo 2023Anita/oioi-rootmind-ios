@@ -1,0 +1,12 @@
+id: organizer
+kind: word
+root: organ
+chain: 把大家组织起来的人 → 组织者
+idea: 红围巾的人把工具一件件挂到板上排好
+items:
+  - {type: board, at: [380, 260], scale: 1.5}
+  - {type: hammer, at: [320, 250], scale: 0.5}
+  - {type: scissors, at: [400, 230], scale: 0.5}
+  - {type: ruler, at: [450, 290], scale: 0.5, ang: 90}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: happy, hands: {r: [300, 260]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}

@@ -1,0 +1,15 @@
+id: placement
+kind: word
+chain: 把人放到合适的位子上 → 安置；实习
+idea: 一只手把一个小人轻轻放进医院楼里空着的那一格
+items:
+  - {type: poly, pts: [[220, 200], [520, 200], [520, 480], [220, 480]], fill: paper}
+  - {type: line, pts: [[220, 200], [520, 200], [520, 480], [220, 480], [220, 200]], w: 5, smooth: false}
+  - {type: line, pts: [[370, 200], [370, 480]], w: 3}
+  - {type: line, pts: [[220, 340], [520, 340]], w: 3}
+  - {type: poly, pts: [[360, 120], [380, 120], [380, 140], [400, 140], [400, 160], [380, 160], [380, 180], [360, 180], [360, 160], [340, 160], [340, 140], [360, 140]], fill: red}
+  - {type: person, name: a, hip: [290, 300], scale: 0.4, face: front, mood: happy, hands: {l: [275, 310], r: [305, 310]}, feet: {l: [285, 336], r: [295, 336]}}
+  - {type: person, name: b, hip: [440, 440], scale: 0.4, face: front, mood: happy, hands: {l: [425, 450], r: [455, 450]}, feet: {l: [435, 476], r: [445, 476]}}
+  - {type: person, name: c, hip: [140, 290], scale: 0.4, face: front, mood: happy, hands: {l: [125, 300], r: [155, 300]}, feet: {l: [135, 326], r: [145, 326]}, scarf: red}
+  - {type: hand, at: [130, 200], scale: 0.8, ang: 180, curl: 0.5}
+  - {type: bold_arrow, pts: [[170, 360], [260, 430]], width: 14, col: red}

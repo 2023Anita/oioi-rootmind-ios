@@ -1,0 +1,9 @@
+id: gastric
+kind: word
+chain: 肚子里那个袋子在疼 → 胃 → 胃的
+idea: 人双手捂着肚子皱眉，肚子里一个红色的胃在发疼
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: strain, hands: {l: [280, 335], r: [325, 330]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: wash, pts: [[288, 300], [318, 296], [330, 318], [318, 346], [290, 350], [280, 334], [300, 322]], col: red, opacity: 0.8}
+  - {type: effort, at: [305, 325], r: 50, angles: [-160, -20, 20, 160], len: 16, col: red}

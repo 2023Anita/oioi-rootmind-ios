@@ -1,0 +1,11 @@
+id: ambition
+kind: word
+root: it
+chain: 四处走动拉票 → 想往上爬 → 抱负；野心
+idea: 人站在山脚，抬头望向山顶插着的红旗，眼睛发亮
+items:
+  - {type: mountain, at: [360, 300], scale: 3.2}
+  - {type: flag, at: [380, 130], scale: 1.0}
+  - {type: ground, y: 490, x: [40, 260], shadows: [[120, 45]]}
+  - {type: person, hip: [120, 380], face: right, mood: happy, hands: {r: [180, 300], l: [90, 420]}, feet: {l: [100, 486], r: [140, 486]}, scarf: red, look: -40}
+  - {type: star, at: [470, 120], r: 14, col: gold}

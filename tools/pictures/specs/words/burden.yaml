@@ -1,0 +1,10 @@
+id: burden
+kind: word
+chain: 背上压着重物 → 喘不过气 → 负担
+idea: 人弓着腰背一个巨大的麻袋，膝盖发软，汗珠往下掉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 70]]}
+  - {type: person, name: p, hip: [300, 370], lean: 45, face: right, mood: strain, hands: {r: [330, 240], l: [310, 250]}, feet: {l: [260, 466], r: [340, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: sack, at: [270, 210], scale: 1.6, ang: -20}
+  - {type: drops, pts: [[390, 300], [400, 340]], scale: 0.2}
+  - {type: arrow, pts: [[150, 120], [150, 230]], col: red, w: 6}

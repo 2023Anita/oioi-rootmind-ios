@@ -1,0 +1,11 @@
+id: mercy
+kind: word
+root: merc
+chain: 恩惠的回报 → 手下留情 → 仁慈；宽恕
+idea: 一人跪着，红围巾的人把剑放到地上，伸手扶他起来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 40]]}
+  - {type: person, name: k, hip: [400, 414], face: left, mood: sad, hands: {l: [340, 360]}, feet: {l: [470, 466], r: [360, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: calm, lean: 15, hands: {l: [180, 370], r: [320, 350]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: sword, at: [200, 455], scale: 0.9}
+  - {type: heart, at: [300, 240], r: 20, col: red}

@@ -1,0 +1,10 @@
+id: forgive
+kind: word
+chain: 放下过去的事，重新拥抱 → 原谅
+idea: 两人之间一道裂缝被红心补上，两人伸手拥抱
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [230, 356], face: right, mood: happy, hands: {r: [310, 290], l: [300, 300]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: person, name: b, hip: [370, 356], face: left, mood: happy, hands: {l: [290, 290], r: [300, 300]}, feet: {l: [345, 466], r: [395, 466]}}
+  - {type: heart, at: [300, 160], r: 30}
+  - {type: b96_crack, at: [300, 500], scale: 0.6}

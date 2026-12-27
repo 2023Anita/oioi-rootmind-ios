@@ -1,0 +1,11 @@
+id: succeed
+kind: word
+root: cede
+chain: 跟在后面走上去 → 接替；成功
+idea: 前一个人走下台阶，红围巾的人接着登上最高处
+items:
+  - {type: stairs, at: [300, 420], scale: 2.0}
+  - {type: person, name: p, hip: [420, 208], face: right, mood: happy, scale: 0.75, hands: {r: [470, 190]}, feet: {l: [400, 288], r: [440, 288]}, scarf: red}
+  - {type: flag, at: [490, 170], scale: 0.5}
+  - {type: person, name: p, hip: [150, 352], face: left, mood: calm, scale: 0.7, feet: {l: [132, 426], r: [168, 426]}}
+  - {type: bold_arrow, pts: [[240, 350], [320, 280]], width: 12, col: red}

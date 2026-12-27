@@ -1,0 +1,9 @@
+id: ridge
+kind: word
+chain: 山顶连成一条长脊 → 山脊；隆起
+idea: 一道长长的山脊横过画面，一人沿着脊线走
+items:
+  - {type: poly, pts: [[40, 420], [140, 260], [240, 230], [340, 240], [440, 210], [560, 320], [560, 560], [40, 560]], fill: sky}
+  - {type: dashes, pts: [[140, 260], [240, 230], [340, 240], [440, 210]], w: 4, col: red}
+  - {type: person, name: p, hip: [340, 166], scale: 0.7, face: right, mood: happy, hands: {r: [370, 180], l: [310, 180]}, feet: {l: [325, 240], r: [360, 236]}, scarf: red}
+  - {type: cloud, at: [130, 120], scale: 0.7}

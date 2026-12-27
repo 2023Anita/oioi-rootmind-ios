@@ -1,0 +1,13 @@
+id: responsible
+kind: word
+root: spond
+chain: 能回应、担起来 → 负责的；是…原因的
+idea: 牧羊人拄着杖守在羊群旁，一只也不让走丢
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: calm, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [220, 300]}, scarf: red}
+  - {type: cane, at: [220, 280], to: [230, 466]}
+  - {type: sheep, at: [330, 430], scale: 0.7}
+  - {type: sheep, at: [430, 430], scale: 0.7}
+  - {type: sheep, at: [380, 380], scale: 0.6}
+  - {type: dashes, pts: [[270, 470], [270, 340], [520, 340], [520, 470]], w: 3, col: red}

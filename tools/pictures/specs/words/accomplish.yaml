@@ -1,0 +1,10 @@
+id: accomplish
+kind: word
+root: ple
+chain: 使完满 → 完成
+idea: 人爬到最高处插上红旗，台阶一级级都填满
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stairs, at: [320, 353], scale: 1.8, n: 5}
+  - {type: person, name: p, hip: [440, 162], face: right, mood: happy, scale: 0.7, hands: {l: [420, 170], r: [470, 140]}, feet: {l: [425, 232], r: [455, 232]}, scarf: red}
+  - {type: flag, at: [470, 108], scale: 0.8}

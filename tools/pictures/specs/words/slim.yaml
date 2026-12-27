@@ -1,0 +1,11 @@
+id: slim
+kind: word
+chain: 又细又薄的一条 → 苗条的；微小的
+idea: 一根粗蜡烛旁站着一根细细长长的蜡烛，红圈圈住细的那根
+items:
+  - {type: line, pts: [[60, 470], [540, 470]], w: 4}
+  - {type: candle, at: [200, 380], scale: 1.6}
+  - {type: poly, pts: [[388, 180], [412, 180], [412, 470], [388, 470]], fill: paper}
+  - {type: line, pts: [[388, 180], [412, 180], [412, 470], [388, 470], [388, 180]], w: 4, smooth: false}
+  - {type: fire, at: [400, 165], scale: 0.2}
+  - {type: orbit, at: [400, 320], rx: 50, ry: 180, a0: 0, a1: 360, col: red}

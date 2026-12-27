@@ -1,0 +1,11 @@
+id: cognitive
+kind: word
+root: gno
+chain: 知道的 → 脑子认识事物的 → 认知的
+idea: 一个大脑里齿轮在转，旁边亮起灯泡
+items:
+  - {type: brain, at: [280, 320], scale: 2.6}
+  - {type: gear, at: [250, 320], scale: 0.6, col: red}
+  - {type: gear, at: [310, 300], scale: 0.5}
+  - {type: bulb, at: [470, 170], scale: 0.9, 'on': true}
+  - {type: line, pts: [[380, 260], [430, 210]], w: 3}

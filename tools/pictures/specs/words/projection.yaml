@@ -1,0 +1,12 @@
+id: projection
+kind: word
+root: ject
+chain: 向前投出去 → 投影；预测
+idea: 盒子里射出一道光锥，墙上投出一棵树的影像
+items:
+  - {type: box, at: [80, 320], size: [100, 70], depth: 16, faces: {front: ink, top: ink}, opacity: {front: 0.3, top: 0.3}}
+  - {type: sight, from: [180, 340], to: [440, 300], spread: 24, opacity: 0.25}
+  - {type: poly, pts: [[440, 140], [540, 140], [540, 460], [440, 460]], fill: paper}
+  - {type: line, pts: [[440, 140], [540, 140], [540, 460], [440, 460], [440, 140]], w: 5, smooth: false}
+  - {type: tree, at: [490, 300], scale: 0.8}
+  - {type: line, pts: [[60, 470], [560, 470]], w: 4}

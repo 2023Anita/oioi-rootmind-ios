@@ -1,0 +1,14 @@
+id: interview
+kind: word
+root: vis
+chain: 两人之间互相看 → 面谈 → 面试；采访
+idea: 两个人面对面坐着，一个提问一个回答，中间视线相对
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 50], [460, 50]]}
+  - {type: chair, at: [140, 400], scale: 1.2}
+  - {type: chair, at: [460, 400], scale: 1.2, flip: true}
+  - {type: person, name: a, hip: [146, 372], face: right, mood: think, hands: {r: [200, 330]}, feet: {l: [210, 466], r: [224, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: person, name: b, hip: [454, 372], face: left, mood: happy, feet: {l: [390, 466], r: [376, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: paper, at: [220, 330], scale: 0.4, lines: 2}
+  - {type: arrow, pts: [[200, 230], [390, 230]], col: ink, w: 3}
+  - {type: arrow, pts: [[400, 260], [210, 260]], col: red, w: 3}

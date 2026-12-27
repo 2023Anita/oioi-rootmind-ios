@@ -1,0 +1,16 @@
+id: pharmaceutical
+kind: word
+chain: 工厂里一批批造出药来 → 制药的；药物
+idea: 工厂的传送带上一排胶囊药片源源不断送出来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [140, 380], scale: 1.6}
+  - {type: line, pts: [[240, 420], [540, 420]], w: 5}
+  - {type: wheel, at: [280, 436], scale: 0.15}
+  - {type: wheel, at: [400, 436], scale: 0.15}
+  - {type: wheel, at: [520, 436], scale: 0.15}
+  - {type: b98_pill, at: [290, 400], scale: 0.8}
+  - {type: b98_pill, at: [350, 400], scale: 0.8}
+  - {type: b98_pill, at: [410, 400], scale: 0.8}
+  - {type: b98_pill, at: [470, 400], scale: 0.8}
+  - {type: arrow, pts: [[300, 340], [500, 340]], col: red, w: 5}

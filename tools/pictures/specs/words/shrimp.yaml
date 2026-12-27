@@ -1,0 +1,10 @@
+id: shrimp
+kind: word
+chain: 弯着身子、长须的小水生动物 → 虾
+idea: 几只弯着身子的小虾在冷水里游，一条鱼游过来吃
+items:
+  - {type: water, y: 120, x: [40, 560], rows: 2, col: sky}
+  - {type: b97_shrimp, at: [230, 280], scale: 1.8}
+  - {type: b97_shrimp, at: [420, 380], scale: 1.0}
+  - {type: b97_shrimp, at: [140, 430], scale: 0.8}
+  - {type: fish, at: [470, 200], scale: 1.0, flip: true}

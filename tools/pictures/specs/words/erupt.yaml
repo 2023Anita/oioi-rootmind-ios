@@ -1,0 +1,11 @@
+id: erupt
+kind: word
+root: rupt
+chain: 破开往外冲 → 喷发；爆发
+idea: 火山口裂开，岩浆和碎石往上喷，红箭头向外
+items:
+  - {type: volcano, at: [300, 380], scale: 2.4}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: stone, at: [240, 140], r: 14, col: red}
+  - {type: stone, at: [370, 120], r: 12, col: red}
+  - {type: bold_arrow, pts: [[300, 260], [300, 80]], width: 22, col: red}

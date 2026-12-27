@@ -1,0 +1,12 @@
+id: drill
+kind: word
+chain: 钻头飞转往里钻 → 钻；操练
+idea: 电钻顶着冰层往下钻，钻出一根冰芯，碎冰飞溅
+items:
+  - {type: poly, pts: [[40, 300], [560, 300], [560, 560], [40, 560]], fill: sky}
+  - {type: b97_drill, at: [300, 200], scale: 1.6, ang: 90}
+  - {type: dashes, pts: [[300, 320], [300, 500]], w: 4}
+  - {type: hand, at: [240, 140], scale: 0.8, ang: 90}
+  - {type: poly, pts: [[250, 300], [265, 285], [270, 305]], fill: paper}
+  - {type: poly, pts: [[340, 290], [355, 280], [352, 300]], fill: paper}
+  - {type: motion, at: [330, 260], ang: 0, n: 2, len: 20, gap: 10}

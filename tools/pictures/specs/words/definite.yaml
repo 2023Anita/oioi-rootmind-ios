@@ -1,0 +1,8 @@
+id: definite
+kind: word
+root: fin
+chain: 界限划清的 → 清清楚楚 → 明确的
+idea: 一支箭正中靶心，靶子边界清楚
+items:
+  - {type: target, at: [300, 300], scale: 3.0, arrow: true}
+  - {type: line, pts: [[440.0, 120], [462.0, 146.0], [506.0, 86.0]], w: 8, col: red, smooth: false}

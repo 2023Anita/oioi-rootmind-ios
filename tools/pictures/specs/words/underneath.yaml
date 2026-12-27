@@ -1,0 +1,11 @@
+id: underneath
+kind: word
+chain: 厚冰底下藏着一湖水 → 在…下面
+idea: 厚厚的冰层下画着一大片湖水，红箭头向下指
+items:
+  - {type: poly, pts: [[40, 140], [560, 140], [560, 300], [40, 300]], fill: sky, opacity: 0.2}
+  - {type: line, pts: [[40, 140], [560, 140]], w: 4}
+  - {type: line, pts: [[40, 300], [560, 300]], w: 4}
+  - {type: wash, pts: [[120, 340], [480, 340], [440, 460], [160, 460]], col: sky, opacity: 0.6}
+  - {type: arrow, pts: [[300, 60], [300, 380]], col: red, w: 7}
+  - {type: person, name: p, hip: [150, 76], face: right, mood: calm, scale: 0.6, feet: {l: [136.8, 140], r: [163.2, 140]}, scarf: red}

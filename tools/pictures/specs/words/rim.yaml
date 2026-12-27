@@ -1,0 +1,9 @@
+id: rim
+kind: word
+chain: 圆形东西最外的一圈边 → 边缘
+idea: 一只大碗口沿被红线描了一圈，一只蚂蚁沿着碗边走
+items:
+  - {type: bowl, at: [300, 360], scale: 3.6}
+  - {type: orbit, at: [300, 300], rx: 190, ry: 40, a0: 0, a1: 360, col: red}
+  - {type: b97_bug, at: [470, 300], scale: 0.3, ang: 90}
+  - {type: dashes, pts: [[440, 330], [380, 340]], w: 3}

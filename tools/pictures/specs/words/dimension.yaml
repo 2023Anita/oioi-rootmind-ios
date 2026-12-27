@@ -1,0 +1,12 @@
+id: dimension
+kind: word
+root: mens
+chain: 向各个方向量 → 长宽高 → 尺寸；维度
+idea: 一只箱子，三条红箭头分别量出长、宽、高三个方向
+items:
+  - {type: box, at: [200, 280], size: [200, 150], depth: 60, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: arrow, pts: [[200, 460], [400, 460]], col: red, w: 5}
+  - {type: arrow, pts: [[150, 430], [150, 280]], col: red, w: 5}
+  - {type: arrow, pts: [[430, 450], [490, 400]], col: red, w: 5}
+  - {type: line, pts: [[200, 440], [200, 470]], w: 2}
+  - {type: line, pts: [[400, 440], [400, 470]], w: 2}

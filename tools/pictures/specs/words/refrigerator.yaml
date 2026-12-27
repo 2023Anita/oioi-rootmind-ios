@@ -1,0 +1,11 @@
+id: refrigerator
+kind: word
+chain: 通电就发冷的柜子 → 把吃的冻住保鲜 → 冰箱
+idea: 一台冰箱开着门，里面冒出冷气，放着牛奶和水果
+items:
+  - {type: ground, y: 490, x: [40, 560]}
+  - {type: b97_fridge, at: [280, 300], scale: 2.0}
+  - {type: bottle, at: [250, 380], scale: 0.5}
+  - {type: ball, at: [320, 400], r: 18, col: red}
+  - {type: motion, at: [430, 200], ang: 0, n: 3, len: 40, gap: 16}
+  - {type: thermometer, at: [480, 360], scale: 0.9, level: 0.15}

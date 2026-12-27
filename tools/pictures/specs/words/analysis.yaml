@@ -1,0 +1,15 @@
+id: analysis
+kind: word
+root: lys
+chain: 彻底拆开 → 一块块细看 → 分析
+idea: 一整块积木拆成很多小块摊开，一把放大镜罩在其中一块上
+items:
+  - {type: blocks, at: [80, 300], size: [50, 40], cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0, 2], [1, 2]], cols: [gold, ink]}
+  - {type: bold_arrow, pts: [[200, 240], [280, 240]], width: 18, col: red}
+  - {type: ball, at: [330, 300], r: 16, col: gold}
+  - {type: blocks, at: [370, 320], size: [36, 30], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: blocks, at: [440, 290], size: [36, 30], cells: [[0, 0]], cols: [red]}
+  - {type: ball, at: [500, 330], r: 14, col: gold}
+  - {type: blocks, at: [340, 400], size: [36, 30], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: ball, at: [430, 400], r: 14, col: gold}
+  - {type: magnifier, at: [450, 280], scale: 0.9}

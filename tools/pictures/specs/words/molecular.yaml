@@ -1,0 +1,12 @@
+id: molecular
+kind: word
+root: mol
+chain: 小团块的 → 分子层面的
+idea: 放大镜下面能看到连在一起的小球团块
+items:
+  - {type: magnifier, at: [280, 280], scale: 3.0}
+  - {type: line, pts: [[250, 260], [300, 290]], w: 4}
+  - {type: line, pts: [[300, 290], [290, 330]], w: 4}
+  - {type: ball, at: [250, 260], r: 20, col: red}
+  - {type: ball, at: [300, 290], r: 24, col: gold}
+  - {type: ball, at: [290, 330], r: 16, col: sky}

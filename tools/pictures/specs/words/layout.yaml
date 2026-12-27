@@ -1,0 +1,16 @@
+id: layout
+kind: word
+chain: 街道和房子怎么摆 → 布局
+idea: 俯视一座规划整齐的城：横竖街道分出街区，一条河穿过，中间一片广场
+items:
+  - {type: poly, pts: [[60, 60], [540, 60], [540, 540], [60, 540]], fill: paper}
+  - {type: line, pts: [[60, 60], [540, 60], [540, 540], [60, 540], [60, 60]], w: 5, smooth: false}
+  - {type: line, pts: [[220, 60], [220, 540]], w: 8, col: gold}
+  - {type: line, pts: [[380, 60], [380, 540]], w: 8, col: gold}
+  - {type: line, pts: [[60, 220], [540, 220]], w: 8, col: gold}
+  - {type: line, pts: [[60, 380], [540, 380]], w: 8, col: gold}
+  - {type: line, pts: [[60, 470], [300, 450], [540, 480]], w: 12, col: sky}
+  - {type: poly, pts: [[250, 250], [350, 250], [350, 350], [250, 350]], fill: sage}
+  - {type: house, at: [140, 190], scale: 0.4}
+  - {type: house, at: [460, 190], scale: 0.4}
+  - {type: tree, at: [300, 300], scale: 0.4}

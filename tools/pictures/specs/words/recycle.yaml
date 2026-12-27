@@ -1,0 +1,12 @@
+id: recycle
+kind: word
+root: cycl
+chain: 再转回来 → 回收利用
+idea: 旧瓶子丢进箱子，转一圈又变成新瓶子
+items:
+  - {type: bottle, at: [100, 260], scale: 0.9, ang: -20}
+  - {type: box, at: [220, 330], size: [160, 120], depth: 30}
+  - {type: bottle, at: [500, 260], scale: 0.9}
+  - {type: bold_arrow, pts: [[150, 200], [240, 300]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[380, 330], [460, 220]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[450, 140], [300, 80], [150, 140]], width: 12, col: red}

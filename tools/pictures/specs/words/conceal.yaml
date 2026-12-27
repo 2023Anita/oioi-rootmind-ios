@@ -1,0 +1,12 @@
+id: conceal
+kind: word
+chain: 躲到后面不让人看见 → 隐藏
+idea: 人藏在大树后面只露出一只眼睛，找他的人在另一边张望
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [300, 260], scale: 2.4}
+  - {type: poly, pts: [[270, 470], [280, 320], [330, 320], [340, 470]], fill: gold}
+  - {type: eye_small, at: [345, 300], scale: 0.5, flip: true}
+  - {type: line, pts: [[345, 470], [348, 430]], w: 4}
+  - {type: person, name: q, hip: [110, 360], face: right, look: 10, mood: think, hands: {r: [140, 260], l: [80, 380]}, feet: {l: [80, 466], r: [140, 466]}}
+  - {type: dashes, pts: [[150, 240], [230, 230]], w: 3}

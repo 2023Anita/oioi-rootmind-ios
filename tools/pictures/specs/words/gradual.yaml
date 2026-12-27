@@ -1,0 +1,13 @@
+id: gradual
+kind: word
+root: grad
+chain: 一步一步的 → 一点点变 → 逐渐的
+idea: 五棵苗从矮到高一字排开，红线缓缓上升
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: sprout, at: [100, 440], scale: 0.5, stage: 0}
+  - {type: sprout, at: [200, 420], scale: 0.7, stage: 1}
+  - {type: sprout, at: [300, 400], scale: 0.9, stage: 1}
+  - {type: sprout, at: [400, 370], scale: 1.1, stage: 2}
+  - {type: sprout, at: [500, 340], scale: 1.3, stage: 2}
+  - {type: line, pts: [[80, 380], [500, 220]], w: 4, col: red}

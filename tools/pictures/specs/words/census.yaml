@@ -1,0 +1,10 @@
+id: census
+kind: word
+chain: 挨家挨户数人头 → 人口普查
+idea: 人拿着记录板走到一排房子前，板上画着计数的竖线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [380, 468], scale: 0.9}
+  - {type: house, at: [500, 468], scale: 0.7}
+  - {type: person, name: p, hip: [180, 360], face: right, mood: think, hands: {r: [250, 300], l: [240, 310]}, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: red}
+  - {type: tally, at: [250, 290], scale: 0.7, n: 7}

@@ -1,0 +1,15 @@
+id: fulfill
+kind: word
+chain: 清单一项项打上勾 → 履行；实现
+idea: 一张清单上每行都打了红勾，旁边奖杯
+items:
+  - {type: paper, at: [230, 300], scale: 3.0, lines: 0}
+  - {type: line, pts: [[180, 200], [320, 200]], w: 3}
+  - {type: line, pts: [[180, 260], [320, 260]], w: 3}
+  - {type: line, pts: [[180, 320], [320, 320]], w: 3}
+  - {type: line, pts: [[180, 380], [320, 380]], w: 3}
+  - {type: line, pts: [[120, 195], [134, 210], [158, 180]], w: 5, col: red}
+  - {type: line, pts: [[120, 255], [134, 270], [158, 240]], w: 5, col: red}
+  - {type: line, pts: [[120, 315], [134, 330], [158, 300]], w: 5, col: red}
+  - {type: line, pts: [[120, 375], [134, 390], [158, 360]], w: 5, col: red}
+  - {type: trophy, at: [460, 380], scale: 1.2}

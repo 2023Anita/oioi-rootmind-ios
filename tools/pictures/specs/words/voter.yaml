@@ -1,0 +1,12 @@
+id: voter
+kind: word
+root: vot
+chain: 投票的人 → 选民
+idea: 一排人排着队，每人手里拿一张票等着投进票箱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: ballot, at: [480, 404], scale: 1.2}
+  - {type: person, name: a, hip: [140, 379], face: right, mood: calm, scale: 0.8, hands: {r: [180, 340]}, feet: {l: [122, 466], r: [158, 466]}}
+  - {type: person, name: b, hip: [260, 379], face: right, mood: calm, scale: 0.8, hands: {r: [300, 340]}, feet: {l: [242, 466], r: [278, 466]}}
+  - {type: person, name: c, hip: [370, 379], face: right, mood: happy, scale: 0.8, hands: {r: [420, 330]}, feet: {l: [352, 466], r: [388, 466]}, scarf: red}
+  - {type: paper, at: [425, 325], scale: 0.3}

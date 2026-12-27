@@ -1,0 +1,9 @@
+id: unlikely
+kind: word
+chain: 小行星擦着地球飞过去 → 不太可能的
+idea: 一颗小行星沿虚线从地球旁边绕开飞走
+items:
+  - {type: globe, at: [250, 330], scale: 1.8}
+  - {type: stone, at: [480, 120], r: 28, col: ink}
+  - {type: dashes, pts: [[450, 140], [380, 220], [390, 330], [500, 460]], w: 3, head: 14}
+  - {type: b96_cross_x, at: [330, 250], scale: 0.5}

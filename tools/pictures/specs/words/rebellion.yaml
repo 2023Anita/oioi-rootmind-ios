@@ -1,0 +1,12 @@
+id: rebellion
+kind: word
+root: bell
+chain: 一群人回头开战 → 叛乱；反抗
+idea: 一群人举着旗冲向城堡，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [420, 410], scale: 1.1}
+  - {type: crowd, at: [160, 445], scale: 1.12, n: 4, rows: 1}
+  - {type: flag, at: [110, 280], scale: 0.6}
+  - {type: flag, at: [230, 270], scale: 0.6}
+  - {type: bold_arrow, pts: [[200, 210], [330, 200], [380, 260]], width: 16, col: red}

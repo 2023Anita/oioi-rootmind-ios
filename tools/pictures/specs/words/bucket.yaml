@@ -1,0 +1,10 @@
+id: bucket
+kind: word
+chain: 带提手的圆桶 → 打水提水 → 桶
+idea: 孩子从井边提着一只装满水的桶往家走，水晃出几滴
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: well, at: [130, 380], scale: 1.4}
+  - {type: person, name: p, hip: [350, 370], lean: -15, face: right, mood: strain, hands: {r: [410, 390], l: [310, 380]}, feet: {l: [320, 466], r: [380, 466]}, scarf: red}
+  - {type: b97_bucket, at: [420, 440], scale: 0.8, level: 0.8}
+  - {type: drops, pts: [[460, 380], [470, 410]], scale: 0.2}

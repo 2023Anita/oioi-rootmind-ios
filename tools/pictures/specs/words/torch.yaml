@@ -1,0 +1,11 @@
+id: torch
+kind: word
+root: tort
+chain: 拧成一把的火把 → 火炬 → 手电筒
+idea: 一束拧成麻花的木棒顶上燃着火，被人高举着奔跑
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 60]]}
+  - {type: person, name: p, hip: [280, 356], lean: 15, face: right, mood: happy, hands: {r: [340, 200], l: [220, 330]}, feet: {l: [240, 466], r: [340, 440]}, bend: {r_arm: 1}, scarf: red}
+  - {type: rope, pts: [[345, 210], [355, 140]], thick: 12, col: gold}
+  - {type: fire, at: [358, 110], scale: 0.5, logs: false}
+  - {type: motion, at: [180, 250], ang: 180, n: 3, len: 30, gap: 14}

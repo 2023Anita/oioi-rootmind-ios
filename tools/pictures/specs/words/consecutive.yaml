@@ -1,0 +1,10 @@
+id: consecutive
+kind: word
+root: sequ
+chain: 一个紧跟一个 → 连续的
+idea: 一串脚印一个挨一个连到远处，人还在往前走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[450, 40]]}
+  - {type: footprints, at: [0, 0], pts: [[60, 450], [400, 450]], n: 8, scale: 0.6, gap: 4}
+  - {type: person, name: p, hip: [460, 364], face: right, mood: calm, feet: {l: [442.0, 466], r: [478.0, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[80, 300], [360, 300]], width: 14, col: red}

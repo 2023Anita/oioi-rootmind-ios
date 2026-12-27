@@ -1,0 +1,9 @@
+id: ethnic
+kind: word
+chain: 各自穿着本族衣帽的一群人 → 民族的；种族的
+idea: 三个人戴不同颜色的帽子、穿不同衣裙并排站着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [150, 356], face: front, mood: happy, hat: red, dress: red, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: person, name: b, hip: [300, 356], face: front, mood: happy, hat: gold, beard: true, feet: {l: [280, 466], r: [320, 466]}}
+  - {type: person, name: c, hip: [450, 356], face: front, mood: happy, hat: sky, dress: sage, hair: long, feet: {l: [430, 466], r: [470, 466]}}

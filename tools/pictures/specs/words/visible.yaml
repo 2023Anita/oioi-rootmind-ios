@@ -1,0 +1,12 @@
+id: visible
+kind: word
+root: vis
+chain: 能被看见的 → 可见的
+idea: 夜空里木星亮得肉眼就能看见，人仰头一指
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
+  - {type: star_sky, pts: [[300, 100], [520, 160], [380, 220]], r: 6}
+  - {type: ball, at: [440, 120], r: 26, col: gold}
+  - {type: effort, at: [440, 120], r: 40, angles: [-150, -90, -30, 30, 150], len: 12}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: happy, look: -25, hands: {r: [240, 200]}, feet: {l: [148, 466], r: [192, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: sight, from: [190, 200], to: [430, 130], spread: 30, opacity: 0.2}

@@ -1,0 +1,13 @@
+id: impress
+kind: word
+root: press
+chain: 压进去 → 印进别人心里 → 使印象深刻
+idea: 红围巾的人亮出一颗宝石，对面的人看呆了，红箭头指进他胸口
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [250, 240], l: [140, 360]}, scarf: red}
+  - {type: gem, at: [262, 220], scale: 0.6}
+  - {type: person, name: b, hip: [430, 364], face: left, mood: surprise, feet: {l: [412.0, 466], r: [448.0, 466]}, hands: {l: [380, 330], r: [470, 330]}}
+  - {type: heart, at: [430, 300], r: 14}
+  - {type: bold_arrow, pts: [[320, 290], [400, 300]], width: 14, col: red}
+  - {type: star, at: [330, 160], r: 12, col: gold}

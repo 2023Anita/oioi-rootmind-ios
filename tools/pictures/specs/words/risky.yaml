@@ -1,0 +1,11 @@
+id: risky
+kind: word
+chain: 走在细绳上，下面就是深谷 → 有风险的
+idea: 一人抱着全部钱袋走在悬崖间的细绳上，脚下是深谷
+items:
+  - {type: poly, pts: [[40, 260], [140, 260], [140, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[460, 260], [560, 260], [560, 560], [460, 560]], fill: gold}
+  - {type: line, pts: [[140, 262], [300, 280], [460, 262]], w: 3}
+  - {type: person, name: p, hip: [300, 175], face: front, mood: strain, hands: {l: [280, 150], r: [320, 150]}, feet: {l: [292, 279], r: [310, 279]}, scarf: red}
+  - {type: moneybag, at: [300, 140], scale: 0.6}
+  - {type: dashes, pts: [[300, 330], [300, 520]], w: 3, head: 14, col: red}

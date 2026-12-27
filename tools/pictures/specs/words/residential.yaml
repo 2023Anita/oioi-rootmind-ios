@@ -1,0 +1,12 @@
+id: residential
+kind: word
+root: sed
+chain: 人住下来的 → 住宅的
+idea: 一排小房子挨着，门口有人坐着，树在旁边
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [100, 470], scale: 0.9}
+  - {type: house, at: [240, 470], scale: 0.9}
+  - {type: house, at: [380, 470], scale: 0.9}
+  - {type: chair, at: [500, 420], scale: 1.0, flip: true}
+  - {type: person, name: p, hip: [494, 410], face: left, mood: happy, feet: {l: [436, 466], r: [420, 466]}, scarf: red, bend: {l_leg: -1, r_leg: -1}}

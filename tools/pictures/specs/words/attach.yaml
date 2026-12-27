@@ -1,0 +1,13 @@
+id: attach
+kind: word
+root: tach
+chain: 朝着木桩钉上去 → 附上；系上 → 使依恋
+idea: 人用锤子把一张纸钉在木板上，红箭头指向板子
+items:
+  - {type: board, at: [380, 280], scale: 1.3}
+  - {type: paper, at: [380, 280], scale: 0.8, lines: 3}
+  - {type: nail, at: [380, 230], scale: 0.4}
+  - {type: person, name: p, hip: [140, 356], face: right, mood: strain, hands: {r: [290, 230], l: [200, 360]}, feet: {l: [118, 466], r: [162, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: hammer, at: [310, 210], scale: 0.6, ang: -60}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40]]}
+  - {type: arrow, pts: [[200, 140], [330, 190]], col: red, w: 5}

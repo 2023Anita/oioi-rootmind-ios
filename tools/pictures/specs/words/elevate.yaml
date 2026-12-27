@@ -1,0 +1,11 @@
+id: elevate
+kind: word
+root: lev
+chain: 举出来 → 往上抬 → 提高；举起
+idea: 两只大手托起一块平台，上面站着的人被举高，红箭头向上
+items:
+  - {type: hand, at: [200, 420], scale: 1.2, ang: 0}
+  - {type: hand, at: [400, 420], scale: 1.2, ang: 0, flip: true}
+  - {type: box, at: [150, 330], size: [300, 30], depth: 10, faces: {front: gold, top: gold}}
+  - {type: person, hip: [300, 224], face: front, mood: happy, hands: {l: [250, 180], r: [350, 180]}, feet: {l: [285, 330], r: [315, 330]}, scarf: red}
+  - {type: bold_arrow, pts: [[520, 400], [520, 220]], width: 18, col: red}

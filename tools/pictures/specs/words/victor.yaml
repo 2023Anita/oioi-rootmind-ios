@@ -1,0 +1,12 @@
+id: victor
+kind: word
+root: vinc
+chain: 征服对手的人 → 胜利者
+idea: 胜利者站在高台上举着剑，对手的盾牌倒在地上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45], [430, 60]]}
+  - {type: shield, at: [430, 440], scale: 0.9, ang: 75}
+  - {type: person, name: p, hip: [250, 356], face: right, mood: happy, hands: {r: [300, 186], l: [214, 412]}, feet: {l: [228, 466], r: [272, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: sword, at: [300, 151], ang: -90}
+  - {type: crown, at: [250, 190], scale: 0.4}
+  - {type: star_sky, pts: [[360, 90], [180, 110], [380, 180]], r: 9}

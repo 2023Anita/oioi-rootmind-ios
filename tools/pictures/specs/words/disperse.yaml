@@ -1,0 +1,13 @@
+id: disperse
+kind: word
+chain: 风把种子吹散到四面八方 → 分散；驱散
+idea: 蒲公英的白绒球被风一吹，带毛的小种子四散飞开
+items:
+  - {type: line, pts: [[200, 540], [200, 330]], w: 4, col: sage}
+  - {type: ringshape, at: [200, 300], r: 40, fill: paper, opacity: 0.9}
+  - {type: dashes, pts: [[230, 290], [300, 120]], w: 3, head: 10}
+  - {type: dashes, pts: [[230, 290], [350, 180]], w: 3, head: 10}
+  - {type: dashes, pts: [[230, 290], [400, 240]], w: 3, head: 10}
+  - {type: dashes, pts: [[230, 290], [450, 300]], w: 3, head: 10}
+  - {type: dashes, pts: [[230, 290], [500, 360]], w: 3, head: 10}
+  - {type: motion, at: [80, 250], ang: 180, n: 3, len: 30, gap: 14}

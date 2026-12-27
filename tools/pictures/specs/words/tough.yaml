@@ -1,0 +1,10 @@
+id: tough
+kind: word
+chain: 压不垮、扯不断 → 坚韧的 → 艰难的；强硬的
+idea: 光秃秃的岩石上顶着风雪长出一小片地衣
+items:
+  - {type: stone, at: [300, 400], r: 120}
+  - {type: grass, at: [260, 290], n: 3, gap: 20, h: 20}
+  - {type: star_sky, pts: [[120, 150], [200, 110], [400, 130], [480, 200]], r: 8, col: sky}
+  - {type: motion, at: [480, 280], ang: 180, n: 4, len: 50, gap: 14}
+  - {type: ground, y: 470, x: [60, 540], shadows: []}

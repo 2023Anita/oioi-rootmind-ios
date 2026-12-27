@@ -1,0 +1,11 @@
+id: output
+kind: word
+chain: 工厂这头一箱箱往外出货 → 产量；输出
+idea: 工厂右边的传送口不断送出一排箱子，红箭头向外
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [160, 380], scale: 1.8}
+  - {type: box, at: [300, 420], size: [44, 44], depth: 14}
+  - {type: box, at: [370, 420], size: [44, 44], depth: 14}
+  - {type: box, at: [440, 420], size: [44, 44], depth: 14}
+  - {type: bold_arrow, pts: [[300, 360], [530, 360]], width: 18, col: red}

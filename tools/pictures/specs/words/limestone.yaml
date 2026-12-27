@@ -1,0 +1,11 @@
+id: limestone
+kind: word
+chain: 雨水慢慢溶出洞穴的石头 → 石灰岩
+idea: 灰白岩层里被雨水溶出一个大洞，洞顶挂着石钟乳
+items:
+  - {type: cloud, at: [300, 80], rain: true}
+  - {type: b98_layers, y: 160, x: [40, 560], rows: 5, h: 72, cols: [paper, gold, paper, gold]}
+  - {type: wash, pts: [[180, 300], [420, 290], [460, 440], [160, 440]], col: ink, opacity: 0.45}
+  - {type: poly, pts: [[260, 300], [280, 300], [270, 360]], fill: paper}
+  - {type: poly, pts: [[340, 296], [360, 296], [350, 340]], fill: paper}
+  - {type: drops, pts: [[300, 200], [240, 240]], scale: 0.25}

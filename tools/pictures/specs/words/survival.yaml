@@ -1,0 +1,10 @@
+id: survival
+kind: word
+root: viv
+chain: 活下来 → 生存
+idea: 小羊裹着厚厚的毛缩在雪地里，心还暖暖地跳着
+items:
+  - {type: star_sky, pts: [[120, 120], [240, 90], [400, 140], [500, 100], [180, 220], [460, 230]], r: 8, col: sky}
+  - {type: sheep, at: [300, 380], scale: 1.6}
+  - {type: heart, at: [300, 380], r: 18}
+  - {type: line, pts: [[40, 450], [560, 450]], w: 3}

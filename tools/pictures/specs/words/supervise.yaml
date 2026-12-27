@@ -1,0 +1,12 @@
+id: supervise
+kind: word
+root: vis
+chain: 从上面看着 → 监督
+idea: 研究生站在实验台边看着同学们做实验
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: poly, pts: [[60, 300], [220, 300], [220, 470], [60, 470]], fill: gold, opacity: 0.4}
+  - {type: person, name: t, hip: [140, 209], face: right, mood: calm, scale: 0.8, feet: {l: [122, 296], r: [158, 296]}, scarf: red}
+  - {type: eye_small, at: [140, 130], scale: 0.8}
+  - {type: crowd, at: [400, 400], scale: 1.4, n: 3}
+  - {type: dashes, pts: [[200, 200], [330, 320]], w: 3, head: 10}

@@ -1,0 +1,9 @@
+id: cushion
+kind: word
+chain: 软垫一垫，摔下来也不疼 → 垫子；缓冲
+idea: 人从上面跳下来落在一个厚软垫上，垫子凹下去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_cushion, at: [300, 440], scale: 3.0}
+  - {type: person, name: p, hip: [300, 280], face: front, mood: happy, hands: {l: [220, 200], r: [380, 200]}, feet: {l: [270, 380], r: [330, 380]}, scarf: red}
+  - {type: arrow, pts: [[300, 60], [300, 140]], col: red, w: 5}

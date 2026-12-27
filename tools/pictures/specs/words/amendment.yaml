@@ -1,0 +1,10 @@
+id: amendment
+kind: word
+root: emend
+chain: 去掉毛病 → 改过的条文 → 修正案；修改
+idea: 一卷条文上贴上一张新纸条，红箭头把旧条换下
+items:
+  - {type: scroll, at: [260, 320], scale: 2.4}
+  - {type: paper, at: [450, 190], scale: 1.0, lines: 2}
+  - {type: bold_arrow, pts: [[440, 250], [380, 300], [320, 310]], width: 16, col: red}
+  - {type: line, pts: [[200, 330], [310, 330]], w: 7, col: red}

@@ -1,0 +1,14 @@
+id: orchestra
+kind: word
+chain: 一大群人各拿乐器合奏 → 管弦乐队
+idea: 指挥站在中间举着指挥棒，面前一排排乐手拿着各种乐器
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [380, 300], scale: 1.4}
+  - {type: lyre, at: [300, 380], scale: 0.6}
+  - {type: drum, at: [400, 400], scale: 0.6}
+  - {type: trumpet, at: [490, 370], scale: 0.6}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: happy, hands: {r: [200, 230], l: [180, 270]}, feet: {l: [100, 466], r: [160, 466]}, scarf: red}
+  - {type: line, pts: ['@p.hand_r', [240, 190]], w: 3}
+  - {type: note, at: [270, 130], scale: 0.5}
+  - {type: note, at: [360, 100], scale: 0.4}

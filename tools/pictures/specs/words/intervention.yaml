@@ -1,0 +1,11 @@
+id: intervention
+kind: word
+root: ven
+chain: 来到中间插一手 → 干预
+idea: 两个人要打起来，第三个人走到中间伸手把他们隔开
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40], [300, 40], [460, 40]]}
+  - {type: person, name: a, hip: [140, 356], face: right, mood: angry, hands: {r: [210, 280]}, feet: {l: [118, 466], r: [162, 466]}}
+  - {type: person, name: b, hip: [460, 356], face: left, mood: angry, hands: {l: [390, 280]}, feet: {l: [438, 466], r: [482, 466]}}
+  - {type: person, name: c, hip: [300, 356], face: front, mood: calm, hands: {l: [230, 300], r: [370, 300]}, feet: {l: [278, 466], r: [322, 466]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: bold_arrow, pts: [[300, 110], [300, 170]], width: 18, col: red}

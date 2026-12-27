@@ -1,0 +1,10 @@
+id: senior
+kind: word
+chain: 年纪大、级别高的 → 年长的；高级的
+idea: 高年级学生领着新生找教室，个子高一截
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50], [330, 40]]}
+  - {type: person, name: s, hip: [200, 356], face: right, mood: happy, hands: {r: [300, 360], l: [140, 250]}, feet: {l: [178, 466], r: [222, 466]}, bend: {l_arm: -1}, scarf: red}
+  - {type: person, name: n, hip: [330, 396], face: right, mood: surprise, scale: 0.65, hands: {l: [300, 360]}, feet: {l: [316, 466], r: [344, 466]}}
+  - {type: door, at: [420, 200], size: [110, 270], open: 0.4}
+  - {type: arrow, pts: [[100, 200], [160, 160]], col: red, w: 5}

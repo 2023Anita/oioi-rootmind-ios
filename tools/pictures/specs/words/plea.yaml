@@ -1,0 +1,11 @@
+id: plea
+kind: word
+root: plea
+chain: 诉求 → 恳求；抗辩
+idea: 跪着的人头上一个大话泡，里面一颗红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 414], face: right, mood: sad, hands: {l: [240, 280], r: [250, 290]}, feet: {l: [110, 466], r: [220, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bubble, at: [380, 200], rx: 110, ry: 80, kind: speech, tail: [240, 250], fill: gold}
+  - {type: heart, at: [380, 200], r: 30, col: red}
+  - {type: person, name: j, hip: [500, 396], face: left, mood: calm, scale: 0.7, feet: {l: [485, 466], r: [515, 466]}}

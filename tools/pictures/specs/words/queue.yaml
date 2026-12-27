@@ -1,0 +1,12 @@
+id: queue
+kind: word
+chain: 门外的人一个接一个站着等 → 队列；排队
+idea: 面包店门前一排人前后排好队
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [480, 468], scale: 1.5}
+  - {type: person, name: a, hip: [380, 376], face: right, mood: calm, scale: 0.85, feet: {l: [361.3, 466], r: [398.7, 466]}}
+  - {type: person, name: b, hip: [300, 376], face: right, mood: calm, scale: 0.85, feet: {l: [281.3, 466], r: [318.7, 466]}, scarf: gold}
+  - {type: person, name: p, hip: [220, 376], face: right, mood: calm, scale: 0.85, feet: {l: [201.3, 466], r: [238.7, 466]}, scarf: red}
+  - {type: person, name: c, hip: [140, 376], face: right, mood: calm, scale: 0.85, feet: {l: [121.3, 466], r: [158.7, 466]}, hair: long}
+  - {type: arrow, pts: [[80, 500], [400, 500]], col: red, w: 5}

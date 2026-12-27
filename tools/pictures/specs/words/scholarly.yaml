@@ -1,0 +1,14 @@
+id: scholarly
+kind: word
+root: schol
+chain: 学者的样子 → 学术的
+idea: 桌上摊开厚书、卷轴和放大镜，一盏台灯亮着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[100, 380], [500, 380]], w: 7, col: ink}
+  - {type: line, pts: [[116, 382], [116, 468]], w: 5, col: ink}
+  - {type: line, pts: [[484, 382], [484, 468]], w: 5, col: ink}
+  - {type: book, at: [200, 350], scale: 0.9}
+  - {type: scroll, at: [320, 350], scale: 0.6}
+  - {type: magnifier, at: [420, 340], scale: 0.6, ang: -30}
+  - {type: candle, at: [470, 330], scale: 0.5, glow: true}

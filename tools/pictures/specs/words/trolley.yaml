@@ -1,0 +1,10 @@
+id: trolley
+kind: word
+chain: 推着行李的小推车 → 手推车；电车
+idea: 人推着手推车，车上叠着两个箱子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_trolley, at: [340, 410], scale: 1.5}
+  - {type: b98_suitcase, at: [360, 400], scale: 0.8}
+  - {type: b98_suitcase, at: [360, 330], scale: 0.6, col: sky}
+  - {type: person, name: p, hip: [180, 360], face: right, mood: calm, lean: 10, hands: {r: [235, 320], l: [240, 326]}, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: red}

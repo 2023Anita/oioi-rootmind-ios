@@ -1,0 +1,13 @@
+id: eliminate
+kind: word
+root: limin
+chain: 赶出门槛 → 清除出去 → 消除；淘汰
+idea: 一只脚把一个黑球踢出门槛，红箭头向外，红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: door, at: [100, 170], size: [160, 300], open: 0.8}
+  - {type: poly, pts: [[90, 460], [270, 460], [270, 470], [90, 470]], fill: ink}
+  - {type: ball, at: [380, 440], r: 26, col: ink}
+  - {type: bold_arrow, pts: [[220, 380], [300, 360], [400, 380]], width: 16, col: red}
+  - {type: line, pts: [[454, 274], [506, 326]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[506, 274], [454, 326]], w: 9, col: red, smooth: false}

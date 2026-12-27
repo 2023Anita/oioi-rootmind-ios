@@ -1,0 +1,12 @@
+id: nerve
+kind: word
+chain: 大脑发出的信号沿线传遍全身 → 神经；勇气
+idea: 一个人形，大脑处发出红线分支一路伸到手脚
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: calm, hands: {l: [200, 400], r: [400, 400]}, feet: {l: [260, 466], r: [340, 466]}}
+  - {type: brain, at: [300, 200], scale: 0.5}
+  - {type: line, pts: [[300, 230], [300, 350], [270, 460]], w: 3, col: red}
+  - {type: line, pts: [[300, 290], [250, 330], [205, 395]], w: 3, col: red}
+  - {type: line, pts: [[300, 290], [350, 330], [395, 395]], w: 3, col: red}
+  - {type: line, pts: [[300, 350], [330, 460]], w: 3, col: red}

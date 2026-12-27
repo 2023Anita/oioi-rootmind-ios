@@ -1,0 +1,13 @@
+id: ecological
+kind: word
+root: log
+chain: 研究“家园”的学问 → 生态学 → 生态的
+idea: 书上冒出的大气泡里是一个小家园：树、小屋、河和小鸟，绿色的环
+items:
+  - {type: book, at: [300, 450], scale: 1.4}
+  - {type: bubble, at: [300, 220], rx: 180, ry: 120, kind: speech, tail: [300, 390], fill: gold}
+  - {type: tree, at: [210, 230], scale: 0.7}
+  - {type: house, at: [330, 280], scale: 0.7}
+  - {type: bird, at: [400, 160], scale: 0.5}
+  - {type: flower, at: [420, 260], scale: 0.5}
+  - {type: dashes, pts: [[180, 320], [300, 330], [420, 320]], w: 3, col: sage}

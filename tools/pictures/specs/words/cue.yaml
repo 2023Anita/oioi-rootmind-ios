@@ -1,0 +1,11 @@
+id: cue
+kind: word
+chain: 幕后有人挥手示意 → 演员知道该上场 → 暗示；提示
+idea: 幕布边一人挥手，另一人看见后迈步走上台
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: curtain, at: [140, 300], scale: 1.5, open: 0}
+  - {type: person, name: q, hip: [140, 371], face: right, mood: happy, scale: 0.9, hands: {r: [200, 200], l: [170, 320]}, feet: {l: [120.2, 466], r: [159.8, 466]}}
+  - {type: effort, at: [205, 190], r: 26, angles: [-120, -60, 0], len: 14}
+  - {type: person, name: p, hip: [380, 360], face: right, mood: surprise, hands: {l: [330, 320], r: [430, 320]}, feet: {l: [358.0, 466], r: [402.0, 466]}, scarf: red, look: -15}
+  - {type: arrow, pts: [[300, 470], [380, 470]], col: red, w: 5}

@@ -1,0 +1,10 @@
+id: sunshine
+kind: word
+chain: 暖暖洒满的阳光 → 阳光
+idea: 大太阳下的海滩，人躺在椰树下晒太阳，眯着眼笑
+items:
+  - {type: sun, at: [440, 120], scale: 1.4}
+  - {type: water, y: 470, x: [40, 560], rows: 2, col: sky}
+  - {type: poly, pts: [[40, 400], [560, 400], [560, 460], [40, 460]], fill: gold}
+  - {type: b97_palm, at: [130, 250], scale: 1.2}
+  - {type: person, name: p, hip: [300, 370], lean: -90, face: left, mood: happy, hands: {l: [260, 360], r: [280, 360]}, feet: {l: [420, 390], r: [420, 380]}, scarf: red}

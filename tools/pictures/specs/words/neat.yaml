@@ -1,0 +1,15 @@
+id: neat
+kind: word
+chain: 东西摆得整整齐齐 → 整洁的；巧妙的
+idea: 桌上书本码得方方正正，笔一支支并排，旁边一颗小星
+items:
+  - {type: line, pts: [[60, 430], [540, 430]], w: 5}
+  - {type: book, at: [160, 400], scale: 1.0}
+  - {type: book, at: [160, 360], scale: 1.0}
+  - {type: book, at: [160, 320], scale: 1.0}
+  - {type: pen, at: [320, 380], scale: 0.7, ang: 90}
+  - {type: pen, at: [360, 380], scale: 0.7, ang: 90}
+  - {type: pen, at: [400, 380], scale: 0.7, ang: 90}
+  - {type: cup, at: [480, 390], scale: 0.5}
+  - {type: star, at: [300, 200], r: 24, col: gold}
+  - {type: effort, at: [300, 200], r: 40, angles: [-150, -90, -30, 30, 150], len: 12, col: gold}

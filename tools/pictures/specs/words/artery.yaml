@@ -1,0 +1,8 @@
+id: artery
+kind: word
+chain: 从心脏往外送血的粗血管 → 动脉；干线
+idea: 心脏伸出一条粗血管，红色血流箭头往外跑
+items:
+  - {type: heart_organ, at: [160, 300], scale: 1.4}
+  - {type: b98_artery, pts: [[200, 260], [330, 200], [450, 260], [540, 380]]}
+  - {type: arrow, pts: [[300, 140], [460, 180]], col: red, w: 5}

@@ -1,0 +1,10 @@
+id: edit
+kind: word
+root: don
+chain: 交出去前改 → 编辑；修改
+idea: 剪刀剪掉稿纸上一行，红箭头插进新的一行
+items:
+  - {type: paper, at: [260, 300], scale: 3.0, lines: 6}
+  - {type: line, pts: [[160, 260], [360, 260]], w: 5, col: red}
+  - {type: scissors, at: [430, 260], scale: 0.9}
+  - {type: bold_arrow, pts: [[500, 360], [370, 330]], width: 12, col: red}

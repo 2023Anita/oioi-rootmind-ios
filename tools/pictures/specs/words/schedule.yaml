@@ -1,0 +1,9 @@
+id: schedule
+kind: word
+chain: 一天几点做什么排在表上 → 日程；时间表
+idea: 一张时间表纸，旁边一个闹钟，表格里一格被红笔圈出
+items:
+  - {type: paper, at: [240, 300], scale: 2.6, lines: 6}
+  - {type: clock, at: [460, 180], scale: 1.0, time: [9, 0]}
+  - {type: orbit, at: [240, 250], rx: 80, ry: 20, a0: 0, a1: 360, col: red}
+  - {type: pen, at: [450, 400], scale: 1.0, ang: 30}

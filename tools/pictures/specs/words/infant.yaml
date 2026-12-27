@@ -1,0 +1,10 @@
+id: infant
+kind: word
+root: fa
+chain: 还不会说话的 → 婴儿
+idea: 摇篮里躺着一个小婴儿，嘴边说话泡被打红叉
+items:
+  - {type: baby, at: [300, 360], scale: 2.4}
+  - {type: bubble, at: [440, 200], rx: 60, ry: 40, kind: speech, fill: gold, tail: [370, 300], dots: [[420, 200], [440, 200], [460, 200]]}
+  - {type: line, pts: [[410, 170], [470, 230]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[470, 170], [410, 230]], w: 9, col: red, smooth: false}

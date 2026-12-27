@@ -1,0 +1,11 @@
+id: confirmation
+kind: word
+root: firm
+chain: 使坚定 → 回过来一句“对” → 确认；证实
+idea: 两个人握手，头上一个打勾的说话泡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [380, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: happy, hands: {r: [300, 330], l: [190, 400]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: person, hip: [380, 360], face: left, mood: happy, hands: {l: [300, 330], r: [410, 400]}, feet: {l: [350, 466], r: [410, 466]}}
+  - {type: bubble, at: [300, 150], rx: 60, ry: 44, kind: speech, fill: gold, tail: [300, 210]}
+  - {type: line, pts: [[276.0, 150], [293.6, 170.8], [328.8, 122.8]], w: 8, col: red, smooth: false}

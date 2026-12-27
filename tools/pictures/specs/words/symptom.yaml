@@ -1,0 +1,10 @@
+id: symptom
+kind: word
+chain: 发烧、咳嗽、没力气 → 症状；征兆
+idea: 人裹着围巾咳嗽，额头冒汗，旁边温度计高高的
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [230, 356], face: right, mood: sad, hands: {r: [280, 240], l: [200, 400]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: thermometer, at: [450, 300], scale: 1.6, level: 0.9}
+  - {type: sound, at: [300, 230], ang: 0, span: 50, n: 3, r0: 16, step: 12}
+  - {type: drops, pts: [[200, 200], [270, 190]], scale: 0.25}

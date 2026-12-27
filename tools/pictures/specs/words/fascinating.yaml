@@ -1,0 +1,13 @@
+id: fascinating
+kind: word
+root: fascin
+chain: 像施了咒 → 让人看个不停 → 迷人的；极有趣的
+idea: 人凑近一颗闪光的宝石，视线锥照着它，周围星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: happy, hands: {l: [230, 330], r: [240, 340]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, lean: 15}
+  - {type: sight, from: '@p.head', to: [420, 300], spread: 16}
+  - {type: gem, at: [430, 300], scale: 1.4}
+  - {type: star, at: [470, 220], r: 16, col: gold}
+  - {type: star, at: [380, 220], r: 10, col: gold}
+  - {type: star, at: [500, 360], r: 12, col: gold}

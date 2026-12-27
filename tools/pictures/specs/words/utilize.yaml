@@ -1,0 +1,12 @@
+id: utilize
+kind: word
+root: us
+chain: 让东西派上用场 → 利用
+idea: 农人把一筐粪肥倒进地里，小苗长得更好
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
+  - {type: person, name: p, hip: [170, 356], lean: 15, face: right, mood: strain, hands: {r: [260, 330], l: [250, 340]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: bowl, at: [280, 330], scale: 0.8, ang: 40, food: true}
+  - {type: dashes, pts: [[300, 340], [340, 430]], w: 3, head: 10}
+  - {type: sprout, at: [380, 430], scale: 0.8, stage: 2}
+  - {type: sprout, at: [480, 430], scale: 0.8, stage: 2}

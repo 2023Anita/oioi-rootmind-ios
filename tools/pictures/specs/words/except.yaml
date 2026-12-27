@@ -1,0 +1,15 @@
+id: except
+kind: word
+root: cept
+chain: 拿到外面去 → 除…之外
+idea: 一排黄球中，手把唯一的红球拿出来放到外面
+items:
+  - {type: ball, at: [100, 400], r: 28, col: gold}
+  - {type: ball, at: [170, 400], r: 28, col: gold}
+  - {type: ball, at: [240, 400], r: 28, col: gold}
+  - {type: ball, at: [380, 400], r: 28, col: gold}
+  - {type: ball, at: [450, 400], r: 28, col: gold}
+  - {type: hand, at: [310, 200], ang: 180}
+  - {type: ball, at: [310, 270], r: 28, col: red}
+  - {type: dashes, pts: [[310, 380], [310, 320]], w: 3, head: 12}
+  - {type: bold_arrow, pts: [[380, 200], [480, 140]], width: 14, col: red}

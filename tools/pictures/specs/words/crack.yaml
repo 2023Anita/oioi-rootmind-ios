@@ -1,0 +1,10 @@
+id: crack
+kind: word
+chain: 石头上裂开一道缝 → 裂缝；破裂
+idea: 一块大石头中间一道裂缝，缝里结了冰，正把石头撑开
+items:
+  - {type: stone, at: [300, 330], r: 150, col: gold}
+  - {type: line, pts: [[300, 180], [280, 250], [320, 320], [290, 400], [310, 480]], w: 6, smooth: false}
+  - {type: bold_arrow, pts: [[240, 330], [130, 330]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[360, 330], [470, 330]], width: 14, col: red}
+  - {type: drop, at: [300, 120], scale: 0.4}

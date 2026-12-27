@@ -1,0 +1,13 @@
+id: lens
+kind: word
+chain: 中间鼓的透明片 → 把光聚到一点 → 镜片；透镜
+idea: 平行光穿过一块中间鼓起的透镜，汇聚到对面一个红点
+items:
+  - {type: arrow, pts: [[60, 220], [300, 220]], w: 4, col: gold, head: false}
+  - {type: arrow, pts: [[60, 300], [300, 300]], w: 4, col: gold, head: false}
+  - {type: arrow, pts: [[60, 380], [300, 380]], w: 4, col: gold, head: false}
+  - {type: b97_lens, at: [300, 300], scale: 1.5}
+  - {type: arrow, pts: [[300, 220], [490, 300]], w: 4, col: gold}
+  - {type: arrow, pts: [[300, 300], [490, 300]], w: 4, col: gold}
+  - {type: arrow, pts: [[300, 380], [490, 300]], w: 4, col: gold}
+  - {type: ball, at: [500, 300], r: 14, col: red}

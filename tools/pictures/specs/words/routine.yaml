@@ -1,0 +1,15 @@
+id: routine
+kind: word
+root: rupt
+chain: 走熟的路 → 天天一样 → 常规；例行的
+idea: 人沿着家和工厂之间的同一条脚印小路往返，头顶太阳和月亮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [110, 470], scale: 0.7}
+  - {type: factory, at: [480, 420], scale: 0.8}
+  - {type: footprints, at: [0, 0], pts: [[170, 490], [420, 490]], n: 6, scale: 0.6, gap: 8}
+  - {type: person, name: p, hip: [300, 385], face: right, mood: calm, scale: 0.8, feet: {l: [285.6, 466], r: [314.4, 466]}, scarf: red}
+  - {type: sun, at: [200, 120], scale: 0.5}
+  - {type: moon, at: [400, 120], scale: 0.5}
+  - {type: bold_arrow, pts: [[180, 200], [420, 200]], width: 10, col: red}
+  - {type: bold_arrow, pts: [[420, 240], [180, 240]], width: 10, col: red}

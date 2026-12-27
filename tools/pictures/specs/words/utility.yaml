@@ -1,0 +1,13 @@
+id: utility
+kind: word
+root: us
+chain: 有用的地方 → 效用 → 水电等公用事业
+idea: 房子接着水管、电线和气管，水龙头出水、灯泡亮着
+items:
+  - {type: house, at: [330, 450], scale: 1.8}
+  - {type: line, pts: [[40, 200], [240, 260]], w: 3}
+  - {type: line, pts: [[40, 230], [240, 300]], w: 3, col: sky}
+  - {type: bulb, at: [330, 290], scale: 0.6, 'on': true}
+  - {type: drops, pts: [[460, 420], [460, 450]], scale: 0.25}
+  - {type: line, pts: [[420, 400], [470, 400], [470, 410]], w: 4}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

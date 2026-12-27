@@ -1,0 +1,11 @@
+id: benefit
+kind: word
+root: fac
+chain: 做好事 → 别人得到好处 → 益处；受益
+idea: 红围巾的人把一块面包递给饿着的人，对方开心，冒出一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [420, 45]]}
+  - {type: person, hip: [180, 360], face: right, mood: happy, hands: {l: [255, 320], r: [262, 330]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: bread, at: [290, 320], scale: 0.7}
+  - {type: person, hip: [420, 360], face: left, mood: happy, hands: {l: [320, 330], r: [450, 400]}, feet: {l: [390, 466], r: [450, 466]}}
+  - {type: heart, at: [420, 160], r: 22}

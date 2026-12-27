@@ -1,0 +1,12 @@
+id: bourgeois
+kind: word
+chain: 衣着体面、讲究门面的人家 → 中产阶级的；资产阶级
+idea: 带篱笆的房子前，戴帽穿裙的一家人端着架子合影
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [440, 468], scale: 1.4}
+  - {type: fence, at: [300, 440], scale: 0.6, n: 4}
+  - {type: person, name: a, hip: [140, 360], face: front, mood: calm, feet: {l: [118.0, 466], r: [162.0, 466]}, hat: ink}
+  - {type: person, name: p, hip: [230, 360], face: front, mood: calm, feet: {l: [208.0, 466], r: [252.0, 466]}, dress: red, hat: gold}
+  - {type: person, name: c, hip: [320, 402], face: front, mood: calm, scale: 0.6, feet: {l: [306.8, 466], r: [333.2, 466]}}
+  - {type: star, at: [400, 160], r: 12, col: gold}

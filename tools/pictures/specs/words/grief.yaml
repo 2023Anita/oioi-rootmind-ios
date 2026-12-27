@@ -1,0 +1,10 @@
+id: grief
+kind: word
+root: grav
+chain: 沉重的心情 → 悲伤
+idea: 人坐着双手捂脸，胸前压着一块石头，泪滴落下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 420], face: front, mood: sad, hands: {l: [285, 230], r: [315, 230]}, feet: {l: [250, 466], r: [350, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: drops, pts: [[270, 270], [330, 280]], scale: 0.25}
+  - {type: bold_arrow, pts: [[430, 200], [430, 330]], width: 14, col: red}

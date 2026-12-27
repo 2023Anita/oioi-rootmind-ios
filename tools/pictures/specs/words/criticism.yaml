@@ -1,0 +1,12 @@
+id: criticism
+kind: word
+root: crit
+chain: 判断挑错 → 批评
+idea: 人指着一幅画上的问题，画上打了红叉，作者低着头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [300, 330], scale: 1.8}
+  - {type: line, pts: [[270, 260], [330, 320]], w: 7, col: red}
+  - {type: line, pts: [[330, 260], [270, 320]], w: 7, col: red}
+  - {type: person, name: p, hip: [120, 358], face: right, mood: calm, hands: {r: [230, 280]}, feet: {l: [94, 466], r: [146, 466]}, scarf: red}
+  - {type: person, name: p, hip: [480, 358], lean: -15, face: left, mood: sad, feet: {l: [454, 466], r: [506, 466]}}

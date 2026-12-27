@@ -1,0 +1,11 @@
+id: influential
+kind: word
+root: flu
+chain: 流进别人那里的 → 说话有分量 → 有影响力的
+idea: 人拿扩音器说话，声波流向一群人，大家都转头跟着走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45]]}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: happy, hands: {r: [220, 270], l: [200, 280]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: megaphone, at: [250, 260], scale: 1.0}
+  - {type: sound, at: [290, 260], ang: 0, span: 60, n: 3, r0: 30, step: 22}
+  - {type: crowd, at: [450, 420], scale: 1.8, n: 4, rows: 2, happy: true}

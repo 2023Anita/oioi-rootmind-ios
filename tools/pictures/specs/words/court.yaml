@@ -1,0 +1,10 @@
+id: court
+kind: word
+root: court
+chain: 宫廷院子 → 审案的地方 → 法院；球场；宫廷
+idea: 院子里设着法官的高桌，桌上放着法槌和天平
+items:
+  - {type: poly, pts: [[60, 160], [540, 160], [540, 470], [60, 470]], fill: sage}
+  - {type: box, at: [200, 300], size: [200, 100], depth: 26}
+  - {type: gavel, at: [250, 270], scale: 0.6}
+  - {type: scale, at: [360, 160], arm: 60, height: 130, tilt: 0}

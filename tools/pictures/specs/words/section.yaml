@@ -1,0 +1,13 @@
+id: section
+kind: word
+root: sect
+chain: 切下的一块 → 部分；切片
+idea: 刀把一长条面包切成几段，最前面一段被分开
+items:
+  - {type: ground, y: 420, x: [40, 560], shadows: []}
+  - {type: bread, at: [250, 380], scale: 2.0}
+  - {type: knife, at: [380, 300], ang: 80}
+  - {type: line, pts: [[200, 340], [200, 420]], w: 4, col: ink}
+  - {type: line, pts: [[280, 340], [280, 420]], w: 4, col: ink}
+  - {type: bread, at: [470, 395], scale: 0.6}
+  - {type: bold_arrow, pts: [[400, 470], [480, 470]], width: 14, col: red}

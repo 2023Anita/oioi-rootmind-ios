@@ -1,0 +1,9 @@
+id: belly
+kind: word
+chain: 胸下面圆鼓鼓的部分 → 肚子
+idea: 正面站着的人双手捧着自己圆滚滚的肚子，红圈标出
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: wash, pts: [[262, 300], [338, 300], [358, 340], [338, 380], [262, 380], [242, 340]], col: gold, opacity: 0.7}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: happy, hands: {l: [250, 350], r: [350, 350]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: ringshape, at: [300, 340], r: 66, col: red}

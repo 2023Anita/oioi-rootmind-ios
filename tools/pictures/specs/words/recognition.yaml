@@ -1,0 +1,13 @@
+id: recognition
+kind: word
+root: gno
+chain: 再次知道 → 被大家认可 → 认出；认可
+idea: 人站上台接过奖杯，台下一群人鼓掌
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [220, 360], size: [160, 110], depth: 18, faces: {front: gold, top: gold}}
+  - {type: person, hip: [300, 254], face: front, mood: happy, hands: {l: [250, 200], r: [350, 260]}, feet: {l: [285, 360], r: [315, 360]}, scarf: red}
+  - {type: trophy, at: [240, 170], scale: 0.8}
+  - {type: crowd, at: [100, 440], scale: 1.2, n: 2, rows: 1, happy: true}
+  - {type: crowd, at: [500, 440], scale: 1.2, n: 2, rows: 1, happy: true}
+  - {type: star, at: [420, 160], r: 16, col: gold}

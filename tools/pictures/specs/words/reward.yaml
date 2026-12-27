@@ -1,0 +1,11 @@
+id: reward
+kind: word
+root: ward
+chain: 回头照看你 → 报酬 → 奖励
+idea: 小狗做完动作，主人马上给它一块骨头，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50], [400, 50]]}
+  - {type: person, name: p, hip: [200, 356], lean: 15, face: right, mood: happy, hands: {r: [300, 360]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: bone, at: [320, 350], scale: 0.5}
+  - {type: wolf, at: [420, 430], scale: 0.8, flip: true}
+  - {type: bold_arrow, pts: [[430, 300], [400, 220], [300, 220], [260, 260]], width: 14, col: red}

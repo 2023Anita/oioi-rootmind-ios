@@ -1,0 +1,13 @@
+id: creek
+kind: word
+chain: 浅浅一条小水流 → 小溪
+idea: 弯弯小溪穿过草地，孩子蹲在边上捞小鱼
+items:
+  - {type: wash, pts: [[440, 80], [500, 80], [470, 200], [520, 330], [420, 450], [380, 560], [300, 560], [350, 450], [440, 330], [400, 200]], col: sky, opacity: 0.45}
+  - {type: line, pts: [[440, 80], [400, 200], [440, 330], [350, 450], [300, 560]], w: 4}
+  - {type: line, pts: [[500, 80], [470, 200], [520, 330], [420, 450], [380, 560]], w: 4}
+  - {type: fish, at: [470, 300], scale: 0.5}
+  - {type: fish, at: [380, 470], scale: 0.4}
+  - {type: grass, at: [80, 520], n: 4}
+  - {type: grass, at: [500, 520], n: 2}
+  - {type: person, name: p, hip: [240, 420], face: right, mood: happy, scale: 0.8, hands: {r: [340, 440], l: [330, 450]}, feet: {l: [200, 486], r: [280, 480]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}

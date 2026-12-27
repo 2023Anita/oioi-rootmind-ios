@@ -1,0 +1,13 @@
+id: currency
+kind: word
+root: cur
+chain: 流来流去的东西 → 货币；流通
+idea: 钱币在两个人手里绕着圈流来流去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [140, 358], face: right, mood: calm, hands: {r: [220, 320]}, feet: {l: [114, 466], r: [166, 466]}, scarf: red}
+  - {type: person, name: p, hip: [460, 358], face: left, mood: calm, hands: {l: [380, 320]}, feet: {l: [434, 466], r: [486, 466]}}
+  - {type: coin_face, at: [300, 180], scale: 0.6}
+  - {type: coin_face, at: [300, 400], scale: 0.6}
+  - {type: bold_arrow, pts: [[200, 230], [300, 140], [400, 230]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[400, 380], [300, 450], [200, 380]], width: 12, col: red}

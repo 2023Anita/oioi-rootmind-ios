@@ -1,0 +1,9 @@
+id: successive
+kind: word
+root: cede
+chain: 一个接着一个 → 连续的
+idea: 一个球沿着台阶一级一级往下跳
+items:
+  - {type: stairs, at: [300, 400], scale: 2.2, flip: true}
+  - {type: ball, at: [140, 170], r: 18, col: red}
+  - {type: dashes, pts: [[150, 190], [200, 170], [240, 240], [290, 230], [330, 300], [380, 290], [420, 380]], w: 3, head: 12}

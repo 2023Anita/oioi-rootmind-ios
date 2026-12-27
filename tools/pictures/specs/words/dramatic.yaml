@@ -1,0 +1,12 @@
+id: dramatic
+kind: word
+root: dram
+chain: 像戏里一样 → 戏剧性的；巨大的
+idea: 灯光一打，幕布后的人突然变成高高举旗
+items:
+  - {type: curtain, at: [140, 300]}
+  - {type: curtain, at: [460, 300], flip: true}
+  - {type: wash, pts: [[300, 80], [200, 470], [400, 470]], col: gold, opacity: 0.3}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: surprise, hands: {l: [230, 200], r: [370, 200]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: star, at: [300, 110], r: 20, col: gold}
+  - {type: effort, at: [300, 230], r: 100, angles: [-160, -20, 200, -45, -135], len: 14}

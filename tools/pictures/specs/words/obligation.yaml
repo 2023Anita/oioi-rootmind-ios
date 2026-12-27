@@ -1,0 +1,11 @@
+id: obligation
+kind: word
+root: lig
+chain: 被绑着 → 非做不可的事 → 义务；责任
+idea: 人被绳子绑在一辆车上，只能拉着车往前走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: cart_wagon, at: [420, 410], scale: 1.4}
+  - {type: person, hip: [200, 360], face: right, mood: strain, hands: {r: [250, 340], l: [240, 345]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 25}
+  - {type: rope, pts: [[170, 300], [240, 340], [340, 390]], thick: 5}
+  - {type: bold_arrow, pts: [[150, 180], [60, 180]], width: 14, col: red}

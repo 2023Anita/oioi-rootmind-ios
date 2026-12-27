@@ -1,0 +1,11 @@
+id: reluctant
+kind: word
+chain: 被拉着走，身子往后赖 → 不情愿的
+idea: 一人被另一人拉着手往门口走，他身子后仰、脚跟抵地、一脸不愿意
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [340, 40]]}
+  - {type: door, at: [440, 190], size: [120, 280], open: 0.5}
+  - {type: person, name: a, hip: [340, 360], lean: 18, face: right, mood: calm, hands: {l: [262, 300], r: [400, 330]}, feet: {l: [300, 466], r: [380, 466]}}
+  - {type: person, name: b, hip: [160, 360], lean: -25, face: right, mood: sad, hands: {r: [256, 304], l: [100, 340]}, feet: {l: [120, 466], r: [220, 466]}, scarf: red}
+  - {type: effort, at: [220, 466], r: 24, angles: [-150, -120, 180], len: 12}
+  - {type: drops, pts: [[110, 230]], scale: 0.2}

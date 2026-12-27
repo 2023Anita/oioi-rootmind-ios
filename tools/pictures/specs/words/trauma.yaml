@@ -1,0 +1,9 @@
+id: trauma
+kind: word
+chain: 受伤后头上总压着乌云 → 心身都留下伤 → 创伤
+idea: 人抱膝坐着，胳膊缠绷带，头顶一朵乌云在下雨
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 420], face: right, mood: sad, hands: {l: [350, 380], r: [360, 390]}, feet: {l: [360, 466], r: [380, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bandage, at: [330, 360], scale: 0.5, ang: 30}
+  - {type: cloud, at: [300, 170], scale: 1.4, dark: true, rain: true}

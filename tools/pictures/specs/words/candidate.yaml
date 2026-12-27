@@ -1,0 +1,12 @@
+id: candidate
+kind: word
+root: cand
+chain: 站出来发亮的人 → 等人来选 → 候选人
+idea: 红围巾的人站在台上挥手，旁边一个投票箱
+items:
+  - {type: box, at: [180, 360], size: [160, 50], depth: 20}
+  - {type: person, name: p, hip: [260, 248], face: right, mood: happy, hands: {r: [320, 160]}, feet: {l: [234, 356], r: [286, 356]}, scarf: red}
+  - {type: ballot, at: [450, 380], scale: 1.1}
+  - {type: star, at: [200, 140], r: 14, col: gold}
+  - {type: star, at: [330, 120], r: 14, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}

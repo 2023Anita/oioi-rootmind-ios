@@ -1,0 +1,9 @@
+id: groan
+kind: word
+chain: 倒在地上抱着腿哼哼 → 呻吟；抱怨
+idea: 球员躺在草地上抱着膝盖，嘴里发出痛苦的声波
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ball, at: [480, 446], r: 20, col: paper}
+  - {type: person, name: p, hip: [300, 428], face: right, mood: strain, lean: 90, hands: {l: [220, 400], r: [230, 392]}, feet: {l: [190, 380], r: [100, 456]}, scarf: red, bend: {l_leg: -1}}
+  - {type: sound, at: [460, 400], ang: -20, span: 50, n: 3}

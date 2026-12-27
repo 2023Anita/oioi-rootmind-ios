@@ -1,0 +1,11 @@
+id: quality
+kind: word
+chain: 东西本身好不好 → 质量；品质
+idea: 两只一样的杯子，一只结实闪着星，一只有裂缝
+items:
+  - {type: ground, y: 470, x: [80, 520], shadows: []}
+  - {type: cup, at: [200, 400], scale: 1.2}
+  - {type: star, at: [200, 280], r: 22}
+  - {type: cup, at: [400, 400], scale: 1.2, col: gold}
+  - {type: line, pts: [[380, 360], [400, 390], [390, 420]], w: 4, col: red, smooth: false}
+  - {type: line, pts: [[176, 200], [192.8, 216.8], [224, 180.8]], w: 9, col: red, smooth: false}

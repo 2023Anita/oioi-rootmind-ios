@@ -1,0 +1,10 @@
+id: banner
+kind: word
+chain: 游行的人举着长横幅 → 横幅；旗帜
+idea: 两人一左一右举着一条长横幅往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_banner, at: [300, 200], scale: 1.8}
+  - {type: person, name: a, hip: [140, 360], face: right, mood: shout, hands: {r: [138, 240], l: [130, 250]}, feet: {l: [118.0, 466], r: [162.0, 466]}, scarf: gold}
+  - {type: person, name: p, hip: [460, 360], face: right, mood: shout, hands: {l: [462, 240], r: [470, 250]}, feet: {l: [438.0, 466], r: [482.0, 466]}, scarf: red}
+  - {type: crowd, at: [300, 430], n: 3, rows: 1, gap: 50}

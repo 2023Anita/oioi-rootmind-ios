@@ -1,0 +1,10 @@
+id: wireless
+kind: word
+chain: 不用线，信号隔空传 → 无线的
+idea: 中间的路由器发出一圈圈信号，左边电脑右边手机都收到
+items:
+  - {type: b98_wireless, at: [300, 300], scale: 1.8}
+  - {type: b98_laptop, at: [120, 420], scale: 1.2}
+  - {type: b98_phone, at: [480, 420], scale: 0.9}
+  - {type: dashes, pts: [[240, 260], [150, 360]], w: 3, head: 10}
+  - {type: dashes, pts: [[360, 260], [460, 360]], w: 3, head: 10}

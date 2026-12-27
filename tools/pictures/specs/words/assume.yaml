@@ -1,0 +1,10 @@
+id: assume
+kind: word
+root: sum
+chain: 拿到自己这边来 → 承担；先当真 → 假定
+idea: 人伸手把一个大麻袋拉到自己肩上，红箭头指向自己
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 60]]}
+  - {type: person, name: p, hip: [250, 356], face: right, mood: strain, hands: {l: [260, 260], r: [290, 250]}, feet: {l: [228, 466], r: [272, 466]}, bend: {l_arm: 1, r_arm: 1}, scarf: red}
+  - {type: sack, at: [300, 220], ang: 20}
+  - {type: bold_arrow, pts: [[500, 220], [400, 220]], width: 20, col: red}

@@ -1,0 +1,11 @@
+id: tropical
+kind: word
+chain: 赤道附近又热又湿 → 椰树、鹦鹉 → 热带的
+idea: 烈日下的海岛上立着椰子树，海浪轻拍沙滩
+items:
+  - {type: sun, at: [460, 110], scale: 1.0}
+  - {type: water, y: 450, x: [40, 560], rows: 3, col: sky}
+  - {type: poly, pts: [[80, 450], [200, 400], [400, 410], [520, 450]], fill: gold}
+  - {type: b97_palm, at: [230, 240], scale: 1.4}
+  - {type: b97_palm, at: [360, 290], scale: 1.0}
+  - {type: flower, at: [430, 400], scale: 0.4}

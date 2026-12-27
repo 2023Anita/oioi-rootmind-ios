@@ -1,0 +1,11 @@
+id: terribly
+kind: word
+root: terror
+chain: 吓人地 → 非常；糟糕地
+idea: 病人躺在手术台前，吓得浑身直冒冷汗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: bed, at: [330, 420], scale: 1.6}
+  - {type: person, name: p, hip: [220, 356], lean: -10, face: right, mood: surprise, hands: {r: [250, 236], l: [240, 240]}, feet: {l: [198, 466], r: [242, 466]}, bend: {r_arm: 1, l_arm: 1}}
+  - {type: drops, pts: [[190, 200], [270, 210], [200, 160]], scale: 0.25}
+  - {type: effort, at: [220, 220], r: 50, angles: [-170, -140, -40, -10], len: 16, col: red}

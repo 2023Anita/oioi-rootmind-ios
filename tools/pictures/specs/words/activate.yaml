@@ -1,0 +1,12 @@
+id: activate
+kind: word
+root: act
+chain: 使动起来 → 一按就启动 → 激活；启动
+idea: 手拉下拉杆，灯泡一下亮了，闪电在跳
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: lever, at: [240, 390], scale: 1.6}
+  - {type: person, name: p, hip: [110, 358], face: right, mood: calm, hands: {r: [210, 330]}, feet: {l: [84, 466], r: [136, 466]}, scarf: red}
+  - {type: bulb, at: [450, 260], scale: 1.2, 'on': true}
+  - {type: bolt, at: [360, 300], scale: 0.6}
+  - {type: arrow, pts: [[250, 220], [250, 320]], col: red, w: 5}

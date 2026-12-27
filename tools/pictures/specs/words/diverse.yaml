@@ -1,0 +1,14 @@
+id: diverse
+kind: word
+root: vert
+chain: 转向不同方向的 → 多样的
+idea: 珊瑚礁边游着形状颜色都不一样的鱼
+items:
+  - {type: wash, pts: [[66, 100], [534, 100], [534, 500], [66, 500]], col: sky, opacity: 0.25}
+  - {type: fish, at: [150, 180], scale: 0.9}
+  - {type: fish, at: [400, 160], scale: 0.6, col: gold}
+  - {type: fish, at: [260, 300], scale: 1.1, col: sky, flip: true}
+  - {type: fish, at: [450, 320], scale: 0.8, col: sage}
+  - {type: tree, at: [140, 430], scale: 0.6, col: red}
+  - {type: tree, at: [470, 440], scale: 0.5, col: gold}
+  - {type: line, pts: [[60, 490], [540, 490]], w: 3}

@@ -1,0 +1,11 @@
+id: reception
+kind: word
+root: cept
+chain: 把来人接过来 → 接待；接收
+idea: 门口进来一位客人，桌后的人起身伸手迎接
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [420, 200], size: [130, 270], open: 0.8}
+  - {type: person, name: p, hip: [370, 358], face: left, mood: calm, hands: {l: [290, 320]}, feet: {l: [344, 466], r: [396, 466]}}
+  - {type: box, at: [60, 380], size: [150, 90], depth: 20}
+  - {type: person, name: p, hip: [240, 358], face: right, mood: happy, hands: {r: [290, 320]}, feet: {l: [214, 466], r: [266, 466]}, scarf: red}

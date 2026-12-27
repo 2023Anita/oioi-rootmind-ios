@@ -1,0 +1,12 @@
+id: reactor
+kind: word
+root: act
+chain: 一再反应的装置 → 反应堆
+idea: 工厂里一个圆罐，循环箭头绕着它转，闪电冒出来
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: factory, at: [200, 400], scale: 1.7}
+  - {type: sphere, at: [420, 380], col: gold}
+  - {type: bolt, at: [420, 230], scale: 0.6}
+  - {type: bold_arrow, pts: [[340, 470], [310, 380], [360, 290]], width: 18, col: red}
+  - {type: bold_arrow, pts: [[500, 290], [530, 380], [490, 470]], width: 18, col: red}

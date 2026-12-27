@@ -1,0 +1,12 @@
+id: voucher
+kind: word
+root: voc
+chain: 担保出声的凭证 → 代金券；凭证
+idea: 顾客拿到一张盖着红章的券，可以换一碗饭
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, hands: {r: [290, 300]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: poly, pts: [[290, 260], [400, 260], [400, 320], [290, 320]], fill: gold, opacity: 0.7}
+  - {type: ringshape, at: [370, 290], r: 14, fill: red, opacity: 0.8}
+  - {type: arrow, pts: [[410, 300], [460, 340]], col: red, w: 5}
+  - {type: bowl, at: [490, 380], scale: 0.7, steam: true}

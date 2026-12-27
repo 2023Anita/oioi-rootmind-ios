@@ -1,0 +1,10 @@
+id: plunge
+kind: word
+chain: 一头扎下去 → 骤降；跳入
+idea: 人从高高的崖边头朝下扎进水里，红箭头陡直向下
+items:
+  - {type: poly, pts: [[40, 120], [180, 120], [180, 560], [40, 560]], fill: gold}
+  - {type: water, y: 470, x: [180, 560], rows: 3, col: sky}
+  - {type: person, name: p, hip: [330, 260], lean: 160, face: right, mood: happy, hands: {r: [350, 390], l: [340, 395]}, feet: {l: [300, 150], r: [320, 145]}, scarf: red}
+  - {type: dashes, pts: [[190, 110], [280, 110], [330, 160]], w: 3}
+  - {type: bold_arrow, pts: [[460, 150], [460, 420]], width: 18, col: red}

@@ -1,0 +1,11 @@
+id: persist
+kind: word
+root: sist
+chain: 一直站着不倒 → 持续；坚持
+idea: 雨中的人顶着风雨，一步一步往陡坡上爬
+items:
+  - {type: poly, pts: [[40, 520], [560, 180], [560, 560], [40, 560]], fill: gold, opacity: 0.6}
+  - {type: cloud, at: [200, 110], scale: 1.2, dark: true, rain: true}
+  - {type: flag, at: [520, 120], scale: 0.6}
+  - {type: person, name: p, hip: [300, 264], face: right, mood: strain, lean: 30, feet: {l: [250, 400], r: [330, 350]}, hands: {r: [370, 280]}, scarf: red}
+  - {type: bold_arrow, pts: [[120, 360], [240, 290]], width: 14, col: red}

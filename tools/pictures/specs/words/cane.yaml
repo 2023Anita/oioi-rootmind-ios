@@ -1,0 +1,15 @@
+id: cane
+kind: word
+chain: 老人拄的手杖；一节节甘蔗 → 手杖；茎
+idea: 弯腰老人拄着手杖，旁边立着几根一节节的甘蔗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 360], face: right, mood: calm, lean: 15, hands: {r: [290, 340]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red, beard: true}
+  - {type: line, pts: [[290, 340], [300, 466]], w: 5}
+  - {type: line, pts: [[290, 340], [276, 330]], w: 5}
+  - {type: line, pts: [[430, 466], [420, 150]], w: 8, col: sage}
+  - {type: line, pts: [[470, 466], [480, 170]], w: 8, col: sage}
+  - {type: line, pts: [[414, 260], [436, 260]], w: 3}
+  - {type: line, pts: [[418, 360], [440, 360]], w: 3}
+  - {type: line, pts: [[466, 280], [490, 280]], w: 3}
+  - {type: line, pts: [[462, 380], [486, 380]], w: 3}

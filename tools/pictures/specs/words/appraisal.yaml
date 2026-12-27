@@ -1,0 +1,14 @@
+id: appraisal
+kind: word
+root: preci
+chain: 给它定个价 → 仔细估量 → 评估
+idea: 人拿放大镜细看桌上的罐子，罐上挂着价签
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[260, 380], [500, 380]], w: 7, col: ink}
+  - {type: line, pts: [[276, 382], [276, 468]], w: 5, col: ink}
+  - {type: line, pts: [[484, 382], [484, 468]], w: 5, col: ink}
+  - {type: pot, at: [380, 330], scale: 0.8, col: gold}
+  - {type: tag, at: [450, 310], scale: 0.5}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: think, lean: 14, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [290, 300], l: [150, 360]}, scarf: red}
+  - {type: magnifier, at: [310, 300], scale: 0.6, ang: -30}

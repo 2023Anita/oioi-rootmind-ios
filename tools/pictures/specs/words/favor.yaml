@@ -1,0 +1,12 @@
+id: favor
+kind: word
+chain: 举手投赞成的那一方 → 恩惠；偏爱
+idea: 一群人大多举起手赞成，旁边画着医院的小房子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [230, 420], scale: 2.0, n: 4, happy: true}
+  - {type: hand, at: [140, 230], scale: 0.6}
+  - {type: hand, at: [230, 210], scale: 0.6}
+  - {type: hand, at: [320, 230], scale: 0.6}
+  - {type: house, at: [480, 460], scale: 0.9}
+  - {type: heart, at: [480, 240], r: 24}

@@ -1,0 +1,11 @@
+id: triumph
+kind: word
+chain: 登上山顶高举双臂 → 胜利；成功
+idea: 人站在山尖上双臂高举欢呼，四周闪着星星
+items:
+  - {type: poly, pts: [[60, 560], [300, 300], [540, 560]], fill: gold}
+  - {type: person, name: p, hip: [300, 196], face: front, mood: happy, hands: {l: [230, 110], r: [370, 110]}, feet: {l: [286, 300], r: [314, 300]}, scarf: red}
+  - {type: star, at: [140, 140], r: 18, col: gold}
+  - {type: star, at: [470, 120], r: 22, col: gold}
+  - {type: star, at: [440, 260], r: 12, col: gold}
+  - {type: star, at: [150, 270], r: 12, col: gold}

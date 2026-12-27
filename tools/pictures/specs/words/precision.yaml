@@ -1,0 +1,11 @@
+id: precision
+kind: word
+root: cis
+chain: 预先量准再切 → 精确
+idea: 直尺靠着方块，刀把它切成一样大的两半
+items:
+  - {type: box, at: [180, 300], size: [100, 100], depth: 30}
+  - {type: box, at: [320, 300], size: [100, 100], depth: 30}
+  - {type: ruler, at: [300, 460], scale: 2.0}
+  - {type: knife, at: [300, 230], ang: 90}
+  - {type: dashes, pts: [[300, 260], [300, 420]], w: 3, head: 0}

@@ -1,0 +1,9 @@
+id: sunlight
+kind: word
+chain: 太阳洒下的光 → 阳光
+idea: 太阳的光一束束洒在叶子上，小苗朝着光伸展
+items:
+  - {type: sun, at: [450, 120], scale: 1.2}
+  - {type: cone, from: [450, 120], to: [220, 400], spread: 20, opacity: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [220, 430], scale: 1.4, stage: 2}

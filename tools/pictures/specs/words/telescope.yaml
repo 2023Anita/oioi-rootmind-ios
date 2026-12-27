@@ -1,0 +1,12 @@
+id: telescope
+kind: word
+root: scope
+chain: 看远处的工具 → 望远镜
+idea: 夜里人凑在望远镜后面，看远远的月亮和星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: telescope, at: [300, 330], scale: 1.4}
+  - {type: moon, at: [470, 120], scale: 0.8}
+  - {type: star_sky, at: [0, 0], pts: [[380, 80], [530, 220], [300, 120]], r: 10}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: think, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [240, 300], l: [232, 310]}, scarf: red}
+  - {type: dashes, pts: [[380, 280], [440, 160]], w: 3, col: red, head: 14}

@@ -1,0 +1,14 @@
+id: union
+kind: word
+root: uni
+chain: 合成一个 → 联合 → 工会
+idea: 几个工人手挽着手站成一排，上方几条线汇成一个点
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [150, 373], face: right, mood: happy, scale: 0.85, hands: {r: [225, 330]}, feet: {l: [131, 466], r: [169, 466]}, scarf: red}
+  - {type: person, name: b, hip: [300, 373], face: right, mood: happy, scale: 0.85, hands: {l: [225, 330], r: [375, 330]}, feet: {l: [281, 466], r: [319, 466]}}
+  - {type: person, name: c, hip: [450, 373], face: right, mood: happy, scale: 0.85, hands: {l: [375, 330]}, feet: {l: [431, 466], r: [469, 466]}}
+  - {type: dashes, pts: [[150, 230], [290, 130]], w: 3, head: 10}
+  - {type: dashes, pts: [[300, 230], [300, 140]], w: 3, head: 10}
+  - {type: dashes, pts: [[450, 230], [310, 130]], w: 3, head: 10}
+  - {type: ball, at: [300, 115], r: 18, col: red}

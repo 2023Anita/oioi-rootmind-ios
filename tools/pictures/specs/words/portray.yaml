@@ -1,0 +1,11 @@
+id: portray
+kind: word
+root: tract
+chain: 向前拉出一个形象 → 描绘；扮演
+idea: 画上的国王比身边的人大好几倍，画家正往前描出他的样子
+items:
+  - {type: easel, at: [330, 330], scale: 1.8, picture: false}
+  - {type: person, name: k, hip: [300, 317], face: front, mood: happy, scale: 0.55, feet: {l: [288, 376], r: [312, 376]}, hat: gold}
+  - {type: person, hip: [385, 352], face: front, mood: calm, scale: 0.25, feet: {l: [380, 376], r: [390, 376]}}
+  - {type: person, name: a, hip: [120, 356], face: right, mood: think, hands: {r: [210, 300]}, feet: {l: [98, 466], r: [142, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40]]}

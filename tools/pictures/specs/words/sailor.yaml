@@ -1,0 +1,10 @@
+id: sailor
+kind: word
+chain: 在船上掌舵看星辰的人 → 水手
+idea: 人站在船上转着舵轮，头顶几颗星
+items:
+  - {type: water, y: 440, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [300, 420], scale: 2.4, sail: false}
+  - {type: helm, at: [360, 340], scale: 0.8}
+  - {type: person, name: p, hip: [290, 310], face: right, mood: happy, hands: {r: [345, 330], l: [340, 345]}, feet: {l: [268.0, 416], r: [312.0, 416]}, scarf: red}
+  - {type: star_sky, pts: [[120, 110], [250, 80], [420, 120], [500, 90]]}

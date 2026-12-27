@@ -1,0 +1,13 @@
+id: avoid
+kind: word
+root: vac
+chain: 让路空出来 → 躲开 → 避免
+idea: 小老鼠绕开开阔的空地，沿着草边的虚线溜走，上空有鹰
+items:
+  - {type: bird, at: [300, 110], scale: 1.4}
+  - {type: wash, pts: [[180, 300], [420, 300], [420, 440], [180, 440]], col: gold, opacity: 0.3}
+  - {type: grass, at: [60, 460], n: 4, gap: 28, h: 26}
+  - {type: grass, at: [440, 460], n: 4, gap: 28, h: 26}
+  - {type: mouse, at: [100, 420], scale: 0.8}
+  - {type: dashes, pts: [[140, 440], [140, 320], [460, 300], [480, 420]], w: 3, head: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

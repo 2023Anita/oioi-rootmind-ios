@@ -1,0 +1,9 @@
+id: closet
+kind: word
+root: clud
+chain: 关起来的小地方 → 壁橱
+idea: 一个小柜门半开，里面挂着外套
+items:
+  - {type: poly, pts: [[180, 120], [420, 120], [420, 480], [180, 480]], fill: gold}
+  - {type: coat, at: [300, 300], scale: 1.3}
+  - {type: door, at: [420, 120], size: [110, 360], open: 0.6}

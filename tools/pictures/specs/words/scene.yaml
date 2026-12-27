@@ -1,0 +1,13 @@
+id: scene
+kind: word
+root: scen
+chain: 舞台上的一幕 → 场景；现场
+idea: 幕布拉开的舞台上两个人在演戏
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [70, 430], size: [460, 36], depth: 10, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: poly, pts: [[70, 90], [160, 90], [120, 250], [150, 430], [70, 430]], fill: red}
+  - {type: poly, pts: [[530, 90], [440, 90], [480, 250], [450, 430], [530, 430]], fill: red}
+  - {type: line, pts: [[60, 90], [540, 90]], w: 8, col: ink}
+  - {type: person, name: a, hip: [230, 345], face: right, mood: happy, scale: 0.8, feet: {l: [215.6, 426], r: [244.4, 426]}, hands: {r: [290, 300]}}
+  - {type: person, name: b, hip: [380, 345], face: left, mood: surprise, scale: 0.8, feet: {l: [365.6, 426], r: [394.4, 426]}}

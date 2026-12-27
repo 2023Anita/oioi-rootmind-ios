@@ -1,0 +1,10 @@
+id: furthermore
+kind: word
+chain: 一条理由不够，再补上一条 → 此外；而且
+idea: 一张清单已有一行，再用加号补上第二行
+items:
+  - {type: paper, at: [260, 300], scale: 2.6, lines: 0}
+  - {type: line, pts: [[180, 220], [340, 220]], w: 5}
+  - {type: line, pts: [[180, 320], [340, 320]], w: 5, col: red}
+  - {type: line, pts: [[440, 320], [520, 320]], w: 10, col: red}
+  - {type: line, pts: [[480, 280], [480, 360]], w: 10, col: red}

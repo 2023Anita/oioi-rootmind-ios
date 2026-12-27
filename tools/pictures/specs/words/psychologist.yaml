@@ -1,0 +1,13 @@
+id: psychologist
+kind: word
+root: log
+chain: 研究心灵的人 → 心理学家
+idea: 来访者躺在长椅上倾诉，心理学家坐在旁边拿本子记录
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [60, 380], size: [240, 40], depth: 12, faces: {front: gold, top: gold}}
+  - {type: person, hip: [180, 340], face: right, mood: sad, hands: {r: [200, 300], l: [160, 340]}, feet: {l: [270, 360], r: [280, 350]}, scarf: red, lean: -80}
+  - {type: bubble, at: [120, 200], rx: 50, ry: 34, kind: speech, fill: gold, tail: [110, 280], dots: [[106, 200], [120, 200], [134, 200]]}
+  - {type: chair, at: [440, 410], scale: 1.0, flip: true}
+  - {type: person, hip: [434, 380], face: left, mood: think, hands: {l: [380, 320], r: [390, 330]}, feet: {l: [370, 466], r: [356, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: paper, at: [375, 315], scale: 0.5, lines: 2}

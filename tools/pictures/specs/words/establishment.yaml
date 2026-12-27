@@ -1,0 +1,12 @@
+id: establishment
+kind: word
+root: sist
+chain: 使站稳的东西 → 建立；机构
+idea: 工人站在梯子上，把最后一块砖砌上新楼，楼顶插旗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: blocks, at: [260, 470], size: [70, 44], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [1, 2]], cols: [gold, red]}
+  - {type: ladder, at: [200, 400], h: 150}
+  - {type: person, name: p, hip: [200, 326], face: right, mood: strain, scale: 0.7, feet: {l: [187.4, 396], r: [212.6, 396]}, hands: {r: [400, 330]}, scarf: red}
+  - {type: blocks, at: [400, 338], size: [70, 44], cells: [[0, 0]], cols: [red]}
+  - {type: flag, at: [300, 300], scale: 0.6}

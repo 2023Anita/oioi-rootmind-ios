@@ -1,0 +1,11 @@
+id: absence
+kind: word
+root: ess
+chain: 离开不在 → 该在的不在 → 缺席；缺乏
+idea: 一张空椅子，一串脚印从椅子边走远
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [170, 400], scale: 1.3}
+  - {type: footprints, pts: [[240, 470], [530, 470]], n: 4, scale: 0.5, gap: 10}
+  - {type: bold_arrow, pts: [[260, 360], [360, 340], [460, 360]], width: 16, col: red}
+  - {type: dashes, pts: [[150, 220], [210, 220], [210, 330], [150, 330], [150, 220]], w: 3, col: red}

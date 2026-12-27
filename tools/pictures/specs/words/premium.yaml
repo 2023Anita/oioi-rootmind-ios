@@ -1,0 +1,13 @@
+id: premium
+kind: word
+root: empt
+chain: 先拿的那一份 → 多付的那份钱 → 溢价；优质的
+idea: 柜台前两个苹果，金色的那个旁边多放了一摞硬币
+items:
+  - {type: ground, y: 440, x: [40, 560], shadows: [[200, 45], [420, 45]]}
+  - {type: box, at: [90, 380], size: [420, 60], depth: 20, faces: {front: gold, top: gold}}
+  - {type: ball, at: [200, 350], r: 30, col: sage}
+  - {type: ball, at: [400, 345], r: 34, col: gold}
+  - {type: star, at: [430, 300], r: 14, col: gold}
+  - {type: coin, at: [480, 360], scale: 1.0, stack: 4}
+  - {type: arrow, pts: [[330, 260], [390, 300]], col: red, w: 5}

@@ -1,0 +1,11 @@
+id: gentle
+kind: word
+root: gen
+chain: 出身好的 → 动作轻轻的 → 温和的；轻柔的
+idea: 人弯下腰，轻轻抚摸一只小羊的头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [400, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: happy, hands: {r: [340, 360], l: [190, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 25}
+  - {type: sheep, at: [400, 400], scale: 1.2}
+  - {type: heart, at: [330, 220], r: 20}
+  - {type: sound, at: [345, 345], ang: -90, span: 80, n: 2, r0: 26, step: 12}

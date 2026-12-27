@@ -1,0 +1,13 @@
+id: leisure
+kind: word
+chain: 下班后的空闲时光去钓鱼 → 闲暇
+idea: 人坐在湖边钓鱼，身边一杯茶，悠闲自在
+items:
+  - {type: water, y: 420, x: [280, 560], rows: 3, col: sky}
+  - {type: ground, y: 420, x: [40, 280]}
+  - {type: chair, at: [170, 370], scale: 0.9}
+  - {type: person, name: p, hip: [176, 340], face: right, mood: happy, hands: {r: [250, 290], l: [240, 300]}, feet: {l: [240, 416], r: [250, 416]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: line, pts: [[245, 295], [420, 160]], w: 3}
+  - {type: line, pts: [[420, 160], [430, 430]], w: 1}
+  - {type: cup, at: [90, 400], scale: 0.5, steam: true}
+  - {type: sun, at: [480, 90], scale: 0.6}

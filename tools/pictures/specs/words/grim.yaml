@@ -1,0 +1,12 @@
+id: grim
+kind: word
+chain: 乌云压顶，渔网空空 → 严峻的；冷酷的
+idea: 乌云下渔夫拉起空网，愁眉苦脸
+items:
+  - {type: cloud, at: [300, 110], scale: 1.8, dark: true}
+  - {type: water, y: 420, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [260, 400], scale: 1.6, sail: false}
+  - {type: person, name: p, hip: [230, 306], face: right, mood: sad, scale: 0.85, hands: {r: [330, 320], l: [320, 330]}, feet: {l: [211.3, 396], r: [248.7, 396]}, scarf: red}
+  - {type: line, pts: [[330, 320], [420, 300], [470, 380], [380, 400], [330, 320]], w: 2}
+  - {type: line, pts: [[350, 330], [440, 360]], w: 1.5}
+  - {type: line, pts: [[380, 310], [400, 390]], w: 1.5}

@@ -1,0 +1,15 @@
+id: comprehensive
+kind: word
+root: prehend
+chain: 全都抓住 → 一样不落 → 全面的
+idea: 人张开双臂把一大堆球、书、盒子、罐子全部抱住
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: ball, at: [240, 310], r: 26, col: gold}
+  - {type: book, at: [300, 280], scale: 0.6}
+  - {type: box, at: [320, 300], size: [60, 50], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: pot, at: [270, 350], scale: 0.5, col: red}
+  - {type: gem, at: [350, 370], scale: 0.4}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: strain, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [214, 330], r: [392, 330]}, scarf: red}
+  - {type: arrow, pts: [[150, 330], [200, 330]], col: red, w: 5}
+  - {type: arrow, pts: [[460, 330], [410, 330]], col: red, w: 5}

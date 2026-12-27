@@ -1,0 +1,10 @@
+id: panic
+kind: word
+chain: 吓得乱了阵脚 → 抱头乱跑 → 恐慌
+idea: 身后着火，人双手抱头尖叫着往前狂奔，汗珠飞出
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[360, 50]]}
+  - {type: fire, at: [150, 380], scale: 1.6}
+  - {type: person, name: p, hip: [360, 350], lean: 20, face: right, mood: shout, hands: {r: [380, 220], l: [350, 220]}, feet: {l: [300, 460], r: [430, 440]}, bend: {r_leg: 1}, scarf: red}
+  - {type: drops, pts: [[310, 200], [440, 200]], scale: 0.2}
+  - {type: motion, at: [250, 330], ang: 180, n: 3, len: 34, gap: 16}

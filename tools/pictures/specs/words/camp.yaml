@@ -1,0 +1,11 @@
+id: camp
+kind: word
+root: camp
+chain: 在野地扎下 → 营地；露营
+idea: 野地上一顶帐篷，前面燃着篝火，人坐在旁边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tent, at: [190, 380], scale: 1.8}
+  - {type: fire, at: [380, 420], scale: 0.8}
+  - {type: person, name: p, hip: [480, 420], face: left, mood: happy, hands: {l: [430, 400]}, feet: {l: [420, 466], r: [440, 466]}, scarf: red, bend: {l_leg: -1, r_leg: -1}}
+  - {type: star_sky, pts: [[333, 54], [393, 97], [313, 84], [263, 125], [427, 62]], r: 8}

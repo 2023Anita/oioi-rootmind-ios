@@ -1,0 +1,10 @@
+id: police
+kind: word
+root: polit
+chain: 维持城邦秩序的人 → 警察
+idea: 戴帽子的警察举手拦住，城墙在后
+items:
+  - {type: city, at: [400, 400], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: calm, hands: {r: [250, 240]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red, hat: sky}
+  - {type: star, at: [185, 300], r: 12, col: gold}

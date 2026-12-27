@@ -1,0 +1,11 @@
+id: curious
+kind: word
+root: cura
+chain: 很上心想知道 → 好奇的；奇怪的
+idea: 人弯腰从钥匙孔往门里偷看
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [330, 180], size: [150, 290], open: 0.0}
+  - {type: ball, at: [350, 320], r: 8, col: ink}
+  - {type: person, name: p, hip: [250, 358], lean: 25, face: right, mood: surprise, hands: {r: [330, 320], l: [320, 340]}, feet: {l: [224, 466], r: [276, 466]}, scarf: red}
+  - {type: bubble, at: [150, 160], rx: 50, ry: 36, kind: thought, fill: sky, dots: [[150, 160]]}

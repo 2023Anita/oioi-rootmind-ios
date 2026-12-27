@@ -1,0 +1,11 @@
+id: conversion
+kind: word
+root: vert
+chain: 彻底转过来 → 转换；转变
+idea: 一块冰转一圈变成一汪水，再变成水汽
+items:
+  - {type: box, at: [60, 300], size: [90, 80], depth: 20, faces: {front: sky}}
+  - {type: bold_arrow, pts: [[180, 300], [220, 260], [260, 300]], width: 14, col: red}
+  - {type: jug, at: [330, 330], scale: 0.9, level: 0.5}
+  - {type: bold_arrow, pts: [[390, 300], [430, 260], [470, 300]], width: 14, col: red}
+  - {type: cloud, at: [500, 200], scale: 0.6}

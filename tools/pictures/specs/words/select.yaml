@@ -1,0 +1,15 @@
+id: select
+kind: word
+root: lect
+chain: 分出来挑 → 挑选
+idea: 一只手从一排金球里拿起一个红球，红虚线向上
+items:
+  - {type: line, pts: [[60, 466], [540, 466]], w: 4}
+  - {type: ball, at: [100, 440], r: 24, col: gold}
+  - {type: ball, at: [170, 440], r: 24, col: gold}
+  - {type: ball, at: [240, 440], r: 24, col: gold}
+  - {type: ball, at: [380, 440], r: 24, col: gold}
+  - {type: ball, at: [450, 440], r: 24, col: gold}
+  - {type: dashes, pts: [[310, 420], [310, 300]], w: 3, col: red, head: 12}
+  - {type: hand, at: [310, 230], scale: 1.0, curl: 0.35}
+  - {type: ball, at: [310, 200], r: 30, col: red}

@@ -1,0 +1,11 @@
+id: applause
+kind: word
+root: plaud
+chain: 对着拍手 → 掌声
+idea: 台下一群人举手鼓掌，掌声的波纹一圈圈
+items:
+  - {type: poly, pts: [[220, 280], [380, 280], [380, 330], [220, 330]], fill: gold, opacity: 0.5}
+  - {type: person, name: s, hip: [300, 206], face: front, mood: happy, scale: 0.7, hands: {l: [260, 170], r: [340, 170]}, feet: {l: [285, 276], r: [315, 276]}}
+  - {type: crowd, at: [300, 470], scale: 1.4, n: 5, happy: true}
+  - {type: sound, at: [200, 380], ang: -120, span: 40, n: 2}
+  - {type: sound, at: [400, 380], ang: -60, span: 40, n: 2}

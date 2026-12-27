@@ -1,0 +1,10 @@
+id: exceed
+kind: word
+root: cede
+chain: 走出界外 → 超过
+idea: 人跨过地上的界线还在往前走，红箭头越过线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[300, 300], [300, 470]], w: 8, col: red}
+  - {type: person, name: p, hip: [380, 358], lean: 10, face: right, mood: calm, hands: {r: [440, 330]}, feet: {l: [320, 466], r: [420, 460]}, scarf: red}
+  - {type: bold_arrow, pts: [[180, 230], [500, 230]], width: 16, col: red}

@@ -1,0 +1,12 @@
+id: motivate
+kind: word
+root: mov
+chain: 使动起来 → 给人鼓劲 → 激励
+idea: 教练在旁边挥拳喊加油，跑步的人加速向前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [380, 40]]}
+  - {type: person, name: c, hip: [150, 364], face: right, mood: shout, hands: {r: [200, 200]}, feet: {l: [128, 466], r: [172, 466]}}
+  - {type: sound, at: [220, 200], ang: 0, span: 40, n: 3}
+  - {type: person, name: p, hip: [380, 364], face: right, mood: happy, lean: 25, hands: {l: [320, 320], r: [450, 280]}, feet: {l: [320, 460], r: [440, 450]}, scarf: red}
+  - {type: motion, at: [300, 320], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[470, 200], [550, 200]], col: red, w: 5}

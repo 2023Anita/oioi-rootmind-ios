@@ -1,0 +1,10 @@
+id: healing
+kind: word
+chain: 伤口一天天合拢 → 愈合；治愈的
+idea: 左边缠绷带的伤口，箭头指向右边光滑的皮肤和小星
+items:
+  - {type: bandage, at: [150, 300], scale: 1.4}
+  - {type: bold_arrow, pts: [[240, 300], [340, 300]], width: 18, col: red}
+  - {type: poly, pts: [[380, 250], [530, 250], [530, 350], [380, 350]], fill: gold, opacity: 0.3}
+  - {type: line, pts: [[410, 300], [500, 300]], w: 2}
+  - {type: star, at: [460, 220], r: 16, col: gold}

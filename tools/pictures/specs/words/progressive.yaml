@@ -1,0 +1,10 @@
+id: progressive
+kind: word
+root: grad
+chain: 向前走的 → 一路往前往上 → 进步的；渐进的
+idea: 人往前上台阶，前方插着一面红旗
+items:
+  - {type: stairs, at: [300, 380], scale: 2.4, n: 5, step: [34, 20]}
+  - {type: person, hip: [300, 277], face: right, mood: happy, hands: {l: [270, 286], r: [330, 286]}, feet: {l: [286, 356], r: [314, 356]}, scarf: red, scale: 0.75}
+  - {type: flag, at: [470, 120], scale: 1.0}
+  - {type: bold_arrow, pts: [[140, 460], [300, 300], [420, 220]], width: 16, col: red}

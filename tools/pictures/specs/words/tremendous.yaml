@@ -1,0 +1,11 @@
+id: tremendous
+kind: word
+root: trem
+chain: 大得让人发抖 → 巨大的；极好的
+idea: 一个巨大的太阳挂在天上，小小的人仰头看得发抖
+items:
+  - {type: sun, at: [330, 200], scale: 3.0}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 30]]}
+  - {type: person, name: p, hip: [120, 402], lean: -10, face: right, mood: surprise, scale: 0.6, look: -30, feet: {l: [107, 466], r: [133, 466]}, scarf: red}
+  - {type: line, pts: [[70, 360], [60, 376], [72, 392]], w: 2.4}
+  - {type: line, pts: [[170, 360], [180, 376], [168, 392]], w: 2.4}

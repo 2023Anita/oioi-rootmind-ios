@@ -1,0 +1,10 @@
+id: production
+kind: word
+root: duc
+chain: 向前引出来 → 生产；产量；作品
+idea: 齿轮转动，旁边成品箱子越堆越多
+items:
+  - {type: gear, at: [180, 260], scale: 1.6}
+  - {type: gear, at: [300, 340]}
+  - {type: blocks, at: [380, 470], size: [70, 60], cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0.5, 2]], cols: [gold]}
+  - {type: bold_arrow, pts: [[240, 430], [360, 430]], width: 12, col: red}

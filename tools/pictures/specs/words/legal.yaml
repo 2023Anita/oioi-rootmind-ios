@@ -1,0 +1,10 @@
+id: legal
+kind: word
+root: leg
+chain: 关于法律的 → 合乎法律 → 法律的；合法的
+idea: 刻着条文的石板，旁边法槌，石板上一个红勾
+items:
+  - {type: tablet, at: [240, 300], scale: 2.4}
+  - {type: line, pts: [[204.0, 300], [230.4, 331.2], [283.2, 259.2]], w: 8, col: red, smooth: false}
+  - {type: box, at: [390, 410], size: [110, 28], depth: 14, faces: {front: gold, top: gold}}
+  - {type: gavel, at: [460, 330], scale: 1.1, ang: -35}

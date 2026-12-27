@@ -1,0 +1,14 @@
+id: rumor
+kind: word
+chain: 一个传一个地耳语 → 越传越离谱 → 谣言
+idea: 三个人依次耳语，头顶的话泡一个比一个大
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [110, 385], scale: 0.8, face: right, mood: happy, hands: {r: [160, 290], l: [90, 400]}, feet: {l: [90, 468], r: [130, 468]}}
+  - {type: person, name: b, hip: [290, 385], scale: 0.8, face: right, mood: think, hands: {r: [340, 290], l: [270, 400]}, feet: {l: [270, 468], r: [310, 468]}}
+  - {type: person, name: c, hip: [470, 385], scale: 0.8, face: left, mood: surprise, hands: {l: [420, 300], r: [510, 300]}, feet: {l: [450, 468], r: [490, 468]}, scarf: red}
+  - {type: bubble, at: [190, 220], rx: 22, ry: 15, kind: speech, tail: [170, 250], fill: gold}
+  - {type: bubble, at: [360, 190], rx: 44, ry: 28, kind: speech, tail: [340, 235], fill: gold}
+  - {type: bubble, at: [450, 100], rx: 80, ry: 46, kind: speech, tail: [460, 170], fill: red}
+  - {type: dashes, pts: [[215, 215], [310, 195]], w: 3, head: 10}
+  - {type: dashes, pts: [[400, 165], [380, 120]], w: 3, head: 10}

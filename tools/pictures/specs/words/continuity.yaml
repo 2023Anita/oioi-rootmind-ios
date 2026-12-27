@@ -1,0 +1,12 @@
+id: continuity
+kind: word
+root: tain
+chain: 一代代接着握住 → 不断开 → 连续性
+idea: 老人、大人、孩子手拉手站在同一所房子前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 200]]}
+  - {type: house, at: [470, 460], scale: 1.1}
+  - {type: person, name: a, hip: [90, 362], face: right, mood: happy, scale: 0.95, hands: {r: [160, 360]}, feet: {l: [69, 466], r: [111, 466]}, beard: true}
+  - {type: person, name: b, hip: [220, 373], face: right, mood: happy, scale: 0.85, hands: {l: [160, 360], r: [280, 390]}, feet: {l: [201, 466], r: [239, 466]}, scarf: red}
+  - {type: person, name: c, hip: [320, 402], face: right, mood: happy, scale: 0.6, hands: {l: [280, 390]}, feet: {l: [307, 466], r: [333, 466]}}
+  - {type: arrow, pts: [[60, 120], [540, 120]], col: red, w: 5}

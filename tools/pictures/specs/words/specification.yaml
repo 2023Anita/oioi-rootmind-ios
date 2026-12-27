@@ -1,0 +1,12 @@
+id: specification
+kind: word
+root: spect
+chain: 说得一清二楚 → 规格；详细说明
+idea: 一张图纸上画着箱子，长宽高都用红色箭头标出尺寸
+items:
+  - {type: paper, at: [300, 300], scale: 3.2, lines: 0}
+  - {type: box, at: [220, 270], size: [140, 110], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: arrow, pts: [[220, 420], [360, 420]], col: red, w: 5}
+  - {type: arrow, pts: [[360, 420], [220, 420]], col: red, w: 5}
+  - {type: arrow, pts: [[400, 270], [400, 380]], col: red, w: 5}
+  - {type: arrow, pts: [[400, 380], [400, 270]], col: red, w: 5}

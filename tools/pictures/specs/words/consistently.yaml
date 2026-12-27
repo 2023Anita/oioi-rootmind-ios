@@ -1,0 +1,10 @@
+id: consistently
+kind: word
+root: sist
+chain: 始终一致地 → 一贯地
+idea: 靶子上好几支箭都稳稳扎在正中心
+items:
+  - {type: target, at: [300, 300], scale: 2.4}
+  - {type: dashes, pts: [[60, 140], [300, 290]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[60, 300], [290, 300]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[60, 460], [300, 310]], w: 3, col: red, head: 14}

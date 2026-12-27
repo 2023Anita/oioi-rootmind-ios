@@ -1,0 +1,10 @@
+id: buffalo
+kind: word
+chain: 大平原上成群的野牛 → 水牛；野牛
+idea: 地平线上几头背上隆起的野牛在吃草
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ox, at: [220, 400], scale: 2.0, col: ink}
+  - {type: ox, at: [440, 410], scale: 1.4, col: ink}
+  - {type: grass, at: [60, 466], n: 3}
+  - {type: sun, at: [480, 120], scale: 0.7}

@@ -1,0 +1,12 @@
+id: burial
+kind: word
+chain: 把人葬在土下，旁边放陶器 → 埋葬
+idea: 土层剖面里一口石棺，旁边陶罐和金饰，地上考古的人在挖
+items:
+  - {type: ground, y: 220, x: [40, 560]}
+  - {type: poly, pts: [[40, 220], [560, 220], [560, 540], [40, 540]], fill: gold, opacity: 0.3}
+  - {type: b98_slab, at: [320, 430], scale: 1.4, col: gold}
+  - {type: pot, at: [130, 420], scale: 0.6}
+  - {type: coin, at: [470, 440], scale: 0.5}
+  - {type: person, name: p, hip: [200, 152], face: right, mood: think, scale: 0.6, hands: {r: [240, 170], l: [236, 176]}, feet: {l: [186.8, 216], r: [213.2, 216]}, scarf: red}
+  - {type: shovel, at: [260, 190], scale: 0.5, ang: 30}

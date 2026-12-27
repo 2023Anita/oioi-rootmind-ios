@@ -1,0 +1,11 @@
+id: nationality
+kind: word
+root: nat
+chain: 出生所属 → 国籍
+idea: 人一手拿着护照本，一手举着小旗，站在一片国土地图上
+items:
+  - {type: globe, at: [420, 250], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {l: [140, 330], r: [240, 240]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: flag, at: [240, 208], scale: 0.8}
+  - {type: book, at: [130, 330], scale: 0.4}

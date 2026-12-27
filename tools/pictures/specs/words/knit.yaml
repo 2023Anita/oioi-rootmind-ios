@@ -1,0 +1,12 @@
+id: knit
+kind: word
+chain: 两根针来回穿线织成围巾 → 编织；紧密结合
+idea: 两只手拿两根长针织一条红围巾，下面一团毛线
+items:
+  - {type: weave, at: [300, 380], scale: 1.4, col: red}
+  - {type: line, pts: [[200, 200], [320, 330]], w: 5}
+  - {type: line, pts: [[400, 200], [280, 330]], w: 5}
+  - {type: hand, at: [190, 200], scale: 0.8, ang: 40}
+  - {type: hand, at: [410, 200], scale: 0.8, ang: -40, flip: true}
+  - {type: ball, at: [480, 460], r: 34, col: red}
+  - {type: thread, pts: [[450, 460], [380, 430]], col: red}

@@ -1,0 +1,12 @@
+id: investment
+kind: word
+root: vest
+chain: 把钱“穿进”生意里 → 投资
+idea: 人把一袋钱塞进一列火车，几年后火车拉回更多钱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40]]}
+  - {type: person, name: p, hip: [140, 356], face: right, mood: happy, hands: {r: [220, 320]}, feet: {l: [118, 466], r: [162, 466]}, scarf: red}
+  - {type: moneybag, at: [240, 320], scale: 0.6}
+  - {type: arrow, pts: [[270, 320], [330, 360]], col: red, w: 5}
+  - {type: cart_wagon, at: [420, 400], scale: 1.2}
+  - {type: coin, at: [520, 300], scale: 0.6, stack: 5}

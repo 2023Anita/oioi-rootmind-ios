@@ -1,0 +1,11 @@
+id: carrier
+kind: word
+root: carr
+chain: 装载运送的 → 运输工具；携带者
+idea: 一艘船上堆满箱子，往前驶去
+items:
+  - {type: water, at: [0, 0], y: 420, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [300, 340], scale: 1.6}
+  - {type: box, at: [240, 290], size: [50, 40], depth: 14}
+  - {type: box, at: [300, 280], size: [50, 50], depth: 14}
+  - {type: bold_arrow, pts: [[420, 200], [520, 200]], width: 14, col: red}

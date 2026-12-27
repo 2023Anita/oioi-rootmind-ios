@@ -1,0 +1,12 @@
+id: asylum
+kind: word
+chain: 逃难的人被收留进门 → 庇护；避难所
+idea: 背着包袱的一家人走向敞开的门，门里有人伸手迎接，门上一把伞
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [380, 190], size: [140, 280], open: 0.7}
+  - {type: person, name: a, hip: [440, 360], face: left, mood: happy, hands: {l: [370, 320]}, feet: {l: [462.0, 466], r: [418.0, 466]}, scarf: gold}
+  - {type: person, name: p, hip: [230, 360], face: right, mood: sad, hands: {r: [300, 320], l: [210, 250]}, feet: {l: [208.0, 466], r: [252.0, 466]}, scarf: red}
+  - {type: sack, at: [200, 250], scale: 0.5}
+  - {type: person, name: c, hip: [130, 402], face: right, mood: sad, scale: 0.6, hands: {r: [180, 380]}, feet: {l: [116.8, 466], r: [143.2, 466]}}
+  - {type: umbrella, at: [450, 140], scale: 0.8}

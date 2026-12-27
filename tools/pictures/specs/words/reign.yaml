@@ -1,0 +1,12 @@
+id: reign
+kind: word
+root: reg
+chain: 王的统治 → 坐稳天下的一段时期 → 统治
+idea: 国王站在山顶握着权杖，身旁沙漏在漏
+items:
+  - {type: mountain, at: [280, 330], scale: 2.0}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: k, hip: [280, 156], face: right, mood: calm, scale: 0.7, feet: {l: [267.4, 226], r: [292.6, 226]}, hands: {r: [320, 160]}}
+  - {type: crown, at: [280, 52], scale: 0.35}
+  - {type: line, pts: [[326, 210], [326, 120]], w: 5, col: gold}
+  - {type: hourglass, at: [480, 380], scale: 0.9}

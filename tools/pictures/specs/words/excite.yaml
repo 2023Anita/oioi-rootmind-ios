@@ -1,0 +1,11 @@
+id: excite
+kind: word
+root: cite
+chain: 把心唤出来 → 使兴奋
+idea: 铃铛一摇，小狗一样的人蹦起来，眼睛发亮
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bell, at: [150, 200]}
+  - {type: sound, at: [210, 200], ang: 0, span: 60, n: 3, r0: 20, step: 18}
+  - {type: person, name: p, hip: [380, 320], face: right, mood: happy, hands: {l: [330, 200], r: [430, 200]}, feet: {l: [340, 410], r: [420, 410]}, scarf: red}
+  - {type: star, at: [460, 140], r: 16, col: gold}

@@ -1,0 +1,13 @@
+id: quote
+kind: word
+root: quot
+chain: 照原话报出 → 引用；报价
+idea: 人捧着书念出声，话泡里装的正是书上那几行
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [270, 300], l: [260, 310]}, scarf: red}
+  - {type: book, at: [280, 290], scale: 0.6}
+  - {type: bubble, at: [420, 180], rx: 100, ry: 60, kind: speech, fill: paper, tail: [300, 240]}
+  - {type: line, pts: [[360, 160], [480, 160]], w: 4, col: ink}
+  - {type: line, pts: [[360, 190], [470, 190]], w: 4, col: ink}
+  - {type: line, pts: [[360, 215], [440, 215]], w: 4, col: ink}

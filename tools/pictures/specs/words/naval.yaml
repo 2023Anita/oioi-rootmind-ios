@@ -1,0 +1,11 @@
+id: naval
+kind: word
+chain: 海上作战的船队 → 海军的
+idea: 海上一列挂旗的大船排成队形前进
+items:
+  - {type: water, y: 400, x: [40, 560], rows: 4, col: sky}
+  - {type: boat, at: [140, 340], scale: 1.0}
+  - {type: boat, at: [300, 320], scale: 1.2}
+  - {type: boat, at: [460, 340], scale: 1.0}
+  - {type: flag, at: [320, 170], scale: 0.5}
+  - {type: anchor, at: [300, 490], scale: 0.6}

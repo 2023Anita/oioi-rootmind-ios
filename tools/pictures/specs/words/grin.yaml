@@ -1,0 +1,13 @@
+id: grin
+kind: word
+chain: 咧开嘴露出牙齿大笑 → 咧嘴笑
+idea: 孩子咧着大嘴笑，冲向一辆新自行车
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: c, hip: [180, 396], face: right, mood: happy, scale: 0.75, hands: {l: [130, 300], r: [240, 300]}, feet: {l: [160, 466], r: [200, 466]}, scarf: red}
+  - {type: wheel, at: [370, 430], scale: 0.7}
+  - {type: wheel, at: [490, 430], scale: 0.7}
+  - {type: line, pts: [[370, 430], [420, 370], [490, 430], [440, 430], [370, 430]], w: 4, smooth: false}
+  - {type: line, pts: [[420, 370], [410, 350]], w: 4}
+  - {type: star, at: [440, 180], r: 22, col: gold}
+  - {type: effort, at: [205, 250], r: 40, angles: [-150, -90, -30], len: 14, col: red}

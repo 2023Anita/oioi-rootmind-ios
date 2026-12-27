@@ -1,0 +1,14 @@
+id: utterly
+kind: word
+root: utter
+chain: 一直到最外头 → 彻底地 → 完全地
+idea: 大水把整片庄稼冲得一棵不剩，只剩水面
+items:
+  - {type: wash, pts: [[66, 300], [534, 300], [534, 500], [66, 500]], col: sky, opacity: 0.45}
+  - {type: water, y: 330, x: [85, 515], rows: 5, col: sky}
+  - {type: grass, at: [100, 300], n: 2, gap: 20, h: 16}
+  - {type: grass, at: [460, 300], n: 2, gap: 20, h: 16}
+  - {type: cloud, at: [300, 110], scale: 1.4, dark: true, rain: true}
+  - {type: dashes, pts: [[60, 250], [540, 250]], w: 3, head: 0}
+  - {type: line, pts: [[270, 390], [330, 450]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[330, 390], [270, 450]], w: 8, col: red, smooth: false}

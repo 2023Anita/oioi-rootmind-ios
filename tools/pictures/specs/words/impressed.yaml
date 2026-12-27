@@ -1,0 +1,12 @@
+id: impressed
+kind: word
+root: press
+chain: 心里被压出印子 → 印象深刻的
+idea: 人手捂胸口睁大眼睛，眼前闪着星星，一支红箭头扎进心口
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: surprise, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [290, 290], r: [360, 200]}, scarf: red}
+  - {type: heart, at: [300, 290], r: 18}
+  - {type: bold_arrow, pts: [[480, 290], [330, 290]], width: 16, col: red}
+  - {type: star, at: [200, 170], r: 16, col: gold}
+  - {type: star, at: [410, 150], r: 12, col: gold}

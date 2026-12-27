@@ -1,0 +1,15 @@
+id: stripe
+kind: word
+chain: 斑马身上一道道黑白条 → 条纹
+idea: 一匹斑马身上画满黑色条纹
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_horse, at: [300, 370], scale: 2.2, col: paper}
+  - {type: line, pts: [[200, 310], [195, 390]], w: 6}
+  - {type: line, pts: [[230, 310], [225, 390]], w: 6}
+  - {type: line, pts: [[260, 310], [255, 390]], w: 6}
+  - {type: line, pts: [[290, 310], [285, 390]], w: 6}
+  - {type: line, pts: [[320, 310], [315, 390]], w: 6}
+  - {type: line, pts: [[350, 310], [345, 390]], w: 6}
+  - {type: line, pts: [[380, 250], [400, 300]], w: 5}
+  - {type: line, pts: [[400, 220], [420, 270]], w: 5}

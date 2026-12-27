@@ -1,0 +1,13 @@
+id: fiscal
+kind: word
+chain: 国家的钱袋子 → 收税、花钱 → 财政的
+idea: 中间一个大钱袋，左边人群的钱币流进来，右边流出去修路盖房
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moneybag, at: [300, 250], scale: 1.8}
+  - {type: crowd, at: [110, 430], scale: 0.9}
+  - {type: house, at: [480, 470], scale: 0.8}
+  - {type: bold_arrow, pts: [[110, 350], [140, 250], [210, 230]], width: 16, col: gold}
+  - {type: bold_arrow, pts: [[390, 230], [470, 260], [480, 340]], width: 16, col: red}
+  - {type: coin, at: [160, 200], scale: 0.4}
+  - {type: coin, at: [450, 220], scale: 0.4}

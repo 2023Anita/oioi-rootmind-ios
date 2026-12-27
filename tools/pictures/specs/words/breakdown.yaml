@@ -1,0 +1,11 @@
+id: breakdown
+kind: word
+root: break
+chain: 打碎往下垮 → 机器坏了 → 崩溃；故障
+idea: 车轮掉了一个，车歪倒在地冒烟，红箭头往下
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart_wagon, at: [300, 400], scale: 1.6, ang: 12}
+  - {type: wheel, at: [450, 440], scale: 0.6}
+  - {type: cloud, at: [320, 230], scale: 0.8, dark: true}
+  - {type: bold_arrow, pts: [[500, 220], [500, 330]], width: 16, col: red}

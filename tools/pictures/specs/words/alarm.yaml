@@ -1,0 +1,10 @@
+id: alarm
+kind: word
+chain: 警铃大响，人人惊慌 → 警报；惊恐
+idea: 墙上的大铃铛剧烈震动发出声波，人捂着耳朵跳起来
+items:
+  - {type: bell, at: [200, 180], scale: 1.6}
+  - {type: sound, at: [270, 170], ang: 0, span: 70, n: 3, r0: 30, step: 20, col: red}
+  - {type: sound, at: [130, 170], ang: 180, span: 70, n: 3, r0: 30, step: 20, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [420, 340], face: left, mood: surprise, hands: {l: [400, 230], r: [440, 230]}, feet: {l: [400, 440], r: [450, 450]}, scarf: red}

@@ -1,0 +1,11 @@
+id: confidence
+kind: word
+root: fid
+chain: 完全相信 → 底气十足 → 信心；信任
+idea: 人挺胸大步走在独木桥上，抬头微笑，一颗星在前方
+items:
+  - {type: line, pts: [[40, 400], [560, 400]], w: 5}
+  - {type: person, hip: [280, 294], face: right, mood: happy, hands: {l: [220, 300], r: [340, 300]}, feet: {l: [240, 400], r: [320, 400]}, scarf: red, lean: -5}
+  - {type: star, at: [470, 140], r: 22, col: gold}
+  - {type: line, pts: [[60, 400], [60, 560]], w: 4}
+  - {type: line, pts: [[540, 400], [540, 560]], w: 4}

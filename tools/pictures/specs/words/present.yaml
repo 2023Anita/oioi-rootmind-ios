@@ -1,0 +1,11 @@
+id: present
+kind: word
+root: ess
+chain: 在前面存在 → 就在眼前 → 在场的；呈现；礼物
+idea: 人站在定位针下，双手把一个礼物盒递到前面
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 45]]}
+  - {type: person, hip: [230, 360], face: right, mood: happy, hands: {l: [320, 320], r: [330, 330]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
+  - {type: gift, at: [370, 300], scale: 0.9}
+  - {type: pin, at: [230, 90], scale: 0.6}
+  - {type: bold_arrow, pts: [[420, 200], [500, 200]], width: 16, col: red}

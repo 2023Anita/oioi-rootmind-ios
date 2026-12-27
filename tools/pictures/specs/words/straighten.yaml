@@ -1,0 +1,9 @@
+id: straighten
+kind: word
+chain: 弯钉子一锤锤敲直 → 弄直；整顿
+idea: 左边一根弯钉子，红箭头指向右边一根笔直的钉子，锤子在上
+items:
+  - {type: line, pts: [[90, 420], [100, 330], [150, 290], [190, 260]], w: 7}
+  - {type: bold_arrow, pts: [[230, 340], [330, 340]], width: 18, col: red}
+  - {type: nail, at: [440, 340], scale: 1.6}
+  - {type: hammer, at: [450, 160], ang: -30}

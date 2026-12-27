@@ -1,0 +1,15 @@
+id: nutrient
+kind: word
+root: nutr
+chain: 滋养的东西 → 营养物
+idea: 土里的水滴和养分小球顺着根往上送进嫩芽
+items:
+  - {type: ground, y: 330, x: [40, 560]}
+  - {type: poly, pts: [[40, 334], [560, 334], [560, 560], [40, 560]], fill: gold, opacity: 0.3}
+  - {type: sprout, at: [300, 310], scale: 1.4, stage: 2}
+  - {type: line, pts: [[300, 334], [290, 420], [260, 480]], w: 3}
+  - {type: line, pts: [[300, 334], [320, 430], [350, 490]], w: 3}
+  - {type: ball, at: [230, 470], r: 12, col: sky}
+  - {type: ball, at: [380, 480], r: 12, col: gold}
+  - {type: ball, at: [200, 420], r: 10, col: red}
+  - {type: arrow, pts: [[300, 480], [300, 380]], col: red, w: 5}

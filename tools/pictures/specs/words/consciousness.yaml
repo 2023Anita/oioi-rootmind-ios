@@ -1,0 +1,11 @@
+id: consciousness
+kind: word
+root: sci
+chain: 心里清楚 → 意识
+idea: 侧脸的头里一团大脑在发光，光线四射
+items:
+  - {type: profile_head, at: [280, 320], scale: 1.6}
+  - {type: brain, at: [270, 250], scale: 0.7}
+  - {type: dashes, pts: [[270, 180], [270, 80]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[200, 200], [140, 130]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[340, 200], [400, 130]], w: 3, col: red, head: 14}

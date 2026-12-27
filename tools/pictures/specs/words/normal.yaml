@@ -1,0 +1,9 @@
+id: normal
+kind: word
+root: norm
+chain: 合乎标准的 → 正常的
+idea: 一排一样大小的方块都正好卡进直角尺里
+items:
+  - {type: ground, y: 440, x: [60, 540]}
+  - {type: blocks, at: [100, 440], size: [70, 70], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0]], cols: [gold, ink]}
+  - {type: square_tool, at: [240, 330], scale: 1.3}

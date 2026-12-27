@@ -1,0 +1,15 @@
+id: scholar
+kind: word
+root: schol
+chain: 读书做学问的人 → 学者
+idea: 人坐在堆满书的桌前埋头读书，身旁一只猫头鹰
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[240, 370], [500, 370]], w: 7, col: ink}
+  - {type: line, pts: [[256, 372], [256, 468]], w: 5, col: ink}
+  - {type: line, pts: [[484, 372], [484, 468]], w: 5, col: ink}
+  - {type: blocks, at: [400, 370], size: [70, 22], cells: [[0, 0], [0, 1], [0, 2]], cols: [gold, red]}
+  - {type: book, at: [310, 350], scale: 0.6}
+  - {type: owl, at: [470, 240], scale: 0.6}
+  - {type: chair, at: [160, 420], scale: 1.0}
+  - {type: person, name: p, hip: [166, 410], face: right, mood: think, feet: {l: [224, 466], r: [240, 466]}, hands: {r: [290, 350], l: [284, 356]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}

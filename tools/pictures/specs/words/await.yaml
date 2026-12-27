@@ -1,0 +1,12 @@
+id: await
+kind: word
+chain: 坐在长凳上等着被叫号 → 等候；期待
+idea: 人坐在门外的长凳上看着钟，等待门开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [400, 190], size: [130, 280], open: 0}
+  - {type: line, pts: [[100, 400], [330, 400]], w: 7}
+  - {type: line, pts: [[120, 400], [120, 470]], w: 5}
+  - {type: line, pts: [[310, 400], [310, 470]], w: 5}
+  - {type: person, name: p, hip: [210, 390], face: right, mood: think, look: -20, hands: {r: [260, 390], l: [250, 395]}, feet: {l: [270, 466], r: [280, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: clock, at: [460, 110], scale: 0.7}

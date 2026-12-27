@@ -1,0 +1,12 @@
+id: grant
+kind: word
+root: cred
+chain: 信得过才给 → 授予；拨款
+idea: 官员把钱袋和盖印的文书交给伸手的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [430, 358], face: left, mood: calm, hands: {l: [330, 300], r: [470, 300]}, feet: {l: [404, 466], r: [456, 466]}, hat: ink}
+  - {type: moneybag, at: [320, 300], scale: 0.7}
+  - {type: scroll, at: [490, 290], scale: 0.5}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: happy, hands: {r: [290, 320]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[380, 180], [250, 200]], width: 12, col: red}

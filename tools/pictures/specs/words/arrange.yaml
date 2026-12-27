@@ -1,0 +1,13 @@
+id: arrange
+kind: word
+root: range
+chain: 排好 → 安排；排列
+idea: 人把一把把椅子摆成一排，手里还提着最后一把
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [330, 420], scale: 0.9}
+  - {type: chair, at: [420, 420], scale: 0.9}
+  - {type: chair, at: [510, 420], scale: 0.9}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: happy, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [230, 340]}, scarf: red}
+  - {type: chair, at: [240, 380], scale: 0.8}
+  - {type: dashes, pts: [[260, 300], [280, 360]], w: 3, col: red, head: 14}

@@ -1,0 +1,11 @@
+id: dissolve
+kind: word
+root: solv
+chain: 松开分散 → 溶解；解散
+idea: 一块方糖放进水杯里，慢慢散成一颗颗小点
+items:
+  - {type: cup, at: [300, 330], scale: 2.6}
+  - {type: box, at: [282, 300], size: [36, 36], depth: 6, faces: {front: paper, top: paper}, opacity: {top: 0.35}}
+  - {type: drops, at: [0, 0], pts: [[260, 330], [300, 360], [340, 320], [280, 390], [330, 400]], scale: 0.15, col: gold}
+  - {type: arrow, pts: [[230, 260], [180, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[370, 260], [420, 300]], col: red, w: 5}

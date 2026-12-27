@@ -1,0 +1,11 @@
+id: elite
+kind: word
+root: lect
+chain: 被挑出来的 → 精英；精英的
+idea: 一堆球堆成小山，最顶上一个被挑出的红球闪着星光
+items:
+  - {type: pile, at: [300, 400], scale: 2.6}
+  - {type: ball, at: [300, 200], r: 30, col: red}
+  - {type: star, at: [370, 150], r: 16, col: gold}
+  - {type: star, at: [230, 160], r: 12, col: gold}
+  - {type: dashes, pts: [[300, 300], [300, 240]], w: 3, head: 12, col: red}

@@ -1,0 +1,12 @@
+id: vegetation
+kind: word
+chain: 山上一层层长着的植物 → 植被
+idea: 一座山，山脚森林、山腰草地、山顶光秃
+items:
+  - {type: poly, pts: [[40, 520], [300, 100], [560, 520]], fill: gold, opacity: 0.25}
+  - {type: tree, at: [140, 460], scale: 0.6}
+  - {type: tree, at: [220, 450], scale: 0.6}
+  - {type: tree, at: [380, 450], scale: 0.6}
+  - {type: tree, at: [460, 460], scale: 0.6}
+  - {type: grass, at: [230, 330], n: 6, gap: 24}
+  - {type: stone, at: [300, 170], r: 20}

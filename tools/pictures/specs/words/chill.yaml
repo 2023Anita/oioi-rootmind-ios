@@ -1,0 +1,13 @@
+id: chill
+kind: word
+chain: 一股冷气袭来 → 寒冷；冷却；放松
+idea: 春天里一阵冷风吹过，花蕾结霜，人裹紧衣服发抖
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [430, 290], scale: 1.6, fruit: [[-20, -30], [20, -30], [0, -50]]}
+  - {type: star, at: [400, 220], r: 12, col: sky}
+  - {type: star, at: [460, 210], r: 10, col: sky}
+  - {type: person, name: p, hip: [180, 360], face: right, mood: strain, hands: {r: [200, 290], l: [190, 300]}, feet: {l: [160, 466], r: [200, 466]}, scarf: red}
+  - {type: effort, at: [180, 300], r: 70, angles: [170, 190, -10, 10], len: 14}
+  - {type: thermometer, at: [300, 160], scale: 0.8, level: 0.15}
+  - {type: motion, at: [520, 120], ang: 180, n: 3, len: 50, gap: 16}

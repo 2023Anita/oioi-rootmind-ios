@@ -1,0 +1,8 @@
+id: lottery
+kind: word
+chain: 从一堆号码球里摇出一个 → 彩票；抽签
+idea: 透明摇奖球里滚着彩球，一颗红球掉出来
+items:
+  - {type: b98_lottery, at: [280, 280], scale: 2.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [500, 392], face: left, mood: surprise, scale: 0.7, feet: {l: [515.4, 466], r: [484.6, 466]}, scarf: red}

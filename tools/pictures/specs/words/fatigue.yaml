@@ -1,0 +1,15 @@
+id: fatigue
+kind: word
+chain: 累得抬不起头 → 疲劳
+idea: 深夜办公桌前，人趴在一摞文件上，挂钟指向很晚，汗珠和小乌云
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: clock, at: [450, 110], scale: 0.7, time: [11, 50]}
+  - {type: line, pts: [[200, 360], [500, 360]], w: 5}
+  - {type: line, pts: [[220, 360], [220, 470]], w: 4}
+  - {type: line, pts: [[480, 360], [480, 470]], w: 4}
+  - {type: chair, at: [160, 410], scale: 1.0}
+  - {type: person, name: p, hip: [170, 380], lean: 50, face: right, mood: sleep, hands: {r: [300, 350], l: [290, 355]}, feet: {l: [240, 466], r: [255, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: paper, at: [370, 330], scale: 0.6}
+  - {type: paper, at: [380, 310], scale: 0.6}
+  - {type: cloud, at: [250, 160], scale: 0.5, dark: true}

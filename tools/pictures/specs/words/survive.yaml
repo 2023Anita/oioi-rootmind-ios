@@ -1,0 +1,14 @@
+id: survive
+kind: word
+root: viv
+chain: 活过了难关 → 幸存
+idea: 一只小水熊在冰、火、真空中都还活着，心还在跳
+items:
+  - {type: fire, at: [120, 420], scale: 0.8}
+  - {type: cloud, at: [480, 140], scale: 0.9}
+  - {type: star_sky, pts: [[120, 120], [180, 160]], r: 8, col: sky}
+  - {type: ball, at: [300, 300], r: 50, col: sage}
+  - {type: heart, at: [300, 300], r: 18}
+  - {type: line, pts: [[300, 300], [210, 300]], w: 2}
+  - {type: line, pts: [[300, 300], [390, 300]], w: 2}
+  - {type: effort, at: [300, 300], r: 70, angles: [-150, -30, 30, 150], len: 14}

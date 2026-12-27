@@ -1,0 +1,8 @@
+id: quilt
+kind: word
+chain: 一块块彩布拼缝成被 → 被子；拼布
+idea: 床上铺着一张彩色方块拼成的被子，人在缝最后一块
+items:
+  - {type: bed, at: [300, 400], scale: 2.4}
+  - {type: b98_quilt, at: [300, 330], scale: 1.6}
+  - {type: person, name: p, hip: [120, 381], face: right, mood: happy, scale: 0.8, hands: {r: [210, 320]}, feet: {l: [102.4, 466], r: [137.6, 466]}, dress: red, hair: bun}

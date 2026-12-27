@@ -1,0 +1,13 @@
+id: voluntary
+kind: word
+root: vol
+chain: 出于自己的意愿 → 自愿的
+idea: 人自己举手说“我来”，没人推他，旁边一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 50]]}
+  - {type: person, name: p, hip: [250, 356], face: right, mood: happy, hands: {r: [290, 196], l: [210, 400]}, feet: {l: [228, 466], r: [272, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: hand, at: [292, 176], scale: 0.45}
+  - {type: heart, at: [400, 200], r: 26}
+  - {type: hand, at: [100, 300], scale: 0.6, ang: 90}
+  - {type: line, pts: [[90, 280], [130, 320]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[130, 280], [90, 320]], w: 8, col: red, smooth: false}

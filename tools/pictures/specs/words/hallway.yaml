@@ -1,0 +1,16 @@
+id: hallway
+kind: word
+chain: 两边一扇扇门 → 中间长长的过道 → 走廊；门厅
+idea: 透视的长走廊，两侧墙上排着门，一个小人走在中间
+items:
+  - {type: wash, pts: [[60, 540], [250, 340], [350, 340], [540, 540]], col: gold, opacity: 0.4}
+  - {type: line, pts: [[60, 60], [250, 210]], w: 4}
+  - {type: line, pts: [[540, 60], [350, 210]], w: 4}
+  - {type: line, pts: [[60, 540], [250, 340]], w: 4}
+  - {type: line, pts: [[540, 540], [350, 340]], w: 4}
+  - {type: line, pts: [[250, 210], [350, 210], [350, 340], [250, 340], [250, 210]], w: 4, smooth: false}
+  - {type: poly, pts: [[110, 180], [160, 215], [160, 400], [110, 440]], fill: red}
+  - {type: poly, pts: [[195, 240], [222, 260], [222, 360], [195, 380]], fill: red}
+  - {type: poly, pts: [[490, 180], [440, 215], [440, 400], [490, 440]], fill: sky}
+  - {type: poly, pts: [[405, 240], [378, 260], [378, 360], [405, 380]], fill: sky}
+  - {type: person, name: p, hip: [300, 400], scale: 0.6, face: back, mood: calm, hands: {l: [280, 420], r: [320, 420]}, feet: {l: [290, 462], r: [312, 458]}, scarf: red}

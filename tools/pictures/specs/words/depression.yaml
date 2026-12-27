@@ -1,0 +1,10 @@
+id: depression
+kind: word
+root: press
+chain: 往下压 → 整个人沉下去 → 抑郁；萧条
+idea: 人坐着抱膝低头，头顶一朵乌云在下雨，红箭头向下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: cloud, at: [300, 130], dark: true, rain: true}
+  - {type: person, name: p, hip: [300, 430], face: right, mood: sad, lean: 30, feet: {l: [360, 466], r: [370, 466]}, hands: {l: [350, 410], r: [356, 420]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bold_arrow, pts: [[460, 200], [460, 360]], width: 20, col: red}

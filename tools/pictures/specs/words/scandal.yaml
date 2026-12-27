@@ -1,0 +1,13 @@
+id: scandal
+kind: word
+chain: 秘密被曝光，众人指指点点 → 丑闻
+idea: 一封信被放大镜照出，周围一群人张嘴指着中间低头的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 366], face: front, mood: sad, look: 15, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: envelope, at: [300, 120], scale: 1.0}
+  - {type: magnifier, at: [340, 130], scale: 0.9}
+  - {type: crowd, at: [110, 460], scale: 1.0, n: 2}
+  - {type: crowd, at: [490, 460], scale: 1.0, n: 2}
+  - {type: dashes, pts: [[140, 350], [250, 300]], w: 3, head: 10, col: red}
+  - {type: dashes, pts: [[460, 350], [350, 300]], w: 3, head: 10, col: red}

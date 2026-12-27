@@ -1,0 +1,11 @@
+id: discretion
+kind: word
+root: cern
+chain: 自己分辨着办 → 谨慎；自行决定权
+idea: 人手指放在嘴边，掂量着两个杯子，自己拿主意
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: think, hands: {l: [220, 330], r: [300, 215]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: cup, at: [200, 320], scale: 0.6}
+  - {type: cup, at: [420, 320], scale: 0.6}
+  - {type: bubble, at: [450, 160], rx: 60, ry: 40, kind: thought, fill: sky, tail: [370, 210]}

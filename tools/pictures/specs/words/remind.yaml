@@ -1,0 +1,11 @@
+id: remind
+kind: word
+chain: 闻到花香想起童年 → 提醒；使想起
+idea: 人闻着一朵花，思想气泡里浮现小时候踢球的自己
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flower, at: [340, 360], scale: 1.0}
+  - {type: person, name: p, hip: [230, 356], face: right, mood: happy, hands: {r: [320, 300], l: [200, 400]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: bubble, at: [420, 150], rx: 110, ry: 70, kind: thought, tail: [290, 210], fill: gold}
+  - {type: person, name: k, hip: [410, 165], face: right, mood: happy, scale: 0.4, feet: {l: [400, 210], r: [430, 205]}}
+  - {type: ball, at: [455, 200], r: 10, col: red}

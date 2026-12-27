@@ -1,0 +1,11 @@
+id: deny
+kind: word
+root: neg
+chain: 彻底说不 → 否认；拒绝给予
+idea: 红围巾的人摇头摆手，面前的话泡被红叉划掉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: angry, hands: {l: [150, 370], r: [280, 260]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: bubble, at: [400, 200], rx: 90, ry: 60, kind: speech, tail: [300, 260], fill: gold, dots: [[370, 200], [400, 200], [430, 200]]}
+  - {type: line, pts: [[360, 160], [440, 240]], w: 9, col: red}
+  - {type: line, pts: [[440, 160], [360, 240]], w: 9, col: red}

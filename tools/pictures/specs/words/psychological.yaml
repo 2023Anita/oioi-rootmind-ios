@@ -1,0 +1,10 @@
+id: psychological
+kind: word
+root: log
+chain: 研究心灵的 → 心里的 → 心理的
+idea: 一个人头上绕着一团乱线和一颗心，表情紧张
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: front, mood: strain, hands: {l: [260, 230], r: [340, 230]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: line, pts: [[230, 120], [300, 80], [360, 130], [270, 140], [330, 60]], w: 3}
+  - {type: heart, at: [400, 110], r: 18}

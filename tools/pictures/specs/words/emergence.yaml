@@ -1,0 +1,11 @@
+id: emergence
+kind: word
+root: merg
+chain: 冒出来 → 刚刚出现 → 出现
+idea: 一株嫩芽从土里钻出来，红箭头向上
+items:
+  - {type: ground, y: 380, x: [40, 560]}
+  - {type: poly, pts: [[40, 384], [560, 384], [560, 560], [40, 560]], fill: gold, opacity: 0.3}
+  - {type: sprout, at: [300, 350], scale: 1.6, stage: 1}
+  - {type: sun, at: [470, 140], scale: 0.6}
+  - {type: bold_arrow, pts: [[180, 460], [180, 330], [180, 230]], width: 18, col: red}

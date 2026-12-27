@@ -1,0 +1,18 @@
+id: availability
+kind: word
+root: val
+chain: 有用的东西在手边 → 可得性；可用性
+idea: 货架上东西摆得满满的，人伸手就能拿到
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 50]]}
+  - {type: line, pts: [[230, 200], [520, 200]], w: 5}
+  - {type: line, pts: [[230, 320], [520, 320]], w: 5}
+  - {type: line, pts: [[240, 200], [240, 466]], w: 4}
+  - {type: line, pts: [[510, 200], [510, 466]], w: 4}
+  - {type: bottle, at: [290, 170], scale: 0.5}
+  - {type: bread, at: [380, 180], scale: 0.5}
+  - {type: gift, at: [460, 175], scale: 0.4}
+  - {type: bottle, at: [290, 290], scale: 0.5}
+  - {type: bottle, at: [360, 290], scale: 0.5}
+  - {type: bowl, at: [450, 300], scale: 0.5}
+  - {type: person, name: p, hip: [130, 356], face: right, mood: happy, hands: {r: [240, 280]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}

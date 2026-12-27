@@ -1,0 +1,13 @@
+id: impressive
+kind: word
+root: press
+chain: 一下压进心里 → 忘不了 → 令人印象深刻的
+idea: 两个人仰头看一座高高的城堡，惊得张嘴，星星闪烁
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 100]]}
+  - {type: castle, at: [400, 360], scale: 1.6}
+  - {type: person, name: a, hip: [130, 364], face: right, mood: surprise, feet: {l: [112.0, 466], r: [148.0, 466]}, hands: {l: [90, 240], r: [170, 230]}, look: -30}
+  - {type: person, name: b, hip: [220, 364], face: right, mood: surprise, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [262, 200]}, scarf: red, look: -30}
+  - {type: star, at: [520, 120], r: 16, col: gold}
+  - {type: star, at: [300, 110], r: 12, col: gold}
+  - {type: arrow, pts: [[170, 120], [200, 170]], col: red, w: 5}

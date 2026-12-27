@@ -1,0 +1,11 @@
+id: gorgeous
+kind: word
+chain: 白沙碧水的海滩 → 极美的
+idea: 阳光下白沙海滩、棕榈树、清澈的海水闪着光
+items:
+  - {type: sun, at: [450, 120], scale: 0.9}
+  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
+  - {type: poly, pts: [[40, 360], [260, 330], [420, 380], [40, 400]], fill: gold}
+  - {type: tree, at: [130, 260], scale: 1.2}
+  - {type: star, at: [400, 300], r: 12, col: gold}
+  - {type: star, at: [480, 420], r: 10, col: gold}

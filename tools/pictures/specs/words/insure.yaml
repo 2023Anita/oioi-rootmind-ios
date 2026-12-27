@@ -1,0 +1,11 @@
+id: insure
+kind: word
+root: sure
+chain: 给东西罩上保障 → 给…上保险
+idea: 一个贵重的箱子挂着标签，一面盾牌罩在它前面
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: box, at: [220, 320], size: [160, 120], depth: 30, faces: {front: gold}}
+  - {type: tag, at: [420, 300], scale: 0.9, ang: 20}
+  - {type: shield, at: [300, 370], col: red}
+  - {type: line, pts: [[280, 370], [296, 390], [322, 350]], w: 6, col: paper, smooth: false}

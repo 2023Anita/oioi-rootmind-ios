@@ -1,0 +1,11 @@
+id: humor
+kind: word
+chain: 一句玩笑，大家都笑了 → 幽默
+idea: 一个人讲笑话，对面两人笑得前仰后合
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [150, 356], face: right, mood: happy, hands: {r: [210, 300], l: [100, 300]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: person, name: b, hip: [360, 356], lean: -20, face: left, mood: happy, hands: {l: [340, 340], r: [380, 340]}, feet: {l: [350, 466], r: [390, 466]}}
+  - {type: person, name: c, hip: [480, 366], lean: 20, face: left, mood: happy, scale: 0.9, hands: {l: [450, 330], r: [500, 330]}, feet: {l: [450, 466], r: [500, 466]}}
+  - {type: effort, at: [370, 200], r: 50, angles: [-150, -110, -70], len: 14, col: red}
+  - {type: mask, at: [210, 150], scale: 0.6}

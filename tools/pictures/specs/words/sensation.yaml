@@ -1,0 +1,11 @@
+id: sensation
+kind: word
+root: sent
+chain: 一下子的感觉 → 人人轰动 → 感觉；轰动
+idea: 天上一颗闪亮的星划过，人群全都惊得张嘴抬头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [300, 436], scale: 1.1, n: 6, rows: 1, gap: 80}
+  - {type: star, at: [380, 130], r: 40, col: gold}
+  - {type: motion, at: [300, 170], ang: 200, n: 4, len: 50, gap: 14}
+  - {type: effort, at: [380, 130], r: 60, angles: [-150, -90, -30, 30, 90, 150], len: 18, col: red}

@@ -1,0 +1,12 @@
+id: solar
+kind: word
+chain: 绕着太阳转的一圈圈行星 → 太阳的
+idea: 中间大太阳，周围几条椭圆轨道上有行星
+items:
+  - {type: sun, at: [300, 300], scale: 1.2}
+  - {type: orbit, at: [300, 300], rx: 140, ry: 60, a0: 0, a1: 360, col: ink}
+  - {type: orbit, at: [300, 300], rx: 220, ry: 110, a0: 0, a1: 360, col: ink}
+  - {type: orbit, at: [300, 300], rx: 260, ry: 170, a0: 0, a1: 360, col: ink}
+  - {type: ball, at: [440, 300], r: 12, col: sky}
+  - {type: ball, at: [160, 390], r: 16, col: red}
+  - {type: ball, at: [420, 150], r: 20, col: gold}

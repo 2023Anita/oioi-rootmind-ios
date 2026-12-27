@@ -1,0 +1,10 @@
+id: originally
+kind: word
+root: ori
+chain: 起初的样子 → 原本；最初
+idea: 一棵大树，红色掉头箭头指回它原本的小种子和嫩芽
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [400, 330], scale: 1.4}
+  - {type: sprout, at: [150, 440], scale: 0.8, stage: 0}
+  - {type: bold_arrow, pts: [[350, 190], [250, 160], [160, 220], [150, 340]], width: 16, col: red}

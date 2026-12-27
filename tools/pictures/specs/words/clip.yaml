@@ -1,0 +1,10 @@
+id: clip
+kind: word
+chain: 咔嚓剪掉一小截 → 剪；夹子；片段
+idea: 剪刀剪掉小树苗的嫩尖，一小截叶子掉下来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [260, 380], scale: 2.0, stage: 2}
+  - {type: scissors, at: [340, 190], scale: 1.0, ang: 200}
+  - {type: poly, pts: [[400, 300], [430, 290], [420, 320]], fill: sage}
+  - {type: dashes, pts: [[380, 240], [415, 290]], w: 3, head: 10}

@@ -1,0 +1,9 @@
+id: clause
+kind: word
+root: clud
+chain: 关起来的一段 → 条款；从句
+idea: 一张文件上有一段被红色括号框了起来
+items:
+  - {type: paper, at: [300, 300], scale: 3.2, lines: 7}
+  - {type: line, pts: [[180, 250], [165, 250], [165, 330], [180, 330]], w: 6, col: red}
+  - {type: line, pts: [[420, 250], [435, 250], [435, 330], [420, 330]], w: 6, col: red}

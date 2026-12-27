@@ -1,0 +1,11 @@
+id: accommodate
+kind: word
+root: mod
+chain: 使合乎尺度 → 容纳得下 → 容纳；适应
+idea: 一顶大帐篷里坐满了人，最后一个也被让进去
+items:
+  - {type: tent, at: [300, 320], scale: 3.0}
+  - {type: crowd, at: [300, 440], n: 4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[520, 30]]}
+  - {type: person, name: p, hip: [520, 396], face: left, mood: happy, scale: 0.7, feet: {l: [505, 466], r: [535, 466]}, scarf: red}
+  - {type: arrow, pts: [[500, 240], [430, 300]], col: red, w: 5}

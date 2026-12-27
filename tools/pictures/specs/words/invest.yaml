@@ -1,0 +1,12 @@
+id: invest
+kind: word
+root: vest
+chain: 给生意披上衣服 → 投入 → 投资
+idea: 人把硬币一枚枚放进一件挂起的大外衣口袋里，外衣长成房子
+items:
+  - {type: line, pts: [[200, 110], [420, 110]], w: 5}
+  - {type: coat, at: [310, 290], scale: 1.8}
+  - {type: coin_face, at: [260, 400], scale: 0.4}
+  - {type: hand, at: [140, 380], scale: 0.8, ang: 80}
+  - {type: dashes, pts: [[170, 360], [250, 390]], w: 3, head: 10, col: red}
+  - {type: house, at: [480, 470], scale: 0.7}

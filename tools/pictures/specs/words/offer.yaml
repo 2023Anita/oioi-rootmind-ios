@@ -1,0 +1,12 @@
+id: offer
+kind: word
+root: fer
+chain: 带到面前 → 递上去 → 提供；出价
+idea: 人双手托着一盘面包递到另一个人面前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [430, 45]]}
+  - {type: person, hip: [180, 360], face: right, mood: happy, hands: {l: [270, 320], r: [280, 324]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: bowl, at: [300, 316], scale: 0.9}
+  - {type: bread, at: [300, 296], scale: 0.5}
+  - {type: person, hip: [430, 360], face: left, mood: surprise, hands: {l: [396, 400], r: [464, 400]}, feet: {l: [400, 466], r: [460, 466]}}
+  - {type: bold_arrow, pts: [[250, 200], [350, 200]], width: 14, col: red}

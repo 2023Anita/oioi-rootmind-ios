@@ -1,0 +1,12 @@
+id: penalty
+kind: word
+root: pun
+chain: 罚 → 交罚款 → 惩罚；罚款
+idea: 人低着头把钱币交到一只伸出的手里，旁边一个红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: sad, lean: 10, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [300, 330]}, scarf: red}
+  - {type: coin, at: [320, 316], scale: 0.5, stack: 2}
+  - {type: hand, at: [400, 330], ang: -90, flip: true}
+  - {type: line, pts: [[394, 144], [446, 196]], w: 9, col: red}
+  - {type: line, pts: [[446, 144], [394, 196]], w: 9, col: red}

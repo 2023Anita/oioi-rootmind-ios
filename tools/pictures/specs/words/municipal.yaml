@@ -1,0 +1,12 @@
+id: municipal
+kind: word
+root: mun
+chain: 承担公共职责的城市 → 市政的
+idea: 城市里，红围巾的人和另两人一起修路灯、扫街
+items:
+  - {type: city, at: [300, 320], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: strain, hands: {r: [190, 320]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: shovel, at: [190, 370]}
+  - {type: person, name: a, hip: [430, 364], face: left, mood: calm, hands: {l: [400, 320]}, feet: {l: [408, 466], r: [452, 466]}}
+  - {type: pillar, at: [370, 400], scale: 0.6}

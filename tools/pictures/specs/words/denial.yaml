@@ -1,0 +1,12 @@
+id: denial
+kind: word
+root: neg
+chain: 完全说不 → 否认；拒绝
+idea: 人转过身举手挡住，背后递来的信被红叉拦下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40], [440, 40]]}
+  - {type: person, name: p, hip: [220, 364], face: left, mood: angry, hands: {l: [150, 370], r: [300, 250]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: person, name: q, hip: [450, 364], face: left, mood: sad, hands: {l: [370, 300]}, feet: {l: [428, 466], r: [472, 466]}}
+  - {type: envelope, at: [360, 290], scale: 0.6}
+  - {type: line, pts: [[326, 256], [394, 324]], w: 8, col: red}
+  - {type: line, pts: [[394, 256], [326, 324]], w: 8, col: red}

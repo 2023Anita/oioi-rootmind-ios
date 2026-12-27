@@ -1,0 +1,12 @@
+id: consensus
+kind: word
+root: sent
+chain: 大家感觉一致 → 共识
+idea: 一群人头上冒出同一个想法泡，里面是同一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [300, 436], scale: 1.2, n: 5, rows: 1, gap: 90, happy: true}
+  - {type: bubble, at: [300, 170], rx: 110, ry: 70, kind: thought, fill: paper, tail: [300, 300]}
+  - {type: star, at: [300, 170], r: 36, col: gold}
+  - {type: arrow, pts: [[120, 370], [200, 240]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 370], [400, 240]], col: red, w: 5}

@@ -1,0 +1,11 @@
+id: zone
+kind: word
+chain: 地球被划成一条条带子 → 区域；地带
+idea: 地球上被涂成几条色带，中间热带是红色，两头是蓝色
+items:
+  - {type: ringshape, at: [300, 300], r: 190, fill: paper}
+  - {type: poly, pts: [[112, 250], [488, 250], [488, 350], [112, 350]], fill: red, opacity: 0.45}
+  - {type: poly, pts: [[180, 140], [420, 140], [455, 190], [145, 190]], fill: sky, opacity: 0.4}
+  - {type: poly, pts: [[145, 410], [455, 410], [420, 460], [180, 460]], fill: sky, opacity: 0.4}
+  - {type: sun, at: [520, 100], scale: 0.6}
+  - {type: line, pts: [[115, 300], [485, 300]], w: 2}

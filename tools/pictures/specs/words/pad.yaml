@@ -1,0 +1,9 @@
+id: pad
+kind: word
+chain: 膝下垫个软垫子 → 跪着不疼 → 垫子；填塞
+idea: 人跪在一块厚软垫上，膝盖压出凹痕
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: b97_pillow, at: [320, 448], scale: 1.6, col: red}
+  - {type: person, name: p, hip: [300, 390], face: right, mood: happy, hands: {r: [370, 320], l: [250, 350]}, feet: {l: [220, 440], r: [340, 432]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bold_arrow, pts: [[460, 300], [460, 400]], width: 16, col: red}

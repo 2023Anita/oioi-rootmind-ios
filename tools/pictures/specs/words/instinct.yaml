@@ -1,0 +1,12 @@
+id: instinct
+kind: word
+root: stinct
+chain: 里面的刺激 → 不用想就会 → 本能
+idea: 手一碰到火苗，立刻自己缩了回来，带着速度线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: candle, at: [300, 400], scale: 1.2, glow: true}
+  - {type: hand, at: [380, 260], ang: -40}
+  - {type: motion, at: [340, 300], ang: 135, n: 3, len: 30, gap: 14}
+  - {type: bold_arrow, pts: [[340, 320], [420, 230]], width: 14, col: red}
+  - {type: effort, at: [300, 300], r: 40, angles: [-150, -90, -30], len: 12, col: red}

@@ -1,0 +1,11 @@
+id: eventually
+kind: word
+root: ven
+chain: 结果最后才出来 → 终于 → 最终
+idea: 细小的溪水日复一日流淌，最终在岩石里冲出一道深谷
+items:
+  - {type: poly, pts: [[60, 160], [250, 160], [270, 480], [60, 480]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[350, 160], [540, 160], [540, 480], [330, 480]], fill: gold, opacity: 0.6}
+  - {type: river, at: [0, 0], from: [300, 140], to: [300, 490], w0: 14, w1: 30, bend: 10}
+  - {type: hourglass, at: [450, 100], scale: 0.6, top: 0.05}
+  - {type: arrow, pts: [[200, 120], [270, 150]], col: red, w: 5}

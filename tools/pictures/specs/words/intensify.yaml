@@ -1,0 +1,12 @@
+id: intensify
+kind: word
+root: tend
+chain: 越绷越紧 → 越来越强 → 加剧
+idea: 小云、大一点的云、带闪电的大黑云，一个比一个猛
+items:
+  - {type: cloud, at: [110, 300], scale: 0.6}
+  - {type: arrow, pts: [[160, 300], [200, 300]], col: red, w: 5}
+  - {type: cloud, at: [270, 290], rain: true}
+  - {type: arrow, pts: [[350, 300], [380, 300]], col: red, w: 5}
+  - {type: cloud, at: [470, 270], scale: 1.4, dark: true, rain: true}
+  - {type: bolt, at: [480, 400], scale: 0.6}

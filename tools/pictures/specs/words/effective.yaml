@@ -1,0 +1,12 @@
+id: effective
+kind: word
+root: fac
+chain: 做出结果的 → 一下就见效 → 有效的
+idea: 锤子一敲，钉子整根钉进木头，打勾
+items:
+  - {type: box, at: [140, 380], size: [320, 70], depth: 26, faces: {front: gold, top: gold}}
+  - {type: hammer, at: [330, 240], scale: 1.6, ang: 30}
+  - {type: line, pts: [[300, 362], [300, 380]], w: 6}
+  - {type: line, pts: [[285, 360], [315, 360]], w: 6}
+  - {type: effort, at: [300, 350], r: 40, angles: [-160, -120, -60, -20], len: 16}
+  - {type: line, pts: [[444.0, 160], [470.4, 191.2], [523.2, 119.2]], w: 8, col: red, smooth: false}

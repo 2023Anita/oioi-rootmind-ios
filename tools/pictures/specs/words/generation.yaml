@@ -1,0 +1,13 @@
+id: generation
+kind: word
+root: gen
+chain: 生出来的一批 → 一辈接一辈 → 一代；产生
+idea: 爷爷、爸爸、孩子排成一排，红箭头一代传一代
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, hip: [110, 360], face: right, mood: happy, hands: {l: [80, 400], r: [150, 400]}, feet: {l: [80, 466], r: [140, 466]}, beard: true}
+  - {type: cane, at: [150, 395], to: [160, 466]}
+  - {type: person, hip: [300, 370], face: right, mood: happy, hands: {l: [266, 410], r: [334, 410]}, feet: {l: [270, 476], r: [330, 476]}, scarf: red, scale: 0.9}
+  - {type: person, hip: [470, 402], face: right, mood: happy, hands: {l: [436, 442], r: [504, 442]}, feet: {l: [440, 508], r: [500, 508]}, scarf: red, scale: 0.6}
+  - {type: bold_arrow, pts: [[160, 200], [240, 190]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[350, 230], [430, 240]], width: 14, col: red}

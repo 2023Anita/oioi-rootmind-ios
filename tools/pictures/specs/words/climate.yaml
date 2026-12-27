@@ -1,0 +1,10 @@
+id: climate
+kind: word
+chain: 一年四季的冷热晴雨 → 气候；风气
+idea: 地球周围环绕着太阳、云雨、雪花，代表常年的天气规律
+items:
+  - {type: globe, at: [300, 320], scale: 1.8}
+  - {type: sun, at: [130, 130], scale: 0.8}
+  - {type: cloud, at: [470, 130], scale: 0.8, rain: true}
+  - {type: thermometer, at: [500, 360], scale: 1.0, level: 0.7}
+  - {type: orbit, at: [300, 320], rx: 220, ry: 200, a0: 200, a1: 340, col: red}

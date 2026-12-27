@@ -1,0 +1,14 @@
+id: bureaucracy
+kind: word
+root: cracy
+chain: 办公桌说了算 → 官僚体制
+idea: 一排办公桌堆满文件，人拿着纸一张张盖章，旁边的人等得打哈欠
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [80, 380], size: [120, 90], depth: 20}
+  - {type: box, at: [240, 380], size: [120, 90], depth: 20}
+  - {type: blocks, at: [100, 380], size: [80, 20], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [gold]}
+  - {type: blocks, at: [260, 380], size: [80, 20], cells: [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4]], cols: [gold]}
+  - {type: stamp, at: [300, 220], scale: 0.8}
+  - {type: person, name: p, hip: [470, 358], face: left, mood: sleep, hands: {l: [420, 300]}, feet: {l: [444, 466], r: [496, 466]}, scarf: red}
+  - {type: clock, at: [470, 120], scale: 0.6}

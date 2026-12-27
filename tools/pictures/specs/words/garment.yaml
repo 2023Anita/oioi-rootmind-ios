@@ -1,0 +1,8 @@
+id: garment
+kind: word
+chain: 衣架上挂着衣服 → 衣服
+idea: 晾衣杆上挂着一件外套和一件短袖
+items:
+  - {type: line, pts: [[60, 140], [540, 140]], w: 6}
+  - {type: coat, at: [190, 280], scale: 1.6}
+  - {type: b98_shirt, at: [420, 250], scale: 1.8}

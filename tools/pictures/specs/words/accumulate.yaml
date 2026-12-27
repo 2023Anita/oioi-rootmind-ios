@@ -1,0 +1,13 @@
+id: accumulate
+kind: word
+root: cumul
+chain: 往上一点点堆 → 积累
+idea: 一摞钱币一枚枚往上加，越叠越高
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: coin, at: [150, 460], scale: 0.8, stack: 2}
+  - {type: coin, at: [280, 460], scale: 0.8, stack: 4}
+  - {type: coin, at: [410, 460], scale: 0.8, stack: 7}
+  - {type: bold_arrow, pts: [[480, 420], [480, 220]], width: 14, col: red}
+  - {type: coin_face, at: [410, 160], scale: 0.4}
+  - {type: dashes, pts: [[410, 190], [410, 240]], w: 3, head: 12}

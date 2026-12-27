@@ -1,0 +1,14 @@
+id: spark
+kind: word
+chain: 石头一碰迸出火星 → 火花；引发
+idea: 两块石头相撞迸出火星，落在干草上燃起小火苗
+items:
+  - {type: stone, at: [220, 220], r: 50}
+  - {type: stone, at: [380, 220], r: 50}
+  - {type: effort, at: [300, 230], r: 20, angles: [0, 60, 120, 180, 240, 300], len: 20, col: gold}
+  - {type: star, at: [300, 230], r: 12, col: gold}
+  - {type: dashes, pts: [[300, 260], [300, 380]], w: 3, col: red, head: 10}
+  - {type: pile, at: [300, 460], scale: 0.6}
+  - {type: fire, at: [300, 420], scale: 0.6}
+  - {type: hand, at: [100, 220], scale: 0.8, ang: 90, curl: 0.8}
+  - {type: hand, at: [500, 220], scale: 0.8, ang: -90, flip: true, curl: 0.8}

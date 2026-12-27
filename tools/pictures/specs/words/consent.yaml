@@ -1,0 +1,12 @@
+id: consent
+kind: word
+root: sent
+chain: 感觉一致 → 点头同意
+idea: 两个人笑着握手，头顶各有一颗一样的红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [300, 320]}, scarf: red}
+  - {type: person, name: b, hip: [400, 364], face: left, mood: happy, feet: {l: [382.0, 466], r: [418.0, 466]}, hands: {l: [300, 320]}}
+  - {type: heart, at: [200, 170], r: 16}
+  - {type: heart, at: [400, 170], r: 16}
+  - {type: line, pts: [[260, 120], [290, 150], [350, 90]], w: 8, col: red}

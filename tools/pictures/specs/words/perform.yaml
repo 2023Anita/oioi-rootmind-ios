@@ -1,0 +1,10 @@
+id: perform
+kind: word
+chain: 当众做出来 → 表演；执行
+idea: 穿手术服的医生举着刀，在灯下专心做手术
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: bed, at: [330, 430], scale: 1.6}
+  - {type: bulb, at: [330, 140], scale: 0.8, 'on': true}
+  - {type: person, name: d, hip: [170, 356], face: right, mood: think, hands: {r: [290, 380]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red, hat: sage}
+  - {type: knife, at: [300, 380], scale: 0.4, ang: 60}

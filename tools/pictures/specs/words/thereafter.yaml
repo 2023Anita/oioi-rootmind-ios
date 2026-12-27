@@ -1,0 +1,12 @@
+id: thereafter
+kind: word
+chain: 从那件事以后一直如此 → 此后
+idea: 左边一座房子着火，箭头之后右边立起一座坚固的石头房子，一直站到今天
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [130, 470], scale: 1.0}
+  - {type: fire, at: [130, 320], scale: 0.8}
+  - {type: bold_arrow, pts: [[220, 300], [320, 300]], width: 18, col: red}
+  - {type: castle, at: [440, 400], scale: 1.2}
+  - {type: dashes, pts: [[380, 520], [560, 520]], w: 4, col: red, head: 14}
+  - {type: clock, at: [440, 130], scale: 0.5}

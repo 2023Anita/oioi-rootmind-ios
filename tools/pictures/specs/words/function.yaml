@@ -1,0 +1,11 @@
+id: function
+kind: word
+chain: 东西起的作用 → 功能 → 运作
+idea: 一颗肾像筛子一样把血里的脏东西滤出去
+items:
+  - {type: sieve, at: [300, 280], scale: 1.8}
+  - {type: drops, pts: [[260, 160], [320, 150], [290, 120]], scale: 0.35}
+  - {type: pile, at: [470, 420], rows: 2, r: 9}
+  - {type: arrow, pts: [[360, 330], [440, 400]], col: red, w: 5}
+  - {type: drops, pts: [[300, 400], [280, 450]], scale: 0.35}
+  - {type: gear, at: [120, 440], scale: 0.6}

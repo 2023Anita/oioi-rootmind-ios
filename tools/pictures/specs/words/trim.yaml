@@ -1,0 +1,12 @@
+id: trim
+kind: word
+chain: 剪掉多余的枝条 → 修剪
+idea: 人拿大剪刀剪树枝，剪下的小枝往下掉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: tree, at: [400, 300], scale: 2.0}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: calm, hands: {r: [250, 230], l: [240, 240]}, feet: {l: [148.0, 466], r: [192.0, 466]}, scarf: red}
+  - {type: scissors, at: [290, 220], scale: 0.8, ang: -20}
+  - {type: line, pts: [[340, 300], [320, 330]], w: 4, col: sage}
+  - {type: line, pts: [[300, 370], [290, 400]], w: 4, col: sage}
+  - {type: arrow, pts: [[330, 340], [320, 420]], col: ink, w: 3}

@@ -1,0 +1,12 @@
+id: perfect
+kind: word
+root: fac
+chain: 彻底做完 → 一点毛病没有 → 完美的
+idea: 做好的木箱光亮完整，锤子放在一边，星星闪光加大红勾
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: [[300, 45]]}
+  - {type: box, at: [200, 340], size: [200, 110], depth: 30, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: hammer, at: [120, 440], scale: 1.0, ang: 90}
+  - {type: star, at: [200, 280], r: 18, col: gold}
+  - {type: star, at: [450, 300], r: 14, col: gold}
+  - {type: line, pts: [[261.0, 200], [289.6, 233.8], [346.8, 155.8]], w: 8, col: red, smooth: false}

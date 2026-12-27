@@ -1,0 +1,10 @@
+id: corruption
+kind: word
+root: rupt
+chain: 彻底破坏 → 规矩被钱弄坏 → 腐败；腐蚀
+idea: 天平一边被偷偷塞了一袋钱压歪，旁边一个红叉
+items:
+  - {type: scale, at: [300, 190], arm: 150, tilt: -22, height: 280, left: {type: moneybag, scale: 0.7, 'off': [0, -40]}, right: {type: ball, r: 20, col: gold}}
+  - {type: hand, at: [120, 120], scale: 0.8, ang: 150}
+  - {type: line, pts: [[446, 86], [494, 134]], w: 9, col: red}
+  - {type: line, pts: [[494, 86], [446, 134]], w: 9, col: red}

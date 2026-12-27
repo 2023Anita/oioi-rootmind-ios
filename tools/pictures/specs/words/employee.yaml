@@ -1,0 +1,11 @@
+id: employee
+kind: word
+root: plic
+chain: 被卷进来干活的人 → 雇员
+idea: 工厂里戴工牌的人正在机器旁干活
+items:
+  - {type: factory, at: [430, 382], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: strain, hands: {r: [270, 330]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: tag, at: [200, 280], scale: 0.25}
+  - {type: lever, at: [300, 410], scale: 0.8}

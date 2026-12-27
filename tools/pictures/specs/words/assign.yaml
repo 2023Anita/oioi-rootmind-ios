@@ -1,0 +1,17 @@
+id: assign
+kind: word
+root: sign
+chain: 标记给某人 → 分配；指派
+idea: 一人站在中间，把三个箱子分别指给三个人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [140, 364], face: right, mood: calm, feet: {l: [122.0, 466], r: [158.0, 466]}, hands: {r: [210, 270]}, scarf: red}
+  - {type: person, name: a, hip: [300, 396], face: right, mood: calm, scale: 0.7, feet: {l: [287.4, 466], r: [312.6, 466]}}
+  - {type: person, name: b, hip: [400, 396], face: right, mood: calm, scale: 0.7, feet: {l: [387.4, 466], r: [412.6, 466]}}
+  - {type: person, name: c, hip: [500, 396], face: right, mood: calm, scale: 0.7, feet: {l: [487.4, 466], r: [512.6, 466]}}
+  - {type: box, at: [316, 432], size: [34, 34], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: box, at: [416, 432], size: [34, 34], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: box, at: [516, 432], size: [34, 34], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: arrow, pts: [[220, 260], [320, 420]], col: red, w: 5}
+  - {type: arrow, pts: [[220, 240], [420, 420]], col: red, w: 5}
+  - {type: arrow, pts: [[220, 220], [520, 420]], col: red, w: 5}

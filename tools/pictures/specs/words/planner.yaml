@@ -1,0 +1,14 @@
+id: planner
+kind: word
+chain: 先在图纸上把城市排好 → 规划者；计划本
+idea: 规划师站在大图纸前，用笔把一条旧铁路画成一条绿色长廊
+items:
+  - {type: poly, pts: [[220, 100], [540, 100], [540, 420], [220, 420]], fill: paper}
+  - {type: line, pts: [[220, 100], [540, 100], [540, 420], [220, 420], [220, 100]], w: 5, smooth: false}
+  - {type: line, pts: [[250, 380], [380, 260], [510, 140]], w: 14, col: sage}
+  - {type: dashes, pts: [[250, 380], [510, 140]], w: 3}
+  - {type: house, at: [290, 200], scale: 0.4}
+  - {type: tree, at: [460, 330], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: think, hands: {r: [240, 270], l: [100, 380]}, feet: {l: [100, 466], r: [160, 466]}, scarf: red}
+  - {type: pen, at: '@p.hand_r+[10,-14]', scale: 0.5, ang: 30}

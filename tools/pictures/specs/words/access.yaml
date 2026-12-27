@@ -1,0 +1,12 @@
+id: access
+kind: word
+root: cede
+chain: 朝那边走 → 能走进去 → 通道；使用权
+idea: 一条小路通向敞开的门，人拿着钥匙走过去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: path, at: [0, 0], near: [150, 330, 520], far: [420, 400]}
+  - {type: door, at: [370, 200], size: [130, 240], open: 0.6}
+  - {type: person, name: p, hip: [200, 358], face: right, mood: calm, hands: {r: [260, 330]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
+  - {type: key, at: [280, 325], scale: 0.5}
+  - {type: bold_arrow, pts: [[240, 230], [350, 250]], width: 14, col: red}

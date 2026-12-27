@@ -1,0 +1,9 @@
+id: slot
+kind: word
+chain: 硬币对准一条窄缝塞进去 → 狭槽；时段
+idea: 大存钱箱顶上一条窄缝，一枚金币正往里落
+items:
+  - {type: box, at: [180, 300], size: [220, 160], depth: 50, faces: {front: gold, top: gold, side: gold}}
+  - {type: poly, pts: [[250, 268], [340, 268], [352, 278], [262, 278]], fill: ink, opacity: 0.9}
+  - {type: coin_face, at: [300, 170], scale: 0.6}
+  - {type: arrow, pts: [[300, 210], [300, 255]], col: red, w: 5}

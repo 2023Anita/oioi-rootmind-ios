@@ -1,0 +1,13 @@
+id: divorce
+kind: word
+root: vert
+chain: 各自转向一边 → 分离 → 离婚
+idea: 两个人背对背朝相反方向走开，中间一颗心裂成两半
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
+  - {type: person, name: a, hip: [170, 356], face: left, mood: sad, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: person, name: b, hip: [430, 356], face: right, mood: sad, feet: {l: [408, 466], r: [452, 466]}, hair: long}
+  - {type: heart, at: [300, 200], r: 30}
+  - {type: line, pts: [[300, 175], [290, 195], [310, 210], [298, 232]], w: 5, col: paper, smooth: false}
+  - {type: arrow, pts: [[120, 160], [60, 160]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 160], [540, 160]], col: red, w: 5}

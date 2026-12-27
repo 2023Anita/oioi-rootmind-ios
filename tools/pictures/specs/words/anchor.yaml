@@ -1,0 +1,10 @@
+id: anchor
+kind: word
+chain: 铁锚抛进海底 → 船稳稳停住 → 锚；使稳固
+idea: 船停在水面，粗绳往下拉着沉到海底的铁锚
+items:
+  - {type: water, y: 220, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [250, 180], scale: 1.2}
+  - {type: rope, pts: [[300, 200], [340, 330], [380, 440]], thick: 5}
+  - {type: anchor, at: [390, 470]}
+  - {type: ground, y: 530, x: [40, 560]}

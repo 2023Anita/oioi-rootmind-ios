@@ -1,0 +1,9 @@
+id: creep
+kind: word
+chain: 一点一点慢慢往前蹭 → 爬行；悄悄移动
+idea: 一只蜗牛沿着斜坡慢慢往下爬，身后拖着长长的痕迹
+items:
+  - {type: poly, pts: [[40, 200], [560, 440], [560, 560], [40, 560]], fill: gold}
+  - {type: b97_snail, at: [360, 290], scale: 1.6, ang: 25}
+  - {type: dashes, pts: [[80, 230], [260, 300]], w: 3, col: sage}
+  - {type: clock, at: [130, 110], scale: 0.6}

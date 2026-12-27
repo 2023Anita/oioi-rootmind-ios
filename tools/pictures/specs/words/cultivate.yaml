@@ -1,0 +1,12 @@
+id: cultivate
+kind: word
+root: cult
+chain: 耕种照料 → 精心培养 → 耕种；培养
+idea: 人提着水壶给小苗浇水，小苗长高
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 358], face: right, mood: calm, hands: {r: [280, 300]}, feet: {l: [154, 466], r: [206, 466]}, scarf: red}
+  - {type: jug, at: [300, 300], scale: 0.7, ang: -40, level: 0.5}
+  - {type: drops, at: [0, 0], pts: [[340, 340], [355, 380]], scale: 0.25}
+  - {type: sprout, at: [380, 440], scale: 1.2, stage: 2}
+  - {type: bold_arrow, pts: [[460, 420], [460, 300]], width: 12, col: red}

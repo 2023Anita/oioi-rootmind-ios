@@ -1,0 +1,12 @@
+id: probability
+kind: word
+root: prob
+chain: 能证实的程度 → 掷骰子看机会 → 概率；可能性
+idea: 两只手掷出两颗骰子，骰子在空中翻滚
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[340, 70]]}
+  - {type: hand, at: [140, 360], scale: 1.2, ang: 80}
+  - {type: die, at: [300, 300], scale: 0.8, ang: 20}
+  - {type: die, at: [420, 400], scale: 0.8, ang: -15}
+  - {type: dashes, pts: [[200, 330], [260, 250], [300, 260]], w: 3, col: red, head: 14}
+  - {type: motion, at: [380, 300], ang: 180, n: 3, len: 30, gap: 14}

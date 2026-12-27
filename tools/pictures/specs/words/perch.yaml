@@ -1,0 +1,10 @@
+id: perch
+kind: word
+chain: 鸟落在高高的枝头 → 栖息；栖木
+idea: 一只鹰停在高树枝上，低头看下面河里的鱼
+items:
+  - {type: line, pts: [[40, 200], [300, 220], [420, 200]], w: 8, col: gold}
+  - {type: b98_pigeon, at: [300, 180], scale: 1.6, col: gold}
+  - {type: water, y: 450, x: [40, 560], rows: 3, col: sky}
+  - {type: fish, at: [380, 490], scale: 0.5}
+  - {type: dashes, pts: [[340, 210], [380, 440]], w: 3, head: 12}

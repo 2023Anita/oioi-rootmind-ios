@@ -1,0 +1,10 @@
+id: methodology
+kind: word
+root: log
+chain: 讲做事方法的学问 → 一步步的路数 → 方法论
+idea: 书上冒出的大气泡里是一段台阶，红箭头一级一级往上
+items:
+  - {type: book, at: [300, 450], scale: 1.4}
+  - {type: bubble, at: [300, 210], rx: 180, ry: 120, kind: speech, tail: [300, 390], fill: gold}
+  - {type: stairs, at: [300, 240], scale: 0.8, n: 4}
+  - {type: arrow, pts: [[200, 280], [260, 240], [320, 210], [390, 160]], col: red, w: 5}

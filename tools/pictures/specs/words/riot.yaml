@@ -1,0 +1,12 @@
+id: riot
+kind: word
+chain: 面包涨价 → 人群怒气冲冲上街 → 暴乱
+idea: 一群人挥拳怒吼往前涌，头上一块面包和向上的红箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [300, 440], scale: 2.2}
+  - {type: fist, at: [140, 290], scale: 0.7, ang: -90}
+  - {type: fist, at: [460, 290], scale: 0.7, ang: -90}
+  - {type: bread, at: [300, 150], scale: 0.9}
+  - {type: bold_arrow, pts: [[390, 190], [390, 90]], width: 16, col: red}
+  - {type: effort, at: [300, 300], r: 60, angles: [-150, -90, -30], len: 16, col: red}

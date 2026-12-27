@@ -1,0 +1,11 @@
+id: excessive
+kind: word
+root: cede
+chain: 走出界太多 → 过了头 → 过度的
+idea: 壶一直往杯子里倒，水漫出来流了一桌
+items:
+  - {type: box, at: [150, 400], size: [300, 20], depth: 12}
+  - {type: cup, at: [300, 350]}
+  - {type: jug, at: [330, 200], scale: 0.8, ang: -50}
+  - {type: drops, at: [0, 0], pts: [[250, 380], [360, 385], [200, 420], [400, 420]], scale: 0.3}
+  - {type: bold_arrow, pts: [[470, 300], [470, 180]], width: 14, col: red}

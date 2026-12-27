@@ -1,0 +1,9 @@
+id: belong
+kind: word
+chain: 鲸和海豚划进同一个圈 → 属于
+idea: 一个大圈里有一条大鱼和一条小鱼，红箭头把小鱼放进圈里
+items:
+  - {type: ringshape, at: [300, 300], r: 200}
+  - {type: fish, at: [240, 260], scale: 2.2, col: sky}
+  - {type: fish, at: [360, 380], scale: 1.4, col: sky}
+  - {type: bold_arrow, pts: [[540, 520], [470, 470], [420, 420]], width: 16, col: red}

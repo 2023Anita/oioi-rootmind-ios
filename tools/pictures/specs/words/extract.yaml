@@ -1,0 +1,12 @@
+id: extract
+kind: word
+root: tract
+chain: 往外拉 → 从土里拔出来 → 提取；摘录
+idea: 人后仰用绳子把一棵连根的小树从土里拔出来，根须带着泥
+items:
+  - {type: ground, y: 450, x: [40, 560], shadows: [[170, 50]]}
+  - {type: hole, at: [400, 452], scale: 0.8}
+  - {type: tree, at: [400, 250], scale: 0.9, roots: true}
+  - {type: person, name: p, hip: [160, 340], lean: -30, face: right, mood: strain, hands: {l: [225, 290], r: [242, 296]}, feet: {l: [122, 446], r: [206, 446]}, scarf: red}
+  - {type: rope, pts: ['@p.hand_l+[-6,-2]', '@p.hand_r', [390, 250]], thick: 7}
+  - {type: bold_arrow, pts: [[470, 380], [480, 260], [480, 160]], width: 20, col: red}

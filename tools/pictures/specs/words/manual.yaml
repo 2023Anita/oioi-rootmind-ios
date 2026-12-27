@@ -1,0 +1,9 @@
+id: manual
+kind: word
+root: manu
+chain: 手的 → 手做的；手边的书 → 手工的；手册
+idea: 一只手托着一本打开的说明书，书上画着一只手
+items:
+  - {type: hand, at: [300, 480], scale: 1.4, ang: 0, spread: 6}
+  - {type: book, at: [300, 300], scale: 1.8}
+  - {type: hand, at: [370, 290], scale: 0.4, ang: 20}

@@ -1,0 +1,12 @@
+id: mutation
+kind: word
+root: mut
+chain: 变化 → 突然变样 → 突变；变化
+idea: 一排一样的蓝色小鱼，其中一条忽然变成红色还多了一条尾巴
+items:
+  - {type: fish, at: [100, 300], scale: 0.8, col: sky}
+  - {type: fish, at: [200, 300], scale: 0.8, col: sky}
+  - {type: fish, at: [300, 300], scale: 0.8, col: sky}
+  - {type: fish, at: [440, 300], scale: 1.4, col: red}
+  - {type: effort, at: [440, 300], r: 80, angles: [-150, -90, -30, 30, 150], len: 14, col: red}
+  - {type: arrow, pts: [[340, 240], [390, 260]], col: red, w: 5}

@@ -1,0 +1,13 @@
+id: budget
+kind: word
+chain: 事先分好的一笔钱 → 预算
+idea: 一摞硬币被分成几小堆，最小那堆旁边画着书
+items:
+  - {type: coin, at: [120, 420], scale: 0.9, stack: 6}
+  - {type: coin, at: [260, 420], scale: 0.9, stack: 4}
+  - {type: coin, at: [400, 420], scale: 0.9, stack: 2}
+  - {type: book, at: [400, 260], scale: 0.5}
+  - {type: house, at: [120, 230], scale: 0.4}
+  - {type: bread, at: [260, 260], scale: 0.4}
+  - {type: arrow, pts: [[400, 180], [400, 220]], col: red, w: 5}
+  - {type: line, pts: [[60, 470], [540, 470]], w: 3}

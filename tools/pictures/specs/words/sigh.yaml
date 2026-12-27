@@ -1,0 +1,10 @@
+id: sigh
+kind: word
+chain: 长长吐出一口气，松下来 → 叹气
+idea: 人垂下肩膀，嘴里吐出一长串气流，背后的重担刚卸下
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: sad, look: 10, hands: {r: [240, 430], l: [190, 430]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
+  - {type: nose_breath, at: [320, 240], scale: 1.6}
+  - {type: box, at: [380, 400], size: [100, 70], depth: 20}
+  - {type: arrow, pts: [[470, 300], [470, 380]], col: red, w: 5}

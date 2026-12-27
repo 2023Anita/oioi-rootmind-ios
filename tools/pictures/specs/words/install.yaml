@@ -1,0 +1,11 @@
+id: install
+kind: word
+chain: 把太阳能板固定到屋顶 → 安装
+idea: 人跪在屋顶上用扳手把一块板子固定好
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 470], scale: 2.2}
+  - {type: poly, pts: [[330, 250], [430, 320], [400, 350], [300, 280]], fill: sky}
+  - {type: person, name: p, hip: [230, 250], lean: 30, face: right, mood: calm, scale: 0.7, hands: {r: [320, 270], l: [310, 280]}, feet: {l: [170, 300], r: [210, 290]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: hammer, at: [330, 250], scale: 0.5, ang: 40}
+  - {type: arrow, pts: [[460, 180], [420, 260]], col: red, w: 5}

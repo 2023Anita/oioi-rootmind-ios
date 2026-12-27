@@ -1,0 +1,12 @@
+id: primarily
+kind: word
+root: prim
+chain: 放在第一位 → 主要地；首先
+idea: 一排积木里一块又高又大的红积木，其余几块很矮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 150]]}
+  - {type: blocks, at: [120, 470], size: [60, 50], cells: [[0, 0]], cols: [gold]}
+  - {type: blocks, at: [220, 470], size: [90, 70], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [red]}
+  - {type: blocks, at: [350, 470], size: [60, 50], cells: [[0, 0]], cols: [gold]}
+  - {type: blocks, at: [450, 470], size: [60, 40], cells: [[0, 0]], cols: [gold]}
+  - {type: star, at: [265, 150], r: 20, col: gold}

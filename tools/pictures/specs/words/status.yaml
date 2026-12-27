@@ -1,0 +1,12 @@
+id: status
+kind: word
+root: sist
+chain: 站的位置 → 地位；状态
+idea: 台阶上站着几个人，红围巾的人站在最高一级
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: stairs, at: [300, 366], scale: 1.6, n: 5, step: [50, 26]}
+  - {type: person, name: a, hip: [140, 364], face: right, mood: calm, scale: 0.6, feet: {l: [129.2, 424], r: [150.8, 424]}}
+  - {type: person, name: b, hip: [300, 281], face: right, mood: calm, scale: 0.6, feet: {l: [289.2, 341], r: [310.8, 341]}}
+  - {type: person, name: p, hip: [460, 198], face: right, mood: happy, scale: 0.6, feet: {l: [449.2, 258], r: [470.8, 258]}, scarf: red}
+  - {type: star, at: [460, 140], r: 16, col: gold}

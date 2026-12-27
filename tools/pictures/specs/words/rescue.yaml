@@ -1,0 +1,11 @@
+id: rescue
+kind: word
+chain: 伸手把困住的人拉上来 → 营救
+idea: 人站在坑边用绳子把掉进深坑的人拉上来
+items:
+  - {type: poly, pts: [[40, 300], [260, 300], [260, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[400, 300], [560, 300], [560, 560], [400, 560]], fill: gold}
+  - {type: person, name: a, hip: [480, 200], lean: -25, face: left, mood: strain, hands: {l: [420, 250], r: [410, 240]}, feet: {l: [450, 298], r: [520, 298]}, scarf: red}
+  - {type: person, name: b, hip: [330, 450], scale: 0.8, face: right, mood: surprise, hands: {r: [340, 360], l: [320, 360]}, feet: {l: [320, 535], r: [345, 535]}}
+  - {type: rope, pts: ['@a.hand_l', [370, 300], '@b.hand_r'], thick: 5}
+  - {type: bold_arrow, pts: [[200, 500], [200, 360]], width: 16, col: red}

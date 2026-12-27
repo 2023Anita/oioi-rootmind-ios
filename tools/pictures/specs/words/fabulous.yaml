@@ -1,0 +1,13 @@
+id: fabulous
+kind: word
+root: fa
+chain: 像传说里讲的 → 好得不像真的 → 极好的；传说的
+idea: 老人捧书讲故事，头顶故事泡里一座闪闪发光的城堡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {l: [220, 330], r: [230, 320]}, feet: {l: [140, 466], r: [200, 466]}, beard: true}
+  - {type: book, at: [240, 320], scale: 0.6}
+  - {type: bubble, at: [400, 180], rx: 140, ry: 100, kind: thought, fill: gold, tail: [250, 220]}
+  - {type: castle, at: [400, 190], scale: 1.1}
+  - {type: star, at: [480, 120], r: 14, col: gold}
+  - {type: star, at: [320, 120], r: 10, col: gold}

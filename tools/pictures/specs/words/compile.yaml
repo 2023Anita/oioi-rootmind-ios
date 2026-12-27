@@ -1,0 +1,16 @@
+id: compile
+kind: word
+chain: 把一张张材料收拢 → 编成一本书 → 编辑；汇编
+idea: 四面八方的纸页沿箭头飞来，汇进中间一本厚厚的大书
+items:
+  - {type: book, at: [300, 360], scale: 2.0}
+  - {type: paper, at: [100, 120], scale: 0.5, ang: -15}
+  - {type: paper, at: [300, 80], scale: 0.5}
+  - {type: paper, at: [500, 120], scale: 0.5, ang: 15}
+  - {type: paper, at: [80, 300], scale: 0.5, ang: -25}
+  - {type: paper, at: [520, 300], scale: 0.5, ang: 25}
+  - {type: arrow, pts: [[140, 160], [240, 280]], col: red, w: 4}
+  - {type: arrow, pts: [[300, 130], [300, 270]], col: red, w: 4}
+  - {type: arrow, pts: [[460, 160], [360, 280]], col: red, w: 4}
+  - {type: arrow, pts: [[120, 320], [200, 340]], col: red, w: 4}
+  - {type: arrow, pts: [[480, 320], [400, 340]], col: red, w: 4}

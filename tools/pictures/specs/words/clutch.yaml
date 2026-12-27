@@ -1,0 +1,13 @@
+id: clutch
+kind: word
+chain: 鸟窝里一窝蛋 → 母鸟紧紧护住 → 一窝蛋；抓紧
+idea: 草窝里卧着四个蛋，一只手的手指紧紧握成拳
+items:
+  - {type: wash, pts: [[140, 380], [460, 380], [420, 460], [180, 460]], col: gold, opacity: 0.6}
+  - {type: line, pts: [[140, 380], [200, 450], [300, 466], [400, 450], [460, 380]], w: 5}
+  - {type: egg, at: [220, 380], scale: 0.5, cracked: false}
+  - {type: egg, at: [280, 390], scale: 0.5, cracked: false}
+  - {type: egg, at: [340, 385], scale: 0.5, cracked: false}
+  - {type: egg, at: [390, 375], scale: 0.5, cracked: false}
+  - {type: fist, at: [300, 170], scale: 1.4}
+  - {type: effort, at: [300, 170], r: 80, angles: [-150, -90, -30, 0, 180], len: 14}

@@ -1,0 +1,13 @@
+id: array
+kind: word
+chain: 一排排整齐摆开 → 一系列；排列
+idea: 原野上五台雷达天线排成一排，一齐对准天空
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_radar, at: [100, 380], scale: 0.9}
+  - {type: b97_radar, at: [200, 380], scale: 0.9}
+  - {type: b97_radar, at: [300, 380], scale: 0.9}
+  - {type: b97_radar, at: [400, 380], scale: 0.9}
+  - {type: b97_radar, at: [500, 380], scale: 0.9}
+  - {type: star_sky, pts: [[120, 120], [260, 90], [420, 140], [520, 80]]}
+  - {type: dashes, pts: [[80, 470], [520, 470]], w: 3, col: red}

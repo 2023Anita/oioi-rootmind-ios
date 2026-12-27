@@ -1,0 +1,10 @@
+id: multiple
+kind: word
+root: plic
+chain: 多重折叠 → 很多份 → 多个的；倍数
+idea: 一张纸被折成好几层，像手风琴一样叠起来
+items:
+  - {type: line, pts: [[100, 200], [170, 400], [240, 200], [310, 400], [380, 200], [450, 400], [520, 200]], w: 5, smooth: false}
+  - {type: poly, pts: [[100, 200], [170, 400], [240, 200]], fill: gold, opacity: 0.3}
+  - {type: poly, pts: [[240, 200], [310, 400], [380, 200]], fill: red, opacity: 0.3}
+  - {type: poly, pts: [[380, 200], [450, 400], [520, 200]], fill: gold, opacity: 0.3}

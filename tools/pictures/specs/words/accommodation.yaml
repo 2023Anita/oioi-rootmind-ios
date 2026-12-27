@@ -1,0 +1,12 @@
+id: accommodation
+kind: word
+root: mod
+chain: 使合尺度 → 有地方安顿 → 住处
+idea: 一间小屋里放着床，红围巾的人提着箱子走进去
+items:
+  - {type: cell_room, at: [330, 300], scale: 2.4}
+  - {type: bed, at: [350, 360], scale: 0.9}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40]]}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: happy, hands: {r: [170, 400]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: box, at: [165, 400], size: [36, 32], depth: 10, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: arrow, pts: [[160, 240], [240, 260]], col: red, w: 5}

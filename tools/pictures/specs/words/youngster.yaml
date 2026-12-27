@@ -1,0 +1,9 @@
+id: youngster
+kind: word
+chain: 个子小小、正在学游泳的孩子 → 年轻人；孩子
+idea: 一个小孩套着救生圈在水里扑腾，大人在旁边护着
+items:
+  - {type: water, y: 330, x: [40, 560], rows: 5, col: sky}
+  - {type: person, name: c, hip: [260, 330], face: right, mood: happy, scale: 0.6, hands: {l: [200, 280], r: [320, 280]}, feet: {l: [250, 380], r: [270, 380]}, scarf: red}
+  - {type: ringshape, at: [260, 320], r: 40, fill: red}
+  - {type: person, name: a, hip: [420, 330], face: left, mood: happy, hands: {l: [330, 300]}, feet: {l: [400, 440], r: [440, 440]}}

@@ -1,0 +1,11 @@
+id: amnesty
+kind: word
+chain: 放下武器就既往不咎 → 大赦；特赦
+idea: 人把长矛放在地上，官员递来盖章的赦免文书，两人握手
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: spear, at: [300, 455], scale: 1.8, ang: 0}
+  - {type: b98_shield, at: [200, 440], scale: 0.6}
+  - {type: person, name: a, hip: [180, 360], face: right, mood: happy, hands: {r: [290, 300]}, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: gold}
+  - {type: person, name: p, hip: [400, 360], face: left, mood: happy, hands: {l: [296, 300], r: [450, 260]}, feet: {l: [422.0, 466], r: [378.0, 466]}, scarf: red}
+  - {type: paper, at: [470, 240], scale: 0.5, seal: true}

@@ -1,0 +1,13 @@
+id: intelligent
+kind: word
+root: lect
+chain: 能从中挑对的 → 聪明的
+idea: 人从三把钥匙里挑出红钥匙，一下打开了锁，头上灯泡亮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {r: [290, 300], l: [140, 400]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: key, at: [320, 300], scale: 0.7, col: red}
+  - {type: lock, at: [420, 300], scale: 1.0, open: true}
+  - {type: key, at: [130, 460], scale: 0.5}
+  - {type: key, at: [220, 460], scale: 0.5}
+  - {type: bulb, at: [170, 120], scale: 0.7, 'on': true}

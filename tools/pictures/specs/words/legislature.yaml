@@ -1,0 +1,13 @@
+id: legislature
+kind: word
+root: leg
+chain: 制定法律的机构 → 立法机关
+idea: 一座带柱子的议会大楼，屋檐下挂着法律石板
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[80, 200], [300, 110], [520, 200]], fill: gold}
+  - {type: line, pts: [[100, 200], [500, 200]], w: 6}
+  - {type: pillar, at: [140, 340], scale: 1.4}
+  - {type: pillar, at: [460, 340], scale: 1.4}
+  - {type: tablet, at: [300, 330], scale: 1.4}
+  - {type: line, pts: [[100, 470], [500, 470]], w: 6}

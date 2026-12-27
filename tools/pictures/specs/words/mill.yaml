@@ -1,0 +1,10 @@
+id: mill
+kind: word
+chain: 水车转动带着石磨磨麦 → 磨坊；工厂
+idea: 河边小屋旁一个大水车被水推着转，旁边一袋面粉
+items:
+  - {type: river, from: [40, 520], to: [560, 500], w0: 60, w1: 60}
+  - {type: house, at: [200, 450], scale: 1.4}
+  - {type: wheel, at: [380, 400], scale: 1.6, spin: true}
+  - {type: sack, at: [500, 420], scale: 0.7}
+  - {type: orbit, at: [380, 400], rx: 110, ry: 110, a0: -80, a1: 60, col: red}

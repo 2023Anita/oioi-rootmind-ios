@@ -1,0 +1,14 @@
+id: procession
+kind: word
+root: cede
+chain: 一起向前走的队伍 → 游行；队伍
+idea: 一队人举着旗子整齐地往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [110, 386], face: right, mood: calm, scale: 0.75, hands: {r: [140, 260]}, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: flag, at: [160, 230], scale: 0.4}
+  - {type: person, name: p, hip: [230, 386], face: right, mood: calm, scale: 0.75, feet: {l: [210, 466], r: [250, 466]}}
+  - {type: person, name: p, hip: [350, 386], face: right, mood: calm, scale: 0.75, hands: {r: [380, 260]}, feet: {l: [330, 466], r: [370, 466]}, scarf: red}
+  - {type: flag, at: [400, 230], scale: 0.4}
+  - {type: person, name: p, hip: [470, 386], face: right, mood: calm, scale: 0.75, feet: {l: [450, 466], r: [490, 466]}}
+  - {type: bold_arrow, pts: [[140, 120], [500, 120]], width: 14, col: red}

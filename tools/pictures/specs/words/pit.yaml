@@ -1,0 +1,11 @@
+id: pit
+kind: word
+chain: 地上挖出的深坑 → 坑；矿井；果核
+idea: 地面剖开一个深坑，里面埋着烧焦的谷粒，人在坑边往下看
+items:
+  - {type: poly, pts: [[40, 300], [560, 300], [560, 560], [40, 560]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[220, 300], [380, 300], [360, 470], [240, 470]], fill: paper, opacity: 0.95}
+  - {type: line, pts: [[220, 300], [240, 470], [360, 470], [380, 300]], w: 5, smooth: false}
+  - {type: pile, at: [300, 440], scale: 0.6, col: ink}
+  - {type: person, name: p, hip: [130, 200], lean: 20, face: right, mood: surprise, look: 30, scale: 0.8, feet: {l: [110, 296], r: [150, 296]}, scarf: red}
+  - {type: shovel, at: [450, 240], scale: 1.0}

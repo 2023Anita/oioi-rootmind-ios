@@ -1,0 +1,10 @@
+id: tub
+kind: word
+chain: 装满热水的大盆 → 浴缸；桶
+idea: 爪脚浴缸里装满水和泡泡，人坐在里面只露出头和手
+items:
+  - {type: b98_tub, at: [300, 400], scale: 2.6}
+  - {type: person, name: p, hip: [300, 400], face: front, mood: happy, hands: {l: [200, 360], r: [400, 360]}, feet: {l: [260, 420], r: [340, 420]}}
+  - {type: b98_tub, at: [300, 400], scale: 2.6, water: true}
+  - {type: ringshape, at: [200, 320], r: 14}
+  - {type: ringshape, at: [400, 330], r: 10}

@@ -1,0 +1,11 @@
+id: referee
+kind: word
+root: fer
+chain: 被提交争议的人 → 出来判的人 → 裁判；推荐人
+idea: 两人争执，中间的人举红旗做裁决
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 45], [300, 45], [490, 45]]}
+  - {type: person, hip: [110, 360], face: right, mood: angry, hands: {r: [200, 260], l: [80, 400]}, feet: {l: [80, 466], r: [140, 466]}}
+  - {type: person, hip: [490, 360], face: left, mood: angry, hands: {l: [400, 260], r: [520, 400]}, feet: {l: [460, 466], r: [520, 466]}}
+  - {type: person, hip: [300, 360], face: front, mood: calm, hands: {l: [260, 400], r: [350, 190]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: flag, at: [380, 150], scale: 0.9}

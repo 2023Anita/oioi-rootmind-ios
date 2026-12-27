@@ -1,0 +1,11 @@
+id: fundamental
+kind: word
+root: fund
+chain: 打底的 → 最根上的 → 根本的；基础的
+idea: 一棵大树，地下的根又粗又深，根部用红色标出
+items:
+  - {type: line, pts: [[40, 300], [560, 300]], w: 4}
+  - {type: tree, at: [300, 180], scale: 1.8}
+  - {type: line, pts: [[290, 300], [240, 380], [180, 440]], w: 6, col: red}
+  - {type: line, pts: [[300, 300], [300, 400], [310, 480]], w: 6, col: red}
+  - {type: line, pts: [[310, 300], [370, 370], [440, 430]], w: 6, col: red}

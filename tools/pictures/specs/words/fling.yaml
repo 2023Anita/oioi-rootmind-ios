@@ -1,0 +1,11 @@
+id: fling
+kind: word
+chain: 甩开胳膊用力一扔 → 扔；短暂的风流
+idea: 孩子在湖边甩臂把石子远远扔出，石子沿长弧线飞向湖心
+items:
+  - {type: ground, y: 470, x: [40, 220]}
+  - {type: water, y: 470, x: [220, 560], rows: 3, col: sky}
+  - {type: person, name: p, hip: [130, 380], scale: 0.85, lean: 10, face: right, mood: happy, hands: {r: [200, 290], l: [90, 340]}, feet: {l: [100, 468], r: [160, 468]}, scarf: red}
+  - {type: stone, at: [500, 160], r: 14}
+  - {type: dashes, pts: [[205, 285], [350, 120], [490, 160]], w: 3}
+  - {type: motion, at: [440, 140], ang: 200, n: 3, len: 20, gap: 10}

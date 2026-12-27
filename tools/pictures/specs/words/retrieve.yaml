@@ -1,0 +1,11 @@
+id: retrieve
+kind: word
+chain: 扔出去的东西又叼回来 → 取回；检索
+idea: 人扔出的木棍被狗叼着跑回来，虚线去而复返
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: happy, hands: {r: [200, 320], l: [110, 340]}, feet: {l: [108.0, 466], r: [152.0, 466]}, scarf: red}
+  - {type: b98_dog, at: [330, 420], flip: true}
+  - {type: log, at: [255, 405], scale: 0.3}
+  - {type: dashes, pts: [[200, 300], [360, 160], [500, 300]], w: 3, head: 12}
+  - {type: bold_arrow, pts: [[500, 340], [480, 260], [400, 240], [320, 300]], width: 14, col: red}

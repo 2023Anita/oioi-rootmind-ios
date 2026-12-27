@@ -1,0 +1,10 @@
+id: operator
+kind: word
+root: oper
+chain: 操作的人 → 操作员
+idea: 红围巾的人坐在机器前，手按着按钮和操纵杆
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: chair, at: [150, 410], flip: false}
+  - {type: person, name: p, hip: [156, 380], face: right, mood: calm, hands: {r: [300, 360]}, feet: {l: [214, 466], r: [230, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: lever, at: [370, 380], scale: 1.6}

@@ -1,0 +1,13 @@
+id: faculty
+kind: word
+root: fac
+chain: 做事的本事 → 才能 → 能教书的一群人 → 全体教员
+idea: 黑板前站着三位老师，一个拿书，一个拿笔
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: board, at: [300, 200], scale: 1.6}
+  - {type: person, hip: [170, 376], face: right, mood: happy, hands: {l: [140, 400], r: [220, 320]}, feet: {l: [140, 482], r: [200, 482]}, scarf: red, scale: 0.85}
+  - {type: person, hip: [300, 376], face: front, mood: calm, hands: {l: [266, 416], r: [334, 416]}, feet: {l: [270, 482], r: [330, 482]}, scale: 0.85}
+  - {type: person, hip: [430, 376], face: left, mood: happy, hands: {l: [380, 320], r: [460, 400]}, feet: {l: [400, 482], r: [460, 482]}, scale: 0.85}
+  - {type: book, at: [225, 315], scale: 0.5}
+  - {type: pen, at: [375, 310], scale: 0.6, ang: -30}

@@ -1,0 +1,11 @@
+id: recipient
+kind: word
+root: cept
+chain: 接受东西的人 → 接受者
+idea: 一只手把信递过来，红围巾的人双手接住
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hand, at: [140, 290], scale: 0.8, ang: 90, sleeve: true}
+  - {type: envelope, at: [210, 290], scale: 0.6}
+  - {type: person, name: p, hip: [340, 358], face: left, mood: happy, hands: {l: [240, 300], r: [250, 310]}, feet: {l: [314, 466], r: [366, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[120, 180], [260, 200]], width: 12, col: red}

@@ -1,0 +1,12 @@
+id: tendency
+kind: word
+root: tend
+chain: 总伸向同一边 → 倾向
+idea: 一排小苗都歪向同一边的太阳
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: sun, at: [480, 120], scale: 0.9}
+  - {type: sprout, at: [120, 425], scale: 1.0, stage: 2, seed: false}
+  - {type: sprout, at: [230, 425], scale: 1.0, stage: 2, seed: false}
+  - {type: sprout, at: [340, 425], scale: 1.0, stage: 2, seed: false}
+  - {type: arrow, pts: [[200, 260], [320, 200]], col: red, w: 5}

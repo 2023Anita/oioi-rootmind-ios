@@ -1,0 +1,12 @@
+id: tragic
+kind: word
+chain: 相爱的人被硬生生拆散 → 悲剧的；悲惨的
+idea: 两人隔着一道裂开的地缝伸手却够不着，中间一颗碎成两半的心
+items:
+  - {type: poly, pts: [[40, 380], [270, 380], [250, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[330, 380], [560, 380], [560, 560], [350, 560]], fill: gold}
+  - {type: person, name: a, hip: [180, 270], face: right, mood: sad, hands: {r: [260, 240], l: [150, 290]}, feet: {l: [150, 376], r: [210, 376]}, scarf: red}
+  - {type: person, name: b, hip: [420, 270], face: left, mood: sad, hair: long, hands: {l: [340, 240], r: [450, 290]}, feet: {l: [390, 376], r: [450, 376]}}
+  - {type: poly, pts: [[270, 110], [296, 130], [286, 150], [298, 170], [290, 200], [250, 160], [250, 120]], fill: red}
+  - {type: poly, pts: [[310, 110], [304, 130], [314, 150], [302, 170], [310, 200], [350, 160], [350, 120]], fill: red}
+  - {type: cloud, at: [470, 80], scale: 0.6, rain: true, dark: true}

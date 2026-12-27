@@ -1,0 +1,9 @@
+id: clarity
+kind: word
+root: clar
+chain: 清楚明亮 → 清晰
+idea: 眼睛透过放大镜，看到的花纹格外清楚
+items:
+  - {type: eye_small, at: [140, 300], scale: 1.6}
+  - {type: magnifier, at: [320, 300], scale: 1.6}
+  - {type: flower, at: [480, 320]}

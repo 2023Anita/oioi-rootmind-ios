@@ -1,0 +1,12 @@
+id: intervene
+kind: word
+root: ven
+chain: 来到中间 → 插手 → 干预；介入
+idea: 一只手从上面伸下来，压住正在上涨的价格箭头
+items:
+  - {type: poly, pts: [[100, 470], [180, 470], [180, 380], [100, 380]], fill: gold, opacity: 0.5}
+  - {type: poly, pts: [[220, 470], [300, 470], [300, 300], [220, 300]], fill: gold, opacity: 0.5}
+  - {type: poly, pts: [[340, 470], [420, 470], [420, 220], [340, 220]], fill: red, opacity: 0.5}
+  - {type: hand, at: [380, 140], ang: 180}
+  - {type: arrow, pts: [[380, 200], [380, 240]], col: ink, w: 5}
+  - {type: line, pts: [[60, 470], [540, 470]], w: 4}

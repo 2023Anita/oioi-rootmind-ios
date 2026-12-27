@@ -1,0 +1,11 @@
+id: duty
+kind: word
+root: deb
+chain: 欠下该做的事 → 责任；义务；关税
+idea: 月亮下，守卫拿着长矛一直站在门口
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moon, at: [460, 110], scale: 0.7}
+  - {type: door, at: [300, 200], size: [130, 270], open: 0.0}
+  - {type: person, name: p, hip: [200, 358], face: right, mood: calm, hands: {r: [250, 300]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
+  - {type: spear, at: [255, 300], scale: 1.2, ang: -85}

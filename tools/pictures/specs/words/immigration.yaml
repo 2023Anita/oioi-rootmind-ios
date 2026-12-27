@@ -1,0 +1,12 @@
+id: immigration
+kind: word
+root: migr
+chain: 迁入 → 外来人入境 → 移民（迁入）
+idea: 一队人提着行李越过边境的栅栏，走进右边的城市
+items:
+  - {type: fence, at: [300, 440], scale: 1.4, n: 3}
+  - {type: city, at: [480, 420]}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 30], [180, 30]]}
+  - {type: person, name: a, hip: [110, 396], face: right, mood: calm, scale: 0.7, feet: {l: [95, 466], r: [125, 466]}}
+  - {type: person, name: p, hip: [190, 396], face: right, mood: happy, scale: 0.7, feet: {l: [175, 466], r: [205, 466]}, scarf: red}
+  - {type: arrow, pts: [[220, 300], [400, 300]], col: red, w: 5}

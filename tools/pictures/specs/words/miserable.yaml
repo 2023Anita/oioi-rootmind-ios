@@ -1,0 +1,12 @@
+id: miserable
+kind: word
+root: miser
+chain: 可怜的 → 又冷又苦 → 悲惨的；痛苦的
+idea: 雨中一个人撑着破伞，伞被风吹翻，人低头哭
+items:
+  - {type: cloud, at: [250, 110], scale: 1.3, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: sad, hands: {r: [350, 250]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: umbrella, at: [380, 200], scale: 0.9, ang: 150}
+  - {type: motion, at: [470, 200], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: drops, pts: [[320, 240]], scale: 0.2}

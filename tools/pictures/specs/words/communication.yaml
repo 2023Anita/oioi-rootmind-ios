@@ -1,0 +1,13 @@
+id: communication
+kind: word
+root: mun
+chain: 使共有 → 你来我往 → 交流；通讯
+idea: 两个人面对面，各自的话泡互相传过去，红箭头来回
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, hands: {r: [200, 320]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: person, name: q, hip: [450, 364], face: left, mood: happy, hands: {l: [400, 320]}, feet: {l: [428, 466], r: [472, 466]}}
+  - {type: bubble, at: [230, 170], rx: 60, ry: 40, kind: speech, tail: [180, 230], fill: gold, dots: [[215, 170], [245, 170]]}
+  - {type: bubble, at: [370, 200], rx: 60, ry: 40, kind: speech, tail: [420, 250], fill: gold, dots: [[355, 200], [385, 200]]}
+  - {type: arrow, pts: [[270, 120], [340, 120]], col: red, w: 5}
+  - {type: arrow, pts: [[330, 260], [260, 260]], col: red, w: 5}

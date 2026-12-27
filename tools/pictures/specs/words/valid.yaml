@@ -1,0 +1,8 @@
+id: valid
+kind: word
+root: val
+chain: 有力量的 → 站得住的 → 有效的
+idea: 盖了印的证件挂着红勾，一推门就能通行
+items:
+  - {type: paper, at: [240, 300], scale: 1.6, lines: 3, seal: true}
+  - {type: line, pts: [[364, 200], [389.2, 225.2], [436, 171.2]], w: 9, col: red, smooth: false}

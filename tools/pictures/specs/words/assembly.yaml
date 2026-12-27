@@ -1,0 +1,10 @@
+id: assembly
+kind: word
+root: simil
+chain: 聚到一起 → 集会；装配；议会
+idea: 一个人站在台上，下面坐满了人在听
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [220, 330], size: [160, 30], depth: 8, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [300, 245], face: right, mood: happy, scale: 0.8, feet: {l: [285.6, 326], r: [314.4, 326]}, hands: {r: [350, 220]}, scarf: red}
+  - {type: crowd, at: [300, 436], scale: 1.2, n: 8, rows: 2, gap: 60}

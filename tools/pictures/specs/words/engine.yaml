@@ -1,0 +1,13 @@
+id: engine
+kind: word
+root: gen
+chain: 内在的巧思 → 精巧的动力装置 → 发动机
+idea: 一台机器里齿轮转动，冒着烟带动轮子
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: box, at: [140, 260], size: [260, 160], depth: 26, faces: {front: ink, top: ink}, opacity: {front: 0.2, top: 0.2}}
+  - {type: gear, at: [220, 330], scale: 1.0}
+  - {type: gear, at: [310, 360], scale: 0.8, col: red}
+  - {type: wheel, at: [450, 400], scale: 1.0, spin: true}
+  - {type: line, pts: [[400, 360], [440, 390]], w: 5}
+  - {type: cloud, at: [200, 180], scale: 0.6}

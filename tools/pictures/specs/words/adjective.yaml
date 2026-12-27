@@ -1,0 +1,9 @@
+id: adjective
+kind: word
+chain: 给东西加上颜色样子的描述 → 形容词
+idea: 一辆白车，刷子刷上一道红色，旁边加了星星
+items:
+  - {type: cart, at: [160, 330], size: [220, 110]}
+  - {type: brush, at: [420, 300], ang: -30}
+  - {type: wash, pts: [[200, 340], [360, 340], [360, 380], [200, 380]], col: red, opacity: 0.7}
+  - {type: star, at: [260, 260], r: 16, col: gold}

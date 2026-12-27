@@ -1,0 +1,10 @@
+id: frank
+kind: word
+chain: 有话直说，敞开说清楚 → 坦率的
+idea: 医生摊开双手，面对病人直接讲，讲话气泡里是一张图表
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: d, hip: [200, 356], face: right, mood: calm, hands: {r: [260, 330], l: [140, 330]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: person, name: q, hip: [440, 370], face: left, mood: think, scale: 0.9, feet: {l: [425, 466], r: [455, 466]}}
+  - {type: bubble, at: [320, 150], rx: 90, ry: 60, kind: speech, tail: [230, 220], fill: gold}
+  - {type: b96_graph, at: [320, 150], scale: 0.6, kind: up}

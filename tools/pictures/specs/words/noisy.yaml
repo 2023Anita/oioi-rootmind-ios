@@ -1,0 +1,10 @@
+id: noisy
+kind: word
+chain: 头顶飞机轰鸣，捂住耳朵 → 吵闹的
+idea: 一架大飞机低低飞过，地上的人皱眉捂住两耳
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [470, 468], scale: 0.9}
+  - {type: paper_plane, at: [300, 130], scale: 2.0, ang: -5}
+  - {type: sound, at: [300, 190], ang: 90, span: 70, n: 4}
+  - {type: person, name: p, hip: [220, 360], face: front, mood: angry, hands: {l: [196, 236], r: [244, 236]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red}

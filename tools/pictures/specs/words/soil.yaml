@@ -1,0 +1,13 @@
+id: soil
+kind: word
+chain: 河谷里黑黑的肥土长菜 → 土壤
+idea: 地面剖开，上层是深色肥土、下层浅色，土里冒出菜苗，铲子插在土里
+items:
+  - {type: poly, pts: [[60, 300], [540, 300], [540, 500], [60, 500]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[60, 300], [540, 300], [540, 390], [60, 390]], fill: ink, opacity: 0.35}
+  - {type: sprout, at: [160, 250], scale: 0.8, stage: 2}
+  - {type: sprout, at: [300, 250], scale: 0.8, stage: 2}
+  - {type: sprout, at: [440, 250], scale: 0.8, stage: 1}
+  - {type: shovel, at: [500, 260], scale: 1.0, ang: 15}
+  - {type: stone, at: [200, 450], r: 14, col: ink}
+  - {type: stone, at: [380, 470], r: 10, col: ink}

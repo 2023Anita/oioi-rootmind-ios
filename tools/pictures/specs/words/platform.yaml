@@ -1,0 +1,11 @@
+id: platform
+kind: word
+root: form
+chain: 平的形状 → 高出来的平台 → 平台；讲台
+idea: 一块高起的平台，人站在上面讲话，台下有听众
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [120, 330], size: [250, 140], depth: 22, faces: {front: gold, top: gold}}
+  - {type: person, hip: [240, 224], face: right, mood: happy, hands: {l: [210, 260], r: [300, 180]}, feet: {l: [220, 330], r: [260, 330]}, scarf: red}
+  - {type: crowd, at: [470, 430], scale: 1.6, n: 2, rows: 1}
+  - {type: line, pts: [[120, 316], [370, 316]], w: 5, col: red}

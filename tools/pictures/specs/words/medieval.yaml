@@ -1,0 +1,12 @@
+id: medieval
+kind: word
+root: medi
+chain: 中间那段时代 → 城堡和骑士的年代 → 中世纪的
+idea: 一座城堡，前面戴头盔、拿盾和长矛的骑士
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[370, 120]]}
+  - {type: castle, at: [370, 360], scale: 1.8}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: calm, hands: {l: [170, 340], r: [200, 280]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: helmet, at: [150, 250], scale: 0.4}
+  - {type: shield, at: [190, 350], scale: 0.5}
+  - {type: spear, at: [207, 239], scale: 0.7, ang: -80}

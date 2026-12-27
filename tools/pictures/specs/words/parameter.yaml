@@ -1,0 +1,10 @@
+id: parameter
+kind: word
+root: meter
+chain: 旁边的尺度 → 设定的数值 → 参数；界限
+idea: 一台机器旁边挂着几把尺和一只温度计，旋钮各有刻度
+items:
+  - {type: lever, at: [260, 330], scale: 2.2}
+  - {type: thermometer, at: [440, 300], level: 0.5}
+  - {type: ruler, at: [440, 450], scale: 0.8}
+  - {type: clock, at: [100, 200], scale: 0.5}

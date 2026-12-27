@@ -1,0 +1,12 @@
+id: commander
+kind: word
+root: mand
+chain: 下命令的人 → 指挥官
+idea: 戴帽子的红围巾指挥官举剑指向前方，后面一排小兵
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: shout, hands: {l: [160, 370], r: [260, 230]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red, hat: red}
+  - {type: sword, at: [291, 212], scale: 0.9, ang: -30}
+  - {type: person, name: a, hip: [400, 406], face: right, mood: calm, scale: 0.6, feet: {l: [387, 466], r: [413, 466]}}
+  - {type: person, name: b, hip: [470, 406], face: right, mood: calm, scale: 0.6, feet: {l: [457, 466], r: [483, 466]}}
+  - {type: person, name: c, hip: [540, 406], face: right, mood: calm, scale: 0.6, feet: {l: [527, 466], r: [553, 466]}}

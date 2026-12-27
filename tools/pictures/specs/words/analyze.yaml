@@ -1,0 +1,13 @@
+id: analyze
+kind: word
+root: lys
+chain: 彻底拆成小块 → 逐个研究 → 分析
+idea: 两只手把一摞积木往两边掰开，小块散落
+items:
+  - {type: blocks, at: [250, 380], size: [50, 40], cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0.5, 2]], cols: [gold, ink]}
+  - {type: hand, at: [180, 320], scale: 1.0, ang: -80, curl: 0.5}
+  - {type: hand, at: [420, 320], scale: 1.0, ang: 80, flip: true, curl: 0.5}
+  - {type: arrow, pts: [[170, 430], [90, 450]], col: red, w: 5}
+  - {type: arrow, pts: [[430, 430], [510, 450]], col: red, w: 5}
+  - {type: blocks, at: [100, 520], size: [30, 26], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: blocks, at: [470, 520], size: [30, 26], cells: [[0, 0]], cols: [red]}

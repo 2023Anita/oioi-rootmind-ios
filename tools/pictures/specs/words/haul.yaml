@@ -1,0 +1,11 @@
+id: haul
+kind: word
+chain: 用力拖着重物走 → 拖运；一次捕获量
+idea: 一头牛低头拉着绳子，绳后拖着一块巨石在地上滑
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 80], [130, 90]]}
+  - {type: stone, at: [130, 410], r: 70, col: gold}
+  - {type: ox, at: [420, 400], scale: 1.6, ang: 5}
+  - {type: rope, pts: [[200, 400], [300, 390], [350, 380]], thick: 7}
+  - {type: effort, at: [500, 360], r: 50, angles: [-60, -20, 20], len: 14}
+  - {type: motion, at: [60, 360], ang: 180, n: 2, len: 20, gap: 12}

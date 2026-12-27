@@ -1,0 +1,13 @@
+id: atom
+kind: word
+root: tom
+chain: 不能再切开的 → 最小的一粒 → 原子
+idea: 刀砍向一颗小球被弹开，球周围有电子绕着转
+items:
+  - {type: ball, at: [300, 320], r: 34, col: red}
+  - {type: orbit, at: [300, 320], rx: 150, ry: 60, a0: 0, a1: 360}
+  - {type: ball, at: [450, 320], r: 10, col: sky}
+  - {type: ball, at: [180, 290], r: 10, col: sky}
+  - {type: knife, at: [300, 150], ang: 90}
+  - {type: line, pts: [[368, 148], [412, 192]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[412, 148], [368, 192]], w: 8, col: red, smooth: false}

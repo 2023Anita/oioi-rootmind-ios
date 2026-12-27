@@ -1,0 +1,11 @@
+id: caution
+kind: word
+root: caut
+chain: 小心 → 提醒别冒失 → 谨慎；警告
+idea: 红围巾的人伸手拦住另一个人，前面是个大坑
+items:
+  - {type: ground, y: 470, x: [40, 340]}
+  - {type: hole, at: [430, 470], scale: 1.4}
+  - {type: person, name: p, hip: [260, 358], face: left, mood: calm, hands: {l: [200, 270], r: [300, 330]}, feet: {l: [234, 466], r: [286, 466]}, scarf: red}
+  - {type: person, name: p, hip: [120, 369], face: right, mood: surprise, scale: 0.9, feet: {l: [97, 466], r: [143, 466]}}
+  - {type: effort, at: [240, 260], r: 40, angles: [-150, -90, -30], len: 14, col: red}

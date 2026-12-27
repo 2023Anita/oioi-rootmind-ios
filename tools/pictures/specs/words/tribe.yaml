@@ -1,0 +1,12 @@
+id: tribe
+kind: word
+root: tribut
+chain: 分到同一份地的一群人 → 部落
+idea: 一群人围坐在帐篷边的火堆旁
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
+  - {type: tent, at: [130, 380], scale: 1.4}
+  - {type: fire, at: [330, 430], scale: 0.8}
+  - {type: person, name: a, hip: [250, 420], face: right, mood: happy, scale: 0.75, feet: {l: [290, 466], r: [300, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: person, name: b, hip: [420, 420], face: left, mood: happy, scale: 0.75, feet: {l: [380, 466], r: [370, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: person, name: c, hip: [500, 402], face: left, mood: happy, scale: 0.6, feet: {l: [487, 466], r: [513, 466]}}

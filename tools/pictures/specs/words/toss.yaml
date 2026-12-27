@@ -1,0 +1,9 @@
+id: toss
+kind: word
+chain: 拇指一弹，硬币翻着飞起来 → 抛；扔
+idea: 一只手把硬币往上一弹，硬币翻着飞上去
+items:
+  - {type: hand, at: [300, 430], scale: 1.0, ang: 0}
+  - {type: coin_face, at: [300, 150], scale: 0.9}
+  - {type: dashes, pts: [[300, 370], [300, 210]], w: 3, head: 14}
+  - {type: orbit, at: [300, 150], rx: 70, ry: 30, a0: 0, a1: 300, col: red}

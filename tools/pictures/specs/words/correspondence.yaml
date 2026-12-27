@@ -1,0 +1,12 @@
+id: correspondence
+kind: word
+root: spond
+chain: 来来往往的信 → 通信；一致
+idea: 一大摞捆好的信件，旁边一支笔和一个打开的信封
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: blocks, at: [120, 460], size: [180, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [paper, gold]}
+  - {type: line, pts: [[210, 300], [210, 460]], w: 5, col: red}
+  - {type: envelope, at: [430, 400]}
+  - {type: paper, at: [430, 300], scale: 0.8, lines: 3}
+  - {type: pen, at: [520, 380], scale: 0.6, ang: 30}

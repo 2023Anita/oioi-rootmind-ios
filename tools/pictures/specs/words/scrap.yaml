@@ -1,0 +1,13 @@
+id: scrap
+kind: word
+chain: 旧车压扁成一堆废铁 → 碎片；废料；废弃
+idea: 吊车上的大磁铁吸起一块废铁，下面堆着破轮子和铁片
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[100, 466], [100, 80], [380, 80]], w: 8, smooth: false}
+  - {type: line, pts: [[380, 80], [380, 160]], w: 3}
+  - {type: b98_magnet, at: [380, 200], scale: 0.9, ang: 180}
+  - {type: poly, pts: [[350, 250], [410, 246], [404, 270], [356, 274]], fill: ink, opacity: 0.4}
+  - {type: pile, at: [380, 440], scale: 1.0, rows: 3, r: 18}
+  - {type: wheel, at: [250, 430], scale: 0.5}
+  - {type: poly, pts: [[470, 466], [520, 420], [550, 466]], fill: ink, opacity: 0.3}

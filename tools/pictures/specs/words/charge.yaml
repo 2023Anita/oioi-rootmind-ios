@@ -1,0 +1,10 @@
+id: charge
+kind: word
+root: carr
+chain: 往车里装 → 装进去 → 充电；收费
+idea: 一节电池旁有插头，闪电沿红箭头被装进电池
+items:
+  - {type: box, at: [260, 280], size: [200, 120], depth: 30, faces: {front: gold}}
+  - {type: bolt, at: [360, 340], scale: 0.6}
+  - {type: bold_arrow, pts: [[80, 340], [240, 340]], width: 18, col: red}
+  - {type: bolt, at: [120, 260], scale: 0.4}

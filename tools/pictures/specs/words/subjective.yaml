@@ -1,0 +1,13 @@
+id: subjective
+kind: word
+root: ject
+chain: 从属于人自己的 → 带着自己的眼光 → 主观的
+idea: 人戴着红色眼镜看一个金球，他眼里看到的是红球
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45]]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: calm, hands: {l: [130, 400], r: [180, 400]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: ringshape, at: [180, 236], r: 14, fill: red, opacity: 0.6}
+  - {type: sight, from: '@p.head', to: [420, 400], spread: 12, opacity: 0.2}
+  - {type: ball, at: [420, 410], r: 34, col: gold}
+  - {type: bubble, at: [330, 140], rx: 60, ry: 44, kind: thought, fill: gold, tail: [210, 200]}
+  - {type: ball, at: [330, 140], r: 22, col: red}

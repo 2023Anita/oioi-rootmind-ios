@@ -1,0 +1,13 @@
+id: statement
+kind: word
+root: sist
+chain: 站出来立下的话 → 声明；陈述
+idea: 人站在木箱上对大家说话，话泡里几行字
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [190, 380], size: [120, 90], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [250, 274], face: right, mood: shout, feet: {l: [232.0, 376], r: [268.0, 376]}, hands: {r: [310, 260]}, scarf: red}
+  - {type: bubble, at: [410, 150], rx: 100, ry: 60, kind: speech, fill: paper, tail: [320, 220]}
+  - {type: line, pts: [[350, 140], [470, 140]], w: 4, col: ink}
+  - {type: line, pts: [[350, 165], [450, 165]], w: 4, col: ink}
+  - {type: crowd, at: [450, 436], scale: 0.8, n: 3, rows: 1, gap: 60}

@@ -1,0 +1,7 @@
+id: fairly
+kind: word
+chain: 两份分得一样多 → 公平地；相当
+idea: 天平两边各放一样大的面包，稳稳持平
+items:
+  - {type: scale, at: [300, 200], arm: 160, tilt: 0, height: 270, left: {type: bread, scale: 0.6, false: [0, -18]}, right: {type: bread, scale: 0.6, false: [0, -18]}}
+  - {type: b96_check, at: [300, 110], scale: 0.9}

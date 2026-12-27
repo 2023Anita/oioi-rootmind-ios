@@ -1,0 +1,15 @@
+id: photograph
+kind: word
+root: graph
+chain: 用光来画 → 光把景物印下来 → 照片；拍照
+idea: 太阳光照在山和树上，光线落到人手里举着的相框里，相框里是同样的山
+items:
+  - {type: sun, at: [110, 110], scale: 0.9}
+  - {type: mountain, at: [190, 380], scale: 1.4}
+  - {type: tree, at: [300, 400], scale: 0.8}
+  - {type: arrow, pts: [[160, 160], [240, 300]], col: red, w: 4}
+  - {type: arrow, pts: [[170, 130], [420, 230]], col: red, w: 4}
+  - {type: poly, pts: [[380, 200], [520, 200], [520, 310], [380, 310]], fill: paper}
+  - {type: line, pts: [[380, 200], [520, 200], [520, 310], [380, 310], [380, 200]], w: 5, smooth: false}
+  - {type: mountain, at: [450, 280], scale: 0.6}
+  - {type: hand, at: [450, 380], scale: 0.9}

@@ -1,0 +1,12 @@
+id: central
+kind: word
+root: centr
+chain: 在中心的 → 中心的；核心的
+idea: 一圈圈同心圆，正中心一颗红点，四周箭头都指向它
+items:
+  - {type: ringshape, at: [300, 300], r: 220}
+  - {type: ringshape, at: [300, 300], r: 140}
+  - {type: ball, at: [300, 300], r: 30, col: red}
+  - {type: bold_arrow, pts: [[300, 70], [300, 230]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[80, 300], [230, 300]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[520, 300], [370, 300]], width: 12, col: red}

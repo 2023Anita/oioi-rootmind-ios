@@ -1,0 +1,15 @@
+id: perspective
+kind: word
+root: spect
+chain: 看穿过去 → 从一个角度看 → 视角；透视法
+idea: 一只眼睛望向一条笔直的路，两边的线条汇到远处一点
+items:
+  - {type: path, near: [140, 460, 560], far: [300, 220]}
+  - {type: line, pts: [[40, 220], [560, 220]], w: 3, col: ink}
+  - {type: tree, at: [120, 300], scale: 0.9}
+  - {type: tree, at: [480, 300], scale: 0.9}
+  - {type: tree, at: [250, 230], scale: 0.3}
+  - {type: tree, at: [350, 230], scale: 0.3}
+  - {type: eye, at: [300, 110], size: 70, look: [0, 0.6]}
+  - {type: dashes, pts: [[40, 560], [300, 220]], w: 3, col: red}
+  - {type: dashes, pts: [[560, 560], [300, 220]], w: 3, col: red}

@@ -1,0 +1,11 @@
+id: predictable
+kind: word
+root: dict
+chain: 能预先说中的 → 可预测的
+idea: 球顺着虚线画好的路滚下坡，正好落进洞里
+items:
+  - {type: poly, pts: [[40, 200], [40, 470], [480, 470]], fill: gold}
+  - {type: dashes, pts: [[90, 230], [300, 360], [480, 460]], w: 3, head: 12}
+  - {type: ball, at: [90, 210], r: 22, col: red}
+  - {type: hole, at: [500, 470], scale: 0.6}
+  - {type: star, at: [500, 380], r: 16, col: gold}

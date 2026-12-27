@@ -1,0 +1,13 @@
+id: automobile
+kind: word
+root: mov
+chain: 自己会动的 → 汽车
+idea: 一辆小汽车自己往前开，后面有速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[220, 430], [440, 430], [440, 370], [380, 370], [350, 320], [260, 320], [240, 370], [220, 370]], fill: red, opacity: 0.6}
+  - {type: line, pts: [[220, 430], [440, 430], [440, 370], [380, 370], [350, 320], [260, 320], [240, 370], [220, 370], [220, 430]], w: 4, smooth: false}
+  - {type: wheel, at: [270, 440], scale: 0.6}
+  - {type: wheel, at: [390, 440], scale: 0.6}
+  - {type: motion, at: [190, 380], ang: 180, n: 3, len: 40, gap: 14}
+  - {type: arrow, pts: [[460, 280], [540, 280]], col: red, w: 5}

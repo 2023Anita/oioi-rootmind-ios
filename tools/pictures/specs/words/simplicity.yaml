@@ -1,0 +1,11 @@
+id: simplicity
+kind: word
+root: plic
+chain: 只折一层 → 简单；朴素
+idea: 一张只折了一次的白纸和一只朴素的杯子，干干净净
+items:
+  - {type: poly, pts: [[140, 190], [230, 190], [230, 410], [140, 410]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[230, 190], [230, 410], [270, 390], [276, 170]], fill: gold, opacity: 0.45}
+  - {type: dashes, pts: [[230, 182], [230, 418]], w: 3, col: red}
+  - {type: cup, at: [450, 340]}
+  - {type: ground, y: 420, x: [330, 560]}

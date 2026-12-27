@@ -1,0 +1,14 @@
+id: wildlife
+kind: word
+chain: 林子里自由生活的动物 → 野生动物
+idea: 森林里猫头鹰在树上，狼在树下，鸟在天上，老鼠在草里
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [150, 300], scale: 1.8}
+  - {type: tree, at: [460, 320], scale: 1.5}
+  - {type: owl, at: [150, 240], scale: 0.5}
+  - {type: wolf, at: [310, 430], scale: 1.0}
+  - {type: bird, at: [320, 120], scale: 0.8}
+  - {type: bird, at: [400, 160], scale: 0.6}
+  - {type: mouse, at: [500, 455], scale: 0.5}
+  - {type: grass, at: [470, 460], n: 5}

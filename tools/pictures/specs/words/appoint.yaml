@@ -1,0 +1,11 @@
+id: appoint
+kind: word
+root: punct
+chain: 用手点到某人 → 任命；约定
+idea: 一只大手从上方指向人群中的一人，那人头上一颗金星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [300, 436], n: 5, rows: 1, gap: 90}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: surprise, feet: {l: [282.0, 466], r: [318.0, 466]}, scarf: red}
+  - {type: hand, at: [300, 96], scale: 0.8, ang: 180}
+  - {type: star, at: [360, 200], r: 18, col: gold}

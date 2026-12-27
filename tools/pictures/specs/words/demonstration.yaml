@@ -1,0 +1,14 @@
+id: demonstration
+kind: word
+root: mon
+chain: 指给大家看 → 当众展示 → 示范；示威
+idea: 一群人举着旗子往前走，领头的人拿着喇叭喊
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: shout, hands: {r: [220, 250]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: megaphone, at: [238, 250], scale: 0.6}
+  - {type: person, name: a, hip: [300, 385], face: right, mood: shout, scale: 0.8, hands: {r: [330, 240]}, feet: {l: [282, 466], r: [318, 466]}}
+  - {type: flag, at: [350, 230], scale: 0.7}
+  - {type: person, name: b, hip: [420, 385], face: right, mood: shout, scale: 0.8, hands: {r: [450, 240]}, feet: {l: [402, 466], r: [438, 466]}}
+  - {type: flag, at: [470, 230], scale: 0.7}
+  - {type: arrow, pts: [[200, 130], [400, 130]], col: red, w: 5}

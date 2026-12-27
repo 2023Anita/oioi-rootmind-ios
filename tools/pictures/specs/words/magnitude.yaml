@@ -1,0 +1,11 @@
+id: magnitude
+kind: word
+root: mag
+chain: 大的程度 → 有多大 → 量级；震级
+idea: 大地裂开晃动，一圈圈波纹由小到大扩散，小房子在晃
+items:
+  - {type: ground, y: 440, x: [40, 560], shadows: [[300, 60]]}
+  - {type: house, at: [300, 440], scale: 0.8}
+  - {type: effort, at: [300, 380], r: 100, angles: [-170, -130, -50, -10], len: 18}
+  - {type: orbit, at: [300, 440], rx: 150, ry: 40, a0: 180, a1: 360, col: red}
+  - {type: orbit, at: [300, 440], rx: 230, ry: 60, a0: 180, a1: 360, col: red}

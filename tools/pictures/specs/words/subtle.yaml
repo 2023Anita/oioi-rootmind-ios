@@ -1,0 +1,13 @@
+id: subtle
+kind: word
+chain: 颜色只深了一丁点 → 细看才分得出 → 微妙的；细微的
+idea: 画家对着晨光作画，画板下两块颜色几乎一样，放大镜才看出差别
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: sun, at: [520, 100], scale: 0.5, half: true}
+  - {type: easel, at: [340, 300], scale: 2.0}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: think, hands: {r: [240, 280], l: [190, 360]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: brush, at: '@p.hand_r+[8,-20]', scale: 0.6, ang: 30}
+  - {type: wash, pts: [[300, 430], [350, 430], [350, 465], [300, 465]], col: gold, opacity: 0.55}
+  - {type: wash, pts: [[370, 430], [420, 430], [420, 465], [370, 465]], col: gold, opacity: 0.68}
+  - {type: magnifier, at: [480, 420], scale: 0.7}

@@ -1,0 +1,11 @@
+id: debt
+kind: word
+root: deb
+chain: 欠下的钱 → 债务
+idea: 人腿上拴着铁链，另一头拴着一个沉甸甸的钱袋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 358], lean: 10, face: right, mood: sad, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
+  - {type: chain, at: [0, 0], a: [230, 460], b: [380, 440], n: 6}
+  - {type: moneybag, at: [420, 400]}
+  - {type: bold_arrow, pts: [[420, 200], [420, 300]], width: 14, col: red}

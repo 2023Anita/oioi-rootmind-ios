@@ -1,0 +1,9 @@
+id: championship
+kind: word
+root: camp
+chain: 战场上争头名 → 锦标赛
+idea: 三级领奖台，最高一级上放着奖杯
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [150, 470], size: [100, 60], cells: [[0, 0], [1, 0], [1, 1], [2, 0]], cols: [gold, red]}
+  - {type: trophy, at: [300, 300], scale: 0.9}

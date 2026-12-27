@@ -1,0 +1,9 @@
+id: tube
+kind: word
+chain: 细长的玻璃管里加热液体 → 管；管道
+idea: 试管夹在架上，下面一盏小火加热，液体冒泡
+items:
+  - {type: b96_tube, at: [300, 270], scale: 2.6, ang: 20, level: 0.45}
+  - {type: candle, at: [330, 450], scale: 0.9}
+  - {type: ringshape, at: [300, 180], r: 8}
+  - {type: ringshape, at: [290, 140], r: 6}

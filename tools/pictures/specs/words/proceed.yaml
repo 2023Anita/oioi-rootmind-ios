@@ -1,0 +1,11 @@
+id: proceed
+kind: word
+root: cede
+chain: 继续向前走 → 继续进行
+idea: 人走过路标，脚印接着往前延伸
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: signpost, at: [200, 360]}
+  - {type: footprints, pts: [[60, 500], [360, 500]], n: 6, scale: 0.6, gap: 8}
+  - {type: person, name: p, hip: [400, 358], face: right, mood: calm, hands: {r: [440, 400]}, feet: {l: [374, 466], r: [426, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[440, 230], [550, 230]], width: 16, col: red}

@@ -1,0 +1,9 @@
+id: document
+kind: word
+root: doc
+chain: 教人看的凭据 → 文件；记录
+idea: 一叠盖着红印的文件放在文件夹里
+items:
+  - {type: paper, at: [330, 300], scale: 2.2, lines: 6, seal: true}
+  - {type: paper, at: [270, 330], scale: 2.2, lines: 6}
+  - {type: poly, pts: [[140, 470], [460, 470], [440, 500], [160, 500]], fill: gold}

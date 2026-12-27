@@ -1,0 +1,13 @@
+id: produce
+kind: word
+root: duc
+chain: 向前引出来 → 生产；产生；农产品
+idea: 工厂里一个个箱子沿传送带被送出来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [170, 400], scale: 1.6}
+  - {type: line, pts: [[280, 440], [540, 440]], w: 5}
+  - {type: box, at: [300, 380], size: [50, 50], depth: 16}
+  - {type: box, at: [380, 380], size: [50, 50], depth: 16}
+  - {type: box, at: [460, 380], size: [50, 50], depth: 16}
+  - {type: bold_arrow, pts: [[300, 320], [520, 320]], width: 14, col: red}

@@ -1,0 +1,11 @@
+id: complicate
+kind: word
+root: plic
+chain: 折叠到一起 → 使复杂
+idea: 人把一根直绳打了一个又一个结，越弄越乱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: think, hands: {r: [230, 330]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: rope, pts: [[230, 330], [300, 300], [360, 360], [330, 260], [420, 330], [470, 250], [540, 300]], thick: 5}
+  - {type: knot, at: [380, 310], scale: 0.6}
+  - {type: knot, at: [470, 280], scale: 0.5}

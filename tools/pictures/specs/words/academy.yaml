@@ -1,0 +1,10 @@
+id: academy
+kind: word
+root: academ
+chain: 学园 → 一群人来这里求学 → 学院
+idea: 一排人走进有柱子的学院大楼，红箭头指向门内
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 120]]}
+  - {type: temple, at: [390, 360], scale: 2.2}
+  - {type: crowd, at: [140, 440], scale: 0.96, n: 3, rows: 1}
+  - {type: arrow, pts: [[190, 380], [260, 380]], col: red, w: 5}

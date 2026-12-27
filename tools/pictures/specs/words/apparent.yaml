@@ -1,0 +1,10 @@
+id: apparent
+kind: word
+root: par
+chain: 出现在面前的 → 明显的
+idea: 帘子大开，舞台中央一颗大红球，眼睛一看就看到
+items:
+  - {type: curtain, at: [300, 290], scale: 2.4, open: 0.9}
+  - {type: ball, at: [300, 330], r: 70, col: red}
+  - {type: eye_small, at: [110, 160], scale: 1.4}
+  - {type: dashes, pts: [[150, 180], [250, 280]], w: 3, head: 12}

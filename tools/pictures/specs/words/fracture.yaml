@@ -1,0 +1,10 @@
+id: fracture
+kind: word
+root: frag
+chain: 打破 → 骨头断开 → 骨折；断裂
+idea: 一根骨头从中间断成两截，断口红色锯齿
+items:
+  - {type: bone, at: [190, 300], scale: 1.6, ang: -10}
+  - {type: bone, at: [410, 320], scale: 1.6, ang: 15}
+  - {type: line, pts: [[290, 260], [300, 290], [285, 310], [300, 340]], w: 6, col: red, smooth: false}
+  - {type: bandage, at: [300, 460], scale: 0.8}

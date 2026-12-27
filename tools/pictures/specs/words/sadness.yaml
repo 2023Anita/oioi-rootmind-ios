@@ -1,0 +1,10 @@
+id: sadness
+kind: word
+chain: 好友远去，心里空落落 → 悲伤；难过
+idea: 人站在岸边低头挥手，小船载着朋友远去
+items:
+  - {type: water, y: 360, x: [260, 560], rows: 3, col: sky}
+  - {type: ground, y: 470, x: [40, 260]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: sad, hands: {r: [220, 210], l: [130, 330]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red, look: 15}
+  - {type: boat, at: [460, 330], scale: 0.6}
+  - {type: cloud, at: [300, 120], dark: true}

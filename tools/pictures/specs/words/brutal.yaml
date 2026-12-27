@@ -1,0 +1,14 @@
+id: brutal
+kind: word
+chain: 冷得刺骨毫不留情 → 残忍的；严酷的
+idea: 暴风雪里温度计跌到底，一人被吹得弯腰前行，身上挂满冰
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 470], [40, 470]], col: sky, opacity: 0.25}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: thermometer, at: [480, 250], scale: 1.4, level: 0.02}
+  - {type: person, name: p, hip: [230, 370], lean: -30, face: right, mood: strain, hands: {r: [240, 290], l: [220, 300]}, feet: {l: [200, 466], r: [270, 466]}, scarf: red}
+  - {type: star, at: [100, 130], r: 12, col: sky}
+  - {type: star, at: [200, 100], r: 10, col: sky}
+  - {type: star, at: [330, 160], r: 12, col: sky}
+  - {type: star, at: [140, 250], r: 10, col: sky}
+  - {type: motion, at: [420, 120], ang: 180, n: 4, len: 60, gap: 18}

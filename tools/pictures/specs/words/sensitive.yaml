@@ -1,0 +1,11 @@
+id: sensitive
+kind: word
+root: sent
+chain: 很容易感觉到 → 敏感的
+idea: 一滴小水珠落在人手背上，他就猛地一缩，抖出一圈震动线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40]]}
+  - {type: person, name: p, hip: [260, 364], face: right, mood: surprise, feet: {l: [242.0, 466], r: [278.0, 466]}, hands: {r: [340, 300], l: [230, 360]}, scarf: red}
+  - {type: drop, at: [350, 200], scale: 0.4}
+  - {type: dashes, pts: [[350, 220], [345, 280]], w: 3, col: sky, head: 14}
+  - {type: effort, at: [345, 300], r: 26, angles: [-150, -90, -30, 30, 150], len: 12, col: red}

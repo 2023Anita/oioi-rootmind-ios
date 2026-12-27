@@ -1,0 +1,11 @@
+id: kingdom
+kind: word
+chain: 国王统治的一片国土 → 王国；（生物）界
+idea: 城堡上插着旗，前面站着戴王冠的人，四周是他的田地和村庄
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [300, 280], scale: 1.6}
+  - {type: house, at: [100, 470], scale: 0.6}
+  - {type: house, at: [500, 470], scale: 0.6}
+  - {type: crown, at: [300, 110], scale: 0.9}
+  - {type: orbit, at: [300, 330], rx: 260, ry: 180, a0: 0, a1: 360, col: red}

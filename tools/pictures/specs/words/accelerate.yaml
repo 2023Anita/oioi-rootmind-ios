@@ -1,0 +1,11 @@
+id: accelerate
+kind: word
+root: celer
+chain: 朝着快去 → 加速
+idea: 车从坡上冲下来，速度线一段比一段长
+items:
+  - {type: poly, pts: [[40, 200], [40, 470], [560, 470]], fill: gold}
+  - {type: cart, at: [420, 380], scale: 0.8, ang: 25}
+  - {type: motion, at: [320, 320], ang: 205, n: 3, len: 60, gap: 18}
+  - {type: bold_arrow, pts: [[120, 160], [260, 230]], width: 10, col: red}
+  - {type: bold_arrow, pts: [[280, 160], [500, 260]], width: 20, col: red}

@@ -1,0 +1,13 @@
+id: minimum
+kind: word
+root: min
+chain: 最小的 → 到了底线 → 最小值；最低的
+idea: 一排由高到低的柱子，最矮的一根落到红色底线上
+items:
+  - {type: ground, y: 470, x: [60, 540]}
+  - {type: poly, pts: [[90, 180], [150, 180], [150, 466], [90, 466]], fill: gold}
+  - {type: poly, pts: [[190, 280], [250, 280], [250, 466], [190, 466]], fill: gold}
+  - {type: poly, pts: [[290, 360], [350, 360], [350, 466], [290, 466]], fill: gold}
+  - {type: poly, pts: [[390, 430], [450, 430], [450, 466], [390, 466]], fill: red}
+  - {type: dashes, pts: [[60, 430], [540, 430]], w: 3, col: red}
+  - {type: arrow, pts: [[420, 330], [420, 410]], col: red, w: 5}

@@ -1,0 +1,9 @@
+id: massive
+kind: word
+root: mass
+chain: 一大团的 → 又大又重 → 巨大的
+idea: 一块巨大的石头，旁边红围巾的人只有它脚边那么高
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[350, 170]]}
+  - {type: stone, at: [350, 300], r: 170, col: gold}
+  - {type: person, name: p, hip: [110, 412], face: right, mood: surprise, scale: 0.55, feet: {l: [98, 466], r: [122, 466]}, scarf: red}

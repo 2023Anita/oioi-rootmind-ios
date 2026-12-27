@@ -1,0 +1,10 @@
+id: intermediate
+kind: word
+root: medi
+chain: 处在两头之间 → 不高不低 → 中间的；中级的
+idea: 一段台阶，红围巾的人站在正中间那一级，红箭头指着他
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stairs, at: [300, 366], scale: 1.6, n: 5}
+  - {type: person, name: p, hip: [299, 281], face: right, mood: calm, scale: 0.6, feet: {l: [286, 341], r: [312, 341]}, scarf: red}
+  - {type: arrow, pts: [[300, 140], [300, 200]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: predecessor
+kind: word
+root: cede
+chain: 先走开的人 → 前任；前身
+idea: 前一个人提着箱子先走出门，新来的人站在桌后
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [400, 210], size: [130, 260], open: 0.8}
+  - {type: person, name: p, hip: [470, 358], face: right, mood: calm, hands: {r: [520, 400]}, feet: {l: [444, 466], r: [496, 466]}}
+  - {type: box, at: [140, 370], size: [140, 100], depth: 20}
+  - {type: person, name: p, hip: [210, 280], face: right, mood: calm, scale: 0.8, feet: {l: [189, 366], r: [231, 366]}, scarf: red}
+  - {type: bold_arrow, pts: [[260, 160], [450, 160]], width: 14, col: red}

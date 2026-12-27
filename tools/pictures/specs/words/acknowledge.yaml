@@ -1,0 +1,10 @@
+id: acknowledge
+kind: word
+chain: 站出来点头认下这事 → 承认；致谢
+idea: 人低着头举起一只手，面前纸上有一个大叉，他点头认了
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: sad, look: 20, hands: {r: [250, 200], l: [200, 400]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
+  - {type: paper, at: [420, 290], scale: 1.4}
+  - {type: b96_cross_x, at: [420, 290], scale: 0.9}
+  - {type: motion, at: [270, 190], ang: 90, n: 2, len: 20, gap: 12}

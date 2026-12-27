@@ -1,0 +1,9 @@
+id: characteristic
+kind: word
+root: charact
+chain: 刻在身上的记号 → 一眼认出 → 特征；典型的
+idea: 放大镜对准猫头鹰的大圆眼睛
+items:
+  - {type: owl, at: [260, 330], scale: 2.4}
+  - {type: magnifier, at: [420, 220], scale: 1.4, ang: 30}
+  - {type: star, at: [480, 380], r: 16, col: gold}

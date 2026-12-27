@@ -1,0 +1,8 @@
+id: boulder
+kind: word
+chain: 比人还高的大石头 → 巨石
+idea: 一块巨大的圆石头，旁边的人只到它一半高
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [340, 340], r: 150}
+  - {type: person, name: p, hip: [120, 381], face: right, mood: surprise, scale: 0.8, feet: {l: [102.4, 466], r: [137.6, 466]}, scarf: red, look: -20}

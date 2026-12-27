@@ -1,0 +1,11 @@
+id: uniform
+kind: word
+root: form
+chain: 一个样子 → 大家穿得一样 → 统一的；制服
+idea: 四个人戴着一样的红帽子，站成一排，一模一样
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, hip: [120, 370], face: front, mood: calm, hands: {l: [86, 410], r: [154, 410]}, feet: {l: [90, 476], r: [150, 476]}, scarf: red, hat: red, scale: 0.9}
+  - {type: person, hip: [240, 370], face: front, mood: calm, hands: {l: [206, 410], r: [274, 410]}, feet: {l: [210, 476], r: [270, 476]}, scarf: red, hat: red, scale: 0.9}
+  - {type: person, hip: [360, 370], face: front, mood: calm, hands: {l: [326, 410], r: [394, 410]}, feet: {l: [330, 476], r: [390, 476]}, scarf: red, hat: red, scale: 0.9}
+  - {type: person, hip: [480, 370], face: front, mood: calm, hands: {l: [446, 410], r: [514, 410]}, feet: {l: [450, 476], r: [510, 476]}, scarf: red, hat: red, scale: 0.9}

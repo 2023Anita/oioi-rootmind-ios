@@ -1,0 +1,12 @@
+id: beard
+kind: word
+chain: 下巴上长的长毛 → 胡须
+idea: 一位老人长着一大把垂到胸前的胡子，用红圈圈出
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: profile_head, at: [260, 230], scale: 1.6}
+  - {type: poly, pts: [[300, 290], [350, 290], [360, 360], [330, 440], [300, 380], [280, 320]], fill: paper}
+  - {type: line, pts: [[300, 290], [280, 330], [300, 390], [330, 440], [360, 360], [350, 290]], w: 4}
+  - {type: line, pts: [[315, 320], [325, 390]], w: 2}
+  - {type: line, pts: [[335, 320], [340, 380]], w: 2}
+  - {type: ringshape, at: [320, 360], r: 90, col: red}

@@ -1,0 +1,12 @@
+id: expert
+kind: word
+chain: 这件事最懂的人 → 专家；熟练的
+idea: 戴眼镜的专家指着睡眠表，大家认真听
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: board, at: [400, 230], scale: 1.2}
+  - {type: moon, at: [360, 210], scale: 0.4}
+  - {type: clock, at: [440, 220], scale: 0.4}
+  - {type: person, name: e, hip: [200, 356], face: right, mood: happy, hands: {r: [320, 230]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red, hat: sky}
+  - {type: star, at: [200, 120], r: 22}
+  - {type: crowd, at: [430, 420], scale: 0.9, n: 2}

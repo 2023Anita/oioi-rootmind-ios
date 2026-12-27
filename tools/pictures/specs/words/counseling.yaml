@@ -1,0 +1,11 @@
+id: counseling
+kind: word
+chain: 坐下来倾诉，有人帮你理清 → 咨询；辅导
+idea: 学生把一团乱线交给对面的人，对方帮他理成一根直线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: s, hip: [140, 356], face: right, mood: sad, hands: {r: [210, 300]}, feet: {l: [115, 466], r: [165, 466]}}
+  - {type: knot, at: [240, 290], scale: 0.9}
+  - {type: person, name: c, hip: [460, 356], face: left, mood: happy, hands: {l: [380, 300]}, feet: {l: [440, 466], r: [480, 466]}, scarf: red}
+  - {type: line, pts: [[300, 300], [380, 300]], w: 4, col: red}
+  - {type: heart, at: [300, 150], r: 20}

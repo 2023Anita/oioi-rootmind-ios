@@ -1,0 +1,14 @@
+id: distinctive
+kind: word
+root: stinct
+chain: 能一眼分辨的 → 有特色的
+idea: 一排金色小房子里，有一座红屋顶带旗子的房子特别显眼
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [100, 470], scale: 0.7}
+  - {type: house, at: [210, 470], scale: 0.7}
+  - {type: house, at: [430, 470], scale: 0.7}
+  - {type: house, at: [520, 470], scale: 0.6}
+  - {type: castle, at: [320, 400], scale: 0.6}
+  - {type: flag, at: [340, 260], scale: 0.5}
+  - {type: star, at: [320, 200], r: 16, col: gold}

@@ -1,0 +1,12 @@
+id: minute
+kind: word
+root: min
+chain: 被弄小的 → 小到要用放大镜看 → 微小的
+idea: 放大镜下才看见一粒极小的点，旁边一大一小两个球作对比
+items:
+  - {type: ground, y: 440, x: [60, 540]}
+  - {type: ball, at: [130, 370], r: 66, col: gold}
+  - {type: ball, at: [260, 415], r: 24, col: gold}
+  - {type: ball, at: [400, 436], r: 4, col: red}
+  - {type: magnifier, at: [390, 330], scale: 1.4}
+  - {type: arrow, pts: [[520, 250], [430, 320]], col: red, w: 5}

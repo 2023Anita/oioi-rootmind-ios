@@ -1,0 +1,10 @@
+id: outbreak
+kind: word
+root: break
+chain: 打破冲出来 → 突然大爆发 → 爆发
+idea: 火山顶破开，岩浆向外喷出，四面红箭头
+items:
+  - {type: volcano, at: [300, 380], scale: 3.0}
+  - {type: bold_arrow, pts: [[280, 200], [200, 110]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[320, 200], [400, 110]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[300, 190], [300, 80]], width: 14, col: red}

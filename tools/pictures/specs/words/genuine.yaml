@@ -1,0 +1,12 @@
+id: genuine
+kind: word
+root: gen
+chain: 天生的 → 原装的 → 真正的；真诚的
+idea: 放大镜下两颗宝石，左边一颗打勾，右边一颗打叉
+items:
+  - {type: gem, at: [180, 340], scale: 1.4}
+  - {type: gem, at: [420, 340], scale: 1.4, col: sky}
+  - {type: magnifier, at: [190, 230], scale: 1.0}
+  - {type: line, pts: [[150.0, 460], [172.0, 486.0], [216.0, 426.0]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[394, 434], [446, 486]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[446, 434], [394, 486]], w: 9, col: red, smooth: false}

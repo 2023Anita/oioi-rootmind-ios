@@ -1,0 +1,11 @@
+id: instrumental
+kind: word
+root: struct
+chain: 像一件趁手的工具 → 在事中起作用 → 起作用的；器乐的
+idea: 人弹着竖琴，音符飘起来，周围的人跟着点头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 60]]}
+  - {type: lyre, at: [300, 320], scale: 1.4}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: happy, hands: {r: [290, 310], l: [280, 340]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: note, at: [420, 150]}
+  - {type: note, at: [480, 230], scale: 0.7}

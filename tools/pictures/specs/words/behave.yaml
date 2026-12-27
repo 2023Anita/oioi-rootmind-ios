@@ -1,0 +1,11 @@
+id: behave
+kind: word
+chain: 动物在笼里和野外表现不一样 → 表现；守规矩
+idea: 左边笼子里的狼趴着无精打采，右边野外的狼昂首奔跑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cage, at: [160, 360], scale: 1.8}
+  - {type: wolf, at: [160, 420], scale: 0.7}
+  - {type: wolf, at: [430, 380], scale: 1.0}
+  - {type: tree, at: [510, 330], scale: 0.6}
+  - {type: line, pts: [[300, 150], [300, 470]], w: 3}

@@ -1,0 +1,11 @@
+id: acceptance
+kind: word
+root: cept
+chain: 朝自己接过来 → 被认可 → 接受；认可
+idea: 人从对面手里接过盖章的证书，旁边一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: happy, hands: {r: [270, 300], l: [260, 310]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: paper, at: [290, 300], scale: 0.7, seal: true}
+  - {type: person, name: p, hip: [430, 358], face: left, mood: calm, hands: {l: [320, 300]}, feet: {l: [404, 466], r: [456, 466]}}
+  - {type: heart, at: [300, 150], r: 22}

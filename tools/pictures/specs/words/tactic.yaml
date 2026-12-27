@@ -1,0 +1,10 @@
+id: tactic
+kind: word
+chain: 夜里绕到背后偷袭的计策 → 策略
+idea: 棋盘般的地图上，一条红虚线箭头绕过正面从后面包抄
+items:
+  - {type: moon, at: [500, 90], scale: 0.6}
+  - {type: flag, at: [420, 300], scale: 1.2, col: sky}
+  - {type: flag, at: [140, 300], scale: 1.2}
+  - {type: dashes, pts: [[180, 290], [260, 440], [450, 460], [500, 340], [460, 300]], w: 4, head: 16, col: red}
+  - {type: b96_cross_x, at: [290, 280], scale: 0.6}

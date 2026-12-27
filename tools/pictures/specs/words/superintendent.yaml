@@ -1,0 +1,12 @@
+id: superintendent
+kind: word
+root: tend
+chain: 站在上面伸手照管的人 → 主管；督学
+idea: 主管站在高台上张开双臂，看着下面一排排学生
+items:
+  - {type: poly, pts: [[60, 300], [200, 300], [200, 470], [60, 470]], fill: gold, opacity: 0.5}
+  - {type: person, name: p, hip: [130, 203], face: right, mood: calm, scale: 0.85, hands: {l: [80, 170], r: [190, 170]}, feet: {l: [111, 296], r: [149, 296]}, scarf: red}
+  - {type: eye_small, at: [260, 140]}
+  - {type: crowd, at: [410, 400], scale: 1.6, n: 3, rows: 2}
+  - {type: line, pts: [[40, 470], [560, 470]], w: 4}
+  - {type: arrow, pts: [[220, 170], [330, 300]], col: red, w: 5}

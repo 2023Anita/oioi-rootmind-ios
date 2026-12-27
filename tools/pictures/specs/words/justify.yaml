@@ -1,0 +1,11 @@
+id: justify
+kind: word
+root: jus
+chain: 使合乎正义 → 给出理由 → 证明…正当
+idea: 人指着一张证据纸，天平从倾斜被扶正
+items:
+  - {type: scale, at: [400, 170], arm: 100, tilt: 0, height: 280, left: {type: ball, r: 20, col: gold, 'off': [0, -16]}, right: {type: ball, r: 20, col: gold, 'off': [0, -16]}}
+  - {type: ground, y: 470, x: [40, 300], shadows: [[150, 45]]}
+  - {type: person, hip: [150, 360], face: right, mood: happy, hands: {l: [120, 400], r: [230, 230]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: paper, at: [250, 190], scale: 0.8, lines: 3}
+  - {type: bold_arrow, pts: [[470, 120], [520, 160], [510, 220]], width: 12, col: red}

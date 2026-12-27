@@ -1,0 +1,11 @@
+id: correct
+kind: word
+root: reg
+chain: 弄得笔直 → 把弯的扳直 → 正确的；纠正
+idea: 两只手把一根弯掉的木棍扳得笔直，旁边一个红勾
+items:
+  - {type: hand, at: [140, 330], scale: 1.1, ang: 80}
+  - {type: hand, at: [460, 330], scale: 1.1, ang: -80, flip: true}
+  - {type: line, pts: [[190, 330], [410, 330]], w: 12, col: gold}
+  - {type: dashes, pts: [[200, 330], [300, 250], [400, 330]], w: 3, col: ink}
+  - {type: line, pts: [[260, 170], [290, 200], [350, 130]], w: 10, col: red}

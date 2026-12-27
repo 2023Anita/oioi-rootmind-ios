@@ -1,0 +1,13 @@
+id: elevator
+kind: word
+root: lev
+chain: 举出来的装置 → 电梯；升降机
+idea: 楼里一个箱子挂在绳上，载着人往上升
+items:
+  - {type: line, pts: [[150, 60], [150, 500]], w: 5}
+  - {type: line, pts: [[450, 60], [450, 500]], w: 5}
+  - {type: line, pts: [[150, 60], [450, 60]], w: 5}
+  - {type: line, pts: [[300, 60], [300, 200]], w: 3}
+  - {type: box, at: [220, 200], size: [160, 160], depth: 10, faces: {front: gold, top: gold}, opacity: {front: 0.25, top: 0.25}}
+  - {type: person, hip: [300, 290], face: front, mood: happy, hands: {l: [266, 330], r: [334, 330]}, feet: {l: [290, 354], r: [310, 354]}, scarf: red, scale: 0.6}
+  - {type: bold_arrow, pts: [[510, 440], [510, 240]], width: 16, col: red}

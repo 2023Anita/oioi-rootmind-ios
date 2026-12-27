@@ -1,0 +1,11 @@
+id: fragile
+kind: word
+root: frag
+chain: 容易打碎的 → 一碰就裂 → 易碎的；脆弱的
+idea: 一只鸡蛋放在桌边，已裂出细纹，两只手小心护着
+items:
+  - {type: box, at: [150, 380], size: [300, 30], depth: 14, faces: {front: gold, top: gold}}
+  - {type: egg, at: [300, 320], scale: 1.6, cracked: false}
+  - {type: line, pts: [[290, 280], [305, 300], [295, 320]], w: 3, col: red}
+  - {type: hand, at: [170, 320], scale: 0.9, ang: 70}
+  - {type: hand, at: [430, 320], scale: 0.9, ang: -70, flip: true}

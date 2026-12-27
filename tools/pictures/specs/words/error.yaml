@@ -1,0 +1,8 @@
+id: error
+kind: word
+chain: 算式第一步就写错 → 错误
+idea: 一张纸上的算式，开头被打了一个大红叉
+items:
+  - {type: paper, at: [280, 300], scale: 2.6, lines: 5}
+  - {type: b96_cross_x, at: [220, 200], scale: 1.3}
+  - {type: pen, at: [460, 380], scale: 1.4, ang: 30}

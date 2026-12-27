@@ -1,0 +1,13 @@
+id: catalog
+kind: word
+root: log
+chain: 把全部一一说出 → 列成清单 → 目录
+idea: 左边一排东西（书、杯子、钥匙），每样都用虚线连到右边清单纸上的一行
+items:
+  - {type: paper, at: [400, 300], scale: 2.2, lines: 5}
+  - {type: book, at: [140, 180], scale: 0.6}
+  - {type: cup, at: [140, 300], scale: 0.6}
+  - {type: key, at: [140, 410], scale: 0.6}
+  - {type: dashes, pts: [[200, 180], [330, 230]], w: 3, head: 12}
+  - {type: dashes, pts: [[200, 300], [330, 290]], w: 3, head: 12}
+  - {type: dashes, pts: [[200, 410], [330, 350]], w: 3, head: 12}

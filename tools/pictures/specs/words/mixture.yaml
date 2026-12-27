@@ -1,0 +1,11 @@
+id: mixture
+kind: word
+chain: 几种东西倒在一起混着 → 混合物
+idea: 两只瓶子分别倒入红和蓝液体，汇进一个罐里变成混色
+items:
+  - {type: jug, at: [300, 380], scale: 1.5, level: 0.5}
+  - {type: b96_tube, at: [170, 170], scale: 1.0, ang: 60, col: red}
+  - {type: b96_tube, at: [430, 170], scale: 1.0, ang: -60, col: sky}
+  - {type: dashes, pts: [[220, 210], [280, 290]], w: 3, col: red}
+  - {type: dashes, pts: [[380, 210], [320, 290]], w: 3, col: sky}
+  - {type: orbit, at: [300, 400], rx: 40, ry: 12, a0: 0, a1: 300, col: red}

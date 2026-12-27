@@ -1,0 +1,10 @@
+id: allege
+kind: word
+chain: 举手说“我看见了” → 声称；指控
+idea: 一人举起右手作证，另一只手指向冒黑烟的工厂
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [430, 380], scale: 1.6}
+  - {type: cloud, at: [500, 150], scale: 0.7, dark: true}
+  - {type: person, name: p, hip: [180, 360], face: right, mood: angry, hands: {l: [150, 210], r: [270, 300]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: dashes, pts: [[290, 300], [340, 320]], w: 3, head: 12, col: red}

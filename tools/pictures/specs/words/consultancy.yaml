@@ -1,0 +1,10 @@
+id: consultancy
+kind: word
+chain: 专门给别人出主意的公司 → 咨询公司；顾问工作
+idea: 顾问指着图表给小店老板讲，头上亮着灯泡
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [300, 230]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: happy, hands: {r: [240, 220]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red}
+  - {type: person, name: a, hip: [450, 360], face: left, mood: think, feet: {l: [472.0, 466], r: [428.0, 466]}, scarf: gold, hat: red}
+  - {type: bulb, at: [160, 90], scale: 0.5}

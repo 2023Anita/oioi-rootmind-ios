@@ -1,0 +1,10 @@
+id: parental
+kind: word
+chain: 爸妈一左一右牵着孩子 → 父母的
+idea: 两个大人一左一右牵着中间小孩的手，头顶一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [180, 360], face: right, mood: happy, hands: {r: [255, 380], l: [150, 380]}, feet: {l: [150, 466], r: [210, 466]}}
+  - {type: person, name: c, hip: [300, 410], scale: 0.55, face: front, mood: happy, hands: {l: [258, 382], r: [342, 382]}, feet: {l: [290, 468], r: [310, 468]}, scarf: red}
+  - {type: person, name: b, hip: [420, 360], face: left, mood: happy, hair: long, dress: sky, hands: {l: [345, 380], r: [450, 380]}, feet: {l: [390, 466], r: [450, 466]}}
+  - {type: heart, at: [300, 170], r: 28}

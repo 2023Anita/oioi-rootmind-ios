@@ -1,0 +1,12 @@
+id: neighborhood
+kind: word
+chain: 附近几户人家 → 街区；邻近地区
+idea: 一条安静的小街，几栋房子、小公园和学校挨在一起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [110, 460], scale: 0.9}
+  - {type: house, at: [240, 460], scale: 0.9}
+  - {type: temple, at: [430, 330], scale: 0.9}
+  - {type: tree, at: [330, 420], scale: 0.6}
+  - {type: tree, at: [520, 420], scale: 0.4}
+  - {type: person, name: p, hip: [330, 424], face: right, mood: happy, scale: 0.4, feet: {l: [321, 466], r: [339, 466]}, scarf: red}

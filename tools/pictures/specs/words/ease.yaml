@@ -1,0 +1,11 @@
+id: ease
+kind: word
+chain: 吃了药，背上的疼慢慢松开 → 容易；减轻
+idea: 弯着腰的人吃下药丸后直起身，背上的红色疼痛线变小
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [150, 366], lean: 35, face: right, mood: strain, scale: 0.85, feet: {l: [120, 466], r: [180, 466]}}
+  - {type: effort, at: [120, 300], r: 30, angles: [-160, -120, -80], len: 16, col: red}
+  - {type: b96_pill, at: [300, 220], scale: 1.4}
+  - {type: bold_arrow, pts: [[240, 300], [360, 300]], width: 14, col: red}
+  - {type: person, name: b, hip: [450, 356], face: right, mood: happy, hands: {l: [400, 250], r: [500, 250]}, feet: {l: [425, 466], r: [475, 466]}, scarf: red}

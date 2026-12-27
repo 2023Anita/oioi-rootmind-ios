@@ -1,0 +1,11 @@
+id: renaissance
+kind: word
+root: nat
+chain: 再生 → 重新兴起 → 复兴；文艺复兴
+idea: 一棵老树桩上冒出新芽，旁边画架上一幅新画，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[140, 400], [220, 400], [220, 466], [140, 466]], fill: gold, opacity: 0.6}
+  - {type: sprout, at: [180, 380], stage: 2}
+  - {type: easel, at: [400, 340], scale: 1.3}
+  - {type: bold_arrow, pts: [[120, 280], [150, 170], [230, 160], [260, 230]], width: 16, col: red}

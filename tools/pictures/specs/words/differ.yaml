@@ -1,0 +1,13 @@
+id: differ
+kind: word
+root: fer
+chain: 带往不同方向 → 走岔了 → 不同
+idea: 两个人背着口袋背对背往相反方向走，红箭头分开
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [430, 45]]}
+  - {type: person, hip: [180, 356], face: left, mood: strain, hands: {r: [218, 214], l: [236, 288]}, feet: {l: [228, 466], r: [132, 466]}, scarf: red, lean: 14, bend: {r_arm: 1, l_arm: 1}}
+  - {type: sack, at: [232, 238], scale: 1.1, ang: 20}
+  - {type: person, hip: [420, 356], face: right, mood: strain, hands: {r: [382, 214], l: [364, 288]}, feet: {l: [372, 466], r: [468, 466]}, lean: 14, bend: {r_arm: 1, l_arm: 1}}
+  - {type: sack, at: [368, 238], scale: 1.1, ang: -20}
+  - {type: bold_arrow, pts: [[250, 130], [120, 130]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[350, 130], [480, 130]], width: 16, col: red}

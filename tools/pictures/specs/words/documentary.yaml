@@ -1,0 +1,12 @@
+id: documentary
+kind: word
+root: doc
+chain: 记录真事的 → 纪录片；文献的
+idea: 屏幕上放着真实的山林和飞鸟，观众在看
+items:
+  - {type: poly, pts: [[140, 110], [460, 110], [460, 330], [140, 330]], fill: sky}
+  - {type: line, pts: [[140, 110], [460, 110], [460, 330], [140, 330], [140, 110]], w: 5}
+  - {type: mountain, at: [260, 290]}
+  - {type: tree, at: [380, 280], scale: 0.6}
+  - {type: bird, at: [330, 160], scale: 0.6}
+  - {type: crowd, at: [300, 460], scale: 1.12, n: 4, rows: 1}

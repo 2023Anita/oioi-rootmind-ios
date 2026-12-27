@@ -1,0 +1,13 @@
+id: exclusive
+kind: word
+root: clud
+chain: 把别人关在外 → 只给自己 → 独有的；排外的
+idea: 绳栏围出一块地方，里面只有戴王冠的人，外面一群人进不来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stake, at: [220, 420], scale: 0.8}
+  - {type: stake, at: [500, 420], scale: 0.8}
+  - {type: rope, pts: [[220, 390], [360, 410], [500, 390]], thick: 5}
+  - {type: person, name: p, hip: [360, 358], face: front, mood: happy, feet: {l: [334, 466], r: [386, 466]}, scarf: red}
+  - {type: crown, at: [360, 210], scale: 0.4}
+  - {type: crowd, at: [110, 445], scale: 0.96, n: 2, rows: 1}

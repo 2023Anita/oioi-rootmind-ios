@@ -1,0 +1,12 @@
+id: various
+kind: word
+root: var
+chain: 变化出很多样子 → 各种各样的
+idea: 鸟窝用草、泥、树枝和羽毛各种材料搭成
+items:
+  - {type: bowl, at: [300, 330], scale: 2.0}
+  - {type: grass, at: [180, 300], n: 3, gap: 20, h: 30}
+  - {type: log, at: [300, 300], scale: 0.4}
+  - {type: stone, at: [380, 300], r: 14}
+  - {type: pen, at: [420, 280], scale: 0.6, ang: 60}
+  - {type: egg, at: [280, 280], scale: 0.4}

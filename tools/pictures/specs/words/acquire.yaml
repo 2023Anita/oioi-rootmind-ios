@@ -1,0 +1,11 @@
+id: acquire
+kind: word
+root: quest
+chain: 向这边寻 → 拿到手 → 获得；习得
+idea: 人伸手把远处的钥匙拿到自己这边，红箭头朝向他
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: happy, lean: 12, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [260, 290]}, scarf: red}
+  - {type: key, at: [290, 280], scale: 0.6}
+  - {type: dashes, pts: [[320, 280], [450, 280]], w: 3, col: ink}
+  - {type: bold_arrow, pts: [[480, 180], [260, 180]], width: 18, col: red}

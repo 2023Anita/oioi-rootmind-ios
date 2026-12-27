@@ -1,0 +1,11 @@
+id: ensure
+kind: word
+root: sure
+chain: 使无忧 → 确定不出错 → 确保
+idea: 人锁好门锁，再拉一下确认，旁边一个红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: door, at: [330, 190], size: [150, 280], open: 0}
+  - {type: lock, at: [370, 330], scale: 0.7}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: calm, hands: {r: [356, 340], l: [346, 350]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: line, pts: [[450, 130], [471.0, 151.0], [510, 106.0]], w: 9, col: red, smooth: false}

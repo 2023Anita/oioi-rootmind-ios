@@ -1,0 +1,11 @@
+id: bachelor
+kind: word
+chain: 读完大学拿到的第一个学位 → 学士；单身汉
+idea: 戴方帽的毕业生高举一卷证书，头上一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [220, 330], r: [380, 190]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: poly, pts: [[260, 210], [300, 196], [340, 210], [300, 224]], fill: ink, opacity: 0.8}
+  - {type: line, pts: [[340, 210], [350, 240]], w: 3, col: red}
+  - {type: scroll, at: [400, 170], scale: 0.6, ang: 30}
+  - {type: star, at: [470, 110], r: 18, col: gold}

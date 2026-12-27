@@ -1,0 +1,11 @@
+id: clearance
+kind: word
+root: clar
+chain: 清除障碍 → 放行 → 清除；许可
+idea: 人把路上的石头推开，前面的栅栏门打开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [160, 440], r: 30}
+  - {type: person, name: p, hip: [250, 358], lean: -15, face: right, mood: calm, hands: {l: [190, 430]}, feet: {l: [224, 466], r: [276, 466]}, scarf: red}
+  - {type: door, at: [400, 280], size: [120, 190], open: 0.8}
+  - {type: bold_arrow, pts: [[300, 220], [480, 220]], width: 14, col: red}

@@ -1,0 +1,9 @@
+id: enhance
+kind: word
+chain: 往上加一格，变得更强 → 提高；增强
+idea: 人在跑步后，头顶大脑旁边的电池格子多亮了几格
+items:
+  - {type: brain, at: [300, 300], scale: 2.0}
+  - {type: bold_arrow, pts: [[460, 420], [460, 160]], width: 20, col: red}
+  - {type: bold_arrow, pts: [[140, 420], [140, 160]], width: 20, col: red}
+  - {type: star, at: [300, 140], r: 20, col: gold}

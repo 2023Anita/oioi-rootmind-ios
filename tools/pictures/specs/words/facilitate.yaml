@@ -1,0 +1,11 @@
+id: facilitate
+kind: word
+root: fac
+chain: 使容易做 → 帮一把 → 促进；使容易
+idea: 一个人扶稳梯子，另一个人轻松爬上去摘果子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: tree, at: [470, 200], scale: 1.6, fruit: [[-22, -30], [16, -46], [28, -14]]}
+  - {type: ladder, at: [350, 340], scale: 2.4, ang: 10}
+  - {type: person, hip: [230, 360], face: right, mood: happy, hands: {l: [385, 400], r: [392, 390]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red, lean: 20}
+  - {type: person, hip: [355, 290], face: right, mood: happy, hands: {l: [370, 220], r: [420, 190]}, feet: {l: [345, 380], r: [360, 350]}, scale: 0.85}

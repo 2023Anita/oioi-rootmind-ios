@@ -1,0 +1,11 @@
+id: initiate
+kind: word
+root: it
+chain: 让它走进去 → 开个头 → 发起；开始
+idea: 手按下机器上的开关，齿轮开始转动，冒出第一股烟
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: lever, at: [330, 360], scale: 1.6}
+  - {type: hand, at: [330, 190], scale: 0.9, ang: 180}
+  - {type: bold_arrow, pts: [[420, 200], [470, 260]], width: 12, col: red}
+  - {type: cloud, at: [470, 170], scale: 0.5}

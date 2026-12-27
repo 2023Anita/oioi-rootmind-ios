@@ -1,0 +1,11 @@
+id: modest
+kind: word
+root: mod
+chain: 守着尺度的 → 不张扬 → 适度；谦虚
+idea: 人得了奖杯却放在一边，微微低头笑，旁边一个人举着大旗炫耀
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [430, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: calm, hands: {l: [150, 370], r: [220, 370]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red, look: 20}
+  - {type: trophy, at: [240, 430], scale: 0.4}
+  - {type: person, name: q, hip: [430, 364], face: left, mood: shout, hands: {l: [400, 180]}, feet: {l: [408, 466], r: [452, 466]}}
+  - {type: flag, at: [390, 240], scale: 0.8}

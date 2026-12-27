@@ -1,0 +1,8 @@
+id: feather
+kind: word
+chain: 鸟身上又轻又软的那片 → 羽毛
+idea: 一根大羽毛轻轻飘落，旁边一只鸟张着翅膀
+items:
+  - {type: b97_feather, at: [280, 300], scale: 2.6, ang: 30}
+  - {type: dashes, pts: [[180, 120], [140, 200], [200, 260]], w: 3}
+  - {type: b97_eagle, at: [440, 120], scale: 0.8}

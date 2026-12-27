@@ -1,0 +1,11 @@
+id: constitute
+kind: word
+root: sist
+chain: 一起立起来 → 构成
+idea: 一块块积木拼起来，构成一座小房子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: blocks, at: [200, 470], size: [66, 50], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [2, 1]], cols: [gold]}
+  - {type: poly, pts: [[190, 370], [300, 290], [410, 370]], fill: red}
+  - {type: arrow, pts: [[110, 300], [180, 340]], col: red, w: 5}
+  - {type: arrow, pts: [[490, 300], [420, 340]], col: red, w: 5}

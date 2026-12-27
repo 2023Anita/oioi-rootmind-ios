@@ -1,0 +1,11 @@
+id: origin
+kind: word
+root: ori
+chain: 升起之处 → 源头 → 起源
+idea: 山顶冒出泉水，一条小河从这里流下来，太阳刚升起
+items:
+  - {type: mountain, at: [260, 330], scale: 2.2}
+  - {type: sun, at: [440, 140], scale: 0.6, half: true}
+  - {type: line, pts: [[270, 220], [300, 300], [350, 380], [450, 460]], w: 12, col: sky}
+  - {type: drops, pts: [[270, 200]], scale: 0.4}
+  - {type: arrow, pts: [[170, 160], [250, 200]], col: red, w: 5}

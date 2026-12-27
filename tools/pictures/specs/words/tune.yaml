@@ -1,0 +1,12 @@
+id: tune
+kind: word
+chain: 拨一拨弦 → 哼出一段调子 → 曲调；调音
+idea: 人抱着竖琴拨弦，音符一串串飘出来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: person, name: p, hip: [220, 360], face: right, mood: happy, hands: {r: [300, 330], l: [290, 300]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: lyre, at: [320, 330], scale: 1.0}
+  - {type: note, at: [400, 220], scale: 0.6}
+  - {type: note, at: [470, 160], scale: 0.7}
+  - {type: note, at: [520, 250], scale: 0.5}
+  - {type: dashes, pts: [[370, 260], [440, 190], [510, 210]], w: 3}

@@ -1,0 +1,11 @@
+id: allowance
+kind: word
+chain: 每周给孩子的一点零花钱 → 津贴；零花钱
+idea: 大人把几枚硬币放进孩子手里的小猪罐
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [180, 356], face: right, mood: happy, hands: {r: [280, 300], l: [150, 400]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: person, name: c, hip: [400, 396], face: left, mood: happy, scale: 0.65, hands: {l: [340, 360], r: [350, 365]}, feet: {l: [385, 466], r: [415, 466]}}
+  - {type: pot, at: [330, 350], scale: 0.6}
+  - {type: coin, at: [295, 300], scale: 0.6}
+  - {type: dashes, pts: [[295, 310], [320, 330]], w: 2, head: 8}

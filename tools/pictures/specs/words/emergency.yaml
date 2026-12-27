@@ -1,0 +1,13 @@
+id: emergency
+kind: word
+root: merg
+chain: 突然冒出来的事 → 情况危急 → 紧急情况
+idea: 屋子突然冒火，警铃大响，红围巾的人一边喊一边跑
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 80]]}
+  - {type: house, at: [150, 470], scale: 1.3}
+  - {type: fire, at: [150, 320], scale: 0.9}
+  - {type: bell, at: [330, 140], scale: 0.6}
+  - {type: effort, at: [330, 140], r: 50, angles: [-160, -20, 20, 160], len: 12}
+  - {type: person, name: p, hip: [420, 364], face: right, mood: shout, lean: 20, hands: {l: [400, 220], r: [460, 220]}, feet: {l: [370, 460], r: [480, 450]}, scarf: red}
+  - {type: motion, at: [340, 350], ang: 180, n: 3, len: 30, gap: 14}

@@ -1,0 +1,11 @@
+id: similarity
+kind: word
+root: simil
+chain: 相似的地方 → 相似之处
+idea: 两座几乎一样的小房子并排，红虚线连起它们相同的屋顶和门
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [160, 470], scale: 1.2}
+  - {type: house, at: [440, 470], scale: 1.2}
+  - {type: dashes, pts: [[200, 300], [400, 300]], w: 3, col: red}
+  - {type: dashes, pts: [[180, 420], [420, 420]], w: 3, col: red}

@@ -1,0 +1,11 @@
+id: observer
+kind: word
+root: serv
+chain: 盯着看守的人 → 观察者；观察员
+idea: 人坐在小山坡上，举着望远镜看远处
+items:
+  - {type: mountain, at: [160, 400], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [160, 184], face: right, mood: think, feet: {l: [142.0, 286], r: [178.0, 286]}, hands: {r: [210, 200], l: [200, 210]}, scarf: red}
+  - {type: telescope, at: [240, 200], scale: 0.6, ang: -10}
+  - {type: sight, from: [280, 190], to: [520, 230], spread: 60, opacity: 0.2}

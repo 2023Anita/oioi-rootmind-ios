@@ -1,0 +1,12 @@
+id: coordination
+kind: word
+root: ord
+chain: 排得井然有序 → 协调
+idea: 一个人同时抛接三个球，球按顺序在头顶绕圈
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, hands: {l: [240, 280], r: [360, 280]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: ball, at: [240, 270], r: 14, col: red}
+  - {type: ball, at: [300, 110], r: 14, col: gold}
+  - {type: ball, at: [360, 180], r: 14, col: sky}
+  - {type: orbit, at: [300, 200], rx: 90, ry: 100, a0: 180, a1: 520, col: red}

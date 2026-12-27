@@ -1,0 +1,10 @@
+id: beneath
+kind: word
+chain: 沙漠下面的岩层里藏着水 → 在…下面
+idea: 沙丘剖面，地面下一层蓝色的水，红箭头向下
+items:
+  - {type: poly, pts: [[40, 250], [200, 200], [380, 240], [560, 210], [560, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[40, 420], [560, 420], [560, 500], [40, 500]], fill: sky, opacity: 0.6}
+  - {type: sun, at: [460, 100], scale: 0.7}
+  - {type: bold_arrow, pts: [[200, 260], [200, 400]], width: 18, col: red}
+  - {type: person, name: p, hip: [330, 170], face: right, scale: 0.5, feet: {l: [320, 226], r: [345, 228]}, scarf: red}

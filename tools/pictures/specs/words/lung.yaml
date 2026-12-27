@@ -1,0 +1,7 @@
+id: lung
+kind: word
+chain: 胸腔里一对吸气的海绵袋 → 肺
+idea: 一对肺叶连着气管，空气箭头吸进去
+items:
+  - {type: b96_lungs, at: [300, 320], scale: 2.6}
+  - {type: dashes, pts: [[300, 60], [300, 130]], w: 3, head: 12, col: sky}

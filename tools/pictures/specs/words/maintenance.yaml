@@ -1,0 +1,12 @@
+id: maintenance
+kind: word
+root: tain
+chain: 用手护着不让坏 → 维护；保养
+idea: 人用扳手般的锤子拧紧机器上的齿轮，齿轮转得正常
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: gear, at: [390, 270], scale: 1.6}
+  - {type: gear, at: [470, 380], col: red, teeth: 8}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: strain, hands: {r: [300, 270], l: [290, 280]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: hammer, at: [330, 260], scale: 0.6, ang: -80}
+  - {type: bottle, at: [120, 440], scale: 0.4}

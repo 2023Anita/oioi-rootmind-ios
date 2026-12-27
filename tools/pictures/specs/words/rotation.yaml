@@ -1,0 +1,10 @@
+id: rotation
+kind: word
+root: rot
+chain: 像轮子一样转 → 旋转；轮换
+idea: 地球仪绕着中轴转，一圈红箭头绕着它
+items:
+  - {type: globe, at: [300, 300], scale: 2.0}
+  - {type: orbit, at: [300, 300], rx: 180, ry: 60, a0: 20, a1: 320, w: 6, col: red}
+  - {type: arrow, pts: [[440, 250], [470, 290]], col: red, w: 8}
+  - {type: line, pts: [[300, 120], [300, 480]], w: 4, col: ink}

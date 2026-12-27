@@ -1,0 +1,12 @@
+id: theoretical
+kind: word
+chain: 只在纸上用公式推算 → 理论的
+idea: 黑板上写满符号般的线条，一个人看着小球的轨道想
+items:
+  - {type: board, at: [300, 220], scale: 2.6}
+  - {type: orbit, at: [230, 200], rx: 70, ry: 30, a0: 0, a1: 360, col: paper}
+  - {type: ball, at: [230, 200], r: 10, col: gold}
+  - {type: line, pts: [[340, 160], [450, 160]], w: 3, col: paper}
+  - {type: line, pts: [[340, 200], [420, 200]], w: 3, col: paper}
+  - {type: line, pts: [[340, 240], [460, 240]], w: 3, col: paper}
+  - {type: bubble, at: [480, 460], rx: 60, ry: 36, kind: thought, tail: [420, 420], fill: gold}

@@ -1,0 +1,10 @@
+id: liability
+kind: word
+root: lig
+chain: 被绑住的状态 → 拖着的包袱 → 责任；负债；累赘
+idea: 人的脚踝上拴着铁链，拖着一个大铁球艰难前行
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: strain, hands: {l: [166, 400], r: [234, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 15}
+  - {type: chain, at: [300, 460], scale: 0.6, a: [230, 466], b: [380, 460], n: 5}
+  - {type: ball, at: [420, 440], r: 34, col: ink}

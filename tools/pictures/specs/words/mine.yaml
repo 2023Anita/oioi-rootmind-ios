@@ -1,0 +1,12 @@
+id: mine
+kind: word
+root: mine
+chain: 矿洞 → 挖出矿石 → 矿；开采
+idea: 黑黑的矿洞里，红围巾的人抡着镐挖出一颗宝石
+items:
+  - {type: poly, pts: [[40, 160], [560, 160], [560, 470], [40, 470]], fill: ink, opacity: 0.15}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: strain, lean: 10, hands: {l: [290, 250], r: [300, 240]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: pickaxe, at: [315, 214], ang: 30}
+  - {type: gem, at: [420, 420], scale: 0.8}
+  - {type: pile, at: [490, 450], scale: 0.4}

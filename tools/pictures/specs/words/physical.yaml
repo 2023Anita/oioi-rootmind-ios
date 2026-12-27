@@ -1,0 +1,12 @@
+id: physical
+kind: word
+root: phys
+chain: 自然的 → 身体的；物理的
+idea: 红围巾的人举起杠铃，旁边一个苹果从树上落下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: person, name: p, hip: [220, 364], face: front, mood: strain, hands: {l: [160, 200], r: [280, 200]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: barbell, at: [220, 195], scale: 1.2}
+  - {type: tree, at: [450, 370]}
+  - {type: ball, at: [470, 330], r: 12, col: red}
+  - {type: arrow, pts: [[470, 350], [470, 420]], col: red, w: 5}

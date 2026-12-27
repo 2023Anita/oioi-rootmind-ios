@@ -1,0 +1,15 @@
+id: composer
+kind: word
+root: pos
+chain: 把音符放到一起的人 → 作曲家
+idea: 人坐在椅子上埋头写曲子，几个音符排着队飞进他的纸上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [200, 420], scale: 1.0}
+  - {type: person, name: p, hip: [206, 410], face: right, mood: think, feet: {l: [264, 466], r: [280, 466]}, hands: {r: [282, 380], l: [274, 388]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: paper, at: [290, 372], scale: 0.4, ang: -70, lines: 2}
+  - {type: pen, at: [300, 350], scale: 0.4, ang: 30}
+  - {type: note, at: [420, 150], scale: 0.5}
+  - {type: note, at: [480, 220], scale: 0.5}
+  - {type: note, at: [400, 270], scale: 0.5}
+  - {type: dashes, pts: [[400, 300], [330, 350]], w: 3, col: red, head: 14}

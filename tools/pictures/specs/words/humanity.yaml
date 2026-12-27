@@ -1,0 +1,7 @@
+id: humanity
+kind: word
+chain: 地球上所有的人 → 人类；人性
+idea: 一颗大地球，下面挤满了各色笑脸的人群
+items:
+  - {type: globe, at: [300, 210], scale: 2.2}
+  - {type: crowd, at: [300, 440], scale: 2.0, happy: true}

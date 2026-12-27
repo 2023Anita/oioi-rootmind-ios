@@ -1,0 +1,9 @@
+id: stain
+kind: word
+chain: 咖啡洒在衣服上留下一块渍 → 污渍；玷污
+idea: 衬衫上一大块褐色污渍，旁边打翻的咖啡杯
+items:
+  - {type: b98_shirt, at: [300, 280], scale: 3.6, col: sky}
+  - {type: wash, pts: [[270, 280], [330, 270], [350, 320], [300, 350], [260, 320]], col: gold, opacity: 0.9}
+  - {type: cup, at: [480, 450], scale: 0.7, ang: 90}
+  - {type: wash, pts: [[420, 470], [500, 470], [500, 485], [420, 485]], col: gold, opacity: 0.8}

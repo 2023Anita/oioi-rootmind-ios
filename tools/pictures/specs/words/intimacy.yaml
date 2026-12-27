@@ -1,0 +1,11 @@
+id: intimacy
+kind: word
+root: intim
+chain: 最里面的 → 亲密
+idea: 一层套一层的方框，最里面两只手握着一颗红心
+items:
+  - {type: box, at: [100, 120], size: [400, 360], depth: 10, faces: {front: paper, top: paper}}
+  - {type: box, at: [160, 180], size: [280, 240], depth: 10, faces: {front: gold, top: gold}, opacity: {front: 0.2, top: 0.2}}
+  - {type: hand, at: [220, 330], scale: 0.9, ang: 60}
+  - {type: hand, at: [380, 330], scale: 0.9, ang: -60, flip: true}
+  - {type: heart, at: [300, 280], r: 30}

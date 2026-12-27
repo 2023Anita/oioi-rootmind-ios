@@ -1,0 +1,10 @@
+id: integrity
+kind: word
+root: tact
+chain: 没被碰坏的整体 → 完整无缺 → 正直；完整
+idea: 人挺直站着，手持竖直的尺，旁边完好的天平两边一样平
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
+  - {type: person, name: p, hip: [170, 356], face: front, mood: calm, hands: {r: [220, 330], l: [120, 400]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: ruler, at: [230, 270], scale: 1.2, ang: 90}
+  - {type: scale, at: [400, 230], arm: 90, tilt: 0, height: 230, left: {type: ball, r: 20, col: gold}, right: {type: ball, r: 20, col: gold}}

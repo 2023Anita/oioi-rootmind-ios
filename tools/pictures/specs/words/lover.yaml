@@ -1,0 +1,11 @@
+id: lover
+kind: word
+chain: 心里装满喜爱的人 → 爱人；爱好者
+idea: 人闭眼听音乐，胸口和头顶都冒出红心，音符飘过
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [280, 356], face: right, mood: happy, hands: {r: [300, 270], l: [260, 275]}, feet: {l: [255, 466], r: [305, 466]}, scarf: red}
+  - {type: heart, at: [280, 120], r: 30}
+  - {type: note, at: [430, 220], scale: 0.9}
+  - {type: note, at: [480, 330], scale: 0.7}
+  - {type: heart, at: [160, 200], r: 16}

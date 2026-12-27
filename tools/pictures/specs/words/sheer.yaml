@@ -1,0 +1,9 @@
+id: sheer
+kind: word
+chain: 海岸上笔直陡峭的绝壁 → 纯粹的；陡峭的
+idea: 海边一面几乎垂直的高崖，船只停在下面无处上岸
+items:
+  - {type: poly, pts: [[40, 60], [300, 60], [310, 560], [40, 560]], fill: gold}
+  - {type: water, y: 440, x: [300, 560], rows: 3, col: sky}
+  - {type: boat, at: [440, 420], scale: 0.6}
+  - {type: bold_arrow, pts: [[350, 380], [350, 100]], width: 12, col: red}

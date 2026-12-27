@@ -1,0 +1,11 @@
+id: mild
+kind: word
+chain: 不冷不热，风也轻轻的 → 温和的；轻微的
+idea: 海边柔和的太阳，温度计停在中间，一缕微风吹动小草
+items:
+  - {type: water, y: 440, x: [300, 560], rows: 3, col: sky}
+  - {type: ground, y: 440, x: [40, 300]}
+  - {type: sun, at: [420, 150], scale: 0.8}
+  - {type: thermometer, at: [150, 280], scale: 1.4, level: 0.5}
+  - {type: grass, at: [240, 430], n: 4}
+  - {type: dashes, pts: [[60, 380], [150, 400], [220, 390]], w: 3, col: sky}

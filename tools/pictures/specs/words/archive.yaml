@@ -1,0 +1,11 @@
+id: archive
+kind: word
+root: arch
+chain: 首长府里的文书 → 收起来保存 → 档案馆；存档
+idea: 架子上一格格放满卷宗和箱子，人把一卷纸放进去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [260, 470], size: [90, 70], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [2, 2]], cols: [gold, ink]}
+  - {type: scroll, at: [395, 285], scale: 0.6}
+  - {type: person, name: p, hip: [140, 358], face: right, mood: calm, hands: {r: [370, 290]}, feet: {l: [114, 466], r: [166, 466]}, scarf: red}
+  - {type: arrow, pts: [[280, 220], [380, 270]], col: red, w: 5}

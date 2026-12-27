@@ -1,0 +1,13 @@
+id: useless
+kind: word
+chain: 断了电、坏了齿 → 用不上 → 无用的
+idea: 一台拔了插头的机器，齿轮断了一角，上面结着蜘蛛网，旁边一个红叉
+items:
+  - {type: box, at: [130, 260], size: [220, 180], depth: 40}
+  - {type: gear, at: [240, 340], scale: 1.1}
+  - {type: line, pts: [[350, 420], [450, 440], [480, 470]], w: 4}
+  - {type: poly, pts: [[470, 450], [500, 450], [500, 480], [470, 480]], fill: ink}
+  - {type: line, pts: [[130, 260], [180, 300]], w: 2}
+  - {type: line, pts: [[150, 260], [140, 300]], w: 2}
+  - {type: line, pts: [[400, 150], [500, 250]], w: 8, col: red}
+  - {type: line, pts: [[500, 150], [400, 250]], w: 8, col: red}

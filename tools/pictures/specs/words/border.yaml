@@ -1,0 +1,10 @@
+id: border
+kind: word
+chain: 一条河隔开两边的地 → 边界
+idea: 一条河竖着流过，左右两岸各插一面颜色不同的旗
+items:
+  - {type: river, from: [300, 60], to: [300, 540], w0: 50, w1: 70, bend: 30}
+  - {type: flag, at: [160, 300], scale: 1.3}
+  - {type: flag, at: [450, 300], scale: 1.3, col: sky}
+  - {type: house, at: [130, 480], scale: 0.7}
+  - {type: house, at: [470, 480], scale: 0.7}

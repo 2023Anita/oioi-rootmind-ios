@@ -1,0 +1,14 @@
+id: overlook
+kind: word
+root: look
+chain: 视线越过头 → 看漏了 / 往下看 → 忽视；俯瞰
+idea: 人站在高台边远眺，视线越过脚下；地上掉了一把钥匙他没看到
+items:
+  - {type: poly, pts: [[40, 250], [300, 250], [300, 470], [40, 470]], fill: gold, opacity: 0.5}
+  - {type: person, name: p, hip: [200, 144], face: right, mood: calm, hands: {l: [170, 215], r: [240, 220]}, feet: {l: [178, 246], r: [222, 246]}, scarf: red, look: -10}
+  - {type: sight, from: [225, 108], to: [540, 140], spread: 18, opacity: 0.15}
+  - {type: arrow, pts: [[240, 90], [400, 70], [530, 110]], col: red, w: 5}
+  - {type: ground, y: 470, x: [300, 560]}
+  - {type: key, at: [400, 455], scale: 0.6}
+  - {type: line, pts: [[386, 406], [414, 434]], w: 5, col: red}
+  - {type: line, pts: [[414, 406], [386, 434]], w: 5, col: red}

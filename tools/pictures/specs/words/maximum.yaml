@@ -1,0 +1,13 @@
+id: maximum
+kind: word
+root: mag
+chain: 最大的 → 到顶了 → 最大值；最大的
+idea: 一排由低到高的柱子，最高的一根顶到红线
+items:
+  - {type: ground, y: 470, x: [60, 540]}
+  - {type: poly, pts: [[90, 420], [150, 420], [150, 466], [90, 466]], fill: gold}
+  - {type: poly, pts: [[190, 360], [250, 360], [250, 466], [190, 466]], fill: gold}
+  - {type: poly, pts: [[290, 280], [350, 280], [350, 466], [290, 466]], fill: gold}
+  - {type: poly, pts: [[390, 130], [450, 130], [450, 466], [390, 466]], fill: red}
+  - {type: dashes, pts: [[60, 128], [540, 128]], w: 3, col: red}
+  - {type: star, at: [500, 90], r: 16, col: gold}

@@ -1,0 +1,15 @@
+id: defend
+kind: word
+root: fend
+chain: 挡开 → 把来犯的挡住 → 保卫；辩护
+idea: 人举盾挡住飞来的箭，身后护着一个小孩
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [300, 45]]}
+  - {type: person, hip: [90, 402], face: right, mood: sad, hands: {l: [56, 442], r: [124, 442]}, feet: {l: [80, 466], r: [100, 466]}, scale: 0.6}
+  - {type: person, hip: [200, 360], face: right, mood: strain, hands: {r: [276, 300], l: [268, 322]}, feet: {l: [160, 466], r: [232, 466]}, scarf: red}
+  - {type: shield, at: [302, 300], scale: 2.0}
+  - {type: arrow, pts: [[540, 230], [400, 270]], w: 4.5}
+  - {type: dashes, pts: [[390, 262], [430, 200], [460, 160]], w: 3, head: 12}
+  - {type: arrow, pts: [[540, 360], [400, 330]], w: 4.5}
+  - {type: dashes, pts: [[392, 340], [440, 400], [470, 440]], w: 3, head: 12}
+  - {type: bold_arrow, pts: [[130, 160], [60, 160]], width: 14, col: red}

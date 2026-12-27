@@ -1,0 +1,15 @@
+id: sense
+kind: word
+root: sent
+chain: 感觉 → 感到；意义
+idea: 眼、耳、鼻、手围着中间一颗红心，箭头都指向它
+items:
+  - {type: heart, at: [300, 300], r: 50}
+  - {type: eye, at: [130, 160], size: 50, look: [0.6, 0.5]}
+  - {type: ear, at: [470, 160], scale: 0.8}
+  - {type: nose_breath, at: [140, 450], scale: 0.8}
+  - {type: hand, at: [470, 450], scale: 0.8, ang: -40}
+  - {type: arrow, pts: [[180, 190], [250, 250]], col: red, w: 5}
+  - {type: arrow, pts: [[430, 190], [350, 250]], col: red, w: 5}
+  - {type: arrow, pts: [[190, 420], [250, 350]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 420], [350, 350]], col: red, w: 5}

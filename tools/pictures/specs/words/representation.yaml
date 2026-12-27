@@ -1,0 +1,10 @@
+id: representation
+kind: word
+root: ess
+chain: 再次呈现 → 用画来表现 → 表现；代表
+idea: 画架上画着一棵树，旁边是真的树，一条红箭头从真树指向画
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45], [420, 45]]}
+  - {type: tree, at: [140, 340], scale: 1.4}
+  - {type: easel, at: [420, 360], scale: 1.8}
+  - {type: bold_arrow, pts: [[230, 230], [330, 240]], width: 16, col: red}

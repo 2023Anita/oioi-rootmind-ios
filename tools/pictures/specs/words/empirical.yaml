@@ -1,0 +1,11 @@
+id: empirical
+kind: word
+chain: 亲眼看、亲手量 → 凭证据说话 → 经验主义的；实证的
+idea: 研究者一手拿尺量一株苗，一手在本子上记下数据
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [380, 420], scale: 1.4, stage: 2}
+  - {type: ruler, at: [440, 360], scale: 1.2, ang: -90}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: think, hands: {r: [280, 320], l: [250, 330]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: book, at: [270, 320], scale: 0.6}
+  - {type: magnifier, at: [360, 240], scale: 0.6}

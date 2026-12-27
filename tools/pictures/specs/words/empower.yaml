@@ -1,0 +1,12 @@
+id: empower
+kind: word
+chain: 把钥匙和书交到她手里 → 她自己能开门 → 授权；使能够
+idea: 一人把钥匙交给女孩，女孩拿着书挺直腰走向打开的门
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [430, 190], size: [110, 280], open: 0.7}
+  - {type: person, name: a, hip: [120, 360], face: right, mood: happy, hands: {r: [200, 310]}, feet: {l: [98.0, 466], r: [142.0, 466]}, scarf: gold}
+  - {type: key, at: [220, 310], scale: 0.6}
+  - {type: person, name: p, hip: [290, 360], face: right, mood: happy, hands: {l: [230, 316], r: [340, 300]}, feet: {l: [268.0, 466], r: [312.0, 466]}, scarf: red, hair: long}
+  - {type: book, at: [350, 290], scale: 0.4}
+  - {type: arrow, pts: [[320, 180], [420, 180]], col: red, w: 5}

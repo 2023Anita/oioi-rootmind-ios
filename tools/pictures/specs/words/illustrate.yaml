@@ -1,0 +1,11 @@
+id: illustrate
+kind: word
+root: luc
+chain: 把光照进来 → 让人看明白 → 说明；配插图
+idea: 太阳的光照到画架上的画，人站在旁边指着画讲解
+items:
+  - {type: sun, at: [120, 120], scale: 0.8}
+  - {type: cone, from: [160, 150], to: [360, 300], spread: 26, opacity: 0.18}
+  - {type: easel, at: [380, 330], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, hands: {l: [180, 370], r: [300, 300]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}

@@ -1,0 +1,11 @@
+id: wage
+kind: word
+chain: 干完一天活领到几枚钱 → 工资
+idea: 工人扛着锄头收工，掌心接过几枚硬币，太阳下山
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [480, 130], scale: 0.8, half: true}
+  - {type: person, name: p, hip: [250, 356], face: right, mood: happy, hands: {r: [330, 300], l: [220, 260]}, feet: {l: [225, 466], r: [275, 466]}, scarf: red}
+  - {type: hoe, at: [200, 300], scale: 1.4, ang: 20}
+  - {type: coin, at: [340, 290], scale: 0.8, stack: 3}
+  - {type: hand, at: [410, 270], scale: 0.9, ang: -100, flip: true}

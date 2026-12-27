@@ -1,0 +1,11 @@
+id: handicap
+kind: word
+chain: 脚上拖着一块大石头跑 → 障碍；残疾
+idea: 赛跑的人脚上用绳子拴着一块大石头，吃力地往前挪
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [330, 360], lean: 20, face: right, mood: strain, hands: {r: [390, 310], l: [280, 320]}, feet: {l: [280, 466], r: [380, 456]}, scarf: red}
+  - {type: rope, pts: ['@p.foot_l', [220, 460], [160, 450]], thick: 4}
+  - {type: stone, at: [130, 440], r: 34}
+  - {type: flag, at: [520, 330], scale: 0.7}
+  - {type: drops, pts: [[290, 220]], scale: 0.2}

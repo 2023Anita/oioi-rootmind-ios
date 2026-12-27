@@ -1,0 +1,11 @@
+id: immense
+kind: word
+root: mens
+chain: 量不出来的 → 大得没边 → 巨大的
+idea: 人拿一把小尺子站在一座巨大的山脚下，尺子显得极小
+items:
+  - {type: mountain, at: [330, 330], scale: 3.0}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40]]}
+  - {type: person, name: p, hip: [110, 406], face: right, mood: surprise, scale: 0.6, hands: {r: [160, 370]}, feet: {l: [97, 466], r: [123, 466]}, scarf: red}
+  - {type: ruler, at: [180, 370], scale: 0.3}
+  - {type: arrow, pts: [[520, 470], [520, 130]], col: red, w: 5}

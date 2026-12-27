@@ -1,0 +1,11 @@
+id: graphics
+kind: word
+root: graph
+chain: 画图的学问 → 图形；图像
+idea: 一块屏幕上画着三角形、圆和波浪线，旁边一支画笔
+items:
+  - {type: board, at: [280, 280], scale: 1.8}
+  - {type: poly, pts: [[180, 330], [230, 230], [280, 330]], fill: red}
+  - {type: ringshape, at: [360, 270], r: 40, fill: gold}
+  - {type: line, pts: [[180, 360], [230, 340], [280, 370], [330, 340], [380, 360]], w: 4, col: sky}
+  - {type: brush, at: [470, 330], scale: 1.6, ang: 30}

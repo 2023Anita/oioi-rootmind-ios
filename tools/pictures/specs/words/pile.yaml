@@ -1,0 +1,9 @@
+id: pile
+kind: word
+chain: 一样东西一层层堆起来 → 一堆；堆积
+idea: 地上堆着高高的一堆贝壳
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pile, at: [300, 380], scale: 2.4}
+  - {type: b96_shell, at: [480, 440], scale: 0.5}
+  - {type: bold_arrow, pts: [[120, 450], [120, 260]], width: 14, col: red}

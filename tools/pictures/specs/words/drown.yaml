@@ -1,0 +1,13 @@
+id: drown
+kind: word
+chain: 沉进水里喘不上气 → 淹死；淹没
+idea: 湍急的河里一人只露出头和一只手，岸上的救生员甩出救生圈
+items:
+  - {type: water, y: 330, x: [40, 420], rows: 6, col: sky}
+  - {type: ground, y: 330, x: [420, 560]}
+  - {type: profile_head, at: [200, 330], scale: 0.6}
+  - {type: hand, at: [140, 280], scale: 0.6, ang: 0}
+  - {type: person, name: p, hip: [490, 225], face: left, mood: shout, hands: {l: [420, 170], r: [520, 230]}, feet: {l: [470, 326], r: [520, 326]}, scarf: red}
+  - {type: ringshape, at: [320, 200], r: 30, col: red}
+  - {type: dashes, pts: [[410, 170], [360, 170], [340, 185]], w: 3}
+  - {type: motion, at: [380, 420], ang: 0, n: 3, len: 40, gap: 16}

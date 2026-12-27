@@ -1,0 +1,9 @@
+id: castle
+kind: word
+chain: 山顶上高墙围起的堡 → 城堡
+idea: 小山顶上一座带塔楼和旗子的城堡，山下有小路
+items:
+  - {type: poly, pts: [[40, 520], [180, 380], [420, 380], [560, 520]], fill: sage}
+  - {type: castle, at: [300, 290], scale: 2.0}
+  - {type: flag, at: [320, 140], scale: 0.6}
+  - {type: dashes, pts: [[120, 520], [220, 460], [300, 400]], w: 3}

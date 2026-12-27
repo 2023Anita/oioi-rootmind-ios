@@ -1,0 +1,12 @@
+id: vendor
+kind: word
+chain: 车站旁推着小车卖水果的人 → 小贩；供应商
+idea: 戴帽子的小贩站在小推车后，车上摆着水果和饮料
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: v, hip: [380, 356], face: left, mood: happy, hat: red, hands: {l: [300, 320]}, feet: {l: [360, 466], r: [400, 466]}}
+  - {type: cart, at: [120, 330], size: [200, 90]}
+  - {type: ball, at: [160, 310], r: 16, col: red}
+  - {type: ball, at: [200, 310], r: 16, col: gold}
+  - {type: bottle, at: [260, 300], scale: 0.4}
+  - {type: umbrella, at: [220, 180], scale: 1.4}

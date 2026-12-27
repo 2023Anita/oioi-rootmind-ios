@@ -1,0 +1,10 @@
+id: site
+kind: word
+chain: 一处特定的地方 → 地点；遗址
+idea: 地图上一枚红色定位针插在挖出古屋地基的地方
+items:
+  - {type: wash, pts: [[66, 260], [534, 260], [534, 500], [66, 500]], col: gold, opacity: 0.3}
+  - {type: dashes, pts: [[200, 360], [400, 360], [400, 460], [200, 460], [200, 360]], w: 3, head: 0}
+  - {type: blocks, at: [220, 460], size: [40, 30], cells: [[0, 0], [2, 0], [3, 0]], cols: [gold, ink]}
+  - {type: pin, at: [300, 260], scale: 1.4}
+  - {type: shovel, at: [470, 380], scale: 0.8, ang: 20}

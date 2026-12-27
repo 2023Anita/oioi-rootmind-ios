@@ -1,0 +1,11 @@
+id: possession
+kind: word
+root: sed
+chain: 拥有的东西 → 财产；拥有
+idea: 人张开双臂护着身边的一堆东西：钱袋、箱子、钥匙
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: moneybag, at: [200, 420], scale: 0.8}
+  - {type: box, at: [360, 390], size: [80, 76], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: key, at: [300, 450], scale: 0.5}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [210, 360], r: [390, 360]}, scarf: red}

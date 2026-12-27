@@ -1,0 +1,11 @@
+id: concede
+kind: word
+root: cede
+chain: 退让着走开 → 承认输了；让步
+idea: 人低头把旗子交给对面的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 358], lean: 15, face: right, mood: sad, hands: {r: [290, 330]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
+  - {type: flag, at: [300, 260], scale: 0.6}
+  - {type: person, name: p, hip: [420, 358], face: left, mood: happy, hands: {l: [320, 300]}, feet: {l: [394, 466], r: [446, 466]}}
+  - {type: bold_arrow, pts: [[220, 180], [360, 180]], width: 14, col: red}

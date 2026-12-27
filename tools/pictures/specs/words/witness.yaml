@@ -1,0 +1,12 @@
+id: witness
+kind: word
+root: wit
+chain: 知道实情的人 → 证人；见证
+idea: 一个人躲在树后亲眼看到事情发生，眼睛和视线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: w, hip: [190, 356], face: right, mood: surprise, look: 10, feet: {l: [168, 466], r: [212, 466]}, scarf: red}
+  - {type: tree, at: [140, 390]}
+  - {type: sight, from: [170, 240], to: [440, 380], spread: 40, opacity: 0.25}
+  - {type: cart_wagon, at: [450, 420], scale: 0.8, ang: 20}
+  - {type: effort, at: [450, 420], r: 50, angles: [-160, -120, -60], len: 14, col: red}

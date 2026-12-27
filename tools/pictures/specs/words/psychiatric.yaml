@@ -1,0 +1,13 @@
+id: psychiatric
+kind: word
+chain: 医生陪着病人疏解心里的病 → 精神病学的
+idea: 医生坐着认真听，病人坐在对面，头顶的想法泡里大脑罩着乌云
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [140, 410]}
+  - {type: person, name: d, hip: [146, 380], face: right, mood: think, hands: {r: [200, 330]}, feet: {l: [210, 466], r: [226, 466]}, scarf: sky, bend: {l_leg: 1, r_leg: 1}}
+  - {type: chair, at: [440, 410], flip: true}
+  - {type: person, name: p, hip: [434, 380], face: left, mood: sad, feet: {l: [370, 466], r: [356, 466]}, scarf: red, bend: {l_leg: -1, r_leg: -1}}
+  - {type: bubble, at: [400, 140], rx: 100, ry: 70, kind: thought, tail: [430, 230]}
+  - {type: brain, at: [400, 150], scale: 0.6}
+  - {type: cloud, at: [420, 110], scale: 0.5, dark: true}

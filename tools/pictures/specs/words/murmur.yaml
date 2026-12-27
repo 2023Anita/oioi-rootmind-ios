@@ -1,0 +1,11 @@
+id: murmur
+kind: word
+chain: 听诊器里沙沙的低声杂音 → 低语；杂音
+idea: 医生把听诊头贴在病人胸口，耳朵边冒出细小波纹
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: q, hip: [400, 356], face: left, mood: calm, feet: {l: [380, 466], r: [420, 466]}}
+  - {type: person, name: d, hip: [190, 356], lean: 10, face: right, mood: think, hands: {r: [380, 280]}, feet: {l: [165, 466], r: [215, 466]}, scarf: red}
+  - {type: rope, pts: [[200, 240], [260, 320], [380, 285]], thick: 3, col: ink}
+  - {type: ringshape, at: [385, 285], r: 10, fill: gold}
+  - {type: sound, at: [160, 230], ang: 180, span: 40, n: 3, r0: 10, step: 8, col: red}

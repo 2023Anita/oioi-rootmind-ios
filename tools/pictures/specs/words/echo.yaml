@@ -1,0 +1,11 @@
+id: echo
+kind: word
+chain: 喊声撞到山壁又弹回来 → 回声；重复
+idea: 人对着山崖喊，声波撞到崖壁后反弹回来
+items:
+  - {type: ground, y: 470, x: [40, 400]}
+  - {type: poly, pts: [[420, 60], [560, 60], [560, 560], [400, 560]], fill: gold}
+  - {type: person, name: p, hip: [130, 356], face: right, mood: shout, hands: {r: [180, 230], l: [160, 240]}, feet: {l: [105, 466], r: [155, 466]}, scarf: red}
+  - {type: sound, at: [200, 230], ang: 0, span: 50, n: 3, r0: 20, step: 20, col: ink}
+  - {type: sound, at: [390, 300], ang: 180, span: 50, n: 3, r0: 20, step: 20, col: red}
+  - {type: bold_arrow, pts: [[260, 180], [380, 200], [380, 260], [280, 300]], width: 10, col: red}

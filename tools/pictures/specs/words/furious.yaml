@@ -1,0 +1,12 @@
+id: furious
+kind: word
+root: fur
+chain: 狂怒的 → 气得冒烟跺脚
+idea: 人满脸通红，头顶冒烟，握拳跺脚
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: front, mood: angry, hands: {l: [230, 330], r: [370, 330]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red, head_wash: red}
+  - {type: fist, at: [230, 330], scale: 0.6}
+  - {type: fist, at: [370, 330], scale: 0.6, flip: true}
+  - {type: effort, at: [300, 236], r: 50, angles: [-150, -120, -90, -60, -30], len: 16, col: red}
+  - {type: effort, at: [300, 470], r: 40, angles: [-160, -20], len: 16, col: red}

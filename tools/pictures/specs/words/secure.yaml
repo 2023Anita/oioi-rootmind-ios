@@ -1,0 +1,11 @@
+id: secure
+kind: word
+root: cura
+chain: 离开忧虑 → 稳稳当当 → 安全的；获得
+idea: 箱子被铁链锁住，人放心地靠在旁边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [260, 330], size: [140, 140], depth: 30}
+  - {type: chain, at: [0, 0], a: [260, 400], b: [400, 400], n: 6}
+  - {type: lock, at: [330, 400], scale: 0.5}
+  - {type: person, name: p, hip: [150, 358], lean: -10, face: right, mood: happy, hands: {r: [250, 360]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}

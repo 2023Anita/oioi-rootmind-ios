@@ -1,0 +1,13 @@
+id: nominee
+kind: word
+root: nom
+chain: 被提名的人 → 被提名者
+idea: 一群人都伸手指向中间那个红围巾的人，他胸前别着星章
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: surprise, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: star, at: [300, 300], r: 16, col: red}
+  - {type: person, name: a, hip: [110, 390], face: right, mood: happy, scale: 0.75, hands: {r: [180, 300]}, feet: {l: [94, 466], r: [126, 466]}}
+  - {type: person, name: b, hip: [490, 390], face: left, mood: happy, scale: 0.75, hands: {l: [420, 300]}, feet: {l: [474, 466], r: [506, 466]}}
+  - {type: arrow, pts: [[200, 200], [260, 240]], col: red, w: 5}
+  - {type: arrow, pts: [[400, 200], [340, 240]], col: red, w: 5}

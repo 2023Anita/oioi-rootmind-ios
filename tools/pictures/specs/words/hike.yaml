@@ -1,0 +1,11 @@
+id: hike
+kind: word
+chain: 背包爬山走远路 → 远足；也指大幅上涨
+idea: 背包的人拄杖沿山路往上走，旁边一个陡升的红箭头
+items:
+  - {type: poly, pts: [[40, 520], [400, 180], [560, 300], [560, 560], [40, 560]], fill: sage}
+  - {type: person, name: p, hip: [220, 300], lean: 20, face: right, mood: happy, hands: {r: [290, 290], l: [180, 300]}, feet: {l: [190, 400], r: [260, 370]}, scarf: red}
+  - {type: sack, at: [180, 250], scale: 0.6}
+  - {type: cane, at: [290, 290], to: [310, 360]}
+  - {type: bold_arrow, pts: [[420, 480], [470, 300], [500, 120]], width: 16, col: red}
+  - {type: flag, at: [410, 150], scale: 0.4}

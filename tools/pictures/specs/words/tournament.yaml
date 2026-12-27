@@ -1,0 +1,13 @@
+id: tournament
+kind: word
+chain: 一轮轮对决，最后决出冠军 → 锦标赛；比赛
+idea: 一张对阵图树状收拢到中间的奖杯
+items:
+  - {type: line, pts: [[80, 140], [160, 140], [160, 220], [80, 220]], w: 4, smooth: false}
+  - {type: line, pts: [[80, 380], [160, 380], [160, 460], [80, 460]], w: 4, smooth: false}
+  - {type: line, pts: [[160, 180], [230, 180], [230, 420], [160, 420]], w: 4, smooth: false}
+  - {type: line, pts: [[520, 140], [440, 140], [440, 220], [520, 220]], w: 4, smooth: false}
+  - {type: line, pts: [[520, 380], [440, 380], [440, 460], [520, 460]], w: 4, smooth: false}
+  - {type: line, pts: [[440, 180], [370, 180], [370, 420], [440, 420]], w: 4, smooth: false}
+  - {type: line, pts: [[230, 300], [370, 300]], w: 5, col: red}
+  - {type: trophy, at: [300, 220], scale: 1.0}

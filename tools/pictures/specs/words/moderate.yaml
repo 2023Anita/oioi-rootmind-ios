@@ -1,0 +1,12 @@
+id: moderate
+kind: word
+root: mod
+chain: 守住尺度 → 不过分 → 适度的；缓和
+idea: 一支温度计停在中间，左边冰，右边火，人站在中间点头
+items:
+  - {type: thermometer, at: [300, 280], scale: 1.4, level: 0.5}
+  - {type: drops, pts: [[120, 250], [100, 300]], scale: 0.4}
+  - {type: fire, at: [480, 300], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: arrow, pts: [[200, 180], [290, 180]], col: red, w: 5}
+  - {type: arrow, pts: [[400, 180], [310, 180]], col: red, w: 5}

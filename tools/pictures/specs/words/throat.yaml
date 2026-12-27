@@ -1,0 +1,9 @@
+id: throat
+kind: word
+chain: 脖子里吞咽和发声的通道 → 喉咙
+idea: 侧脸剖面，脖子里一条通道被红色描出，嗓子冒出咳声
+items:
+  - {type: profile_head, at: [260, 260], scale: 1.4}
+  - {type: line, pts: [[300, 330], [290, 400], [290, 520]], w: 10, col: red}
+  - {type: sound, at: [370, 320], ang: 0, span: 50, n: 3, r0: 18, step: 14}
+  - {type: arrow, pts: [[460, 460], [320, 440]], col: red, w: 5}

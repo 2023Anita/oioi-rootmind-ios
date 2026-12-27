@@ -1,0 +1,14 @@
+id: transaction
+kind: word
+root: act
+chain: 交换穿过去做成 → 交易
+idea: 两人隔着桌子，一边递钱币过去，一边递货袋过来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40], [480, 40]]}
+  - {type: box, at: [240, 360], size: [120, 30], depth: 20}
+  - {type: person, name: p, hip: [130, 358], face: right, mood: calm, hands: {r: [240, 320]}, feet: {l: [104, 466], r: [156, 466]}, scarf: red}
+  - {type: person, name: p, hip: [470, 358], face: left, mood: calm, hands: {l: [360, 320]}, feet: {l: [444, 466], r: [496, 466]}}
+  - {type: coin_face, at: [255, 310], scale: 0.35}
+  - {type: sack, at: [345, 300], scale: 0.5}
+  - {type: bold_arrow, pts: [[220, 200], [380, 200]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[380, 250], [220, 250]], width: 14, col: ink}

@@ -1,0 +1,14 @@
+id: retail
+kind: word
+root: tail
+chain: 大块再切成小份 → 一份份卖 → 零售
+idea: 一大块布被剪刀剪成小块，一小块递给拿硬币的顾客
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[430, 40]]}
+  - {type: poly, pts: [[60, 300], [260, 300], [260, 440], [60, 440]], fill: red, opacity: 0.4}
+  - {type: dashes, pts: [[160, 300], [160, 440]], w: 3, head: 0}
+  - {type: scissors, at: [160, 280], ang: 90}
+  - {type: poly, pts: [[310, 340], [360, 340], [360, 390], [310, 390]], fill: red, opacity: 0.5}
+  - {type: person, name: c, hip: [450, 356], face: left, mood: happy, hands: {l: [380, 340]}, feet: {l: [428, 466], r: [472, 466]}}
+  - {type: coin_face, at: [400, 300], scale: 0.4}
+  - {type: arrow, pts: [[270, 370], [300, 370]], col: red, w: 5}

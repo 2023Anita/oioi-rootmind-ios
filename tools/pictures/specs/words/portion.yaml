@@ -1,0 +1,13 @@
+id: portion
+kind: word
+root: part
+chain: 分到的一份 → 部分；一份
+idea: 一个大锅分成几碗，一碗递到人手里
+items:
+  - {type: pot, at: [170, 330], scale: 1.4}
+  - {type: bowl, at: [330, 440], scale: 0.6}
+  - {type: bowl, at: [430, 440], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[480, 30]]}
+  - {type: person, name: p, hip: [480, 364], face: left, mood: happy, hands: {l: [380, 300]}, feet: {l: [458, 466], r: [502, 466]}, scarf: red}
+  - {type: bowl, at: [370, 300], scale: 0.6, food: true}
+  - {type: arrow, pts: [[250, 240], [330, 270]], col: red, w: 5}

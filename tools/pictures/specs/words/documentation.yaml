@@ -1,0 +1,11 @@
+id: documentation
+kind: word
+root: doc
+chain: 整理成文件 → 文件证明
+idea: 一摞文件上一张张盖章打勾，笔放在旁边
+items:
+  - {type: paper, at: [220, 300], scale: 1.8, lines: 4, seal: true}
+  - {type: paper, at: [400, 300], scale: 1.8, lines: 4, seal: true}
+  - {type: line, pts: [[180, 180], [200, 200], [240, 160]], w: 5, col: red}
+  - {type: line, pts: [[360, 180], [380, 200], [420, 160]], w: 5, col: red}
+  - {type: pen, at: [300, 450], scale: 0.9, ang: 60}

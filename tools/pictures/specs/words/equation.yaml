@@ -1,0 +1,9 @@
+id: equation
+kind: word
+root: equ
+chain: 使两边相等 → 左边等于右边 → 方程；等式
+idea: 天平左边两小球、右边一个大球，横杆水平
+items:
+  - {type: scale, at: [300, 160], arm: 150, tilt: 0, height: 290, left: {type: blocks, at: [-30, 4], size: [30, 30], cells: [[0, 0], [1, 0]], cols: [gold], 'off': [-30, 0]}, right: {type: ball, r: 30, col: red, 'off': [0, -26]}}
+  - {type: line, pts: [[260, 110], [340, 110]], w: 5, col: red}
+  - {type: line, pts: [[260, 130], [340, 130]], w: 5, col: red}

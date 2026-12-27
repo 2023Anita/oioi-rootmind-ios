@@ -1,0 +1,13 @@
+id: trace
+kind: word
+root: tract
+chain: 拖过留下的印子 → 痕迹 → 追溯
+idea: 人拖着箱子走过沙地，身后留下长长一道拖痕
+items:
+  - {type: wash, pts: [[66, 440], [534, 440], [534, 500], [66, 500]], col: gold, opacity: 0.3}
+  - {type: cart, at: [80, 400], size: [90, 60]}
+  - {type: dashes, pts: [[40, 470], [80, 470]], w: 4, head: 0}
+  - {type: person, name: p, hip: [330, 356], lean: 30, face: right, mood: strain, hands: {l: [380, 350], r: [300, 380]}, feet: {l: [308, 466], r: [352, 466]}, scarf: red}
+  - {type: rope, pts: [[170, 440], [300, 385]], thick: 5}
+  - {type: dashes, pts: [[180, 480], [60, 485]], w: 3, col: red, head: 0}
+  - {type: magnifier, at: [120, 520], scale: 0.6}

@@ -1,0 +1,13 @@
+id: treatment
+kind: word
+root: tract
+chain: 拉着病慢慢处理 → 治疗 → 对待
+idea: 医生给病床上的人挂吊瓶，旁边一颗跳动的心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: bed, at: [330, 420], scale: 1.6}
+  - {type: person, name: pt, hip: [330, 392], face: left, mood: calm, scale: 0.8, feet: {l: [270, 466], r: [286, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: bottle, at: [460, 200], scale: 0.8}
+  - {type: line, pts: [[460, 240], [440, 300], [370, 330]], w: 2.4}
+  - {type: person, name: d, hip: [150, 356], face: right, mood: happy, hands: {r: [240, 300]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red, hair: bun}
+  - {type: heart, at: [200, 130], r: 20}

@@ -1,0 +1,9 @@
+id: weep
+kind: word
+chain: 低着头泪水直流 → 哭泣
+idea: 人坐着双手捂脸，眼泪一滴滴落下
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [300, 440], r: 40}
+  - {type: person, name: p, hip: [300, 400], face: front, mood: sad, hands: {l: [285, 290], r: [315, 290]}, feet: {l: [250, 466], r: [350, 466]}, scarf: red}
+  - {type: drops, pts: [[260, 320], [340, 330], [255, 370], [345, 380]], scale: 0.3}

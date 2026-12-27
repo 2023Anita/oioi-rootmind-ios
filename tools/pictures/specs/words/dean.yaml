@@ -1,0 +1,10 @@
+id: dean
+kind: word
+chain: 学院里领头管事的人 → 院长；系主任
+idea: 穿长袍戴方帽的长者站在台前，张开手欢迎一群新学生
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[90, 300], [230, 300], [230, 470], [90, 470]], fill: gold}
+  - {type: person, name: p, hip: [160, 200], face: right, mood: happy, dress: ink, hat: ink, beard: true, hands: {r: [240, 150], l: [100, 160]}, feet: {l: [140, 298], r: [180, 298]}}
+  - {type: crowd, at: [420, 430], scale: 1.3, happy: true}
+  - {type: book, at: [110, 330], scale: 0.5}

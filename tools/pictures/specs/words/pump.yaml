@@ -1,0 +1,11 @@
+id: pump
+kind: word
+chain: 手柄一压一抬 → 把水从井下抽上来 → 泵；抽
+idea: 人一下下压老式手摇泵的把手，水从出水口流进桶里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40], [300, 30]]}
+  - {type: b97_pump, at: [300, 350], scale: 1.8, down: 0.7}
+  - {type: person, name: p, hip: [110, 370], lean: 10, face: right, mood: strain, hands: {r: [156, 266], l: [150, 272]}, feet: {l: [80, 466], r: [140, 466]}, scarf: red}
+  - {type: b97_bucket, at: [400, 430], scale: 0.8, level: 0.5}
+  - {type: drops, pts: [[392, 345], [396, 372]], scale: 0.22}
+  - {type: bold_arrow, pts: [[520, 440], [520, 330], [520, 230]], width: 16, col: red}

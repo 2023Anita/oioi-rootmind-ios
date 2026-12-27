@@ -1,0 +1,14 @@
+id: discipline
+kind: word
+root: discip
+chain: 学规矩 → 纪律；学科；惩戒
+idea: 一排学生笔直站好，旁边老师拿着直尺
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 220], [430, 220]], w: 3, col: red}
+  - {type: person, name: p, hip: [100, 386], face: right, mood: calm, scale: 0.75, feet: {l: [80, 466], r: [120, 466]}}
+  - {type: person, name: p, hip: [190, 386], face: right, mood: calm, scale: 0.75, feet: {l: [170, 466], r: [210, 466]}}
+  - {type: person, name: p, hip: [280, 386], face: right, mood: calm, scale: 0.75, feet: {l: [260, 466], r: [300, 466]}}
+  - {type: person, name: p, hip: [370, 386], face: right, mood: calm, scale: 0.75, feet: {l: [350, 466], r: [390, 466]}}
+  - {type: person, name: p, hip: [490, 358], face: left, mood: calm, hands: {l: [440, 330]}, feet: {l: [464, 466], r: [516, 466]}, scarf: red}
+  - {type: ruler, at: [430, 360], scale: 0.7, ang: -70}

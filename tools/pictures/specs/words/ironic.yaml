@@ -1,0 +1,14 @@
+id: ironic
+kind: word
+chain: 卖伞的人自己淋成落汤鸡 → 讽刺的
+idea: 大雨里摊子上摆满雨伞，卖伞的人却没撑伞，被淋湿
+items:
+  - {type: cloud, at: [300, 100], scale: 1.6, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[300, 360], [520, 360], [520, 380], [300, 380]], fill: gold}
+  - {type: line, pts: [[320, 380], [320, 466]], w: 5}
+  - {type: line, pts: [[500, 380], [500, 466]], w: 5}
+  - {type: umbrella, at: [360, 330], scale: 0.5, ang: 80}
+  - {type: umbrella, at: [440, 330], scale: 0.5, ang: 80}
+  - {type: person, name: p, hip: [180, 360], face: right, mood: sad, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: red}
+  - {type: drops, pts: [[150, 200], [210, 210], [180, 250], [240, 280]], scale: 0.25}

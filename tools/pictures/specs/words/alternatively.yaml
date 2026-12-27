@@ -1,0 +1,12 @@
+id: alternatively
+kind: word
+root: alter
+chain: 另一个也行 → 或者
+idea: 人站在岔口，一条路通向小船，另一条通向马车
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [120, 358], face: right, mood: calm, hands: {r: [180, 330]}, feet: {l: [94, 466], r: [146, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[200, 330], [300, 250], [400, 200]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[200, 380], [300, 410], [380, 420]], width: 14, col: ink}
+  - {type: boat, at: [480, 200], scale: 0.8}
+  - {type: cart_wagon, at: [470, 420], scale: 0.9}

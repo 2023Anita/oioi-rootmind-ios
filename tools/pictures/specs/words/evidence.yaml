@@ -1,0 +1,12 @@
+id: evidence
+kind: word
+root: vis
+chain: 显现出来让人看见的 → 证据
+idea: 土里挖出的种子和石磨被放大镜照得清清楚楚
+items:
+  - {type: wash, pts: [[66, 320], [534, 320], [534, 500], [66, 500]], col: gold, opacity: 0.35}
+  - {type: line, pts: [[60, 320], [540, 320]], w: 3}
+  - {type: pile, at: [220, 420], rows: 2, r: 10}
+  - {type: stone, at: [360, 420], r: 34}
+  - {type: magnifier, at: [250, 330], scale: 1.6}
+  - {type: eye_small, at: [480, 150], scale: 1.2}

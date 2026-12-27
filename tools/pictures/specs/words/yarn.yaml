@@ -1,0 +1,11 @@
+id: yarn
+kind: word
+chain: 棉花纺成一根根线绕成团 → 纱线；故事
+idea: 篮子里几团毛线球，一根线头拉出来绕在针上
+items:
+  - {type: bowl, at: [300, 420], scale: 2.2, food: false}
+  - {type: b98_yarn, at: [230, 350], scale: 1.1, col: red}
+  - {type: b98_yarn, at: [330, 340], scale: 1.1, col: gold}
+  - {type: b98_yarn, at: [290, 290], col: sky}
+  - {type: line, pts: [[300, 300], [380, 160]], w: 4}
+  - {type: line, pts: [[320, 305], [410, 175]], w: 4}

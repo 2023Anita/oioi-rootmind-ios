@@ -1,0 +1,12 @@
+id: restrict
+kind: word
+root: strict
+chain: 往回拉紧 → 限制
+idea: 人想去拿前面的球，腰上的绳子把他往回拽住了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: line, pts: [[80, 470], [80, 300]], w: 8, col: ink}
+  - {type: rope, pts: [[80, 340], [280, 360]], thick: 5}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: strain, lean: 25, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {r: [380, 320]}, scarf: red}
+  - {type: ball, at: [480, 440], r: 26, col: red}
+  - {type: bold_arrow, pts: [[260, 220], [130, 220]], width: 14, col: red}

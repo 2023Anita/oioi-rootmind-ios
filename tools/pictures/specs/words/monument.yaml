@@ -1,0 +1,11 @@
+id: monument
+kind: word
+root: mon
+chain: 提醒人们的东西 → 立着让人记住 → 纪念碑
+idea: 广场中间一根高高的石柱，顶上一颗星，人们仰头看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: pillar, at: [300, 320], scale: 2.4}
+  - {type: star, at: [300, 120], r: 24, col: red}
+  - {type: person, name: a, hip: [130, 396], face: right, mood: calm, scale: 0.7, feet: {l: [115, 466], r: [145, 466]}, look: -20}
+  - {type: person, name: p, hip: [470, 396], face: left, mood: calm, scale: 0.7, feet: {l: [455, 466], r: [485, 466]}, scarf: red, look: 20}

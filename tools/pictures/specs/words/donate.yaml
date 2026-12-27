@@ -1,0 +1,11 @@
+id: donate
+kind: word
+root: don
+chain: 给出去 → 捐赠
+idea: 人把一袋衣物放进捐赠箱
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [320, 360], size: [150, 110], depth: 26}
+  - {type: heart, at: [395, 420], r: 22}
+  - {type: person, name: p, hip: [180, 358], face: right, mood: calm, hands: {r: [340, 320]}, feet: {l: [154, 466], r: [206, 466]}, scarf: red}
+  - {type: sack, at: [350, 310], scale: 0.5}

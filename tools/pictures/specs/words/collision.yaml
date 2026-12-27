@@ -1,0 +1,13 @@
+id: collision
+kind: word
+root: lid
+chain: 撞到一起 → 碰撞；冲突
+idea: 两辆小车迎面撞上，中间迸出星星和碰撞线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: cart_wagon, at: [180, 410], scale: 1.2}
+  - {type: cart_wagon, at: [420, 410], scale: 1.2, flip: true}
+  - {type: effort, at: [300, 380], r: 40, angles: [-150, -110, -70, -30], len: 18, col: red}
+  - {type: star, at: [300, 300], r: 20, col: red}
+  - {type: motion, at: [60, 380], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: motion, at: [540, 380], ang: 0, n: 3, len: 30, gap: 14}

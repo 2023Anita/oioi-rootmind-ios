@@ -1,0 +1,12 @@
+id: utter
+kind: word
+root: utter
+chain: 把话送到外面 → 说出；彻底的
+idea: 吓坏的孩子张着嘴，却一个字也发不出，气泡是空的
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 40]]}
+  - {type: person, name: c, hip: [250, 379], face: right, mood: surprise, scale: 0.8, hands: {r: [270, 280], l: [230, 280]}, feet: {l: [232, 466], r: [268, 466]}, bend: {r_arm: 1, l_arm: -1}}
+  - {type: bubble, at: [420, 180], rx: 80, ry: 56, kind: speech, tail: [300, 260], fill: paper}
+  - {type: wolf, at: [470, 430], scale: 0.9, flip: true}
+  - {type: line, pts: [[398, 158], [442, 202]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[442, 158], [398, 202]], w: 8, col: red, smooth: false}

@@ -1,0 +1,10 @@
+id: declaration
+kind: word
+root: clar
+chain: 清清楚楚写出来 → 宣言；声明
+idea: 人展开一份长卷当众宣读，下面一群人
+items:
+  - {type: box, at: [180, 300], size: [200, 60], depth: 26}
+  - {type: person, name: p, hip: [280, 188], face: right, mood: calm, hands: {r: [350, 200], l: [220, 200]}, feet: {l: [254, 296], r: [306, 296]}, scarf: red}
+  - {type: scroll, at: [290, 200]}
+  - {type: crowd, at: [300, 520], scale: 0.96, n: 5, rows: 1}

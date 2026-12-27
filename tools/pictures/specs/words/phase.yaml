@@ -1,0 +1,12 @@
+id: phase
+kind: word
+root: phan
+chain: 显出的样子 → 月相 → 阶段
+idea: 一排月亮从新月到满月，一步一步变化
+items:
+  - {type: moon_phase, at: [90, 300], scale: 0.8, phase: 0.1}
+  - {type: moon_phase, at: [195, 300], scale: 0.8, phase: 0.3}
+  - {type: moon_phase, at: [300, 300], scale: 0.8, phase: 0.5}
+  - {type: moon_phase, at: [405, 300], scale: 0.8, phase: 0.7}
+  - {type: moon_phase, at: [510, 300], scale: 0.8, phase: 0.95}
+  - {type: arrow, pts: [[90, 420], [510, 420]], col: red, w: 5}

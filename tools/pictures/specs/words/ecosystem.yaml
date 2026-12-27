@@ -1,0 +1,15 @@
+id: ecosystem
+kind: word
+chain: 阳光、草、兔、狼、土连成一圈 → 生态系统
+idea: 太阳照草，老鼠吃草，狼吃老鼠，落叶回到土里，箭头连成一个大圈
+items:
+  - {type: sun, at: [300, 90], scale: 0.6}
+  - {type: sprout, at: [470, 260], scale: 0.9, stage: 2}
+  - {type: mouse, at: [430, 450], scale: 0.7}
+  - {type: wolf, at: [160, 440], scale: 0.9}
+  - {type: pile, at: [130, 250], scale: 0.4}
+  - {type: arrow, pts: [[360, 110], [450, 200]], col: red, w: 4}
+  - {type: arrow, pts: [[480, 320], [460, 410]], col: red, w: 4}
+  - {type: arrow, pts: [[370, 460], [250, 460]], col: red, w: 4}
+  - {type: arrow, pts: [[130, 390], [130, 290]], col: red, w: 4}
+  - {type: arrow, pts: [[160, 210], [240, 110]], col: red, w: 4}

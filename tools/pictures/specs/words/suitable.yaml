@@ -1,0 +1,9 @@
+id: suitable
+kind: word
+root: sequ
+chain: 能配得上 → 合适的
+idea: 人戴上一顶帽子大小正好，旁边一个红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 40]]}
+  - {type: person, name: p, hip: [280, 364], face: right, mood: happy, feet: {l: [262.0, 466], r: [298.0, 466]}, hands: {l: [250, 360], r: [310, 360]}, scarf: red, hat: gold}
+  - {type: line, pts: [[390, 150], [420, 180], [480, 110]], w: 9, col: red}

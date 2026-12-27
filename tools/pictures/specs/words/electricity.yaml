@@ -1,0 +1,11 @@
+id: electricity
+kind: word
+chain: 屋顶的板把阳光变成电 → 电
+idea: 屋顶上的太阳能板吸收阳光，一道闪电线通到屋里的灯泡
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 470], scale: 2.0}
+  - {type: poly, pts: [[180, 300], [290, 220], [330, 250], [220, 330]], fill: sky}
+  - {type: sun, at: [480, 110], scale: 0.8}
+  - {type: bolt, at: [400, 280], scale: 0.7}
+  - {type: bulb, at: [300, 400], scale: 0.6, true: true}

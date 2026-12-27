@@ -1,0 +1,12 @@
+id: civilian
+kind: word
+root: civ
+chain: 城里的普通人 → 平民
+idea: 戴头盔的士兵旁站着一个不带武器的普通人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [210, 300]}, feet: {l: [134, 466], r: [186, 466]}}
+  - {type: helmet, at: [160, 200], scale: 0.6}
+  - {type: spear, at: [230, 300], scale: 0.8, ang: -80}
+  - {type: person, name: p, hip: [400, 358], face: left, mood: happy, hands: {l: [350, 360]}, feet: {l: [374, 466], r: [426, 466]}, scarf: red}
+  - {type: house, at: [520, 470], scale: 0.6}

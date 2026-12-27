@@ -1,0 +1,9 @@
+id: addition
+kind: word
+root: don
+chain: 加给过去 → 加；增加物
+idea: 两块方块旁边又加上一块红方块
+items:
+  - {type: blocks, at: [140, 420], size: [90, 80], cells: [[0, 0], [1, 0]], cols: [gold]}
+  - {type: blocks, at: [340, 420], size: [90, 80], cells: [[0, 0]], cols: [red]}
+  - {type: bold_arrow, pts: [[470, 220], [400, 300]], width: 14, col: red}

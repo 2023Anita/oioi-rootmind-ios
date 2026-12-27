@@ -1,0 +1,9 @@
+id: courthouse
+kind: word
+root: court
+chain: 法庭所在的房子 → 法院大楼
+idea: 一座有柱子的大楼，门前悬着天平
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [300, 420], scale: 2.4}
+  - {type: scale, at: [300, 90], arm: 80, height: 110, tilt: 0}

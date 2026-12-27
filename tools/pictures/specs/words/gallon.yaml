@@ -1,0 +1,9 @@
+id: gallon
+kind: word
+chain: 一大桶水的量 → 加仑
+idea: 人双手提着两只装满水的大桶
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: strain, hands: {l: [220, 360], r: [380, 360]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: jug, at: [210, 420], scale: 0.8, level: 0.9}
+  - {type: jug, at: [390, 420], scale: 0.8, level: 0.9, flip: true}

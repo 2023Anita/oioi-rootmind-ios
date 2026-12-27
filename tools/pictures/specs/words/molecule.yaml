@@ -1,0 +1,13 @@
+id: molecule
+kind: word
+root: mol
+chain: 小团块 → 一小团原子 → 分子
+idea: 几个小球用短棍连在一起，组成一个小团
+items:
+  - {type: line, pts: [[240, 260], [340, 320]], w: 6}
+  - {type: line, pts: [[340, 320], [300, 430]], w: 6}
+  - {type: line, pts: [[340, 320], [450, 280]], w: 6}
+  - {type: ball, at: [240, 260], r: 50, col: red}
+  - {type: ball, at: [340, 320], r: 62, col: gold}
+  - {type: ball, at: [300, 430], r: 40, col: sky}
+  - {type: ball, at: [450, 280], r: 40, col: sky}

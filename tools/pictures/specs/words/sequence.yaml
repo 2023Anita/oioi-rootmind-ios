@@ -1,0 +1,13 @@
+id: sequence
+kind: word
+root: sequ
+chain: 一个跟着一个 → 顺序；序列
+idea: 积木从矮到高一个跟着一个排队，红箭头顺着方向
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 200]]}
+  - {type: blocks, at: [90, 470], size: [60, 40], cells: [[0, 0]], cols: [gold]}
+  - {type: blocks, at: [180, 470], size: [60, 40], cells: [[0, 0], [0, 1]], cols: [gold]}
+  - {type: blocks, at: [270, 470], size: [60, 40], cells: [[0, 0], [0, 1], [0, 2]], cols: [gold]}
+  - {type: blocks, at: [360, 470], size: [60, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [red]}
+  - {type: blocks, at: [450, 470], size: [60, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4]], cols: [gold]}
+  - {type: bold_arrow, pts: [[80, 220], [380, 140]], width: 14, col: red}

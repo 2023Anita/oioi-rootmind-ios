@@ -1,0 +1,9 @@
+id: roof
+kind: word
+chain: 房子最上面盖的那层 → 屋顶
+idea: 一座房子，屋顶用红色描出，人在梯子上铺草
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [280, 470], scale: 2.4}
+  - {type: ladder, at: [470, 380], scale: 1.4, ang: -15}
+  - {type: bold_arrow, pts: [[100, 120], [180, 190]], width: 16, col: red}

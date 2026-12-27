@@ -1,0 +1,9 @@
+id: threshold
+kind: word
+chain: 跨进门那道坎 → 门槛；阈值
+idea: 一只脚正跨过门口地上的一道红线门槛
+items:
+  - {type: line, pts: [[150, 470], [150, 120], [450, 120], [450, 470]], w: 7}
+  - {type: poly, pts: [[150, 450], [450, 450], [450, 480], [150, 480]], fill: red}
+  - {type: person, name: p, hip: [300, 330], face: right, mood: happy, hands: {r: [340, 330], l: [270, 340]}, feet: {l: [250, 446], r: [360, 420]}, bend: {r_leg: 1}, scarf: red}
+  - {type: dashes, pts: [[300, 520], [400, 520]], w: 3, head: 12}

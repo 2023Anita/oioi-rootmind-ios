@@ -1,0 +1,13 @@
+id: executive
+kind: word
+root: sequ
+chain: 让事情一路做到底的人 → 主管；执行的
+idea: 主管手拿计划指着前方，后面几个人跟着照做
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: calm, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [240, 260], l: [130, 330]}, scarf: red}
+  - {type: paper, at: [120, 340], scale: 0.4, lines: 3}
+  - {type: person, name: a, hip: [300, 396], face: right, mood: calm, scale: 0.7, feet: {l: [287.4, 466], r: [312.6, 466]}}
+  - {type: person, name: b, hip: [390, 396], face: right, mood: calm, scale: 0.7, feet: {l: [377.4, 466], r: [402.6, 466]}}
+  - {type: person, name: c, hip: [480, 396], face: right, mood: calm, scale: 0.7, feet: {l: [467.4, 466], r: [492.6, 466]}}
+  - {type: bold_arrow, pts: [[280, 200], [500, 200]], width: 16, col: red}

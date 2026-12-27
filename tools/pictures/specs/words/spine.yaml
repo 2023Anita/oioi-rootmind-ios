@@ -1,0 +1,10 @@
+id: spine
+kind: word
+root: spin
+chain: 背上一节节的脊 → 脊柱
+idea: 人弯腰的背影旁，一节节的脊柱从上排到下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: spine, at: [380, 290], scale: 2.2}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: strain, lean: 30, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [230, 420]}, scarf: red, curve: 16}
+  - {type: dashes, pts: [[260, 200], [330, 230]], w: 3, col: red}

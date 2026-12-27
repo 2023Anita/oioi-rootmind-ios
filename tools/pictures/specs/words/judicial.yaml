@@ -1,0 +1,14 @@
+id: judicial
+kind: word
+root: jus
+chain: 关于审判的 → 法院里的 → 司法的
+idea: 一座带柱子的法院，门前天平和法槌
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[100, 180], [300, 100], [500, 180]], fill: gold}
+  - {type: line, pts: [[120, 180], [480, 180]], w: 6}
+  - {type: pillar, at: [160, 330], scale: 1.4}
+  - {type: pillar, at: [260, 330], scale: 1.4}
+  - {type: pillar, at: [340, 330], scale: 1.4}
+  - {type: pillar, at: [440, 330], scale: 1.4}
+  - {type: gavel, at: [300, 150], scale: 0.5, ang: -30}

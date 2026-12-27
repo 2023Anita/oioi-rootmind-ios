@@ -1,0 +1,10 @@
+id: acid
+kind: word
+chain: 酸雨落下，石头和树被蚀坏 → 酸；酸的
+idea: 乌云下着雨，下面的树叶枯黄、石柱表面被腐蚀出坑
+items:
+  - {type: cloud, at: [300, 120], scale: 2.2, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [170, 380], scale: 0.9, col: gold}
+  - {type: pillar, at: [420, 380], scale: 1.0}
+  - {type: effort, at: [420, 380], r: 50, angles: [-30, 0, 30, 150, 180, 210], len: 12, col: red}

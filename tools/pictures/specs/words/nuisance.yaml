@@ -1,0 +1,12 @@
+id: nuisance
+kind: word
+chain: 半夜邻居吵得睡不着 → 讨厌的事；麻烦
+idea: 人坐在床上捂耳皱眉，墙那边的音箱轰轰作响
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[360, 470], [360, 120]], w: 8}
+  - {type: bed, at: [200, 420], scale: 1.3}
+  - {type: person, name: p, hip: [200, 390], face: front, mood: angry, hands: {l: [176, 270], r: [224, 270]}, feet: {l: [150, 400], r: [250, 400]}, scarf: red}
+  - {type: b98_speaker, at: [460, 400], scale: 1.2}
+  - {type: sound, at: [400, 330], ang: 180, span: 60, n: 3}
+  - {type: moon, at: [470, 140], scale: 0.5}

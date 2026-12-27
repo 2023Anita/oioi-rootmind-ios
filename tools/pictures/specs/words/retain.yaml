@@ -1,0 +1,11 @@
+id: retain
+kind: word
+root: tain
+chain: 往回握住不放 → 留在手里 → 保留
+idea: 球要从手里飞走，手一把攥回，红色掉头箭头往回拉
+items:
+  - {type: hand, at: [250, 400], scale: 1.5, curl: 0.3, spread: 2}
+  - {type: ball, at: [250, 300], r: 55, col: gold}
+  - {type: motion, at: [330, 280], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: bold_arrow, pts: [[340, 200], [460, 200], [480, 300], [370, 330]], width: 22, col: red}
+  - {type: effort, at: [250, 300], r: 80, angles: [-150, -120, -60], len: 14}

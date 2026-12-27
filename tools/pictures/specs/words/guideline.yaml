@@ -1,0 +1,11 @@
+id: guideline
+kind: word
+chain: 指示牌给出每天屏幕时间的上限 → 指导方针
+idea: 一块指示牌上画着屏幕和一个限时的沙漏，孩子按着去玩球
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: signpost, at: [200, 300], scale: 1.6}
+  - {type: b96_screen, at: [200, 140], scale: 0.6, content: none}
+  - {type: hourglass, at: [290, 140], scale: 0.5}
+  - {type: person, name: c, hip: [420, 400], face: right, mood: happy, scale: 0.65, feet: {l: [400, 466], r: [440, 466]}, scarf: red}
+  - {type: ball, at: [490, 450], r: 16, col: red}

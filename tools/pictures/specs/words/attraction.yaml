@@ -1,0 +1,12 @@
+id: attraction
+kind: word
+root: tract
+chain: 往这边拉的力 → 吸引；吸引力
+idea: 两块磁铁越靠越近，中间的弧线和箭头互相拉拢
+items:
+  - {type: poly, pts: [[80, 260], [220, 260], [220, 340], [80, 340]], fill: red, opacity: 0.6}
+  - {type: poly, pts: [[380, 260], [520, 260], [520, 340], [380, 340]], fill: sky, opacity: 0.6}
+  - {type: arrow, pts: [[230, 300], [290, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[370, 300], [310, 300]], col: red, w: 5}
+  - {type: line, pts: [[220, 260], [300, 200], [380, 260]], w: 3}
+  - {type: line, pts: [[220, 340], [300, 400], [380, 340]], w: 3}

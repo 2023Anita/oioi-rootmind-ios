@@ -1,0 +1,9 @@
+id: label
+kind: word
+chain: 贴上一张写着名字的签 → 标签；贴标签
+idea: 一只手把一张标签贴到罐子上
+items:
+  - {type: pot, at: [300, 340], scale: 2.0}
+  - {type: tag, at: [300, 330], scale: 1.0}
+  - {type: hand, at: [420, 260], scale: 0.9, ang: -60, flip: true}
+  - {type: arrow, pts: [[460, 400], [380, 360]], col: red, w: 5}

@@ -1,0 +1,11 @@
+id: theater
+kind: word
+chain: 舞台上演戏，台下坐满人 → 剧院；戏剧
+idea: 两侧帷幕拉开，舞台上的演员张开手臂，台下一排观众
+items:
+  - {type: poly, pts: [[60, 80], [140, 80], [120, 370], [60, 370]], fill: red}
+  - {type: poly, pts: [[460, 80], [540, 80], [540, 370], [480, 370]], fill: red}
+  - {type: line, pts: [[50, 80], [550, 80]], w: 6}
+  - {type: person, name: p, hip: [300, 270], face: front, mood: happy, scale: 0.8, hands: {l: [230, 190], r: [370, 190]}, feet: {l: [280, 366], r: [320, 366]}, scarf: red}
+  - {type: line, pts: [[60, 370], [540, 370]], w: 5}
+  - {type: crowd, at: [300, 480], scale: 2.0, n: 6}

@@ -1,0 +1,8 @@
+id: candle
+kind: word
+root: cand
+chain: 燃烧发白光 → 蜡烛
+idea: 一支点燃的蜡烛发着亮光，照亮旁边的书
+items:
+  - {type: candle, at: [300, 300], scale: 2.2}
+  - {type: book, at: [450, 430], scale: 0.8}

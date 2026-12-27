@@ -1,0 +1,11 @@
+id: project
+kind: word
+root: ject
+chain: 向前扔 → 把计划投向远处 → 项目；投射；预计
+idea: 人把纸飞机向前用力扔出，沿虚线飞向远处的旗子
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: [[140, 45]]}
+  - {type: person, name: t, hip: [140, 360], face: right, mood: calm, hands: {r: [232, 210], l: [80, 330]}, feet: {l: [85, 466], r: [190, 466]}, scarf: red, lean: 14, bend: {r_arm: 1, l_arm: 1}}
+  - {type: paper_plane, at: [300, 180], scale: 1.2, ang: -15}
+  - {type: dashes, pts: [[260, 200], [380, 160], [470, 210], [500, 330]], w: 3, head: 12}
+  - {type: flag, at: [500, 360], scale: 1.0}

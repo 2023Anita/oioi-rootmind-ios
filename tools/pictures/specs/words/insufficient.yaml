@@ -1,0 +1,13 @@
+id: insufficient
+kind: word
+root: fac
+chain: 做得不够 → 垫得不够高 → 不足的
+idea: 人站在矮箱子上踮脚，手还是够不着树上的苹果，红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: tree, at: [420, 200], scale: 1.8, fruit: [[-22, -30], [16, -46], [28, -14]]}
+  - {type: box, at: [190, 430], size: [100, 40], depth: 12, faces: {front: gold, top: gold}}
+  - {type: person, hip: [240, 322], face: right, mood: strain, hands: {l: [200, 330], r: [320, 230]}, feet: {l: [225, 430], r: [255, 430]}, scarf: red}
+  - {type: dashes, pts: [[330, 225], [380, 180]], w: 3, head: 0, col: red}
+  - {type: line, pts: [[104, 174], [156, 226]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[156, 174], [104, 226]], w: 9, col: red, smooth: false}

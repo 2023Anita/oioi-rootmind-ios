@@ -1,0 +1,11 @@
+id: compassion
+kind: word
+root: pati
+chain: 一起感受痛苦 → 同情
+idea: 雨里，红围巾的人把伞撑到淋雨的人头上
+items:
+  - {type: cloud, at: [300, 90], scale: 1.2, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40], [360, 40]]}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: calm, hands: {r: [280, 200]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: umbrella, at: [320, 190]}
+  - {type: person, name: q, hip: [370, 364], face: left, mood: sad, feet: {l: [348, 466], r: [392, 466]}}

@@ -1,0 +1,11 @@
+id: founder
+kind: word
+root: fund
+chain: 打下地基的人 → 创始人
+idea: 人拄着铁锹，自豪地站在自己盖起的新楼前，楼顶插旗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45]]}
+  - {type: person, hip: [150, 360], face: right, mood: happy, hands: {r: [210, 330], l: [120, 400]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: shovel, at: [215, 380], scale: 1.2}
+  - {type: house, at: [400, 470], scale: 2.4}
+  - {type: flag, at: [420, 150], scale: 0.8}

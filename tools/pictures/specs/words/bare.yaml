@@ -1,0 +1,11 @@
+id: bare
+kind: word
+chain: 山火过后光秃秃一片 → 赤裸的；光秃的
+idea: 光秃秃的山坡上只剩几根焦黑的树干，雨水把泥土冲下
+items:
+  - {type: poly, pts: [[40, 480], [300, 200], [560, 480]], fill: gold}
+  - {type: line, pts: [[220, 300], [220, 230]], w: 5}
+  - {type: line, pts: [[300, 230], [300, 160]], w: 5}
+  - {type: line, pts: [[380, 300], [380, 240]], w: 5}
+  - {type: cloud, at: [460, 100], scale: 0.8, rain: true}
+  - {type: dashes, pts: [[420, 360], [500, 450]], w: 3, head: 12, col: red}

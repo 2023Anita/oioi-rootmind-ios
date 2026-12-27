@@ -1,0 +1,11 @@
+id: offend
+kind: word
+root: fend
+chain: 对着打 → 话戳到人心 → 冒犯
+idea: 一个人冲另一人说话，气泡里是闪电，对方难过地低头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [430, 45]]}
+  - {type: person, hip: [160, 360], face: right, mood: angry, hands: {r: [220, 300], l: [130, 400]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: bubble, at: [290, 170], rx: 70, ry: 50, kind: speech, fill: gold, tail: [220, 230]}
+  - {type: bolt, at: [290, 170], scale: 0.6}
+  - {type: person, hip: [430, 360], face: left, mood: sad, hands: {l: [400, 400], r: [460, 400]}, feet: {l: [400, 466], r: [460, 466]}, look: 30}

@@ -1,0 +1,13 @@
+id: disappointment
+kind: word
+root: punct
+chain: 没点中 → 期待落空 → 失望
+idea: 箭射偏飞出靶子，射箭的人垂下头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: target, at: [440, 300], scale: 1.4}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: sad, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [240, 320]}, scarf: red}
+  - {type: bow, at: [230, 320], scale: 0.7}
+  - {type: dashes, pts: [[260, 300], [380, 200], [520, 140]], w: 3, col: red, head: 14}
+  - {type: line, pts: [[422, 132], [458, 168]], w: 7, col: red}
+  - {type: line, pts: [[458, 132], [422, 168]], w: 7, col: red}

@@ -1,0 +1,11 @@
+id: discount
+kind: word
+root: count
+chain: 少数一些 → 折扣；不考虑
+idea: 价签上的价钱被红线划掉，旁边一枚钱币被拿走
+items:
+  - {type: tag, at: [260, 280], scale: 2.4}
+  - {type: line, pts: [[180, 280], [330, 280]], w: 8, col: red}
+  - {type: coin, at: [430, 420], scale: 0.8, stack: 3}
+  - {type: bold_arrow, pts: [[470, 330], [470, 220]], width: 12, col: red}
+  - {type: coin_face, at: [470, 180], scale: 0.3}

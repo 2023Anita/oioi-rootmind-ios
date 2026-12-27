@@ -1,0 +1,12 @@
+id: boom
+kind: word
+chain: 淘金热一来，小镇一下子人满为患 → 繁荣；隆隆声
+idea: 一座小镇周围突然挤满了人和新房子，柱状图猛涨
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [100, 470], scale: 0.6}
+  - {type: house, at: [190, 470], scale: 0.7}
+  - {type: house, at: [280, 470], scale: 0.6}
+  - {type: crowd, at: [200, 330], scale: 1.0, n: 4}
+  - {type: gem, at: [150, 150], scale: 0.6, col: gold}
+  - {type: b96_graph, at: [450, 300], scale: 1.4, kind: bars, bars: [20, 40, 120]}

@@ -1,0 +1,14 @@
+id: translation
+kind: word
+root: fer
+chain: 搬过去 → 把话从一边搬到另一边 → 翻译
+idea: 左边人的说话泡里是圆点，中间人把它搬到右边，变成星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[100, 45], [300, 45], [500, 45]]}
+  - {type: person, hip: [90, 376], face: right, mood: calm, hands: {l: [56, 416], r: [124, 416]}, feet: {l: [60, 482], r: [120, 482]}, scale: 0.85}
+  - {type: bubble, at: [120, 160], rx: 50, ry: 36, kind: speech, fill: gold, tail: [100, 220], dots: [[104, 160], [120, 160], [136, 160]]}
+  - {type: person, hip: [300, 360], face: front, mood: happy, hands: {l: [240, 260], r: [360, 260]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: person, hip: [510, 376], face: left, mood: calm, hands: {l: [476, 416], r: [544, 416]}, feet: {l: [480, 482], r: [540, 482]}, scale: 0.85}
+  - {type: bubble, at: [480, 160], rx: 50, ry: 36, kind: speech, fill: gold, tail: [500, 220]}
+  - {type: star, at: [480, 160], r: 16, col: gold}
+  - {type: bold_arrow, pts: [[190, 110], [300, 80], [410, 110]], width: 16, col: red}

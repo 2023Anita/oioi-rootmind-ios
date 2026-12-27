@@ -1,0 +1,14 @@
+id: terrify
+kind: word
+root: terror
+chain: 使人害怕 → 吓坏
+idea: 一声炸雷，小狗和孩子吓得钻到桌子底下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: cloud, at: [380, 100], scale: 1.4, dark: true}
+  - {type: bolt, at: [400, 220], scale: 0.8}
+  - {type: line, pts: [[60, 340], [300, 340]], w: 6}
+  - {type: line, pts: [[80, 342], [80, 466]], w: 4}
+  - {type: line, pts: [[280, 342], [280, 466]], w: 4}
+  - {type: person, name: c, hip: [180, 420], face: right, mood: surprise, scale: 0.55, hands: {l: [170, 360], r: [190, 360]}, feet: {l: [150, 466], r: [210, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: effort, at: [180, 360], r: 30, angles: [-160, -20], len: 12}

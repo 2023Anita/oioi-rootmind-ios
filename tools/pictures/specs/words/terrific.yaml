@@ -1,0 +1,10 @@
+id: terrific
+kind: word
+root: terror
+chain: 大得吓人 → 了不起 → 极好的；极大的
+idea: 新图书馆门口人山人海，大家都竖起大拇指欢呼
+items:
+  - {type: temple, at: [300, 220], scale: 1.5}
+  - {type: crowd, at: [300, 400], scale: 1.8, n: 4, rows: 2, happy: true}
+  - {type: star, at: [110, 120], r: 24}
+  - {type: star, at: [490, 110], r: 30}

@@ -1,0 +1,12 @@
+id: wedge
+kind: word
+chain: 楔子敲进石缝把石头劈开 → 楔子；楔入
+idea: 大石头裂缝里插着木楔，锤子敲下去，裂缝变宽
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [300, 370], r: 120}
+  - {type: line, pts: [[300, 260], [290, 330], [310, 400], [300, 466]], w: 5}
+  - {type: b98_wedge, at: [300, 240]}
+  - {type: hammer, at: [380, 150], ang: 40}
+  - {type: arrow, pts: [[240, 360], [200, 360]], col: red, w: 5}
+  - {type: arrow, pts: [[360, 360], [400, 360]], col: red, w: 5}

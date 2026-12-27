@@ -1,0 +1,11 @@
+id: accept
+kind: word
+root: cept
+chain: 朝自己拿过来 → 接受
+idea: 对面递过一份礼物，红围巾的人双手接过来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: happy, hands: {r: [260, 330], l: [250, 320]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: gift, at: [280, 310], scale: 0.6}
+  - {type: person, name: p, hip: [420, 358], face: left, mood: calm, hands: {l: [310, 340]}, feet: {l: [394, 466], r: [446, 466]}, hair: bun}
+  - {type: bold_arrow, pts: [[400, 200], [260, 220]], width: 14, col: red}

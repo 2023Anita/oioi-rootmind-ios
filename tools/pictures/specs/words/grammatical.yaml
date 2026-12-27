@@ -1,0 +1,14 @@
+id: grammatical
+kind: word
+root: graph
+chain: 关于文字规则的 → 合乎规矩的 → 语法的
+idea: 纸上的句子排列整齐，每行后面一个红勾，一行歪的被改正
+items:
+  - {type: paper, at: [280, 300], scale: 3.6, lines: 0}
+  - {type: line, pts: [[180, 190], [340, 190]], w: 4}
+  - {type: line, pts: [[180, 270], [340, 270]], w: 4}
+  - {type: line, pts: [[180, 350], [340, 350]], w: 4}
+  - {type: line, pts: [[365.0, 190], [376.0, 203.0], [398.0, 173.0]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[365.0, 270], [376.0, 283.0], [398.0, 253.0]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[365.0, 350], [376.0, 363.0], [398.0, 333.0]], w: 8, col: red, smooth: false}
+  - {type: pen, at: [470, 380], scale: 1.4, ang: 30}

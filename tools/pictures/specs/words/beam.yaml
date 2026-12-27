@@ -1,0 +1,12 @@
+id: beam
+kind: word
+chain: 一道又直又细的光 → 光束；横梁
+idea: 灯塔顶射出一道长长的光束，照向海面
+items:
+  - {type: water, y: 470, x: [40, 560], rows: 3, col: sky}
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 440], [40, 440]], col: ink, opacity: 0.18}
+  - {type: poly, pts: [[90, 440], [110, 200], [150, 200], [170, 440]], fill: paper}
+  - {type: poly, pts: [[100, 330], [160, 330], [163, 370], [97, 370]], fill: red}
+  - {type: poly, pts: [[95, 200], [165, 200], [130, 160]], fill: red}
+  - {type: cone, from: [140, 210], to: [550, 260], spread: 12, opacity: 0.6}
+  - {type: bulb, at: [130, 215], scale: 0.3, true: true}

@@ -1,0 +1,9 @@
+id: packaging
+kind: word
+chain: 东西外面一层层包起来 → 包装
+idea: 一个苹果装在透明盒里，外面再套纸盒，又缠着胶带
+items:
+  - {type: box, at: [160, 260], size: [260, 200], depth: 60, tape: true}
+  - {type: poly, pts: [[220, 300], [360, 300], [360, 420], [220, 420]], fill: sky, opacity: 0.25}
+  - {type: b98_fruit, at: [290, 370], scale: 0.8, kind: apple}
+  - {type: bold_arrow, pts: [[520, 200], [450, 280]], width: 14, col: red}

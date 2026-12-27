@@ -1,0 +1,10 @@
+id: junior
+kind: word
+chain: 跟在老医生身后学的年轻医生 → 较年轻的；初级的
+idea: 高个子的老医生在前，个子小一点的年轻人在后面拿着本子跟着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: s, hip: [380, 346], face: right, mood: calm, beard: true, scale: 1.1, hands: {r: [440, 300]}, feet: {l: [360, 466], r: [410, 466]}}
+  - {type: person, name: j, hip: [200, 386], face: right, mood: happy, scale: 0.75, hands: {r: [240, 330], l: [230, 335]}, feet: {l: [185, 466], r: [220, 466]}, scarf: red}
+  - {type: book, at: [245, 320], scale: 0.4}
+  - {type: arrow, pts: [[120, 200], [120, 260]], col: red, w: 5}

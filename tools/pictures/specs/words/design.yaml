@@ -1,0 +1,11 @@
+id: design
+kind: word
+root: sign
+chain: 画出标记 → 先画好样子 → 设计
+idea: 人拿尺子在板上画出房子的线条图
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: easel, at: [380, 360], scale: 1.5, picture: false}
+  - {type: line, pts: [[330, 380], [330, 320], [380, 290], [430, 320], [430, 380], [330, 380]], w: 4, smooth: false}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: think, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [300, 250]}, scarf: red}
+  - {type: ruler, at: [300, 240], scale: 0.5, ang: -30}

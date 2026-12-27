@@ -1,0 +1,10 @@
+id: overtake
+kind: word
+chain: 从后面追上去超过前面的人 → 超过；赶上
+idea: 两人赛跑，后面的人加速冲到前面，红箭头绕过去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [230, 360], face: right, mood: strain, lean: 15, hands: {l: [270, 300], r: [200, 320]}, feet: {l: [180, 460], r: [260, 460]}, scarf: gold}
+  - {type: person, name: p, hip: [380, 360], face: right, mood: happy, lean: 25, hands: {l: [440, 280], r: [330, 310]}, feet: {l: [330, 460], r: [430, 450]}, scarf: red}
+  - {type: bold_arrow, pts: [[140, 180], [260, 140], [420, 180]], width: 16, col: red}
+  - {type: motion, at: [330, 260], ang: 180, n: 3, len: 30, gap: 14}

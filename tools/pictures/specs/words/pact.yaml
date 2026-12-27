@@ -1,0 +1,11 @@
+id: pact
+kind: word
+root: pact
+chain: 系牢的约定 → 条约；协定
+idea: 两只手在一份盖红印、系着绳结的文书上握在一起
+items:
+  - {type: scroll, at: [300, 380], scale: 1.8}
+  - {type: knot, at: [300, 420], scale: 0.6}
+  - {type: hand, at: [230, 230], scale: 1.1, ang: 80}
+  - {type: hand, at: [370, 230], scale: 1.1, ang: -80, flip: true}
+  - {type: stamp, at: [420, 380], scale: 0.4}

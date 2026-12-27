@@ -1,0 +1,13 @@
+id: volunteer
+kind: word
+root: vol
+chain: 自愿出力的人 → 志愿者
+idea: 海滩上几个人自愿捡垃圾放进袋子
+items:
+  - {type: wash, pts: [[66, 420], [534, 420], [534, 500], [66, 500]], col: gold, opacity: 0.4}
+  - {type: person, name: a, hip: [200, 356], lean: 30, face: right, mood: happy, hands: {r: [270, 430]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: sack, at: [320, 430], scale: 0.8}
+  - {type: person, name: b, hip: [450, 356], lean: -25, face: left, mood: happy, hands: {l: [380, 440]}, feet: {l: [428, 466], r: [472, 466]}}
+  - {type: bottle, at: [380, 455], scale: 0.3, ang: 90}
+  - {type: heart, at: [300, 150], r: 24}
+  - {type: sun, at: [480, 110], scale: 0.6}

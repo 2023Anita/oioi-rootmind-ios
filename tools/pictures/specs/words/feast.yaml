@@ -1,0 +1,14 @@
+id: feast
+kind: word
+chain: 长桌摆满好吃的，大家一起庆祝 → 盛宴；尽情享用
+idea: 长桌上摆着烤鱼、面包、水果和汤，两边坐满笑脸
+items:
+  - {type: poly, pts: [[60, 340], [540, 340], [540, 360], [60, 360]], fill: gold}
+  - {type: line, pts: [[90, 360], [90, 470]], w: 5}
+  - {type: line, pts: [[510, 360], [510, 470]], w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fish, at: [160, 320], scale: 0.8, col: gold}
+  - {type: bread, at: [270, 320], scale: 0.7}
+  - {type: bowl, at: [380, 320], scale: 0.6, steam: true}
+  - {type: b98_fruit, at: [470, 312], scale: 0.5, kind: apple}
+  - {type: crowd, at: [300, 230], scale: 1.2, n: 5, rows: 1, gap: 90, happy: true}

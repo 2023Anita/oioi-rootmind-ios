@@ -1,0 +1,14 @@
+id: treasurer
+kind: word
+chain: 管钱记账的人 → 财务主管；司库
+idea: 人坐在桌后一手翻账本一手摞金币，旁边钱箱
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[200, 360], [500, 360], [500, 376], [200, 376]], fill: gold}
+  - {type: line, pts: [[220, 376], [220, 466]], w: 5}
+  - {type: line, pts: [[480, 376], [480, 466]], w: 5}
+  - {type: book, at: [280, 330], scale: 0.6}
+  - {type: coin, at: [400, 340], scale: 0.6, stack: 4}
+  - {type: box, at: [430, 300], size: [60, 36], depth: 12}
+  - {type: person, name: p, hip: [150, 380], face: right, mood: think, hands: {r: [250, 340]}, feet: {l: [200, 466], r: [216, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: chair, at: [145, 410]}

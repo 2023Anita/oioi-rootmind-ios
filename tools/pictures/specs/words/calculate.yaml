@@ -1,0 +1,10 @@
+id: calculate
+kind: word
+root: calc
+chain: 摆小石子 → 一颗颗算 → 计算
+idea: 人拨着算盘上的珠子算数
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [260, 380], size: [220, 20], depth: 14}
+  - {type: abacus, at: [370, 330], scale: 1.3}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [310, 330], l: [300, 340]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}

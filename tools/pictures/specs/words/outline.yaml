@@ -1,0 +1,13 @@
+id: outline
+kind: word
+chain: 只勾出轮廓和要点 → 轮廓；大纲
+idea: 一张纸上用虚线勾着一个房子的外框，旁边三条要点线
+items:
+  - {type: paper, at: [300, 300], scale: 3.2, lines: 0}
+  - {type: dashes, pts: [[150, 340], [150, 220], [230, 160], [310, 220], [310, 340], [150, 340]], w: 3, col: red}
+  - {type: ball, at: [370, 200], r: 8, col: ink}
+  - {type: line, pts: [[390, 200], [450, 200]], w: 4}
+  - {type: ball, at: [370, 260], r: 8, col: ink}
+  - {type: line, pts: [[390, 260], [440, 260]], w: 4}
+  - {type: ball, at: [370, 320], r: 8, col: ink}
+  - {type: line, pts: [[390, 320], [455, 320]], w: 4}

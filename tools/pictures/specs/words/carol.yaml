@@ -1,0 +1,15 @@
+id: carol
+kind: word
+chain: 冬夜挨家挨户唱歌 → 颂歌；欢唱
+idea: 雪夜里几个人提着灯笼站在门口唱歌，音符飘起
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moon, at: [480, 90], scale: 0.6}
+  - {type: house, at: [440, 468], scale: 1.3}
+  - {type: person, name: a, hip: [120, 376], face: right, mood: happy, scale: 0.85, feet: {l: [101.3, 466], r: [138.7, 466]}, hat: red}
+  - {type: person, name: p, hip: [210, 376], face: right, mood: happy, scale: 0.85, hands: {r: [260, 320]}, feet: {l: [191.3, 466], r: [228.7, 466]}, scarf: red}
+  - {type: person, name: b, hip: [300, 376], face: right, mood: happy, scale: 0.85, feet: {l: [281.3, 466], r: [318.7, 466]}, scarf: gold}
+  - {type: candle, at: [268, 330], scale: 0.5}
+  - {type: note, at: [200, 150], scale: 0.7}
+  - {type: note, at: [320, 120], scale: 0.6}
+  - {type: drops, pts: [[100, 100], [380, 180], [60, 260]], scale: 0.15, col: sky}

@@ -1,0 +1,15 @@
+id: generally
+kind: word
+root: gen
+chain: 整个种类上看 → 大多都这样 → 通常；普遍地
+idea: 七只鸟里六只往左飞，只有一只往右
+items:
+  - {type: bird, at: [150, 160], scale: 0.9}
+  - {type: bird, at: [250, 200], scale: 0.9}
+  - {type: bird, at: [350, 150], scale: 0.9}
+  - {type: bird, at: [180, 300], scale: 0.9}
+  - {type: bird, at: [300, 330], scale: 0.9}
+  - {type: bird, at: [420, 290], scale: 0.9}
+  - {type: bird, at: [480, 450], scale: 0.7, flip: true}
+  - {type: bold_arrow, pts: [[480, 220], [360, 220], [240, 240]], width: 20, col: red}
+  - {type: arrow, pts: [[440, 400], [520, 400]], col: ink, w: 4}

@@ -1,0 +1,11 @@
+id: settlement
+kind: word
+chain: 几户人家围在一起住下 → 定居点
+idea: 河边几座小房子和一块田，有炊烟升起
+items:
+  - {type: river, from: [40, 520], to: [560, 480], w0: 40, w1: 50}
+  - {type: house, at: [180, 400], scale: 0.8}
+  - {type: house, at: [300, 380], scale: 0.9}
+  - {type: house, at: [420, 400], scale: 0.8}
+  - {type: tent, at: [520, 390], scale: 0.6}
+  - {type: b96_steam, at: [300, 200], scale: 0.8, col: ink}

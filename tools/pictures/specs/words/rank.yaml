@@ -1,0 +1,12 @@
+id: rank
+kind: word
+chain: 一级比一级高的台阶位次 → 等级；排名
+idea: 三个人站在高低不同的台阶上，最高的戴头盔，肩上星星最多
+items:
+  - {type: stairs, at: [300, 400], scale: 2.6, n: 3}
+  - {type: person, name: a, hip: [170, 420], face: right, scale: 0.55, feet: {l: [160, 470], r: [180, 470]}}
+  - {type: person, name: b, hip: [300, 340], face: right, scale: 0.55, feet: {l: [290, 392], r: [310, 392]}}
+  - {type: person, name: c, hip: [430, 260], face: right, scale: 0.55, feet: {l: [420, 312], r: [440, 312]}, scarf: red}
+  - {type: star, at: [300, 230], r: 10, col: gold}
+  - {type: star, at: [420, 150], r: 10, col: gold}
+  - {type: star, at: [445, 150], r: 10, col: gold}

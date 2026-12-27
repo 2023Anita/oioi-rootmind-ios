@@ -1,0 +1,15 @@
+id: plantation
+kind: word
+root: plant
+chain: 栽种的地方 → 种植园
+idea: 一大片整齐的果树一行行排开，一个人在其中劳作
+items:
+  - {type: tree, at: [120, 300], scale: 0.7, fruit: [[-10, -10], [15, -20]]}
+  - {type: tree, at: [260, 300], scale: 0.7, fruit: [[-10, -10], [15, -20]]}
+  - {type: tree, at: [400, 300], scale: 0.7, fruit: [[-10, -10], [15, -20]]}
+  - {type: tree, at: [520, 300], scale: 0.7}
+  - {type: tree, at: [190, 440], scale: 0.7}
+  - {type: tree, at: [330, 440], scale: 0.7}
+  - {type: tree, at: [470, 440], scale: 0.7}
+  - {type: ground, y: 510, x: [40, 560]}
+  - {type: person, name: p, hip: [560, 457], face: left, mood: happy, scale: 0.5, feet: {l: [549, 506], r: [571, 506]}, scarf: red}

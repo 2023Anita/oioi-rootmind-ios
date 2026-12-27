@@ -1,0 +1,10 @@
+id: shiny
+kind: word
+chain: 金子表面亮闪闪 → 发光的；闪亮的
+idea: 一堆金币和宝石，周围闪着星光
+items:
+  - {type: coin, at: [260, 380], scale: 1.8, stack: 4}
+  - {type: gem, at: [380, 360], scale: 1.4}
+  - {type: star, at: [200, 230], r: 18, col: gold}
+  - {type: star, at: [430, 230], r: 22, col: gold}
+  - {type: star, at: [320, 180], r: 12, col: gold}

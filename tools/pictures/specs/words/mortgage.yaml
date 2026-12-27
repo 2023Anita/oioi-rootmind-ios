@@ -1,0 +1,10 @@
+id: mortgage
+kind: word
+root: mort
+chain: 至死方休的抵押 → 拿房子押钱 → 抵押贷款
+idea: 一座房子被锁链拴在一袋钱上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 80]]}
+  - {type: house, at: [150, 470], scale: 1.4}
+  - {type: chain, a: [230, 380], b: [400, 380], n: 6}
+  - {type: moneybag, at: [450, 400]}

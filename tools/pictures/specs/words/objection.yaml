@@ -1,0 +1,13 @@
+id: objection
+kind: word
+root: ject
+chain: 对着扔回去 → 当场顶回去 → 反对
+idea: 一人递来一张纸，对面的人伸手挡住，把纸扔回，红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [430, 45]]}
+  - {type: person, hip: [160, 360], face: right, mood: calm, hands: {r: [240, 300], l: [130, 400]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: paper, at: [300, 250], scale: 0.8, lines: 3}
+  - {type: person, hip: [430, 360], face: left, mood: angry, hands: {l: [340, 250], r: [460, 400]}, feet: {l: [400, 466], r: [460, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[330, 200], [260, 150], [200, 200]], width: 14, col: red}
+  - {type: line, pts: [[270, 220], [330, 280]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[330, 220], [270, 280]], w: 9, col: red, smooth: false}

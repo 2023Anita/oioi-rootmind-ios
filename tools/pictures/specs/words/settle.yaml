@@ -1,0 +1,11 @@
+id: settle
+kind: word
+chain: 停下来安顿 → 定居 → 解决
+idea: 一家人推着车来到山谷，盖起房子住下来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 60]]}
+  - {type: mountain, at: [450, 250], scale: 1.2}
+  - {type: house, at: [360, 470]}
+  - {type: cart, at: [100, 380], size: [100, 70]}
+  - {type: person, name: p, hip: [250, 356], face: right, mood: happy, hands: {r: [320, 360]}, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
+  - {type: arrow, pts: [[200, 160], [320, 300]], col: red, w: 5}

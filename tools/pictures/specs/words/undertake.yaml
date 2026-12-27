@@ -1,0 +1,9 @@
+id: undertake
+kind: word
+chain: 把一大项工作扛到肩上 → 承担；着手
+idea: 人把一个沉重的大箱子扛上肩，迈步出发
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [190, 150], size: [180, 110], depth: 30, tape: true}
+  - {type: person, name: p, hip: [280, 370], face: right, mood: strain, hands: {r: [300, 260], l: [250, 262]}, feet: {l: [240, 466], r: [320, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bold_arrow, pts: [[390, 380], [520, 380]], width: 18, col: red}

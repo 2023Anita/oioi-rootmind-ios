@@ -1,0 +1,15 @@
+id: satisfaction
+kind: word
+root: sat
+chain: 做够了 → 心满意足 → 满意
+idea: 人吃完一大碗饭，摸着肚子笑，碗已经空了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[260, 380], [500, 380]], w: 7, col: ink}
+  - {type: line, pts: [[276, 382], [276, 468]], w: 5, col: ink}
+  - {type: line, pts: [[484, 382], [484, 468]], w: 5, col: ink}
+  - {type: bowl, at: [380, 360], scale: 0.8, food: false}
+  - {type: chair, at: [180, 420], scale: 1.0}
+  - {type: person, name: p, hip: [186, 410], face: right, mood: happy, feet: {l: [244, 466], r: [260, 466]}, hands: {r: [200, 360], l: [190, 350]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: star, at: [240, 160], r: 16, col: gold}
+  - {type: star, at: [330, 200], r: 12, col: gold}

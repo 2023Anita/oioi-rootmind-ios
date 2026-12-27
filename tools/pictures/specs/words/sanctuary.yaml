@@ -1,0 +1,15 @@
+id: sanctuary
+kind: word
+root: sacr
+chain: 圣所 → 受保护的地方 → 保护区；避难所
+idea: 围栏里的树林中，小鸟和羊安心待着，外面的狼进不去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 160]]}
+  - {type: fence, at: [210, 430], scale: 0.9}
+  - {type: tree, at: [330, 330], scale: 1.2}
+  - {type: tree, at: [470, 350], scale: 0.9}
+  - {type: sheep, at: [420, 430], scale: 0.6}
+  - {type: bird, at: [380, 200], scale: 0.6}
+  - {type: wolf, at: [100, 430], scale: 0.6}
+  - {type: line, pts: [[132, 322], [168, 358]], w: 7, col: red}
+  - {type: line, pts: [[168, 322], [132, 358]], w: 7, col: red}

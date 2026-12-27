@@ -1,0 +1,13 @@
+id: legendary
+kind: word
+root: lect
+chain: 传说里的 → 了不起 → 传奇的
+idea: 高台上一座戴王冠的英雄雕像，台下人仰头看，四周星星
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: []}
+  - {type: box, at: [220, 340], size: [160, 140], depth: 16, faces: {front: gold, top: gold}}
+  - {type: person, hip: [300, 234], face: front, mood: happy, hands: {l: [250, 280], r: [360, 160]}, feet: {l: [285, 340], r: [315, 340]}, head_wash: gold}
+  - {type: crown, at: [300, 90], scale: 0.6}
+  - {type: crowd, at: [110, 460], scale: 1.2, n: 2, rows: 1}
+  - {type: star, at: [450, 120], r: 18, col: gold}
+  - {type: star, at: [150, 160], r: 14, col: gold}

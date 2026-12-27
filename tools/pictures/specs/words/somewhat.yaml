@@ -1,0 +1,8 @@
+id: somewhat
+kind: word
+chain: 只比另一边暖一点点 → 有点
+idea: 两个温度计并排，右边的只比左边高出一小格
+items:
+  - {type: thermometer, at: [220, 300], scale: 2.2, level: 0.5}
+  - {type: thermometer, at: [380, 300], scale: 2.2, level: 0.58}
+  - {type: arrow, pts: [[440, 230], [440, 205]], col: red, w: 4}

@@ -1,0 +1,9 @@
+id: bout
+kind: word
+chain: 一场流感躺倒好几天 → 一阵；一场
+idea: 人盖着被子躺在床上，嘴里含体温计，头顶乌云
+items:
+  - {type: bed, at: [300, 420], scale: 2.0}
+  - {type: profile_head, at: [180, 330], scale: 0.6}
+  - {type: thermometer, at: [250, 330], scale: 0.5, ang: 80, level: 0.9}
+  - {type: cloud, at: [300, 150], dark: true}

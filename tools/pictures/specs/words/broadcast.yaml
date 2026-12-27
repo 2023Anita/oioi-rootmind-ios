@@ -1,0 +1,11 @@
+id: broadcast
+kind: word
+root: cast
+chain: 向四方宽宽撒出去 → 广播
+idea: 喇叭朝外放出一大圈声波，传向远处好几座房子
+items:
+  - {type: megaphone, at: [140, 300], scale: 1.6}
+  - {type: sound, at: [220, 300], ang: 0, span: 120, n: 4, r0: 40, step: 40}
+  - {type: house, at: [480, 200], scale: 0.6}
+  - {type: house, at: [500, 360], scale: 0.6}
+  - {type: house, at: [430, 470], scale: 0.6}

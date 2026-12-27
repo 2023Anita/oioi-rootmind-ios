@@ -1,0 +1,13 @@
+id: event
+kind: word
+root: ven
+chain: 从时间里冒出来的事 → 事件
+idea: 一颗小行星拖着尾巴撞向地面，地上爆起一团尘土
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: ball, at: [400, 160], r: 30, col: gold}
+  - {type: motion, at: [470, 110], ang: -35, n: 4, len: 50, gap: 16}
+  - {type: dashes, pts: [[380, 190], [320, 330]], w: 3, head: 14, col: red}
+  - {type: cloud, at: [300, 410], scale: 1.4}
+  - {type: effort, at: [300, 430], r: 80, angles: [-170, -140, -40, -10], len: 22, col: red}
+  - {type: clock, at: [120, 140], scale: 0.7}

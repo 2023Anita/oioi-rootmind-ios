@@ -1,0 +1,13 @@
+id: envisage
+kind: word
+root: vis
+chain: 使在心里看见 → 设想
+idea: 规划师闭着眼想，气泡里是人们走路骑车的城市
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: think, hands: {r: [200, 240]}, feet: {l: [148, 466], r: [192, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bubble, at: [390, 190], rx: 140, ry: 100, kind: thought, tail: [250, 260], fill: gold}
+  - {type: city, at: [390, 200], scale: 0.6}
+  - {type: person, hip: [350, 242], face: right, mood: happy, scale: 0.25, feet: {l: [344, 266], r: [356, 266]}, scarf: red}
+  - {type: wheel, at: [430, 262], scale: 0.15}
+  - {type: wheel, at: [450, 262], scale: 0.15}

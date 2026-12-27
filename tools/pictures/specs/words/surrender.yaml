@@ -1,0 +1,11 @@
+id: surrender
+kind: word
+root: rend
+chain: 交上去 → 举旗认输 → 投降；放弃
+idea: 人双手高举一面白旗，武器丢在脚边，红箭头向上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: sad, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [250, 180], r: [330, 150]}, scarf: red}
+  - {type: flag, at: [370, 110], scale: 0.9, col: paper}
+  - {type: shield, at: [180, 440], scale: 0.6}
+  - {type: bold_arrow, pts: [[470, 360], [470, 160]], width: 18, col: red}

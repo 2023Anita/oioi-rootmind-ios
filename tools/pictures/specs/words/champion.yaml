@@ -1,0 +1,12 @@
+id: champion
+kind: word
+root: camp
+chain: 战场上的胜者 → 冠军
+idea: 红围巾的人站在最高领奖台上，双手举起奖杯
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [150, 470], size: [100, 60], cells: [[0, 0], [1, 0], [1, 1], [2, 0]], cols: [gold, red]}
+  - {type: person, name: p, hip: [300, 238], face: front, mood: happy, hands: {l: [270, 140], r: [330, 140]}, feet: {l: [274, 346], r: [326, 346]}, scarf: red}
+  - {type: trophy, at: [300, 110], scale: 0.6}
+  - {type: star, at: [150, 200], r: 16, col: gold}
+  - {type: star, at: [450, 200], r: 16, col: gold}

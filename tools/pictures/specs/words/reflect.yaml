@@ -1,0 +1,11 @@
+id: reflect
+kind: word
+root: flect
+chain: 弯回去 → 光被弹回来 → 反射；反映；反思
+idea: 太阳光射到镜子上，被弹回去，红色光线折返
+items:
+  - {type: sun, at: [120, 130], scale: 1.0}
+  - {type: mirror, at: [430, 330], scale: 1.4}
+  - {type: arrow, pts: [[170, 180], [380, 330]], col: red, w: 6}
+  - {type: arrow, pts: [[380, 330], [200, 450]], col: red, w: 6}
+  - {type: effort, at: [380, 330], r: 24, angles: [-150, 150, 180], len: 12}

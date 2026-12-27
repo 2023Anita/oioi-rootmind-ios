@@ -1,0 +1,10 @@
+id: weapon
+kind: word
+chain: 打猎用的工具 → 武器
+idea: 地上摆着一支石头矛和一把石斧，远处一头大象似的猛兽
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 160]]}
+  - {type: spear, at: [250, 430], scale: 1.4}
+  - {type: axe, at: [200, 380], scale: 0.8, ang: 30}
+  - {type: ox, at: [460, 380], scale: 1.4}
+  - {type: mountain, at: [120, 300], scale: 0.5}

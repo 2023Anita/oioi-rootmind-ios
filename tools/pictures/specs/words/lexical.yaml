@@ -1,0 +1,12 @@
+id: lexical
+kind: word
+root: log
+chain: 一个个的词语 → 词汇的
+idea: 一本打开的书上飘起许多小对话泡，每个泡里一颗点，像一个个词
+items:
+  - {type: book, at: [300, 440], scale: 1.6}
+  - {type: bubble, at: [170, 200], rx: 50, ry: 34, kind: speech, tail: [220, 330], fill: gold, dots: [[170, 200]]}
+  - {type: bubble, at: [300, 150], rx: 56, ry: 36, kind: speech, tail: [300, 330], fill: gold, dots: [[285, 150], [315, 150]]}
+  - {type: bubble, at: [430, 210], rx: 50, ry: 34, kind: speech, tail: [380, 330], fill: gold, dots: [[430, 210]]}
+  - {type: bubble, at: [240, 290], rx: 40, ry: 28, kind: speech, tail: [270, 350], fill: gold}
+  - {type: bubble, at: [370, 290], rx: 40, ry: 28, kind: speech, tail: [340, 350], fill: gold}

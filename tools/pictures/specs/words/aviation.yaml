@@ -1,0 +1,10 @@
+id: aviation
+kind: word
+chain: 飞机飞上蓝天 → 航空
+idea: 一架飞机在云间飞过，下面是跑道
+items:
+  - {type: cloud, at: [140, 160]}
+  - {type: cloud, at: [460, 300], scale: 0.8}
+  - {type: paper_plane, at: [300, 230], scale: 2.6, ang: -15}
+  - {type: line, pts: [[60, 480], [540, 480]], w: 5}
+  - {type: dashes, pts: [[100, 460], [500, 460]], w: 3, head: 0, col: red}

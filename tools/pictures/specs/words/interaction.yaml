@@ -1,0 +1,14 @@
+id: interaction
+kind: word
+root: act
+chain: 在彼此之间做 → 你来我往 → 相互作用
+idea: 两个人之间一个球来回传，两条弧线一来一往
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40], [480, 40]]}
+  - {type: person, name: p, hip: [120, 358], face: right, mood: happy, hands: {r: [180, 270]}, feet: {l: [94, 466], r: [146, 466]}, scarf: red}
+  - {type: person, name: p, hip: [480, 358], face: left, mood: happy, hands: {l: [420, 270]}, feet: {l: [454, 466], r: [506, 466]}}
+  - {type: ball, at: [300, 160], r: 18, col: gold}
+  - {type: dashes, pts: [[190, 260], [300, 160], [410, 260]], w: 3, head: 12}
+  - {type: dashes, pts: [[410, 300], [300, 380], [190, 300]], w: 3, head: 12}
+  - {type: arrow, pts: [[260, 230], [340, 230]], col: red, w: 5}
+  - {type: arrow, pts: [[340, 330], [260, 330]], col: red, w: 5}

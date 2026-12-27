@@ -1,0 +1,9 @@
+id: steak
+kind: word
+chain: 厚厚一块煎好的牛肉 → 牛排
+idea: 盘子上放着一块带烤纹的厚牛排，旁边刀叉
+items:
+  - {type: ringshape, at: [300, 320], r: 180}
+  - {type: b97_steak, at: [300, 320], scale: 2.4}
+  - {type: knife, at: [520, 330], scale: 1.0, ang: 90}
+  - {type: sprout, at: [380, 240], scale: 0.4, stage: 2}

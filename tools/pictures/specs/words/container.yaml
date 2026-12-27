@@ -1,0 +1,11 @@
+id: container
+kind: word
+root: tain
+chain: 把东西装在一起的东西 → 容器
+idea: 一只手提着陶罐，旁边是箱子和量杯，都装着东西
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 200]]}
+  - {type: pot, at: [300, 360], scale: 1.6, col: gold}
+  - {type: jug, at: [470, 390], scale: 1.0, level: 0.6}
+  - {type: box, at: [60, 340], size: [110, 90], depth: 24, faces: {front: gold}}
+  - {type: bread, at: [110, 330], scale: 0.5}

@@ -1,0 +1,12 @@
+id: request
+kind: word
+root: quest
+chain: 一再开口寻求 → 请求
+idea: 人摊开双手向对面的人请求，话泡里是一块面包
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: calm, lean: 10, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [260, 330], l: [250, 340]}, scarf: red}
+  - {type: person, name: b, hip: [430, 364], face: left, mood: calm, feet: {l: [412.0, 466], r: [448.0, 466]}}
+  - {type: bubble, at: [260, 170], rx: 70, ry: 46, kind: speech, fill: paper, tail: [200, 230]}
+  - {type: bread, at: [260, 172], scale: 0.5}
+  - {type: bold_arrow, pts: [[300, 400], [360, 400]], width: 12, col: red}

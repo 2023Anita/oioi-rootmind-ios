@@ -1,0 +1,13 @@
+id: procedure
+kind: word
+root: cede
+chain: 按次序往前走 → 一道道关口 → 程序；手续
+idea: 人依次穿过一扇扇门往前走，红箭头连着门
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [60, 260], size: [90, 210], open: 0.7}
+  - {type: door, at: [250, 260], size: [90, 210], open: 0.7}
+  - {type: door, at: [440, 260], size: [90, 210], open: 0.0}
+  - {type: person, name: p, hip: [370, 380], face: right, mood: calm, scale: 0.8, hands: {r: [400, 380]}, feet: {l: [349, 466], r: [391, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[110, 200], [290, 200]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[300, 200], [480, 200]], width: 12, col: red}

@@ -1,0 +1,9 @@
+id: awareness
+kind: word
+chain: 灯泡在头上亮了，大家都意识到 → 意识；认识
+idea: 海滩上一群人看着塑料瓶，头顶灯泡亮起
+items:
+  - {type: water, y: 470, x: [40, 560], rows: 2, col: sky}
+  - {type: crowd, at: [250, 420], scale: 1.6, n: 4}
+  - {type: bottle, at: [480, 430], scale: 0.6, ang: 70}
+  - {type: bulb, at: [250, 150], scale: 1.1, true: true}

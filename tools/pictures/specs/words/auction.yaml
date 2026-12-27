@@ -1,0 +1,12 @@
+id: auction
+kind: word
+root: aug
+chain: 价钱一路往上加 → 拍卖
+idea: 拍卖人举槌，台下人举手，旁边一摞钱币越叠越高
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [440, 358], face: left, mood: calm, hands: {l: [380, 220]}, feet: {l: [414, 466], r: [466, 466]}, scarf: red}
+  - {type: gavel, at: [380, 200], scale: 0.6}
+  - {type: crowd, at: [170, 445], scale: 0.96, n: 3, rows: 1}
+  - {type: coin, at: [300, 420], scale: 0.7, stack: 5}
+  - {type: bold_arrow, pts: [[300, 360], [300, 240]], width: 14, col: red}

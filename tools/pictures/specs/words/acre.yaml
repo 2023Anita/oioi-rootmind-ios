@@ -1,0 +1,10 @@
+id: acre
+kind: word
+chain: 一家分到的一大块方田 → 英亩
+idea: 一块方方正正被篱笆围起来的大田，一个人站在角上丈量
+items:
+  - {type: poly, pts: [[120, 260], [480, 260], [540, 480], [60, 480]], fill: sage}
+  - {type: line, pts: [[120, 260], [480, 260], [540, 480], [60, 480], [120, 260]], w: 5, smooth: false, col: red}
+  - {type: grass, at: [300, 380], n: 6, gap: 60}
+  - {type: person, name: p, hip: [500, 210], face: left, mood: calm, scale: 0.5, feet: {l: [490, 258], r: [510, 258]}, scarf: red}
+  - {type: ruler, at: [300, 220], scale: 1.6}

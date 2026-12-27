@@ -1,0 +1,13 @@
+id: unrest
+kind: word
+chain: 物价涨，街上人群骚动 → 动荡；不安
+idea: 面包价签上的红箭头一路向上，街上人群挥拳抗议
+items:
+  - {type: bread, at: [140, 150], scale: 0.8}
+  - {type: tag, at: [260, 150], scale: 0.8}
+  - {type: arrow, pts: [[320, 220], [380, 100]], col: red, w: 6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [300, 430], scale: 1.4, n: 7, rows: 2, gap: 60}
+  - {type: fist, at: [200, 300], scale: 0.5, ang: -90}
+  - {type: fist, at: [400, 290], scale: 0.5, ang: -90}
+  - {type: effort, at: [300, 320], r: 100, angles: [-150, -90, -30], len: 14, col: red}

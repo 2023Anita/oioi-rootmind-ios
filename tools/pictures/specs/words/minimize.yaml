@@ -1,0 +1,12 @@
+id: minimize
+kind: word
+root: min
+chain: 使变到最小 → 尽量缩小 → 使最小化
+idea: 一个大球（虚线）被四面的红箭头往里压，缩成中间一个小球
+items:
+  - {type: ringshape, at: [300, 300], r: 170, fill: false}
+  - {type: ball, at: [300, 300], r: 40, col: gold}
+  - {type: arrow, pts: [[300, 90], [300, 220]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 510], [300, 380]], col: red, w: 5}
+  - {type: arrow, pts: [[90, 300], [220, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[510, 300], [380, 300]], col: red, w: 5}

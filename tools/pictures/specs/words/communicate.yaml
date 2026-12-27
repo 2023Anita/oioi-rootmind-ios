@@ -1,0 +1,11 @@
+id: communicate
+kind: word
+root: mun
+chain: 使共有 → 把想法传过去 → 交流；传达
+idea: 一个人头里的灯泡，顺着话泡传进另一个人的头里
+items:
+  - {type: profile_head, at: [140, 300], scale: 1.0}
+  - {type: profile_head, at: [460, 300], scale: 1.0, flip: true}
+  - {type: bulb, at: [150, 240], scale: 0.4, 'on': true}
+  - {type: bulb, at: [450, 240], scale: 0.4, 'on': true}
+  - {type: dashes, pts: [[210, 320], [300, 260], [390, 320]], w: 3, head: 12}

@@ -1,0 +1,14 @@
+id: aggregate
+kind: word
+chain: 一小堆一小堆合成一大堆 → 总数；聚集；合计的
+idea: 四小堆金币用箭头汇到中间合成一大堆
+items:
+  - {type: coin, at: [100, 150], scale: 0.6, stack: 2}
+  - {type: coin, at: [500, 150], scale: 0.6, stack: 2}
+  - {type: coin, at: [100, 470], scale: 0.6, stack: 2}
+  - {type: coin, at: [500, 470], scale: 0.6, stack: 2}
+  - {type: arrow, pts: [[150, 180], [240, 260]], col: red, w: 5}
+  - {type: arrow, pts: [[450, 180], [360, 260]], col: red, w: 5}
+  - {type: arrow, pts: [[150, 440], [240, 360]], col: red, w: 5}
+  - {type: arrow, pts: [[450, 440], [360, 360]], col: red, w: 5}
+  - {type: coin, at: [300, 330], scale: 1.4, stack: 6}

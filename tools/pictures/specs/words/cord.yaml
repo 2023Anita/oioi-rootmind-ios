@@ -1,0 +1,11 @@
+id: cord
+kind: word
+root: chord
+chain: 绳 → 绳索；声带
+idea: 一根粗绳在两根木桩间拉紧，中间打了个结
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stake, at: [100, 400], scale: 1.2}
+  - {type: stake, at: [500, 400], scale: 1.2}
+  - {type: rope, pts: [[110, 360], [300, 380], [490, 360]], thick: 8}
+  - {type: knot, at: [300, 380], scale: 0.7}

@@ -1,0 +1,11 @@
+id: predict
+kind: word
+root: dict
+chain: 预先说出来 → 预测
+idea: 天还晴着，人指着远方说要下雨，气泡里是雨云
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [100, 100], scale: 0.6}
+  - {type: person, name: p, hip: [220, 358], face: right, mood: calm, hands: {r: [300, 220]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: bubble, at: [420, 170], rx: 100, ry: 70, kind: speech, fill: sky, tail: [280, 240]}
+  - {type: cloud, at: [420, 160], scale: 0.8, rain: true}

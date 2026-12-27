@@ -1,0 +1,10 @@
+id: junction
+kind: word
+root: junct
+chain: 连接处 → 几条路交会的地方 → 交叉点；连接处
+idea: 两条路十字交叉，交会处一个红点，路口立着路牌
+items:
+  - {type: poly, pts: [[40, 260], [560, 260], [560, 340], [40, 340]], fill: ink, opacity: 0.15}
+  - {type: poly, pts: [[260, 40], [340, 40], [340, 560], [260, 560]], fill: ink, opacity: 0.15}
+  - {type: ringshape, at: [300, 300], r: 20, fill: red}
+  - {type: signpost, at: [430, 200], scale: 1.0}

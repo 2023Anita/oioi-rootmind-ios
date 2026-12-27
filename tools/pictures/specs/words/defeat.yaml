@@ -1,0 +1,11 @@
+id: defeat
+kind: word
+chain: 被打败只能掉头撤过河 → 击败；失败
+idea: 倒下的旗子，一队人低头往回撤，前面竖着胜利一方的旗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flag, at: [140, 420], scale: 1.0, ang: 70}
+  - {type: person, name: a, hip: [260, 370], face: left, mood: sad, scale: 0.8, feet: {l: [240, 466], r: [280, 466]}}
+  - {type: person, name: b, hip: [360, 370], face: left, mood: sad, scale: 0.8, feet: {l: [340, 466], r: [380, 466]}}
+  - {type: flag, at: [500, 260], scale: 1.4, col: red}
+  - {type: bold_arrow, pts: [[400, 150], [200, 150]], width: 16, col: red}

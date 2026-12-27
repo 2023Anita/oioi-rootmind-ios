@@ -1,0 +1,11 @@
+id: textile
+kind: word
+root: text
+chain: 织出来的东西 → 纺织品
+idea: 织好的布卷成一卷卷，旁边是线轴
+items:
+  - {type: spool, at: [120, 380], scale: 1.1}
+  - {type: poly, pts: [[220, 280], [480, 280], [480, 460], [220, 460]], fill: red, opacity: 0.35}
+  - {type: weave, at: [350, 370], scale: 1.4, n: 5}
+  - {type: thread, pts: [[140, 330], [200, 280], [230, 300]], col: red}
+  - {type: ground, y: 470, x: [60, 540], shadows: []}

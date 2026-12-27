@@ -1,0 +1,10 @@
+id: bother
+kind: word
+chain: 凑太近，惊扰到动物 → 打扰；麻烦
+idea: 人凑近一只正在睡觉的羊，羊被吓醒，头上冒出惊吓线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sheep, at: [400, 410], scale: 1.4}
+  - {type: effort, at: [450, 350], r: 40, angles: [-120, -80, -40], len: 16, col: red}
+  - {type: person, name: p, hip: [210, 356], lean: 20, face: right, mood: happy, hands: {r: [330, 360], l: [300, 330]}, feet: {l: [185, 466], r: [235, 466]}, scarf: red}
+  - {type: b96_noentry, at: [130, 130], scale: 0.7}

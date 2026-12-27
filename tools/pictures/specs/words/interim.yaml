@@ -1,0 +1,13 @@
+id: interim
+kind: word
+chain: 正式的人来之前先顶一阵 → 临时的；过渡期
+idea: 一人暂坐在办公桌后，旁边沙漏在漏，门外正式的人还没到（虚线人形）
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [180, 410], scale: 1.0}
+  - {type: person, name: p, hip: [186, 380], face: right, mood: calm, hands: {r: [250, 360], l: [240, 370]}, feet: {l: [250, 466], r: [266, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: line, pts: [[230, 380], [340, 380]], w: 5}
+  - {type: hourglass, at: [310, 330], scale: 0.6}
+  - {type: dashes, pts: [[470, 470], [470, 360], [440, 280], [470, 240], [500, 280], [470, 360]], w: 3}
+  - {type: dashes, pts: [[440, 300], [500, 300]], w: 3}
+  - {type: arrow, pts: [[540, 400], [520, 400]], col: red, w: 4}

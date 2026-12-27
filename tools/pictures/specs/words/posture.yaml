@@ -1,0 +1,11 @@
+id: posture
+kind: word
+root: pos
+chain: 身体摆放的样子 → 姿势；态度
+idea: 人头顶一本书挺直站好，旁边一条红虚线笔直
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [260, 360], r: [340, 360]}, scarf: red}
+  - {type: book, at: [300, 212], scale: 0.5}
+  - {type: dashes, pts: [[380, 190], [380, 466]], w: 3, col: red}
+  - {type: dashes, pts: [[220, 190], [220, 466]], w: 3, col: red}

@@ -1,0 +1,12 @@
+id: terrace
+kind: word
+root: terra
+chain: 土堆成一层层平台 → 梯田 → 露台
+idea: 山坡上一层层台阶状的梯田，每层都种着稻子
+items:
+  - {type: poly, pts: [[40, 500], [560, 500], [560, 160], [470, 160], [470, 240], [360, 240], [360, 320], [250, 320], [250, 400], [140, 400], [140, 470], [40, 470]], fill: gold, opacity: 0.55}
+  - {type: grass, at: [60, 460], n: 3, gap: 26, h: 24, ear: true}
+  - {type: grass, at: [160, 390], n: 3, gap: 26, h: 24, ear: true}
+  - {type: grass, at: [270, 310], n: 3, gap: 26, h: 24, ear: true}
+  - {type: grass, at: [380, 230], n: 3, gap: 26, h: 24, ear: true}
+  - {type: grass, at: [490, 150], n: 2, gap: 26, h: 24, ear: true}

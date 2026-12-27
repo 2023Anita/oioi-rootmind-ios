@@ -1,0 +1,9 @@
+id: improvement
+kind: word
+chain: 成绩一格格往上走 → 改进
+idea: 柱状图三根柱子越来越高，旁边一个人开心举手
+items:
+  - {type: b96_graph, at: [220, 280], scale: 2.2, kind: bars, bars: [30, 70, 110]}
+  - {type: bold_arrow, pts: [[150, 260], [280, 170], [360, 100]], width: 18, col: red}
+  - {type: ground, y: 470, x: [380, 560]}
+  - {type: person, name: p, hip: [470, 356], face: left, mood: happy, hands: {l: [430, 230], r: [520, 240]}, feet: {l: [450, 466], r: [490, 466]}, scarf: red}

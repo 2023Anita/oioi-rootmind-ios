@@ -1,0 +1,10 @@
+id: angle
+kind: word
+root: angl
+chain: 角 → 两条线张开多大 → 角度
+idea: 两条线从一点张开，中间画着红色弧线量角度
+items:
+  - {type: line, pts: [[150, 450], [500, 450]], w: 6}
+  - {type: line, pts: [[150, 450], [430, 160]], w: 6}
+  - {type: orbit, at: [150, 450], rx: 140, ry: 140, a0: -46, a1: 0}
+  - {type: ball, at: [150, 450], r: 10, col: red}

@@ -1,0 +1,10 @@
+id: public
+kind: word
+root: publ
+chain: 人民的 → 谁都能用 → 公共的；公众
+idea: 一群人围着一口水井，轮流打水
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: well, at: [300, 380], scale: 1.3}
+  - {type: crowd, at: [300, 436], scale: 1.1, n: 5, rows: 1, gap: 90}
+  - {type: person, name: p, hip: [150, 375], face: right, mood: happy, scale: 0.9, feet: {l: [133.8, 466], r: [166.2, 466]}, hands: {r: [240, 330]}, scarf: red}

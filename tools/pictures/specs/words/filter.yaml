@@ -1,0 +1,11 @@
+id: filter
+kind: word
+chain: 脏水从网上流过 → 渣子留在上面 → 过滤
+idea: 浑水从上面倒进筛子，渣子留在网上，干净水滴落进碗里
+items:
+  - {type: jug, at: [200, 110], scale: 0.8, ang: 50, level: 0.4}
+  - {type: dashes, pts: [[250, 150], [290, 230]], w: 3, col: sky}
+  - {type: sieve, at: [300, 280], scale: 2.0}
+  - {type: pile, at: [300, 262], scale: 0.5}
+  - {type: drops, pts: [[280, 370], [320, 390], [300, 420]], scale: 0.25}
+  - {type: bowl, at: [300, 480], scale: 1.4}

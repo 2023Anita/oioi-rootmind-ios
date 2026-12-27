@@ -1,0 +1,11 @@
+id: agency
+kind: word
+root: act
+chain: 替人做事 → 专门办事的地方 → 机构；代理处
+idea: 人们拿着信件走进一座办事的房子，里面的人接手处理
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 90]]}
+  - {type: house, at: [390, 470], scale: 1.8}
+  - {type: crowd, at: [120, 440], scale: 0.96, n: 2, rows: 1}
+  - {type: envelope, at: [230, 330], scale: 0.5}
+  - {type: arrow, pts: [[200, 380], [290, 380]], col: red, w: 5}

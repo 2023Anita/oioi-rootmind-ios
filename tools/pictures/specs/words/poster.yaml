@@ -1,0 +1,13 @@
+id: poster
+kind: word
+chain: 大张印着图的纸 → 贴到墙上给人看 → 海报
+idea: 墙上钉着一张大纸，上面画着山和太阳，一人站在前面看
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[200, 70], [460, 70], [460, 380], [200, 380]], fill: paper}
+  - {type: line, pts: [[200, 70], [460, 70], [460, 380], [200, 380], [200, 70]], w: 5, smooth: false}
+  - {type: mountain, at: [330, 290], scale: 1.6}
+  - {type: sun, at: [400, 140], scale: 0.4}
+  - {type: pin, at: [210, 80], scale: 0.3}
+  - {type: pin, at: [450, 80], scale: 0.3}
+  - {type: person, name: p, hip: [120, 380], scale: 0.85, face: right, look: -15, mood: happy, hands: {r: [180, 300], l: [100, 400]}, feet: {l: [100, 468], r: [140, 468]}, scarf: red}

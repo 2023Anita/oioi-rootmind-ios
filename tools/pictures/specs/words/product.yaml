@@ -1,0 +1,9 @@
+id: product
+kind: word
+root: duc
+chain: 被引出来的成品 → 产品；产物
+idea: 一个包装好的盒子挂着标签，旁边一颗星
+items:
+  - {type: gift, at: [280, 320], scale: 2.0}
+  - {type: tag, at: [440, 230]}
+  - {type: star, at: [150, 160], r: 20, col: gold}

@@ -1,0 +1,11 @@
+id: spouse
+kind: word
+root: spond
+chain: 订了婚约的人 → 配偶
+idea: 两个人手牵手站在一起，头上一对戒指
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 40], [370, 40]]}
+  - {type: person, name: p, hip: [230, 364], face: right, mood: happy, feet: {l: [212.0, 466], r: [248.0, 466]}, hands: {r: [300, 340]}, scarf: red}
+  - {type: person, name: b, hip: [370, 364], face: left, mood: happy, feet: {l: [352.0, 466], r: [388.0, 466]}, hands: {l: [300, 340]}, hair: long, dress: red}
+  - {type: rings, at: [300, 130], scale: 0.9}
+  - {type: heart, at: [300, 240], r: 14}

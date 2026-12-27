@@ -1,11 +1,10 @@
 id: retract
 kind: word
 root: tract
-chain: 把伸出的拉回去 → 缩回来 → 缩回；撤回
-idea: 乌龟般的手把伸出的话收回嘴里：伸出去的绳子被拉回卷轴
+chain: 往回拉 → 把说出口的话拽回来 → 撤回；缩回
+idea: 侧脸张嘴，一个说出去的气泡被绳子拽回嘴里，红色掉头箭头
 items:
-  - {type: spool, at: [160, 300], scale: 1.4}
-  - {type: rope, pts: [[200, 300], [330, 300]], thick: 5, col: red}
-  - {type: dashes, pts: [[330, 300], [520, 300]], col: red}
-  - {type: bold_arrow, pts: [[460, 220], [260, 220]], width: 14, col: ink}
-  - {type: hand, at: [120, 430], scale: 0.9, ang: 20, curl: 0.6}
+  - {type: profile_head, at: [200, 320], scale: 1.4}
+  - {type: bubble, at: [440, 200], rx: 80, ry: 52, kind: speech, tail: [380, 250], fill: gold, dots: [[410, 200], [440, 200], [470, 200]]}
+  - {type: rope, pts: [[290, 340], [360, 300], [400, 245]], thick: 6}
+  - {type: bold_arrow, pts: [[470, 300], [500, 380], [420, 430], [330, 420]], width: 22, col: red}

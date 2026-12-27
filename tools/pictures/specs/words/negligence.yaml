@@ -1,0 +1,15 @@
+id: negligence
+kind: word
+root: lect
+chain: 不留意 → 一走神出了事 → 疏忽
+idea: 人光顾着看书，桌上的罐子满得溢出来，水流了一地
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, hip: [160, 360], face: left, mood: calm, hands: {l: [100, 300], r: [110, 310]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: book, at: [90, 300], scale: 0.5}
+  - {type: box, at: [280, 360], size: [200, 20], depth: 10, faces: {front: gold, top: gold}}
+  - {type: line, pts: [[300, 380], [300, 470]], w: 5}
+  - {type: line, pts: [[460, 380], [460, 470]], w: 5}
+  - {type: jug, at: [380, 310], scale: 1.0, level: 1.0}
+  - {type: drops, pts: [[440, 330], [460, 380], [480, 430]], scale: 0.3}
+  - {type: water, y: 470, x: [420, 560], rows: 1, col: sky}

@@ -1,0 +1,12 @@
+id: sensible
+kind: word
+root: sent
+chain: 有感觉、懂道理 → 明智的；合理的
+idea: 下雨了，红围巾的人撑伞站得好好的，旁边的人淋成落汤鸡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: cloud, at: [300, 110], scale: 1.4, dark: true, rain: true}
+  - {type: umbrella, at: [200, 220], scale: 0.9}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [200, 280]}, scarf: red}
+  - {type: person, name: b, hip: [420, 364], face: left, mood: sad, feet: {l: [402.0, 466], r: [438.0, 466]}}
+  - {type: drops, at: [0, 0], pts: [[400, 210], [440, 230], [420, 260]], scale: 0.2}

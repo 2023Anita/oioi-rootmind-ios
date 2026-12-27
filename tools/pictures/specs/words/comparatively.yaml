@@ -1,0 +1,10 @@
+id: comparatively
+kind: word
+root: pari
+chain: 相比之下 → 相对地
+idea: 小树和一株矮草比，就显得高；和大树比，又显得矮
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: grass, at: [100, 450], scale: 0.5}
+  - {type: tree, at: [290, 380], scale: 0.9}
+  - {type: tree, at: [470, 290], scale: 1.8}

@@ -1,0 +1,11 @@
+id: firm
+kind: word
+root: firm
+chain: 坚固 → 站得稳 → 坚定的；公司
+idea: 人双脚扎稳站着，强风吹来纹丝不动，背后一根石柱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: pillar, at: [430, 330], scale: 2.2}
+  - {type: person, hip: [280, 360], face: left, mood: strain, hands: {l: [220, 300], r: [330, 380]}, feet: {l: [230, 466], r: [330, 466]}, scarf: red}
+  - {type: motion, at: [150, 250], ang: 0, n: 4, len: 50, gap: 18}
+  - {type: motion, at: [140, 360], ang: 0, n: 3, len: 50, gap: 18}

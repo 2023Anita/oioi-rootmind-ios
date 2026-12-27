@@ -1,0 +1,12 @@
+id: combine
+kind: word
+root: bin
+chain: 两个两个合在一起 → 结合；联合
+idea: 一红一黄两个球从两边靠拢，合成一对
+items:
+  - {type: ball, at: [120, 300], r: 40, col: red}
+  - {type: ball, at: [480, 300], r: 40, col: gold}
+  - {type: bold_arrow, pts: [[180, 300], [250, 300]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[420, 300], [350, 300]], width: 16, col: red}
+  - {type: ball, at: [280, 440], r: 30, col: red}
+  - {type: ball, at: [330, 440], r: 30, col: gold}

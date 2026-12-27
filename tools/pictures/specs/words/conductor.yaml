@@ -1,0 +1,11 @@
+id: conductor
+kind: word
+root: duc
+chain: 带领一起的人 → 指挥；导体；售票员
+idea: 指挥站在台上举起双臂，面前的乐手跟着奏乐
+items:
+  - {type: box, at: [240, 360], size: [120, 40], depth: 14}
+  - {type: person, name: p, hip: [300, 248], face: back, mood: calm, hands: {r: [370, 200], l: [230, 200]}, feet: {l: [274, 356], r: [326, 356]}, scarf: red}
+  - {type: line, pts: [[370, 200], [420, 150]], w: 4}
+  - {type: crowd, at: [300, 470], scale: 1.12, n: 5, rows: 1}
+  - {type: note, at: [500, 200], scale: 0.6}

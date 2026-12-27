@@ -1,0 +1,9 @@
+id: explicit
+kind: word
+root: plic
+chain: 展开在外面的 → 清清楚楚 → 明确的
+idea: 折纸全部展开铺平，上面的字行清清楚楚，旁边一只眼睛
+items:
+  - {type: paper, at: [300, 300], scale: 2.4, lines: 5}
+  - {type: eye_small, at: [480, 170], scale: 1.2}
+  - {type: arrow, pts: [[150, 470], [450, 470]], col: red, w: 5}

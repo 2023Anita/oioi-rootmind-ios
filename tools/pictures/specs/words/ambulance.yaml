@@ -1,0 +1,9 @@
+id: ambulance
+kind: word
+chain: 闪着灯呼啸而来 → 送病人去医院 → 救护车
+idea: 一辆顶上闪灯、车身有红十字的车飞驰而来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_car, at: [320, 380], scale: 2.6, kind: ambulance}
+  - {type: effort, at: [320, 220], r: 30, angles: [-160, -120, -60, -20], len: 18, col: red}
+  - {type: motion, at: [100, 360], ang: 180, n: 4, len: 40, gap: 16}

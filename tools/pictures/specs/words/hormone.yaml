@@ -1,0 +1,14 @@
+id: hormone
+kind: word
+chain: 身体里传信的化学小信使 → 激素
+idea: 头部的腺体放出小信封，顺着血管送到身体各处
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], scale: 1.0, face: front, mood: calm, hands: {l: [230, 400], r: [370, 400]}, feet: {l: [270, 476], r: [330, 476]}}
+  - {type: ball, at: [300, 250], r: 8, col: red}
+  - {type: dashes, pts: [[300, 260], [200, 200], [120, 300]], w: 3, col: red, head: 10}
+  - {type: dashes, pts: [[300, 260], [420, 200], [480, 320]], w: 3, col: red, head: 10}
+  - {type: envelope, at: [150, 180], scale: 0.35}
+  - {type: envelope, at: [450, 180], scale: 0.35}
+  - {type: heart_organ, at: [110, 360], scale: 0.4}
+  - {type: bone, at: [490, 380], scale: 0.4}

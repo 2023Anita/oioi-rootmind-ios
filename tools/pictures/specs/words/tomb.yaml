@@ -1,0 +1,12 @@
+id: tomb
+kind: word
+chain: 安葬古王的石室 → 坟墓
+idea: 地下石室里一口石棺，四周摆着金器和陶罐
+items:
+  - {type: poly, pts: [[60, 120], [540, 120], [540, 480], [60, 480]], fill: gold, opacity: 0.25}
+  - {type: line, pts: [[60, 120], [60, 480], [540, 480], [540, 120]], w: 5, smooth: false}
+  - {type: b98_slab, at: [300, 360], scale: 1.8}
+  - {type: poly, pts: [[140, 380], [460, 380], [460, 460], [140, 460]], fill: ink, opacity: 0.3}
+  - {type: pot, at: [110, 430], scale: 0.5}
+  - {type: crown, at: [470, 330], scale: 0.5}
+  - {type: coin, at: [500, 450], scale: 0.5, stack: 3}

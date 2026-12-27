@@ -1,0 +1,9 @@
+id: injustice
+kind: word
+root: jus
+chain: 不合正义 → 不公平
+idea: 天平一边放着一袋钱，被压得歪向一边，上面红叉
+items:
+  - {type: scale, at: [300, 170], arm: 140, tilt: -18, height: 290, left: {type: moneybag, scale: 0.7, 'off': [0, -30]}, right: {type: ball, r: 26, col: gold, 'off': [0, -22]}}
+  - {type: line, pts: [[270, 90], [330, 150]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[330, 90], [270, 150]], w: 9, col: red, smooth: false}

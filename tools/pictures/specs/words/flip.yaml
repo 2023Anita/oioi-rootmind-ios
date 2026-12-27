@@ -1,0 +1,9 @@
+id: flip
+kind: word
+chain: 往上一抛翻个面 → 轻抛；翻转
+idea: 拇指把一枚硬币弹向空中，硬币翻着跟头，弧形箭头绕一圈
+items:
+  - {type: b97_thumbsup, at: [250, 430], scale: 1.2}
+  - {type: coin_face, at: [300, 200], scale: 0.7}
+  - {type: bold_arrow, pts: [[380, 260], [420, 180], [360, 110], [270, 120]], width: 16, col: red}
+  - {type: dashes, pts: [[240, 340], [280, 260]], w: 3}

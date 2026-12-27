@@ -1,0 +1,10 @@
+id: plug
+kind: word
+chain: 插头一拔，电就断了 → 插头；塞子；堵塞
+idea: 墙上插座，一只手把插头从里面拔出来
+items:
+  - {type: poly, pts: [[380, 160], [560, 160], [560, 500], [380, 500]], fill: gold, opacity: 0.25}
+  - {type: b98_socket, at: [460, 300], scale: 1.6}
+  - {type: b98_plug, at: [280, 300], scale: 1.6, ang: 90}
+  - {type: hand, at: [200, 300], scale: 0.7, ang: 90, curl: 0.6}
+  - {type: arrow, pts: [[330, 230], [240, 230]], col: red, w: 5}

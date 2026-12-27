@@ -1,0 +1,14 @@
+id: reference
+kind: word
+root: fer
+chain: 带回去查 → 翻出依据 → 参考；推荐信
+idea: 人拿放大镜查一摞书，红色掉头箭头从书回到手里的纸
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: book, at: [400, 420], scale: 1.0}
+  - {type: book, at: [400, 390], scale: 1.0}
+  - {type: book, at: [400, 360], scale: 1.0}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: think, hands: {l: [160, 330], r: [300, 340]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: magnifier, at: '@p.hand_r+[30,-6]', scale: 0.9}
+  - {type: paper, at: [150, 330], scale: 0.7, lines: 3}
+  - {type: bold_arrow, pts: [[430, 280], [380, 200], [260, 200], [190, 260]], width: 14, col: red}

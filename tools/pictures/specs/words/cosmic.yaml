@@ -1,0 +1,12 @@
+id: cosmic
+kind: word
+chain: 宇宙深处射来的高能粒子 → 宇宙的
+idea: 满天星斗和行星之间，几道带光尾的射线飞过地球
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.3}
+  - {type: globe, at: [420, 420]}
+  - {type: sphere, at: [140, 160], scale: 0.6}
+  - {type: orbit, at: [140, 160], rx: 60, ry: 16, a0: 0, a1: 340, col: gold}
+  - {type: b98_comet, at: [240, 330], scale: 1.2, ang: 30}
+  - {type: b98_comet, at: [330, 230], ang: 30}
+  - {type: star_sky, pts: [[480, 100], [300, 80], [90, 450], [520, 250]]}

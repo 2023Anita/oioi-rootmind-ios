@@ -1,0 +1,11 @@
+id: confidential
+kind: word
+root: fid
+chain: 只托付给信得过的人 → 不外传 → 机密的
+idea: 一个人凑到另一个人耳边悄声说，手里的信封上着锁
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [380, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: calm, hands: {r: [290, 230], l: [230, 330]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red, lean: 20}
+  - {type: person, hip: [380, 360], face: left, mood: surprise, hands: {l: [346, 400], r: [414, 400]}, feet: {l: [350, 466], r: [410, 466]}}
+  - {type: envelope, at: [300, 380], scale: 0.9}
+  - {type: lock, at: [330, 360], scale: 0.5}

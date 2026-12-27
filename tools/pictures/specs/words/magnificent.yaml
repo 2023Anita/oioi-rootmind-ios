@@ -1,0 +1,11 @@
+id: magnificent
+kind: word
+root: fac
+chain: 做得宏大 → 气势壮观 → 壮丽的
+idea: 一座高大的城堡，旁边很小的人仰头张开双手赞叹，星光闪闪
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: []}
+  - {type: castle, at: [340, 340], scale: 2.0}
+  - {type: person, hip: [110, 414], face: right, mood: surprise, hands: {l: [80, 360], r: [150, 360]}, feet: {l: [100, 476], r: [120, 476]}, scarf: red, scale: 0.6, look: -40}
+  - {type: star, at: [180, 120], r: 16, col: gold}
+  - {type: star, at: [530, 100], r: 14, col: gold}

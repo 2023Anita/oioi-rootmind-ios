@@ -1,0 +1,11 @@
+id: saturated
+kind: word
+root: sat
+chain: 装够了 → 一点也吸不进 → 饱和的；浸透的
+idea: 海绵泡得鼓鼓的，水还在往下滴，再倒的水都流走了
+items:
+  - {type: ground, y: 430, x: [40, 560], shadows: []}
+  - {type: sponge, at: [300, 330], scale: 2.0}
+  - {type: drops, at: [0, 0], pts: [[230, 420], [300, 440], [370, 420], [260, 470], [340, 470]], scale: 0.3}
+  - {type: jug, at: [300, 130], scale: 0.8, ang: 120, level: 0.5}
+  - {type: dashes, pts: [[270, 190], [180, 290]], w: 3, col: sky, head: 14}

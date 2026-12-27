@@ -1,0 +1,14 @@
+id: circumstance
+kind: word
+root: sist
+chain: 站在周围的东西 → 情况；境况
+idea: 人站在中间，房子、树、乌云、钟围成一圈
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: think, feet: {l: [282.0, 466], r: [318.0, 466]}, scarf: red}
+  - {type: dashes, pts: [[300, 80], [480, 150], [520, 320], [460, 470]], w: 3, col: red}
+  - {type: dashes, pts: [[300, 80], [120, 150], [80, 320], [140, 470]], w: 3, col: red}
+  - {type: house, at: [120, 470], scale: 0.5}
+  - {type: tree, at: [480, 410], scale: 0.6}
+  - {type: cloud, at: [140, 150], scale: 0.6, dark: true}
+  - {type: clock, at: [460, 150], scale: 0.5}

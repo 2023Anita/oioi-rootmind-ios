@@ -1,0 +1,14 @@
+id: disturbance
+kind: word
+chain: 有人吵吵闹闹 → 鸟被惊得飞走 → 干扰；骚乱
+idea: 人举着喇叭大喊，树上鸟窝里的鸟惊慌飞起，留下鸟蛋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [420, 260], scale: 2.0}
+  - {type: bowl, at: [420, 230], scale: 0.6}
+  - {type: egg, at: [410, 215], scale: 0.2}
+  - {type: bird, at: [480, 110], scale: 0.7}
+  - {type: bird, at: [540, 160], scale: 0.5}
+  - {type: person, name: p, hip: [140, 360], face: right, mood: shout, hands: {r: [210, 280], l: [200, 290]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
+  - {type: megaphone, at: [230, 270], scale: 0.6}
+  - {type: sound, at: [280, 260], ang: 0, span: 60, n: 3}

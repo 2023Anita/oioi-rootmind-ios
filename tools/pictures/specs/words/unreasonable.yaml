@@ -1,0 +1,9 @@
+id: unreasonable
+kind: word
+root: rat
+chain: 不讲理的 → 要得太多 → 不合理的；过分的
+idea: 天平一边压着巨大的石头、一边是小球，人叉腰索要更多，红叉
+items:
+  - {type: scale, at: [300, 170], arm: 160, tilt: -25, height: 300, left: {type: stone, r: 50, col: gold, 'off': [0, -40]}, right: {type: ball, r: 16, col: gold}}
+  - {type: line, pts: [[446, 86], [494, 134]], w: 9, col: red}
+  - {type: line, pts: [[494, 86], [446, 134]], w: 9, col: red}

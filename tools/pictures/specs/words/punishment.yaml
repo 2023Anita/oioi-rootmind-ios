@@ -1,0 +1,10 @@
+id: punishment
+kind: word
+root: pun
+chain: 受罚 → 面壁站着 → 惩罚
+idea: 孩子面对墙角低头站着，大人在后面叉着腰
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[450, 150], [540, 150], [540, 470], [450, 470]], fill: gold}
+  - {type: person, name: c, hip: [400, 401], face: right, mood: sad, scale: 0.65, feet: {l: [388.3, 466], r: [411.7, 466]}}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: angry, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {l: [180, 330], r: [222, 330]}, scarf: red}

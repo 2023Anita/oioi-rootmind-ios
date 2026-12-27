@@ -1,0 +1,9 @@
+id: grain
+kind: word
+chain: 一粒粒存在陶罐里的谷子 → 谷物；颗粒
+idea: 一个大陶罐装满谷粒，旁边一束麦穗和撒落的颗粒
+items:
+  - {type: pot, at: [250, 340], scale: 2.2}
+  - {type: bundle, at: [460, 320], scale: 1.0}
+  - {type: drops, pts: [[400, 470], [430, 460], [450, 480]], scale: 0.2, col: gold}
+  - {type: mouse, at: [100, 450], scale: 0.6}

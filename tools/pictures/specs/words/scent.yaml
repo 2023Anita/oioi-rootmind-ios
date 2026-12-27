@@ -1,0 +1,10 @@
+id: scent
+kind: word
+chain: 飘过来的那股味道 → 气味；香味
+idea: 一朵花飘出弯弯的香气线，一路钻进侧脸的鼻子里
+items:
+  - {type: flower, at: [460, 380], scale: 1.6}
+  - {type: dashes, pts: [[440, 260], [380, 200], [330, 240], [270, 210]], w: 3, col: red}
+  - {type: dashes, pts: [[480, 240], [420, 160], [340, 170], [270, 200]], w: 3, col: gold}
+  - {type: profile_head, at: [180, 230], scale: 1.2}
+  - {type: star, at: [320, 120], r: 12, col: gold}

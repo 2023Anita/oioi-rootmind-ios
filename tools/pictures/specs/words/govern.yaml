@@ -1,0 +1,10 @@
+id: govern
+kind: word
+root: govern
+chain: 掌舵 → 掌控方向 → 统治；治理；支配
+idea: 人双手握住船舵，掌着船的方向
+items:
+  - {type: boat, at: [300, 420], scale: 2.4, sail: false}
+  - {type: helm, at: [330, 270], scale: 1.4}
+  - {type: person, hip: [230, 300], face: right, mood: calm, hands: {r: [300, 250], l: [300, 280]}, feet: {l: [200, 400], r: [250, 400]}, scarf: red}
+  - {type: bold_arrow, pts: [[400, 140], [480, 170], [500, 240]], width: 14, col: red}

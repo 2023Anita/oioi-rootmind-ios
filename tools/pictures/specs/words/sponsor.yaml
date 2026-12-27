@@ -1,0 +1,12 @@
+id: sponsor
+kind: word
+root: spond
+chain: 作出承诺的人 → 赞助人；担保人
+idea: 一人把一袋钱交给捧着奖杯的运动员
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [420, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [270, 320]}, scarf: red}
+  - {type: moneybag, at: [290, 320], scale: 0.6}
+  - {type: person, name: b, hip: [420, 364], face: left, mood: happy, feet: {l: [402.0, 466], r: [438.0, 466]}, hands: {l: [380, 220], r: [460, 330]}}
+  - {type: trophy, at: [380, 190], scale: 0.6}
+  - {type: bold_arrow, pts: [[200, 200], [300, 260]], width: 12, col: red}

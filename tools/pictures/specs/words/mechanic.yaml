@@ -1,0 +1,10 @@
+id: mechanic
+kind: word
+root: mechan
+chain: 摆弄机械的人 → 修机器的 → 技工；机修工
+idea: 红围巾的人蹲着用锤子修一个大齿轮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: person, name: p, hip: [200, 414], face: right, mood: strain, hands: {l: [280, 380], r: [290, 330]}, feet: {l: [130, 466], r: [240, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: hammer, at: [308, 309], scale: 0.7, ang: 40}
+  - {type: gear, at: [400, 380], scale: 1.3}

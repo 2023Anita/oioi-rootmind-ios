@@ -1,0 +1,12 @@
+id: sympathetic
+kind: word
+root: path
+chain: 有共同感受的 → 同情的；赞同的
+idea: 红围巾的人点头听朋友诉苦，两人中间连着一条心形虚线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: calm, feet: {l: [158, 466], r: [202, 466]}, scarf: red, look: 15}
+  - {type: person, name: q, hip: [420, 364], face: left, mood: sad, hands: {l: [370, 250]}, feet: {l: [398, 466], r: [442, 466]}}
+  - {type: bubble, at: [400, 150], rx: 60, ry: 36, kind: speech, tail: [410, 200], fill: gold}
+  - {type: dashes, pts: [[230, 240], [300, 200], [370, 240]], w: 3, head: 12}
+  - {type: heart, at: [300, 200], r: 16, col: red}

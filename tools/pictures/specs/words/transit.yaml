@@ -1,0 +1,9 @@
+id: transit
+kind: word
+root: it
+chain: 走过去 → 从这里运到那里 → 运输；中转
+idea: 一辆载货的马车驶过桥，红箭头向前
+items:
+  - {type: bridge, at: [300, 410], scale: 2.4}
+  - {type: cart_wagon, at: [300, 290], scale: 1.4}
+  - {type: bold_arrow, pts: [[120, 160], [300, 130], [480, 160]], width: 16, col: red}

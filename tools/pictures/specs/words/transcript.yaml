@@ -1,0 +1,11 @@
+id: transcript
+kind: word
+root: scrib
+chain: 转写下来 → 文字记录；成绩单
+idea: 人说话的声波一路过去，变成纸上一行行的字
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40]]}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: shout, feet: {l: [112.0, 466], r: [148.0, 466]}, scarf: red}
+  - {type: sound, at: [170, 240], ang: 0, span: 60, n: 4}
+  - {type: bold_arrow, pts: [[230, 240], [320, 240]], width: 14, col: red}
+  - {type: paper, at: [440, 300], scale: 1.8, lines: 5}

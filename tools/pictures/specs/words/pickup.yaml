@@ -1,0 +1,10 @@
+id: pickup
+kind: word
+chain: 前面坐人，后面拉货 → 小卡车
+idea: 一辆后斗敞开的小卡车，后斗里装着麻袋和农具
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_car, at: [300, 400], scale: 2.6, kind: pickup}
+  - {type: sack, at: [190, 360], scale: 0.7}
+  - {type: hoe, at: [250, 340], scale: 0.7, ang: 20}
+  - {type: motion, at: [80, 380], ang: 180, n: 3, len: 30, gap: 14}

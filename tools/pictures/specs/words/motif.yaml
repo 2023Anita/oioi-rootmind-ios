@@ -1,0 +1,15 @@
+id: motif
+kind: word
+root: mov
+chain: 反复出现的元素 → 主题；图案
+idea: 一块布上，同一朵小花图案一行行反复出现
+items:
+  - {type: poly, pts: [[80, 100], [520, 100], [520, 500], [80, 500]], fill: gold, opacity: 0.3}
+  - {type: flower, at: [160, 180], scale: 0.5}
+  - {type: flower, at: [300, 180], scale: 0.5}
+  - {type: flower, at: [440, 180], scale: 0.5}
+  - {type: flower, at: [230, 310], scale: 0.5, col: red}
+  - {type: flower, at: [370, 310], scale: 0.5, col: red}
+  - {type: flower, at: [160, 440], scale: 0.5}
+  - {type: flower, at: [300, 440], scale: 0.5}
+  - {type: flower, at: [440, 440], scale: 0.5}

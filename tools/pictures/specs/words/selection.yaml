@@ -1,0 +1,11 @@
+id: selection
+kind: word
+root: lect
+chain: 分出来挑 → 被挑中 → 选择；选拔
+idea: 一排人里，一只大手指点中一个人，那人往前走出一步
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [300, 430], scale: 2.2, n: 5, rows: 1}
+  - {type: hand, at: [300, 150], scale: 1.0, ang: 180}
+  - {type: ringshape, at: [300, 330], r: 50, fill: red, opacity: 0.3}
+  - {type: dashes, pts: [[300, 200], [300, 270]], w: 3, head: 12, col: red}

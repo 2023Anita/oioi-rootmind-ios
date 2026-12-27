@@ -1,0 +1,11 @@
+id: frequently
+kind: word
+chain: 钟表一圈里一次又一次提醒 → 频繁地；经常
+idea: 一面钟周围冒出很多次铃铛和水杯，人一遍遍喝水
+items:
+  - {type: clock, at: [300, 170], scale: 1.4}
+  - {type: cup, at: [130, 330], scale: 0.7}
+  - {type: cup, at: [240, 380], scale: 0.7}
+  - {type: cup, at: [360, 380], scale: 0.7}
+  - {type: cup, at: [470, 330], scale: 0.7}
+  - {type: orbit, at: [300, 170], rx: 110, ry: 110, a0: -60, a1: 240, col: red}

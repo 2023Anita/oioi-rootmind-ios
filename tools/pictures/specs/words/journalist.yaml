@@ -1,0 +1,12 @@
+id: journalist
+kind: word
+root: journ
+chain: 写每日新闻的人 → 记者
+idea: 人拿着本子和话筒，凑向另一个人采访
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [420, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {r: [270, 260], l: [210, 330]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, lean: 10}
+  - {type: megaphone, at: [290, 250], scale: 0.6, ang: 0}
+  - {type: paper, at: [220, 330], scale: 0.6, lines: 2}
+  - {type: person, hip: [420, 360], face: left, mood: calm, hands: {l: [386, 400], r: [454, 400]}, feet: {l: [390, 466], r: [450, 466]}}
+  - {type: bubble, at: [420, 140], rx: 60, ry: 40, kind: speech, fill: gold, tail: [410, 200], dots: [[402, 140], [420, 140], [438, 140]]}

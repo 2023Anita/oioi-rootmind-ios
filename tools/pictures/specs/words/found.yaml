@@ -1,0 +1,12 @@
+id: found
+kind: word
+root: fund
+chain: 打下地基 → 从头建起来 → 建立；创办
+idea: 人用锤子把第一根木桩钉进地里，旁边插着旗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: strain, hands: {r: [280, 300], l: [250, 340]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: hammer, at: [300, 270], scale: 0.9, ang: 45}
+  - {type: stake, at: [340, 420], scale: 1.0}
+  - {type: flag, at: [460, 330], scale: 1.4}
+  - {type: bold_arrow, pts: [[340, 200], [340, 300]], width: 14, col: red}

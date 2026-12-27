@@ -1,0 +1,12 @@
+id: reinforce
+kind: word
+root: fort
+chain: 再往里加力 → 再撑一根 → 加强；巩固
+idea: 一面歪斜的木墙，人再往里钉一根撑杆，红箭头向内
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: fence, at: [390, 400], scale: 1.8, n: 4, gap: 36}
+  - {type: line, pts: [[260, 466], [330, 330]], w: 8, col: red}
+  - {type: person, hip: [170, 360], face: right, mood: strain, hands: {r: [270, 400], l: [250, 420]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[440, 200], [360, 250], [320, 320]], width: 14, col: red}
+  - {type: hammer, at: [300, 380], scale: 0.7, ang: 45}

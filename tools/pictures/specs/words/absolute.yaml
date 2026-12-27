@@ -1,0 +1,11 @@
+id: absolute
+kind: word
+root: solv
+chain: 离开束缚 → 不受限的 → 绝对的
+idea: 人挣断身上的锁链，高高站着，碎链掉在两边
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [190, 220], r: [410, 220]}, scarf: red}
+  - {type: chain, at: [0, 0], a: [160, 230], b: [80, 300], n: 3, broken: true}
+  - {type: chain, at: [0, 0], a: [440, 230], b: [520, 300], n: 3, broken: true}
+  - {type: bold_arrow, pts: [[300, 160], [300, 80]], width: 14, col: red}

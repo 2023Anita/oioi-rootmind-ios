@@ -1,0 +1,10 @@
+id: reliance
+kind: word
+root: lig
+chain: 绑着靠着 → 依赖
+idea: 小孩紧紧拉着大人的手，一根小绳把两只手系在一起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [380, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: happy, hands: {r: [300, 360], l: [190, 400]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: person, hip: [380, 402], face: left, mood: happy, hands: {l: [310, 360], r: [400, 420]}, feet: {l: [350, 508], r: [410, 508]}, scale: 0.6}
+  - {type: knot, at: [305, 360], scale: 0.5}

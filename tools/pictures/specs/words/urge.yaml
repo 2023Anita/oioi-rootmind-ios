@@ -1,0 +1,11 @@
+id: urge
+kind: word
+root: urg
+chain: 在后面推着催 → 敦促；冲动
+idea: 后面的人推着前面犹豫的人往前，指着前方
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [350, 45]]}
+  - {type: person, name: a, hip: [200, 356], lean: 20, face: right, mood: shout, hands: {r: [300, 290], l: [296, 304]}, feet: {l: [150, 466], r: [226, 466]}, scarf: red}
+  - {type: person, name: b, hip: [350, 356], lean: 10, face: right, mood: surprise, look: -30, hands: {l: [430, 260], r: [300, 380]}, feet: {l: [320, 466], r: [400, 460]}, scarf: red}
+  - {type: bold_arrow, pts: [[440, 180], [540, 180]], width: 18, col: red}
+  - {type: motion, at: [120, 300], ang: 180, n: 3, len: 30, gap: 14}

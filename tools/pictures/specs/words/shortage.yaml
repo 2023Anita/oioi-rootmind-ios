@@ -1,0 +1,12 @@
+id: shortage
+kind: word
+chain: 很多人排队，药架却空着 → 短缺
+idea: 一长排人在等，面前的架子上只剩一个药瓶
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [180, 440], scale: 1.4, n: 4}
+  - {type: line, pts: [[380, 200], [540, 200]], w: 5}
+  - {type: line, pts: [[380, 300], [540, 300]], w: 5}
+  - {type: line, pts: [[380, 400], [540, 400]], w: 5}
+  - {type: bottle, at: [420, 270], scale: 0.5}
+  - {type: b96_cross_x, at: [480, 360], scale: 0.4}

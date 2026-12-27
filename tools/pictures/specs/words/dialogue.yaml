@@ -1,0 +1,11 @@
+id: dialogue
+kind: word
+root: log
+chain: 两人之间的言谈 → 对话
+idea: 两个人面对面，说话泡一左一右轮流冒出
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [440, 45]]}
+  - {type: person, hip: [160, 360], face: right, mood: happy, hands: {r: [210, 320], l: [130, 400]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: person, hip: [440, 360], face: left, mood: happy, hands: {l: [390, 320], r: [470, 400]}, feet: {l: [410, 466], r: [470, 466]}}
+  - {type: bubble, at: [230, 150], rx: 60, ry: 40, kind: speech, fill: gold, tail: [190, 210], dots: [[212, 150], [230, 150], [248, 150]]}
+  - {type: bubble, at: [370, 220], rx: 60, ry: 40, kind: speech, fill: sky, tail: [410, 270], dots: [[352, 220], [370, 220], [388, 220]]}

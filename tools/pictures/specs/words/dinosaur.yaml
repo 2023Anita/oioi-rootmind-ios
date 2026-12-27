@@ -1,0 +1,9 @@
+id: dinosaur
+kind: word
+chain: 远古时代的巨大爬行动物 → 恐龙
+idea: 长脖子恐龙站在棕榈树旁，脚边一个小人只到它腿
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_dino, at: [300, 380], scale: 2.2}
+  - {type: tree, at: [90, 380]}
+  - {type: person, name: p, hip: [500, 413], face: left, mood: surprise, scale: 0.5, feet: {l: [511.0, 466], r: [489.0, 466]}, scarf: red}

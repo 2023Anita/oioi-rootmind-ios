@@ -1,0 +1,11 @@
+id: cell
+kind: word
+root: cell
+chain: 小房间 → 细胞；牢房
+idea: 一个圆圆的细胞，中间一个核，像一间小房
+items:
+  - {type: ringshape, at: [300, 300], r: 200, fill: sage}
+  - {type: ringshape, at: [300, 300], r: 60, fill: red}
+  - {type: ball, at: [180, 220], r: 12, col: gold}
+  - {type: ball, at: [420, 380], r: 12, col: gold}
+  - {type: ball, at: [400, 200], r: 10, col: gold}

@@ -1,0 +1,9 @@
+id: dash
+kind: word
+chain: 猛地往前一冲 → 猛冲；少许；破折号
+idea: 人弓身全速冲刺，后面拉出长长的速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [350, 350], face: right, mood: strain, lean: 35, hands: {l: [440, 260], r: [290, 300]}, feet: {l: [260, 440], r: [430, 450]}, scarf: red, bend: {r_leg: 1}}
+  - {type: motion, at: [220, 290], ang: 180, n: 4, len: 60, gap: 18}
+  - {type: arrow, pts: [[400, 160], [540, 160]], col: red, w: 5}

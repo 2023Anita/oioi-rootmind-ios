@@ -1,0 +1,9 @@
+id: eyebrow
+kind: word
+chain: 眼睛上方那道毛 → 眉毛
+idea: 一只大眼睛上方一道挑起的弯眉，用红圈标出
+items:
+  - {type: eye, at: [300, 340], size: 140, look: [0, 0]}
+  - {type: line, pts: [[170, 220], [260, 160], [360, 150], [440, 190]], w: 14}
+  - {type: ringshape, at: [300, 180], r: 60, col: red}
+  - {type: arrow, pts: [[480, 260], [480, 170]], col: red, w: 5}

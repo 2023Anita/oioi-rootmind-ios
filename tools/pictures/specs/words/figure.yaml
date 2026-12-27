@@ -1,0 +1,12 @@
+id: figure
+kind: word
+root: fig
+chain: 塑出的形状 → 人形、图形、数字 → 数字；人物；图形
+idea: 两只手在台座上捏出一个小人形，旁边几个几何图形
+items:
+  - {type: box, at: [200, 420], size: [200, 40], depth: 12, faces: {front: gold, top: gold}}
+  - {type: person, hip: [300, 360], face: front, mood: calm, hands: {l: [266, 400], r: [334, 400]}, feet: {l: [290, 418], r: [310, 418]}, scale: 0.55}
+  - {type: hand, at: [180, 330], scale: 1.0, ang: 70}
+  - {type: hand, at: [420, 330], scale: 1.0, ang: -70, flip: true}
+  - {type: ringshape, at: [480, 150], r: 30}
+  - {type: poly, pts: [[100, 180], [150, 100], [200, 180]], fill: gold}

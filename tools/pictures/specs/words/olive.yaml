@@ -1,0 +1,12 @@
+id: olive
+kind: word
+chain: 细长叶枝上一颗颗绿果 → 橄榄；橄榄色的
+idea: 一根橄榄枝上挂着几颗椭圆的绿橄榄
+items:
+  - {type: line, pts: [[60, 380], [300, 300], [540, 200]], w: 6, col: gold}
+  - {type: poly, pts: [[120, 360], [160, 330], [180, 350]], fill: sage}
+  - {type: poly, pts: [[240, 320], [280, 290], [300, 310]], fill: sage}
+  - {type: poly, pts: [[360, 270], [400, 240], [420, 260]], fill: sage}
+  - {type: poly, pts: [[460, 230], [500, 200], [520, 220]], fill: sage}
+  - {type: b98_fruit, at: [220, 380], scale: 2.0, kind: olive}
+  - {type: b98_fruit, at: [420, 300], scale: 1.6, kind: olive}

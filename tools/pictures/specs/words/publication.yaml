@@ -1,0 +1,12 @@
+id: publication
+kind: word
+root: publ
+chain: 公之于众 → 印出来发给大家 → 出版；出版物
+idea: 人把一摞书分发给一群伸手的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: blocks, at: [80, 470], size: [70, 22], cells: [[0, 0], [0, 1], [0, 2]], cols: [gold, red]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [290, 300]}, scarf: red}
+  - {type: book, at: [310, 290], scale: 0.5}
+  - {type: crowd, at: [450, 436], scale: 0.9, n: 5, rows: 2, gap: 50}
+  - {type: bold_arrow, pts: [[330, 200], [430, 240]], width: 16, col: red}

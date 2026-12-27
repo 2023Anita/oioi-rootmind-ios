@@ -1,0 +1,12 @@
+id: remove
+kind: word
+root: mov
+chain: 移开 → 拿走 → 移除
+idea: 一只手把箱子从原位（虚线框）提起拿走，红箭头离开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[200, 360], [320, 360], [320, 466]], w: 3}
+  - {type: dashes, pts: [[200, 360], [200, 466]], w: 3}
+  - {type: box, at: [380, 200], size: [110, 90], depth: 30, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: hand, at: [440, 170], scale: 0.9, ang: 180}
+  - {type: bold_arrow, pts: [[250, 330], [300, 250], [370, 220]], width: 18, col: red}

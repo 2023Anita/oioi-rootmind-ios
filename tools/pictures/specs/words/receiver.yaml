@@ -1,0 +1,11 @@
+id: receiver
+kind: word
+root: cept
+chain: 专门接收的东西 → 接收器；接受者
+idea: 一个碗口朝天的接收盘，把天上飞来的信号接住
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[300, 470], [300, 300]], w: 6}
+  - {type: umbrella, at: [300, 300], scale: 1.8, ang: 180}
+  - {type: sound, at: [300, 130], ang: 90, span: 80, n: 3, r0: 20, step: 26}
+  - {type: bolt, at: [450, 120], scale: 0.5}

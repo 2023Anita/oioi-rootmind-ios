@@ -1,0 +1,12 @@
+id: offensive
+kind: word
+root: fend
+chain: 对着打出去 → 主动进攻 → 进攻；冒犯的
+idea: 人举旗冲向前方，一排红箭头向前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: shout, hands: {r: [320, 230], l: [160, 340]}, feet: {l: [150, 466], r: [280, 440]}, scarf: red, lean: 30, bend: {r_leg: 1}}
+  - {type: flag, at: [340, 200], scale: 1.2}
+  - {type: bold_arrow, pts: [[380, 320], [520, 320]], width: 18, col: red}
+  - {type: bold_arrow, pts: [[380, 400], [520, 400]], width: 18, col: red}
+  - {type: motion, at: [110, 300], ang: 180, n: 3, len: 30, gap: 14}

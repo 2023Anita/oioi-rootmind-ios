@@ -1,0 +1,12 @@
+id: prescribe
+kind: word
+root: scrib
+chain: 预先写好 → 开药；规定
+idea: 医生把写好的药方交给坐着的病人，旁边放着药瓶
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: calm, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [300, 320]}, scarf: red}
+  - {type: paper, at: [310, 310], scale: 0.5, lines: 3}
+  - {type: chair, at: [430, 420], scale: 1.0, flip: true}
+  - {type: person, name: b, hip: [424, 410], face: left, mood: sad, feet: {l: [366, 466], r: [350, 466]}, hands: {l: [330, 330]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: bottle, at: [500, 270], scale: 0.5}

@@ -1,0 +1,9 @@
+id: flexibility
+kind: word
+root: flect
+chain: 能弯的程度 → 弯得下去 → 灵活性
+idea: 人弯腰把身体折下去，双手碰到脚尖
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: right, mood: happy, hands: {l: [320, 450], r: [330, 456]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red, lean: 100}
+  - {type: bold_arrow, pts: [[420, 200], [470, 280], [450, 360]], width: 14, col: red}

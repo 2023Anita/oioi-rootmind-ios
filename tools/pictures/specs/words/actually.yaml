@@ -1,0 +1,15 @@
+id: actually
+kind: word
+root: act
+chain: 真动手去做 → 实际发生的 → 实际上
+idea: 别人以为赶不动，红围巾的人举杖真把羊群赶上了坡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [214, 300], l: [120, 400]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
+  - {type: line, pts: [[222, 244], [214, 300], [200, 468]], w: 5}
+  - {type: sheep, at: [330, 422], scale: 0.9}
+  - {type: sheep, at: [470, 418], scale: 0.9}
+  - {type: bold_arrow, pts: [[380, 300], [510, 290]], width: 18, col: red}
+  - {type: bubble, at: [470, 150], rx: 60, ry: 40, kind: thought, fill: sky, tail: [420, 190]}
+  - {type: line, pts: [[454, 134], [486, 166]], w: 5, col: red}
+  - {type: line, pts: [[486, 134], [454, 166]], w: 5, col: red}

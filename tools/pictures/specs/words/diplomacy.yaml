@@ -1,0 +1,12 @@
+id: diplomacy
+kind: word
+root: diplom
+chain: 公文往来 → 外交；交际手段
+idea: 两面旗中间两只手相握，上面飞着一只衔着叶子的鸟
+items:
+  - {type: flag, at: [100, 300], scale: 0.8}
+  - {type: flag, at: [500, 300], scale: 0.8, flip: true}
+  - {type: hand, at: [240, 380], ang: 90, sleeve: true}
+  - {type: hand, at: [360, 380], ang: -90, flip: true, sleeve: true}
+  - {type: bird, at: [300, 160]}
+  - {type: sprout, at: [330, 190], scale: 0.3, stage: 1}

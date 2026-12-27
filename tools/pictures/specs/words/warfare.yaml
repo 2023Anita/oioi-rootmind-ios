@@ -1,0 +1,12 @@
+id: warfare
+kind: word
+chain: 两座城堡箭来箭往 → 战争；作战
+idea: 左右两座城堡，空中箭矢交叉飞，地上竖着盾牌
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [120, 380], scale: 1.2}
+  - {type: castle, at: [480, 380], scale: 1.2}
+  - {type: dashes, pts: [[180, 250], [300, 160], [420, 250]], w: 3, head: 14}
+  - {type: dashes, pts: [[420, 290], [300, 210], [180, 300]], w: 3, head: 14}
+  - {type: b98_shield, at: [300, 420], scale: 0.8}
+  - {type: spear, at: [340, 400], ang: -20}

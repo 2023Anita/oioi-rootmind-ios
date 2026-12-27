@@ -1,0 +1,13 @@
+id: diplomatic
+kind: word
+root: diplom
+chain: 对折公文往来的 → 国与国打交道 → 外交的；圆滑的
+idea: 两个国家的人隔着桌子握手，各自身后插着旗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flag, at: [90, 250], scale: 0.7}
+  - {type: flag, at: [510, 250], scale: 0.7, flip: true}
+  - {type: box, at: [220, 380], size: [160, 90], depth: 20}
+  - {type: person, name: p, hip: [200, 358], face: right, mood: calm, hands: {r: [300, 320]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
+  - {type: person, name: p, hip: [400, 358], face: left, mood: calm, hands: {l: [300, 320]}, feet: {l: [374, 466], r: [426, 466]}}
+  - {type: paper, at: [300, 375], scale: 0.4, fold: true}

@@ -1,0 +1,12 @@
+id: file
+kind: word
+root: fil
+chain: 串在线上的纸 → 档案
+idea: 一根线穿过一沓纸挂在钉子上，旁边一个文件夹
+items:
+  - {type: nail, at: [200, 120], scale: 0.6, ang: 90}
+  - {type: rope, pts: [[200, 130], [200, 260]], thick: 3}
+  - {type: paper, at: [200, 320], scale: 1.2, lines: 3}
+  - {type: paper, at: [210, 330], scale: 1.2, lines: 3}
+  - {type: box, at: [330, 300], size: [180, 150], depth: 16, faces: {front: gold, top: gold}}
+  - {type: paper, at: [420, 290], scale: 0.9, lines: 2}

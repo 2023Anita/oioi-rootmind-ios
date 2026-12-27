@@ -1,0 +1,11 @@
+id: soul
+kind: word
+chain: 身体之外一缕看不见的自己 → 灵魂
+idea: 静坐的人身上飘起一个透明、轻淡的同样人形
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 410], face: front, mood: calm, hands: {l: [250, 440], r: [350, 440]}, feet: {l: [230, 466], r: [370, 466]}, bend: {l_leg: -1, r_leg: 1}, scarf: red}
+  - {type: wash, pts: [[260, 120], [340, 120], [370, 240], [330, 300], [270, 300], [230, 240]], col: sky, opacity: 0.35}
+  - {type: dashes, pts: [[300, 140], [300, 280]], w: 3}
+  - {type: dashes, pts: [[270, 180], [330, 180]], w: 3}
+  - {type: bold_arrow, pts: [[440, 330], [440, 160]], width: 14, col: red}

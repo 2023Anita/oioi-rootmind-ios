@@ -1,0 +1,10 @@
+id: cherry
+kind: word
+chain: 细长梗上两颗小红果 → 樱桃
+idea: 两颗连着梗的樱桃，上面一枝开满花的樱桃树枝
+items:
+  - {type: line, pts: [[60, 140], [300, 100], [540, 140]], w: 6, col: gold}
+  - {type: flower, at: [160, 120], scale: 0.4, col: red}
+  - {type: flower, at: [300, 100], scale: 0.4, col: red}
+  - {type: flower, at: [440, 120], scale: 0.4, col: red}
+  - {type: b98_fruit, at: [300, 360], scale: 3.0, kind: cherry}

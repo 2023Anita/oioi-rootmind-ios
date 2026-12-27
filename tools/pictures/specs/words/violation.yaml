@@ -1,0 +1,14 @@
+id: violation
+kind: word
+root: viol
+chain: 用强力破坏规矩 → 违反；侵犯
+idea: 工厂排污管把黑水排进河里，河边的禁止牌打着红叉
+items:
+  - {type: factory, at: [160, 330], scale: 1.4}
+  - {type: line, pts: [[230, 380], [330, 400]], w: 8, col: ink}
+  - {type: river, at: [0, 0], from: [340, 400], to: [540, 460], w0: 30, w1: 50, bend: 20}
+  - {type: wash, pts: [[340, 400], [400, 380], [420, 420], [350, 430]], col: ink, opacity: 0.5}
+  - {type: line, pts: [[470, 380], [470, 250]], w: 5}
+  - {type: line, pts: [[444, 204], [496, 256]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[496, 204], [444, 256]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 330], shadows: []}

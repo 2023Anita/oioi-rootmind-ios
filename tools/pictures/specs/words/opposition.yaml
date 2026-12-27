@@ -1,0 +1,12 @@
+id: opposition
+kind: word
+root: pos
+chain: 放在对面 → 反对；对立
+idea: 两个人隔着一根绳对拉，互不相让
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: strain, lean: -25, hands: {l: [220, 340], r: [230, 330]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: person, name: q, hip: [450, 364], face: left, mood: strain, lean: 25, hands: {l: [370, 330], r: [380, 340]}, feet: {l: [428, 466], r: [472, 466]}}
+  - {type: rope, pts: [[220, 335], [300, 335], [380, 335]], thick: 6}
+  - {type: arrow, pts: [[280, 250], [200, 250]], col: red, w: 5}
+  - {type: arrow, pts: [[320, 250], [400, 250]], col: red, w: 5}

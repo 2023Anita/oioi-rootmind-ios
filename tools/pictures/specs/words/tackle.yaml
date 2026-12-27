@@ -1,0 +1,9 @@
+id: tackle
+kind: word
+chain: 撸起袖子上手对付难题 → 处理；对付
+idea: 人卷起袖子用力推一大团乱麻似的绳结
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: knot, at: [400, 330], scale: 2.4}
+  - {type: person, name: p, hip: [200, 360], lean: 25, face: right, mood: strain, hands: {r: [310, 320], l: [300, 300]}, feet: {l: [150, 466], r: [240, 466]}, scarf: red}
+  - {type: effort, at: [320, 300], r: 40, angles: [-150, -110, -70], len: 14, col: red}

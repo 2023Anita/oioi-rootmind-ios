@@ -1,0 +1,10 @@
+id: thigh
+kind: word
+chain: 膝盖以上那一段腿 → 大腿
+idea: 正面站着的人，膝盖以上的两段腿涂成红色
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wash, pts: [[290, 370], [264, 420], [280, 425], [300, 380], [320, 425], [336, 420], [310, 370]], col: red, opacity: 0.85}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: calm, hands: {l: [240, 380], r: [360, 380]}, feet: {l: [250, 466], r: [350, 466]}}
+  - {type: bone, at: [450, 380], scale: 0.9, ang: 70}
+  - {type: arrow, pts: [[420, 390], [340, 400]], col: red, w: 4}

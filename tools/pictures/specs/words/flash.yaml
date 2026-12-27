@@ -1,0 +1,12 @@
+id: flash
+kind: word
+chain: 夜空里亮光一闪 → 一下就没了 → 闪光；闪现
+idea: 夜里一道流星划过，前端亮光一闪，地上的人吃惊抬头
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 400], [40, 400]], col: ink, opacity: 0.25}
+  - {type: star_sky, pts: [[90, 90], [200, 300], [480, 80], [520, 300], [300, 80]]}
+  - {type: dashes, pts: [[100, 110], [250, 160], [360, 200]], w: 4, col: gold}
+  - {type: star, at: [390, 210], r: 36, col: gold}
+  - {type: effort, at: [390, 210], r: 50, angles: [0, 45, 90, 135, 180, 225, 270, 315], len: 22, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 385], scale: 0.8, face: right, look: -40, mood: surprise, hands: {r: [240, 310], l: [170, 400]}, feet: {l: [180, 468], r: [220, 468]}, scarf: red}

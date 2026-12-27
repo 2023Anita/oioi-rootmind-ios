@@ -1,0 +1,11 @@
+id: retreat
+kind: word
+chain: 往后一步步退回去 → 撤退；隐居处
+idea: 山谷里冰川的末端一步步往山上缩回，虚线标出它原来伸到的地方
+items:
+  - {type: mountain, at: [400, 220], scale: 2.6}
+  - {type: poly, pts: [[330, 200], [470, 200], [420, 330], [340, 330]], fill: paper}
+  - {type: line, pts: [[330, 200], [340, 330], [420, 330], [470, 200]], w: 4, col: sky}
+  - {type: dashes, pts: [[340, 330], [280, 460], [430, 460], [420, 330]], w: 3}
+  - {type: bold_arrow, pts: [[260, 480], [240, 380], [270, 290]], width: 16, col: red}
+  - {type: ground, y: 500, x: [40, 560]}

@@ -1,0 +1,13 @@
+id: discourse
+kind: word
+root: cur
+chain: 话往各方向跑开 → 话语；论述
+idea: 人在讲台后讲话，好几个气泡朝不同方向散开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: calm, hands: {r: [360, 260]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: box, at: [230, 380], size: [140, 90], depth: 20}
+  - {type: bubble, at: [140, 150], rx: 60, ry: 38, kind: speech, fill: gold, dots: [[120, 150], [160, 150]]}
+  - {type: bubble, at: [460, 150], rx: 60, ry: 38, kind: speech, fill: sky, dots: [[440, 150], [480, 150]]}
+  - {type: bold_arrow, pts: [[260, 220], [180, 190]], width: 10, col: red}
+  - {type: bold_arrow, pts: [[340, 220], [420, 190]], width: 10, col: red}

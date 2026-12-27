@@ -1,0 +1,10 @@
+id: pitch
+kind: word
+chain: 弦拉得越紧，音就越高 → 音高；投掷
+idea: 两根弦一紧一松，紧的那根上面的音符高高在上
+items:
+  - {type: line, pts: [[100, 200], [500, 200]], w: 4, col: red}
+  - {type: line, pts: [[100, 400], [300, 430], [500, 400]], w: 4}
+  - {type: note, at: [300, 110], scale: 0.9}
+  - {type: note, at: [300, 360], scale: 0.9}
+  - {type: bold_arrow, pts: [[540, 400], [540, 180]], width: 14, col: red}

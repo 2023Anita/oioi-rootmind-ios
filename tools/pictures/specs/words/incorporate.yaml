@@ -1,0 +1,11 @@
+id: incorporate
+kind: word
+root: corp
+chain: 放进身体里 → 包含；吸收
+idea: 一个小球被大圆吸进去，成了它的一部分
+items:
+  - {type: ringshape, at: [340, 300], r: 170, fill: sage}
+  - {type: ball, at: [340, 300], r: 30, col: gold}
+  - {type: ball, at: [80, 300], r: 30, col: red}
+  - {type: bold_arrow, pts: [[120, 300], [220, 300]], width: 14, col: red}
+  - {type: ball, at: [400, 260], r: 24, col: red}

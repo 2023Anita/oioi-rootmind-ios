@@ -1,0 +1,11 @@
+id: collaboration
+kind: word
+root: labor
+chain: 一起劳动 → 合力完成 → 合作
+idea: 三个人一起扛起一根长木头往前走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 45], [300, 45], [460, 45]]}
+  - {type: log, at: [300, 190], scale: 3.4}
+  - {type: person, hip: [140, 380], face: right, mood: strain, hands: {l: [130, 226], r: [150, 226]}, feet: {l: [110, 486], r: [170, 486]}, scarf: red}
+  - {type: person, hip: [300, 380], face: right, mood: strain, hands: {l: [290, 226], r: [310, 226]}, feet: {l: [270, 486], r: [330, 486]}}
+  - {type: person, hip: [460, 380], face: right, mood: strain, hands: {l: [450, 226], r: [470, 226]}, feet: {l: [430, 486], r: [490, 486]}}

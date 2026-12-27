@@ -1,0 +1,11 @@
+id: ambiguity
+kind: word
+root: act
+chain: 两边都能做解释 → 两头都说得通 → 模棱两可
+idea: 一块路牌同时指向两边，人站在下面左右看不明白
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: signpost, at: [300, 300], scale: 1.6}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: think, scale: 0.8, hands: {r: [350, 330], l: [250, 330]}, feet: {l: [279, 466], r: [321, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[230, 160], [90, 160]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[370, 160], [510, 160]], width: 16, col: red}

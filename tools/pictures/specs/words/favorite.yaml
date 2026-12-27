@@ -1,0 +1,10 @@
+id: favorite
+kind: word
+chain: 一盘里最爱吃的那道菜 → 最喜欢的
+idea: 人捧着一碗饭，眼睛发亮，头顶一颗红心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: happy, hands: {l: [260, 300], r: [340, 300]}, feet: {l: [275, 466], r: [325, 466]}, scarf: red}
+  - {type: bowl, at: [300, 290], scale: 0.9, food: true, steam: true}
+  - {type: heart, at: [440, 160], r: 30}
+  - {type: heart, at: [160, 180], r: 20}

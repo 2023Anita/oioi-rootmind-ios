@@ -1,0 +1,12 @@
+id: prose
+kind: word
+chain: 不押韵，一段段写下来的文字 → 散文
+idea: 人坐在窗前写满整页的长段落，窗外是树
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[360, 100], [520, 100], [520, 260], [360, 260]], fill: sky, opacity: 0.2}
+  - {type: tree, at: [440, 200], scale: 0.6}
+  - {type: paper, at: [270, 380], scale: 1.4, lines: 7}
+  - {type: chair, at: [120, 410]}
+  - {type: person, name: p, hip: [126, 380], face: right, mood: think, hands: {r: [240, 360]}, feet: {l: [190, 466], r: [206, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: pen, at: [250, 350], scale: 0.5, ang: 40}

@@ -1,0 +1,11 @@
+id: therapist
+kind: word
+root: therap
+chain: 做治疗的人 → 治疗师
+idea: 治疗师指着自己的嘴示范发音，孩子跟着张嘴
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 30]]}
+  - {type: person, name: t, hip: [200, 356], face: right, mood: happy, hands: {r: [230, 240]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red, hair: bun}
+  - {type: person, name: c, hip: [390, 390], face: left, mood: shout, scale: 0.7, feet: {l: [375, 466], r: [405, 466]}}
+  - {type: sound, at: [240, 236], ang: 0, span: 50, n: 3, r0: 20, step: 20}
+  - {type: sound, at: [365, 320], ang: 180, span: 50, n: 2, r0: 16, step: 16}

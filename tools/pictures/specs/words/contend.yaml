@@ -1,0 +1,11 @@
+id: contend
+kind: word
+root: tend
+chain: 大家一起伸手抢 → 竞争；争论
+idea: 两个人同时伸手去抢同一个球，互不相让
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50], [430, 50]]}
+  - {type: person, name: a, hip: [170, 356], lean: 15, face: right, mood: strain, hands: {r: [280, 230]}, feet: {l: [148, 466], r: [192, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: person, name: b, hip: [430, 356], lean: -15, face: left, mood: strain, hands: {r: [320, 230]}, feet: {l: [408, 466], r: [452, 466]}}
+  - {type: ball, at: [300, 200], r: 26, col: gold}
+  - {type: effort, at: [300, 200], r: 40, angles: [-150, -90, -30], len: 14, col: red}

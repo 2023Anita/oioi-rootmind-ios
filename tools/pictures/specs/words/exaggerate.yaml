@@ -1,0 +1,12 @@
+id: exaggerate
+kind: word
+chain: 小鱼说成大鱼，手越张越开 → 夸大
+idea: 人拎着一条小鱼，却张开双臂比画得老大
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [190, 270], r: [410, 270]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: fish, at: [300, 420], scale: 0.4, col: gold}
+  - {type: arrow, pts: [[250, 200], [160, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[350, 200], [440, 200]], col: red, w: 5}
+  - {type: fish, at: [300, 120], scale: 1.6, col: gold}
+  - {type: bubble, at: [300, 120], rx: 120, ry: 60, kind: thought, tail: [300, 210]}

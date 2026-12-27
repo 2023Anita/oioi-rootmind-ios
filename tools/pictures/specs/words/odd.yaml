@@ -1,0 +1,13 @@
+id: odd
+kind: word
+chain: 两两配对，总剩下一个 → 奇数的；奇怪的
+idea: 五个苹果两两配对后，最后一个孤零零被红圈圈出
+items:
+  - {type: ball, at: [130, 250], r: 30, col: red}
+  - {type: ball, at: [130, 330], r: 30, col: red}
+  - {type: ball, at: [260, 250], r: 30, col: red}
+  - {type: ball, at: [260, 330], r: 30, col: red}
+  - {type: ball, at: [440, 290], r: 30, col: gold}
+  - {type: orbit, at: [440, 290], rx: 56, ry: 56, a0: 0, a1: 360, col: red}
+  - {type: line, pts: [[90, 200], [170, 200], [170, 380], [90, 380], [90, 200]], w: 3, smooth: false}
+  - {type: line, pts: [[220, 200], [300, 200], [300, 380], [220, 380], [220, 200]], w: 3, smooth: false}

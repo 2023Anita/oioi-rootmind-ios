@@ -1,0 +1,11 @@
+id: extraordinary
+kind: word
+root: ord
+chain: 超出常规的 → 非凡的
+idea: 一排普通的方块，其中一颗红星高高跳出了队伍
+items:
+  - {type: ground, y: 460, x: [60, 540]}
+  - {type: blocks, at: [90, 460], size: [70, 70], cells: [[0, 0], [1, 0], [2, 0], [4, 0], [5, 0]], cols: [gold, ink]}
+  - {type: star, at: [335, 190], r: 60, col: red}
+  - {type: dashes, pts: [[335, 380], [335, 260]], w: 3, head: 12}
+  - {type: effort, at: [335, 190], r: 90, angles: [-150, -90, -30, 30, 150, 210], len: 14}

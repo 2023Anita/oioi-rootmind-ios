@@ -1,0 +1,9 @@
+id: seal
+kind: word
+chain: 趴在岸边滑溜溜的海兽 → 海豹；封印
+idea: 一只海豹趴在海边的礁石上抬头，旁边是海浪
+items:
+  - {type: water, y: 440, x: [40, 560], rows: 3, col: sky}
+  - {type: stone, at: [300, 420], r: 90, col: gold}
+  - {type: b97_seal, at: [300, 330], scale: 2.0}
+  - {type: fish, at: [470, 200], scale: 0.6}

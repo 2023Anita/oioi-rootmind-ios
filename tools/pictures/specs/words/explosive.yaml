@@ -1,0 +1,10 @@
+id: explosive
+kind: word
+root: plaud
+chain: 会炸开的 → 爆炸性的；炸药
+idea: 一个桶上的引线正冒着火星，旁边几道警示线
+items:
+  - {type: drum, at: [300, 360], scale: 2.0, col: red}
+  - {type: line, pts: [[300, 250], [330, 190], [370, 170]], w: 3}
+  - {type: star, at: [375, 165], r: 16, col: red}
+  - {type: effort, at: [375, 165], r: 40, angles: [-150, -90, -30, 30], len: 12}

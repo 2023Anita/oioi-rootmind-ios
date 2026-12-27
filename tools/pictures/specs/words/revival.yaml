@@ -1,0 +1,11 @@
+id: revival
+kind: word
+root: viv
+chain: 再活过来 → 复兴
+idea: 枯掉的树桩上重新冒出绿芽，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[250, 470], [350, 470], [340, 380], [260, 380]], fill: gold, opacity: 0.6}
+  - {type: sprout, at: [300, 345], scale: 1.2, stage: 2, seed: false}
+  - {type: bold_arrow, pts: [[140, 420], [120, 300], [200, 230]], width: 16, col: red}
+  - {type: sun, at: [470, 130], scale: 0.7}

@@ -1,0 +1,12 @@
+id: trial
+kind: word
+chain: 当场一试 → 试验；审判
+idea: 一排病人排队试用新药，医生在本子上记录
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: bottle, at: [150, 300]}
+  - {type: person, name: a, hip: [260, 390], face: right, mood: calm, scale: 0.7, feet: {l: [245, 466], r: [275, 466]}}
+  - {type: person, name: b, hip: [340, 390], face: right, mood: calm, scale: 0.7, feet: {l: [325, 466], r: [355, 466]}}
+  - {type: person, name: c, hip: [420, 390], face: right, mood: calm, scale: 0.7, feet: {l: [405, 466], r: [435, 466]}}
+  - {type: tablet, at: [510, 300], scale: 0.6}
+  - {type: arrow, pts: [[200, 300], [240, 320]], col: red, w: 5}

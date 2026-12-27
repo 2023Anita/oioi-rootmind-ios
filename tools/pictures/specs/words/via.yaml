@@ -1,0 +1,10 @@
+id: via
+kind: word
+root: vi
+chain: 走某条路 → 经由；通过
+idea: 货物顺着一条河，经过中间一座桥，送到海边
+items:
+  - {type: river, at: [0, 0], from: [80, 120], to: [480, 500], w0: 20, w1: 50, bend: 80}
+  - {type: boat, at: [200, 220], scale: 0.6}
+  - {type: bridge, at: [330, 330], scale: 0.8}
+  - {type: dashes, pts: [[120, 150], [300, 320], [480, 480]], w: 3, head: 12, col: red}

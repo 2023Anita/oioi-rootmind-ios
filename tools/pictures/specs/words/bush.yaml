@@ -1,0 +1,9 @@
+id: bush
+kind: word
+chain: 矮矮的一丛枝叶，鸟在里面做窝 → 灌木
+idea: 一丛圆圆的灌木，里面藏着一个鸟窝和小鸟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_bush, at: [300, 380], scale: 2.6}
+  - {type: bowl, at: [300, 380], scale: 0.6}
+  - {type: bird, at: [300, 360], scale: 0.6}

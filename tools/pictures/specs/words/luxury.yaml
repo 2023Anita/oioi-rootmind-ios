@@ -1,0 +1,11 @@
+id: luxury
+kind: word
+chain: 只有富人用得起的好东西 → 奢侈品；豪华的
+idea: 红丝绒垫子上放着王冠、宝石和金币，闪着光
+items:
+  - {type: b98_cushion, at: [300, 430], scale: 2.2}
+  - {type: crown, at: [300, 340], scale: 1.2}
+  - {type: gem, at: [170, 300], scale: 0.8}
+  - {type: coin, at: [440, 300], scale: 0.9, stack: 3}
+  - {type: star, at: [200, 180], r: 16, col: gold}
+  - {type: star, at: [420, 200], r: 12, col: gold}

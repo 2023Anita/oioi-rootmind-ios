@@ -1,0 +1,11 @@
+id: pier
+kind: word
+chain: 伸进水里的木码头 → 码头；桥墩
+idea: 木码头从岸边伸进海里，渔船靠在旁边卸鱼
+items:
+  - {type: water, y: 360, x: [40, 560], rows: 4, col: sky}
+  - {type: b98_pier, at: [300, 320], scale: 2.2}
+  - {type: boat, at: [460, 400], scale: 0.8, sail: false}
+  - {type: fish, at: [260, 290], scale: 0.5}
+  - {type: fish, at: [320, 290], scale: 0.5}
+  - {type: person, name: p, hip: [160, 242], face: right, mood: calm, scale: 0.7, feet: {l: [144.6, 316], r: [175.4, 316]}, scarf: red}

@@ -1,0 +1,11 @@
+id: anxiety
+kind: word
+root: anx
+chain: 心被勒紧 → 惶惶不安 → 焦虑
+idea: 一颗心被绳子一圈圈勒住，冒着冷汗
+items:
+  - {type: heart_organ, at: [300, 300], scale: 2.0}
+  - {type: rope, pts: [[180, 280], [300, 320], [420, 280]], thick: 7}
+  - {type: rope, pts: [[190, 350], [300, 380], [410, 340]], thick: 7}
+  - {type: drops, at: [0, 0], pts: [[160, 220], [450, 200]], scale: 0.3}
+  - {type: effort, at: [300, 300], r: 170, angles: [-150, -30, 200], len: 20}

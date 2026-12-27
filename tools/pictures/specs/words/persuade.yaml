@@ -1,0 +1,11 @@
+id: persuade
+kind: word
+chain: 好言好语劝到对方点头 → 说服
+idea: 一人对另一人讲话，后者原本抱臂摇头，最后点头接过东西
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [180, 356], face: right, mood: happy, hands: {r: [260, 290], l: [150, 400]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: sound, at: [210, 220], ang: 0, span: 50, n: 3, r0: 20, step: 14}
+  - {type: person, name: b, hip: [420, 356], face: left, mood: happy, hands: {l: [340, 300], r: [450, 400]}, feet: {l: [395, 466], r: [445, 466]}}
+  - {type: gift, at: [300, 290], scale: 0.6}
+  - {type: b96_check, at: [430, 150], scale: 0.7}

@@ -1,0 +1,12 @@
+id: incident
+kind: word
+root: cad
+chain: 落进来一件事 → 一件事情 → 事件
+idea: 一块石头落进平静的水里，溅起一圈圈波纹
+items:
+  - {type: water, at: [0, 0], y: 400, x: [60, 540], rows: 3, col: sky}
+  - {type: orbit, at: [300, 400], rx: 120, ry: 30}
+  - {type: orbit, at: [300, 400], rx: 70, ry: 16}
+  - {type: stone, at: [300, 220], r: 30}
+  - {type: dashes, pts: [[300, 260], [300, 370]], w: 3, head: 12}
+  - {type: drops, at: [0, 0], pts: [[250, 360], [350, 360]], scale: 0.25}

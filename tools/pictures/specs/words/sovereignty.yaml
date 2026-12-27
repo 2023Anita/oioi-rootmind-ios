@@ -1,0 +1,11 @@
+id: sovereignty
+kind: word
+chain: 小岛插上自己的旗 → 别人不能随便闯 → 主权
+idea: 小岛上插着旗，一艘外来船被红叉挡在外面
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 3, col: sky}
+  - {type: island, at: [220, 380], scale: 1.6}
+  - {type: flag, at: [220, 230]}
+  - {type: boat, at: [470, 400], scale: 0.6}
+  - {type: line, pts: [[378, 308], [422, 352]], w: 6, col: red}
+  - {type: line, pts: [[422, 308], [378, 352]], w: 6, col: red}

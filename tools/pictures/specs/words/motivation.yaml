@@ -1,0 +1,12 @@
+id: motivation
+kind: word
+root: mov
+chain: 推动人行动的东西 → 动机；积极性
+idea: 前面挂着金奖杯，红围巾的人眼睛发亮往前冲
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: trophy, at: [460, 250]}
+  - {type: star, at: [460, 170], r: 14, col: gold}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, lean: 25, hands: {r: [300, 250]}, feet: {l: [160, 460], r: [280, 450]}, scarf: red}
+  - {type: motion, at: [130, 330], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[310, 330], [400, 300]], col: red, w: 5}

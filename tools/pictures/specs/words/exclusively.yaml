@@ -1,0 +1,14 @@
+id: exclusively
+kind: word
+root: clud
+chain: 只对这一个开 → 专门地；唯一地
+idea: 三把锁里只有一把被这把钥匙打开，其他两把打着叉
+items:
+  - {type: lock, at: [130, 250]}
+  - {type: lock, at: [300, 250], open: true}
+  - {type: lock, at: [470, 250]}
+  - {type: key, at: [300, 420], ang: -90}
+  - {type: line, pts: [[108, 358], [152, 402]], w: 7, col: red}
+  - {type: line, pts: [[152, 358], [108, 402]], w: 7, col: red}
+  - {type: line, pts: [[448, 358], [492, 402]], w: 7, col: red}
+  - {type: line, pts: [[492, 358], [448, 402]], w: 7, col: red}

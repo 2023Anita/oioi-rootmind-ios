@@ -1,0 +1,10 @@
+id: custom
+kind: word
+root: custom
+chain: 大家都这样做的习惯 → 习俗；海关
+idea: 两个人见面时都按老规矩互相鞠躬
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 358], lean: 35, face: right, mood: calm, hands: {r: [220, 400], l: [210, 410]}, feet: {l: [154, 466], r: [206, 466]}, scarf: red}
+  - {type: person, name: p, hip: [420, 358], lean: -35, face: left, mood: calm, hands: {l: [380, 400]}, feet: {l: [394, 466], r: [446, 466]}}
+  - {type: heart, at: [300, 150], r: 18}

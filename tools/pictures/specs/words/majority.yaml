@@ -1,0 +1,11 @@
+id: majority
+kind: word
+root: mag
+chain: 较大的那部分 → 大多数
+idea: 左边一大堆金色的球，右边两三个红球，红箭头指着大堆
+items:
+  - {type: ground, y: 450, x: [40, 560]}
+  - {type: pile, at: [220, 380], scale: 1.6, rows: 4}
+  - {type: ball, at: [450, 420], r: 22, col: red}
+  - {type: ball, at: [500, 420], r: 22, col: red}
+  - {type: arrow, pts: [[220, 150], [220, 250]], col: red, w: 5}

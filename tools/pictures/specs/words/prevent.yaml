@@ -1,0 +1,13 @@
+id: prevent
+kind: word
+root: ven
+chain: 抢先赶来挡住 → 预防；阻止
+idea: 人抢先一步把盾挡在路口，病菌小球撞上去弹开
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50]]}
+  - {type: person, name: p, hip: [260, 356], face: right, mood: strain, hands: {r: [320, 300], l: [310, 320]}, feet: {l: [238, 466], r: [282, 466]}, scarf: red}
+  - {type: shield, at: [330, 320], scale: 1.4, col: gold}
+  - {type: ball, at: [470, 280], r: 18, col: sage}
+  - {type: ball, at: [510, 350], r: 18, col: sage}
+  - {type: dashes, pts: [[450, 290], [380, 300], [460, 230]], w: 3, head: 10, col: red}
+  - {type: bold_arrow, pts: [[90, 180], [200, 180]], width: 16, col: red}

@@ -1,0 +1,11 @@
+id: thereby
+kind: word
+chain: 种了树，街道因此凉下来 → 因此；从而
+idea: 左边种下一排树，箭头指向右边温度计降低、人在树荫下凉快
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [140, 360], scale: 1.0}
+  - {type: tree, at: [240, 380], scale: 0.8}
+  - {type: bold_arrow, pts: [[290, 250], [380, 250]], width: 18, col: red}
+  - {type: thermometer, at: [470, 320], scale: 1.6, level: 0.2}
+  - {type: arrow, pts: [[530, 250], [530, 350]], col: sky, w: 6}

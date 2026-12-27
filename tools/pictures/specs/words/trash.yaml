@@ -1,0 +1,12 @@
+id: trash
+kind: word
+chain: 扔掉不要的东西 → 垃圾
+idea: 洋流打着旋，把瓶子、袋子、罐子聚成一大团漂在海上
+items:
+  - {type: water, y: 300, x: [40, 560], rows: 7, col: sky}
+  - {type: orbit, at: [300, 350], rx: 200, ry: 90, a0: 0, a1: 320, col: red}
+  - {type: bottle, at: [250, 330], scale: 0.6, ang: 70}
+  - {type: b97_can, at: [340, 340], scale: 0.5, ang: -60}
+  - {type: paper, at: [300, 380], scale: 0.4, ang: 20}
+  - {type: bottle, at: [380, 380], scale: 0.4, ang: -20}
+  - {type: fish, at: [470, 470], scale: 0.6}

@@ -1,0 +1,13 @@
+id: fragment
+kind: word
+root: frag
+chain: 打碎的东西 → 碎片
+idea: 一只罐子摔在地上碎成好几块碎片，向四周散开
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[220, 450], [250, 400], [290, 430], [270, 455]], fill: gold}
+  - {type: poly, pts: [[300, 455], [320, 380], [370, 410], [350, 455]], fill: gold}
+  - {type: poly, pts: [[390, 455], [410, 420], [450, 440], [440, 458]], fill: gold}
+  - {type: poly, pts: [[150, 455], [170, 430], [200, 450]], fill: gold}
+  - {type: effort, at: [300, 420], r: 120, angles: [-170, -130, -50, -10], len: 18, col: red}
+  - {type: dashes, pts: [[300, 160], [300, 330]], w: 3, head: 12}

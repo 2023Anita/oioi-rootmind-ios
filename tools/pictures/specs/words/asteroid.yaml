@@ -1,0 +1,10 @@
+id: asteroid
+kind: word
+root: astr
+chain: 像星星的石头 → 小行星
+idea: 一块大石头拖着速度线在星空里飞，远处是地球
+items:
+  - {type: star_sky, pts: [[433, 96], [426, 74], [206, 272], [292, 269], [106, 306], [535, 280], [459, 95], [516, 189], [236, 244], [277, 276]], r: 8}
+  - {type: stone, at: [360, 260], r: 60, col: ink}
+  - {type: motion, at: [260, 240], ang: 200, n: 3, len: 50, gap: 20}
+  - {type: globe, at: [120, 440], scale: 0.9}

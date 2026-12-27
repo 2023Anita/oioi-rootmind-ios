@@ -1,0 +1,10 @@
+id: labor
+kind: word
+chain: 出力气干活 → 劳动；劳工
+idea: 工人挥着锄头卖力干活，汗珠往下掉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 60]]}
+  - {type: person, name: p, hip: [280, 356], lean: 20, face: right, mood: strain, hands: {r: [380, 300], l: [360, 290]}, feet: {l: [258, 466], r: [302, 466]}, scarf: red}
+  - {type: hoe, at: [400, 380], scale: 1.2, ang: -20}
+  - {type: drops, pts: [[330, 200], [350, 230]], scale: 0.25}
+  - {type: sun, at: [480, 110], scale: 0.7}

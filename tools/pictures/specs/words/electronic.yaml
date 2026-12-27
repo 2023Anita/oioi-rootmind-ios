@@ -1,0 +1,12 @@
+id: electronic
+kind: word
+chain: 里面是电路板和芯片的机器 → 电子的
+idea: 一块带芯片和线路的电路板，连着一个屏幕
+items:
+  - {type: poly, pts: [[100, 200], [380, 200], [380, 440], [100, 440]], fill: sage}
+  - {type: box, at: [180, 270], size: [100, 80], depth: 10, faces: {front: ink}}
+  - {type: line, pts: [[120, 230], [180, 230], [180, 280]], w: 3, smooth: false}
+  - {type: line, pts: [[280, 310], [360, 310], [360, 420]], w: 3, smooth: false}
+  - {type: line, pts: [[230, 350], [230, 420], [140, 420]], w: 3, smooth: false}
+  - {type: b96_screen, at: [470, 220], scale: 0.9, content: chart}
+  - {type: bolt, at: [470, 400], scale: 0.5}

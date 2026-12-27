@@ -1,0 +1,12 @@
+id: paint
+kind: word
+root: pict
+chain: 画 → 绘画；油漆
+idea: 红围巾的人拿刷子把栅栏刷成红色，一半刷好了
+items:
+  - {type: fence, at: [350, 420], scale: 1.6}
+  - {type: poly, pts: [[260, 320], [350, 320], [350, 466], [260, 466]], fill: red, opacity: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, hands: {r: [250, 330]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: brush, at: [267, 320], ang: 60}
+  - {type: pot, at: [120, 450], scale: 0.4, col: red}

@@ -1,0 +1,11 @@
+id: occupational
+kind: word
+root: cept
+chain: 职业上的 → 职业的
+idea: 戴安全帽的工人拿着锤子，旁边放着工具箱
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [250, 358], face: right, mood: calm, hands: {r: [320, 300]}, feet: {l: [224, 466], r: [276, 466]}, scarf: red, hat: gold}
+  - {type: hammer, at: [325, 280], scale: 0.6, ang: 30}
+  - {type: helmet, at: [420, 430], scale: 0.7}
+  - {type: box, at: [380, 420], size: [120, 50], depth: 16}

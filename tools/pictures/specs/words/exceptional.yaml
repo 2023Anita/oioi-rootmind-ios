@@ -1,0 +1,11 @@
+id: exceptional
+kind: word
+root: cept
+chain: 冒出一般之外 → 出众 → 杰出的
+idea: 一排人里，红围巾的人站在高台上，头顶有星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [180, 445], scale: 1.12, n: 4, rows: 1}
+  - {type: box, at: [380, 380], size: [90, 90], depth: 20}
+  - {type: person, name: p, hip: [425, 268], face: right, mood: happy, hands: {r: [470, 230]}, feet: {l: [399, 376], r: [451, 376]}, scarf: red}
+  - {type: star, at: [430, 120], r: 20, col: gold}

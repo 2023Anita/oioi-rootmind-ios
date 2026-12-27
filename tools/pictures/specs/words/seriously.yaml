@@ -1,0 +1,11 @@
+id: seriously
+kind: word
+chain: 伤得很重被直升机送医 → 严重地；严肃地
+idea: 担架上缠满绷带的人被直升机吊走
+items:
+  - {type: b96_heli, at: [300, 140], scale: 1.6}
+  - {type: line, pts: [[300, 200], [300, 330]], w: 3}
+  - {type: line, pts: [[180, 360], [420, 360]], w: 6}
+  - {type: person, name: p, hip: [300, 340], lean: 90, face: right, mood: sad, scale: 0.8, feet: {l: [210, 345], r: [210, 340]}, hands: {l: [330, 355], r: [320, 352]}}
+  - {type: bandage, at: [380, 320], scale: 0.6, ang: 20}
+  - {type: bandage, at: [230, 330], scale: 0.6, ang: -20}

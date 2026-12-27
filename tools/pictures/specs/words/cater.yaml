@@ -1,0 +1,14 @@
+id: cater
+kind: word
+chain: 端着托盘把菜送到客人面前 → 承办酒席；迎合
+idea: 侍者一手高托餐盘，弯腰把菜送到桌边的客人面前
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 360], lean: 10, face: right, mood: happy, hands: {r: [280, 240], l: [180, 380]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: poly, pts: [[230, 236], [330, 236], [325, 244], [235, 244]], fill: gold}
+  - {type: bowl, at: [260, 220], scale: 0.4, steam: true}
+  - {type: cup, at: [305, 220], scale: 0.3}
+  - {type: line, pts: [[360, 380], [540, 380]], w: 5}
+  - {type: line, pts: [[380, 380], [380, 470]], w: 4}
+  - {type: line, pts: [[520, 380], [520, 470]], w: 4}
+  - {type: person, name: q, hip: [470, 360], scale: 0.8, face: left, mood: happy, hands: {l: [430, 340], r: [490, 350]}, feet: {l: [440, 468], r: [480, 468]}}

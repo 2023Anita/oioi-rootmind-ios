@@ -1,0 +1,12 @@
+id: relatively
+kind: word
+root: fer
+chain: 带回来对照 → 比一比才知高低 → 相对地；比较
+idea: 中等身高的人站中间，左边小孩、右边高个子，红虚线比头顶
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, hip: [120, 402], face: front, mood: calm, hands: {l: [86, 442], r: [154, 442]}, feet: {l: [90, 508], r: [150, 508]}, scale: 0.6}
+  - {type: person, hip: [300, 360], face: front, mood: think, hands: {l: [266, 400], r: [334, 400]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: person, hip: [470, 334], face: front, mood: calm, hands: {l: [436, 374], r: [504, 374]}, feet: {l: [440, 466], r: [500, 466]}, scale: 1.25}
+  - {type: dashes, pts: [[60, 330], [540, 330]], w: 3, col: red}
+  - {type: dashes, pts: [[60, 210], [540, 210]], w: 3, col: red}

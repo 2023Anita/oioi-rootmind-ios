@@ -1,0 +1,12 @@
+id: horizontal
+kind: word
+root: horiz
+chain: 像地平线那样 → 平平的 → 水平的
+idea: 一根木梁平放着，上面的水平仪气泡正居中，红色横线
+items:
+  - {type: box, at: [100, 300], size: [400, 40], depth: 14, faces: {front: gold, top: gold}}
+  - {type: poly, pts: [[250, 250], [350, 250], [350, 280], [250, 280]], fill: sky}
+  - {type: ringshape, at: [300, 265], r: 10}
+  - {type: line, pts: [[60, 200], [540, 200]], w: 5, col: red}
+  - {type: arrow, pts: [[80, 200], [60, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[520, 200], [540, 200]], col: red, w: 5}

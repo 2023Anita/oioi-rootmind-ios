@@ -1,0 +1,12 @@
+id: conspiracy
+kind: word
+root: spir
+chain: 凑在一起悄悄呼吸 → 密谋 → 阴谋
+idea: 月光下三个人头碰头凑在一起低声密谈
+items:
+  - {type: moon, at: [470, 110], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [220, 375], face: right, mood: think, scale: 0.9, lean: 20, feet: {l: [203.8, 466], r: [236.2, 466]}}
+  - {type: person, name: b, hip: [380, 375], face: left, mood: think, scale: 0.9, lean: -20, feet: {l: [363.8, 466], r: [396.2, 466]}}
+  - {type: person, name: p, hip: [300, 375], face: back, mood: calm, scale: 0.9, feet: {l: [283.8, 466], r: [316.2, 466]}, scarf: red}
+  - {type: sound, at: [300, 200], ang: -90, span: 50, n: 2}

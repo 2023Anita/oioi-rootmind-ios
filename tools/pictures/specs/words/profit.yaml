@@ -1,0 +1,13 @@
+id: profit
+kind: word
+root: fac
+chain: 向前做出来 → 卖了多出的钱 → 利润；获益
+idea: 人钉好的木箱卖出，换回一摞越来越高的硬币，红箭头往前往上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45], [450, 45]]}
+  - {type: box, at: [220, 380], size: [120, 86], depth: 26, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, hip: [130, 356], face: right, mood: happy, hands: {r: [192, 292], l: [158, 340]}, feet: {l: [90, 466], r: [162, 466]}, scarf: red, lean: 8}
+  - {type: hammer, at: [230, 252], scale: 0.9, ang: 45}
+  - {type: coin, at: [420, 430], scale: 0.9, stack: 2}
+  - {type: coin, at: [490, 430], scale: 0.9, stack: 5}
+  - {type: bold_arrow, pts: [[380, 300], [450, 240], [500, 160]], width: 18, col: red}

@@ -1,0 +1,10 @@
+id: lengthy
+kind: word
+chain: 卷轴越拉越长 → 听的人都睡着 → 冗长的
+idea: 人拉开一卷长长的纸，从桌上一直垂到地面，旁边听的人打瞌睡
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: calm, hands: {r: [230, 260], l: [220, 270]}, feet: {l: [128.0, 466], r: [172.0, 466]}, scarf: red}
+  - {type: paper, at: [260, 330], scale: 1.4, lines: 8}
+  - {type: poly, pts: [[230, 330], [290, 330], [290, 466], [230, 466]], fill: paper}
+  - {type: person, name: q, hip: [440, 360], face: left, mood: sleep, feet: {l: [462.0, 466], r: [418.0, 466]}, scarf: gold}

@@ -1,0 +1,15 @@
+id: supervision
+kind: word
+root: vis
+chain: 在上面看着 → 监督；指导
+idea: 孩子在桌边做实验，大人站在后面看着护着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [360, 40]]}
+  - {type: line, pts: [[280, 380], [520, 380]], w: 6}
+  - {type: line, pts: [[300, 382], [300, 466]], w: 4}
+  - {type: line, pts: [[500, 382], [500, 466]], w: 4}
+  - {type: jug, at: [420, 350], scale: 0.5, level: 0.5}
+  - {type: person, name: c, hip: [360, 396], face: right, mood: happy, scale: 0.65, hands: {r: [410, 360]}, feet: {l: [346, 466], r: [374, 466]}}
+  - {type: person, name: a, hip: [200, 356], face: right, mood: calm, hands: {r: [290, 300]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: eye_small, at: [220, 120]}
+  - {type: dashes, pts: [[230, 140], [380, 330]], w: 3, head: 10}

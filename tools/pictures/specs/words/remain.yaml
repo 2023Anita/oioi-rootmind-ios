@@ -1,0 +1,14 @@
+id: remain
+kind: word
+root: mane
+chain: 留在后面 → 别人走了它还在 → 保持；剩下
+idea: 一条船抛锚停着不动，另两条船扬帆开走
+items:
+  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
+  - {type: boat, at: [170, 330], scale: 0.9}
+  - {type: line, pts: [[180, 370], [180, 450]], w: 3}
+  - {type: anchor, at: [180, 480], scale: 0.5}
+  - {type: boat, at: [400, 320], scale: 0.6}
+  - {type: boat, at: [500, 280], scale: 0.5}
+  - {type: arrow, pts: [[440, 250], [530, 230]], col: red, w: 5}
+  - {type: motion, at: [340, 320], ang: 180, n: 3, len: 30, gap: 14}

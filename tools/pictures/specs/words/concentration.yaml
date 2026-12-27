@@ -1,0 +1,13 @@
+id: concentration
+kind: word
+root: centr
+chain: 心思全聚到一点 → 专注；浓度
+idea: 人盯着书，四周的线都朝书聚过去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [200, 410]}
+  - {type: person, name: p, hip: [206, 380], face: right, mood: think, hands: {r: [270, 320], l: [262, 330]}, feet: {l: [270, 466], r: [286, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: book, at: [285, 318], scale: 0.8}
+  - {type: arrow, pts: [[480, 150], [330, 290]], col: red, w: 5}
+  - {type: arrow, pts: [[520, 330], [350, 330]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 470], [320, 360]], col: red, w: 5}

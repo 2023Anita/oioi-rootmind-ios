@@ -1,0 +1,9 @@
+id: strategic
+kind: word
+chain: 守住唯一的桥就控制全局 → 战略的
+idea: 地图上一条河只有一座桥，桥头插着旗，红圈圈出桥
+items:
+  - {type: river, from: [300, 40], to: [300, 560], w0: 90, w1: 90}
+  - {type: bridge, at: [300, 300], scale: 1.6}
+  - {type: flag, at: [400, 220], scale: 0.9}
+  - {type: orbit, at: [300, 290], rx: 130, ry: 90, a0: 0, a1: 360, col: red}

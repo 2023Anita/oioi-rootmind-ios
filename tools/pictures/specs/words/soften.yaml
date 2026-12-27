@@ -1,0 +1,10 @@
+id: soften
+kind: word
+chain: 硬邦邦的黄油晒着太阳 → 慢慢塌下来 → 软化；缓和
+idea: 左边方正硬块，箭头指向右边塌软流开的一摊
+items:
+  - {type: sun, at: [300, 120], scale: 0.9}
+  - {type: box, at: [90, 330], size: [110, 80], depth: 30, faces: {front: gold, top: gold, side: gold}}
+  - {type: bold_arrow, pts: [[250, 380], [330, 380]], width: 18, col: red}
+  - {type: poly, pts: [[380, 420], [400, 380], [440, 360], [490, 370], [520, 410], [540, 430], [360, 430]], fill: gold}
+  - {type: line, pts: [[360, 430], [540, 430]], w: 4}

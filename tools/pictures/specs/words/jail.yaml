@@ -1,0 +1,15 @@
+id: jail
+kind: word
+chain: 铁栏杆后面关着人 → 监狱
+idea: 一扇铁栅栏后面坐着一个垂头的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 410], face: front, mood: sad, scale: 0.9, hands: {l: [260, 420], r: [340, 420]}, feet: {l: [250, 466], r: [350, 466]}}
+  - {type: line, pts: [[100, 120], [500, 120]], w: 7}
+  - {type: line, pts: [[100, 470], [500, 470]], w: 7}
+  - {type: line, pts: [[140, 120], [140, 470]], w: 6}
+  - {type: line, pts: [[220, 120], [220, 470]], w: 6}
+  - {type: line, pts: [[300, 120], [300, 470]], w: 6}
+  - {type: line, pts: [[380, 120], [380, 470]], w: 6}
+  - {type: line, pts: [[460, 120], [460, 470]], w: 6}
+  - {type: lock, at: [500, 300], scale: 0.6}

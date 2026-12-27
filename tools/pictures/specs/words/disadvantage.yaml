@@ -1,0 +1,11 @@
+id: disadvantage
+kind: word
+chain: 一个轻装，一个背石头 → 起点就吃亏 → 不利条件；缺点
+idea: 两人赛跑，前面的人空手轻快，后面的人背着大石头吃力追赶
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[390, 40], [150, 50]]}
+  - {type: flag, at: [520, 330], scale: 0.9}
+  - {type: person, name: a, hip: [390, 360], lean: 18, face: right, mood: happy, hands: {r: [450, 300], l: [340, 330]}, feet: {l: [350, 466], r: [440, 450]}}
+  - {type: person, name: b, hip: [150, 380], lean: 35, face: right, mood: strain, hands: {r: [170, 250], l: [150, 255]}, feet: {l: [100, 466], r: [190, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: stone, at: [130, 240], r: 46, col: ink}
+  - {type: drops, pts: [[220, 270]], scale: 0.2}

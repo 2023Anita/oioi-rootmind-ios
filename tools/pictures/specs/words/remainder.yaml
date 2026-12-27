@@ -1,0 +1,14 @@
+id: remainder
+kind: word
+root: mane
+chain: 留在后面的 → 剩下的那份 → 剩余部分
+idea: 盘子里只剩一块面包，其余几块被拿走（虚线），红箭头指剩下的
+items:
+  - {type: bowl, at: [300, 400], scale: 1.8}
+  - {type: bread, at: [300, 340], scale: 0.7}
+  - {type: dashes, pts: [[160, 300], [110, 200]], w: 3, head: 12}
+  - {type: dashes, pts: [[440, 300], [490, 200]], w: 3, head: 12}
+  - {type: line, pts: [[90, 200], [130, 170]], w: 0.1}
+  - {type: bread, at: [110, 170], scale: 0.4}
+  - {type: bread, at: [490, 170], scale: 0.4}
+  - {type: arrow, pts: [[300, 190], [300, 280]], col: red, w: 5}

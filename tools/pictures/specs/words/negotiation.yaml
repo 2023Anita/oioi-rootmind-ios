@@ -1,0 +1,19 @@
+id: negotiation
+kind: word
+root: neg
+chain: 不得闲 → 做买卖 → 讨价谈判
+idea: 两个人隔着桌子，一个推过去钱，一个推回货，话泡来回
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[100, 40], [500, 40]]}
+  - {type: poly, pts: [[180, 380], [420, 380], [420, 392], [180, 392]], fill: gold}
+  - {type: line, pts: [[200, 392], [200, 466]], w: 4}
+  - {type: line, pts: [[400, 392], [400, 466]], w: 4}
+  - {type: chair, at: [110, 410], flip: false}
+  - {type: person, name: p, hip: [116, 380], face: right, mood: think, hands: {r: [230, 370]}, feet: {l: [174, 466], r: [190, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: chair, at: [490, 410], flip: true}
+  - {type: person, name: q, hip: [484, 380], face: left, mood: think, hands: {l: [370, 370]}, feet: {l: [426, 466], r: [410, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: coin, at: [250, 370], scale: 0.5, stack: 2}
+  - {type: box, at: [330, 340], size: [50, 40], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: bubble, at: [300, 190], rx: 70, ry: 40, kind: speech, tail: [260, 240], fill: gold, dots: [[280, 190], [320, 190]]}
+  - {type: arrow, pts: [[240, 290], [360, 290]], col: red, w: 5}
+  - {type: arrow, pts: [[360, 320], [240, 320]], col: red, w: 5}

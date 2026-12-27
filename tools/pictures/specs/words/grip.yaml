@@ -1,0 +1,8 @@
+id: grip
+kind: word
+chain: 手指紧紧抓住不松开 → 紧握；控制
+idea: 一只手紧紧攥住一根绳子，指节发力
+items:
+  - {type: rope, pts: [[300, 60], [300, 540]], thick: 8}
+  - {type: fist, at: [300, 300], scale: 2.0}
+  - {type: effort, at: [300, 300], r: 100, angles: [-20, 0, 20, 160, 180, 200], len: 18, col: red}

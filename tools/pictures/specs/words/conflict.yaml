@@ -1,0 +1,12 @@
+id: conflict
+kind: word
+root: flict
+chain: 一起打 → 撞到一起 → 冲突
+idea: 两个人各举一把剑，剑刃交叉碰出火花
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45], [450, 45]]}
+  - {type: person, hip: [150, 360], face: right, mood: angry, hands: {r: [240, 260], l: [230, 270]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: person, hip: [450, 360], face: left, mood: angry, hands: {l: [360, 260], r: [370, 270]}, feet: {l: [420, 466], r: [480, 466]}}
+  - {type: sword, at: [280, 220], scale: 1.2, ang: 45}
+  - {type: sword, at: [320, 220], scale: 1.2, ang: -45, flip: true}
+  - {type: effort, at: [300, 180], r: 30, angles: [-150, -110, -70, -30], len: 14, col: red}

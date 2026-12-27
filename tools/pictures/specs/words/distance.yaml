@@ -1,0 +1,11 @@
+id: distance
+kind: word
+root: sist
+chain: 分开站着 → 隔开的长度 → 距离
+idea: 两个人站得远远的，中间一支红色双头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[100, 30], [500, 30]]}
+  - {type: person, name: a, hip: [100, 364], face: right, mood: calm, feet: {l: [82.0, 466], r: [118.0, 466]}, scarf: red}
+  - {type: person, name: b, hip: [500, 364], face: left, mood: calm, feet: {l: [482.0, 466], r: [518.0, 466]}}
+  - {type: bold_arrow, pts: [[300, 400], [150, 400]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[300, 400], [450, 400]], width: 16, col: red}

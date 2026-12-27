@@ -1,0 +1,13 @@
+id: resentment
+kind: word
+root: sent
+chain: 一再反复去感受 → 怨恨
+idea: 人抱着胳膊坐着生闷气，头上一团乌云，眼睛斜瞪着拿走他东西的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [160, 420], scale: 1.0}
+  - {type: person, name: p, hip: [166, 410], face: right, mood: angry, feet: {l: [224, 466], r: [240, 466]}, hands: {l: [180, 320], r: [150, 320]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: cloud, at: [160, 140], scale: 0.8, dark: true}
+  - {type: person, name: b, hip: [440, 364], face: right, mood: happy, feet: {l: [422.0, 466], r: [458.0, 466]}, hands: {r: [480, 300]}}
+  - {type: gift, at: [500, 290], scale: 0.5}
+  - {type: bold_arrow, pts: [[260, 330], [300, 250], [260, 200], [220, 230]], width: 12, col: red}

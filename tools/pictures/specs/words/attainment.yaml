@@ -1,0 +1,10 @@
+id: attainment
+kind: word
+chain: 一级级登上去拿到证书 → 成就；达到
+idea: 人沿台阶登到顶，高举证书卷轴，旁边奖杯
+items:
+  - {type: stairs, at: [200, 470], scale: 1.4, n: 5}
+  - {type: person, name: p, hip: [400, 215], face: front, mood: happy, scale: 0.8, hands: {l: [350, 230], r: [450, 170]}, feet: {l: [382.4, 300], r: [417.6, 300]}, scarf: red}
+  - {type: scroll, at: [470, 150], scale: 0.5}
+  - {type: trophy, at: [500, 400], scale: 0.8}
+  - {type: arrow, pts: [[150, 450], [360, 280]], col: red, w: 5}

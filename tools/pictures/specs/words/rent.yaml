@@ -1,0 +1,12 @@
+id: rent
+kind: word
+root: rend
+chain: 定期交回的钱 → 租金；租用
+idea: 人站在房子前把一袋钱交给房东，墙上挂着钟
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: house, at: [300, 470], scale: 1.3}
+  - {type: clock, at: [300, 160], scale: 0.5, time: [12, 0]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: calm, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [230, 320]}, scarf: red}
+  - {type: moneybag, at: [250, 320], scale: 0.5}
+  - {type: person, name: b, hip: [450, 364], face: left, mood: happy, feet: {l: [432.0, 466], r: [468.0, 466]}, hands: {l: [400, 320]}}

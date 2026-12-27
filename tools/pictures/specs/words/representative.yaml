@@ -1,0 +1,14 @@
+id: representative
+kind: word
+root: ess
+chain: 代人出面的 → 能代表一群的人 → 代表；有代表性的
+idea: 一筐苹果里挑出一个举在手上给人看，代表整筐
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: bowl, at: [420, 420], scale: 1.6}
+  - {type: ball, at: [390, 390], r: 18, col: red}
+  - {type: ball, at: [430, 385], r: 18, col: red}
+  - {type: ball, at: [460, 395], r: 18, col: red}
+  - {type: person, hip: [190, 360], face: right, mood: happy, hands: {l: [160, 400], r: [250, 220]}, feet: {l: [160, 466], r: [220, 466]}, scarf: red}
+  - {type: ball, at: [262, 200], r: 22, col: red}
+  - {type: dashes, pts: [[420, 360], [360, 260], [290, 210]], w: 3, head: 12, col: red}

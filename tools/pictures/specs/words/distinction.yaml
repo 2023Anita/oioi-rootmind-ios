@@ -1,0 +1,17 @@
+id: distinction
+kind: word
+root: stinct
+chain: 刺记号分开 → 区别；荣誉
+idea: 一排金球中间，一颗红球被挑出来，挂上奖章
+items:
+  - {type: ground, y: 430, x: [40, 560], shadows: []}
+  - {type: ball, at: [100, 410], r: 18, col: gold}
+  - {type: ball, at: [160, 410], r: 18, col: gold}
+  - {type: ball, at: [220, 410], r: 18, col: gold}
+  - {type: ball, at: [380, 410], r: 18, col: gold}
+  - {type: ball, at: [440, 410], r: 18, col: gold}
+  - {type: ball, at: [500, 410], r: 18, col: gold}
+  - {type: ball, at: [300, 300], r: 30, col: red}
+  - {type: coin_face, at: [300, 380], scale: 0.4}
+  - {type: line, pts: [[300, 330], [300, 360]], w: 3, col: ink}
+  - {type: dashes, pts: [[300, 400], [300, 340]], w: 3, col: red, head: 14}

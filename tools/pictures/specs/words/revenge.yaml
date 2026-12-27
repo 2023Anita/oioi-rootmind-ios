@@ -1,0 +1,12 @@
+id: revenge
+kind: word
+chain: 被砸了一下就狠狠砸回去 → 报复；报仇
+idea: 左边人被雪球打中，转身把更大的雪球扔回去，掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: angry, hands: {r: [210, 190], l: [120, 320]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red}
+  - {type: ball, at: [220, 170], r: 30, col: sky}
+  - {type: person, name: a, hip: [450, 360], face: left, mood: surprise, feet: {l: [472.0, 466], r: [428.0, 466]}, scarf: gold}
+  - {type: ball, at: [380, 300], r: 14, col: sky}
+  - {type: dashes, pts: [[440, 280], [300, 220], [200, 230]], w: 3, head: 0}
+  - {type: bold_arrow, pts: [[250, 150], [350, 110], [430, 180]], width: 18, col: red}

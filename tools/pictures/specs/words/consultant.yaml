@@ -1,0 +1,11 @@
+id: consultant
+kind: word
+chain: 被请来出主意的专家 → 顾问
+idea: 专家指着挂在墙上的图表讲解，老板在旁边点头，头顶灯泡亮
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [300, 150], scale: 1.0}
+  - {type: b96_graph, at: [300, 150], scale: 0.5, kind: down}
+  - {type: person, name: a, hip: [150, 356], face: right, mood: calm, hands: {r: [240, 190], l: [120, 400]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: person, name: b, hip: [450, 360], face: left, mood: think, feet: {l: [430, 466], r: [470, 466]}}
+  - {type: bulb, at: [500, 150], scale: 0.6, true: true}

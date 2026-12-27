@@ -1,0 +1,9 @@
+id: optical
+kind: word
+chain: 光在细玻璃丝里拐弯跑 → 光学的；视觉的
+idea: 一根弯曲的细光纤里金色光点一路传到眼睛
+items:
+  - {type: line, pts: [[60, 160], [200, 300], [380, 180], [500, 330]], w: 12, col: sky}
+  - {type: dashes, pts: [[60, 160], [200, 300], [380, 180], [490, 320]], w: 5, head: 0, col: gold}
+  - {type: bulb, at: [60, 120], scale: 0.6}
+  - {type: eye, at: [520, 420], size: 50, look: [-6, -8]}

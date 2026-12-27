@@ -1,0 +1,10 @@
+id: resume
+kind: word
+root: sum
+chain: 放下的再拿起来 → 接着干 → 重新开始
+idea: 人弯腰把放在地上的书重新拿起来，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 60]]}
+  - {type: book, at: [380, 450], scale: 0.7}
+  - {type: person, name: p, hip: [280, 356], lean: 40, face: right, mood: happy, hands: {r: [370, 430], l: [360, 440]}, feet: {l: [258, 466], r: [302, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[470, 440], [520, 340], [490, 250], [420, 240]], width: 18, col: red}

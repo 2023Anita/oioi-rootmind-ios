@@ -1,0 +1,13 @@
+id: typical
+kind: word
+root: typ
+chain: 按同一个模子印出来的 → 典型的
+idea: 印章盖出一排一模一样的红印，其中一个被圈起来
+items:
+  - {type: stamp, at: [140, 260], scale: 1.4}
+  - {type: paper, at: [360, 380], scale: 2.6, lines: 0}
+  - {type: ringshape, at: [270, 380], r: 24, fill: red, opacity: 0.8}
+  - {type: ringshape, at: [340, 380], r: 24, fill: red, opacity: 0.8}
+  - {type: ringshape, at: [410, 380], r: 24, fill: red, opacity: 0.8}
+  - {type: dashes, pts: [[300, 340], [380, 340], [380, 420], [300, 420], [300, 340]], w: 3, head: 0}
+  - {type: dashes, pts: [[180, 300], [250, 360]], w: 3, head: 10}

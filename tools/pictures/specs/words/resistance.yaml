@@ -1,0 +1,11 @@
+id: resistance
+kind: word
+root: sist
+chain: 反着站 → 顶着往前 → 抵抗；阻力
+idea: 狂风迎面吹来，人弓着身子顶风往前走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: motion, at: [470, 220], ang: 180, n: 4, len: 60, gap: 14}
+  - {type: motion, at: [470, 330], ang: 180, n: 3, len: 60, gap: 14}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: strain, lean: 30, feet: {l: [170, 466], r: [250, 466]}, hands: {r: [300, 280], l: [150, 320]}, scarf: red}
+  - {type: bold_arrow, pts: [[540, 140], [380, 140]], width: 16, col: red}

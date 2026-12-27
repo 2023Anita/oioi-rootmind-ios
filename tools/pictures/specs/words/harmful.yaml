@@ -1,0 +1,13 @@
+id: harmful
+kind: word
+root: harm
+chain: 充满伤害的 → 有害的
+idea: 工厂的黑烟飘向一朵花，花枯萎低头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: factory, at: [170, 370], scale: 1.6}
+  - {type: cloud, at: [300, 140], scale: 1.0, dark: true}
+  - {type: bold_arrow, pts: [[330, 180], [420, 260]], width: 14, col: red}
+  - {type: flower, at: [440, 420], scale: 1.0, ang: 50}
+  - {type: line, pts: [[496, 276], [544, 324]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[544, 276], [496, 324]], w: 9, col: red, smooth: false}

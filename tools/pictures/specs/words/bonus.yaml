@@ -1,0 +1,12 @@
+id: bonus
+kind: word
+root: bon
+chain: 好东西 → 多给一份 → 奖金；额外好处
+idea: 人捧着钱袋，上面又飞来一枚带星的钱币
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 358], face: right, mood: happy, hands: {r: [280, 320], l: [270, 330]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: moneybag, at: [300, 300], scale: 0.9}
+  - {type: coin_face, at: [420, 160], scale: 0.6}
+  - {type: star, at: [470, 120], r: 16, col: gold}
+  - {type: dashes, pts: [[420, 200], [330, 250]], w: 3, head: 12}

@@ -1,0 +1,12 @@
+id: continuous
+kind: word
+root: tain
+chain: 一个接一个握在一起 → 不断开 → 连续的
+idea: 一排人手拉着手，连成一条不断的长线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [110, 384], face: right, mood: happy, scale: 0.75, hands: {r: [165, 330]}, feet: {l: [94, 466], r: [126, 466]}, scarf: red}
+  - {type: person, name: b, hip: [220, 384], face: right, mood: happy, scale: 0.75, hands: {l: [165, 330], r: [275, 330]}, feet: {l: [204, 466], r: [236, 466]}}
+  - {type: person, name: c, hip: [330, 384], face: right, mood: happy, scale: 0.75, hands: {l: [275, 330], r: [385, 330]}, feet: {l: [314, 466], r: [346, 466]}}
+  - {type: person, name: d, hip: [440, 384], face: right, mood: happy, scale: 0.75, hands: {l: [385, 330], r: [500, 320]}, feet: {l: [424, 466], r: [456, 466]}}
+  - {type: arrow, pts: [[60, 180], [540, 180]], col: red, w: 5}

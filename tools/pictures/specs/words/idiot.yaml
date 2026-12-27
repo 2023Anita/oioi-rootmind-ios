@@ -1,0 +1,11 @@
+id: idiot
+kind: word
+chain: 开错了机场，一拍脑门 → 白痴；傻瓜
+idea: 人站在停机坪边拍自己额头，飞机从另一头起飞
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper_plane, at: [440, 140], scale: 1.6, ang: -20}
+  - {type: dashes, pts: [[560, 200], [480, 160]], w: 3, head: 0}
+  - {type: person, name: p, hip: [220, 360], face: right, mood: surprise, hands: {r: [236, 230], l: [180, 330]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red}
+  - {type: b98_suitcase, at: [300, 430], scale: 0.6}
+  - {type: effort, at: [220, 230], r: 50, angles: [-150, -90, -30], len: 14}

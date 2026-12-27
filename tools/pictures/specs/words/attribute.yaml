@@ -1,0 +1,11 @@
+id: attribute
+kind: word
+root: tribut
+chain: 把原因给到某处 → 归因于 → 属性
+idea: 人指着自己的奖杯，红箭头把功劳送回自己努力挥汗的样子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, hands: {r: [270, 330], l: [210, 240]}, feet: {l: [178, 466], r: [222, 466]}, bend: {l_arm: 1}, scarf: red}
+  - {type: trophy, at: [330, 420], scale: 0.9}
+  - {type: drops, pts: [[170, 210], [240, 200]], scale: 0.25}
+  - {type: bold_arrow, pts: [[360, 320], [380, 220], [280, 160], [240, 190]], width: 16, col: red}

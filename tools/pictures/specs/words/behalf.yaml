@@ -1,0 +1,10 @@
+id: behalf
+kind: word
+chain: 站出来替大家说话 → 代表；利益
+idea: 一人站在前面开口发言，身后一群受灾的人，箭头从人群汇到他身上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [150, 430], scale: 1.4}
+  - {type: person, name: p, hip: [400, 360], face: right, mood: shout, hands: {r: [470, 260], l: [370, 380]}, feet: {l: [370, 466], r: [430, 466]}, scarf: red}
+  - {type: sound, at: [470, 230], ang: -20, span: 50, n: 3}
+  - {type: bold_arrow, pts: [[150, 300], [260, 220], [360, 240]], width: 14, col: red}

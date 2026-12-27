@@ -1,0 +1,12 @@
+id: charity
+kind: word
+root: char
+chain: 出于爱心 → 去帮人 → 慈善；慈善机构
+idea: 人把钱币投进一只捐款箱，箱上一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 350], size: [140, 120], depth: 30, faces: {front: gold}}
+  - {type: heart, at: [370, 420], r: 24}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [330, 330]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: coin_face, at: [340, 310], scale: 0.3}
+  - {type: dashes, pts: [[340, 290], [340, 340]], w: 3, head: 12}

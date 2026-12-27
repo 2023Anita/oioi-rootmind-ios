@@ -1,0 +1,11 @@
+id: fake
+kind: word
+chain: 放大镜一照，画是仿的 → 假的；伪造
+idea: 两幅一样的山水画，放大镜下右边那幅打着红叉
+items:
+  - {type: easel, at: [160, 330], scale: 1.4}
+  - {type: easel, at: [440, 330], scale: 1.4}
+  - {type: magnifier, at: [440, 220], scale: 1.2, ang: -30}
+  - {type: line, pts: [[444, 134], [496, 186]], w: 6, col: red}
+  - {type: line, pts: [[496, 134], [444, 186]], w: 6, col: red}
+  - {type: star, at: [160, 120], r: 18, col: gold}

@@ -1,0 +1,12 @@
+id: holder
+kind: word
+root: hold
+chain: 拿着东西的 → 持有者；支架
+idea: 一只手握着一面旗，旁边一个笔筒插着几支笔
+items:
+  - {type: hand, at: [180, 380], scale: 1.4, curl: 0.7}
+  - {type: line, pts: [[180, 420], [180, 120]], w: 5}
+  - {type: flag, at: [220, 150], scale: 1.0}
+  - {type: cup, at: [420, 400], scale: 1.2}
+  - {type: pen, at: [400, 320], scale: 1.0, ang: -10}
+  - {type: pen, at: [440, 320], scale: 1.0, ang: 15}

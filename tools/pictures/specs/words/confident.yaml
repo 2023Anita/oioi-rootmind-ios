@@ -1,0 +1,10 @@
+id: confident
+kind: word
+root: fid
+chain: 完全相信自己 → 挺胸抬头 → 自信的；确信的
+idea: 人站在箱子上叉腰挺胸，头顶一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: box, at: [230, 400], size: [140, 70], depth: 16, faces: {front: gold, top: gold}}
+  - {type: person, hip: [300, 294], face: front, mood: happy, hands: {l: [250, 300], r: [350, 300]}, feet: {l: [280, 400], r: [320, 400]}, scarf: red}
+  - {type: star, at: [300, 110], r: 22, col: gold}

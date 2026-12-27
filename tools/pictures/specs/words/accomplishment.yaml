@@ -1,0 +1,12 @@
+id: accomplishment
+kind: word
+root: ple
+chain: 做成的事 → 成就
+idea: 高台上放着奖杯，旁边一摞完成的书和一面旗
+items:
+  - {type: poly, pts: [[200, 360], [400, 360], [400, 470], [200, 470]], fill: gold, opacity: 0.4}
+  - {type: trophy, at: [300, 280], scale: 1.4}
+  - {type: book, at: [120, 440], scale: 0.6}
+  - {type: flag, at: [470, 380], scale: 0.9}
+  - {type: star_sky, pts: [[200, 160], [400, 150]], r: 12}
+  - {type: ground, y: 470, x: [40, 560]}

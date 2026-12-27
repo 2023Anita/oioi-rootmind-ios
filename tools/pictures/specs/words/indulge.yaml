@@ -1,0 +1,14 @@
+id: indulge
+kind: word
+chain: 节食时也偶尔放纵吃一块 → 沉溺；纵容
+idea: 人闭眼开心地吃一小块蛋糕，周围小星星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[280, 380], [480, 380], [480, 396], [280, 396]], fill: gold}
+  - {type: line, pts: [[300, 396], [300, 466]], w: 5}
+  - {type: line, pts: [[460, 396], [460, 466]], w: 5}
+  - {type: b98_cake, at: [400, 350], scale: 0.9}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: happy, hands: {r: [270, 250], l: [150, 340]}, feet: {l: [178.0, 466], r: [222.0, 466]}, scarf: red}
+  - {type: poly, pts: [[262, 252], [280, 244], [276, 262]], fill: gold}
+  - {type: star, at: [300, 170], r: 12, col: gold}
+  - {type: heart, at: [140, 160], r: 16}

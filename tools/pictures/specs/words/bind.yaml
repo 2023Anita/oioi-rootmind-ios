@@ -1,0 +1,10 @@
+id: bind
+kind: word
+root: bind
+chain: 捆绑 → 绑牢；约束
+idea: 绳子十字交叉捆住一摞书，打了个结
+items:
+  - {type: blocks, at: [200, 440], size: [200, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [gold, red]}
+  - {type: rope, pts: [[300, 280], [300, 445]], thick: 6}
+  - {type: rope, pts: [[180, 360], [420, 360]], thick: 6}
+  - {type: knot, at: [300, 300], scale: 0.6}

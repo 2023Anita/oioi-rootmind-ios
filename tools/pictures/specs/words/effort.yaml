@@ -1,0 +1,11 @@
+id: effort
+kind: word
+root: fort
+chain: 把力气用出来 → 拼命使劲 → 努力
+idea: 人咬牙举起杠铃，汗珠飞出
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: front, mood: strain, hands: {l: [220, 180], r: [380, 180]}, feet: {l: [250, 466], r: [350, 466]}, scarf: red}
+  - {type: barbell, at: [300, 180], scale: 2.2}
+  - {type: drops, pts: [[230, 260], [370, 260]], scale: 0.25}
+  - {type: effort, at: [300, 230], r: 80, angles: [-150, -30], len: 14}

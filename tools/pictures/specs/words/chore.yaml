@@ -1,0 +1,12 @@
+id: chore
+kind: word
+chain: 扫地洗碗这些家务事 → 家务活；琐事
+idea: 孩子拿扫帚扫地，地上一堆灰，旁边一摞待洗的碗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 381], face: right, mood: calm, scale: 0.8, hands: {r: [280, 380], l: [262, 340]}, feet: {l: [202.4, 466], r: [237.6, 466]}, scarf: red}
+  - {type: line, pts: [[250, 300], [310, 450]], w: 5}
+  - {type: poly, pts: [[290, 440], [340, 440], [330, 470], [300, 470]], fill: gold}
+  - {type: pile, at: [380, 455], scale: 0.3, rows: 2, r: 10}
+  - {type: bowl, at: [480, 450], scale: 0.6, food: false}
+  - {type: bowl, at: [480, 425], scale: 0.6, food: false}

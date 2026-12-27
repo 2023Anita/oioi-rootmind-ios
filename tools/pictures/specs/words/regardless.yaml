@@ -1,0 +1,10 @@
+id: regardless
+kind: word
+chain: 不管高矮老少，统统一样对待 → 不管；无论
+idea: 一把大伞下站着高矮老少各种人，都被同样罩住
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: umbrella, at: [300, 220], scale: 3.6}
+  - {type: person, name: a, hip: [180, 380], face: front, mood: happy, beard: true, scale: 0.8, feet: {l: [165, 466], r: [195, 466]}}
+  - {type: person, name: b, hip: [280, 410], face: front, mood: happy, scale: 0.55, feet: {l: [270, 466], r: [290, 466]}, scarf: red}
+  - {type: person, name: c, hip: [380, 370], face: front, mood: happy, dress: sage, hair: long, scale: 0.85, feet: {l: [365, 466], r: [395, 466]}}

@@ -1,0 +1,10 @@
+id: modern
+kind: word
+root: mod
+chain: 按眼下的尺度 → 时下的 → 现代的
+idea: 一排高楼的城市，前面红围巾的人一身新装拿着亮着的灯泡
+items:
+  - {type: city, at: [350, 395], scale: 1.5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40]]}
+  - {type: person, name: p, hip: [110, 364], face: right, mood: happy, hands: {r: [160, 250]}, feet: {l: [88, 466], r: [132, 466]}, scarf: red}
+  - {type: bulb, at: [170, 220], scale: 0.5, 'on': true}

@@ -1,0 +1,12 @@
+id: portable
+kind: word
+root: port
+chain: 能拿着走的 → 便携的
+idea: 人单手轻松拎着一只带提手的小箱子走路
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 40]]}
+  - {type: person, name: p, hip: [250, 364], face: right, mood: happy, hands: {r: [300, 380]}, feet: {l: [210, 466], r: [300, 460]}, scarf: red}
+  - {type: box, at: [270, 390], size: [70, 56], depth: 16, faces: {front: red, top: gold}, opacity: {top: 0.3}}
+  - {type: line, pts: [[290, 390], [305, 370], [320, 390]], w: 3}
+  - {type: motion, at: [160, 330], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[360, 250], [460, 250]], col: red, w: 5}

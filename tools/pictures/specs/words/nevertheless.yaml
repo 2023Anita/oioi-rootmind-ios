@@ -1,0 +1,11 @@
+id: nevertheless
+kind: word
+chain: 路很危险 → 但还是照样走 → 尽管如此
+idea: 山路边是悬崖还有落石，商人照样牵着牲口往前走
+items:
+  - {type: poly, pts: [[40, 380], [560, 380], [560, 470], [40, 470]], fill: gold, opacity: 0.4}
+  - {type: stone, at: [300, 200], r: 20}
+  - {type: dashes, pts: [[300, 220], [300, 330]], w: 3, head: 10}
+  - {type: person, name: a, hip: [150, 300], face: right, mood: strain, scale: 0.7, feet: {l: [135, 376], r: [165, 376]}, scarf: red}
+  - {type: ox, at: [300, 340], scale: 0.8}
+  - {type: bold_arrow, pts: [[380, 300], [500, 300]], width: 16, col: red}

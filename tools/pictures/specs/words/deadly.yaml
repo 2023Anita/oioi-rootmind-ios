@@ -1,0 +1,8 @@
+id: deadly
+kind: word
+chain: 碰上就会没命 → 致命的
+idea: 一个大骷髅头，后面交叉两根骨头
+items:
+  - {type: bone, at: [300, 300], scale: 2.4, ang: 35}
+  - {type: bone, at: [300, 300], scale: 2.4, ang: -35}
+  - {type: b97_skull, at: [300, 270], scale: 2.4}

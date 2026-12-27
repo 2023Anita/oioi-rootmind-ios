@@ -1,0 +1,8 @@
+id: string
+kind: word
+chain: 拉紧的琴弦一拨就响 → 线；一串
+idea: 一把竖琴的弦被手指拨动，发出声波
+items:
+  - {type: lyre, at: [280, 300], scale: 2.6}
+  - {type: hand, at: [430, 300], scale: 0.8, ang: -90, flip: true}
+  - {type: sound, at: [460, 220], ang: -30, span: 60, n: 3, r0: 20, step: 16}

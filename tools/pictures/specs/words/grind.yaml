@@ -1,0 +1,14 @@
+id: grind
+kind: word
+chain: 两块圆石来回转，麦粒磨成粉 → 磨碎；苦差事
+idea: 两层圆磨盘叠着，人推着把手转，旁边流出一堆白面
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_cylinder, at: [300, 420], scale: 2.0, h: 18}
+  - {type: b98_cylinder, at: [300, 370], scale: 2.0, h: 18}
+  - {type: line, pts: [[390, 360], [470, 350]], w: 7}
+  - {type: person, name: p, hip: [520, 360], face: left, mood: strain, lean: -15, hands: {l: [470, 350], r: [475, 356]}, feet: {l: [542.0, 466], r: [498.0, 466]}, scarf: red}
+  - {type: orbit, at: [300, 350], rx: 90, ry: 24, a0: 200, a1: 340, col: red}
+  - {type: pile, at: [150, 450], scale: 0.5, rows: 3, r: 10}
+  - {type: sack, at: [300, 250], scale: 0.6, ang: 150}
+  - {type: drops, pts: [[300, 300], [310, 320]], scale: 0.2, col: gold}

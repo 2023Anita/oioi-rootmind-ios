@@ -1,0 +1,11 @@
+id: investigate
+kind: word
+root: vestig
+chain: 循着脚印往里查 → 调查
+idea: 人举着放大镜，顺着足迹往塌了的桥走过去
+items:
+  - {type: wash, pts: [[66, 300], [534, 300], [534, 500], [66, 500]], col: gold, opacity: 0.25}
+  - {type: footprints, pts: [[100, 480], [300, 400], [420, 340]], n: 5, scale: 0.6, gap: 10}
+  - {type: bridge, at: [470, 280], scale: 0.8, ang: 10}
+  - {type: person, name: p, hip: [160, 316], face: right, mood: think, hands: {r: [250, 340]}, feet: {l: [138, 426], r: [182, 426]}, scarf: red}
+  - {type: magnifier, at: [270, 350]}

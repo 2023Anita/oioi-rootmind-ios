@@ -1,0 +1,9 @@
+id: lethal
+kind: word
+chain: 一滴毒液就能要命 → 致命的
+idea: 蛇张口露出毒牙，牙尖挂着一滴毒液，旁边一块墓碑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_snake, at: [240, 360], scale: 2.2}
+  - {type: drops, pts: [[380, 300]], scale: 0.4, col: sage}
+  - {type: tombstone, at: [470, 410]}

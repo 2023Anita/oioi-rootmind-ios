@@ -1,0 +1,11 @@
+id: evaluation
+kind: word
+root: val
+chain: 定出价值 → 评估
+idea: 研究者拿着放大镜对比前后两摞试卷，打一个勾
+items:
+  - {type: paper, at: [170, 320], lines: 4}
+  - {type: paper, at: [420, 320], lines: 4}
+  - {type: arrow, pts: [[250, 320], [340, 320]], col: red, w: 5}
+  - {type: magnifier, at: [300, 200], scale: 1.2}
+  - {type: line, pts: [[430, 180], [451.0, 201.0], [490, 156.0]], w: 9, col: red, smooth: false}

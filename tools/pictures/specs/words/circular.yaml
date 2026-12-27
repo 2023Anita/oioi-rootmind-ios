@@ -1,0 +1,8 @@
+id: circular
+kind: word
+root: circ
+chain: 圆圈形的 → 圆形的；通知
+idea: 一个大圆盘，旁边一张要传阅的通知
+items:
+  - {type: ringshape, at: [260, 300], r: 170, fill: gold}
+  - {type: paper, at: [470, 420], scale: 0.8, lines: 4}

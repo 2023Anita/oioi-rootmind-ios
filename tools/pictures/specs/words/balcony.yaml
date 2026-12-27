@@ -1,0 +1,8 @@
+id: balcony
+kind: word
+chain: 楼外伸出的小平台 → 阳台
+idea: 楼墙上一个带栏杆的阳台，人站在上面往外看
+items:
+  - {type: b98_balcony, at: [300, 300], scale: 2.0}
+  - {type: person, name: p, hip: [300, 276], face: front, mood: happy, scale: 0.6, hands: {l: [250, 300], r: [350, 300]}, feet: {l: [286.8, 340], r: [313.2, 340]}, scarf: red}
+  - {type: moon, at: [500, 100], scale: 0.5}

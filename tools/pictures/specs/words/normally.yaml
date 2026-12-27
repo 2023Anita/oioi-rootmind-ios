@@ -1,0 +1,10 @@
+id: normally
+kind: word
+root: norm
+chain: 合乎常规地 → 通常；正常地
+idea: 太阳每天从左升起、右边落下，虚线弧一天天重复
+items:
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: sun, at: [300, 150], scale: 0.7}
+  - {type: dashes, pts: [[80, 440], [300, 120], [520, 440]], w: 3, head: 12}
+  - {type: house, at: [300, 440], scale: 0.8}

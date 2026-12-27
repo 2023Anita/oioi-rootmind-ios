@@ -1,0 +1,10 @@
+id: intense
+kind: word
+root: tend
+chain: 拉得很紧 → 力度很强 → 强烈的
+idea: 巨大的太阳射出密密的光线，人热得冒汗弯着腰
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[360, 50]]}
+  - {type: sun, at: [160, 160], scale: 2.0}
+  - {type: person, name: p, hip: [380, 356], lean: 15, face: right, mood: strain, hands: {r: [420, 250], l: [340, 360]}, feet: {l: [358, 466], r: [402, 466]}, scarf: red}
+  - {type: drops, pts: [[430, 200], [450, 240], [340, 210]], scale: 0.25}

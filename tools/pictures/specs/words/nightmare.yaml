@@ -1,0 +1,11 @@
+id: nightmare
+kind: word
+chain: 睡着梦见被狼追 → 吓得直冒汗 → 噩梦
+idea: 人躺在床上皱眉冒汗，头上的梦泡里有一只狼
+items:
+  - {type: moon, at: [520, 90], scale: 0.5}
+  - {type: bed, at: [300, 420], scale: 2.4, flip: true}
+  - {type: person, name: p, hip: [330, 380], lean: 90, face: right, mood: strain, hands: {l: [300, 370], r: [320, 380]}, feet: {l: [470, 390], r: [470, 380]}}
+  - {type: drops, pts: [[170, 300], [200, 280]], scale: 0.2}
+  - {type: bubble, at: [260, 160], rx: 130, ry: 80, kind: thought, tail: [210, 300], fill: ink}
+  - {type: wolf, at: [260, 160], scale: 1.2}

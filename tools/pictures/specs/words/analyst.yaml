@@ -1,0 +1,16 @@
+id: analyst
+kind: word
+root: lys
+chain: 拆开细看的人 → 分析师
+idea: 红围巾的人坐在桌前，用放大镜看拆开的小积木
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: chair, at: [160, 410], flip: false}
+  - {type: person, name: p, hip: [166, 380], face: right, mood: think, hands: {l: [250, 350], r: [260, 330]}, feet: {l: [224, 466], r: [240, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: poly, pts: [[280, 380], [520, 380], [520, 392], [280, 392]], fill: gold}
+  - {type: line, pts: [[300, 392], [300, 466]], w: 4}
+  - {type: line, pts: [[500, 392], [500, 466]], w: 4}
+  - {type: magnifier, at: [232, 302], scale: 0.7}
+  - {type: blocks, at: [360, 380], size: [30, 26], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: blocks, at: [420, 380], size: [30, 26], cells: [[0, 0]], cols: [red]}
+  - {type: ball, at: [480, 370], r: 10, col: gold}

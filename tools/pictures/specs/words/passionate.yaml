@@ -1,0 +1,12 @@
+id: passionate
+kind: word
+root: pati
+chain: 充满激情的 → 热情的
+idea: 人张开双臂跳舞，身边火焰和音符飞舞
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, lean: 15, hands: {l: [220, 200], r: [400, 180]}, feet: {l: [260, 466], r: [370, 430]}, scarf: red}
+  - {type: fire, at: [130, 380], scale: 0.8}
+  - {type: fire, at: [480, 380], scale: 0.8}
+  - {type: note, at: [200, 140], scale: 0.6}
+  - {type: note, at: [430, 110], scale: 0.6}

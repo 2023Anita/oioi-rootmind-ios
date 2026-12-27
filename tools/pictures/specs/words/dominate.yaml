@@ -1,0 +1,11 @@
+id: dominate
+kind: word
+root: dom
+chain: 当主人管着 → 支配；占优势
+idea: 高大的人站在台上，伸手压着下面一群小人
+items:
+  - {type: box, at: [300, 300], size: [160, 170], depth: 30}
+  - {type: person, name: p, hip: [380, 188], face: left, mood: angry, hands: {l: [240, 260]}, feet: {l: [354, 296], r: [406, 296]}, scarf: red}
+  - {type: hand, at: [200, 280], ang: 180}
+  - {type: crowd, at: [160, 445], scale: 0.96, n: 3, rows: 1}
+  - {type: bold_arrow, pts: [[200, 330], [200, 390]], width: 12, col: red}

@@ -1,0 +1,8 @@
+id: auto
+kind: word
+chain: 自己会跑的车 → 汽车；自动的
+idea: 一辆汽车在路上跑，带着速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_car, at: [330, 410], scale: 2.8}
+  - {type: motion, at: [100, 380], ang: 180, n: 3, len: 40, gap: 18}

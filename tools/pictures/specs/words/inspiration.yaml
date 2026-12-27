@@ -1,0 +1,16 @@
+id: inspiration
+kind: word
+root: spir
+chain: 吹进来的一口气 → 灵感
+idea: 人正在写字，头上灯泡突然亮起，笔下停不下来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [200, 420], scale: 1.0}
+  - {type: person, name: p, hip: [206, 410], face: right, mood: happy, feet: {l: [264, 466], r: [280, 466]}, hands: {r: [290, 350]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: line, pts: [[260, 380], [480, 380]], w: 7, col: ink}
+  - {type: line, pts: [[276, 382], [276, 468]], w: 5, col: ink}
+  - {type: line, pts: [[464, 382], [464, 468]], w: 5, col: ink}
+  - {type: paper, at: [360, 360], scale: 0.6, ang: -80, lines: 3}
+  - {type: pen, at: [300, 340], scale: 0.5, ang: 30}
+  - {type: bulb, at: [210, 120], scale: 0.8, 'on': true}
+  - {type: star, at: [320, 110], r: 14, col: gold}

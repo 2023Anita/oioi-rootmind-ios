@@ -1,0 +1,11 @@
+id: pavement
+kind: word
+chain: 马路边给人走的那条路 → 人行道
+idea: 马路上车开过，旁边高出一截的人行道上有人走着
+items:
+  - {type: wash, pts: [[40, 380], [560, 380], [560, 520], [40, 520]], col: ink, opacity: 0.25}
+  - {type: dashes, pts: [[40, 450], [560, 450]], w: 4, col: paper}
+  - {type: poly, pts: [[40, 330], [560, 330], [560, 380], [40, 380]], fill: gold}
+  - {type: b97_car, at: [400, 450], scale: 1.0}
+  - {type: person, name: p, hip: [200, 240], scale: 0.85, face: right, mood: happy, hands: {r: [240, 260], l: [170, 260]}, feet: {l: [180, 330], r: [230, 330]}, scarf: red}
+  - {type: tree, at: [480, 270], scale: 0.6}

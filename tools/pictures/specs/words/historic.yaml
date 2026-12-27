@@ -1,0 +1,10 @@
+id: historic
+kind: word
+chain: 签下这份协议，载入史册 → 有历史意义的
+idea: 两只手同时在一张盖了大印的文件上握手，背后一颗大星
+items:
+  - {type: paper, at: [300, 400], scale: 1.8, seal: true}
+  - {type: hand, at: [220, 240], scale: 1.0, ang: 90}
+  - {type: hand, at: [380, 240], scale: 1.0, ang: -90, flip: true}
+  - {type: star, at: [300, 120], r: 30, col: gold}
+  - {type: pen, at: [470, 420], scale: 0.9, ang: 40}

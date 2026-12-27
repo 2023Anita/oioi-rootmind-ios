@@ -1,0 +1,13 @@
+id: requirement
+kind: word
+root: quest
+chain: 非要不可的条件 → 一张清单 → 要求；必要条件
+idea: 一张清单上几行都打了红勾
+items:
+  - {type: paper, at: [300, 300], scale: 2.6, lines: 0}
+  - {type: line, pts: [[220, 210], [235, 225], [260, 195]], w: 6, col: red}
+  - {type: line, pts: [[280, 210], [390, 210]], w: 4, col: ink}
+  - {type: line, pts: [[220, 290], [235, 305], [260, 275]], w: 6, col: red}
+  - {type: line, pts: [[280, 290], [390, 290]], w: 4, col: ink}
+  - {type: line, pts: [[220, 370], [235, 385], [260, 355]], w: 6, col: red}
+  - {type: line, pts: [[280, 370], [390, 370]], w: 4, col: ink}

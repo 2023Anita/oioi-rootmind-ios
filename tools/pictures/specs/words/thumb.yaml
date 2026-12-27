@@ -1,0 +1,8 @@
+id: thumb
+kind: word
+chain: 手上最粗的那根短指 → 拇指
+idea: 一只握拳竖起大拇指的手，拇指上一个红圈
+items:
+  - {type: b97_thumbsup, at: [300, 320], scale: 2.6}
+  - {type: ringshape, at: [258, 180], r: 50, col: red}
+  - {type: star, at: [440, 160], r: 18, col: gold}

@@ -1,0 +1,13 @@
+id: consortium
+kind: word
+chain: 几家公司合伙一起修桥 → 财团；联盟
+idea: 河两岸几座小工厂伸出手臂共同托起一座桥
+items:
+  - {type: water, y: 440, x: [40, 560], rows: 2, col: sky}
+  - {type: bridge, at: [300, 360], scale: 2.2}
+  - {type: factory, at: [90, 300], scale: 0.5}
+  - {type: factory, at: [200, 250], scale: 0.5}
+  - {type: factory, at: [400, 250], scale: 0.5}
+  - {type: factory, at: [510, 300], scale: 0.5}
+  - {type: dashes, pts: [[110, 320], [220, 340]], w: 3, head: 10}
+  - {type: dashes, pts: [[520, 320], [380, 340]], w: 3, head: 10}

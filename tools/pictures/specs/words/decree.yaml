@@ -1,0 +1,13 @@
+id: decree
+kind: word
+root: cern
+chain: 判定后往下发 → 法令；颁布
+idea: 戴王冠的人在台上展开卷轴宣读，下面一群人听
+items:
+  - {type: box, at: [180, 300], size: [200, 60], depth: 26}
+  - {type: person, name: p, hip: [280, 188], face: right, mood: calm, hands: {r: [350, 180], l: [230, 180]}, feet: {l: [254, 296], r: [306, 296]}}
+  - {type: crown, at: [280, 50], scale: 0.4}
+  - {type: scroll, at: [290, 180], scale: 0.8}
+  - {type: sound, at: [380, 180], ang: 20, span: 60, n: 3, r0: 20, step: 18}
+  - {type: crowd, at: [300, 520], scale: 0.96, n: 5, rows: 1}
+  - {type: bold_arrow, pts: [[480, 250], [480, 400]], width: 14, col: red}

@@ -1,0 +1,8 @@
+id: weave
+kind: word
+chain: 竖线横线一上一下交错 → 编织
+idea: 两只手在织布，红色横线穿过竖线
+items:
+  - {type: weave, at: [300, 300], scale: 2.6}
+  - {type: hand, at: [110, 330], scale: 0.9, ang: 80}
+  - {type: hand, at: [490, 330], scale: 0.9, ang: -80, flip: true}

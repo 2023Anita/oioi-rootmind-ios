@@ -1,0 +1,11 @@
+id: annual
+kind: word
+root: ann
+chain: 一年转一圈 → 每年一次的 → 年度的
+idea: 地球绕太阳转一整圈，回到起点时出现一颗星
+items:
+  - {type: sun, at: [300, 300], scale: 0.9}
+  - {type: orbit, at: [300, 300], rx: 220, ry: 120}
+  - {type: globe, at: [520, 300], scale: 0.4}
+  - {type: star, at: [520, 220], r: 16, col: gold}
+  - {type: bold_arrow, pts: [[300, 440], [200, 430]], width: 14, col: red}

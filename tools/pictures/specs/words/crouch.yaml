@@ -1,0 +1,10 @@
+id: crouch
+kind: word
+chain: 身子压得很低，准备扑出去 → 蹲伏
+idea: 猫在草里压低身子，尾巴翘着，盯着前面的小鸟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_cat, at: [230, 430], scale: 2.2, pose: crouch}
+  - {type: grass, at: [60, 466], n: 4}
+  - {type: b98_pigeon, at: [480, 430], scale: 0.8}
+  - {type: dashes, pts: [[350, 400], [440, 410]], w: 3, head: 10}

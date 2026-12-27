@@ -1,0 +1,10 @@
+id: security
+kind: word
+root: cura
+chain: 不用担心 → 安全；保障
+idea: 房门上了大锁，前面立着一面盾牌
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [240, 470], scale: 2.0}
+  - {type: lock, at: [240, 380], scale: 0.6}
+  - {type: shield, at: [450, 340], scale: 1.4}

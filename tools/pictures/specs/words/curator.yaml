@@ -1,0 +1,11 @@
+id: curator
+kind: word
+root: cura
+chain: 照管藏品的人 → 策展人；馆长
+idea: 人在展厅里扶正墙上的一幅画，旁边台子上放着古罐
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [300, 330], scale: 1.6}
+  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [230, 260]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
+  - {type: box, at: [420, 380], size: [90, 90], depth: 20}
+  - {type: pot, at: [465, 330], scale: 0.6}

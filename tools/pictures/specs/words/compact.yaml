@@ -1,0 +1,11 @@
+id: compact
+kind: word
+root: pact
+chain: 紧紧钉在一起 → 压紧 → 紧凑的
+idea: 两只手把一堆松散的东西压成一个结实的小方块
+items:
+  - {type: hand, at: [150, 300], scale: 1.1, ang: -90, curl: 0.4}
+  - {type: hand, at: [450, 300], scale: 1.1, ang: 90, flip: true, curl: 0.4}
+  - {type: box, at: [250, 250], size: [100, 90], depth: 24, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: arrow, pts: [[90, 420], [220, 420]], col: red, w: 5}
+  - {type: arrow, pts: [[510, 420], [380, 420]], col: red, w: 5}

@@ -1,0 +1,11 @@
+id: swamp
+kind: word
+chain: 长满草、水汪汪的烂泥地 → 沼泽；使应接不暇
+idea: 浑水里长着高草和歪树，一条鳄鱼只露出眼睛和背
+items:
+  - {type: wash, pts: [[40, 320], [560, 320], [560, 540], [40, 540]], col: sage, opacity: 0.4}
+  - {type: water, y: 360, x: [40, 560], rows: 4, col: sage}
+  - {type: tree, at: [120, 260], scale: 1.4}
+  - {type: grass, at: [400, 340], n: 5, gap: 20, h: 70, ear: true, col: sage}
+  - {type: poly, pts: [[220, 420], [380, 410], [400, 425], [230, 432]], fill: sage}
+  - {type: eye, at: [370, 408], size: 8}

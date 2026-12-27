@@ -1,0 +1,11 @@
+id: grace
+kind: word
+root: grat
+chain: 令人愉快的 → 动作美好 → 优雅；恩典
+idea: 长裙女子踮脚起舞，手中红丝带画出优美的弧线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: right, mood: happy, hands: {l: [220, 200], r: [380, 220]}, feet: {l: [270, 466], r: [340, 440]}, hair: bun, dress: red, lean: -10, bend: {r_leg: 1}}
+  - {type: line, pts: [[380, 220], [450, 160], [500, 230], [440, 300], [380, 280]], w: 5, col: red}
+  - {type: star, at: [180, 150], r: 12, col: gold}
+  - {type: star, at: [520, 120], r: 12, col: gold}

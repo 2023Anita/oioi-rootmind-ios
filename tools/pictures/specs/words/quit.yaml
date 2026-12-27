@@ -1,0 +1,11 @@
+id: quit
+kind: word
+chain: 把烟掰断扔掉，不再抽 → 辞职；停止
+idea: 两手把一根香烟样的小棍折断，旁边一个红色禁止圈
+items:
+  - {type: line, pts: [[150, 300], [280, 290]], w: 14, col: gold}
+  - {type: line, pts: [[320, 290], [450, 310]], w: 14, col: gold}
+  - {type: hand, at: [140, 300], scale: 0.9, ang: 80}
+  - {type: hand, at: [460, 310], scale: 0.9, ang: -80, flip: true}
+  - {type: effort, at: [300, 290], r: 26, angles: [-120, -90, -60], len: 14, col: red}
+  - {type: b96_noentry, at: [300, 470], scale: 0.7}

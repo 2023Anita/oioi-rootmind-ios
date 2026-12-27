@@ -1,0 +1,9 @@
+id: lip
+kind: word
+chain: 嘴巴外缘那一圈 → 嘴唇；边缘
+idea: 侧脸的嘴唇贴着杯子的杯沿，两处都是“边缘”
+items:
+  - {type: profile_head, at: [220, 300], scale: 1.4}
+  - {type: cup, at: [420, 330], scale: 1.6}
+  - {type: arrow, pts: [[340, 160], [335, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[470, 180], [410, 260]], col: red, w: 5}

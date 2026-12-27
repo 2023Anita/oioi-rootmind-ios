@@ -1,0 +1,13 @@
+id: bump
+kind: word
+chain: 头撞了一下鼓起个包 → 肿块；碰撞
+idea: 孩子摸着头顶鼓起的红包，旁边是秋千
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[360, 120], [480, 120]], w: 6}
+  - {type: line, pts: [[380, 120], [370, 360]], w: 2}
+  - {type: line, pts: [[460, 120], [470, 360]], w: 2}
+  - {type: poly, pts: [[360, 360], [480, 360], [480, 372], [360, 372]], fill: gold}
+  - {type: person, name: p, hip: [220, 360], face: front, mood: sad, hands: {r: [240, 200], l: [170, 320]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red}
+  - {type: ball, at: [228, 212], r: 14, col: red}
+  - {type: effort, at: [228, 212], r: 24, angles: [-120, -60], len: 14}

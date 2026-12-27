@@ -1,0 +1,11 @@
+id: price
+kind: word
+root: preci
+chain: 价签上的钱 → 价格；代价
+idea: 面包上挂着价签，一只手递上两枚钱币
+items:
+  - {type: ground, y: 430, x: [40, 560], shadows: [[260, 70]]}
+  - {type: bread, at: [260, 400], scale: 1.6}
+  - {type: tag, at: [360, 330], scale: 0.8}
+  - {type: hand, at: [470, 300], ang: -100}
+  - {type: coin, at: [430, 300], scale: 0.5, stack: 2}

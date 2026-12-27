@@ -1,0 +1,20 @@
+id: grill
+kind: word
+chain: 铁架上的鱼用火烤 → 烤架；烧烤；盘问
+idea: 火堆上架着铁网，两条鱼正在烤，冒着热气
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fire, at: [300, 400], scale: 1.6}
+  - {type: line, pts: [[170, 330], [430, 330]], w: 6}
+  - {type: line, pts: [[190, 320], [190, 340]], w: 3}
+  - {type: line, pts: [[230, 320], [230, 340]], w: 3}
+  - {type: line, pts: [[270, 320], [270, 340]], w: 3}
+  - {type: line, pts: [[310, 320], [310, 340]], w: 3}
+  - {type: line, pts: [[350, 320], [350, 340]], w: 3}
+  - {type: line, pts: [[390, 320], [390, 340]], w: 3}
+  - {type: line, pts: [[430, 320], [430, 340]], w: 3}
+  - {type: line, pts: [[180, 330], [170, 466]], w: 5}
+  - {type: line, pts: [[420, 330], [430, 466]], w: 5}
+  - {type: fish, at: [240, 310], col: gold}
+  - {type: fish, at: [360, 310], col: gold}
+  - {type: line, pts: [[250, 260], [240, 230], [255, 200]], w: 3, col: sky}

@@ -1,0 +1,10 @@
+id: summit
+kind: word
+root: summ
+chain: 最高的山顶 → 顶峰 → 首脑的峰会
+idea: 登山者站在高山顶上插旗，旁边一颗星
+items:
+  - {type: mountain, at: [300, 380], scale: 3.0}
+  - {type: person, name: p, hip: [360, 135], face: right, mood: happy, scale: 0.55, hands: {r: [392, 128], l: [340, 160]}, feet: {l: [348, 194], r: [372, 194]}, scarf: red}
+  - {type: flag, at: [405, 120], scale: 0.6}
+  - {type: star, at: [150, 120], r: 24}

@@ -1,0 +1,11 @@
+id: alter
+kind: word
+root: alter
+chain: 变成另一个样子 → 改变
+idea: 人用剪刀把一件长外套剪短改样
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: coat, at: [380, 300], scale: 1.6}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [280, 340], l: [270, 350]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: scissors, at: [300, 350], scale: 0.7}
+  - {type: line, pts: [[310, 400], [450, 400]], w: 5, col: red}

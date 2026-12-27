@@ -1,0 +1,10 @@
+id: deficiency
+kind: word
+root: fac
+chain: 做得不够 → 缺了一块 → 缺乏；不足
+idea: 一面砖墙中间缺了一块，红色虚线圈出空位
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: blocks, at: [150, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [0, 1], [1, 1], [3, 1], [4, 1], [0, 2], [1, 2], [2, 2], [3, 2], [4, 2]], cols: [gold]}
+  - {type: dashes, pts: [[268, 336], [334, 336], [334, 386], [268, 386], [268, 336]], w: 3.5, col: red}
+  - {type: bold_arrow, pts: [[300, 200], [300, 300]], width: 16, col: red}

@@ -1,0 +1,16 @@
+id: specifically
+kind: word
+root: spect
+chain: 明明白白地 → 特别地；明确地
+idea: 一只手指精准点在一堆小点中的那个红点上
+items:
+  - {type: ball, at: [120, 200], r: 10, col: ink}
+  - {type: ball, at: [200, 300], r: 10, col: ink}
+  - {type: ball, at: [300, 160], r: 10, col: ink}
+  - {type: ball, at: [400, 260], r: 10, col: ink}
+  - {type: ball, at: [470, 380], r: 10, col: ink}
+  - {type: ball, at: [160, 420], r: 10, col: ink}
+  - {type: ball, at: [300, 440], r: 10, col: ink}
+  - {type: ball, at: [330, 320], r: 14, col: red}
+  - {type: line, pts: [[370, 320], [368, 334], [361, 346], [350, 355], [337, 359], [323, 359], [310, 355], [299, 346], [292, 334], [290, 320], [292, 306], [299, 294], [310, 285], [323, 281], [337, 281], [350, 285], [361, 294], [368, 306], [370, 320]], w: 4, col: red}
+  - {type: hand, at: [400, 420], ang: -30}

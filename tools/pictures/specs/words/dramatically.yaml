@@ -1,0 +1,9 @@
+id: dramatically
+kind: word
+root: dram
+chain: 像戏一样陡变 → 显著地
+idea: 一条折线平平走着，突然直冲上去
+items:
+  - {type: line, pts: [[80, 120], [80, 470], [520, 470]], w: 5}
+  - {type: line, pts: [[100, 430], [200, 420], [290, 425], [330, 380], [380, 150]], w: 7, col: red}
+  - {type: bold_arrow, pts: [[440, 400], [440, 180]], width: 16, col: red}

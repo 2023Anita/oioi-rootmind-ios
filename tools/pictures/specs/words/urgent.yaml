@@ -1,0 +1,12 @@
+id: urgent
+kind: word
+root: urg
+chain: 推得火急 → 紧急的
+idea: 救护车一般的推车飞奔，钟表指针快到点，红色感叹似的冲刺线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 60]]}
+  - {type: person, name: a, hip: [200, 356], lean: 30, face: right, mood: strain, hands: {r: [290, 320], l: [285, 330]}, feet: {l: [140, 466], r: [250, 440]}, scarf: red}
+  - {type: cart, at: [300, 300], size: [140, 90]}
+  - {type: bottle, at: [360, 280], scale: 0.6}
+  - {type: clock, at: [470, 140], scale: 0.8, time: [11, 58]}
+  - {type: motion, at: [110, 300], ang: 180, n: 4, len: 30, gap: 14}

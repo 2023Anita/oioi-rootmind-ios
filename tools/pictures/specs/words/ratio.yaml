@@ -1,0 +1,10 @@
+id: ratio
+kind: word
+root: rat
+chain: 算出来的比 → 比率
+idea: 左边两块积木，右边四块积木，中间一条虚线对比
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
+  - {type: blocks, at: [150, 470], size: [70, 50], cells: [[0, 0], [0, 1]], cols: [red]}
+  - {type: blocks, at: [380, 470], size: [70, 50], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [gold]}
+  - {type: dashes, pts: [[150, 370], [450, 270]], w: 3, col: red}

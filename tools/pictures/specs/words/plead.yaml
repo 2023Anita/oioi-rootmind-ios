@@ -1,0 +1,12 @@
+id: plead
+kind: word
+root: plea
+chain: 诉求 → 恳求；申辩
+idea: 人跪在法官面前，双手举起苦苦恳求
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: person, name: p, hip: [220, 414], face: right, mood: sad, hands: {l: [280, 260], r: [290, 270]}, feet: {l: [150, 466], r: [260, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: chair, at: [460, 410], flip: true}
+  - {type: person, name: j, hip: [454, 380], face: left, mood: calm, hands: {l: [390, 330]}, feet: {l: [396, 466], r: [380, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: gavel, at: [390, 306], scale: 0.6}
+  - {type: bubble, at: [300, 160], rx: 60, ry: 36, kind: speech, tail: [260, 230], fill: gold}

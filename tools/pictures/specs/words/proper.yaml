@@ -1,0 +1,11 @@
+id: proper
+kind: word
+root: propri
+chain: 属于自己的 → 合身的位置 → 适当的；正确的
+idea: 一个圆球不偏不倚落进正好大小的圆洞
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: hole, at: [300, 470]}
+  - {type: ball, at: [300, 330], r: 34, col: gold}
+  - {type: dashes, pts: [[300, 200], [300, 280]], w: 3, col: red, head: 14}
+  - {type: star, at: [420, 330], r: 16, col: gold}

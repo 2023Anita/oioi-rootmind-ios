@@ -1,0 +1,18 @@
+id: sticky
+kind: word
+chain: 叶子上满是黏液，虫一碰就粘住 → 黏的；棘手的
+idea: 一片长着黏毛的叶子，一只小虫被粘在上面挣扎
+items:
+  - {type: poly, pts: [[120, 460], [200, 300], [320, 200], [460, 180], [400, 320], [260, 420]], fill: sage}
+  - {type: line, pts: [[220, 360], [226, 340]], w: 3}
+  - {type: line, pts: [[260, 330], [266, 310]], w: 3}
+  - {type: line, pts: [[300, 300], [306, 280]], w: 3}
+  - {type: line, pts: [[340, 270], [346, 250]], w: 3}
+  - {type: line, pts: [[380, 240], [386, 220]], w: 3}
+  - {type: ball, at: [226, 336], r: 5, col: red}
+  - {type: ball, at: [266, 306], r: 5, col: red}
+  - {type: ball, at: [306, 276], r: 5, col: red}
+  - {type: ball, at: [346, 246], r: 5, col: red}
+  - {type: ball, at: [386, 216], r: 5, col: red}
+  - {type: b98_mosquito, at: [330, 270], scale: 0.8}
+  - {type: effort, at: [330, 270], r: 40, angles: [-150, -60], len: 14}

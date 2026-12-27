@@ -1,0 +1,11 @@
+id: sufficiently
+kind: word
+root: fac
+chain: 从下面做足 → 量给够了 → 足够地；充分地
+idea: 壶里的水倒进杯子，正好满到红线，打勾
+items:
+  - {type: jug, at: [220, 230], scale: 1.4, ang: -50, level: 0.6}
+  - {type: cup, at: [380, 380], scale: 1.6}
+  - {type: line, pts: [[320, 320], [440, 320]], w: 5, col: red}
+  - {type: dashes, pts: [[290, 230], [350, 260], [380, 300]], w: 3, head: 12}
+  - {type: line, pts: [[470.0, 200], [492.0, 226.0], [536.0, 166.0]], w: 8, col: red, smooth: false}

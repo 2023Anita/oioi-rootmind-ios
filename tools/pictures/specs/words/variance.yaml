@@ -1,0 +1,17 @@
+id: variance
+kind: word
+root: var
+chain: 变化出的差距 → 差异；方差
+idea: 两组点：一组挤在一起，一组散得很开
+items:
+  - {type: ball, at: [150, 300], r: 10, col: gold}
+  - {type: ball, at: [170, 320], r: 10, col: gold}
+  - {type: ball, at: [140, 330], r: 10, col: gold}
+  - {type: ball, at: [165, 290], r: 10, col: gold}
+  - {type: ball, at: [360, 160], r: 10, col: red}
+  - {type: ball, at: [500, 260], r: 10, col: red}
+  - {type: ball, at: [400, 440], r: 10, col: red}
+  - {type: ball, at: [520, 420], r: 10, col: red}
+  - {type: arrow, pts: [[400, 300], [320, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[460, 300], [540, 300]], col: red, w: 5}
+  - {type: line, pts: [[60, 500], [540, 500]], w: 3}

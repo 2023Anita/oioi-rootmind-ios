@@ -1,0 +1,9 @@
+id: managerial
+kind: word
+chain: 站在白板前给大家分派任务 → 管理的
+idea: 人指着白板上的分工，几名员工坐着听
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [200, 240], scale: 1.4}
+  - {type: person, name: p, hip: [360, 360], face: left, mood: calm, hands: {l: [290, 230], r: [380, 340]}, feet: {l: [382.0, 466], r: [338.0, 466]}, scarf: red}
+  - {type: crowd, at: [450, 430], n: 3, rows: 1, gap: 50}

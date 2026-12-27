@@ -1,0 +1,12 @@
+id: haven
+kind: word
+chain: 暴风雨里躲进安全的小岛 → 避风港
+idea: 外面乌云大浪，小岛的崖下几只海鸟安稳地蹲在窝里
+items:
+  - {type: cloud, at: [130, 100], scale: 1.2, dark: true, rain: true}
+  - {type: water, y: 430, x: [40, 560], rows: 3, col: sky}
+  - {type: poly, pts: [[220, 430], [260, 220], [420, 200], [500, 430]], fill: gold}
+  - {type: b98_pigeon, at: [330, 260], scale: 0.6, col: gold}
+  - {type: b98_pigeon, at: [400, 300], scale: 0.6, col: gold}
+  - {type: bird, at: [120, 300], scale: 0.8}
+  - {type: arrow, pts: [[160, 300], [240, 300]], col: red, w: 5}

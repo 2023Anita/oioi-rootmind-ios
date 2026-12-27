@@ -1,0 +1,9 @@
+id: edition
+kind: word
+root: don
+chain: 印出来给出去的一版 → 版本；版次
+idea: 几本一样的书一摞，旁边一本新封面的
+items:
+  - {type: blocks, at: [120, 450], size: [160, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [gold]}
+  - {type: blocks, at: [360, 450], size: [160, 40], cells: [[0, 0]], cols: [red]}
+  - {type: star, at: [440, 360], r: 20, col: gold}

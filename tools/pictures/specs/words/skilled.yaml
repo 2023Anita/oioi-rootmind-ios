@@ -1,0 +1,12 @@
+id: skilled
+kind: word
+chain: 手艺练得很熟 → 三两下就修好 → 熟练的
+idea: 工匠熟练地一手拿锤一手扶着齿轮机器，几颗星星闪着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: happy, hands: {r: [290, 250], l: [280, 330]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: hammer, at: '@p.hand_r+[20,-20]', scale: 0.7, ang: 40}
+  - {type: gear, at: [370, 350], scale: 1.4}
+  - {type: gear, at: [460, 270], scale: 0.9}
+  - {type: star, at: [330, 170], r: 16, col: gold}
+  - {type: star, at: [480, 160], r: 20, col: gold}

@@ -1,0 +1,12 @@
+id: separately
+kind: word
+root: par
+chain: 各自分开地 → 分别地
+idea: 三个格子里分别放着球、钥匙和杯子，一个格子一样
+items:
+  - {type: box, at: [60, 250], size: [140, 140], depth: 20, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: box, at: [230, 250], size: [140, 140], depth: 20, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: box, at: [400, 250], size: [140, 140], depth: 20, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: ball, at: [130, 330], r: 30, col: red}
+  - {type: key, at: [300, 330], scale: 0.6}
+  - {type: cup, at: [470, 330], scale: 0.6}

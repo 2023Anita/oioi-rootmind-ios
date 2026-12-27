@@ -1,0 +1,13 @@
+id: renewal
+kind: word
+root: nov
+chain: 再一次变新 → 更新；续期
+idea: 光秃的枝头长出新叶，红色掉头箭头绕成一圈
+items:
+  - {type: line, pts: [[300, 470], [300, 300]], w: 6}
+  - {type: line, pts: [[300, 330], [220, 250]], w: 4}
+  - {type: line, pts: [[300, 320], [390, 240]], w: 4}
+  - {type: sprout, at: [220, 240], scale: 0.6, stage: 2}
+  - {type: sprout, at: [390, 230], scale: 0.6, stage: 2}
+  - {type: orbit, at: [300, 280], rx: 200, ry: 170, a0: 200, a1: 520, col: red}
+  - {type: ground, y: 470, x: [40, 560]}

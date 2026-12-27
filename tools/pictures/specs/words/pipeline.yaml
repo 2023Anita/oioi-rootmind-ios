@@ -1,0 +1,10 @@
+id: pipeline
+kind: word
+chain: 长管子横穿大地把油送走 → 管道；渠道
+idea: 一条长管道架在支架上，从油井一直伸到远处港口
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [100, 420], scale: 0.8}
+  - {type: b98_pipeline, pts: [[150, 380], [350, 380], [520, 380]]}
+  - {type: boat, at: [520, 440], scale: 0.5}
+  - {type: arrow, pts: [[300, 320], [460, 320]], col: red, w: 5}
