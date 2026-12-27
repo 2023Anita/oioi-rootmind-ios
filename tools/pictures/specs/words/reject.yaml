@@ -1,0 +1,11 @@
+id: reject
+kind: word
+root: ject
+chain: 扔回去 → 原样退回 → 拒绝
+idea: 左边的人递来一封信，右边的人把信扔回去，掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40], [460, 40]]}
+  - {type: person, name: a, hip: [120, 370], face: right, mood: sad, scale: 0.85, hands: {r: [180, 320], l: [90, 380]}, feet: {l: [100, 466], r: [140, 466]}}
+  - {type: person, name: b, hip: [460, 360], face: left, mood: angry, hands: {l: [390, 260], r: [500, 360]}, feet: {l: [430, 466], r: [490, 466]}, bend: {l_arm: 1}, scarf: red}
+  - {type: envelope, at: [300, 220], scale: 1.0, ang: -15}
+  - {type: bold_arrow, pts: [[380, 290], [300, 140], [200, 170], [180, 280]], width: 20, col: red}

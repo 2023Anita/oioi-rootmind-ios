@@ -1,0 +1,13 @@
+id: dilemma
+kind: word
+chain: 两条路都不好走 → 选哪个都为难 → 进退两难
+idea: 人站在岔路口的路牌下，左边路上有狼，右边路通向悬崖
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[300, 470], [200, 330], [110, 250]], w: 4}
+  - {type: line, pts: [[300, 470], [400, 330], [490, 250]], w: 4}
+  - {type: signpost, at: [300, 330], scale: 1.1}
+  - {type: person, name: p, hip: [300, 410], face: front, mood: think, scale: 0.7, hands: {r: [330, 360], l: [270, 360]}, feet: {l: [285, 470], r: [315, 470]}, scarf: red}
+  - {type: wolf, at: [120, 190], scale: 1.0}
+  - {type: mountain, at: [490, 240], scale: 0.6}
+  - {type: dashes, pts: [[530, 240], [540, 320]], w: 3, head: 12}

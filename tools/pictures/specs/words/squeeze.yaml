@@ -1,0 +1,10 @@
+id: squeeze
+kind: word
+chain: 用力一攥 → 水被挤出来 → 挤压
+idea: 拳头攥紧一块海绵，水滴四下挤出来
+items:
+  - {type: sponge, at: [300, 320], scale: 1.6}
+  - {type: hand, at: [190, 320], scale: 1.1, ang: 80, curl: 0.7}
+  - {type: hand, at: [410, 320], scale: 1.1, ang: -80, flip: true, curl: 0.7}
+  - {type: effort, at: [300, 300], r: 110, angles: [-160, -20, 160, 20], len: 18}
+  - {type: drops, pts: [[200, 380], [400, 380], [260, 440], [340, 440], [300, 480]], scale: 0.3}

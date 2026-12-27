@@ -1,0 +1,8 @@
+id: bias
+kind: word
+chain: 手指偷偷压秤 → 天平偏向一边 → 偏见；偏差
+idea: 天平两边一样重，一根手指偷偷按下左盘，天平歪了
+items:
+  - {type: scale, at: [300, 170], arm: 150, tilt: -18, height: 290, left: {type: ball, r: 28, col: gold, false: [0, -24]}, right: {type: ball, r: 28, col: gold, false: [0, -24]}}
+  - {type: hand, at: [150, 160], scale: 0.9, ang: 180}
+  - {type: arrow, pts: [[70, 120], [70, 230]], col: red, w: 5}

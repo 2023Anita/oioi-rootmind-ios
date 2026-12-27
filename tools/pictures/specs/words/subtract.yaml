@@ -1,0 +1,12 @@
+id: subtract
+kind: word
+root: tract
+chain: 从下面拉走 → 抽掉一块 → 减去
+idea: 一摞砖，人用绳子从最底层抽走一块，上面的少了一格
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: blocks, at: [330, 470], size: [60, 44], cells: [[0, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0.5, 2], [1.5, 2]], cols: [gold, ink]}
+  - {type: blocks, at: [250, 470], size: [60, 44], cells: [[0, 0]], cols: [red]}
+  - {type: person, name: p, hip: [130, 360], lean: -28, face: right, mood: strain, hands: {l: [190, 330], r: [205, 336]}, feet: {l: [95, 466], r: [175, 466]}, scarf: red}
+  - {type: rope, pts: ['@p.hand_r', [250, 446]], thick: 6}
+  - {type: arrow, pts: [[300, 400], [240, 400]], col: red, w: 5}

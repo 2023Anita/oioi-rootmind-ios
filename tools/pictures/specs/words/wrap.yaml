@@ -1,0 +1,10 @@
+id: wrap
+kind: word
+chain: 一层层裹起来 → 包好 → 包裹
+idea: 两只手用纸把礼物盒一圈圈包起来，红丝带绕过
+items:
+  - {type: gift, at: [300, 320], scale: 1.4}
+  - {type: hand, at: [160, 330], scale: 1.1, ang: 70}
+  - {type: hand, at: [440, 330], scale: 1.1, ang: -70, flip: true}
+  - {type: bold_arrow, pts: [[200, 180], [300, 140], [400, 180]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[400, 470], [300, 500], [200, 470]], width: 16, col: red}

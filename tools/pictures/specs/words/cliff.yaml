@@ -1,0 +1,9 @@
+id: cliff
+kind: word
+chain: 地面突然断掉 → 直上直下的石壁 → 悬崖
+idea: 人站在高高的石壁边上往下看，下面是海浪
+items:
+  - {type: poly, pts: [[40, 200], [320, 200], [300, 300], [330, 420], [300, 560], [40, 560]], fill: gold}
+  - {type: water, y: 500, x: [320, 560], rows: 3, col: sky}
+  - {type: person, name: p, hip: [250, 110], lean: 15, face: right, mood: surprise, look: 35, scale: 0.7, hands: {r: [300, 80], l: [210, 120]}, feet: {l: [235, 196], r: [275, 196]}, scarf: red}
+  - {type: dashes, pts: [[350, 220], [360, 460]], w: 3, head: 14}
