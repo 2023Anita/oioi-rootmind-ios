@@ -520,6 +520,21 @@ def step_whatsnew(aid):
         print(f"WHATSNEW {loc}:", (r["data"]["attributes"].get("whatsNew") if r else "FAILED"))
 
 
+
+def step_autorelease(aid):
+    """Owner 2026-12-28 06:23 「通过之后直接发布」 (1.0.3 only): set releaseType AFTER_APPROVAL on the version in review;
+    if it is already PENDING_DEVELOPER_RELEASE, release it now."""
+    d = call("GET", f"/v1/apps/{aid}/appStoreVersions?filter[platform]=IOS&filter[versionString]={META['version']}&limit=5")
+    v = d["data"][0]
+    st = v["attributes"].get("appVersionState") or v["attributes"].get("appStoreState")
+    print("Version", META["version"], v["id"], "state", st, "release", v["attributes"].get("releaseType"))
+    if st == "PENDING_DEVELOPER_RELEASE":
+        step_release(aid)
+        return
+    r = call("PATCH", f"/v1/appStoreVersions/{v['id']}", {"data": {"type": "appStoreVersions", "id": v["id"],
+             "attributes": {"releaseType": "AFTER_APPROVAL"}}})
+    print("AUTORELEASE releaseType ->", r and r["data"]["attributes"].get("releaseType"))
+
 if __name__ == "__main__":
     steps = (sys.argv[1] if len(sys.argv) > 1 else "check").split(",")
     a = app()
