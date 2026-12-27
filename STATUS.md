@@ -1,6 +1,6 @@
 # OiOi 根记 RootMind — STATUS
 
-_Last updated: 2026-12-26 (1.0.2 (9) 画面记忆 submitted for review, MANUAL; 1.0.1 (8) live)_
+_Last updated: 2026-12-27 (1.0.3 (10) 一词一画 L1+L2 on TestFlight Internal; 1.0.2 (9) live)_
 
 ## Identity
 - Repo: https://github.com/2023Anita/oioi-rootmind-ios (public, MIT code; icon/brand reserved)
@@ -179,6 +179,15 @@ _Last updated: 2026-12-26 (1.0.2 (9) 画面记忆 submitted for review, MANUAL; 
     (whatsNew set in zh-Hans + en-US, no TOEFL mention; build 9 attached; releaseType MANUAL); submit 51853699518.
   - **2026-12-26 submitted for review: reviewSubmission cd307a52-0b73-4f98-b5fe-3ccda6662fc3, version 1.0.2 (build 9)
     WAITING_FOR_REVIEW, releaseType MANUAL.** Do not release without the user. 1.0.1 (8) stays live (READY_FOR_DISTRIBUTION).
+
+- b10 / 1.0.3 一词一画 P1 (branch b10-pictures; user 2026-12-27 10:09 → TestFlight Internal only):
+  - Word pictures for all L1+L2 (3,500 words; pictures branch b857913, batches 90–98): words-manifest.json count 3,707,
+    ~28 MB q60 WebP (max 18.4 KB). Version 1.0.3 (10). UI test root-picture example spectrum → retrospect; launch gate 8s → 12s.
+  - Branch run 52049802070 (9ccbf92) failed: rootless no-picture case `yell` now has a picture → 9dcf540 uses `bait`.
+  - Branch run 52053129991 (9dcf540) green on attempt 3 (attempts 1–2: cloud-runner "Timed out while evaluating UI query"
+    in testCaptureScreenshots at different lines; tab-switch timings same as b9).
+  - main fast-forwarded 56d2d21 → 9dcf540; main run 52065744127 green. Tag ios-v1.0.3-b10; TF run 52070583603 success.
+  - Not submitted for review; ASC listing untouched; 1.0.2 (9) stays live.
 
 ## Known gaps / next
 - Listen and Repeat, Build a Sentence, Read in Daily Life: not in the app (no placeholders shown).
