@@ -357,8 +357,8 @@ final class RootMindUITests: XCTestCase {
         shot(spectrum, "24-card-back-root-picture", dir)
         spectrum.terminate()
 
-        // A rootless word without a word picture (yell): no picture section.
-        let loose = launchOnWord("yell")
+        // A rootless word without a word picture (bait, tier 3; yell has its own picture since 1.0.3): no picture section.
+        let loose = launchOnWord("bait")
         XCTAssertTrue(loose.staticTexts["card.noRoot"].waitForExistence(timeout: 10))
         XCTAssertFalse(loose.descendants(matching: .any)["card.picture"].exists)
         loose.terminate()
