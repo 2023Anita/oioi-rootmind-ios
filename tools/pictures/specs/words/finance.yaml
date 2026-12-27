@@ -1,0 +1,12 @@
+id: finance
+kind: word
+root: fin
+chain: 了结债务 → 把钱的事管清 → 财政；资助
+idea: 人把最后一枚硬币交给对方，账本上打勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [430, 45]]}
+  - {type: person, hip: [180, 360], face: right, mood: calm, hands: {r: [280, 320], l: [150, 400]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: coin_face, at: [300, 316], scale: 0.4}
+  - {type: person, hip: [430, 360], face: left, mood: happy, hands: {l: [320, 320], r: [460, 400]}, feet: {l: [400, 466], r: [460, 466]}}
+  - {type: paper, at: [300, 150], scale: 1.0, lines: 3}
+  - {type: line, pts: [[286.0, 140], [303.6, 160.8], [338.8, 112.8]], w: 8, col: red, smooth: false}

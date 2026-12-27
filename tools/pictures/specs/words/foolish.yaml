@@ -1,0 +1,10 @@
+id: foolish
+kind: word
+chain: 坐在树枝上砍自己坐的枝 → 愚蠢的
+idea: 人骑在树枝外端，挥斧子砍靠树干那一侧
+items:
+  - {type: tree, at: [140, 300], scale: 2.8}
+  - {type: line, pts: [[150, 240], [380, 250], [520, 260]], w: 12}
+  - {type: person, name: p, hip: [430, 250], face: left, mood: happy, hands: {l: [340, 200], r: [350, 210]}, feet: {l: [420, 320], r: [450, 330]}, scarf: red}
+  - {type: axe, at: [320, 220], scale: 0.8, ang: -30}
+  - {type: dashes, pts: [[520, 280], [530, 460]], w: 3, head: 12}

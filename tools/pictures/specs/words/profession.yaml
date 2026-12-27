@@ -1,0 +1,11 @@
+id: profession
+kind: word
+root: fess
+chain: 向前公开宣称 → 我就干这一行 → 职业
+idea: 人举手大方说话，说话泡里是一把锤子和一把尺
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: happy, hands: {l: [170, 400], r: [260, 200]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: bubble, at: [400, 170], rx: 90, ry: 60, kind: speech, fill: gold, tail: [280, 230]}
+  - {type: hammer, at: [370, 170], scale: 0.8, ang: 30}
+  - {type: ruler, at: [430, 170], scale: 0.7, ang: 90}

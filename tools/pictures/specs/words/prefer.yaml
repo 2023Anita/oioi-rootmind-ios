@@ -1,0 +1,14 @@
+id: prefer
+kind: word
+root: fer
+chain: 放到前面 → 先挑这个 → 更喜欢
+idea: 一排苹果里，人把红苹果拿到最前面，头上一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: ball, at: [300, 446], r: 22, col: sage}
+  - {type: ball, at: [360, 446], r: 22, col: sage}
+  - {type: ball, at: [420, 446], r: 22, col: gold}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {r: [250, 320], l: [140, 400]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: ball, at: [262, 300], r: 26, col: red}
+  - {type: heart, at: [200, 140], r: 20}
+  - {type: bold_arrow, pts: [[330, 380], [290, 340]], width: 12, col: red}

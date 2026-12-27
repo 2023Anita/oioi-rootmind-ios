@@ -1,0 +1,11 @@
+id: scratch
+kind: word
+chain: 爪子一划留下道道 → 抓；刮痕
+idea: 一只爪子在木柱上划过，留下三道红色刮痕
+items:
+  - {type: poly, pts: [[220, 60], [380, 60], [380, 540], [220, 540]], fill: gold}
+  - {type: line, pts: [[250, 220], [270, 380]], w: 6, col: red}
+  - {type: line, pts: [[290, 210], [310, 380]], w: 6, col: red}
+  - {type: line, pts: [[330, 220], [350, 380]], w: 6, col: red}
+  - {type: hand, at: [440, 190], scale: 1.0, ang: -100, flip: true, curl: 0.8}
+  - {type: bold_arrow, pts: [[460, 280], [470, 420]], width: 14, col: red}

@@ -1,0 +1,14 @@
+id: ion
+kind: word
+chain: 盐一溶进水就碎成带电的小球 → 离子
+idea: 一块盐方块放进水杯，变成一红一蓝分开的小球
+items:
+  - {type: box, at: [90, 160], size: [70, 70], depth: 20}
+  - {type: arrow, pts: [[200, 200], [260, 280]], col: red, w: 5}
+  - {type: jug, at: [380, 360], scale: 2.0, level: 0.8}
+  - {type: ball, at: [320, 330], r: 12, col: sky}
+  - {type: ball, at: [370, 330], r: 12, col: red}
+  - {type: ball, at: [420, 330], r: 12, col: sky}
+  - {type: ball, at: [320, 380], r: 12, col: red}
+  - {type: ball, at: [370, 380], r: 12, col: sky}
+  - {type: ball, at: [420, 380], r: 12, col: red}

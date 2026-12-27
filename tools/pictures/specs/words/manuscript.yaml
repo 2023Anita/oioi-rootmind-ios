@@ -1,0 +1,10 @@
+id: manuscript
+kind: word
+root: scrib
+chain: 用手写的东西 → 手稿
+idea: 一只手握着羽毛笔，在一叠写满字的纸上写着
+items:
+  - {type: blocks, at: [150, 470], size: [300, 18], cells: [[0, 0], [0, 1], [0, 2]], cols: [paper]}
+  - {type: paper, at: [300, 300], scale: 2.2, lines: 5}
+  - {type: pen, at: [420, 340], scale: 1.2, ang: 30}
+  - {type: hand, at: [470, 400], ang: -40}

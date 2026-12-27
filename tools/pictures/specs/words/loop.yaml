@@ -1,0 +1,12 @@
+id: loop
+kind: word
+chain: 绕一圈又回到起点 → 环；回路
+idea: 太阳、融冰、深色海水三者由箭头连成一个圈，循环不停
+items:
+  - {type: sun, at: [300, 130], scale: 0.8}
+  - {type: poly, pts: [[400, 400], [500, 380], [520, 420], [420, 440]], fill: paper}
+  - {type: water, y: 420, x: [80, 240], rows: 3, col: sky}
+  - {type: wash, pts: [[80, 400], [240, 400], [240, 460], [80, 460]], col: ink, opacity: 0.35}
+  - {type: bold_arrow, pts: [[390, 150], [470, 230], [470, 350]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[400, 460], [300, 490], [250, 460]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[140, 370], [130, 230], [210, 150]], width: 16, col: red}

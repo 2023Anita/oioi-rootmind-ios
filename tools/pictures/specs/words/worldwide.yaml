@@ -1,0 +1,12 @@
+id: worldwide
+kind: word
+chain: 地球上到处都有 → 全世界的
+idea: 一个大地球上插满红色小标，虚线把它们一圈圈连起来
+items:
+  - {type: globe, at: [300, 300], scale: 2.6}
+  - {type: pin, at: [220, 200], scale: 0.3}
+  - {type: pin, at: [360, 230], scale: 0.3}
+  - {type: pin, at: [270, 340], scale: 0.3}
+  - {type: pin, at: [400, 360], scale: 0.3}
+  - {type: pin, at: [190, 300], scale: 0.3}
+  - {type: orbit, at: [300, 300], rx: 210, ry: 80, a0: 0, a1: 360, col: red}

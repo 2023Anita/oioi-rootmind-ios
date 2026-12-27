@@ -1,0 +1,12 @@
+id: render
+kind: word
+root: rend
+chain: 交出去 → 提供；使成为
+idea: 人把一碗热汤端出去递给对面坐着的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [290, 330], l: [282, 340]}, scarf: red}
+  - {type: bowl, at: [300, 320], scale: 0.6, steam: true, food: true}
+  - {type: chair, at: [430, 420], scale: 1.0, flip: true}
+  - {type: person, name: b, hip: [424, 410], face: left, mood: happy, feet: {l: [366, 466], r: [350, 466]}, hands: {l: [350, 360]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: bold_arrow, pts: [[220, 200], [360, 200]], width: 14, col: red}

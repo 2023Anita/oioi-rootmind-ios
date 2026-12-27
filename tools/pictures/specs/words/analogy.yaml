@@ -1,0 +1,13 @@
+id: analogy
+kind: word
+root: log
+chain: 按同样的道理说 → 拿相似的东西比 → 类比
+idea: 小鸟和纸飞机并排，双向虚线把翅膀和机翼对上，人在下面指着说
+items:
+  - {type: bird, at: [170, 170], scale: 1.5}
+  - {type: paper_plane, at: [430, 170], scale: 1.4}
+  - {type: dashes, pts: [[230, 190], [370, 190]], w: 3, head: 12}
+  - {type: dashes, pts: [[370, 215], [230, 215]], w: 3, head: 12}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: think, hands: {l: [240, 300], r: [360, 300]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: bubble, at: [420, 330], rx: 60, ry: 40, kind: speech, tail: [350, 320], fill: gold, dots: [[400, 330], [420, 330], [440, 330]]}

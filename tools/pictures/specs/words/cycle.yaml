@@ -1,0 +1,12 @@
+id: cycle
+kind: word
+root: cycl
+chain: 转成一个圆 → 循环；周期
+idea: 太阳晒水成云，云下雨，雨流回河里，箭头绕成一圈
+items:
+  - {type: sun, at: [120, 120], scale: 0.7}
+  - {type: cloud, at: [420, 130], rain: true}
+  - {type: water, at: [0, 0], y: 460, x: [60, 540], rows: 3, col: sky}
+  - {type: bold_arrow, pts: [[200, 400], [150, 300], [180, 200]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[260, 110], [330, 120]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[460, 240], [450, 390]], width: 12, col: red}

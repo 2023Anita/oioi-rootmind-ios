@@ -1,0 +1,18 @@
+id: differentiate
+kind: word
+root: fer
+chain: 分开带 → 一样样分清楚 → 区分；分化
+idea: 一只手把混在一起的金球和红球分到两个碗里
+items:
+  - {type: bowl, at: [160, 420], scale: 1.3}
+  - {type: bowl, at: [440, 420], scale: 1.3}
+  - {type: ball, at: [140, 400], r: 16, col: gold}
+  - {type: ball, at: [175, 400], r: 16, col: gold}
+  - {type: ball, at: [425, 400], r: 16, col: red}
+  - {type: ball, at: [460, 400], r: 16, col: red}
+  - {type: ball, at: [285, 240], r: 16, col: gold}
+  - {type: ball, at: [315, 250], r: 16, col: red}
+  - {type: ball, at: [300, 220], r: 16, col: red}
+  - {type: hand, at: [300, 160], scale: 0.9, ang: 180}
+  - {type: bold_arrow, pts: [[270, 280], [190, 350]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[330, 280], [410, 350]], width: 14, col: red}

@@ -1,0 +1,12 @@
+id: solo
+kind: word
+root: sol
+chain: 一个人来 → 独唱；单独的
+idea: 舞台上一束光照着一个人在独唱，音符飘起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [150, 420], size: [300, 40], depth: 10, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: poly, pts: [[280, 60], [320, 60], [400, 420], [200, 420]], fill: gold, opacity: 0.25}
+  - {type: person, name: p, hip: [300, 314], face: right, mood: happy, feet: {l: [282.0, 416], r: [318.0, 416]}, hands: {r: [340, 290]}, scarf: red}
+  - {type: note, at: [400, 200], scale: 0.6}
+  - {type: note, at: [450, 260], scale: 0.5}

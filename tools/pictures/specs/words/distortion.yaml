@@ -1,0 +1,12 @@
+id: distortion
+kind: word
+root: tort
+chain: 被拧歪的样子 → 扭曲 → 失真
+idea: 直直的光线经过一团大星系时被拧弯了
+items:
+  - {type: star_sky, pts: [[100, 100], [520, 120], [480, 480]], r: 8}
+  - {type: ball, at: [300, 300], r: 60, col: gold}
+  - {type: orbit, at: [300, 300], rx: 110, ry: 40, a0: 0, a1: 360}
+  - {type: line, pts: [[60, 150], [200, 180], [300, 200], [400, 180], [540, 150]], w: 4, col: red}
+  - {type: line, pts: [[60, 450], [200, 420], [300, 400], [400, 420], [540, 450]], w: 4, col: red}
+  - {type: eye_small, at: [520, 300], scale: 1.2}

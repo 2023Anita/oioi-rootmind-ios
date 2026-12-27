@@ -1,0 +1,14 @@
+id: imply
+kind: word
+root: plic
+chain: 折在里面 → 不明说 → 暗示；意味着
+idea: 人递过一张折好的小纸条，悄悄眨眼，纸里透出一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [440, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {r: [290, 300]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: poly, pts: [[283, 257], [310, 257], [310, 323], [283, 323]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[310, 257], [310, 323], [322, 317], [324, 251]], fill: red, opacity: 0.45}
+  - {type: dashes, pts: [[310, 255], [310, 325]], w: 3, col: red}
+  - {type: heart, at: [310, 290], r: 10, col: red}
+  - {type: person, name: q, hip: [440, 364], face: left, mood: think, hands: {l: [350, 300]}, feet: {l: [418, 466], r: [462, 466]}}
+  - {type: bulb, at: [440, 140], scale: 0.5, 'on': false}

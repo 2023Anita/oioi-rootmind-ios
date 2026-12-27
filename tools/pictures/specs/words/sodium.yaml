@@ -1,0 +1,10 @@
+id: sodium
+kind: word
+chain: 盐里那种元素 → 吃多了心脏受累 → 钠
+idea: 盐瓶往下撒着盐粒，旁边的心脏上一根红箭头往上冲
+items:
+  - {type: b97_shaker, at: [200, 200], scale: 1.8, ang: 150}
+  - {type: drops, pts: [[250, 300], [230, 340], [270, 360], [240, 400]], scale: 0.12, col: sky}
+  - {type: pile, at: [250, 450], scale: 0.4}
+  - {type: heart_organ, at: [420, 340], scale: 1.4}
+  - {type: bold_arrow, pts: [[520, 420], [520, 220]], width: 16, col: red}

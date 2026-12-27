@@ -1,0 +1,11 @@
+id: accuse
+kind: word
+root: caus
+chain: 朝着人提诉讼 → 指控；指责
+idea: 人伸手指着另一个人，法槌在旁边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 358], face: right, mood: angry, hands: {r: [250, 260]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
+  - {type: person, name: p, hip: [450, 358], face: left, mood: surprise, feet: {l: [424, 466], r: [476, 466]}}
+  - {type: gavel, at: [300, 120], scale: 0.6}
+  - {type: bold_arrow, pts: [[270, 260], [390, 260]], width: 14, col: red}

@@ -1,0 +1,11 @@
+id: spot
+kind: word
+chain: 一个小点 → 斑点；地点 → 发现
+idea: 观鸟的人举着望远镜，忽然发现树边一只稀有的猫头鹰
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: tree, at: [440, 380], scale: 1.4}
+  - {type: owl, at: [380, 300], scale: 0.5}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: surprise, hands: {r: [180, 220], l: [175, 230]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: sight, from: [190, 220], to: [370, 300], spread: 20, opacity: 0.25}
+  - {type: ringshape, at: [380, 300], r: 40, fill: red, opacity: 0.15}

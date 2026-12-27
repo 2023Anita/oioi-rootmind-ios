@@ -1,0 +1,10 @@
+id: cease
+kind: word
+root: cede
+chain: 不再走了 → 停止
+idea: 脚印走到一道红杠前就断了，人停下站住
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: footprints, pts: [[60, 500], [280, 500]], n: 5, scale: 0.6, gap: 8}
+  - {type: person, name: p, hip: [320, 358], face: right, mood: calm, hands: {r: [380, 330], l: [260, 330]}, feet: {l: [294, 466], r: [346, 466]}, scarf: red}
+  - {type: line, pts: [[400, 280], [400, 470]], w: 10, col: red}

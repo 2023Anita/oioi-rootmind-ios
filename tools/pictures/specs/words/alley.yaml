@@ -1,0 +1,11 @@
+id: alley
+kind: word
+chain: 两排高墙夹着的窄路 → 小巷
+idea: 两边高墙之间一条又长又窄的小路，尽头挂着一盏灯
+items:
+  - {type: poly, pts: [[40, 40], [250, 200], [250, 420], [40, 560]], fill: gold}
+  - {type: poly, pts: [[560, 40], [350, 200], [350, 420], [560, 560]], fill: gold}
+  - {type: line, pts: [[40, 560], [250, 420], [350, 420], [560, 560]], w: 4}
+  - {type: bulb, at: [300, 260], scale: 0.5, true: true}
+  - {type: line, pts: [[250, 230], [300, 230], [300, 240]], w: 3}
+  - {type: person, name: p, hip: [300, 470], scale: 0.6, face: back, mood: calm, hands: {l: [285, 490], r: [315, 490]}, feet: {l: [290, 535], r: [310, 535]}, scarf: red}

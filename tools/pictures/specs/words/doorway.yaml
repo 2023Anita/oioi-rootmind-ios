@@ -1,0 +1,11 @@
+id: doorway
+kind: word
+chain: 站在门框里那块地方 → 门口
+idea: 老人站在敞开的门框里挥手，门外一辆车开走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[80, 470], [80, 160], [240, 160], [240, 470]], w: 7}
+  - {type: door, at: [240, 168], size: [70, 300], open: 0.7}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: happy, beard: true, hands: {r: [220, 200], l: [140, 380]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: b97_car, at: [460, 430], scale: 1.0}
+  - {type: motion, at: [370, 420], ang: 180, n: 3, len: 30, gap: 12}

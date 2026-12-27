@@ -1,0 +1,13 @@
+id: specialist
+kind: word
+root: spect
+chain: 专看某一类的人 → 专家；专科医生
+idea: 医生拿放大镜专门检查病人的一只耳朵
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [400, 420], scale: 1.0, flip: true}
+  - {type: person, name: b, hip: [394, 410], face: left, mood: calm, feet: {l: [336, 466], r: [320, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: think, lean: 10, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [320, 250]}, scarf: red}
+  - {type: magnifier, at: [340, 240], scale: 0.7, ang: -20}
+  - {type: ear, at: [430, 140], scale: 0.6}
+  - {type: dashes, pts: [[360, 230], [420, 160]], w: 3, col: red}

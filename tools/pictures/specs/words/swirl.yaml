@@ -1,0 +1,11 @@
+id: swirl
+kind: word
+chain: 沙子打着旋儿往上卷 → 打旋；旋转
+idea: 沙漠里一股旋风卷起沙子，一圈圈螺旋往上转
+items:
+  - {type: b98_dune, at: [300, 500], scale: 2.6}
+  - {type: orbit, at: [300, 440], rx: 40, ry: 14, a0: 0, a1: 320, col: red}
+  - {type: orbit, at: [300, 370], rx: 62, ry: 18, a0: 0, a1: 320, col: gold}
+  - {type: orbit, at: [300, 300], rx: 84, ry: 22, a0: 0, a1: 320, col: red}
+  - {type: orbit, at: [300, 230], rx: 106, ry: 26, a0: 0, a1: 320, col: gold}
+  - {type: orbit, at: [300, 160], rx: 128, ry: 30, a0: 0, a1: 320, col: red}

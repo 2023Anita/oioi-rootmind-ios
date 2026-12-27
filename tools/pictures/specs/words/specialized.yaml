@@ -1,0 +1,13 @@
+id: specialized
+kind: word
+root: spect
+chain: 变得特别的 → 专门的；专业化的
+idea: 一把专门的钥匙对准一把锁，其余普通钥匙都被打上红叉
+items:
+  - {type: lock, at: [420, 300], scale: 1.8}
+  - {type: key, at: [220, 300], scale: 1.4, col: red}
+  - {type: key, at: [120, 450], scale: 0.7}
+  - {type: key, at: [260, 460], scale: 0.7}
+  - {type: line, pts: [[140, 405], [240, 505]], w: 5, col: red}
+  - {type: line, pts: [[240, 405], [140, 505]], w: 5, col: red}
+  - {type: bold_arrow, pts: [[200, 200], [340, 260]], width: 12, col: red}

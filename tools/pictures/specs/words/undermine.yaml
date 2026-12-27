@@ -1,0 +1,12 @@
+id: undermine
+kind: word
+chain: 在墙脚底下挖空，墙就要倒 → 削弱；破坏
+idea: 一面墙下有人在挖洞，墙身开始倾斜开裂
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [260, 470], size: [60, 46], cells: [[0, 1], [1, 1], [2, 1], [0.5, 2], [1.5, 2], [1, 3], [2, 0]], cols: [gold]}
+  - {type: hole, at: [300, 490], scale: 0.8}
+  - {type: person, name: p, hip: [160, 430], lean: 40, face: right, mood: strain, hands: {r: [250, 470], l: [230, 460]}, feet: {l: [100, 466], r: [140, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: shovel, at: [240, 440], scale: 0.6, ang: -40}
+  - {type: b96_crack, at: [380, 320], scale: 0.6, ang: 70}
+  - {type: bold_arrow, pts: [[480, 160], [520, 260]], width: 12, col: red}

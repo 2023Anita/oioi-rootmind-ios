@@ -1,0 +1,12 @@
+id: relax
+kind: word
+root: lax
+chain: 再松开 → 绷着的放下来 → 放松
+idea: 人躺在两树间的吊床上，绳子松松垂下，头上一个太阳
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: []}
+  - {type: line, pts: [[100, 480], [100, 260]], w: 6}
+  - {type: line, pts: [[500, 480], [500, 260]], w: 6}
+  - {type: line, pts: [[100, 280], [200, 360], [300, 380], [400, 360], [500, 280]], w: 4}
+  - {type: person, hip: [300, 340], face: right, mood: sleep, hands: {r: [340, 330], l: [330, 340]}, feet: {l: [420, 340], r: [430, 330]}, scarf: red, lean: -80}
+  - {type: sun, at: [470, 110], scale: 0.8}

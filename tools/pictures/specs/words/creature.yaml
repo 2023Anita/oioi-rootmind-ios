@@ -1,0 +1,12 @@
+id: creature
+kind: word
+root: cre
+chain: 被造出来的生命 → 生物；动物
+idea: 鸟、鱼、老鼠和羊聚在一起
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bird, at: [200, 120]}
+  - {type: fish, at: [420, 160]}
+  - {type: mouse, at: [180, 420]}
+  - {type: sheep, at: [420, 400]}
+  - {type: sprout, at: [300, 300], scale: 0.8, stage: 1}

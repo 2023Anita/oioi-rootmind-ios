@@ -1,0 +1,10 @@
+id: cooperative
+kind: word
+root: oper
+chain: 一起干活的 → 合作的；合作社
+idea: 几个农民一起把收的果子倒进同一个大筐里
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pile, at: [300, 450], scale: 1.2}
+  - {type: person, name: a, hip: [140, 364], face: right, mood: happy, hands: {r: [230, 380]}, feet: {l: [118, 466], r: [162, 466]}}
+  - {type: person, name: b, hip: [460, 364], face: left, mood: happy, hands: {l: [370, 380]}, feet: {l: [438, 466], r: [482, 466]}}

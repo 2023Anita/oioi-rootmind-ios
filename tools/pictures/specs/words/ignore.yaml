@@ -1,0 +1,12 @@
+id: ignore
+kind: word
+root: gno
+chain: 不去知道 → 装作没看见 → 忽视
+idea: 一个人挥手叫他，他扭过头不看，视线上打红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [420, 45]]}
+  - {type: person, hip: [160, 360], face: right, mood: sad, hands: {r: [230, 200], l: [130, 400]}, feet: {l: [130, 466], r: [190, 466]}}
+  - {type: person, hip: [420, 360], face: right, mood: calm, hands: {l: [390, 400], r: [450, 400]}, feet: {l: [390, 466], r: [450, 466]}, scarf: red, look: -30}
+  - {type: dashes, pts: [[230, 220], [380, 230]], w: 3, head: 0, col: red}
+  - {type: line, pts: [[276, 201], [324, 249]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[324, 201], [276, 249]], w: 9, col: red, smooth: false}

@@ -1,0 +1,9 @@
+id: equivalent
+kind: word
+root: equ
+chain: 价值相等 → 换得过来 → 相等的；等价物
+idea: 天平一边一袋钱，另一边一头羊，横杆水平
+items:
+  - {type: scale, at: [300, 160], arm: 160, tilt: 0, height: 290, left: {type: moneybag, scale: 0.6, 'off': [0, -30]}, right: {type: sheep, scale: 0.5, 'off': [0, -26]}}
+  - {type: bold_arrow, pts: [[250, 90], [300, 70], [350, 90]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[350, 120], [300, 140], [250, 120]], width: 12, col: red}

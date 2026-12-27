@@ -1,0 +1,12 @@
+id: consolidate
+kind: word
+root: solid
+chain: 合在一起变坚实 → 巩固；合并
+idea: 两堆散积木被推到一起，合成一块结实的大方块
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: blocks, at: [60, 470], size: [40, 34], cells: [[0, 0], [1, 0], [0, 1]], cols: [gold]}
+  - {type: blocks, at: [440, 470], size: [40, 34], cells: [[0, 0], [1, 0], [1, 1]], cols: [gold]}
+  - {type: box, at: [230, 350], size: [140, 120], depth: 18, faces: {front: red, top: red}, opacity: {top: 0.35}}
+  - {type: bold_arrow, pts: [[150, 300], [220, 360]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[450, 300], [380, 360]], width: 14, col: red}

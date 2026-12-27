@@ -1,0 +1,10 @@
+id: leak
+kind: word
+chain: 管子裂口一直往外滴 → 泄漏
+idea: 一根长管中间裂了口，水滴往下落成一滩
+items:
+  - {type: b98_pipeline, pts: [[40, 220], [560, 220]]}
+  - {type: line, pts: [[290, 212], [300, 228], [310, 214]], w: 3, col: red}
+  - {type: drops, pts: [[300, 260], [300, 310], [300, 360]], scale: 0.35}
+  - {type: wash, pts: [[230, 440], [370, 440], [380, 470], [220, 470]], col: sky, opacity: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}

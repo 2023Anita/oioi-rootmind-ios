@@ -1,0 +1,8 @@
+id: mattress
+kind: word
+chain: 床上那块又厚又软的垫子 → 床垫
+idea: 一块厚床垫上躺着人，旁边垫子按下去又弹回
+items:
+  - {type: b98_mattress, at: [300, 380], scale: 2.4}
+  - {type: person, name: p, hip: [260, 330], face: right, mood: sleep, lean: 90, hands: {l: [300, 320]}, feet: {l: [440, 340], r: [450, 332]}, scarf: red}
+  - {type: moon, at: [470, 120], scale: 0.6}

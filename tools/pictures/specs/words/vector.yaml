@@ -1,0 +1,11 @@
+id: vector
+kind: word
+chain: 蚊子把病毒从一人带到另一人 → 病媒；矢量
+idea: 蚊子从左边病人身上飞起，沿红箭头把小病毒带给右边的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [110, 360], face: right, mood: sad, feet: {l: [88.0, 466], r: [132.0, 466]}, scarf: gold}
+  - {type: person, name: p, hip: [490, 360], face: left, mood: calm, feet: {l: [512.0, 466], r: [468.0, 466]}, scarf: red}
+  - {type: b98_mosquito, at: [300, 220], scale: 1.4}
+  - {type: b98_germ, at: [330, 260], scale: 0.5}
+  - {type: bold_arrow, pts: [[150, 200], [240, 140], [380, 150], [450, 210]], width: 14, col: red}

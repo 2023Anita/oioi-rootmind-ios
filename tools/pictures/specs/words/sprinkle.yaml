@@ -1,0 +1,10 @@
+id: sprinkle
+kind: word
+chain: 手指一捻撒下细细一层 → 撒；洒；毛毛雨
+idea: 手指捏着一点粉末往小苗四周轻轻撒下一圈
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [300, 430], scale: 1.0, stage: 2}
+  - {type: hand, at: [380, 170], scale: 1.0, ang: 160, curl: 0.7}
+  - {type: drops, pts: [[350, 260], [370, 300], [340, 330], [380, 360], [330, 390], [360, 420]], scale: 0.1, col: ink}
+  - {type: dashes, pts: [[200, 465], [400, 465]], w: 3, col: ink}

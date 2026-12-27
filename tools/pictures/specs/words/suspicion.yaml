@@ -1,0 +1,10 @@
+id: suspicion
+kind: word
+root: spect
+chain: 从下面偷偷看 → 怀疑
+idea: 一只眼睛从门缝里往外偷看，头上一个想法泡
+items:
+  - {type: door, at: [200, 120], size: [200, 360], open: 0.15}
+  - {type: eye, at: [420, 280], size: 36, look: [0.6, 0]}
+  - {type: bubble, at: [450, 150], rx: 60, ry: 40, kind: thought, fill: paper, tail: [380, 220], dots: [[435, 150], [450, 150], [465, 150]]}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

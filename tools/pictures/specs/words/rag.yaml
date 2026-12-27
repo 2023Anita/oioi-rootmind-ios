@@ -1,0 +1,9 @@
+id: rag
+kind: word
+chain: 破布泡烂再压成纸 → 破布；碎布
+idea: 两块破布条，红箭头指向压成的一张纸
+items:
+  - {type: b98_rag, at: [130, 240], scale: 1.4}
+  - {type: b98_rag, at: [160, 380], scale: 1.2, col: red}
+  - {type: bold_arrow, pts: [[260, 300], [350, 300]], width: 16, col: red}
+  - {type: paper, at: [450, 300], scale: 1.4, lines: 0}

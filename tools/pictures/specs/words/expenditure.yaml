@@ -1,0 +1,11 @@
+id: expenditure
+kind: word
+root: pend
+chain: 称出去的钱 → 支出；花费
+idea: 钱袋口朝下，钱币一枚枚往外流
+items:
+  - {type: moneybag, at: [230, 220], scale: 1.4, ang: 120}
+  - {type: coin_face, at: [320, 330], scale: 0.3}
+  - {type: coin_face, at: [370, 390], scale: 0.3}
+  - {type: coin_face, at: [420, 440], scale: 0.3}
+  - {type: arrow, pts: [[300, 450], [480, 450]], col: red, w: 5}

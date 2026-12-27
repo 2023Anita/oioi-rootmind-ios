@@ -1,0 +1,10 @@
+id: glorious
+kind: word
+chain: 大雨过后太阳灿烂升起 → 壮丽的；光荣的
+idea: 山后金色太阳光芒四射，天边一道彩虹
+items:
+  - {type: rainbow, at: [300, 330], scale: 2.6}
+  - {type: sun, at: [300, 300], scale: 1.6}
+  - {type: mountain, at: [160, 420], scale: 1.6}
+  - {type: mountain, at: [440, 430], scale: 1.4}
+  - {type: ground, y: 480, x: [40, 560]}

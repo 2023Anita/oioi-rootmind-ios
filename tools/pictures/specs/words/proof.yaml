@@ -1,0 +1,10 @@
+id: proof
+kind: word
+root: prob
+chain: 检验过了 → 拿出证据 → 证据；证明
+idea: 人用放大镜照着地上的脚印，另一只手指着它
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: footprints, at: [0, 0], pts: [[300, 450], [520, 450]], n: 3, scale: 0.9, gap: 10}
+  - {type: person, name: p, hip: [190, 364], face: right, mood: happy, lean: 20, feet: {l: [172.0, 466], r: [208.0, 466]}, hands: {r: [300, 400], l: [270, 330]}, scarf: red}
+  - {type: magnifier, at: [330, 420], scale: 0.9, ang: -20}

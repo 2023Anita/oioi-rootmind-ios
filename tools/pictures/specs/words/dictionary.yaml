@@ -1,0 +1,8 @@
+id: dictionary
+kind: word
+root: dict
+chain: 说话用的词收在一起 → 词典
+idea: 一本厚厚的大书摊开，放大镜对着一页
+items:
+  - {type: book, at: [290, 350], scale: 2.3}
+  - {type: magnifier, at: [420, 220], ang: 30}

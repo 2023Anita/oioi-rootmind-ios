@@ -1,0 +1,10 @@
+id: pension
+kind: word
+root: pend
+chain: 称出来按时付的钱 → 养老金
+idea: 老人拄着拐杖，从秤盘里接过一摞钱币
+items:
+  - {type: scale, at: [340, 160], arm: 120, tilt: 0, height: 300, left: {type: coin, scale: 0.5, stack: 2}, right: {type: coin, scale: 0.5, stack: 2}}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40]]}
+  - {type: person, name: o, hip: [130, 364], face: right, mood: happy, lean: 15, hands: {l: [230, 260], r: [180, 380]}, feet: {l: [108, 466], r: [152, 466]}, beard: true}
+  - {type: line, pts: [[185, 380], [195, 466]], w: 4}

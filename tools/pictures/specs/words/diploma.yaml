@@ -1,0 +1,10 @@
+id: diploma
+kind: word
+root: diplom
+chain: 对折的文书 → 毕业证书
+idea: 一卷系着红带的证书，旁边一顶方帽
+items:
+  - {type: scroll, at: [280, 300], scale: 2.4}
+  - {type: line, pts: [[280, 250], [280, 350]], w: 10, col: red}
+  - {type: poly, pts: [[380, 440], [480, 410], [560, 440], [470, 470]], fill: ink}
+  - {type: star, at: [470, 150], r: 20, col: gold}

@@ -1,0 +1,8 @@
+id: certificate
+kind: word
+root: cern
+chain: 筛定无误 + 做成 → 证明的文书 → 证书
+idea: 一张盖了红印、系着丝带的证书
+items:
+  - {type: paper, at: [300, 290], scale: 3.0, lines: 4, seal: true}
+  - {type: star, at: [420, 420], r: 20, col: gold}

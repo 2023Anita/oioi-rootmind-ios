@@ -1,0 +1,11 @@
+id: temporarily
+kind: word
+root: temp
+chain: 只在一小段时间里 → 暂时地
+idea: 人吃了药捂着头，头上的痛暂时消了，旁边沙漏只剩一点
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: calm, hands: {r: [230, 200], l: [270, 310]}, feet: {l: [198, 466], r: [242, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bottle, at: [290, 300], scale: 0.4}
+  - {type: hourglass, at: [430, 300], scale: 1.2, top: 0.15}
+  - {type: effort, at: [230, 180], r: 40, angles: [-150, -90, -30], len: 12, col: red}

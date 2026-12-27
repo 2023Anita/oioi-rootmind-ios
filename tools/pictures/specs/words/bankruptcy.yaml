@@ -1,0 +1,17 @@
+id: bankruptcy
+kind: word
+root: rupt
+chain: 钱庄台子被砸断 → 破产
+idea: 钱庄的柜台断成两截，钱币撒了一地，人抱头坐着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[260, 380], [340, 410]], w: 8, col: ink}
+  - {type: line, pts: [[360, 410], [440, 380]], w: 8, col: ink}
+  - {type: line, pts: [[276, 386], [276, 466]], w: 5, col: ink}
+  - {type: line, pts: [[424, 386], [424, 466]], w: 5, col: ink}
+  - {type: coin, at: [300, 450], scale: 0.4}
+  - {type: coin, at: [380, 460], scale: 0.4}
+  - {type: coin, at: [470, 455], scale: 0.4}
+  - {type: moneybag, at: [520, 430], scale: 0.5}
+  - {type: person, name: p, hip: [140, 420], face: right, mood: sad, feet: {l: [190, 466], r: [200, 466]}, hands: {l: [150, 300], r: [130, 300]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: effort, at: [350, 400], r: 30, angles: [-150, -90, -30], len: 14, col: red}

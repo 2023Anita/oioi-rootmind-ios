@@ -1,0 +1,17 @@
+id: specialize
+kind: word
+root: spect
+chain: 使成为特别的一类 → 专门从事
+idea: 一排各种工具里，人只拿起剪刀，专心裁一件衣服
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[60, 380], [300, 380]], w: 7, col: ink}
+  - {type: line, pts: [[76, 382], [76, 468]], w: 5, col: ink}
+  - {type: line, pts: [[284, 382], [284, 468]], w: 5, col: ink}
+  - {type: hammer, at: [100, 350], scale: 0.4, ang: 90}
+  - {type: brush, at: [160, 350], scale: 0.4, ang: 90}
+  - {type: pen, at: [220, 350], scale: 0.4, ang: 90}
+  - {type: person, name: p, hip: [380, 364], face: right, mood: think, feet: {l: [362.0, 466], r: [398.0, 466]}, hands: {r: [450, 300], l: [440, 320]}, scarf: red}
+  - {type: scissors, at: [470, 300], scale: 0.6}
+  - {type: coat, at: [480, 400], scale: 0.6}
+  - {type: line, pts: [[510, 300], [508, 314], [501, 326], [490, 335], [477, 339], [463, 339], [450, 335], [439, 326], [432, 314], [430, 300], [432, 286], [439, 274], [450, 265], [463, 261], [477, 261], [490, 265], [501, 274], [508, 286], [510, 300]], w: 3, col: red}

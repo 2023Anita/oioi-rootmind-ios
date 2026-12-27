@@ -1,0 +1,11 @@
+id: baron
+kind: word
+chain: 有城堡和私兵的大领主 → 男爵；大亨
+idea: 城堡前站着戴小冠的人，身后两个持矛士兵
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [420, 360], scale: 1.6}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: happy, hands: {l: [160, 330], r: [250, 330]}, feet: {l: [178.0, 466], r: [222.0, 466]}, scarf: red}
+  - {type: crown, at: [200, 210], scale: 0.5}
+  - {type: person, name: a, hip: [80, 386], face: right, mood: calm, scale: 0.75, hands: {r: [110, 330]}, feet: {l: [63.5, 466], r: [96.5, 466]}}
+  - {type: spear, at: [112, 300], scale: 1.4, ang: -90}

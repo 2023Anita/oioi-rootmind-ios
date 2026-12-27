@@ -1,0 +1,14 @@
+id: gall
+kind: word
+chain: 缺席三次会还伸手要加薪 → 厚颜无耻；胆汁
+idea: 一人伸手要钱袋，桌后老板瞪眼，墙上的钟和空椅子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: clock, at: [300, 110], scale: 0.7}
+  - {type: chair, at: [110, 420], scale: 0.8}
+  - {type: line, pts: [[92, 342], [128, 378]], w: 6, col: red}
+  - {type: line, pts: [[128, 342], [92, 378]], w: 6, col: red}
+  - {type: person, name: p, hip: [250, 360], face: right, mood: happy, hands: {r: [330, 300]}, feet: {l: [228.0, 466], r: [272.0, 466]}, scarf: red}
+  - {type: poly, pts: [[360, 360], [540, 360], [540, 376], [360, 376]], fill: gold}
+  - {type: person, name: a, hip: [460, 330], face: left, mood: surprise, feet: {l: [440, 466], r: [470, 466]}, scarf: gold}
+  - {type: moneybag, at: [410, 330], scale: 0.5}

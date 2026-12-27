@@ -1,0 +1,10 @@
+id: stare
+kind: word
+chain: 眼睛一直盯着 → 盯着看
+idea: 猫头鹰瞪大眼睛直直盯着，对面的小鼠僵住不动
+items:
+  - {type: owl, at: [160, 300], scale: 2.0}
+  - {type: sight, from: [190, 270], to: [440, 400], spread: 30, opacity: 0.3}
+  - {type: mouse, at: [450, 420], scale: 0.8}
+  - {type: effort, at: [450, 400], r: 40, angles: [-150, -90, -30], len: 12}
+  - {type: ground, y: 470, x: [60, 540], shadows: []}

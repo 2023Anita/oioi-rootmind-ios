@@ -1,0 +1,9 @@
+id: hop
+kind: word
+chain: 兔子一蹦一蹦往前跳 → 单脚跳；跳跃
+idea: 兔子在草地上连续跳，虚线画出一个个小弧
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_rabbit, at: [420, 330], scale: 1.4}
+  - {type: dashes, pts: [[60, 466], [120, 380], [180, 466], [240, 380], [300, 466], [360, 380]], w: 3, head: 12}
+  - {type: hole, at: [500, 468], scale: 0.6}

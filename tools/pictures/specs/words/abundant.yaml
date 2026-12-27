@@ -1,0 +1,11 @@
+id: abundant
+kind: word
+root: und
+chain: 水满得往外溢 → 多得很 → 丰富的
+idea: 一棵果树结满果子，果子多得掉了一地
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 150]]}
+  - {type: tree, at: [300, 350], scale: 2.0, fruit: [[-25, -30], [20, -40], [0, -10], [30, -15], [-30, -5], [5, -55]]}
+  - {type: ball, at: [180, 460], r: 10, col: red}
+  - {type: ball, at: [420, 458], r: 10, col: red}
+  - {type: ball, at: [460, 462], r: 10, col: red}

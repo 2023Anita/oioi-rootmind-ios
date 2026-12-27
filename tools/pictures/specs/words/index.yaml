@@ -1,0 +1,9 @@
+id: index
+kind: word
+chain: 一条指数线标出物价涨了多少 → 指数；索引
+idea: 一个价签旁边是一条向上的折线，竖着的刻度尺标高度
+items:
+  - {type: b96_graph, at: [280, 300], scale: 2.6, kind: up}
+  - {type: tag, at: [470, 150], scale: 0.9}
+  - {type: ruler, at: [500, 360], scale: 1.4, ang: 90}
+  - {type: bread, at: [160, 140], scale: 0.6}

@@ -1,0 +1,10 @@
+id: due
+kind: word
+root: deb
+chain: 欠着要还的 → 到期的；应得的
+idea: 钟指着时间到了，账单和钱币摆在一起
+items:
+  - {type: clock, at: [180, 200], scale: 1.3}
+  - {type: paper, at: [400, 260], scale: 1.2, lines: 4}
+  - {type: coin, at: [400, 420], scale: 0.8, stack: 3}
+  - {type: line, pts: [[440, 220], [450, 235], [480, 205]], w: 5, col: red}

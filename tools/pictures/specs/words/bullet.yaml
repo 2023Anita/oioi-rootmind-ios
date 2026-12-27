@@ -1,0 +1,14 @@
+id: bullet
+kind: word
+chain: 列表前面一个个小圆点 → 子弹；（列表的）圆点
+idea: 一张清单，每行前面一个红色实心圆点
+items:
+  - {type: paper, at: [300, 300], scale: 3.0, lines: 0}
+  - {type: ball, at: [200, 200], r: 14, col: red}
+  - {type: line, pts: [[230, 200], [420, 200]], w: 4}
+  - {type: ball, at: [200, 280], r: 14, col: red}
+  - {type: line, pts: [[230, 280], [400, 280]], w: 4}
+  - {type: ball, at: [200, 360], r: 14, col: red}
+  - {type: line, pts: [[230, 360], [430, 360]], w: 4}
+  - {type: ball, at: [200, 440], r: 14, col: red}
+  - {type: line, pts: [[230, 440], [380, 440]], w: 4}

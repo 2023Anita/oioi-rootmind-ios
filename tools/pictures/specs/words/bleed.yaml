@@ -1,0 +1,9 @@
+id: bleed
+kind: word
+chain: 手指划破，血一滴滴往下掉 → 流血
+idea: 一只手的食指上有小口子，两滴红色往下掉，旁边一条创可贴
+items:
+  - {type: hand, at: [260, 340], scale: 1.6}
+  - {type: line, pts: [[248, 170], [262, 180]], w: 3, col: red}
+  - {type: drops, pts: [[200, 230], [190, 290]], scale: 0.3, col: red}
+  - {type: bandage, at: [460, 200], scale: 0.6, ang: 30}

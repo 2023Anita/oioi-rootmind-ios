@@ -1,0 +1,12 @@
+id: laptop
+kind: word
+chain: 能折起来带着走的电脑 → 笔记本电脑
+idea: 学生坐在桌前用笔记本电脑打字
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[260, 360], [520, 360], [520, 376], [260, 376]], fill: gold}
+  - {type: line, pts: [[280, 376], [280, 466]], w: 5}
+  - {type: line, pts: [[500, 376], [500, 466]], w: 5}
+  - {type: b98_laptop, at: [400, 320], scale: 1.4}
+  - {type: chair, at: [180, 410]}
+  - {type: person, name: p, hip: [186, 380], face: right, mood: happy, hands: {r: [320, 340], l: [312, 346]}, feet: {l: [250, 466], r: [266, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}

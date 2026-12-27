@@ -1,0 +1,11 @@
+id: slip
+kind: word
+root: slip
+chain: 脚下一滑 → 滑倒；溜；小纸条
+idea: 人踩到一摊水，脚飞起来往后倒
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: water, y: 462, x: [220, 400], rows: 1, col: sky}
+  - {type: person, name: p, hip: [300, 380], face: right, mood: surprise, lean: -40, feet: {l: [380, 330], r: [360, 420]}, hands: {l: [200, 250], r: [380, 220]}, scarf: red}
+  - {type: motion, at: [420, 360], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: bold_arrow, pts: [[200, 400], [140, 460]], width: 12, col: red}

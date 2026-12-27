@@ -1,0 +1,12 @@
+id: slam
+kind: word
+chain: 风一吹 → 门砰地关上 → 猛关；猛烈抨击
+idea: 一阵大风把门猛地拍上，门边炸出撞击线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[250, 470], [250, 180], [420, 180], [420, 470]], w: 5}
+  - {type: door, at: [258, 188], size: [154, 282], open: 0.05}
+  - {type: effort, at: [410, 330], r: 34, angles: [-40, 0, 40, 160, 200], len: 20, col: red}
+  - {type: cloud, at: [110, 140], scale: 0.9}
+  - {type: motion, at: [190, 240], ang: 180, n: 4, len: 50, gap: 20}
+  - {type: bold_arrow, pts: [[520, 120], [520, 260], [440, 330]], width: 20, col: red}

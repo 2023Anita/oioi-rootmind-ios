@@ -1,0 +1,13 @@
+id: graph
+kind: word
+root: graph
+chain: 写画出来的 → 画成线和柱 → 图表
+idea: 纸上画着一组高低不同的柱子，笔正在画
+items:
+  - {type: paper, at: [280, 300], scale: 3.6, lines: 0}
+  - {type: line, pts: [[160, 420], [160, 170]], w: 4}
+  - {type: line, pts: [[160, 420], [400, 420]], w: 4}
+  - {type: poly, pts: [[190, 420], [190, 350], [230, 350], [230, 420]], fill: sky}
+  - {type: poly, pts: [[250, 420], [250, 290], [290, 290], [290, 420]], fill: gold}
+  - {type: poly, pts: [[310, 420], [310, 220], [350, 220], [350, 420]], fill: red}
+  - {type: pen, at: [430, 240], scale: 1.8, ang: 35}

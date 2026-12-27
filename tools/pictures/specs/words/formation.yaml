@@ -1,0 +1,15 @@
+id: formation
+kind: word
+root: form
+chain: 成形的过程 → 排成一个形状 → 形成；构造
+idea: 一群鸟在天上排成整齐的人字形飞行
+items:
+  - {type: bird, at: [300, 200], scale: 1.0}
+  - {type: bird, at: [250, 240], scale: 0.9}
+  - {type: bird, at: [200, 280], scale: 0.9}
+  - {type: bird, at: [150, 320], scale: 0.9}
+  - {type: bird, at: [350, 240], scale: 0.9}
+  - {type: bird, at: [400, 280], scale: 0.9}
+  - {type: bird, at: [450, 320], scale: 0.9}
+  - {type: dashes, pts: [[130, 340], [300, 180], [470, 340]], w: 3, col: red}
+  - {type: cloud, at: [480, 470], scale: 0.8}

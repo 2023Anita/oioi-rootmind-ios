@@ -1,0 +1,10 @@
+id: reliable
+kind: word
+root: lig
+chain: 能绑靠的 → 靠得住 → 可靠的
+idea: 一根粗绳稳稳吊着一块大石头，一点不晃，红勾
+items:
+  - {type: line, pts: [[150, 80], [450, 80]], w: 8}
+  - {type: rope, pts: [[300, 80], [300, 280]], thick: 8}
+  - {type: stone, at: [300, 350], scale: 1.0, r: 70}
+  - {type: line, pts: [[437.0, 250], [461.2, 278.6], [509.6, 212.6]], w: 8, col: red, smooth: false}

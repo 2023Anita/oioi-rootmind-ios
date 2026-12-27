@@ -1,0 +1,16 @@
+id: commodity
+kind: word
+root: mod
+chain: 方便好用的东西 → 拿来买卖 → 商品
+idea: 货架上一排贴着价签的货物：罐子、面包、杯子
+items:
+  - {type: line, pts: [[60, 300], [540, 300]], w: 6}
+  - {type: line, pts: [[60, 450], [540, 450]], w: 6}
+  - {type: pot, at: [130, 250], scale: 0.5}
+  - {type: bread, at: [260, 270], scale: 0.6}
+  - {type: cup, at: [400, 260], scale: 0.6}
+  - {type: bottle, at: [490, 240], scale: 0.5}
+  - {type: tag, at: [190, 280], scale: 0.4}
+  - {type: tag, at: [460, 280], scale: 0.4}
+  - {type: box, at: [120, 410], size: [70, 50], depth: 16, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: box, at: [320, 410], size: [70, 50], depth: 16, faces: {front: gold, top: gold}, opacity: {top: 0.3}}

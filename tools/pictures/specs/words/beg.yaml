@@ -1,0 +1,10 @@
+id: beg
+kind: word
+chain: 跪着伸出双手 → 求人给一点 → 乞求；恳求
+idea: 一人跪在地上双手捧起向前伸，对面的人手里拿着面包
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 60], [450, 40]]}
+  - {type: person, name: p, hip: [230, 414], face: right, mood: sad, look: -15, hands: {l: [300, 330], r: [310, 340]}, feet: {l: [160, 466], r: [270, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: person, name: q, hip: [450, 360], face: left, mood: calm, hands: {l: [390, 300], r: [480, 370]}, feet: {l: [420, 466], r: [480, 466]}}
+  - {type: bread, at: [375, 290], scale: 0.5}
+  - {type: dashes, pts: [[320, 320], [355, 300]], w: 3, head: 10}

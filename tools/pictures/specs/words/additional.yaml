@@ -1,0 +1,11 @@
+id: additional
+kind: word
+root: don
+chain: 朝这边多给一份 → 额外的
+idea: 盘里两块面包，又一块被加进来
+items:
+  - {type: box, at: [120, 380], size: [360, 20], depth: 10}
+  - {type: bread, at: [220, 360], scale: 0.8}
+  - {type: bread, at: [340, 360], scale: 0.8}
+  - {type: bread, at: [300, 180], scale: 0.8}
+  - {type: bold_arrow, pts: [[300, 230], [300, 320]], width: 14, col: red}

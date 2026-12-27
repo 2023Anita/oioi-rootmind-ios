@@ -1,0 +1,13 @@
+id: sin
+kind: word
+chain: 偷偷拿走不属于自己的东西 → 罪；罪过
+idea: 一个人背着手偷拿别人桌上的钱袋，头顶一团乌云
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[340, 360], [520, 360]], w: 6}
+  - {type: line, pts: [[360, 360], [360, 470]], w: 4}
+  - {type: line, pts: [[500, 360], [500, 470]], w: 4}
+  - {type: person, name: p, hip: [230, 356], lean: 15, face: right, mood: surprise, look: -20, hands: {r: [330, 340], l: [190, 330]}, feet: {l: [200, 466], r: [260, 466]}}
+  - {type: moneybag, at: [350, 330], scale: 0.6}
+  - {type: cloud, at: [240, 120], scale: 0.9, dark: true}
+  - {type: b96_cross_x, at: [420, 200], scale: 0.7}

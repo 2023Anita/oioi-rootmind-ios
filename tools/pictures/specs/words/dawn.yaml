@@ -1,0 +1,12 @@
+id: dawn
+kind: word
+chain: 太阳刚冒出地平线 → 天亮了 → 黎明；开始
+idea: 地平线上露出半个太阳，光芒一道道射出，鸟儿起飞
+items:
+  - {type: wash, pts: [[40, 200], [560, 200], [560, 350], [40, 350]], col: gold, opacity: 0.25}
+  - {type: sun, at: [300, 350], scale: 1.6, half: true}
+  - {type: line, pts: [[40, 350], [560, 350]], w: 5}
+  - {type: poly, pts: [[40, 350], [560, 350], [560, 520], [40, 520]], fill: sage}
+  - {type: bird, at: [450, 160], scale: 0.6}
+  - {type: bird, at: [510, 200], scale: 0.5}
+  - {type: bold_arrow, pts: [[120, 340], [120, 220]], width: 14, col: red}

@@ -1,0 +1,15 @@
+id: questionnaire
+kind: word
+root: quest
+chain: 一组问题 → 问卷
+idea: 一张纸上一排排小方框，人拿笔一格格勾选
+items:
+  - {type: paper, at: [300, 300], scale: 2.6, lines: 0}
+  - {type: box, at: [210, 200], size: [26, 26], depth: 0, faces: {front: paper, top: paper}, opacity: {top: 0.35}}
+  - {type: line, pts: [[260, 214], [390, 214]], w: 4, col: ink}
+  - {type: box, at: [210, 270], size: [26, 26], depth: 0, faces: {front: paper, top: paper}, opacity: {top: 0.35}}
+  - {type: line, pts: [[260, 284], [390, 284]], w: 4, col: ink}
+  - {type: box, at: [210, 340], size: [26, 26], depth: 0, faces: {front: paper, top: paper}, opacity: {top: 0.35}}
+  - {type: line, pts: [[260, 354], [390, 354]], w: 4, col: ink}
+  - {type: line, pts: [[212, 214], [222, 224], [240, 200]], w: 5, col: red}
+  - {type: pen, at: [420, 330], ang: 30}

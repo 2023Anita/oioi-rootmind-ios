@@ -1,0 +1,11 @@
+id: prominent
+kind: word
+root: minere
+chain: 向前突出的 → 一眼就看到 → 突出的；著名的
+idea: 一排积木里有一块高高向前突出，上面站着红围巾的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [80, 470], size: [70, 50], cells: [[0, 0], [1, 0], [3, 0], [4, 0], [5, 0], [2, 0], [2, 1], [2, 2], [2, 3]], cols: [gold, ink]}
+  - {type: person, name: p, hip: [255, 196], face: front, mood: happy, scale: 0.7, hands: {l: [210, 180], r: [300, 180]}, feet: {l: [240, 266], r: [270, 266]}, scarf: red}
+  - {type: star, at: [200, 150], r: 14, col: gold}
+  - {type: star, at: [310, 140], r: 14, col: gold}

@@ -1,0 +1,10 @@
+id: citizen
+kind: word
+root: civ
+chain: 城里的人 → 公民；市民
+idea: 人拿着盖印的身份纸站在城市前
+items:
+  - {type: city, at: [300, 300], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: calm, hands: {r: [370, 340]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: paper, at: [390, 340], scale: 0.5, seal: true}

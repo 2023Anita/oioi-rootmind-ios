@@ -1,0 +1,11 @@
+id: radar
+kind: word
+chain: 发出电波再听回声 → 找到飞机在哪 → 雷达
+idea: 一只雷达天线朝天发出弧形电波，碰到远处的飞机又弹回来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_radar, at: [180, 380], scale: 1.6}
+  - {type: sound, at: [150, 330], ang: -45, span: 60, n: 4}
+  - {type: paper_plane, at: [460, 120], scale: 1.0}
+  - {type: dashes, pts: [[230, 290], [430, 140]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[440, 170], [250, 320]], w: 3, head: 12}

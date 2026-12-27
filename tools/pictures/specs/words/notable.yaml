@@ -1,0 +1,13 @@
+id: notable
+kind: word
+root: gno
+chain: 值得知道的 → 一眼就显出来 → 显著的；值得注意的
+idea: 一排小房子里，一座高塔特别显眼，顶上星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [110, 470], scale: 0.8}
+  - {type: house, at: [200, 470], scale: 0.8}
+  - {type: house, at: [400, 470], scale: 0.8}
+  - {type: house, at: [490, 470], scale: 0.8}
+  - {type: pillar, at: [300, 330], scale: 2.6}
+  - {type: star, at: [300, 130], r: 24, col: gold}

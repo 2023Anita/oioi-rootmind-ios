@@ -1,0 +1,11 @@
+id: blame
+kind: word
+chain: 一根手指指着对方说都怪你 → 责怪
+idea: 一个人气鼓鼓伸手指着另一个低头的人，中间有打翻的杯子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [180, 356], face: right, mood: angry, hands: {r: [280, 260], l: [150, 400]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: person, name: b, hip: [430, 370], face: left, mood: sad, look: 20, scale: 0.9, feet: {l: [410, 466], r: [450, 466]}}
+  - {type: dashes, pts: [[290, 255], [380, 250]], w: 3, head: 12, col: red}
+  - {type: cup, at: [310, 450], scale: 0.6, ang: 90}
+  - {type: drops, pts: [[350, 460], [370, 465]], scale: 0.25}

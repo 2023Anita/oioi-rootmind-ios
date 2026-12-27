@@ -1,0 +1,11 @@
+id: recommendation
+kind: word
+root: mand
+chain: 郑重托付的话 → 推荐信 → 推荐；建议
+idea: 一封带星章的信从一只手递到另一只手
+items:
+  - {type: hand, at: [150, 340], scale: 1.1, ang: 60}
+  - {type: envelope, at: [300, 280], scale: 1.3}
+  - {type: star, at: [330, 250], r: 18, col: red}
+  - {type: hand, at: [460, 330], scale: 1.1, ang: -60, flip: true}
+  - {type: arrow, pts: [[200, 170], [300, 150], [400, 170]], col: red, w: 5}

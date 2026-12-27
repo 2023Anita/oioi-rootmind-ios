@@ -1,0 +1,13 @@
+id: prompt
+kind: word
+chain: 心脏病发作，马上送去急救 → 迅速的；促使；提示
+idea: 人捂着胸口，旁边的闹钟刚指到整点，救护箱已经递到手边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 366], lean: 15, face: right, mood: strain, hands: {r: [210, 270], l: [190, 275]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: heart_organ, at: [205, 270], scale: 0.3}
+  - {type: clock, at: [450, 150], scale: 0.9}
+  - {type: box, at: [340, 330], size: [80, 60], depth: 16}
+  - {type: line, pts: [[365, 360], [395, 360]], w: 5, col: red}
+  - {type: line, pts: [[380, 345], [380, 375]], w: 5, col: red}
+  - {type: motion, at: [450, 360], ang: 0, n: 3, len: 30, gap: 14}

@@ -1,0 +1,12 @@
+id: quotation
+kind: word
+root: quot
+chain: 引用的话；报出的价 → 引文；报价
+idea: 左边话泡里是一行引文，右边价签挂在箱子上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 60]]}
+  - {type: bubble, at: [180, 220], rx: 110, ry: 70, kind: speech, fill: paper}
+  - {type: line, pts: [[110, 200], [250, 200]], w: 4, col: ink}
+  - {type: line, pts: [[110, 235], [230, 235]], w: 4, col: ink}
+  - {type: box, at: [370, 340], size: [110, 110], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: tag, at: [470, 300], scale: 0.8}

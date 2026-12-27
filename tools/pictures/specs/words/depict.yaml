@@ -1,0 +1,14 @@
+id: depict
+kind: word
+root: pict
+chain: 完全画下来 → 描绘
+idea: 画家看着远处的山，在画架上把它一笔一笔画下来
+items:
+  - {type: mountain, at: [470, 300], scale: 1.4}
+  - {type: sun, at: [480, 150], scale: 0.4}
+  - {type: easel, at: [270, 330], scale: 1.4}
+  - {type: mountain, at: [270, 310], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40]]}
+  - {type: person, name: p, hip: [120, 364], face: right, mood: think, hands: {r: [220, 280]}, feet: {l: [98, 466], r: [142, 466]}, scarf: red}
+  - {type: brush, at: [232, 273], scale: 0.7, ang: 60}
+  - {type: dashes, pts: [[400, 220], [320, 280]], w: 3, head: 12}

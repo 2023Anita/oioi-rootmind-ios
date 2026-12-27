@@ -1,0 +1,12 @@
+id: circulate
+kind: word
+root: circ
+chain: 绕圈传 → 循环；流传
+idea: 一张纸在围成一圈的人之间一个个传下去
+items:
+  - {type: ringshape, at: [300, 320], r: 150}
+  - {type: crowd, at: [300, 160], scale: 0.8, n: 3, rows: 1}
+  - {type: crowd, at: [300, 520], scale: 0.8, n: 3, rows: 1}
+  - {type: paper, at: [300, 320], scale: 0.6}
+  - {type: bold_arrow, pts: [[150, 200], [150, 330]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[450, 440], [450, 300]], width: 12, col: red}

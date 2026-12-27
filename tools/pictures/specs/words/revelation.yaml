@@ -1,0 +1,14 @@
+id: revelation
+kind: word
+root: vel
+chain: 揭开面纱看到的东西 → 揭示；启示
+idea: 人掀开幕布，看见太阳在中间、地球绕着它转，惊得张大嘴
+items:
+  - {type: poly, pts: [[60, 80], [160, 80], [120, 300], [130, 470], [60, 470]], fill: red, opacity: 0.5}
+  - {type: poly, pts: [[540, 80], [440, 80], [480, 300], [470, 470], [540, 470]], fill: red, opacity: 0.5}
+  - {type: line, pts: [[50, 80], [550, 80]], w: 6}
+  - {type: sun, at: [300, 260], scale: 0.8}
+  - {type: orbit, at: [300, 260], rx: 130, ry: 50, a0: 0, a1: 360}
+  - {type: globe, at: [430, 260], scale: 0.3}
+  - {type: person, name: p, hip: [300, 390], face: front, mood: surprise, scale: 0.7, hands: {l: [250, 330], r: [350, 330]}, feet: {l: [285, 466], r: [315, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [60, 540], shadows: [[300, 30]]}

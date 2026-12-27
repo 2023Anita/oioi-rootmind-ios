@@ -1,0 +1,11 @@
+id: drip
+kind: word
+chain: 洞顶的水一滴一滴往下落 → 滴下
+idea: 洞顶垂下尖尖的石笋，水滴一颗颗落到地上的小水洼
+items:
+  - {type: poly, pts: [[40, 40], [560, 40], [560, 120], [40, 120]], fill: ink, opacity: 0.3}
+  - {type: poly, pts: [[200, 120], [240, 120], [220, 240]], fill: ink, opacity: 0.3}
+  - {type: poly, pts: [[340, 120], [390, 120], [366, 280]], fill: ink, opacity: 0.3}
+  - {type: drops, pts: [[220, 290], [220, 360], [366, 320], [366, 400]], scale: 0.35}
+  - {type: wash, pts: [[180, 480], [420, 480], [420, 500], [180, 500]], col: sky, opacity: 0.5}
+  - {type: ground, y: 500, x: [40, 560]}

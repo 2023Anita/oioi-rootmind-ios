@@ -1,0 +1,11 @@
+id: gross
+kind: word
+chain: 把所有数加起来的总额 → 总的；恶心的
+idea: 几小堆硬币被大括号收拢成一大袋
+items:
+  - {type: coin, at: [100, 440], scale: 0.8, stack: 2}
+  - {type: coin, at: [180, 440], scale: 0.8, stack: 3}
+  - {type: coin, at: [260, 440], scale: 0.8, stack: 2}
+  - {type: line, pts: [[80, 360], [170, 330], [280, 360]], w: 5, col: red}
+  - {type: bold_arrow, pts: [[290, 330], [380, 280]], width: 16, col: red}
+  - {type: moneybag, at: [460, 260], scale: 1.6}

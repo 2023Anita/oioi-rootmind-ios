@@ -1,0 +1,15 @@
+id: resign
+kind: word
+root: sign
+chain: 撤回签名 → 交还职位 → 辞职；听任
+idea: 人抱着一箱私人物品走出门，桌后的椅子空了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[60, 380], [220, 380]], w: 7, col: ink}
+  - {type: line, pts: [[76, 382], [76, 468]], w: 5, col: ink}
+  - {type: line, pts: [[204, 382], [204, 468]], w: 5, col: ink}
+  - {type: chair, at: [140, 420], scale: 0.9}
+  - {type: door, at: [420, 190], size: [100, 280], open: 0.8}
+  - {type: person, name: p, hip: [330, 364], face: right, mood: sad, feet: {l: [312.0, 466], r: [348.0, 466]}, hands: {r: [380, 330], l: [372, 340]}, scarf: red}
+  - {type: box, at: [360, 300], size: [60, 50], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: bold_arrow, pts: [[260, 170], [420, 170]], width: 14, col: red}

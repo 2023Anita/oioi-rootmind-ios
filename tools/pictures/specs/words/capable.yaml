@@ -1,0 +1,10 @@
+id: capable
+kind: word
+root: cept
+chain: 能拿得起 → 有能力的
+idea: 人单手轻松举起杠铃，笑着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: happy, hands: {r: [370, 170], l: [240, 330]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: barbell, at: [370, 160], scale: 0.9}
+  - {type: star, at: [460, 120], r: 14, col: gold}

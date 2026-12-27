@@ -1,0 +1,11 @@
+id: hazard
+kind: word
+root: hazard
+chain: 骰子 → 押运气 → 危险；冒险
+idea: 一个人沿着悬崖边走，脚边的骰子正滚向崖下
+items:
+  - {type: poly, pts: [[40, 330], [360, 330], [380, 560], [40, 560]], fill: gold}
+  - {type: person, hip: [250, 226], face: right, mood: surprise, hands: {l: [216, 266], r: [284, 266]}, feet: {l: [230, 330], r: [280, 330]}, scarf: red, look: 30}
+  - {type: die, at: [350, 310], scale: 0.6}
+  - {type: dashes, pts: [[370, 320], [430, 380], [450, 500]], w: 3, head: 12}
+  - {type: water, y: 520, x: [400, 560], rows: 2, col: sky}

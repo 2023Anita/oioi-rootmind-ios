@@ -1,0 +1,10 @@
+id: nail
+kind: word
+chain: 尖头小铁棍 → 被锤进木板 → 钉子；钉
+idea: 锤子砸下，一根钉子钉进木板，钉头处有冲击线
+items:
+  - {type: poly, pts: [[80, 400], [520, 400], [520, 460], [80, 460]], fill: gold}
+  - {type: nail, at: [300, 360], scale: 1.4}
+  - {type: hammer, at: [380, 250], scale: 1.6, ang: -60}
+  - {type: effort, at: [300, 300], r: 30, angles: [-150, -90, -30], len: 16, col: red}
+  - {type: bold_arrow, pts: [[460, 140], [380, 230]], width: 16, col: red}

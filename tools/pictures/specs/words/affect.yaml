@@ -1,0 +1,13 @@
+id: affect
+kind: word
+root: fac
+chain: 对着…做 → 对别人起作用 → 影响
+idea: 手指推倒第一块骨牌，后面一排骨牌跟着倒，红箭头向前
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: hand, at: [110, 330], scale: 1.0, ang: 90}
+  - {type: domino, at: [200, 400], scale: 0.9, ang: 30}
+  - {type: domino, at: [280, 400], scale: 0.9, ang: 15}
+  - {type: domino, at: [360, 400], scale: 0.9}
+  - {type: domino, at: [440, 400], scale: 0.9}
+  - {type: bold_arrow, pts: [[180, 260], [300, 240], [440, 260]], width: 18, col: red}

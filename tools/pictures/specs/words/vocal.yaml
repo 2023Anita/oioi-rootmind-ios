@@ -1,0 +1,10 @@
+id: vocal
+kind: word
+root: voc
+chain: 跟声音有关的 → 发声的；直言的
+idea: 小鸟张嘴唱歌，喉咙里的发声器官发出一串音符
+items:
+  - {type: bird, at: [200, 300], scale: 2.4}
+  - {type: sound, at: [260, 290], ang: 0, span: 60, n: 3, r0: 30, step: 26}
+  - {type: note, at: [400, 220]}
+  - {type: note, at: [470, 320], scale: 0.8}

@@ -1,0 +1,12 @@
+id: creditor
+kind: word
+root: cred
+chain: 相信你而借钱给你的人 → 债权人
+idea: 红围巾的人拿着借条和钱袋，对面的人伸手借钱
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [240, 280], l: [240, 330]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: paper, at: [250, 270], scale: 0.5}
+  - {type: moneybag, at: [260, 340], scale: 0.6}
+  - {type: person, name: p, hip: [430, 358], face: left, mood: calm, hands: {l: [330, 330]}, feet: {l: [404, 466], r: [456, 466]}}
+  - {type: bold_arrow, pts: [[300, 400], [370, 400]], width: 12, col: red}

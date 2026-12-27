@@ -1,0 +1,12 @@
+id: livestock
+kind: word
+chain: 农家养的牛羊 → 家畜
+idea: 篱笆围着的院子里有牛、羊和农夫
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [300, 440], n: 12, gap: 44}
+  - {type: ox, at: [200, 380], scale: 1.2}
+  - {type: sheep, at: [380, 400]}
+  - {type: sheep, at: [470, 410], scale: 0.8}
+  - {type: person, name: p, hip: [90, 381], face: right, mood: happy, scale: 0.8, feet: {l: [72.4, 466], r: [107.6, 466]}, scarf: red, hat: gold}
+  - {type: house, at: [480, 260], scale: 0.6}

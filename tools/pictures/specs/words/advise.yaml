@@ -1,0 +1,12 @@
+id: advise
+kind: word
+root: vis
+chain: 让人看清该怎么走 → 建议；劝告
+idea: 医生指着前方跑步的路，劝病人每天去运动
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [300, 40]]}
+  - {type: person, name: d, hip: [150, 356], face: right, mood: happy, hands: {r: [240, 230]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1}, scarf: red, hair: bun}
+  - {type: person, name: p, hip: [300, 367], face: right, mood: think, scale: 0.9, feet: {l: [280, 466], r: [320, 466]}}
+  - {type: person, name: r, hip: [470, 402], lean: 15, face: right, mood: happy, scale: 0.6, feet: {l: [450, 466], r: [495, 450]}, scarf: red}
+  - {type: motion, at: [420, 380], ang: 180, n: 3, len: 24, gap: 14}
+  - {type: arrow, pts: [[260, 200], [400, 220]], col: red, w: 5}

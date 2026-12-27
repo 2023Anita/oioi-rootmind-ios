@@ -1,0 +1,8 @@
+id: grand
+kind: word
+chain: 几百间屋的宏大宫殿 → 宏伟的；重大的
+idea: 一座宽大的宫殿横满画面，门前一个小小的人仰头看
+items:
+  - {type: temple, at: [300, 280], scale: 3.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 430], face: back, scale: 0.35, feet: {l: [295, 470], r: [305, 470]}, scarf: red}

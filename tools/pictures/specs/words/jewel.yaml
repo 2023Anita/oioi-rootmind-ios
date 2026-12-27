@@ -1,0 +1,10 @@
+id: jewel
+kind: word
+root: jewel
+chain: 宝石 → 宝石；珍宝
+idea: 软垫上放着一颗闪闪发光的大宝石
+items:
+  - {type: box, at: [160, 360], size: [280, 60], depth: 20, faces: {front: red, top: red}, opacity: {front: 0.4, top: 0.4}}
+  - {type: gem, at: [300, 290], scale: 2.0}
+  - {type: star, at: [410, 200], r: 16, col: gold}
+  - {type: star, at: [190, 220], r: 12, col: gold}

@@ -1,0 +1,10 @@
+id: prestige
+kind: word
+chain: 名校门前人人想挤进去 → 威望；声望
+idea: 宏伟的大学建筑上闪着金星，门前排着长队
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [380, 370], scale: 1.4}
+  - {type: star, at: [380, 140], r: 24, col: gold}
+  - {type: crowd, at: [160, 440], n: 4, rows: 1, gap: 40}
+  - {type: arrow, pts: [[60, 500], [260, 500]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: thief
+kind: word
+chain: 蒙着眼罩翻窗偷东西的人 → 小偷
+idea: 戴眼罩的人背着鼓鼓的袋子，正从窗口翻出来
+items:
+  - {type: poly, pts: [[60, 80], [360, 80], [360, 470], [60, 470]], fill: gold}
+  - {type: poly, pts: [[180, 180], [320, 180], [320, 330], [180, 330]], fill: ink}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [340, 330], lean: 30, face: right, mood: calm, hat: ink, hands: {r: [420, 300], l: [310, 220]}, feet: {l: [290, 330], r: [420, 400]}, bend: {l_leg: 1}}
+  - {type: line, pts: [[300, 215], [345, 210]], w: 8}
+  - {type: sack, at: [270, 230], scale: 0.8}
+  - {type: moon, at: [490, 100], scale: 0.5}

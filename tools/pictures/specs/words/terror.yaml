@@ -1,0 +1,12 @@
+id: terror
+kind: word
+root: terror
+chain: 被吓到极点 → 恐惧；恐怖
+idea: 黑夜里狼扑过来，一群村民抱成一团发抖
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 80]]}
+  - {type: moon, at: [480, 100], scale: 0.7}
+  - {type: wolf, at: [430, 420], scale: 1.5, flip: true}
+  - {type: person, name: a, hip: [120, 356], lean: -10, face: right, mood: surprise, hands: {r: [150, 236], l: [140, 240]}, feet: {l: [98, 466], r: [142, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}
+  - {type: person, name: b, hip: [200, 390], face: right, mood: surprise, scale: 0.7, feet: {l: [185, 466], r: [215, 466]}}
+  - {type: effort, at: [130, 220], r: 40, angles: [-160, -120, -90], len: 14}

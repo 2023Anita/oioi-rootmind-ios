@@ -1,0 +1,14 @@
+id: battle
+kind: word
+root: bat
+chain: 一下下地打 → 两军交战 → 战斗
+idea: 两群人各举旗冲向中间，红箭头相撞
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [120, 445], scale: 0.96, n: 3, rows: 1}
+  - {type: crowd, at: [480, 445], scale: 0.96, n: 3, rows: 1}
+  - {type: flag, at: [90, 280], scale: 0.6}
+  - {type: flag, at: [510, 280], scale: 0.6, flip: true}
+  - {type: bold_arrow, pts: [[180, 260], [280, 260]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[420, 260], [320, 260]], width: 16, col: red}
+  - {type: effort, at: [300, 260], r: 30, angles: [-90, 0, 90, 180], len: 14}

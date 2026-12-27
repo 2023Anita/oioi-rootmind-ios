@@ -1,0 +1,16 @@
+id: suspension
+kind: word
+root: pend
+chain: 吊在下面 → 悬挂；暂停
+idea: 吊桥用一根根钢索挂在两座塔下
+items:
+  - {type: water, y: 480, x: [40, 560], rows: 2, col: sky}
+  - {type: line, pts: [[100, 120], [100, 470]], w: 8}
+  - {type: line, pts: [[500, 120], [500, 470]], w: 8}
+  - {type: line, pts: [[100, 120], [300, 360], [500, 120]], w: 4}
+  - {type: line, pts: [[60, 380], [540, 380]], w: 7}
+  - {type: line, pts: [[160, 190], [160, 380]], w: 2}
+  - {type: line, pts: [[230, 280], [230, 380]], w: 2}
+  - {type: line, pts: [[300, 360], [300, 380]], w: 2}
+  - {type: line, pts: [[370, 280], [370, 380]], w: 2}
+  - {type: line, pts: [[440, 190], [440, 380]], w: 2}

@@ -1,0 +1,12 @@
+id: clan
+kind: word
+chain: 同一面旗下的一大家族 → 宗族；家族
+idea: 旗下站着一家老少，都围着同色的格子围巾，族长在前
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flag, at: [300, 120], col: sage}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: sage, beard: true}
+  - {type: person, name: a, hip: [180, 381], face: front, mood: happy, scale: 0.8, feet: {l: [162.4, 466], r: [197.6, 466]}, scarf: sage}
+  - {type: person, name: b, hip: [420, 381], face: front, mood: happy, scale: 0.8, feet: {l: [402.4, 466], r: [437.6, 466]}, scarf: sage}
+  - {type: person, name: c, hip: [100, 402], face: front, mood: calm, scale: 0.6, feet: {l: [86.8, 466], r: [113.2, 466]}, scarf: sage}
+  - {type: person, name: d, hip: [500, 402], face: front, mood: calm, scale: 0.6, feet: {l: [486.8, 466], r: [513.2, 466]}, scarf: sage}

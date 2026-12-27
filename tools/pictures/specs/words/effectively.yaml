@@ -1,0 +1,11 @@
+id: effectively
+kind: word
+root: fac
+chain: 做出结果地 → 真管用 → 有效地；实际上
+idea: 大雨里，人撑着伞，伞下身上一点没湿，打勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: cloud, at: [300, 90], scale: 1.6, rain: true}
+  - {type: person, hip: [300, 360], face: right, mood: happy, hands: {r: [320, 290], l: [300, 330]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: umbrella, at: [320, 200], scale: 1.6}
+  - {type: line, pts: [[450.0, 330], [472.0, 356.0], [516.0, 296.0]], w: 8, col: red, smooth: false}

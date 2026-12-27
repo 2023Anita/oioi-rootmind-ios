@@ -1,0 +1,8 @@
+id: arch
+kind: word
+root: arcus
+chain: 弓起的形状 → 拱门；拱起
+idea: 一座石桥弯成弓形，像一张拉开的弓
+items:
+  - {type: bridge, at: [300, 330], scale: 2.0}
+  - {type: bold_arrow, pts: [[110, 220], [300, 130], [490, 220]], width: 16, col: red}

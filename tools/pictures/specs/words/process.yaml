@@ -1,0 +1,13 @@
+id: process
+kind: word
+root: cede
+chain: 一步步向前走 → 事情的经过 → 过程；处理
+idea: 人踩着三块垫脚石往前走，脚印一路向前
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 440], size: [90, 26], depth: 12}
+  - {type: box, at: [240, 440], size: [90, 26], depth: 12}
+  - {type: box, at: [420, 440], size: [90, 26], depth: 12}
+  - {type: footprints, pts: [[60, 500], [330, 500]], n: 6, scale: 0.6, gap: 8}
+  - {type: person, name: p, hip: [460, 328], face: right, mood: calm, hands: {r: [500, 400]}, feet: {l: [434, 436], r: [486, 436]}, scarf: red}
+  - {type: bold_arrow, pts: [[180, 220], [400, 220]], width: 16, col: red}

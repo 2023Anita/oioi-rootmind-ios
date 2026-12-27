@@ -1,0 +1,10 @@
+id: escape
+kind: word
+chain: 蜥蜴丢下尾巴溜走 → 逃跑；逃脱
+idea: 打开的笼门，人从里面冲出来往外跑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cage, at: [160, 340], scale: 2.0, open: true}
+  - {type: person, name: p, hip: [400, 350], lean: 25, face: right, mood: happy, hands: {r: [470, 280], l: [340, 320]}, feet: {l: [330, 450], r: [450, 466]}, bend: {r_leg: 1}, scarf: red}
+  - {type: motion, at: [300, 330], ang: 180, n: 3, len: 34, gap: 14}
+  - {type: bold_arrow, pts: [[260, 150], [480, 150]], width: 18, col: red}

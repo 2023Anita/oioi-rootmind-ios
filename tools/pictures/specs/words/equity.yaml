@@ -1,0 +1,13 @@
+id: equity
+kind: word
+root: equ
+chain: 平等 → 每人分得一样 → 公平；股本
+idea: 一块饼切成相等的几份，三个人各拿一份
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: bowl, at: [300, 420], scale: 1.4, food: true}
+  - {type: person, hip: [120, 380], face: right, mood: happy, hands: {l: [100, 420], r: [170, 330]}, feet: {l: [90, 486], r: [150, 486]}, scarf: red, scale: 0.8}
+  - {type: person, hip: [480, 380], face: left, mood: happy, hands: {l: [430, 330], r: [500, 420]}, feet: {l: [450, 486], r: [510, 486]}, scale: 0.8}
+  - {type: bread, at: [180, 320], scale: 0.5}
+  - {type: bread, at: [420, 320], scale: 0.5}
+  - {type: bread, at: [300, 330], scale: 0.5}

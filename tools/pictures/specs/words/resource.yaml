@@ -1,0 +1,11 @@
+id: resource
+kind: word
+root: surg
+chain: 一次次往上涌的东西 → 用不完的储备 → 资源
+idea: 人从井里打水，水一直往上涌，旁边掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: well, at: [300, 380], scale: 1.5}
+  - {type: person, name: p, hip: [140, 356], face: right, mood: happy, hands: {r: [250, 300], l: [240, 310]}, feet: {l: [118, 466], r: [162, 466]}, scarf: red}
+  - {type: drops, pts: [[300, 260], [270, 230], [330, 230]], scale: 0.3}
+  - {type: bold_arrow, pts: [[440, 380], [480, 280], [420, 200], [340, 210]], width: 18, col: red}

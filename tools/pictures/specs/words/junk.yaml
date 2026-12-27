@@ -1,0 +1,13 @@
+id: junk
+kind: word
+chain: 破轮旧瓶堆成一堆 → 垃圾；废旧物品
+idea: 地上堆着破轮子、旧瓶、破椅子和满出来的垃圾桶
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wheel, at: [160, 420], scale: 0.8}
+  - {type: b98_drink_glass, at: [250, 448], scale: 0.6, ang: 80}
+  - {type: chair, at: [330, 420], scale: 0.8, ang: 30}
+  - {type: b98_bin, at: [460, 410]}
+  - {type: b98_rag, at: [450, 340], scale: 0.6}
+  - {type: bone, at: [460, 310], scale: 0.4}
+  - {type: cup, at: [380, 455], scale: 0.4, ang: 90}

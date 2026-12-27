@@ -1,0 +1,10 @@
+id: notion
+kind: word
+root: gno
+chain: 认识到的东西 → 脑子里的一个概念 → 概念；想法
+idea: 人托腮思考，头上想法泡里是一个简单的立方体
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: think, hands: {r: [250, 250], l: [190, 400]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: bubble, at: [380, 170], rx: 90, ry: 70, kind: thought, fill: gold, tail: [270, 230]}
+  - {type: box, at: [350, 150], size: [60, 50], depth: 16, faces: {front: gold, top: gold}}

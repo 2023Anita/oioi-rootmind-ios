@@ -1,0 +1,10 @@
+id: management
+kind: word
+root: manu
+chain: 用手驾驭 → 掌控大局 → 管理
+idea: 红围巾的人双手握着船舵，掌握方向
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
+  - {type: helm, at: [350, 280], scale: 1.4}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: calm, hands: {l: [300, 250], r: [310, 300]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: arrow, pts: [[350, 130], [420, 150], [460, 200]], col: red, w: 5}

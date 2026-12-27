@@ -1,0 +1,11 @@
+id: reproductive
+kind: word
+root: duc
+chain: 生殖的 → 生殖的
+idea: 一朵花结出种子，种子落地又长出新芽
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flower, at: [170, 330], scale: 1.6}
+  - {type: dashes, pts: [[220, 260], [300, 300], [360, 440]], w: 3, head: 12}
+  - {type: sprout, at: [420, 460], stage: 1}
+  - {type: ball, at: [360, 455], r: 8, col: gold}

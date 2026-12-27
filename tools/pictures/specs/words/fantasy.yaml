@@ -1,0 +1,12 @@
+id: fantasy
+kind: word
+root: phan
+chain: 在脑中显现 → 幻想
+idea: 人闭眼做梦，思考泡里是城堡、彩虹和会飞的鱼
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: sleep, hands: {l: [180, 240], r: [190, 330]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: bubble, at: [380, 190], rx: 170, ry: 120, kind: thought, tail: [220, 240], fill: gold}
+  - {type: castle, at: [350, 230], scale: 0.6}
+  - {type: rainbow, at: [430, 170], scale: 0.5}
+  - {type: fish, at: [450, 250], scale: 0.5, ang: -20}

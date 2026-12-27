@@ -1,0 +1,10 @@
+id: underlie
+kind: word
+root: lie
+chain: 躺在下面 → 托着上面 → 构成…的基础
+idea: 一座房子下面躺着一块大石基，红色虚线框出这块基础
+items:
+  - {type: house, at: [300, 330], scale: 1.8}
+  - {type: poly, pts: [[120, 330], [480, 330], [500, 440], [100, 440]], fill: gold}
+  - {type: dashes, pts: [[90, 320], [510, 320], [510, 450], [90, 450], [90, 320]], w: 3, col: red}
+  - {type: bold_arrow, pts: [[540, 160], [540, 300]], width: 12, col: red}

@@ -1,0 +1,10 @@
+id: streak
+kind: word
+chain: 一道长长的亮线 → 条纹；连续
+idea: 夜空中一颗流星拖出一条长长的金色光带
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 480], [40, 480]], col: ink, opacity: 0.3}
+  - {type: line, pts: [[80, 100], [300, 250], [480, 380]], w: 14, col: gold}
+  - {type: line, pts: [[80, 100], [300, 250], [480, 380]], w: 4, col: paper}
+  - {type: star, at: [490, 385], r: 20, col: gold}
+  - {type: star_sky, pts: [[150, 300], [420, 120], [520, 220], [250, 420]]}

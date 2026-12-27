@@ -1,0 +1,12 @@
+id: damp
+kind: word
+chain: 阴凉处总是湿漉漉的 → 潮湿的
+idea: 林下阴影里长着蘑菇和青苔，水珠从叶上滴落
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [200, 230], scale: 2.2}
+  - {type: wash, pts: [[60, 470], [520, 470], [500, 440], [80, 440]], col: sage, opacity: 0.6}
+  - {type: b97_mushroom, at: [380, 430], scale: 0.7}
+  - {type: b97_mushroom, at: [450, 445], scale: 0.45}
+  - {type: drops, pts: [[280, 260], [300, 330], [140, 300], [320, 400]], scale: 0.25}
+  - {type: cloud, at: [460, 120], scale: 0.8}

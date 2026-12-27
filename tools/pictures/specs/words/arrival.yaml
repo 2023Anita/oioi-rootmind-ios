@@ -1,0 +1,12 @@
+id: arrival
+kind: word
+root: riv
+chain: 靠岸 → 到达
+idea: 小船靠到岸边，人一步踏上岸，岸上插着旗
+items:
+  - {type: ground, y: 380, x: [320, 560], shadows: []}
+  - {type: water, y: 420, x: [40, 330], rows: 3, col: sky}
+  - {type: boat, at: [200, 380]}
+  - {type: flag, at: [480, 320], scale: 0.7}
+  - {type: person, name: p, hip: [350, 274], face: right, mood: happy, feet: {l: [310, 376], r: [370, 376]}, scarf: red}
+  - {type: bold_arrow, pts: [[80, 220], [260, 220]], width: 16, col: red}

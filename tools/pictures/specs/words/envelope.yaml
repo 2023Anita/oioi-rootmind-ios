@@ -1,0 +1,8 @@
+id: envelope
+kind: word
+chain: 信纸装进去封好 → 信封
+idea: 一只信封半开，露出一角信纸，封口有颗红心
+items:
+  - {type: paper, at: [300, 230], scale: 1.4, ang: -5}
+  - {type: envelope, at: [300, 340], scale: 2.6}
+  - {type: heart, at: [300, 350], r: 20}

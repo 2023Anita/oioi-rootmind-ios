@@ -1,0 +1,12 @@
+id: embrace
+kind: word
+root: brac
+chain: 揽进手臂里 → 拥抱；欣然接受
+idea: 大人张开双臂把跑来的孩子抱进怀里，红箭头向里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 50]]}
+  - {type: person, name: p, hip: [330, 358], face: left, mood: happy, hands: {l: [270, 300], r: [290, 290]}, feet: {l: [304, 466], r: [356, 466]}, scarf: red}
+  - {type: person, name: p, hip: [240, 397], face: right, mood: happy, scale: 0.65, hands: {r: [310, 340]}, feet: {l: [223, 466], r: [257, 466]}}
+  - {type: bold_arrow, pts: [[100, 250], [200, 300]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[500, 250], [400, 290]], width: 14, col: red}
+  - {type: heart, at: [300, 150], r: 20}

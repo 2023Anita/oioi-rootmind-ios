@@ -1,0 +1,11 @@
+id: strike
+kind: word
+root: strike
+chain: 猛地一击 → 打击；罢工；突然想到
+idea: 锤子重重一击砸在钉子上，火星四溅
+items:
+  - {type: ground, y: 430, x: [40, 560], shadows: []}
+  - {type: line, pts: [[100, 430], [500, 430]], w: 14, col: gold}
+  - {type: nail, at: [300, 400], scale: 0.8}
+  - {type: hammer, at: [360, 300], scale: 1.6, ang: -40}
+  - {type: effort, at: [300, 380], r: 40, angles: [-160, -120, -60, -20], len: 18, col: red}

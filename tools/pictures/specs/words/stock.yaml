@@ -1,0 +1,9 @@
+id: stock
+kind: word
+chain: 存着备用的东西 → 库存；股票
+idea: 仓库货架上一箱箱码得满满的，旁边一根起伏的价格线
+items:
+  - {type: blocks, at: [80, 470], size: [60, 50], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [2, 1], [0, 2], [1, 2]], cols: [gold, ink]}
+  - {type: line, pts: [[360, 400], [400, 340], [440, 370], [480, 260], [520, 300]], w: 5, col: red, smooth: false}
+  - {type: coin, at: [450, 450], scale: 0.6, stack: 3}
+  - {type: ground, y: 470, x: [60, 540], shadows: []}

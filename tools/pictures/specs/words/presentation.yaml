@@ -1,0 +1,10 @@
+id: presentation
+kind: word
+root: ess
+chain: 放到面前 → 当众展示 → 展示；陈述
+idea: 人站在白板前指着图表，前面坐着两个听众
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: board, at: [360, 240], scale: 1.6}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {l: [130, 400], r: [270, 230]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: crowd, at: [380, 440], scale: 1.6, n: 3, rows: 1}

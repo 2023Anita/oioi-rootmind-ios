@@ -1,0 +1,10 @@
+id: qualification
+kind: word
+root: fac
+chain: 使具备某种性质 → 达到标准的证明 → 资格
+idea: 人双手接过一张盖红章的证书，开心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: happy, hands: {l: [300, 290], r: [305, 300]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: paper, at: [350, 280], scale: 1.2, lines: 2, seal: true}
+  - {type: star, at: [350, 170], r: 16, col: gold}

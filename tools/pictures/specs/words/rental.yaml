@@ -1,0 +1,12 @@
+id: rental
+kind: word
+root: rend
+chain: 租来用的 → 出租的；租金
+idea: 岸边一排小船，一只船上挂着价签，人递钱租船
+items:
+  - {type: ground, y: 400, x: [40, 300], shadows: [[160, 40]]}
+  - {type: water, y: 430, x: [300, 560], rows: 3, col: sky}
+  - {type: boat, at: [420, 390], scale: 0.7}
+  - {type: tag, at: [470, 290], scale: 0.6}
+  - {type: person, name: p, hip: [160, 294], face: right, mood: happy, feet: {l: [142.0, 396], r: [178.0, 396]}, hands: {r: [240, 270]}, scarf: red}
+  - {type: coin, at: [254, 266], scale: 0.4}

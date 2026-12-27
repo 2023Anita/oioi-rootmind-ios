@@ -1,0 +1,11 @@
+id: radical
+kind: word
+root: radic
+chain: 动到根上 → 从根本改 → 根本的；激进的
+idea: 人用铲子直接挖到大树最深的根
+items:
+  - {type: ground, y: 330, x: [40, 560], shadows: [[400, 60]]}
+  - {type: tree, at: [400, 220], scale: 1.2, roots: true}
+  - {type: person, name: p, hip: [180, 224], face: right, mood: strain, feet: {l: [162.0, 326], r: [198.0, 326]}, hands: {r: [270, 230], l: [262, 250]}, scarf: red}
+  - {type: shovel, at: [320, 330], scale: 1.2, ang: -40}
+  - {type: bold_arrow, pts: [[520, 360], [520, 500]], width: 16, col: red}

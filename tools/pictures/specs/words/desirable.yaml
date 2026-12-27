@@ -1,0 +1,13 @@
+id: desirable
+kind: word
+root: sider
+chain: 让人盼着要的 → 令人向往的
+idea: 橱窗里放着一颗闪亮的宝石，两个人隔着玻璃看得入迷，飘出小红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [250, 40]]}
+  - {type: box, at: [330, 220], size: [200, 200], depth: 18, faces: {front: sky, top: sky}, opacity: {top: 0.35}}
+  - {type: gem, at: [430, 310], scale: 0.8}
+  - {type: person, name: a, hip: [150, 364], face: right, mood: happy, feet: {l: [132.0, 466], r: [168.0, 466]}}
+  - {type: person, name: p, hip: [250, 364], face: right, mood: happy, feet: {l: [232.0, 466], r: [268.0, 466]}, scarf: red}
+  - {type: heart, at: [200, 170], r: 14}
+  - {type: heart, at: [270, 140], r: 12}

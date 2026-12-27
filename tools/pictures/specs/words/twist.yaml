@@ -1,0 +1,10 @@
+id: twist
+kind: word
+chain: 两头往反方向拧 → 扭成麻花 → 扭曲；转折
+idea: 两只手攥着一根绳子两头往相反方向拧，绳子拧成螺旋
+items:
+  - {type: rope, pts: [[150, 300], [450, 300]], thick: 14}
+  - {type: hand, at: [130, 300], scale: 1.0, ang: 90, curl: 0.8}
+  - {type: hand, at: [470, 300], scale: 1.0, ang: -90, flip: true, curl: 0.8}
+  - {type: bold_arrow, pts: [[100, 200], [160, 170], [180, 220]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[500, 400], [440, 430], [420, 380]], width: 14, col: red}

@@ -1,0 +1,10 @@
+id: audio
+kind: word
+root: aud
+chain: 听到的 → 声音信号 → 音频
+idea: 喇叭里飘出音符，传进一只大耳朵
+items:
+  - {type: megaphone, at: [150, 300], scale: 1.6}
+  - {type: sound, at: [230, 300], ang: 0, span: 70, n: 3, r0: 30, step: 30}
+  - {type: note, at: [330, 210], scale: 0.7}
+  - {type: ear, at: [450, 300], scale: 1.6}

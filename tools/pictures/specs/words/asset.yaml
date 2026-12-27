@@ -1,0 +1,11 @@
+id: asset
+kind: word
+chain: 手里攥着值钱的东西 → 资产；有利条件
+idea: 人抱着一个装满金币的钱袋，旁边还有宝石和房子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [230, 356], face: right, mood: happy, hands: {r: [290, 300], l: [280, 310]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: moneybag, at: [300, 300], scale: 1.0}
+  - {type: gem, at: [420, 430], scale: 0.7}
+  - {type: house, at: [470, 340], scale: 0.6}
+  - {type: coin, at: [380, 450], scale: 0.7, stack: 4}

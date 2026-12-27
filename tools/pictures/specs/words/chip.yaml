@@ -1,0 +1,12 @@
+id: chip
+kind: word
+chain: 从石头上敲下一小片 → 碎片；切下
+idea: 手握石块敲另一块石头，敲下的小石片飞出去
+items:
+  - {type: stone, at: [320, 380], r: 70, col: gold}
+  - {type: stone, at: [220, 230], r: 34, col: ink}
+  - {type: hand, at: [180, 200], scale: 0.9, ang: 60, curl: 0.7}
+  - {type: poly, pts: [[420, 300], [450, 290], [440, 320]], fill: gold}
+  - {type: poly, pts: [[450, 350], [480, 345], [470, 370]], fill: gold}
+  - {type: motion, at: [400, 320], ang: 0, n: 3, len: 24, gap: 12}
+  - {type: effort, at: [270, 300], r: 30, angles: [-60, -30, 0], len: 12, col: red}

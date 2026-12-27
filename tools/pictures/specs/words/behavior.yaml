@@ -1,0 +1,11 @@
+id: behavior
+kind: word
+chain: 动物平时怎么做 → 行为；举止
+idea: 研究者躲在树后用望远镜观察一群动物怎么互相梳毛
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40], [420, 120]]}
+  - {type: telescope, at: [200, 390]}
+  - {type: person, name: p, hip: [110, 356], face: right, mood: think, hands: {r: [170, 350]}, feet: {l: [88, 466], r: [132, 466]}, scarf: red}
+  - {type: ox, at: [380, 410], scale: 0.8}
+  - {type: ox, at: [480, 410], scale: 0.7, flip: true}
+  - {type: heart, at: [430, 330], r: 14}

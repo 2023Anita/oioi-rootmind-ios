@@ -1,0 +1,9 @@
+id: productivity
+kind: word
+root: duc
+chain: 产出的快慢 → 生产率
+idea: 一只钟走一小格，旁边就冒出一排箱子
+items:
+  - {type: clock, at: [150, 250], scale: 1.2}
+  - {type: bold_arrow, pts: [[240, 250], [310, 250]], width: 12, col: red}
+  - {type: blocks, at: [330, 470], size: [60, 50], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [1, 2]], cols: [gold]}

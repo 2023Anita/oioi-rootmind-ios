@@ -1,0 +1,13 @@
+id: cemetery
+kind: word
+chain: 一排排墓碑的山坡 → 墓地
+idea: 山坡上一排排墓碑，旁边一棵老树，几朵小花
+items:
+  - {type: poly, pts: [[40, 420], [300, 300], [560, 380], [560, 560], [40, 560]], fill: sage}
+  - {type: tombstone, at: [180, 390], scale: 0.8}
+  - {type: tombstone, at: [300, 350], scale: 0.8}
+  - {type: tombstone, at: [420, 380], scale: 0.8}
+  - {type: tombstone, at: [240, 470], scale: 0.8}
+  - {type: tombstone, at: [380, 470], scale: 0.8}
+  - {type: tree, at: [490, 250], scale: 1.2}
+  - {type: flower, at: [150, 470], scale: 0.4}

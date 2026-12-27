@@ -1,0 +1,11 @@
+id: participant
+kind: word
+root: cept
+chain: 拿到一份的人 → 参与者
+idea: 一块大面包掰开，几个人各拿一块
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bread, at: [300, 300], scale: 1.2, broken: true}
+  - {type: person, name: p, hip: [140, 358], face: right, mood: calm, hands: {r: [240, 300]}, feet: {l: [114, 466], r: [166, 466]}, scarf: red}
+  - {type: person, name: p, hip: [460, 358], face: left, mood: calm, hands: {l: [370, 300]}, feet: {l: [434, 466], r: [486, 466]}}
+  - {type: person, name: p, hip: [300, 392], face: front, mood: calm, scale: 0.7, hands: {r: [320, 330]}, feet: {l: [282, 466], r: [318, 466]}}

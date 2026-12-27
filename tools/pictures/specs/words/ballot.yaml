@@ -1,0 +1,8 @@
+id: ballot
+kind: word
+chain: 在纸上偷偷做记号 → 投进箱子 → 选票；投票
+idea: 一只手把折好的选票塞进投票箱的投口
+items:
+  - {type: ballot, at: [300, 360], scale: 2.2}
+  - {type: hand, at: [300, 130], scale: 1.0, ang: 180, curl: 0.4}
+  - {type: bold_arrow, pts: [[420, 120], [420, 240]], width: 16, col: red}

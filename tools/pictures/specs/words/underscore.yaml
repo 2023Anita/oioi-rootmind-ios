@@ -1,0 +1,13 @@
+id: underscore
+kind: word
+chain: 在要紧那行下面划线 → 强调
+idea: 纸上一行行线，其中一行下面被笔划了两道红线
+items:
+  - {type: paper, at: [300, 300], scale: 3.6, lines: 0}
+  - {type: line, pts: [[180, 200], [420, 200]], w: 4}
+  - {type: line, pts: [[180, 260], [420, 260]], w: 6}
+  - {type: line, pts: [[180, 340], [420, 340]], w: 4}
+  - {type: line, pts: [[180, 400], [380, 400]], w: 4}
+  - {type: line, pts: [[176, 280], [424, 278]], w: 5, col: red}
+  - {type: line, pts: [[176, 292], [424, 290]], w: 5, col: red}
+  - {type: pen, at: [460, 290], scale: 0.8, ang: 60}

@@ -1,0 +1,12 @@
+id: continually
+kind: word
+root: tain
+chain: 一直不断地 → 一次又一次 → 不断地
+idea: 河水一圈圈冲刷河岸，岸边被一点点冲走，一串箭头一个接一个
+items:
+  - {type: poly, pts: [[40, 200], [300, 200], [260, 300], [300, 380], [240, 520], [40, 520]], fill: gold, opacity: 0.6}
+  - {type: wash, pts: [[300, 200], [534, 200], [534, 500], [240, 500], [300, 380], [260, 300]], col: sky, opacity: 0.35}
+  - {type: arrow, pts: [[480, 240], [320, 240]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 330], [300, 330]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 420], [300, 430]], col: red, w: 5}
+  - {type: drops, pts: [[300, 280], [290, 380]], scale: 0.3}

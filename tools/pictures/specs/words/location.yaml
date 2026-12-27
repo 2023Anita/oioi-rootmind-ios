@@ -1,0 +1,10 @@
+id: location
+kind: word
+root: loc
+chain: 放的地方 → 在地图上的点 → 位置
+idea: 地图上一枚红色定位针，扎在一个十字路口
+items:
+  - {type: paper, at: [300, 300], scale: 4.0, lines: 0}
+  - {type: line, pts: [[140, 300], [460, 300]], w: 6, col: sky}
+  - {type: line, pts: [[300, 140], [300, 460]], w: 6, col: sky}
+  - {type: pin, at: [300, 260], scale: 1.4}

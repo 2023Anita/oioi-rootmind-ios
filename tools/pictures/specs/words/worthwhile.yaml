@@ -1,0 +1,8 @@
+id: worthwhile
+kind: word
+chain: 花了时间和力气 → 换回更多 → 值得的
+idea: 天平一边是沙漏，另一边是更沉的奖杯和心，天平往收获那边倾
+items:
+  - {type: scale, at: [300, 150], arm: 170, tilt: 18, height: 300, left: {type: hourglass, scale: 0.6, false: [0, -40]}, right: {type: trophy, scale: 0.8, false: [0, -50]}}
+  - {type: heart, at: [470, 420], r: 26}
+  - {type: star, at: [520, 120], r: 16, col: gold}

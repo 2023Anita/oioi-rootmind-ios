@@ -1,0 +1,10 @@
+id: mission
+kind: word
+root: mit
+chain: 被派出去 → 要去办的事 → 使命；任务
+idea: 一架纸飞机沿着长长的虚线飞向远处山顶的红旗
+items:
+  - {type: mountain, at: [460, 420], scale: 1.6, flag: true}
+  - {type: hand, at: [110, 440], scale: 1.0, ang: 40}
+  - {type: dashes, pts: [[170, 360], [260, 240], [360, 190], [440, 200]], w: 3, head: 12}
+  - {type: paper_plane, at: [220, 290], ang: -40}

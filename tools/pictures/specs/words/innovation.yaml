@@ -1,0 +1,12 @@
+id: innovation
+kind: word
+root: nov
+chain: 使变新 → 创新
+idea: 红围巾的人头上灯泡亮起，正在把旧轮子改成带齿轮的新轮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {r: [270, 340]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: bulb, at: [180, 140], scale: 0.6, 'on': true}
+  - {type: wheel, at: [330, 380], scale: 0.9}
+  - {type: gear, at: [450, 360]}
+  - {type: arrow, pts: [[380, 300], [420, 300]], col: red, w: 5}

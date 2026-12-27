@@ -1,0 +1,12 @@
+id: spray
+kind: word
+chain: 水从小孔里喷成细雾 → 喷雾；喷洒
+idea: 人举着水管对果树一喷，细小水珠扇形散开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [140, 360], face: right, mood: happy, hands: {r: [220, 290], l: [200, 300]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
+  - {type: rope, pts: [[200, 300], [120, 440], [60, 460]], thick: 5, col: sage}
+  - {type: tree, at: [440, 290], scale: 1.6, fruit: [[-20, -30], [20, -20], [0, -50]]}
+  - {type: drops, pts: [[280, 250], [300, 290], [320, 230], [340, 270], [360, 310], [300, 210], [380, 240], [350, 200]], scale: 0.12}
+  - {type: dashes, pts: [[230, 285], [380, 200]], w: 2, col: sky}
+  - {type: dashes, pts: [[230, 290], [390, 320]], w: 2, col: sky}

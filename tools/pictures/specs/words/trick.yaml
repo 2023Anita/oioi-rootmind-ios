@@ -1,0 +1,12 @@
+id: trick
+kind: word
+chain: 杜鹃把蛋偷偷放进别人窝 → 诡计；把戏
+idea: 一个窝里三颗小蛋和一颗大蛋，旁边的鸟偷偷溜走
+items:
+  - {type: bowl, at: [250, 380], scale: 2.0}
+  - {type: egg, at: [200, 340], scale: 0.5}
+  - {type: egg, at: [250, 345], scale: 0.5}
+  - {type: egg, at: [310, 330], scale: 0.9}
+  - {type: bird, at: [450, 180], scale: 1.6}
+  - {type: dashes, pts: [[330, 300], [430, 200]], w: 3, head: 12, col: red}
+  - {type: star, at: [310, 260], r: 12, col: red}

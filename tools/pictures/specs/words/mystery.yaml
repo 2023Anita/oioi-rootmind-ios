@@ -1,0 +1,11 @@
+id: mystery
+kind: word
+root: myst
+chain: 秘密的仪式 → 不让外人知道 → 谜；神秘的事
+idea: 夜里一扇紧锁的门，旁边点着蜡烛，门缝透出光
+items:
+  - {type: moon, at: [470, 110], scale: 0.6}
+  - {type: door, at: [220, 170], size: [160, 300], open: 0.0}
+  - {type: lock, at: [300, 330], scale: 0.6}
+  - {type: candle, at: [450, 400], glow: true}
+  - {type: ground, y: 470, x: [40, 560]}

@@ -1,0 +1,14 @@
+id: opposite
+kind: word
+root: pos
+chain: 放在对面 → 方向正相反 → 相反的；对面
+idea: 桌子两头各放一个罐子，两支红箭头背对背指向相反两边
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[140, 380], [460, 380]], w: 7, col: ink}
+  - {type: line, pts: [[156, 382], [156, 468]], w: 5, col: ink}
+  - {type: line, pts: [[444, 382], [444, 468]], w: 5, col: ink}
+  - {type: pot, at: [175, 340], scale: 0.6, col: gold}
+  - {type: pot, at: [425, 340], scale: 0.6, col: gold}
+  - {type: bold_arrow, pts: [[290, 220], [110, 220]], width: 20, col: red}
+  - {type: bold_arrow, pts: [[310, 220], [490, 220]], width: 20, col: red}

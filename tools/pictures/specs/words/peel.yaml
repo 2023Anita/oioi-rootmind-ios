@@ -1,0 +1,10 @@
+id: peel
+kind: word
+chain: 把外面那层剥下来 → 剥皮；果皮
+idea: 一只手把橙子皮一圈圈剥下来，果皮垂成长条
+items:
+  - {type: ball, at: [300, 260], r: 80, col: gold}
+  - {type: orbit, at: [300, 260], rx: 80, ry: 30, a0: 0, a1: 180}
+  - {type: hand, at: [420, 180], scale: 1.0, ang: -60, flip: true, curl: 0.6}
+  - {type: line, pts: [[370, 300], [400, 360], [360, 420], [400, 480]], w: 20, col: red}
+  - {type: dashes, pts: [[160, 300], [160, 440]], w: 3, head: 12, col: red}

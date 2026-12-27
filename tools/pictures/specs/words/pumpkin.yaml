@@ -1,0 +1,9 @@
+id: pumpkin
+kind: word
+chain: 橙色大圆瓜 → 南瓜
+idea: 地里一个大南瓜连着弯弯的瓜藤和叶子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_pumpkin, at: [300, 380], scale: 2.4}
+  - {type: line, pts: [[340, 280], [420, 260], [480, 300], [540, 280]], w: 4, col: sage}
+  - {type: b98_leaf, at: [470, 250], scale: 0.6, col: sage}

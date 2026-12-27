@@ -1,0 +1,11 @@
+id: elegant
+kind: word
+root: lect
+chain: 精挑细选出来 → 一举一动讲究 → 优雅的；简洁的
+idea: 盘发女子穿长裙，手托茶杯，身姿笔直优美
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: right, mood: happy, hands: {r: [380, 280], l: [270, 330]}, feet: {l: [270, 466], r: [330, 466]}, hair: bun, dress: red}
+  - {type: cup, at: [395, 268], scale: 0.5}
+  - {type: star, at: [470, 180], r: 14, col: gold}
+  - {type: star, at: [180, 190], r: 10, col: gold}

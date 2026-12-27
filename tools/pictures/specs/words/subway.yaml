@@ -1,0 +1,18 @@
+id: subway
+kind: word
+chain: 城市地底下跑的列车 → 地铁
+idea: 地面上有楼和行人，地下隧道里一列车在跑
+items:
+  - {type: city, at: [300, 210], scale: 1.2}
+  - {type: ground, y: 270, x: [40, 560]}
+  - {type: poly, pts: [[40, 340], [560, 340], [560, 470], [40, 470]], fill: ink, opacity: 0.15}
+  - {type: poly, pts: [[80, 360], [200, 360], [200, 440], [80, 440]], fill: gold}
+  - {type: poly, pts: [[210, 360], [330, 360], [330, 440], [210, 440]], fill: gold}
+  - {type: poly, pts: [[340, 360], [460, 360], [460, 440], [340, 440]], fill: gold}
+  - {type: wheel, at: [100, 450], scale: 0.18}
+  - {type: wheel, at: [160, 450], scale: 0.18}
+  - {type: wheel, at: [220, 450], scale: 0.18}
+  - {type: wheel, at: [280, 450], scale: 0.18}
+  - {type: wheel, at: [340, 450], scale: 0.18}
+  - {type: wheel, at: [400, 450], scale: 0.18}
+  - {type: motion, at: [60, 400], ang: 180, n: 3, len: 30, gap: 14}

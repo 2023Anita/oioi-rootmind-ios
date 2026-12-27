@@ -1,0 +1,11 @@
+id: aggression
+kind: word
+root: grad
+chain: 冲着走过去 → 主动进犯 → 攻击；侵略
+idea: 一只狼朝一只羊扑过去，红箭头冲向羊
+items:
+  - {type: ground, y: 440, x: [40, 560], shadows: []}
+  - {type: wolf, at: [200, 370], scale: 1.6}
+  - {type: sheep, at: [450, 390], scale: 1.2}
+  - {type: bold_arrow, pts: [[150, 250], [300, 230], [400, 280]], width: 18, col: red}
+  - {type: motion, at: [80, 360], ang: 180, n: 3, len: 30, gap: 14}

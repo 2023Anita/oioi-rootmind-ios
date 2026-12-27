@@ -1,0 +1,10 @@
+id: overcome
+kind: word
+root: come
+chain: 越过来 → 克服
+idea: 人一跃翻过挡在路上的大石头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [300, 420], r: 60}
+  - {type: person, name: p, hip: [300, 270], lean: 20, face: right, mood: strain, hands: {r: [380, 220], l: [240, 220]}, feet: {l: [240, 330], r: [360, 320]}, scarf: red}
+  - {type: bold_arrow, pts: [[130, 380], [300, 180], [470, 380]], width: 16, col: red}

@@ -1,0 +1,11 @@
+id: shade
+kind: word
+chain: 大树下一片凉快的阴影 → 阴凉处；色调
+idea: 烈日下大树投下一片深色阴影，人和小苗在阴影里
+items:
+  - {type: sun, at: [480, 100], scale: 1.0}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wash, pts: [[60, 470], [320, 470], [300, 440], [80, 440]], col: ink, opacity: 0.35}
+  - {type: tree, at: [260, 250], scale: 2.4}
+  - {type: sprout, at: [120, 440], scale: 0.6, stage: 2}
+  - {type: person, name: p, hip: [180, 420], face: right, mood: happy, scale: 0.7, feet: {l: [140, 466], r: [220, 466]}, bend: {l_leg: -1}, scarf: red}

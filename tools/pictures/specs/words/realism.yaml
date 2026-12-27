@@ -1,0 +1,12 @@
+id: realism
+kind: word
+root: real
+chain: 照真实的样子画 → 现实主义
+idea: 画家对着眼前的一棵树，在画布上一笔一笔照着画
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[460, 60]]}
+  - {type: tree, at: [470, 340], scale: 1.2}
+  - {type: easel, at: [300, 380], scale: 1.2, picture: false}
+  - {type: tree, at: [300, 348], scale: 0.35}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: think, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [250, 320]}, scarf: red}
+  - {type: brush, at: [262, 312], scale: 0.5, ang: 60}

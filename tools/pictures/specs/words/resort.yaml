@@ -1,0 +1,11 @@
+id: resort
+kind: word
+chain: 海边度假村里晒太阳的人 → 度假胜地；手段
+idea: 沙滩上一把遮阳伞，人躺在躺椅上，旁边有棕榈树
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 2, col: sky}
+  - {type: poly, pts: [[40, 450], [560, 430], [560, 560], [40, 560]], fill: gold}
+  - {type: b96_palm, at: [480, 330], scale: 1.4}
+  - {type: umbrella, at: [250, 330], scale: 1.6}
+  - {type: person, name: p, hip: [250, 440], lean: 80, face: right, mood: happy, scale: 0.7, feet: {l: [180, 455], r: [180, 450]}, hands: {l: [300, 420], r: [290, 410]}, scarf: red}
+  - {type: sun, at: [120, 110], scale: 0.8}

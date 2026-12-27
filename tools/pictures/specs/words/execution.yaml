@@ -1,0 +1,12 @@
+id: execution
+kind: word
+root: sequ
+chain: 照计划做完 → 执行；处决
+idea: 左边一张房子的图纸，右边房子已照图建好，中间红箭头，旁边一个红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: paper, at: [130, 300], scale: 1.4, lines: 0}
+  - {type: house, at: [130, 330], scale: 0.5}
+  - {type: house, at: [420, 470], scale: 1.4}
+  - {type: bold_arrow, pts: [[220, 300], [310, 300]], width: 16, col: red}
+  - {type: line, pts: [[480, 150], [500, 170], [540, 120]], w: 7, col: red}

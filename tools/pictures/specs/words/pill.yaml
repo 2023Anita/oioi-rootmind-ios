@@ -1,0 +1,9 @@
+id: pill
+kind: word
+chain: 一粒小小的药片 → 药片
+idea: 手掌心里托着两粒胶囊药片，旁边药瓶
+items:
+  - {type: hand, at: [260, 360], scale: 1.8, ang: 0, spread: 1.0}
+  - {type: b96_pill, at: [240, 300], scale: 1.4, ang: 20}
+  - {type: b96_pill, at: [300, 320], scale: 1.2, ang: -30}
+  - {type: bottle, at: [460, 300], scale: 1.0}

@@ -1,0 +1,13 @@
+id: literature
+kind: word
+root: liter
+chain: 文字作品 → 文学；文献
+idea: 书架上一排书，一支羽毛笔插在墨水瓶里
+items:
+  - {type: box, at: [80, 420], size: [440, 20], depth: 10, faces: {front: gold, top: gold}}
+  - {type: poly, pts: [[100, 420], [100, 240], [150, 240], [150, 420]], fill: red}
+  - {type: poly, pts: [[160, 420], [160, 220], [210, 220], [210, 420]], fill: sky}
+  - {type: poly, pts: [[220, 420], [220, 250], [260, 250], [260, 420]], fill: gold}
+  - {type: poly, pts: [[270, 420], [270, 230], [320, 230], [320, 420]], fill: sage}
+  - {type: bottle, at: [430, 380], scale: 0.8}
+  - {type: pen, at: [440, 300], scale: 1.2, ang: 10}

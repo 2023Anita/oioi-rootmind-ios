@@ -1,0 +1,15 @@
+id: storage
+kind: word
+chain: 把粮食存进干燥的仓里 → 储存
+idea: 一个大仓房里堆满粮袋，人正往里扛一袋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[260, 470], [260, 200], [400, 120], [540, 200], [540, 470]], fill: gold, opacity: 0.4}
+  - {type: line, pts: [[260, 470], [260, 200], [400, 120], [540, 200], [540, 470]], w: 5, smooth: false}
+  - {type: sack, at: [330, 420], scale: 0.7}
+  - {type: sack, at: [400, 420], scale: 0.7}
+  - {type: sack, at: [470, 420], scale: 0.7}
+  - {type: sack, at: [365, 350], scale: 0.7}
+  - {type: sack, at: [435, 350], scale: 0.7}
+  - {type: person, name: p, hip: [150, 366], lean: 20, face: right, mood: strain, hands: {r: [180, 270], l: [150, 270]}, feet: {l: [120, 466], r: [190, 466]}, scarf: red}
+  - {type: sack, at: [160, 230], scale: 0.7}

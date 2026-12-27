@@ -1,0 +1,13 @@
+id: universe
+kind: word
+root: vert
+chain: 万物转成一个整体 → 宇宙
+idea: 星星和行星都围着同一个中心旋转，合成一个整体
+items:
+  - {type: ball, at: [300, 300], r: 20, col: red}
+  - {type: orbit, at: [300, 300], rx: 120, ry: 60, a0: 0, a1: 360}
+  - {type: orbit, at: [300, 300], rx: 220, ry: 120, a0: 0, a1: 360}
+  - {type: ball, at: [420, 300], r: 12, col: sky}
+  - {type: ball, at: [160, 220], r: 16, col: gold}
+  - {type: star_sky, pts: [[80, 100], [520, 110], [100, 500], [500, 490], [300, 80]], r: 9}
+  - {type: arrow, pts: [[420, 200], [360, 180]], col: red, w: 5}

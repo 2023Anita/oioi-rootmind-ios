@@ -1,0 +1,13 @@
+id: rocky
+kind: word
+chain: 满地都是石头 → 多岩石的；不稳定的
+idea: 一颗星球表面布满大小石块，远处还有石山
+items:
+  - {type: poly, pts: [[40, 360], [560, 340], [560, 540], [40, 540]], fill: gold, opacity: 0.3}
+  - {type: stone, at: [140, 400], r: 40}
+  - {type: stone, at: [300, 430], r: 60}
+  - {type: stone, at: [460, 390], r: 36}
+  - {type: stone, at: [220, 500], r: 24}
+  - {type: stone, at: [420, 490], r: 30}
+  - {type: mountain, at: [300, 280], scale: 1.4}
+  - {type: star_sky, pts: [[100, 100], [460, 120]]}

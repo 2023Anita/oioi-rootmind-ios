@@ -1,0 +1,11 @@
+id: stem
+kind: word
+chain: 植物中间往上送水的茎 → 茎；源于；阻止
+idea: 一株花的茎被描成红色，里面的水滴一路往上走
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: flower, at: [300, 150], scale: 1.4}
+  - {type: line, pts: [[300, 480], [300, 200]], w: 10, col: sage}
+  - {type: dashes, pts: [[300, 470], [300, 220]], w: 3, head: 14, col: red}
+  - {type: drops, pts: [[300, 400], [300, 320]], scale: 0.2}
+  - {type: poly, pts: [[300, 360], [380, 320], [340, 370]], fill: sage}

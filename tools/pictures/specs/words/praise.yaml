@@ -1,0 +1,13 @@
+id: praise
+kind: word
+root: preci
+chain: 给出高价 → 当众夸好 → 赞扬
+idea: 人举起双手为对面捧奖杯的人喝彩，周围小星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [430, 40]]}
+  - {type: person, name: a, hip: [430, 364], face: left, mood: happy, feet: {l: [412.0, 466], r: [448.0, 466]}, hands: {l: [380, 200], r: [470, 350]}}
+  - {type: trophy, at: [372, 170], scale: 0.6}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: happy, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {l: [130, 190], r: [200, 180]}, scarf: red}
+  - {type: sound, at: [220, 180], ang: 0, span: 60, n: 3}
+  - {type: star, at: [300, 150], r: 14, col: gold}
+  - {type: star, at: [480, 130], r: 14, col: gold}

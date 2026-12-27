@@ -1,0 +1,10 @@
+id: log
+kind: word
+chain: 一根原木；船长每天记的航海日志 → 原木；日志；记录
+idea: 船长在一本日志上写字，桌边放着一段原木和指南针
+items:
+  - {type: log, at: [150, 420], scale: 1.6}
+  - {type: book, at: [340, 300], scale: 1.4}
+  - {type: pen, at: [420, 260], scale: 0.9, ang: 30}
+  - {type: helm, at: [470, 120], scale: 0.8}
+  - {type: clock, at: [160, 160], scale: 0.7}

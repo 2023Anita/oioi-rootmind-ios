@@ -1,0 +1,16 @@
+id: warehouse
+kind: word
+chain: 一排排高架上堆满货 → 仓库
+idea: 大屋顶下一排排高货架堆满纸箱，一辆小推车运着货
+items:
+  - {type: line, pts: [[40, 140], [300, 60], [560, 140]], w: 5, smooth: false}
+  - {type: line, pts: [[60, 140], [60, 470]], w: 5}
+  - {type: line, pts: [[540, 140], [540, 470]], w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [100, 300], size: [50, 40], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [2, 1]], cols: [gold]}
+  - {type: blocks, at: [100, 440], size: [50, 40], cells: [[0, 0], [1, 0], [2, 0], [1, 1], [2, 1]], cols: [gold]}
+  - {type: line, pts: [[90, 300], [260, 300]], w: 4}
+  - {type: line, pts: [[90, 440], [260, 440]], w: 4}
+  - {type: blocks, at: [340, 300], size: [50, 40], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1]], cols: [gold]}
+  - {type: line, pts: [[330, 300], [500, 300]], w: 4}
+  - {type: cart, at: [400, 410], size: [80, 50], col: gold}

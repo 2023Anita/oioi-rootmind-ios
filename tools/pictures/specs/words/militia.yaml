@@ -1,0 +1,12 @@
+id: militia
+kind: word
+root: milit
+chain: 老百姓当兵 → 民兵
+idea: 村舍前，拿着锄头和铲子的村民排成一排守卫
+items:
+  - {type: house, at: [470, 470], scale: 1.2}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [130, 364], face: right, mood: calm, hands: {r: [170, 320]}, feet: {l: [108, 466], r: [152, 466]}}
+  - {type: hoe, at: [170, 376], scale: 1.4}
+  - {type: person, name: p, hip: [260, 364], face: right, mood: calm, hands: {r: [300, 320]}, feet: {l: [238, 466], r: [282, 466]}, scarf: red}
+  - {type: shovel, at: [300, 398], scale: 1.3}

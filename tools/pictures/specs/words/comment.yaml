@@ -1,0 +1,10 @@
+id: comment
+kind: word
+root: ment
+chain: 用心想出来的话 → 说出看法 → 评论
+idea: 人看着墙上的画，对着画说出一串话泡
+items:
+  - {type: easel, at: [420, 340], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: think, hands: {l: [200, 330], r: [220, 250]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: bubble, at: [260, 150], rx: 90, ry: 52, kind: speech, tail: [210, 220], fill: gold, dots: [[230, 150], [260, 150], [290, 150]]}

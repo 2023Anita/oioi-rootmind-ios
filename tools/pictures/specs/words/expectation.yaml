@@ -1,0 +1,12 @@
+id: expectation
+kind: word
+root: spect
+chain: 往外张望 → 盼着来 → 期望；预期
+idea: 人站在门口伸长脖子往路上望，等着远处来的信
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: door, at: [60, 190], size: [110, 280], open: 0.7}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, lean: 14, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [280, 230]}, scarf: red, look: -10}
+  - {type: envelope, at: [470, 200], scale: 0.6}
+  - {type: dashes, pts: [[300, 230], [430, 210]], w: 3, col: red, head: 14}
+  - {type: motion, at: [520, 200], ang: 0, n: 3, len: 30, gap: 14}

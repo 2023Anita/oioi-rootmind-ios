@@ -1,0 +1,8 @@
+id: global
+kind: word
+chain: 整个地球的 → 全球的
+idea: 一个地球上画着一根温度计，箭头绕地球转一圈
+items:
+  - {type: globe, at: [300, 300], scale: 2.4}
+  - {type: orbit, at: [300, 300], rx: 200, ry: 70, a0: 0, a1: 330}
+  - {type: thermometer, at: [480, 160], scale: 0.9, level: 0.8}

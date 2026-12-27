@@ -1,0 +1,9 @@
+id: bean
+kind: word
+chain: 豆荚剥开一颗颗豆子 → 豆
+idea: 一个裂开的豆荚里排着几颗豆子，旁边散落几颗
+items:
+  - {type: b96_pod, at: [300, 280], scale: 3.0}
+  - {type: ball, at: [200, 440], r: 22, col: gold}
+  - {type: ball, at: [280, 460], r: 22, col: gold}
+  - {type: ball, at: [380, 440], r: 22, col: gold}

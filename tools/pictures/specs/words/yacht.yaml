@@ -1,0 +1,9 @@
+id: yacht
+kind: word
+chain: 有钱人出海玩的漂亮帆船 → 游艇
+idea: 一艘白色大帆船在阳光下的海面上航行，甲板上有人举杯
+items:
+  - {type: sun, at: [480, 100], scale: 0.7}
+  - {type: water, y: 420, x: [40, 560], rows: 4, col: sky}
+  - {type: boat, at: [290, 330], scale: 2.4}
+  - {type: cup, at: [380, 330], scale: 0.3}

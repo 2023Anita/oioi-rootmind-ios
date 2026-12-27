@@ -1,0 +1,14 @@
+id: video
+kind: word
+root: vis
+chain: 我看见 → 录下来看的影像 → 视频
+idea: 一台三脚架上的摄像机对着夜里的熊在录
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 80]]}
+  - {type: moon, at: [480, 100], scale: 0.6}
+  - {type: poly, pts: [[100, 220], [200, 220], [200, 280], [100, 280]], fill: ink, opacity: 0.6}
+  - {type: ringshape, at: [210, 250], r: 16, fill: sky, opacity: 0.8}
+  - {type: line, pts: [[150, 280], [110, 466]], w: 4}
+  - {type: line, pts: [[150, 280], [190, 466]], w: 4}
+  - {type: sight, from: [220, 250], to: [420, 380], spread: 40, opacity: 0.2}
+  - {type: ox, at: [420, 400], col: ink}

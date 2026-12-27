@@ -1,0 +1,10 @@
+id: dumb
+kind: word
+chain: 嘴被封住说不出话 → 哑的；愚蠢的
+idea: 人嘴上贴着打叉的胶布，比着手势却说不出话
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: sad, hands: {l: [240, 280], r: [360, 280]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: line, pts: [[282, 236], [318, 252]], w: 7, col: gold}
+  - {type: line, pts: [[282, 252], [318, 236]], w: 7, col: gold}
+  - {type: bubble, at: [450, 140], rx: 60, ry: 40, kind: speech, tail: [340, 220]}

@@ -1,0 +1,12 @@
+id: sack
+kind: word
+chain: 粗布缝的大口袋 → 麻袋；解雇
+idea: 工人用大勺把咖啡豆倒进一只鼓鼓的麻袋，旁边已摞了好几袋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sack, at: [300, 380], scale: 1.8}
+  - {type: sack, at: [470, 410], scale: 1.1}
+  - {type: sack, at: [470, 320], scale: 1.0}
+  - {type: person, name: p, hip: [140, 360], face: right, mood: strain, hands: {r: [240, 250], l: [220, 260]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
+  - {type: bowl, at: [270, 240], scale: 0.6, ang: 30}
+  - {type: drops, pts: [[300, 270], [290, 290], [310, 285]], scale: 0.15, col: ink}

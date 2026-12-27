@@ -1,0 +1,13 @@
+id: delegation
+kind: word
+root: leg
+chain: 派出去的一群人 → 代表团
+idea: 三个人举着旗子一起走向远方的城堡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 45], [220, 45], [320, 45]]}
+  - {type: castle, at: [480, 380], scale: 1.0}
+  - {type: person, hip: [110, 376], face: right, mood: calm, hands: {l: [76, 416], r: [144, 416]}, feet: {l: [80, 482], r: [140, 482]}, scale: 0.85}
+  - {type: person, hip: [220, 376], face: right, mood: happy, hands: {r: [270, 200], l: [190, 400]}, feet: {l: [190, 482], r: [250, 482]}, scarf: red, scale: 0.85}
+  - {type: flag, at: [290, 180], scale: 0.8}
+  - {type: person, hip: [320, 376], face: right, mood: calm, hands: {l: [286, 416], r: [354, 416]}, feet: {l: [290, 482], r: [350, 482]}, scale: 0.85}
+  - {type: bold_arrow, pts: [[140, 520], [380, 520]], width: 14, col: red}

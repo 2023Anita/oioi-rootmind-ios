@@ -1,0 +1,9 @@
+id: beast
+kind: word
+chain: 又大又凶的野兽 → 野兽
+idea: 一只庞大的狼形巨兽张口吼叫，旁边的旅人吓得后退
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[350, 140]]}
+  - {type: wolf, at: [340, 340], scale: 2.7, col: ink}
+  - {type: effort, at: [480, 290], r: 30, angles: [-40, 0, 40], len: 20, col: red}
+  - {type: person, name: p, hip: [100, 400], scale: 0.6, lean: -15, face: right, mood: surprise, hands: {r: [130, 340], l: [80, 350]}, feet: {l: [85, 468], r: [115, 468]}, scarf: red}

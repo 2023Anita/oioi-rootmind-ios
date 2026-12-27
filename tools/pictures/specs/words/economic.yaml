@@ -1,0 +1,12 @@
+id: economic
+kind: word
+root: nomy
+chain: 管家之法的 → 钱和生意的 → 经济的
+idea: 房子、工厂和一摞钱币用红箭头连成一圈
+items:
+  - {type: house, at: [150, 250], scale: 0.8}
+  - {type: factory, at: [450, 260], scale: 0.8}
+  - {type: coin, at: [300, 440], scale: 0.8, stack: 3}
+  - {type: arrow, pts: [[210, 200], [400, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[460, 320], [360, 430]], col: red, w: 5}
+  - {type: arrow, pts: [[240, 430], [140, 320]], col: red, w: 5}

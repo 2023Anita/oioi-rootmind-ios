@@ -1,0 +1,11 @@
+id: potential
+kind: word
+root: pot
+chain: 能做到的 → 种子里藏着大树 → 潜力；潜在的
+idea: 一颗小种子刚发芽，身后一棵虚线画的大树轮廓
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: dashes, pts: [[300, 460], [300, 300]], w: 3, col: ink}
+  - {type: dashes, pts: [[300, 300], [200, 250], [220, 140], [300, 100], [390, 140], [400, 250], [300, 300]], w: 3, col: sage}
+  - {type: sprout, at: [300, 440], scale: 0.9, stage: 1, seed: true}
+  - {type: bold_arrow, pts: [[480, 420], [480, 180]], width: 20, col: red}

@@ -1,0 +1,10 @@
+id: uneasy
+kind: word
+chain: 看着新工厂冒黑烟，心里不踏实 → 不安的
+idea: 村民抱着胳膊皱眉看远处工厂冒出的黑烟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [430, 380], scale: 1.4}
+  - {type: cloud, at: [470, 160], dark: true}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: sad, hands: {l: [180, 310], r: [150, 310]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red, look: -10, bend: {l_arm: 1, r_arm: -1}}
+  - {type: person, name: a, hip: [260, 376], face: right, mood: think, scale: 0.85, feet: {l: [241.3, 466], r: [278.7, 466]}, scarf: gold}

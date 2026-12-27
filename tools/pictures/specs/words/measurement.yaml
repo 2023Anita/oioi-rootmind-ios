@@ -1,0 +1,11 @@
+id: measurement
+kind: word
+root: mens
+chain: 测量出的结果 → 尺寸
+idea: 卷尺绕着箱子，旁边一排计数的刻痕，红色双向箭头标出尺寸
+items:
+  - {type: box, at: [150, 300], size: [180, 140], depth: 40, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: ruler, at: [240, 250], scale: 1.6}
+  - {type: arrow, pts: [[240, 480], [150, 480]], col: red, w: 5}
+  - {type: arrow, pts: [[240, 480], [330, 480]], col: red, w: 5}
+  - {type: tally, at: [460, 350], scale: 0.8, n: 4}

@@ -1,0 +1,9 @@
+id: predominantly
+kind: word
+root: dom
+chain: 占了主导 → 绝大部分 → 主要地
+idea: 一大群黄球里只夹着一两个别的颜色
+items:
+  - {type: pile, at: [300, 460], rows: 6, r: 24, col: gold}
+  - {type: ball, at: [260, 390], r: 22, col: red}
+  - {type: ball, at: [350, 340], r: 22, col: sky}

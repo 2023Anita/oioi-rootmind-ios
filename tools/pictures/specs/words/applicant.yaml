@@ -1,0 +1,20 @@
+id: applicant
+kind: word
+root: plic
+chain: 申请的人 → 申请人
+idea: 几个人排队，每人手里拿着一张折好的申请表
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, hands: {r: [190, 300]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: poly, pts: [[182, 268], [200, 268], [200, 312], [182, 312]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[200, 268], [200, 312], [208, 308], [209, 264]], fill: red, opacity: 0.45}
+  - {type: dashes, pts: [[200, 266], [200, 314]], w: 3, col: red}
+  - {type: person, name: a, hip: [270, 375], face: right, mood: calm, scale: 0.9, hands: {r: [300, 310]}, feet: {l: [250, 466], r: [290, 466]}}
+  - {type: poly, pts: [[292, 278], [310, 278], [310, 322], [292, 322]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[310, 278], [310, 322], [318, 318], [319, 274]], fill: red, opacity: 0.45}
+  - {type: dashes, pts: [[310, 276], [310, 324]], w: 3, col: red}
+  - {type: person, name: b, hip: [380, 380], face: right, mood: calm, scale: 0.85, hands: {r: [410, 320]}, feet: {l: [361, 466], r: [399, 466]}}
+  - {type: poly, pts: [[402, 288], [420, 288], [420, 332], [402, 332]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[420, 288], [420, 332], [428, 328], [429, 284]], fill: red, opacity: 0.45}
+  - {type: dashes, pts: [[420, 286], [420, 334]], w: 3, col: red}
+  - {type: door, at: [480, 190], size: [70, 280]}

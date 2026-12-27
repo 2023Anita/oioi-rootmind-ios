@@ -1,0 +1,13 @@
+id: provide
+kind: word
+root: vis
+chain: 预先看到并备好 → 提供
+idea: 红树林的根下面藏着小鱼，树枝伸出去给它们遮着
+items:
+  - {type: wash, pts: [[66, 360], [534, 360], [534, 500], [66, 500]], col: sky, opacity: 0.35}
+  - {type: water, y: 380, x: [85, 515], rows: 3, col: sky}
+  - {type: tree, at: [300, 270], scale: 1.8, roots: true}
+  - {type: fish, at: [200, 450], scale: 0.5}
+  - {type: fish, at: [400, 440], scale: 0.5, flip: true}
+  - {type: fish, at: [300, 480], scale: 0.4}
+  - {type: eye_small, at: [480, 140]}

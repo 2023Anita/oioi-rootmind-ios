@@ -1,0 +1,10 @@
+id: diameter
+kind: word
+root: meter
+chain: 穿过中心量 → 从一边到另一边 → 直径
+idea: 一个大圆，一条红色双向箭头穿过圆心
+items:
+  - {type: ringshape, at: [300, 300], r: 190, fill: gold}
+  - {type: arrow, pts: [[300, 300], [110, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 300], [490, 300]], col: red, w: 5}
+  - {type: ball, at: [300, 300], r: 8, col: ink}

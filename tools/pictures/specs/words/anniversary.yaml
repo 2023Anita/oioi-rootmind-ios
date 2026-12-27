@@ -1,0 +1,11 @@
+id: anniversary
+kind: word
+root: vert
+chain: 一年转一圈 → 周年纪念
+idea: 城市旁一圈年轮似的大圆转了一周，中间插着庆祝的旗
+items:
+  - {type: orbit, at: [300, 300], rx: 200, ry: 200, a0: 0, a1: 330}
+  - {type: bold_arrow, pts: [[440, 160], [480, 200]], width: 14, col: red}
+  - {type: gift, at: [300, 360], scale: 1.2}
+  - {type: flag, at: [300, 230], scale: 0.8}
+  - {type: star_sky, pts: [[200, 200], [400, 210], [220, 420]], r: 10}

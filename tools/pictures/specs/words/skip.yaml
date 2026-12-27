@@ -1,0 +1,11 @@
+id: skip
+kind: word
+chain: 一步跨过去 → 跳过；不参加
+idea: 河里一排踏脚石，人从一块直接跃到隔一块的石头上，中间那块被跳过
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 3, col: sky}
+  - {type: stone, at: [110, 420], r: 36}
+  - {type: stone, at: [300, 420], r: 36, col: red}
+  - {type: stone, at: [490, 420], r: 36}
+  - {type: person, name: p, hip: [300, 240], lean: 15, face: right, mood: happy, hands: {r: [370, 180], l: [230, 190]}, feet: {l: [240, 310], r: [360, 300]}, bend: {r_leg: 1}, scarf: red}
+  - {type: dashes, pts: [[110, 380], [300, 140], [490, 380]], w: 3, head: 14}

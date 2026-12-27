@@ -1,0 +1,10 @@
+id: biological
+kind: word
+root: log
+chain: 生命之学的 → 跟生物有关的 → 生物的
+idea: 放大镜下一片叶子、一条鱼和一只小鸟
+items:
+  - {type: sprout, at: [150, 300], scale: 1.2, stage: 2}
+  - {type: fish, at: [330, 400], scale: 1.2}
+  - {type: bird, at: [430, 170], scale: 1.2}
+  - {type: magnifier, at: [310, 250], scale: 1.6}

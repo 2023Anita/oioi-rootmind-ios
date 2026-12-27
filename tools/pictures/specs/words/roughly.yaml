@@ -1,0 +1,10 @@
+id: roughly
+kind: word
+chain: 不细数，估个大概 → 大约；粗暴地
+idea: 一大罐豆子，旁边的人眯着眼伸手比划，头上一个约等号般的波浪线
+items:
+  - {type: jug, at: [400, 350], scale: 1.8, level: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: think, hands: {r: [260, 280], l: [250, 300]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: line, pts: [[200, 150], [220, 140], [240, 150], [260, 160], [280, 150]], w: 5, col: red}
+  - {type: line, pts: [[200, 180], [220, 170], [240, 180], [260, 190], [280, 180]], w: 5, col: red}

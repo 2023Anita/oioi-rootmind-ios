@@ -1,0 +1,15 @@
+id: federal
+kind: word
+root: fid
+chain: 结盟信约 → 几个州结成一家 → 联邦的
+idea: 几座小房子用绳子连到中间插旗的大城堡
+items:
+  - {type: castle, at: [300, 280], scale: 1.3}
+  - {type: house, at: [110, 200], scale: 0.8}
+  - {type: house, at: [490, 200], scale: 0.8}
+  - {type: house, at: [130, 500], scale: 0.8}
+  - {type: house, at: [470, 500], scale: 0.8}
+  - {type: rope, pts: [[150, 190], [230, 250]], thick: 4}
+  - {type: rope, pts: [[450, 190], [370, 250]], thick: 4}
+  - {type: rope, pts: [[170, 450], [240, 330]], thick: 4}
+  - {type: rope, pts: [[430, 450], [360, 330]], thick: 4}

@@ -1,0 +1,8 @@
+id: bug
+kind: word
+chain: 小虫钻进机器里捣乱 → 虫子；漏洞
+idea: 一台平板屏幕上爬着一只小甲虫，屏上的线条乱成一团
+items:
+  - {type: tablet, at: [300, 300], scale: 2.6}
+  - {type: line, pts: [[230, 260], [280, 300], [250, 340], [330, 300], [300, 380], [370, 330]], w: 3, col: red}
+  - {type: b97_bug, at: [340, 220], scale: 0.9, ang: 30}

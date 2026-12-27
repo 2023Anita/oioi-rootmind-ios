@@ -1,0 +1,10 @@
+id: commitment
+kind: word
+root: mit
+chain: 把自己交出去 → 全心投入 → 承诺；投入
+idea: 红围巾的人双手捧出一颗红心，郑重地交给对面的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [430, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: calm, hands: {l: [270, 290], r: [280, 300]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: heart, at: [300, 280], r: 34, col: red}
+  - {type: person, name: q, hip: [430, 364], face: left, mood: happy, hands: {l: [340, 300], r: [350, 310]}, feet: {l: [408, 466], r: [452, 466]}}

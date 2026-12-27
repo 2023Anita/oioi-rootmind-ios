@@ -1,0 +1,11 @@
+id: tide
+kind: word
+chain: 月亮一拉，海水涨上来又退下 → 潮汐；潮流
+idea: 月亮挂在海上，海水一高一低两条水位线，上下箭头
+items:
+  - {type: moon, at: [450, 100], scale: 1.0}
+  - {type: poly, pts: [[40, 380], [300, 380], [560, 260], [560, 560], [40, 560]], fill: gold}
+  - {type: water, y: 330, x: [40, 560], rows: 3, col: sky}
+  - {type: dashes, pts: [[60, 420], [520, 420]], w: 3}
+  - {type: bold_arrow, pts: [[160, 440], [160, 320]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[260, 320], [260, 440]], width: 12, col: ink}

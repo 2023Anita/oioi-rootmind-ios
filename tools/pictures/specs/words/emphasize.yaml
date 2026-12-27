@@ -1,0 +1,12 @@
+id: emphasize
+kind: word
+root: phan
+chain: 让它显出来 → 强调
+idea: 红围巾的人用力指着黑板上的一颗星，旁边画了好几道红线
+items:
+  - {type: board, at: [360, 250], scale: 1.6}
+  - {type: star, at: [360, 250], r: 30, col: red}
+  - {type: ringshape, at: [360, 250], r: 50, fill: false}
+  - {type: line, pts: [[310, 320], [410, 320]], w: 6, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: shout, hands: {r: [290, 230]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}

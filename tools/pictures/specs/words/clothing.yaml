@@ -1,0 +1,9 @@
+id: clothing
+kind: word
+chain: 用兽皮缝成穿在身上的衣服 → 服装
+idea: 衣架上挂着一件外套，旁边一个穿厚衣的人在雪里
+items:
+  - {type: coat, at: [190, 270], scale: 2.0}
+  - {type: ground, y: 470, x: [300, 560]}
+  - {type: person, name: p, hip: [430, 356], face: left, mood: happy, dress: gold, hat: red, feet: {l: [410, 466], r: [450, 466]}}
+  - {type: drops, pts: [[380, 130], [480, 110], [520, 200]], scale: 0.2}

@@ -1,0 +1,12 @@
+id: instant
+kind: word
+root: sist
+chain: 就站在眼前 → 马上 → 立即的；瞬间
+idea: 手指一按开关，灯泡立刻亮起，钟只走了一点点
+items:
+  - {type: hand, at: [150, 360], scale: 1.2, ang: 20}
+  - {type: box, at: [220, 340], size: [50, 50], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: line, pts: [[270, 365], [400, 365], [400, 260]], w: 4, col: ink}
+  - {type: bulb, at: [400, 200], scale: 1.2, 'on': true}
+  - {type: clock, at: [150, 150], scale: 0.6, time: [12, 1]}
+  - {type: bolt, at: [320, 300], scale: 0.4}

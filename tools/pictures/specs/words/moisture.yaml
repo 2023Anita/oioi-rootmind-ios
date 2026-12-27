@@ -1,0 +1,12 @@
+id: moisture
+kind: word
+root: moist
+chain: 潮湿 → 空气里的水 → 湿气；水分
+idea: 晾衣绳上的湿毛巾往下滴水，叶子上也挂着水珠
+items:
+  - {type: line, pts: [[60, 150], [540, 170]], w: 4}
+  - {type: poly, pts: [[200, 155], [330, 160], [320, 330], [210, 325]], fill: sky, opacity: 0.5}
+  - {type: drops, pts: [[230, 370], [300, 380], [260, 430]], scale: 0.35}
+  - {type: sprout, at: [460, 430], scale: 1.2, stage: 2}
+  - {type: drops, pts: [[440, 330]], scale: 0.25}
+  - {type: ground, y: 470, x: [40, 560]}

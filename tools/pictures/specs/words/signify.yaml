@@ -1,0 +1,10 @@
+id: signify
+kind: word
+root: sign
+chain: 用记号来说 → 表示；意味着
+idea: 路边竖起一面红旗，走路的人一看就停下了脚步
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: flag, at: [360, 300], scale: 1.4}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: surprise, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [240, 300], l: [230, 310]}, scarf: red}
+  - {type: dashes, pts: [[220, 230], [330, 240]], w: 3, col: red, head: 14}

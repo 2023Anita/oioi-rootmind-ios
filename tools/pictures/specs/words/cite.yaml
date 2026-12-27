@@ -1,0 +1,10 @@
+id: cite
+kind: word
+root: cite
+chain: 召唤出来 → 把别人的话拿来用 → 引用；举例
+idea: 从一本书里拉出一行话，放进自己的纸上
+items:
+  - {type: book, at: [170, 300], scale: 1.3}
+  - {type: paper, at: [430, 300], scale: 1.3, lines: 5}
+  - {type: bold_arrow, pts: [[220, 260], [300, 200], [400, 250]], width: 14, col: red}
+  - {type: line, pts: [[380, 260], [480, 260]], w: 5, col: red}

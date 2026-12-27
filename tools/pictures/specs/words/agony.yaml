@@ -1,0 +1,10 @@
+id: agony
+kind: word
+root: act
+chain: 拼命挣扎着做 → 疼得缩成一团 → 极度痛苦
+idea: 人跪着抱住头，满头冷汗，周围是表示疼痛的短线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: person, name: p, hip: [300, 414], lean: 30, face: right, mood: strain, hands: {r: [340, 330], l: [330, 320]}, feet: {l: [230, 466], r: [340, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: effort, at: [345, 320], r: 60, angles: [-160, -110, -60, 0], len: 14}
+  - {type: drops, at: [0, 0], pts: [[390, 300], [400, 340]], scale: 0.2}

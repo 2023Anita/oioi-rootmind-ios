@@ -1,0 +1,11 @@
+id: preference
+kind: word
+root: fer
+chain: 优先拿 → 偏向某一个 → 偏好
+idea: 两杯饮料，手伸向红杯，红杯上方一颗心
+items:
+  - {type: cup, at: [200, 380], scale: 1.4, col: sky}
+  - {type: cup, at: [400, 380], scale: 1.4}
+  - {type: heart, at: [400, 230], r: 24}
+  - {type: hand, at: [440, 170], scale: 1.0, ang: 200}
+  - {type: line, pts: [[120, 470], [480, 470]], w: 4}

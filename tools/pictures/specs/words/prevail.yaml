@@ -1,0 +1,11 @@
+id: prevail
+kind: word
+root: val
+chain: 力量领先 → 获胜 → 盛行
+idea: 强风从西边一直吹，树都被吹向一边，旗子也朝一边飘
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: motion, at: [120, 200], ang: 180, n: 5, len: 60, gap: 22}
+  - {type: flag, at: [300, 330]}
+  - {type: tree, at: [440, 400]}
+  - {type: bold_arrow, pts: [[80, 120], [500, 120]], width: 22, col: red}

@@ -1,0 +1,10 @@
+id: survivor
+kind: word
+root: viv
+chain: 活下来的人 → 幸存者
+idea: 倒塌的房子旁，一个人从废墟里站起来，心还跳着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: poly, pts: [[150, 470], [220, 390], [280, 430], [340, 380], [420, 470]], fill: gold, opacity: 0.6}
+  - {type: person, name: p, hip: [300, 306], face: right, mood: sad, hands: {r: [340, 290]}, feet: {l: [278, 416], r: [322, 416]}, scarf: red}
+  - {type: heart, at: [350, 210], r: 20}

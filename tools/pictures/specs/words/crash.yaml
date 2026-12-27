@@ -1,0 +1,10 @@
+id: crash
+kind: word
+chain: 一条线猛地往下栽 → 撞毁；崩溃
+idea: 股价线一路上升后突然垂直跌落，旁边一辆车撞在墙上
+items:
+  - {type: line, pts: [[80, 80], [80, 480], [520, 480]], w: 5, smooth: false}
+  - {type: line, pts: [[100, 400], [180, 330], [260, 260], [330, 160]], w: 5}
+  - {type: line, pts: [[330, 160], [350, 440]], w: 7, col: red, smooth: false}
+  - {type: effort, at: [350, 450], r: 40, angles: [-160, -120, -60, -20], len: 16, col: red}
+  - {type: arrow, pts: [[430, 180], [430, 380]], col: red, w: 6}

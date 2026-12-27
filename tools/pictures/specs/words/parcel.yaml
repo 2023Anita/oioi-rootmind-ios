@@ -1,0 +1,10 @@
+id: parcel
+kind: word
+root: part
+chain: 分出来的一小份 → 包裹
+idea: 一个用绳子十字捆好的包裹，正从一只手递到另一只手
+items:
+  - {type: box, at: [220, 260], size: [160, 120], depth: 40, faces: {front: gold, top: gold}, opacity: {top: 0.3}, tape: true}
+  - {type: hand, at: [150, 360], scale: 1.0, ang: 70}
+  - {type: hand, at: [450, 360], scale: 1.0, ang: -70, flip: true}
+  - {type: line, pts: [[300, 260], [300, 380]], w: 4, col: red}

@@ -1,0 +1,10 @@
+id: extend
+kind: word
+root: tend
+chain: 向外伸出去 → 延伸；扩展
+idea: 人从崖边推出一根长木板，木板越伸越远，红箭头向外
+items:
+  - {type: poly, pts: [[40, 360], [220, 360], [220, 560], [40, 560]], fill: gold, opacity: 0.6}
+  - {type: person, name: p, hip: [120, 246], lean: 20, face: right, mood: strain, hands: {r: [200, 300], l: [190, 310]}, feet: {l: [98, 356], r: [142, 356]}, scarf: red}
+  - {type: line, pts: [[196, 304], [500, 316]], w: 10}
+  - {type: bold_arrow, pts: [[380, 230], [520, 240]], width: 20, col: red}

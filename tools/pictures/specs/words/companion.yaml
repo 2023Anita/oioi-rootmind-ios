@@ -1,0 +1,13 @@
+id: companion
+kind: word
+root: pan
+chain: 一起吃面包的人 → 同伴
+idea: 两人坐在长凳上，把一块面包掰开分着吃
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[150, 400], [450, 400], [450, 412], [150, 412]], fill: gold}
+  - {type: line, pts: [[170, 412], [170, 466]], w: 4}
+  - {type: line, pts: [[430, 412], [430, 466]], w: 4}
+  - {type: person, name: p, hip: [240, 380], face: right, mood: happy, hands: {r: [290, 320]}, feet: {l: [280, 466], r: [296, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: person, name: q, hip: [360, 380], face: left, mood: happy, hands: {l: [310, 320]}, feet: {l: [320, 466], r: [304, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: bread, at: [300, 310], scale: 0.5, broken: true}

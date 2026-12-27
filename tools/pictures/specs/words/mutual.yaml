@@ -1,0 +1,13 @@
+id: mutual
+kind: word
+root: mut
+chain: 互相交换的 → 彼此都有 → 相互的；共同的
+idea: 两个人互相递礼物，红箭头双向
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, hands: {r: [240, 300]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: person, name: q, hip: [450, 364], face: left, mood: happy, hands: {l: [360, 300]}, feet: {l: [428, 466], r: [472, 466]}}
+  - {type: gift, at: [260, 290], scale: 0.5}
+  - {type: gift, at: [340, 290], scale: 0.5, col: red}
+  - {type: arrow, pts: [[230, 200], [370, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[370, 380], [230, 380]], col: red, w: 5}

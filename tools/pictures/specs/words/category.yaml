@@ -1,0 +1,15 @@
+id: category
+kind: word
+root: categor
+chain: 归类 → 分好的一类 → 类别
+idea: 手把圆球放进只装圆球的箱子，另一箱装方块
+items:
+  - {type: box, at: [80, 360], size: [120, 90], depth: 26}
+  - {type: box, at: [300, 360], size: [120, 90], depth: 26}
+  - {type: ball, at: [140, 340], r: 20, col: red}
+  - {type: ball, at: [175, 335], r: 20, col: red}
+  - {type: box, at: [330, 300], size: [40, 40], depth: 10}
+  - {type: box, at: [360, 310], size: [40, 40], depth: 10}
+  - {type: hand, at: [150, 170], ang: 180}
+  - {type: ball, at: [150, 240], r: 20, col: red}
+  - {type: dashes, pts: [[150, 270], [150, 320]], w: 3, head: 12}

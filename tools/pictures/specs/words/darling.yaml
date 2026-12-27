@@ -1,0 +1,12 @@
+id: darling
+kind: word
+chain: 人人都宠爱的那个宝贝 → 亲爱的；宠儿
+idea: 一个小孩被一圈大人围着，大家头上都冒着小红心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: c, hip: [300, 400], face: front, mood: happy, scale: 0.65, feet: {l: [285, 466], r: [315, 466]}, scarf: red}
+  - {type: crowd, at: [130, 460], scale: 1.1, n: 2, happy: true}
+  - {type: crowd, at: [470, 460], scale: 1.1, n: 2, happy: true}
+  - {type: heart, at: [300, 200], r: 30}
+  - {type: heart, at: [150, 260], r: 14}
+  - {type: heart, at: [450, 260], r: 14}

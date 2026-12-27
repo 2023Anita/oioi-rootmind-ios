@@ -1,0 +1,12 @@
+id: reconstruction
+kind: word
+root: struct
+chain: 倒了再一起建起来 → 重建 → 复原
+idea: 倒塌的神庙半边只剩断柱，人把柱块重新垒上，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 150]]}
+  - {type: pillar, at: [160, 360], scale: 1.2}
+  - {type: blocks, at: [280, 470], size: [50, 40], cells: [[0, 0], [1, 0], [0, 1]], cols: [gold, ink]}
+  - {type: box, at: [340, 300], size: [50, 40], depth: 12, faces: {front: red}}
+  - {type: person, name: p, hip: [450, 356], face: left, mood: strain, hands: {l: [395, 310], r: [385, 320]}, feet: {l: [428, 466], r: [472, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[140, 180], [220, 110], [320, 130], [330, 220]], width: 20, col: red}

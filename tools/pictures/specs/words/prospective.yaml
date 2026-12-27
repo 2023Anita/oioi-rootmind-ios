@@ -1,0 +1,13 @@
+id: prospective
+kind: word
+root: spect
+chain: 向前看的 → 将来的 → 未来的；预期的
+idea: 人站着望向远处山坡上一座房子，那是他将来的家
+items:
+  - {type: poly, pts: [[300, 470], [420, 300], [560, 300], [560, 470]], fill: sage, opacity: 0.4}
+  - {type: house, at: [470, 300], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, feet: {l: [132.0, 466], r: [168.0, 466]}, scarf: red}
+  - {type: dashes, pts: [[200, 230], [420, 220]], w: 3, col: red, head: 14}
+  - {type: bubble, at: [150, 120], rx: 50, ry: 34, kind: thought, fill: paper, tail: [150, 200]}
+  - {type: house, at: [150, 124], scale: 0.25}

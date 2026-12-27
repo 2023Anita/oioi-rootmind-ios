@@ -1,0 +1,13 @@
+id: unique
+kind: word
+root: uni
+chain: 只有一个 → 唯一的 → 独特的
+idea: 一排一样的灰色石头里，只有一颗是红色宝石
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: stone, at: [100, 440], r: 28}
+  - {type: stone, at: [190, 440], r: 28}
+  - {type: stone, at: [280, 440], r: 28}
+  - {type: stone, at: [470, 440], r: 28}
+  - {type: gem, at: [375, 425], scale: 0.7}
+  - {type: arrow, pts: [[375, 300], [375, 370]], col: red, w: 5}

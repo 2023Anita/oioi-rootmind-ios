@@ -1,0 +1,13 @@
+id: bless
+kind: word
+chain: 笑着说“愿你一切都好” → 祝福
+idea: 老奶奶笑着把手搭在帮她提包的年轻人肩上，两人之间一颗心和小星星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [200, 375], lean: 10, face: right, mood: happy, hair: bun, dress: sky, hands: {r: [300, 280], l: [180, 390]}, feet: {l: [180, 466], r: [220, 466]}}
+  - {type: cane, at: [180, 390], to: [170, 466]}
+  - {type: person, name: b, hip: [360, 360], face: left, mood: happy, hands: {l: [330, 380], r: [390, 390]}, feet: {l: [340, 466], r: [390, 466]}, scarf: red}
+  - {type: sack, at: [330, 410], scale: 0.5}
+  - {type: heart, at: [280, 170], r: 24}
+  - {type: star, at: [220, 130], r: 12, col: gold}
+  - {type: star, at: [340, 120], r: 14, col: gold}

@@ -1,0 +1,14 @@
+id: corridor
+kind: word
+root: cur
+chain: 可以跑过去的通道 → 走廊；通道
+idea: 一条长长的走廊，两边一扇扇门，人沿着往里跑
+items:
+  - {type: path, at: [0, 0], near: [60, 540, 520], far: [300, 230]}
+  - {type: line, pts: [[60, 520], [220, 200]], w: 4}
+  - {type: line, pts: [[540, 520], [380, 200]], w: 4}
+  - {type: line, pts: [[220, 200], [380, 200]], w: 4}
+  - {type: door, at: [120, 300], size: [50, 130], open: 0.0}
+  - {type: door, at: [430, 300], size: [50, 130], open: 0.0}
+  - {type: person, name: p, hip: [300, 392], lean: 15, face: right, mood: calm, scale: 0.7, feet: {l: [282, 466], r: [318, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[300, 260], [300, 210]], width: 10, col: red}

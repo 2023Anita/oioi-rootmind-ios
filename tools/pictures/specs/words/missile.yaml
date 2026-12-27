@@ -1,0 +1,10 @@
+id: missile
+kind: word
+root: mit
+chain: 被发射出去的东西 → 投射物 → 导弹
+idea: 一根长矛般的投射物带着速度线和虚线飞过天空
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[60, 440], [200, 300], [340, 220]], w: 3, head: 12}
+  - {type: spear, at: [420, 190], scale: 1.5, ang: -20}
+  - {type: motion, at: [300, 240], ang: 165, n: 3, len: 40, gap: 14}

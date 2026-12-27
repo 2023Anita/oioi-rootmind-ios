@@ -1,0 +1,11 @@
+id: fluctuation
+kind: word
+root: flu
+chain: 像波浪一样流 → 一会儿高一会儿低 → 波动
+idea: 小船在起伏的大浪上一上一下，红色波线
+items:
+  - {type: wave, at: [150, 400], scale: 1.2}
+  - {type: wave, at: [450, 400], scale: 1.2}
+  - {type: water, y: 440, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [300, 330], scale: 0.8, ang: -15}
+  - {type: line, pts: [[60, 160], [140, 110], [220, 180], [300, 110], [380, 180], [460, 110], [540, 160]], w: 5, col: red}

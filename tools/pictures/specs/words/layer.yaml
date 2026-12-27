@@ -1,0 +1,10 @@
+id: layer
+kind: word
+chain: 峡谷石壁一层叠一层 → 层
+idea: 峡谷侧壁被分成几条颜色不同的水平岩层，一只手指着
+items:
+  - {type: poly, pts: [[60, 150], [540, 150], [540, 230], [60, 230]], fill: gold, opacity: 0.4}
+  - {type: poly, pts: [[60, 230], [540, 230], [540, 310], [60, 310]], fill: red, opacity: 0.4}
+  - {type: poly, pts: [[60, 310], [540, 310], [540, 390], [60, 390]], fill: gold, opacity: 0.7}
+  - {type: poly, pts: [[60, 390], [540, 390], [540, 470], [60, 470]], fill: sky, opacity: 0.5}
+  - {type: bold_arrow, pts: [[560, 120], [520, 200], [520, 290]], width: 14, col: red}

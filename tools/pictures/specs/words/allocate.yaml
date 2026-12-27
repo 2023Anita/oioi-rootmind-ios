@@ -1,0 +1,14 @@
+id: allocate
+kind: word
+root: loc
+chain: 放到某处 → 一份份分下去 → 分配
+idea: 一只手把硬币分别放进三个碗里，三支红箭头
+items:
+  - {type: hand, at: [300, 130], scale: 1.0, ang: 180}
+  - {type: coin, at: [300, 200], scale: 0.6, stack: 2}
+  - {type: bowl, at: [130, 420], scale: 1.2}
+  - {type: bowl, at: [300, 440], scale: 1.2}
+  - {type: bowl, at: [470, 420], scale: 1.2}
+  - {type: bold_arrow, pts: [[270, 240], [160, 360]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[300, 250], [300, 380]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[330, 240], [440, 360]], width: 12, col: red}

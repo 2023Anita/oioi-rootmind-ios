@@ -1,0 +1,11 @@
+id: comfort
+kind: word
+root: fort
+chain: 使坚强 → 给人撑劲儿 → 安慰；舒适
+idea: 一个人拍着哭泣朋友的肩膀，旁边一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [380, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: calm, hands: {r: [340, 250], l: [190, 400]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red, lean: 10}
+  - {type: person, hip: [380, 360], face: left, mood: sad, hands: {l: [360, 240], r: [400, 240]}, feet: {l: [350, 466], r: [410, 466]}, lean: 15}
+  - {type: drops, pts: [[360, 280]], scale: 0.2}
+  - {type: heart, at: [300, 140], r: 22}

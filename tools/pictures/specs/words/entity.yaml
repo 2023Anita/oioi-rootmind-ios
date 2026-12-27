@@ -1,0 +1,9 @@
+id: entity
+kind: word
+root: ess
+chain: 存在的东西 → 独立的一个个体 → 实体
+idea: 空地上立着一个实实在在的方块，定位针插在上面
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: [[300, 45]]}
+  - {type: box, at: [220, 300], size: [160, 160], depth: 30, faces: {front: gold, top: gold}}
+  - {type: pin, at: [300, 200], scale: 0.7}

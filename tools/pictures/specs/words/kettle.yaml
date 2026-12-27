@@ -1,0 +1,8 @@
+id: kettle
+kind: word
+chain: 烧开水的壶，嘴里冒热气 → 水壶
+idea: 炉子上的水壶嘴里冒着蒸汽
+items:
+  - {type: b98_kettle, at: [280, 320], scale: 2.4}
+  - {type: poly, pts: [[140, 430], [420, 430], [420, 460], [140, 460]], fill: ink, opacity: 0.4}
+  - {type: fire, at: [280, 470], scale: 0.4, logs: false}

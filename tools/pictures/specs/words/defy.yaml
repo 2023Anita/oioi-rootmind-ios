@@ -1,0 +1,12 @@
+id: defy
+kind: word
+root: fid
+chain: 抛弃信约 → 偏不听 → 违抗
+idea: 一只手指着命令，人双臂交叉扭头不理，红叉压在命令纸上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 45]]}
+  - {type: hand, at: [130, 200], scale: 1.0, ang: 90}
+  - {type: paper, at: [210, 300], scale: 1.0, lines: 3}
+  - {type: line, pts: [[170, 260], [250, 340]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[250, 260], [170, 340]], w: 9, col: red, smooth: false}
+  - {type: person, hip: [400, 360], face: left, mood: angry, hands: {l: [380, 300], r: [420, 300]}, feet: {l: [370, 466], r: [430, 466]}, scarf: red, look: 40}

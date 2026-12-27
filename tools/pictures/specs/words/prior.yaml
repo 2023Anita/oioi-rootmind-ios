@@ -1,0 +1,11 @@
+id: prior
+kind: word
+root: prim
+chain: 更靠前 → 时间在先 → 先前的
+idea: 人往前走，身后留下一串旧脚印，红箭头指回早先的脚印
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[440, 40]]}
+  - {type: footprints, at: [0, 0], pts: [[60, 490], [380, 490]], n: 6, scale: 0.7, gap: 8}
+  - {type: person, name: p, hip: [440, 364], face: right, mood: calm, feet: {l: [422.0, 466], r: [458.0, 466]}, scarf: red}
+  - {type: clock, at: [150, 230], scale: 0.7, time: [8, 0]}
+  - {type: bold_arrow, pts: [[330, 380], [120, 380]], width: 16, col: red}

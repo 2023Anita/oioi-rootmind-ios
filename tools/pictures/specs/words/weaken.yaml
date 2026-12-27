@@ -1,0 +1,12 @@
+id: weaken
+kind: word
+chain: 冻了又化一次次 → 越来越没劲 → 削弱；变弱
+idea: 一座桥的桥墩上裂纹越来越多，冰晶和水滴交替，向下的红箭头
+items:
+  - {type: bridge, at: [300, 300], scale: 2.8}
+  - {type: line, pts: [[250, 330], [270, 370], [255, 400]], w: 3, col: red}
+  - {type: line, pts: [[350, 320], [330, 360], [345, 390]], w: 3, col: red}
+  - {type: star, at: [120, 140], r: 16, col: sky}
+  - {type: drop, at: [180, 140], scale: 0.3}
+  - {type: star, at: [240, 140], r: 16, col: sky}
+  - {type: bold_arrow, pts: [[480, 130], [480, 240]], width: 16, col: red}

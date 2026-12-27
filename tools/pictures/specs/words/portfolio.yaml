@@ -1,0 +1,13 @@
+id: portfolio
+kind: word
+root: port
+chain: 带着纸页的夹子 → 作品集
+idea: 人夹着一个大文件夹，里面露出几张画
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, hands: {r: [270, 330]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: poly, pts: [[250, 250], [420, 250], [420, 400], [250, 400]], fill: red, opacity: 0.5}
+  - {type: line, pts: [[250, 250], [420, 250], [420, 400], [250, 400], [250, 250]], w: 4, smooth: false}
+  - {type: paper, at: [300, 240], scale: 0.5}
+  - {type: paper, at: [370, 230], scale: 0.5}
+  - {type: mountain, at: [300, 240], scale: 0.25}

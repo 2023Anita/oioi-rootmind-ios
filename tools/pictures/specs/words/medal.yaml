@@ -1,0 +1,11 @@
+id: medal
+kind: word
+chain: 比赛拿了第一 → 胸前挂上金牌 → 奖牌
+idea: 人举起双臂欢呼，胸前挂着一枚系红蓝缎带的金牌
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: happy, hands: {l: [220, 220], r: [380, 220]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: b97_medal, at: [300, 336], scale: 0.85}
+  - {type: star, at: [170, 160], r: 16, col: gold}
+  - {type: star, at: [430, 150], r: 20, col: gold}
+  - {type: star, at: [460, 260], r: 12, col: gold}

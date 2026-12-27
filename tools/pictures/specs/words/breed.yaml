@@ -1,0 +1,9 @@
+id: breed
+kind: word
+chain: 牛生小牛，一代代挑好的 → 繁殖；品种
+idea: 一头大母牛身边站着一头小牛，中间一颗红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 100], [450, 50]]}
+  - {type: ox, at: [230, 380], scale: 2.0}
+  - {type: ox, at: [450, 420], scale: 0.9, flip: true}
+  - {type: heart, at: [380, 250], r: 22}

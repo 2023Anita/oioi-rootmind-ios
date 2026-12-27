@@ -1,0 +1,11 @@
+id: external
+kind: word
+chain: 皮肤外面挡住细菌和阳光 → 外部的
+idea: 一把伞挡在人头上，伞外面的雨点和阳光都被挡开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: calm, hands: {r: [320, 240], l: [260, 400]}, feet: {l: [275, 466], r: [325, 466]}, scarf: red}
+  - {type: umbrella, at: [320, 190], scale: 2.0}
+  - {type: drops, pts: [[150, 100], [200, 160], [420, 90], [480, 140], [130, 220], [500, 230]], scale: 0.3}
+  - {type: arrow, pts: [[100, 300], [160, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[520, 300], [460, 300]], col: red, w: 5}

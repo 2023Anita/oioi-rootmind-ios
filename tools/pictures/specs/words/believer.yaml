@@ -1,0 +1,10 @@
+id: believer
+kind: word
+chain: 心里认定这事有用 → 信徒；相信者
+idea: 人一手按在胸口点头，头顶的想法泡里是一本打开的书和红心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 360], face: right, mood: happy, hands: {r: [230, 290], l: [170, 330]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red}
+  - {type: bubble, at: [400, 180], rx: 110, ry: 76, kind: thought, tail: [260, 230]}
+  - {type: book, at: [380, 170], scale: 0.6}
+  - {type: heart, at: [460, 150], r: 18}

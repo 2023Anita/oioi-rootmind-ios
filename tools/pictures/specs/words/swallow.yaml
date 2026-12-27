@@ -1,0 +1,10 @@
+id: swallow
+kind: word
+chain: 蛇张大嘴把整只猎物吞下去 → 吞咽；燕子
+idea: 侧脸张嘴，一颗大丸子顺着喉咙往下滑，箭头向下
+items:
+  - {type: profile_head, at: [250, 250], scale: 1.4}
+  - {type: ball, at: [380, 230], r: 26, col: gold}
+  - {type: dashes, pts: [[370, 260], [330, 320], [300, 420], [300, 520]], w: 3, head: 14, col: red}
+  - {type: line, pts: [[290, 330], [290, 540]], w: 6}
+  - {type: line, pts: [[320, 330], [320, 540]], w: 6}

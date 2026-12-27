@@ -1,0 +1,11 @@
+id: client
+kind: word
+root: clin
+chain: 倾身依靠别人的人 → 客户；委托人
+idea: 一个人倾身向桌后的人求助，递上一张纸
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [420, 358], face: left, mood: calm, feet: {l: [394, 466], r: [446, 466]}, hat: ink}
+  - {type: box, at: [300, 370], size: [180, 100], depth: 24}
+  - {type: person, name: p, hip: [180, 358], lean: 15, face: right, mood: calm, hands: {r: [300, 340]}, feet: {l: [154, 466], r: [206, 466]}, scarf: red}
+  - {type: paper, at: [310, 340], scale: 0.5}

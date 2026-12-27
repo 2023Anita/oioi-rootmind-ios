@@ -1,0 +1,15 @@
+id: coefficient
+kind: word
+root: fac
+chain: 一起起作用 → 乘在前面的那个数 → 系数
+idea: 一个木箱进了机器，出来变成一样的三个箱子
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: box, at: [60, 380], size: [60, 60], depth: 12, faces: {front: gold, top: gold}}
+  - {type: bold_arrow, pts: [[130, 410], [190, 410]], width: 14, col: red}
+  - {type: box, at: [200, 300], size: [130, 160], depth: 20, faces: {front: ink, top: ink}, opacity: {front: 0.25, top: 0.25}}
+  - {type: gear, at: [265, 370], scale: 0.8}
+  - {type: bold_arrow, pts: [[340, 410], [390, 410]], width: 14, col: red}
+  - {type: box, at: [400, 410], size: [40, 40], depth: 10, faces: {front: gold, top: gold}}
+  - {type: box, at: [460, 410], size: [40, 40], depth: 10, faces: {front: gold, top: gold}}
+  - {type: box, at: [430, 370], size: [40, 40], depth: 10, faces: {front: gold, top: gold}}

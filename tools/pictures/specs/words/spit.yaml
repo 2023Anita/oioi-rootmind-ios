@@ -1,0 +1,11 @@
+id: spit
+kind: word
+chain: 从嘴里吐出一口唾沫 → 吐口水
+idea: 侧脸张嘴吐出水滴，地上一滩，旁边红叉表示不准
+items:
+  - {type: profile_head, at: [200, 260], scale: 1.3}
+  - {type: drops, pts: [[340, 300], [370, 330], [390, 370]], scale: 0.3}
+  - {type: dashes, pts: [[320, 290], [400, 330], [420, 420]], w: 3, head: 12}
+  - {type: wash, pts: [[380, 450], [470, 445], [470, 470], [380, 470]], col: sky, opacity: 0.5}
+  - {type: line, pts: [[464, 204], [516, 256]], w: 6, col: red}
+  - {type: line, pts: [[516, 204], [464, 256]], w: 6, col: red}

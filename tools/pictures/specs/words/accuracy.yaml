@@ -1,0 +1,10 @@
+id: accuracy
+kind: word
+root: cura
+chain: 用心对准 → 准确性
+idea: 靶子正中心插着三支箭，一支都没偏
+items:
+  - {type: target, at: [300, 300], scale: 3.0, arrow: false}
+  - {type: spear, at: [360, 260], scale: 0.8, ang: 200}
+  - {type: spear, at: [360, 300], scale: 0.8, ang: 180}
+  - {type: spear, at: [360, 340], scale: 0.8, ang: 160}

@@ -1,0 +1,13 @@
+id: democracy
+kind: word
+root: cracy
+chain: 人民统治 → 民主
+idea: 一群人一起举手表决，王冠被打上红叉
+items:
+  - {type: crowd, at: [300, 450], scale: 1.28, n: 5, rows: 1}
+  - {type: line, pts: [[160, 370], [160, 280]], w: 5}
+  - {type: line, pts: [[300, 370], [300, 280]], w: 5}
+  - {type: line, pts: [[440, 370], [440, 280]], w: 5}
+  - {type: crown, at: [300, 140], scale: 0.8}
+  - {type: line, pts: [[260, 100], [340, 180]], w: 7, col: red}
+  - {type: line, pts: [[340, 100], [260, 180]], w: 7, col: red}

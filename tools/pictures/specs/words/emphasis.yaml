@@ -1,0 +1,14 @@
+id: emphasis
+kind: word
+root: phan
+chain: 显示在里面 → 突出重点 → 强调；重点
+idea: 一排球里，一颗被聚光灯照着并画了红色下划线
+items:
+  - {type: ground, y: 420, x: [60, 540]}
+  - {type: ball, at: [110, 390], r: 26, col: gold}
+  - {type: ball, at: [210, 390], r: 26, col: gold}
+  - {type: ball, at: [310, 390], r: 34, col: red}
+  - {type: ball, at: [410, 390], r: 26, col: gold}
+  - {type: ball, at: [500, 390], r: 26, col: gold}
+  - {type: cone, from: [310, 80], to: [310, 370], spread: 40, opacity: 0.18}
+  - {type: line, pts: [[260, 450], [360, 450]], w: 7, col: red}

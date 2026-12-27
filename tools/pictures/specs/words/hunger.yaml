@@ -1,0 +1,11 @@
+id: hunger
+kind: word
+chain: 肚子空空，捧着空碗 → 饥饿；渴望
+idea: 瘦瘦的人捧着一只空碗，肚子咕咕叫，头上想着面包
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [260, 370], face: right, look: 15, mood: sad, hands: {r: [320, 330], l: [310, 340]}, feet: {l: [230, 466], r: [290, 466]}, scarf: red}
+  - {type: bowl, at: [330, 330], scale: 0.7}
+  - {type: effort, at: [262, 345], r: 30, angles: [160, 200], len: 12, col: red}
+  - {type: bubble, at: [420, 150], rx: 70, ry: 44, kind: thought, tail: [300, 220], fill: gold}
+  - {type: bread, at: [420, 150], scale: 0.6}

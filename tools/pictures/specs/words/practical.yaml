@@ -1,0 +1,13 @@
+id: practical
+kind: word
+root: pract
+chain: 真能动手做 → 用得上 → 实际的；实用的
+idea: 人举锤子把钉子钉进木板，一下就用上了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: line, pts: [[300, 420], [500, 420]], w: 10, col: gold}
+  - {type: nail, at: [380, 396], scale: 0.5}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: calm, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [320, 330], l: [300, 400]}, scarf: red}
+  - {type: hammer, at: [350, 330], scale: 0.7, ang: -60}
+  - {type: effort, at: [380, 400], r: 30, angles: [-150, -90, -30], len: 14, col: ink}
+  - {type: bold_arrow, pts: [[470, 200], [470, 330]], width: 16, col: red}

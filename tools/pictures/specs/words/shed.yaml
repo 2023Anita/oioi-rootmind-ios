@@ -1,0 +1,11 @@
+id: shed
+kind: word
+chain: 旧皮一层蜕下来 → 脱落；流（泪）
+idea: 一条蛇从身后半透明的旧皮里钻出来
+items:
+  - {type: dashes, pts: [[60, 420], [140, 380], [220, 420], [300, 380]], w: 4}
+  - {type: line, pts: [[300, 380], [380, 330], [440, 360], [500, 320]], w: 22, col: sage}
+  - {type: ball, at: [510, 315], r: 18, col: sage}
+  - {type: ball, at: [516, 308], r: 3, col: ink}
+  - {type: line, pts: [[528, 318], [548, 316]], w: 2, col: red}
+  - {type: ground, y: 470, x: [40, 560]}

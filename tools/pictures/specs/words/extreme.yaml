@@ -1,0 +1,11 @@
+id: extreme
+kind: word
+chain: 白天烤死人，夜里冻死人 → 极端的
+idea: 画面左半烈日炎炎，右半月亮雪花，中间的温度计两头都爆表
+items:
+  - {type: poly, pts: [[40, 40], [300, 40], [300, 560], [40, 560]], fill: red, opacity: 0.25}
+  - {type: poly, pts: [[300, 40], [560, 40], [560, 560], [300, 560]], fill: sky, opacity: 0.3}
+  - {type: sun, at: [170, 160], scale: 1.2}
+  - {type: moon, at: [430, 160], scale: 1.0}
+  - {type: thermometer, at: [170, 400], scale: 1.4, level: 1.0}
+  - {type: thermometer, at: [430, 400], scale: 1.4, level: 0.05}

@@ -1,0 +1,15 @@
+id: tremble
+kind: word
+root: trem
+chain: 发抖 → 颤抖
+idea: 地震时窗框里的玻璃抖个不停，屋里的人也跟着发抖
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[260, 140], [520, 140], [520, 340], [260, 340]], fill: sky, opacity: 0.35}
+  - {type: line, pts: [[260, 140], [520, 140], [520, 340], [260, 340], [260, 140]], w: 5, smooth: false}
+  - {type: line, pts: [[390, 140], [390, 340]], w: 4}
+  - {type: line, pts: [[240, 150], [230, 180], [242, 210], [230, 240]], w: 3}
+  - {type: line, pts: [[540, 150], [550, 180], [538, 210], [550, 240]], w: 3}
+  - {type: person, name: p, hip: [140, 356], face: front, mood: sad, hands: {l: [120, 320], r: [160, 320]}, feet: {l: [118, 466], r: [162, 466]}, bend: {l_arm: -1, r_arm: 1}, scarf: red}
+  - {type: line, pts: [[80, 300], [70, 320], [82, 340]], w: 3}
+  - {type: line, pts: [[200, 300], [210, 320], [198, 340]], w: 3}

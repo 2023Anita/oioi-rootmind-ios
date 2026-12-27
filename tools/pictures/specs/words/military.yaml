@@ -1,0 +1,17 @@
+id: military
+kind: word
+root: milit
+chain: 士兵的 → 军队的事 → 军事的；军队
+idea: 三个戴头盔、拿盾和长矛的士兵列队，前面一面旗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flag, at: [100, 350]}
+  - {type: person, name: a, hip: [230, 364], face: right, mood: calm, hands: {r: [270, 330]}, feet: {l: [208, 466], r: [252, 466]}}
+  - {type: spear, at: [277, 289], scale: 0.7, ang: -80}
+  - {type: helmet, at: [230, 232], scale: 0.45}
+  - {type: person, name: b, hip: [350, 364], face: right, mood: calm, hands: {r: [390, 330]}, feet: {l: [328, 466], r: [372, 466]}}
+  - {type: spear, at: [397, 289], scale: 0.7, ang: -80}
+  - {type: helmet, at: [350, 232], scale: 0.45}
+  - {type: person, name: p, hip: [470, 364], face: right, mood: calm, hands: {r: [510, 330]}, feet: {l: [448, 466], r: [492, 466]}, scarf: red}
+  - {type: spear, at: [517, 289], scale: 0.7, ang: -80}
+  - {type: helmet, at: [470, 232], scale: 0.45}

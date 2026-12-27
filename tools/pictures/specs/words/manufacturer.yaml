@@ -1,0 +1,13 @@
+id: manufacturer
+kind: word
+root: manu
+chain: 用手做东西的人 → 开厂制造 → 制造商
+idea: 工厂前，红围巾的人抡锤做箱子，一排做好的箱子往外送
+items:
+  - {type: factory, at: [150, 382], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 45]]}
+  - {type: person, name: p, hip: [330, 364], face: right, mood: strain, hands: {l: [350, 380], r: [380, 250]}, feet: {l: [308, 466], r: [352, 466]}, scarf: red}
+  - {type: hammer, at: [408, 234], scale: 0.8, ang: 60}
+  - {type: box, at: [420, 410], size: [50, 50], depth: 16, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: box, at: [490, 410], size: [50, 50], depth: 16, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: arrow, pts: [[430, 350], [540, 350]], col: red, w: 5}

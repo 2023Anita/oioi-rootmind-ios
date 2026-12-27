@@ -1,0 +1,14 @@
+id: widespread
+kind: word
+chain: 一点扩散到四面八方 → 广泛的；普遍的
+idea: 中间一个红点，一圈圈波纹往外扩散，到处都是小红点
+items:
+  - {type: ringshape, at: [300, 300], r: 30, fill: red}
+  - {type: ringshape, at: [300, 300], r: 100}
+  - {type: ringshape, at: [300, 300], r: 180}
+  - {type: ringshape, at: [300, 300], r: 250}
+  - {type: ball, at: [150, 180], r: 12, col: red}
+  - {type: ball, at: [460, 200], r: 12, col: red}
+  - {type: ball, at: [420, 440], r: 12, col: red}
+  - {type: ball, at: [170, 420], r: 12, col: red}
+  - {type: ball, at: [300, 100], r: 12, col: red}

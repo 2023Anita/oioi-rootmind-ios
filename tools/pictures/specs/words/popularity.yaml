@@ -1,0 +1,12 @@
+id: popularity
+kind: word
+root: publ
+chain: 受人民欢迎 → 大家围着他 → 流行；受欢迎
+idea: 红围巾的人站中间，身边的人都开心地围着他，飘着小红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: crowd, at: [300, 436], n: 6, rows: 1, gap: 90, happy: true}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [240, 200], r: [360, 200]}, scarf: red}
+  - {type: heart, at: [180, 200], r: 16}
+  - {type: heart, at: [430, 170], r: 18}
+  - {type: heart, at: [300, 110], r: 14}

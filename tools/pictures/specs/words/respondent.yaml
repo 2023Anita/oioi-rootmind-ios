@@ -1,0 +1,15 @@
+id: respondent
+kind: word
+root: spond
+chain: 回答的人 → 答卷人；被告
+idea: 人坐在桌前拿着笔，一格一格填写问卷
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [180, 420], scale: 1.0}
+  - {type: person, name: p, hip: [186, 410], face: right, mood: think, feet: {l: [244, 466], r: [260, 466]}, hands: {r: [280, 360]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: line, pts: [[240, 380], [480, 380]], w: 7, col: ink}
+  - {type: line, pts: [[256, 382], [256, 468]], w: 5, col: ink}
+  - {type: line, pts: [[464, 382], [464, 468]], w: 5, col: ink}
+  - {type: paper, at: [360, 360], scale: 0.7, ang: -80, lines: 3}
+  - {type: pen, at: [300, 340], scale: 0.5, ang: 30}
+  - {type: line, pts: [[330, 350], [340, 360], [355, 340]], w: 4, col: red}

@@ -1,0 +1,12 @@
+id: adjacent
+kind: word
+chain: 两块地紧挨着只隔一道篱笆 → 邻近的
+idea: 左边农舍和菜地，一道篱笆，右边是树林里的鹿
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [140, 468], scale: 1.1}
+  - {type: fence, at: [300, 430], scale: 0.8, n: 4}
+  - {type: tree, at: [430, 330], scale: 1.4}
+  - {type: b98_deer, at: [440, 410], scale: 0.7, flip: true}
+  - {type: arrow, pts: [[250, 220], [350, 220]], col: red, w: 5}
+  - {type: arrow, pts: [[350, 220], [250, 220]], col: red, w: 5}

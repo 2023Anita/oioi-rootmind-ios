@@ -1,0 +1,12 @@
+id: establish
+kind: word
+root: sist
+chain: 使站稳 → 立起来 → 建立；确立
+idea: 人用锤子把一根插旗的木桩牢牢钉进地里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [360, 30]]}
+  - {type: stake, at: [360, 430]}
+  - {type: flag, at: [380, 300], scale: 0.9}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: strain, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [330, 330], l: [320, 340]}, scarf: red}
+  - {type: hammer, at: [340, 340], scale: 0.6, ang: -70}
+  - {type: effort, at: [360, 400], r: 30, angles: [-160, -20], len: 14, col: ink}

@@ -1,0 +1,9 @@
+id: gender
+kind: word
+root: gen
+chain: 种类 → 男女之分 → 性别
+idea: 一个男人和一个长发穿裙子的女人并肩站着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [380, 45]]}
+  - {type: person, hip: [220, 360], face: front, mood: happy, hands: {l: [186, 400], r: [254, 400]}, feet: {l: [190, 466], r: [250, 466]}}
+  - {type: person, hip: [380, 360], face: front, mood: happy, hands: {l: [346, 400], r: [414, 400]}, feet: {l: [350, 466], r: [410, 466]}, hair: long, dress: red}

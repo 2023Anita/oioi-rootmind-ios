@@ -1,0 +1,10 @@
+id: elbow
+kind: word
+chain: 手臂中间那个弯 → 肘
+idea: 一条弯起的手臂，上臂和前臂相接处用红圈标出肘部
+items:
+  - {type: poly, pts: [[120, 470], [150, 430], [330, 300], [350, 340], [170, 480]], fill: gold}
+  - {type: poly, pts: [[322, 312], [350, 290], [450, 170], [478, 196], [360, 330]], fill: gold}
+  - {type: hand, at: [480, 150], scale: 0.9, ang: 40, curl: 0.5}
+  - {type: ringshape, at: [338, 316], r: 40, col: red}
+  - {type: effort, at: [338, 316], r: 52, angles: [-60, 0, 60, 200], len: 16, col: red}

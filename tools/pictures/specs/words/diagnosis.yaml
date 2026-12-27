@@ -1,0 +1,12 @@
+id: diagnosis
+kind: word
+root: gno
+chain: 看透病情 → 下的结论 → 诊断
+idea: 医生看着骨片，在纸上写下结论打勾
+items:
+  - {type: board, at: [180, 230], scale: 0.9}
+  - {type: bone, at: [180, 230], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 45]]}
+  - {type: person, hip: [400, 360], face: left, mood: think, hands: {l: [330, 320], r: [420, 400]}, feet: {l: [370, 466], r: [430, 466]}, scarf: red}
+  - {type: paper, at: [310, 330], scale: 0.8, lines: 3}
+  - {type: line, pts: [[292.0, 330], [305.2, 345.6], [331.6, 309.6]], w: 8, col: red, smooth: false}

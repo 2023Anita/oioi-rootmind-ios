@@ -1,0 +1,10 @@
+id: peasant
+kind: word
+chain: 给地主种地的穷苦农人 → 农民；佃农
+idea: 戴草帽的人弯腰锄地，远处山上是领主的城堡
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [460, 180], scale: 0.9}
+  - {type: person, name: p, hip: [230, 360], lean: 35, face: right, mood: strain, hat: gold, hands: {r: [310, 380], l: [290, 360]}, feet: {l: [190, 466], r: [260, 466]}, scarf: red}
+  - {type: hoe, at: [320, 400], scale: 1.0, ang: -30}
+  - {type: sprout, at: [400, 450], scale: 0.5, stage: 1}

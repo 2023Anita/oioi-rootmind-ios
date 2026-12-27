@@ -1,0 +1,13 @@
+id: alternative
+kind: word
+root: alter
+chain: 另一个 → 这条不行换那条 → 替代选择
+idea: 左门打着红叉，人转身走向右边另一扇门
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [60, 200], size: [130, 260], open: 0.0}
+  - {type: line, pts: [[85, 260], [165, 340]], w: 7, col: red}
+  - {type: line, pts: [[165, 260], [85, 340]], w: 7, col: red}
+  - {type: door, at: [400, 200], size: [130, 260], open: 0.5}
+  - {type: person, name: p, hip: [290, 358], face: right, mood: calm, hands: {r: [360, 320]}, feet: {l: [264, 466], r: [316, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[260, 160], [420, 150]], width: 16, col: red}

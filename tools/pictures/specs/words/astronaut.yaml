@@ -1,0 +1,10 @@
+id: astronaut
+kind: word
+root: astr
+chain: 星星间的水手 → 宇航员
+idea: 戴头盔的人漂在满天星星里，挥着手
+items:
+  - {type: star_sky, pts: [[433, 96], [426, 74], [206, 272], [292, 269], [106, 306], [535, 280], [459, 95], [516, 189], [236, 244], [277, 276]], r: 8}
+  - {type: person, name: p, hip: [300, 360], lean: 20, face: right, mood: happy, hands: {r: [380, 250], l: [230, 330]}, feet: {l: [250, 470], r: [330, 460]}, scarf: red}
+  - {type: ringshape, at: [345, 245], r: 34, col: sky, fill: sky}
+  - {type: globe, at: [120, 470], scale: 0.8}

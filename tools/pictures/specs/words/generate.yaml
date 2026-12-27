@@ -1,0 +1,11 @@
+id: generate
+kind: word
+root: gen
+chain: 使产生 → 转出电来 → 产生
+idea: 人摇动转轮，电线另一头的灯泡亮了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: strain, hands: {r: [250, 300], l: [240, 310]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: wheel, at: [290, 330], scale: 1.0, spin: true}
+  - {type: line, pts: [[330, 330], [420, 330], [440, 260]], w: 4}
+  - {type: bulb, at: [450, 220], scale: 1.0, 'on': true}

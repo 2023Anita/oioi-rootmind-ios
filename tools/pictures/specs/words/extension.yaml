@@ -1,0 +1,11 @@
+id: extension
+kind: word
+root: tend
+chain: 往外再伸长一截 → 延长；扩展
+idea: 一排砖的末端再接上一块红砖，红箭头向外伸
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: blocks, at: [80, 470], size: [60, 50], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0]], cols: [gold, ink]}
+  - {type: box, at: [390, 420], size: [60, 50], depth: 14, faces: {front: red}}
+  - {type: clock, at: [160, 240], scale: 0.7}
+  - {type: bold_arrow, pts: [[330, 330], [520, 330]], width: 22, col: red}

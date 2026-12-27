@@ -1,0 +1,13 @@
+id: interrupt
+kind: word
+root: rupt
+chain: 从中间断开 → 话被截断 → 打断
+idea: 两人中间的一根绳被从中间剪断，一人冲进来插话
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40], [480, 40]]}
+  - {type: person, name: a, hip: [110, 364], face: right, mood: surprise, feet: {l: [92.0, 466], r: [128.0, 466]}, hands: {r: [180, 300]}}
+  - {type: person, name: b, hip: [490, 364], face: left, mood: surprise, feet: {l: [472.0, 466], r: [508.0, 466]}, hands: {l: [420, 300]}}
+  - {type: rope, pts: [[180, 300], [270, 300]], thick: 5}
+  - {type: rope, pts: [[330, 300], [420, 300]], thick: 5}
+  - {type: person, name: p, hip: [300, 390], face: right, mood: shout, scale: 0.75, feet: {l: [286.5, 466], r: [313.5, 466]}, hands: {l: [270, 340], r: [330, 340]}, scarf: red}
+  - {type: effort, at: [300, 300], r: 50, angles: [-150, -90, -30], len: 16, col: red}

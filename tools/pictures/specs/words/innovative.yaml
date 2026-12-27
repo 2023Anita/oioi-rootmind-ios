@@ -1,0 +1,11 @@
+id: innovative
+kind: word
+root: nov
+chain: 带来新东西的 → 创新的
+idea: 画架上画着一个前所未有的会飞的轮子，旁边亮着灯泡
+items:
+  - {type: easel, at: [300, 330], scale: 1.8}
+  - {type: wheel, at: [300, 280], scale: 0.4}
+  - {type: paper_plane, at: [330, 250], scale: 0.4}
+  - {type: bulb, at: [470, 170], scale: 0.7, 'on': true}
+  - {type: star, at: [140, 170], r: 20, col: gold}

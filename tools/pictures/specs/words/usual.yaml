@@ -1,0 +1,13 @@
+id: usual
+kind: word
+root: us
+chain: 天天用的 → 平常的 → 通常的
+idea: 日历一样的一排钟表，每天同一时间燕子都飞回屋檐
+items:
+  - {type: clock, at: [120, 140], scale: 0.55, time: [8, 0]}
+  - {type: clock, at: [240, 140], scale: 0.55, time: [8, 0]}
+  - {type: clock, at: [360, 140], scale: 0.55, time: [8, 0]}
+  - {type: clock, at: [480, 140], scale: 0.55, time: [8, 0]}
+  - {type: house, at: [300, 470], scale: 1.4}
+  - {type: bird, at: [450, 300], scale: 0.9}
+  - {type: dashes, pts: [[520, 280], [420, 340]], w: 3, head: 10}

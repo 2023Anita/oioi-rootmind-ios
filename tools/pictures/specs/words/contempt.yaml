@@ -1,0 +1,10 @@
+id: contempt
+kind: word
+chain: 抬着下巴斜眼看人 → 蔑视
+idea: 一人抱着胳膊、仰起下巴扭头不看，对面的人还在夸夸其谈
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [200, 360], face: left, look: -20, mood: angry, hands: {r: [210, 310], l: [190, 315]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: person, name: b, hip: [440, 360], face: left, mood: happy, hands: {l: [380, 270], r: [470, 280]}, feet: {l: [410, 466], r: [470, 466]}, hat: ink}
+  - {type: bubble, at: [400, 140], rx: 70, ry: 40, kind: speech, tail: [420, 210], fill: gold, dots: [[380, 140], [400, 140], [420, 140]]}
+  - {type: line, pts: [[100, 180], [140, 170]], w: 4, col: red}

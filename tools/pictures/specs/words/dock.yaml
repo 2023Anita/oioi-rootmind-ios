@@ -1,0 +1,13 @@
+id: dock
+kind: word
+chain: 船靠到岸边拴好 → 码头；停靠
+idea: 一条帆船靠在木栈桥边，船头一根绳拴在桥桩上
+items:
+  - {type: water, y: 400, x: [40, 560], rows: 4, col: sky}
+  - {type: poly, pts: [[320, 370], [560, 370], [560, 398], [320, 398]], fill: gold}
+  - {type: stake, at: [340, 410], scale: 0.7}
+  - {type: stake, at: [450, 410], scale: 0.7}
+  - {type: stake, at: [540, 410], scale: 0.7}
+  - {type: boat, at: [190, 330], scale: 1.4}
+  - {type: rope, pts: [[270, 350], [310, 380], [340, 370]], thick: 4}
+  - {type: sack, at: [490, 345], scale: 0.5}

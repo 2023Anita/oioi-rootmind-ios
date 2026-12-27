@@ -1,0 +1,12 @@
+id: cast
+kind: word
+root: cast
+chain: 用力扔出去 → 投掷；（演员）选派
+idea: 人抡臂把一张网远远撒向水面
+items:
+  - {type: water, at: [0, 0], y: 440, x: [260, 560], rows: 3, col: sky}
+  - {type: ground, y: 470, x: [40, 250]}
+  - {type: person, name: p, hip: [140, 358], lean: 10, face: right, mood: calm, hands: {r: [220, 220]}, feet: {l: [114, 466], r: [166, 466]}, scarf: red}
+  - {type: dashes, pts: [[230, 210], [350, 150], [440, 300]], w: 3, head: 12}
+  - {type: sieve, at: [450, 340]}
+  - {type: motion, at: [190, 230], ang: 200, n: 3, len: 30, gap: 14}

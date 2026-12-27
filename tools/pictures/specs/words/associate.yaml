@@ -1,0 +1,14 @@
+id: associate
+kind: word
+root: soci
+chain: 结为同伴 → 连在一起 → 联系；同事
+idea: 两个人头上的想法泡被一根红线连在一起，一个想雨，一个想伞
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [440, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: think, feet: {l: [142.0, 466], r: [178.0, 466]}, scarf: red}
+  - {type: person, name: b, hip: [440, 364], face: left, mood: think, feet: {l: [422.0, 466], r: [458.0, 466]}}
+  - {type: bubble, at: [160, 120], rx: 60, ry: 40, kind: thought, fill: paper, tail: [160, 200]}
+  - {type: cloud, at: [160, 120], scale: 0.5, rain: true}
+  - {type: bubble, at: [440, 120], rx: 60, ry: 40, kind: thought, fill: paper, tail: [440, 200]}
+  - {type: umbrella, at: [440, 125], scale: 0.5}
+  - {type: dashes, pts: [[220, 120], [380, 120]], w: 3, col: red}

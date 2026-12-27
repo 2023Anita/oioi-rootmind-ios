@@ -1,0 +1,9 @@
+id: adequate
+kind: word
+root: equ
+chain: 朝相等靠拢 → 刚好够上标准 → 足够的
+idea: 罐子里的水正好倒到红线那么高，打勾
+items:
+  - {type: jug, at: [300, 330], scale: 2.0, level: 0.75}
+  - {type: line, pts: [[200, 270], [400, 270]], w: 5, col: red}
+  - {type: line, pts: [[450.0, 200], [472.0, 226.0], [516.0, 166.0]], w: 8, col: red, smooth: false}

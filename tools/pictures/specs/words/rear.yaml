@@ -1,0 +1,10 @@
+id: rear
+kind: word
+chain: 护在身后一点点养大 → 养育；后部
+idea: 大人怀里抱着婴儿，身后跟着一个学走路的小孩
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: right, mood: happy, hair: bun, hands: {r: [350, 300], l: [340, 310]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: baby, at: [355, 290], scale: 0.6, ang: -20}
+  - {type: person, name: c, hip: [170, 410], scale: 0.55, face: right, mood: happy, hands: {r: [200, 400], l: [150, 400]}, feet: {l: [160, 468], r: [185, 468]}}
+  - {type: heart, at: [300, 160], r: 22}

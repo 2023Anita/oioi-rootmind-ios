@@ -1,0 +1,12 @@
+id: instrument
+kind: word
+root: struct
+chain: 装备在手上的东西 → 工具 → 仪器；乐器
+idea: 一个人举着望远镜看月亮，脚边放着锤子和竖琴
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 60]]}
+  - {type: telescope, at: [300, 330], scale: 1.6}
+  - {type: person, name: p, hip: [170, 356], lean: 6, face: right, mood: think, hands: {l: [240, 280], r: [250, 300]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: moon, at: [470, 110], scale: 0.8}
+  - {type: hammer, at: [450, 430], scale: 0.6, ang: 90}
+  - {type: lyre, at: [90, 400], scale: 0.6}

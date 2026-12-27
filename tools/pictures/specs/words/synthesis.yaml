@@ -1,0 +1,13 @@
+id: synthesis
+kind: word
+root: thes
+chain: 把东西放在一起 → 合成；综合
+idea: 阳光和皮肤里的东西汇在一起，合成一颗小药丸
+items:
+  - {type: sun, at: [120, 140], scale: 0.9}
+  - {type: ball, at: [120, 400], r: 34, col: gold}
+  - {type: arrow, pts: [[180, 190], [270, 270]], col: red, w: 5}
+  - {type: arrow, pts: [[170, 380], [260, 320]], col: red, w: 5}
+  - {type: pot, at: [330, 320], scale: 1.2}
+  - {type: bold_arrow, pts: [[400, 310], [470, 310]], width: 18, col: red}
+  - {type: ball, at: [520, 310], r: 24, col: red}

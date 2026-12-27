@@ -1,0 +1,9 @@
+id: productive
+kind: word
+root: duc
+chain: 产出很多的 → 多产的；有成效的
+idea: 一棵树挂满了果子，地上的筐也装满了
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [240, 300], scale: 2.4, fruit: [[-30, -40], [10, -50], [30, -20], [-10, -20], [-30, -10], [20, -40]]}
+  - {type: bowl, at: [450, 440], food: true}

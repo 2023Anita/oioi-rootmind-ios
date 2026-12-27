@@ -1,0 +1,11 @@
+id: guide
+kind: word
+chain: 带路人在前面指方向 → 向导；指引
+idea: 前面的人一手提灯一手指路，后面的人跟着走向远处的神庙
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [500, 330], scale: 1.0}
+  - {type: person, name: g, hip: [300, 356], face: right, mood: happy, hands: {r: [390, 260], l: [270, 400]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: person, name: f, hip: [150, 370], face: right, mood: calm, scale: 0.85, hands: {r: [180, 330]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: dashes, pts: [[400, 250], [470, 210]], w: 3, head: 12, col: red}
+  - {type: footprints, pts: [[100, 480], [450, 490]], n: 6, scale: 0.5}

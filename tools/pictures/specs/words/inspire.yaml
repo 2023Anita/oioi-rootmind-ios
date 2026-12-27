@@ -1,0 +1,12 @@
+id: inspire
+kind: word
+root: spir
+chain: 往里吹一口气 → 激励；启发
+idea: 一人朝另一人头上吹出一缕气，那人头上的灯泡一下亮了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [420, 40]]}
+  - {type: person, name: a, hip: [170, 364], face: right, mood: happy, feet: {l: [152.0, 466], r: [188.0, 466]}}
+  - {type: nose_breath, at: [250, 220]}
+  - {type: dashes, pts: [[230, 220], [380, 190]], w: 3, col: red, head: 14}
+  - {type: person, name: b, hip: [420, 364], face: left, mood: surprise, feet: {l: [402.0, 466], r: [438.0, 466]}, scarf: red}
+  - {type: bulb, at: [420, 120], scale: 0.6, 'on': true}

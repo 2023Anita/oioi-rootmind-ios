@@ -1,0 +1,11 @@
+id: scatter
+kind: word
+chain: 一把撒出去 → 落得到处都是 → 撒；驱散
+idea: 一只手向外一扬，种子呈扇形四散飞落
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hand, at: [140, 300], scale: 1.1, ang: 60, spread: 1}
+  - {type: drops, pts: [[250, 250], [300, 320], [340, 230], [380, 380], [420, 290], [470, 420], [500, 330], [280, 420], [440, 200]], scale: 0.15, col: gold}
+  - {type: dashes, pts: [[200, 280], [480, 200]], w: 2}
+  - {type: dashes, pts: [[200, 300], [520, 340]], w: 2}
+  - {type: dashes, pts: [[200, 320], [460, 450]], w: 2}

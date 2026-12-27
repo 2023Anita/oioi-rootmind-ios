@@ -1,0 +1,12 @@
+id: erect
+kind: word
+root: reg
+chain: 向上直起来 → 立起柱子 → 建立；直立的
+idea: 两个人拉着绳子把一根柱子从斜躺拉成笔直
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: pillar, at: [360, 330], scale: 1.4}
+  - {type: dashes, pts: [[360, 466], [470, 380]], w: 3, col: ink}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: strain, lean: -20, feet: {l: [132.0, 466], r: [168.0, 466]}, hands: {r: [220, 300], l: [214, 310]}, scarf: red}
+  - {type: rope, pts: ['@p.hand_r', [356, 230]], thick: 5}
+  - {type: bold_arrow, pts: [[470, 360], [470, 160]], width: 18, col: red}

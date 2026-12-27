@@ -1,0 +1,9 @@
+id: essence
+kind: word
+root: ess
+chain: 存在本身 → 去掉外壳剩下的核 → 本质；精华
+idea: 一颗果子剥开，露出中间金色的核
+items:
+  - {type: nut, at: [300, 300], scale: 3.0}
+  - {type: bold_arrow, pts: [[120, 300], [200, 300]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[480, 300], [400, 300]], width: 16, col: red}

@@ -1,0 +1,11 @@
+id: chunk
+kind: word
+chain: 一大块一大块 → 大块；相当大的部分
+idea: 一根长木头被切成三大块，彼此隔开一段
+items:
+  - {type: log, at: [130, 300], scale: 1.3}
+  - {type: log, at: [300, 300], scale: 1.3}
+  - {type: log, at: [470, 300], scale: 1.3}
+  - {type: knife, at: [215, 170], scale: 0.8, ang: 90}
+  - {type: knife, at: [385, 170], scale: 0.8, ang: 90}
+  - {type: line, pts: [[60, 380], [540, 380]], w: 4}

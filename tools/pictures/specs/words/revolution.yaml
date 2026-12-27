@@ -1,0 +1,13 @@
+id: revolution
+kind: word
+root: volv
+chain: 转一整圈回来 → 公转；天翻地覆 → 革命
+idea: 地球绕着太阳转一整圈，旁边一个人推倒旧王座
+items:
+  - {type: sun, at: [230, 250], scale: 0.9}
+  - {type: orbit, at: [230, 250], rx: 170, ry: 90, a0: 0, a1: 340}
+  - {type: globe, at: [400, 250], scale: 0.3}
+  - {type: bold_arrow, pts: [[360, 140], [420, 170]], width: 12, col: red}
+  - {type: crown, at: [450, 430], scale: 0.8, ang: 70}
+  - {type: arrow, pts: [[450, 330], [450, 390]], col: red, w: 5}
+  - {type: ground, y: 470, x: [300, 560], shadows: []}

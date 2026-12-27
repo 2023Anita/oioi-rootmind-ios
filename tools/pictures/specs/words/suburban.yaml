@@ -1,0 +1,11 @@
+id: suburban
+kind: word
+root: urb
+chain: 郊区的 → 城外住宅区的
+idea: 郊区的房子前停着车，人开车去远处城里上班
+items:
+  - {type: city, at: [460, 200], scale: 0.7}
+  - {type: house, at: [150, 450], scale: 1.2}
+  - {type: cart_wagon, at: [330, 430], scale: 0.8}
+  - {type: dashes, pts: [[380, 410], [430, 300]], w: 3, head: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

@@ -1,0 +1,9 @@
+id: mansion
+kind: word
+root: mane
+chain: 住下来的地方 → 大宅子 → 大宅
+idea: 一座有很多窗户的大房子，旁边的小人显得很小
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 180]]}
+  - {type: house, at: [300, 470], scale: 2.6}
+  - {type: person, name: p, hip: [520, 417], face: left, mood: happy, scale: 0.5, feet: {l: [509, 466], r: [531, 466]}, scarf: red}

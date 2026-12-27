@@ -1,0 +1,8 @@
+id: spotlight
+kind: word
+chain: 一束强光照在一个人身上 → 聚光灯；焦点
+idea: 舞台上方的灯打下一束光，罩住中间的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_spotlight, at: [120, 90], to: [330, 460], spread: 90}
+  - {type: person, name: p, hip: [330, 360], face: front, mood: happy, hands: {l: [270, 230], r: [390, 230]}, feet: {l: [308.0, 466], r: [352.0, 466]}, scarf: red}

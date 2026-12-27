@@ -1,0 +1,10 @@
+id: sensitivity
+kind: word
+root: sent
+chain: 感觉有多灵 → 敏感；灵敏度
+idea: 一颗小水珠落进天平一边的盘里，天平就歪了
+items:
+  - {type: scale, at: [300, 190], arm: 160, tilt: -10, height: 280}
+  - {type: drop, at: [140, 170], scale: 0.35}
+  - {type: dashes, pts: [[140, 110], [140, 160]], w: 3, col: sky, head: 14}
+  - {type: effort, at: [300, 190], r: 40, angles: [-120, -60], len: 14, col: red}

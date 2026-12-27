@@ -1,0 +1,7 @@
+id: microwave
+kind: word
+chain: 用微波把食物从里面热起来 → 微波炉
+idea: 微波炉亮着灯，里面一碗饭冒热气，波纹线
+items:
+  - {type: b98_microwave, at: [300, 320], scale: 3.0}
+  - {type: sound, at: [200, 180], ang: -90, span: 40, n: 3}

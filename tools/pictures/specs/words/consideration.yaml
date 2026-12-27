@@ -1,0 +1,12 @@
+id: consideration
+kind: word
+root: sider
+chain: 替别人想 → 考虑；体贴
+idea: 下雨了，红围巾的人把伞举到别人头顶，自己淋着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40], [380, 40]]}
+  - {type: cloud, at: [300, 90], scale: 1.2, rain: true}
+  - {type: person, name: b, hip: [380, 380], face: left, mood: happy, scale: 0.85, feet: {l: [364.7, 466], r: [395.3, 466]}}
+  - {type: umbrella, at: [370, 200], scale: 0.9}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: calm, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [362, 250]}, scarf: red}
+  - {type: heart, at: [220, 170], r: 12}

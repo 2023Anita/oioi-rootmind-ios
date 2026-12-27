@@ -1,0 +1,9 @@
+id: comparison
+kind: word
+root: pari
+chain: 放在一起比 → 比较
+idea: 天平两边各放一个球，一大一小，人在旁边看着比
+items:
+  - {type: scale, at: [300, 170], arm: 150, tilt: -10, height: 290, left: {type: ball, r: 40, col: gold}, right: {type: ball, r: 24, col: red}}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[520, 30]]}
+  - {type: person, name: p, hip: [520, 406], face: left, mood: think, scale: 0.6, feet: {l: [507, 466], r: [533, 466]}, scarf: red}

@@ -1,0 +1,10 @@
+id: slump
+kind: word
+chain: 曲线一下子往下栽 → 暴跌；萧条；颓然倒下
+idea: 坐标里折线先平后猛地往下掉，旁边人瘫坐在椅子上
+items:
+  - {type: arrow, pts: [[80, 460], [80, 100]], col: ink, w: 4}
+  - {type: arrow, pts: [[80, 460], [520, 460]], col: ink, w: 4}
+  - {type: line, pts: [[90, 180], [200, 170], [280, 190], [320, 380], [420, 420]], w: 6, col: red}
+  - {type: chair, at: [460, 330], scale: 0.7}
+  - {type: person, name: p, hip: [460, 310], face: left, mood: sad, lean: -25, scale: 0.7, feet: {l: [420, 380], r: [410, 376]}, scarf: red, bend: {l_leg: -1, r_leg: -1}}

@@ -1,0 +1,11 @@
+id: ambassador
+kind: word
+chain: 代表本国派驻外国的大官 → 大使
+idea: 胸前别着本国小旗的人和另一国的领导握手，两面旗分立两边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flag, at: [80, 200], scale: 0.8, col: red}
+  - {type: flag, at: [520, 200], scale: 0.8, col: sky}
+  - {type: person, name: a, hip: [230, 360], face: right, mood: happy, hat: ink, hands: {r: [300, 330], l: [200, 380]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
+  - {type: person, name: b, hip: [370, 360], face: left, mood: happy, hands: {l: [302, 332], r: [400, 380]}, feet: {l: [340, 466], r: [400, 466]}}
+  - {type: effort, at: [300, 330], r: 26, angles: [-120, -90, -60], len: 12, col: gold}

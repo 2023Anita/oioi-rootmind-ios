@@ -1,0 +1,13 @@
+id: unveil
+kind: word
+root: vel
+chain: 揭去面纱 → 揭幕；公布
+idea: 众人拉开雕像上的红布，雕像露出来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: poly, pts: [[230, 470], [330, 470], [320, 420], [240, 420]], fill: gold, opacity: 0.6}
+  - {type: person, name: st, hip: [280, 329], face: front, mood: calm, scale: 0.8, hands: {r: [330, 240]}, feet: {l: [262, 416], r: [298, 416]}, bend: {r_arm: 1}, head_wash: sky}
+  - {type: poly, pts: [[340, 440], [440, 430], [460, 466], [330, 468]], fill: red, opacity: 0.6}
+  - {type: dashes, pts: [[350, 220], [400, 330], [410, 420]], w: 3, head: 12, col: red}
+  - {type: person, name: p, hip: [500, 356], lean: -15, face: left, mood: happy, hands: {l: [450, 430]}, feet: {l: [478, 466], r: [522, 466]}, scarf: red}
+  - {type: crowd, at: [110, 400], n: 2, happy: true}

@@ -1,0 +1,11 @@
+id: endorse
+kind: word
+chain: 在方案背面签名点头 → 支持；背书
+idea: 一人在一份方案上签下名字，另一只手竖起大拇指
+items:
+  - {type: line, pts: [[60, 430], [540, 430]], w: 5}
+  - {type: paper, at: [260, 360], scale: 1.4, ang: -5}
+  - {type: pen, at: [320, 360], scale: 0.9, ang: 40}
+  - {type: dashes, pts: [[220, 400], [260, 390], [300, 400]], w: 3, col: red}
+  - {type: b97_thumbsup, at: [460, 260], scale: 1.2}
+  - {type: tree, at: [460, 120], scale: 0.4}

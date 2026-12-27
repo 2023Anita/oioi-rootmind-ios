@@ -1,0 +1,11 @@
+id: loss
+kind: word
+chain: 原来有的没了 → 损失；丧失
+idea: 鸟回到原来的树林，只剩一排树桩，它的窝不见了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[120, 470], [160, 470], [155, 430], [125, 430]], fill: gold, opacity: 0.7}
+  - {type: poly, pts: [[260, 470], [300, 470], [295, 430], [265, 430]], fill: gold, opacity: 0.7}
+  - {type: poly, pts: [[400, 470], [440, 470], [435, 430], [405, 430]], fill: gold, opacity: 0.7}
+  - {type: bird, at: [300, 220], scale: 1.4}
+  - {type: dashes, pts: [[240, 300], [360, 300], [360, 360], [240, 360], [240, 300]], w: 2, head: 0}

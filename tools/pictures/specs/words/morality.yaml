@@ -1,0 +1,7 @@
+id: morality
+kind: word
+root: mor
+chain: 合乎习俗 → 是非对错 → 道德
+idea: 一架天平，一边是红心，一边是钱袋，天平偏向心
+items:
+  - {type: scale, at: [300, 170], arm: 160, tilt: 12, height: 290, left: {type: heart, r: 30, col: red}, right: {type: moneybag, scale: 0.5}}

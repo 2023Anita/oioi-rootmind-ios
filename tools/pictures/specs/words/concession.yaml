@@ -1,0 +1,11 @@
+id: concession
+kind: word
+root: cede
+chain: 一起后退一步 → 给人让路 → 让步
+idea: 窄桥上两人相遇，红围巾的人侧身让对方先过
+items:
+  - {type: water, at: [0, 0], y: 470, x: [40, 560], rows: 2, col: sky}
+  - {type: box, at: [60, 400], size: [480, 20], depth: 10}
+  - {type: person, name: p, hip: [250, 288], lean: -15, face: right, mood: happy, hands: {l: [200, 330]}, feet: {l: [224, 396], r: [276, 396]}, scarf: red}
+  - {type: person, name: p, hip: [400, 288], face: left, mood: calm, feet: {l: [374, 396], r: [426, 396]}}
+  - {type: bold_arrow, pts: [[230, 200], [150, 240]], width: 14, col: red}

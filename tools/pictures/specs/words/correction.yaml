@@ -1,0 +1,11 @@
+id: correction
+kind: word
+root: reg
+chain: 完全弄直 → 改正；纠正
+idea: 纸上一行字被红笔划掉，旁边改写成直直的一行
+items:
+  - {type: paper, at: [300, 300], scale: 2.6, lines: 0}
+  - {type: line, pts: [[200, 220], [240, 240], [280, 210], [320, 240], [380, 220]], w: 4}
+  - {type: line, pts: [[190, 228], [390, 224]], w: 6, col: red}
+  - {type: line, pts: [[200, 300], [380, 300]], w: 5, col: ink}
+  - {type: pen, at: [440, 330], scale: 0.9, ang: 30}

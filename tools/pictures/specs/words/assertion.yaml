@@ -1,0 +1,9 @@
+id: assertion
+kind: word
+root: sert
+chain: 坚决说出的话 → 断言
+idea: 大大的话泡里一只握紧的拳头和一个红勾
+items:
+  - {type: bubble, at: [300, 260], rx: 190, ry: 130, kind: speech, fill: paper, tail: [200, 420]}
+  - {type: fist, at: [250, 260]}
+  - {type: line, pts: [[330, 260], [360, 290], [420, 220]], w: 9, col: red}

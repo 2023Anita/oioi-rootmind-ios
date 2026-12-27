@@ -1,0 +1,14 @@
+id: model
+kind: word
+root: mod
+chain: 小尺度的样子 → 照着做的样板 → 模型；模范
+idea: 桌上一座小房子模型，旁边尺子量着，远处是照它盖的大房子
+items:
+  - {type: house, at: [450, 470], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[80, 380], [300, 380], [300, 392], [80, 392]], fill: gold}
+  - {type: line, pts: [[100, 392], [100, 466]], w: 4}
+  - {type: line, pts: [[280, 392], [280, 466]], w: 4}
+  - {type: house, at: [170, 380], scale: 0.5}
+  - {type: ruler, at: [250, 330], scale: 0.5, ang: 90}
+  - {type: dashes, pts: [[210, 330], [360, 330]], w: 3, head: 12}

@@ -1,0 +1,12 @@
+id: incapable
+kind: word
+root: cept
+chain: 拿不起来 → 无能力的；不能的
+idea: 人使出全力也抬不起大石头，旁边一个红叉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [330, 420], r: 70}
+  - {type: person, name: p, hip: [200, 358], lean: 20, face: right, mood: strain, hands: {r: [280, 410], l: [270, 400]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
+  - {type: effort, at: [300, 400], r: 90, angles: [-150, -90, -30], len: 16}
+  - {type: line, pts: [[444, 124], [496, 176]], w: 7, col: red}
+  - {type: line, pts: [[496, 124], [444, 176]], w: 7, col: red}

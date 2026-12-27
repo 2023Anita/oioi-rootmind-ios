@@ -1,0 +1,12 @@
+id: tug
+kind: word
+chain: 小拖船用绳子拉着大船 → 拖；拉
+idea: 一艘小拖船用粗绳拉着后面的大船进港
+items:
+  - {type: water, y: 380, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [150, 340], scale: 1.8, sail: false}
+  - {type: poly, pts: [[100, 300], [200, 300], [200, 340], [100, 340]], fill: gold}
+  - {type: boat, at: [450, 360], scale: 0.6, sail: false}
+  - {type: poly, pts: [[430, 330], [470, 330], [470, 360], [430, 360]], fill: red}
+  - {type: rope, pts: [[260, 340], [360, 360], [420, 350]], thick: 5}
+  - {type: arrow, pts: [[460, 280], [540, 280]], col: red, w: 5}

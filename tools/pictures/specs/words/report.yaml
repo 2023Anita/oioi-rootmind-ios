@@ -1,0 +1,12 @@
+id: report
+kind: word
+root: port
+chain: 把消息带回来 → 报告；报道
+idea: 人拿着一张纸跑回来交给坐着的人，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: chair, at: [460, 410], flip: true}
+  - {type: person, name: b, hip: [454, 380], face: left, mood: calm, hands: {l: [400, 330]}, feet: {l: [396, 466], r: [380, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, lean: 15, hands: {r: [380, 300]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: paper, at: [395, 300], scale: 0.5, lines: 3}
+  - {type: bold_arrow, pts: [[180, 200], [120, 140], [200, 100], [300, 130]], width: 14, col: red}

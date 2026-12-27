@@ -1,0 +1,18 @@
+id: inventory
+kind: word
+root: ven
+chain: 把找到的东西一一列进来 → 清单 → 存货
+idea: 店员拿着一张清单，对着货架上的东西一样样打勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: line, pts: [[260, 200], [520, 200]], w: 5}
+  - {type: line, pts: [[260, 330], [520, 330]], w: 5}
+  - {type: line, pts: [[270, 200], [270, 466]], w: 4}
+  - {type: line, pts: [[510, 200], [510, 466]], w: 4}
+  - {type: box, at: [300, 150], size: [50, 40]}
+  - {type: bottle, at: [420, 170], scale: 0.5}
+  - {type: bottle, at: [330, 300], scale: 0.5}
+  - {type: bread, at: [430, 310], scale: 0.5}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: think, hands: {r: [210, 290]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: paper, at: [220, 280], scale: 0.6, lines: 4}
+  - {type: line, pts: [[450, 120], [464.0, 134.0], [490, 104.0]], w: 9, col: red, smooth: false}

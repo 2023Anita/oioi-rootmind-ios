@@ -1,0 +1,9 @@
+id: shave
+kind: word
+chain: 剃刀刮掉满脸胡子 → 剃；刮脸
+idea: 侧脸下巴涂着白泡沫，剃刀刮过的一道露出皮肤
+items:
+  - {type: profile_head, at: [240, 280], scale: 1.6}
+  - {type: wash, pts: [[300, 330], [370, 320], [380, 400], [310, 420]], col: paper, opacity: 0.95}
+  - {type: b98_razor, at: [400, 380], scale: 1.4, ang: -30}
+  - {type: arrow, pts: [[440, 300], [440, 400]], col: red, w: 5}

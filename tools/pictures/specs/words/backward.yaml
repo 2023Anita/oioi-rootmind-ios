@@ -1,0 +1,9 @@
+id: backward
+kind: word
+chain: 脸朝前，脚却往后退 → 向后的；落后的
+idea: 人面朝右，却倒退着往左走，红箭头指向身后
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [360, 360], face: right, mood: surprise, lean: -10, hands: {l: [420, 300], r: [430, 290]}, feet: {l: [300, 466], r: [380, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[280, 300], [120, 300]], width: 20, col: red}
+  - {type: footprints, pts: [[260, 500], [80, 500]], n: 4, scale: 0.5}

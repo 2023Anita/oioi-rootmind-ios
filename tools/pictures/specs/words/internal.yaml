@@ -1,0 +1,11 @@
+id: internal
+kind: word
+chain: 放大镜看进身体里面 → 内部的
+idea: 一个人站着，放大镜罩在他胸口，镜片里露出心脏
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: calm, scale: 1.1, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: ringshape, at: [300, 290], r: 52, fill: paper, opacity: 0.9}
+  - {type: heart_organ, at: [300, 292], scale: 0.55}
+  - {type: magnifier, at: [330, 320], scale: 1.6}
+  - {type: arrow, pts: [[480, 200], [370, 270]], col: red, w: 5}

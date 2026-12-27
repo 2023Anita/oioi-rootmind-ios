@@ -1,0 +1,11 @@
+id: warden
+kind: word
+root: ward
+chain: 看守的人 → 管理员
+idea: 公园管理员戴着帽子，指着地上狐狸的脚印给学生看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 50]]}
+  - {type: person, name: w, hip: [180, 356], lean: 20, face: right, mood: happy, hands: {r: [270, 400]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red, hat: sage}
+  - {type: footprints, pts: [[300, 460], [520, 460]], n: 4, scale: 0.4, gap: 8}
+  - {type: person, name: s, hip: [450, 396], face: left, mood: surprise, scale: 0.65, feet: {l: [436, 466], r: [464, 466]}}
+  - {type: tree, at: [80, 380], scale: 0.6}

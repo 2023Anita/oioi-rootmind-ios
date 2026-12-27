@@ -1,0 +1,9 @@
+id: straight
+kind: word
+chain: 光一路不拐弯射过去 → 直的；直接地
+idea: 手电般的光线从灯泡笔直射到靶心
+items:
+  - {type: bulb, at: [110, 300], scale: 1.0, true: true, ang: 90}
+  - {type: line, pts: [[170, 300], [460, 300]], w: 6, col: gold, smooth: false}
+  - {type: ruler, at: [310, 380], scale: 2.0}
+  - {type: target, at: [490, 300], scale: 1.0}

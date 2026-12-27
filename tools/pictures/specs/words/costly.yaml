@@ -1,0 +1,11 @@
+id: costly
+kind: word
+chain: 一下花出去一大笔钱 → 昂贵的；代价高的
+idea: 一张巨大的价签，钱袋被掏空，钱币哗哗飞走
+items:
+  - {type: tag, at: [200, 200], scale: 2.4, ang: -10}
+  - {type: moneybag, at: [400, 400], scale: 1.4}
+  - {type: coin, at: [470, 280], scale: 0.4}
+  - {type: coin, at: [520, 220], scale: 0.4}
+  - {type: coin, at: [430, 200], scale: 0.4}
+  - {type: bold_arrow, pts: [[440, 320], [500, 170]], width: 14, col: red}

@@ -1,0 +1,9 @@
+id: lump
+kind: word
+chain: 皮肤下面鼓起的一块 → 块；肿块
+idea: 一条手臂皮肤上鼓起一个小包，放大镜对着它看
+items:
+  - {type: poly, pts: [[60, 330], [300, 310], [420, 300], [540, 310], [540, 380], [300, 390], [60, 400]], fill: gold}
+  - {type: poly, pts: [[260, 312], [290, 280], [320, 312]], fill: red}
+  - {type: magnifier, at: [330, 200], scale: 1.2}
+  - {type: ringshape, at: [290, 300], r: 40, col: red}

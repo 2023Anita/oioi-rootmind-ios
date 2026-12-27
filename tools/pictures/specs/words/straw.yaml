@@ -1,0 +1,11 @@
+id: straw
+kind: word
+chain: 晒干的麦秆 → 也指细长的吸管 → 稻草；吸管
+idea: 田里堆着一垛金黄的稻草，旁边一杯饮料插着吸管
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[80, 470], [120, 300], [240, 260], [330, 330], [360, 470]], fill: gold}
+  - {type: line, pts: [[120, 320], [150, 470]], w: 2}
+  - {type: line, pts: [[200, 280], [210, 470]], w: 2}
+  - {type: line, pts: [[290, 310], [280, 470]], w: 2}
+  - {type: b97_glass, at: [460, 400], scale: 1.0, level: 0.6, straw: true}

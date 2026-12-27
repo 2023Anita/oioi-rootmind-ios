@@ -1,0 +1,13 @@
+id: rhetoric
+kind: word
+chain: 把话说得花团锦簇 → 修辞；花言巧语
+idea: 人站在台上演讲，嘴里吐出的话泡里开满花和星星，台下人点头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[60, 330], [220, 330], [220, 470], [60, 470]], fill: gold}
+  - {type: person, name: p, hip: [140, 230], face: right, mood: happy, hands: {r: [220, 160], l: [100, 280]}, feet: {l: [120, 328], r: [160, 328]}, scarf: red}
+  - {type: bubble, at: [380, 140], rx: 130, ry: 70, kind: speech, tail: [240, 190], fill: gold}
+  - {type: flower, at: [330, 150], scale: 0.4}
+  - {type: star, at: [400, 120], r: 16, col: red}
+  - {type: flower, at: [450, 160], scale: 0.35}
+  - {type: crowd, at: [400, 440], scale: 1.0, happy: true}

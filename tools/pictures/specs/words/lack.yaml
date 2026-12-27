@@ -1,0 +1,11 @@
+id: lack
+kind: word
+chain: 该有的没有 → 缺乏
+idea: 一排骨头里缺了一块，旁边的太阳被乌云挡着
+items:
+  - {type: spine, at: [200, 300], scale: 1.4}
+  - {type: dashes, pts: [[170, 300], [230, 300], [230, 330], [170, 330], [170, 300]], w: 3, head: 0, col: red}
+  - {type: cloud, at: [420, 200], scale: 1.4, dark: true}
+  - {type: sun, at: [460, 150], scale: 0.6}
+  - {type: line, pts: [[376, 356], [424, 404]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[424, 356], [376, 404]], w: 8, col: red, smooth: false}

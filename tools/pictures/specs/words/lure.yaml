@@ -1,0 +1,12 @@
+id: lure
+kind: word
+chain: 钩上挂诱饵把鱼引过来 → 引诱；诱饵
+idea: 水里垂下的钩子挂着小虫，鱼游过来张嘴
+items:
+  - {type: water, y: 140, x: [40, 560], rows: 2, col: sky}
+  - {type: wash, pts: [[40, 140], [560, 140], [560, 540], [40, 540]], col: sky, opacity: 0.18}
+  - {type: line, pts: [[300, 40], [300, 330]], w: 2}
+  - {type: line, pts: [[300, 330], [300, 360], [320, 360], [322, 340]], w: 3}
+  - {type: b98_worm, at: [300, 350], scale: 0.4}
+  - {type: fish, at: [450, 360], scale: 1.4, flip: true}
+  - {type: arrow, pts: [[400, 400], [350, 380]], col: red, w: 5}

@@ -1,0 +1,10 @@
+id: warrior
+kind: word
+chain: 戴盔持盾上阵的人 → 战士
+idea: 戴头盔的人一手持盾一手握矛，弓步站定
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 70]]}
+  - {type: person, name: p, hip: [300, 370], face: right, mood: angry, hands: {r: [390, 300], l: [350, 330]}, feet: {l: [230, 466], r: [380, 466]}, bend: {r_leg: 1}, scarf: red}
+  - {type: helmet, at: '@p.head+[0,-14]', scale: 0.55}
+  - {type: spear, at: '@p.hand_r+[0,-70]', scale: 1.6, ang: -90}
+  - {type: shield, at: '@p.hand_l+[14,6]', scale: 0.8}

@@ -1,0 +1,16 @@
+id: apartment
+kind: word
+root: part
+chain: 隔开的一部分 → 公寓
+idea: 一栋楼隔成一个个小房间，每间窗口一盏灯，一间里有人挥手
+items:
+  - {type: poly, pts: [[150, 100], [450, 100], [450, 470], [150, 470]], fill: gold, opacity: 0.4}
+  - {type: line, pts: [[150, 100], [450, 100], [450, 470], [150, 470], [150, 100]], w: 4, smooth: false}
+  - {type: line, pts: [[150, 220], [450, 220]], w: 3}
+  - {type: line, pts: [[150, 340], [450, 340]], w: 3}
+  - {type: line, pts: [[300, 100], [300, 470]], w: 3}
+  - {type: bulb, at: [225, 160], scale: 0.3, 'on': true}
+  - {type: bulb, at: [375, 280], scale: 0.3, 'on': true}
+  - {type: bulb, at: [225, 400], scale: 0.3, 'on': true}
+  - {type: person, name: p, hip: [375, 429], face: front, mood: happy, scale: 0.35, hands: {l: [350, 400]}, feet: {l: [367, 462], r: [383, 462]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}

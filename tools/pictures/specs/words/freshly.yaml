@@ -1,0 +1,12 @@
+id: freshly
+kind: word
+chain: 刚从树上摘下来 → 新近地
+idea: 人刚从果树上摘下桃子放进篮子，桃子边闪着星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [380, 290], scale: 2.2, fruit: [[-20, -30], [20, -20], [0, -50]]}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: happy, hands: {r: [290, 210], l: [180, 340]}, feet: {l: [178.0, 466], r: [222.0, 466]}, scarf: red}
+  - {type: b98_fruit, at: [300, 200], scale: 0.5, kind: peach}
+  - {type: bowl, at: [170, 420], food: false}
+  - {type: b98_fruit, at: [170, 400], scale: 0.4}
+  - {type: star, at: [340, 170], r: 12, col: gold}

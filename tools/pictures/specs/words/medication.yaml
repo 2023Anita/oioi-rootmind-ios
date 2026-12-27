@@ -1,0 +1,12 @@
+id: medication
+kind: word
+root: medic
+chain: 治疗用的东西 → 按时吃的药 → 药物
+idea: 红围巾的人一手拿药丸一手拿水杯，旁边钟表到点
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45]]}
+  - {type: person, name: p, hip: [250, 364], face: right, mood: calm, hands: {l: [200, 240], r: [300, 230]}, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
+  - {type: ball, at: [300, 228], r: 8, col: red}
+  - {type: cup, at: [200, 240], scale: 0.4}
+  - {type: clock, at: [440, 240], scale: 0.8}
+  - {type: bottle, at: [440, 420], scale: 0.6}

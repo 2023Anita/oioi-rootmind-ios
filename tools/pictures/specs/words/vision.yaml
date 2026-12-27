@@ -1,0 +1,11 @@
+id: vision
+kind: word
+root: vis
+chain: 看的能力 → 视力；远见
+idea: 老鹰在高空用锐利的目光盯住地上的小鼠
+items:
+  - {type: bird, at: [160, 130], scale: 1.8}
+  - {type: sight, from: [170, 150], to: [430, 450], spread: 40, opacity: 0.25}
+  - {type: mouse, at: [440, 450], scale: 0.7}
+  - {type: eye_small, at: [450, 150], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

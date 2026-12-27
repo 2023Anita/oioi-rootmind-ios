@@ -1,0 +1,12 @@
+id: insurance
+kind: word
+root: sure
+chain: 给自己罩上无忧 → 出事有保障 → 保险
+idea: 暴风雨打向农舍，一面大盾牌挡在房子前面
+items:
+  - {type: cloud, at: [140, 110], scale: 1.4, dark: true, rain: true}
+  - {type: bolt, at: [230, 200], scale: 0.7}
+  - {type: house, at: [430, 450], scale: 1.3}
+  - {type: shield, at: [300, 340], scale: 1.6, col: gold}
+  - {type: line, pts: [[270, 340], [295, 370], [340, 310]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[430, 100]]}

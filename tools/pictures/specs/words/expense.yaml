@@ -1,0 +1,8 @@
+id: expense
+kind: word
+root: pend
+chain: 称出去的钱 → 费用
+idea: 秤盘上的钱币被称走，换回一筐东西
+items:
+  - {type: scale, at: [300, 160], arm: 150, tilt: 10, height: 300, left: {type: coin, scale: 0.6, stack: 3}, right: {type: sack, scale: 0.5}}
+  - {type: arrow, pts: [[200, 120], [400, 120]], col: red, w: 5}

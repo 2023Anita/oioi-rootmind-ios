@@ -1,0 +1,10 @@
+id: adult
+kind: word
+root: al
+chain: 朝着长大去 → 长成熟了 → 成年人
+idea: 小孩旁一条虚线长箭头，指向已经长高的大人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 30], [430, 45]]}
+  - {type: person, name: p, hip: [130, 408], face: right, mood: happy, scale: 0.55, feet: {l: [116, 466], r: [144, 466]}}
+  - {type: bold_arrow, pts: [[200, 380], [330, 330]], width: 16, col: red}
+  - {type: person, name: p, hip: [430, 358], face: right, mood: happy, hands: {r: [480, 360]}, feet: {l: [404, 466], r: [456, 466]}, scarf: red}

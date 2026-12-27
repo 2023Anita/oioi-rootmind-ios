@@ -1,0 +1,11 @@
+id: employment
+kind: word
+root: plic
+chain: 卷入工作 → 就业；雇用
+idea: 人顺着红箭头走进工厂大门，身后的“待业”长椅空了
+items:
+  - {type: factory, at: [420, 371], scale: 1.8}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {r: [220, 380]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: box, at: [215, 380], size: [40, 32], depth: 10, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: bold_arrow, pts: [[220, 250], [330, 290]], width: 16, col: red}

@@ -1,0 +1,12 @@
+id: simultaneously
+kind: word
+root: simil
+chain: 同一时刻 → 同时地
+idea: 两只钟指着同一时刻，下面两个人同时起跳
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
+  - {type: clock, at: [170, 120], scale: 0.6, time: [12, 0]}
+  - {type: clock, at: [430, 120], scale: 0.6, time: [12, 0]}
+  - {type: person, name: a, hip: [170, 334], face: right, mood: happy, feet: {l: [152.0, 436], r: [188.0, 436]}, hands: {l: [130, 220], r: [210, 220]}, scarf: red}
+  - {type: person, name: b, hip: [430, 334], face: right, mood: happy, feet: {l: [412.0, 436], r: [448.0, 436]}, hands: {l: [390, 220], r: [470, 220]}}
+  - {type: dashes, pts: [[230, 120], [370, 120]], w: 3, col: red}

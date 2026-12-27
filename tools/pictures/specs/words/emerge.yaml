@@ -1,0 +1,10 @@
+id: emerge
+kind: word
+root: merg
+chain: 从水里出来 → 露出水面 → 出现；浮现
+idea: 一只海豚般的大鱼从水面跃出，带出水花，红箭头向上
+items:
+  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
+  - {type: fish, at: [300, 280], scale: 2.0, ang: -60}
+  - {type: drops, pts: [[230, 350], [370, 340], [210, 310]], scale: 0.25}
+  - {type: bold_arrow, pts: [[460, 380], [460, 260], [460, 170]], width: 18, col: red}

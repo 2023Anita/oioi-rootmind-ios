@@ -1,0 +1,9 @@
+id: odds
+kind: word
+chain: 一个骰子，六面里只中一面 → 可能性；赔率
+idea: 两个骰子在桌上滚动，旁边的饼图里只有一小块红
+items:
+  - {type: die, at: [200, 330], scale: 1.6, ang: -15}
+  - {type: die, at: [330, 380], scale: 1.2, ang: 20}
+  - {type: b96_pie, at: [460, 200], scale: 1.2, frac: 0.17}
+  - {type: motion, at: [100, 330], ang: 180, n: 3, len: 30, gap: 14}

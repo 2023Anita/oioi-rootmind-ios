@@ -1,0 +1,12 @@
+id: verbal
+kind: word
+root: verb
+chain: 用话说的 → 口头的；言语的
+idea: 小孩张嘴说话，话泡里一块块彩色词块
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: c, hip: [200, 390], face: right, mood: shout, scale: 0.7, feet: {l: [185, 466], r: [215, 466]}}
+  - {type: bubble, at: [390, 230], rx: 140, ry: 90, kind: speech, tail: [250, 340], fill: gold}
+  - {type: poly, pts: [[300, 200], [370, 200], [370, 230], [300, 230]], fill: red, opacity: 0.55}
+  - {type: poly, pts: [[390, 200], [470, 200], [470, 230], [390, 230]], fill: sky, opacity: 0.55}
+  - {type: poly, pts: [[330, 250], [430, 250], [430, 280], [330, 280]], fill: sage, opacity: 0.55}

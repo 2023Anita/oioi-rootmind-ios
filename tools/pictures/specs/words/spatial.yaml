@@ -1,0 +1,11 @@
+id: spatial
+kind: word
+chain: 搭积木要想上下左右前后 → 空间的
+idea: 孩子坐着搭起一座积木塔，三个红箭头指向上、右、前
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 430], face: right, mood: think, scale: 0.7, hands: {r: [260, 380]}, feet: {l: [210, 466], r: [230, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: blocks, at: [280, 470], size: [60, 50], cells: [[0, 0], [1, 0], [2, 0], [0.5, 1], [1.5, 1], [1, 2]], cols: [gold, red, sky]}
+  - {type: arrow, pts: [[370, 300], [370, 160]], col: red, w: 5}
+  - {type: arrow, pts: [[370, 300], [500, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[370, 300], [470, 380]], col: red, w: 5}

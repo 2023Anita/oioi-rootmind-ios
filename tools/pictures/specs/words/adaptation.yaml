@@ -1,0 +1,10 @@
+id: adaptation
+kind: word
+root: apt
+chain: 朝环境调整 → 变得合适 → 适应
+idea: 小苗弯着身子朝太阳那边长
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: sun, at: [470, 130], scale: 0.9}
+  - {type: sprout, at: [200, 400], scale: 1.4, ang: 25, stage: 2}
+  - {type: bold_arrow, pts: [[250, 300], [350, 220]], width: 16, col: red}

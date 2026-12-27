@@ -1,0 +1,15 @@
+id: diagram
+kind: word
+root: graph
+chain: 用线条画出来 → 一看就懂的图 → 图表；示意图
+idea: 纸上几个方框用箭头连成一张流程图
+items:
+  - {type: paper, at: [300, 300], scale: 3.8, lines: 0}
+  - {type: box, at: [180, 150], size: [80, 50], depth: 8, faces: {front: gold, top: gold}}
+  - {type: box, at: [340, 150], size: [80, 50], depth: 8, faces: {front: sky, top: sky}}
+  - {type: box, at: [260, 300], size: [80, 50], depth: 8, faces: {front: red, top: red}}
+  - {type: box, at: [260, 400], size: [80, 40], depth: 8, faces: {front: gold, top: gold}}
+  - {type: arrow, pts: [[260, 180], [330, 180]], col: red, w: 4}
+  - {type: arrow, pts: [[230, 210], [280, 290]], col: red, w: 4}
+  - {type: arrow, pts: [[380, 210], [320, 290]], col: red, w: 4}
+  - {type: arrow, pts: [[300, 360], [300, 395]], col: red, w: 4}

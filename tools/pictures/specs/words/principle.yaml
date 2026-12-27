@@ -1,0 +1,11 @@
+id: principle
+kind: word
+root: prim
+chain: 最先抓住的 → 最底下那块基石 → 原则；原理
+idea: 一摞积木的最底层有一块红色基石，人手按着它
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[340, 100]]}
+  - {type: blocks, at: [250, 470], size: [64, 44], cells: [[0, 0], [2, 0], [0.5, 1], [1.5, 1], [1, 2]], cols: [gold, ink]}
+  - {type: blocks, at: [314, 470], size: [64, 44], cells: [[0, 0]], cols: [red]}
+  - {type: arrow, pts: [[346, 520], [346, 480]], col: red, w: 6}
+  - {type: dashes, pts: [[150, 300], [300, 440]], w: 3, col: red, head: 14}

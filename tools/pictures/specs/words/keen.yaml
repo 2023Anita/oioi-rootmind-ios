@@ -1,0 +1,10 @@
+id: keen
+kind: word
+chain: 鼻子灵，远处的食物都闻得到 → 热衷的；敏锐的
+idea: 熊仰起头嗅，长长的气味虚线一路连到远处一罐蜂蜜
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: profile_head, at: [160, 300], scale: 1.0}
+  - {type: nose_breath, at: [250, 300], scale: 1.0, col: red}
+  - {type: dashes, pts: [[260, 300], [360, 260], [440, 320], [480, 380]], w: 3, head: 14, col: red}
+  - {type: pot, at: [490, 420], scale: 0.7}

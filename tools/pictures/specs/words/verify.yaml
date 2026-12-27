@@ -1,0 +1,13 @@
+id: verify
+kind: word
+chain: 多处来源一一对一遍 → 核实；证实
+idea: 三张不同的纸用虚线连到中间一张，旁边都打上红勾
+items:
+  - {type: paper, at: [300, 380], scale: 1.4, lines: 5}
+  - {type: paper, at: [110, 160], scale: 0.8}
+  - {type: paper, at: [300, 120], scale: 0.8}
+  - {type: paper, at: [490, 160], scale: 0.8}
+  - {type: dashes, pts: [[140, 210], [260, 320]], w: 3, head: 10}
+  - {type: dashes, pts: [[300, 180], [300, 300]], w: 3, head: 10}
+  - {type: dashes, pts: [[460, 210], [340, 320]], w: 3, head: 10}
+  - {type: line, pts: [[370, 420], [390, 446], [430, 390]], w: 8, col: red}

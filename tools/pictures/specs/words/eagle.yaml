@@ -1,0 +1,10 @@
+id: eagle
+kind: word
+chain: 展翅高飞、眼睛极尖的猛禽 → 鹰
+idea: 一只鹰张开大翅膀在山上盘旋，视线一直望到地上的小老鼠
+items:
+  - {type: b97_eagle, at: [260, 170], scale: 2.0}
+  - {type: mountain, at: [470, 380], scale: 1.6}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: mouse, at: [220, 460], scale: 0.4}
+  - {type: dashes, pts: [[262, 220], [225, 440]], w: 3, head: 12, col: red}

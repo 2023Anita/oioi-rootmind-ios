@@ -1,0 +1,13 @@
+id: circuit
+kind: word
+root: it
+chain: 绕一圈走 → 电跑一整圈 → 电路；环行
+idea: 一圈电线连着电池和灯泡，红箭头沿着线绕圈
+items:
+  - {type: line, pts: [[140, 160], [460, 160], [460, 440], [140, 440], [140, 160]], w: 5, smooth: false}
+  - {type: box, at: [110, 260], size: [60, 100], depth: 10, faces: {front: ink, top: ink}, opacity: {front: 0.4, top: 0.4}}
+  - {type: bulb, at: [460, 300], scale: 1.0, 'on': true}
+  - {type: arrow, pts: [[220, 130], [380, 130]], col: red, w: 5}
+  - {type: arrow, pts: [[490, 220], [490, 380]], col: red, w: 5}
+  - {type: arrow, pts: [[380, 470], [220, 470]], col: red, w: 5}
+  - {type: arrow, pts: [[100, 380], [100, 220]], col: red, w: 5}

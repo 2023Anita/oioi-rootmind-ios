@@ -1,0 +1,9 @@
+id: temple
+kind: word
+chain: 柱子撑起的大殿 → 供人祭拜的地方 → 寺庙
+idea: 一座有柱廊和三角屋顶的殿堂，一束阳光正好照进殿里
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [100, 110], scale: 0.6}
+  - {type: temple, at: [330, 330], scale: 2.6}
+  - {type: dashes, pts: [[150, 150], [330, 380]], w: 4, col: gold, head: 14}

@@ -1,0 +1,12 @@
+id: determination
+kind: word
+root: termin
+chain: 心里划死界限 → 决心 → 测定
+idea: 探险者顶着风雪，一步步走向插着旗的终点
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 50]]}
+  - {type: cloud, at: [150, 120], dark: true}
+  - {type: person, name: p, hip: [250, 356], lean: 25, face: right, mood: strain, hands: {r: [320, 300], l: [200, 330]}, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
+  - {type: flag, at: [470, 380], scale: 1.2}
+  - {type: footprints, pts: [[60, 465], [200, 465]], n: 3, scale: 0.45, gap: 8}
+  - {type: motion, at: [400, 200], ang: 180, n: 4, len: 40, gap: 14}

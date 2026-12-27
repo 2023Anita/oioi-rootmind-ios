@@ -1,0 +1,10 @@
+id: tenure
+kind: word
+root: tain
+chain: 一直握着这个位子 → 任期；终身职
+idea: 人坐在椅子上，双手牢牢抓住扶手，旁边沙漏一年年漏下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 60]]}
+  - {type: chair, at: [260, 400], scale: 1.3}
+  - {type: person, name: p, hip: [266, 372], face: right, mood: happy, hands: {r: [300, 340], l: [290, 350]}, feet: {l: [330, 466], r: [344, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: hourglass, at: [460, 340], scale: 1.1, top: 0.3}

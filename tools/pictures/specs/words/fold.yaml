@@ -1,0 +1,10 @@
+id: fold
+kind: word
+root: fold
+chain: 折 → 对折起来 → 折叠；褶皱
+idea: 两只手把一张纸对折，红色弯箭头
+items:
+  - {type: paper, at: [300, 320], scale: 2.2, lines: 2, fold: true}
+  - {type: hand, at: [170, 350], scale: 1.0, ang: 70}
+  - {type: hand, at: [430, 350], scale: 1.0, ang: -70, flip: true}
+  - {type: bold_arrow, pts: [[420, 200], [300, 140], [190, 200]], width: 16, col: red}

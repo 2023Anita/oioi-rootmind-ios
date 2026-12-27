@@ -1,0 +1,10 @@
+id: entrance
+kind: word
+root: entr
+chain: 进去的地方 → 门口 → 入口；进入
+idea: 一座房子敞开的大门，地上一串脚印走进门
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [330, 470], scale: 2.6}
+  - {type: footprints, pts: [[80, 560], [300, 470]], n: 4, scale: 0.6, gap: 10}
+  - {type: bold_arrow, pts: [[140, 420], [230, 420], [300, 410]], width: 16, col: red}

@@ -1,0 +1,11 @@
+id: liver
+kind: word
+chain: 肚子右上方的大红器官 → 帮血排毒 → 肝
+idea: 正面人形的右上腹画着一块红褐色大器官，脏东西从血里被滤出来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], scale: 1.0, face: front, mood: calm, hands: {l: [240, 400], r: [360, 400]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: wash, pts: [[270, 310], [340, 300], [350, 325], [300, 345], [265, 335]], col: red, opacity: 0.9}
+  - {type: ringshape, at: [305, 325], r: 50, col: ink}
+  - {type: dashes, pts: [[350, 325], [470, 300]], w: 3, head: 12}
+  - {type: pile, at: [500, 320], scale: 0.35}

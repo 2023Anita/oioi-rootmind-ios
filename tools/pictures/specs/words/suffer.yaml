@@ -1,0 +1,11 @@
+id: suffer
+kind: word
+root: fer
+chain: 在下面承受 → 压着熬着 → 遭受；受苦
+idea: 人被背上的巨石压弯了腰，膝盖打弯，汗珠直掉，红箭头向下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: right, mood: strain, hands: {r: [320, 240], l: [300, 250]}, feet: {l: [260, 466], r: [340, 466]}, scarf: red, lean: 45, bend: {l_leg: 1, r_leg: 1}}
+  - {type: stone, at: [260, 200], scale: 1.0, r: 70}
+  - {type: drops, pts: [[390, 300], [400, 340]], scale: 0.2}
+  - {type: bold_arrow, pts: [[130, 120], [130, 260]], width: 18, col: red}

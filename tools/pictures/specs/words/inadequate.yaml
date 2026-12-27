@@ -1,0 +1,10 @@
+id: inadequate
+kind: word
+root: equ
+chain: 不 + 达到相等 → 够不上 → 不足的
+idea: 罐子里的水只有一点，远低于红线，打红叉
+items:
+  - {type: jug, at: [280, 330], scale: 2.0, level: 0.2}
+  - {type: line, pts: [[180, 270], [380, 270]], w: 5, col: red}
+  - {type: line, pts: [[446, 166], [514, 234]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[514, 166], [446, 234]], w: 9, col: red, smooth: false}

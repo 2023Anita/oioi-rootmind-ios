@@ -1,0 +1,10 @@
+id: critic
+kind: word
+root: crit
+chain: 下判断的人 → 评论家
+idea: 人拿着放大镜细看一幅画，手里拿着本子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [420, 330], scale: 2.0}
+  - {type: person, name: p, hip: [180, 358], face: right, mood: calm, hands: {r: [280, 280], l: [200, 340]}, feet: {l: [154, 466], r: [206, 466]}, scarf: red}
+  - {type: magnifier, at: [300, 270], scale: 0.7}

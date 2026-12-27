@@ -1,0 +1,10 @@
+id: craft
+kind: word
+chain: 母亲手把手教女儿织布 → 手艺；工艺品
+idea: 两人围着织机，大人的手引着孩子的手穿线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: weave, at: [300, 280], scale: 1.6}
+  - {type: person, name: m, hip: [150, 356], face: right, mood: happy, hair: long, dress: red, hands: {r: [240, 290]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: person, name: c, hip: [450, 396], face: left, mood: happy, scale: 0.65, hands: {l: [370, 310]}, feet: {l: [435, 466], r: [465, 466]}, scarf: red}
+  - {type: spool, at: [300, 430], scale: 0.6}

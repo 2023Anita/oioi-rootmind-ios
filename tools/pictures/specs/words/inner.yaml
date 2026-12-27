@@ -1,0 +1,9 @@
+id: inner
+kind: word
+chain: 一层层包着的最里面 → 内部的；内心的
+idea: 三层同心圆，最里面那一圈涂红，箭头指进去
+items:
+  - {type: ringshape, at: [300, 300], r: 200, fill: gold, opacity: 0.2}
+  - {type: ringshape, at: [300, 300], r: 130, fill: gold, opacity: 0.3}
+  - {type: ringshape, at: [300, 300], r: 60, fill: red, opacity: 0.6}
+  - {type: bold_arrow, pts: [[540, 100], [430, 200], [370, 260]], width: 18, col: red}

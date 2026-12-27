@@ -1,0 +1,13 @@
+id: surgery
+kind: word
+chain: 手术台上动刀接好断骨 → 外科手术
+idea: 病人躺在手术台上，医生拿着刀片，台上方一盏大灯
+items:
+  - {type: line, pts: [[120, 380], [480, 380]], w: 7}
+  - {type: line, pts: [[160, 380], [160, 470]], w: 5}
+  - {type: line, pts: [[440, 380], [440, 470]], w: 5}
+  - {type: person, name: p, hip: [300, 362], lean: 90, face: right, mood: sleep, scale: 0.85, feet: {l: [190, 368], r: [192, 364]}, hands: {l: [330, 372], r: [320, 374]}}
+  - {type: bone, at: [230, 330], scale: 0.6}
+  - {type: bulb, at: [300, 90], scale: 0.8, true: true, ang: 180}
+  - {type: knife, at: [460, 260], scale: 0.8, ang: 140}
+  - {type: hand, at: [500, 230], scale: 0.7, ang: -60, flip: true}

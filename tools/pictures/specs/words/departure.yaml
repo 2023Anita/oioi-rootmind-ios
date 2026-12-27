@@ -1,0 +1,11 @@
+id: departure
+kind: word
+root: part
+chain: 分开离去 → 离开；背离
+idea: 人提着箱子从家门口走开，回头挥手，红箭头离开
+items:
+  - {type: house, at: [130, 470], scale: 1.3}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 40]]}
+  - {type: person, name: p, hip: [380, 364], face: right, mood: calm, hands: {l: [340, 250], r: [420, 400]}, feet: {l: [358, 466], r: [402, 466]}, scarf: red, look: -10}
+  - {type: box, at: [410, 400], size: [40, 36], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: arrow, pts: [[420, 200], [540, 200]], col: red, w: 5}

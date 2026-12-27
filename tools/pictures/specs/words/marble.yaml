@@ -1,0 +1,13 @@
+id: marble
+kind: word
+chain: 带灰色花纹的白石头 → 大理石；弹珠
+idea: 一大块带灰色纹路的白石块，凿子刚凿下一角，旁边滚着几颗玻璃弹珠
+items:
+  - {type: poly, pts: [[120, 200], [380, 180], [420, 420], [140, 440]], fill: paper}
+  - {type: line, pts: [[120, 200], [380, 180], [420, 420], [140, 440], [120, 200]], w: 5, smooth: false}
+  - {type: line, pts: [[160, 260], [240, 300], [300, 280], [380, 330]], w: 3, col: sky}
+  - {type: line, pts: [[150, 360], [220, 350], [280, 390]], w: 3, col: sky}
+  - {type: nail, at: [400, 160], scale: 0.9, ang: -40}
+  - {type: ball, at: [460, 450], r: 16, col: red}
+  - {type: ball, at: [500, 430], r: 14, col: sky}
+  - {type: ball, at: [530, 460], r: 12, col: gold}

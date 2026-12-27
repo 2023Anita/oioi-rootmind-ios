@@ -1,0 +1,13 @@
+id: inevitable
+kind: word
+root: evit
+chain: 躲不开的 → 怎么绕都撞上 → 不可避免的
+idea: 人想绕开一块大石头，可左右两边都是墙，虚线路线只能撞上
+items:
+  - {type: poly, pts: [[40, 300], [560, 300], [560, 320], [40, 320]], fill: ink}
+  - {type: poly, pts: [[40, 460], [560, 460], [560, 480], [40, 480]], fill: ink}
+  - {type: stone, at: [420, 400], scale: 1.0, r: 56}
+  - {type: person, hip: [150, 410], face: right, mood: surprise, hands: {l: [130, 420], r: [170, 420]}, feet: {l: [140, 456], r: [160, 456]}, scarf: red, scale: 0.4}
+  - {type: dashes, pts: [[180, 400], [280, 340], [340, 370]], w: 3, head: 12, col: red}
+  - {type: line, pts: [[348, 228], [392, 272]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[392, 228], [348, 272]], w: 9, col: red, smooth: false}

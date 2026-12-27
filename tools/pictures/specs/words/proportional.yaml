@@ -1,0 +1,11 @@
+id: proportional
+kind: word
+root: part
+chain: 按份额的 → 成比例的；相称的
+idea: 一大一小两个房子形状完全相同，红虚线连起对应的角
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [170, 470], scale: 0.8}
+  - {type: house, at: [410, 470], scale: 1.8}
+  - {type: dashes, pts: [[170, 390], [410, 290]], w: 3, head: 12}
+  - {type: dashes, pts: [[210, 470], [490, 470]], w: 3, col: red}

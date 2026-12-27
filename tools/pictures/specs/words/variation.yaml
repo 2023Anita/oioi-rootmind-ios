@@ -1,0 +1,13 @@
+id: variation
+kind: word
+root: var
+chain: 变出一点不同 → 变化；变异
+idea: 一窝小鸟，每只嘴巴长短都不一样
+items:
+  - {type: bird, at: [120, 280], scale: 1.2}
+  - {type: bird, at: [300, 280], scale: 1.2}
+  - {type: bird, at: [480, 280], scale: 1.2}
+  - {type: line, pts: [[120, 320], [120, 340]], w: 6, col: red}
+  - {type: line, pts: [[300, 320], [300, 370]], w: 6, col: red}
+  - {type: line, pts: [[480, 320], [480, 400]], w: 6, col: red}
+  - {type: moon_phase, at: [300, 120], scale: 0.6, phase: 0.5}

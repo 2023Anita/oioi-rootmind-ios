@@ -1,0 +1,11 @@
+id: impact
+kind: word
+root: pact
+chain: 撞进去 → 冲击；影响
+idea: 一颗球猛地撞进墙里，墙上裂开，碎片四溅
+items:
+  - {type: blocks, at: [380, 470], size: [80, 70], cells: [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5]], cols: [gold, ink]}
+  - {type: ball, at: [330, 260], r: 40, col: red}
+  - {type: motion, at: [260, 260], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: effort, at: [380, 260], r: 60, angles: [-160, -120, 120, 160], len: 18}
+  - {type: ground, y: 470, x: [40, 560]}

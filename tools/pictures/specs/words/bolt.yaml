@@ -1,0 +1,10 @@
+id: bolt
+kind: word
+chain: 粗螺栓拧紧铁板；天上劈下一道闪电 → 螺栓；闪电
+idea: 一根大螺栓穿过两块铁板，右上角云里劈下闪电
+items:
+  - {type: poly, pts: [[80, 330], [400, 330], [400, 360], [80, 360]], fill: ink, opacity: 0.3}
+  - {type: poly, pts: [[80, 362], [400, 362], [400, 392], [80, 392]], fill: gold}
+  - {type: b98_screwbolt, at: [240, 340], scale: 1.5}
+  - {type: cloud, at: [470, 130], dark: true}
+  - {type: bolt, at: [470, 250]}

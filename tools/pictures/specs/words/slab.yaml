@@ -1,0 +1,9 @@
+id: slab
+kind: word
+chain: 又厚又平的一大块石板 → 厚板；平板
+idea: 一块厚石板盖在石台上，人用力推它
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[200, 380], [500, 380], [500, 466], [200, 466]], fill: gold}
+  - {type: b98_slab, at: [350, 360], scale: 1.8}
+  - {type: person, name: p, hip: [120, 360], face: right, mood: strain, lean: 35, hands: {l: [190, 340], r: [195, 350]}, feet: {l: [60, 466], r: [130, 466]}, scarf: red}

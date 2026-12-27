@@ -1,0 +1,9 @@
+id: ripe
+kind: word
+chain: 青果放几天变得又红又软 → 成熟的
+idea: 左边青色的果子，箭头指向右边红透的果子
+items:
+  - {type: b98_fruit, at: [140, 300], scale: 2.0, kind: apple, col: sage}
+  - {type: bold_arrow, pts: [[240, 300], [340, 300]], width: 18, col: red}
+  - {type: b98_fruit, at: [450, 300], scale: 2.4, kind: apple}
+  - {type: star, at: [520, 200], r: 14, col: gold}

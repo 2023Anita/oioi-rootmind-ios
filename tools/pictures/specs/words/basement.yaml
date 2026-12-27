@@ -1,0 +1,12 @@
+id: basement
+kind: word
+chain: 房子地面下面那一层 → 地下室
+idea: 剖面图：房子下方地面以下有个带梯子的小房间，红箭头向下
+items:
+  - {type: house, at: [300, 280], scale: 1.6}
+  - {type: poly, pts: [[40, 280], [560, 280], [560, 540], [40, 540]], fill: gold}
+  - {type: poly, pts: [[200, 300], [400, 300], [400, 470], [200, 470]], fill: paper}
+  - {type: ladder, at: [250, 380], scale: 0.9, h: 170}
+  - {type: box, at: [320, 420], size: [50, 40], depth: 10}
+  - {type: bulb, at: [340, 330], scale: 0.4, true: true}
+  - {type: bold_arrow, pts: [[480, 180], [480, 380]], width: 18, col: red}

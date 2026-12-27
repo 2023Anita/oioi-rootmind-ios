@@ -1,0 +1,14 @@
+id: belt
+kind: word
+chain: 绕腰一圈的带子；一圈环带 → 腰带；地带
+idea: 一个人腰上系着红腰带，旁边一颗行星外围绕着一圈石块带
+items:
+  - {type: ground, y: 470, x: [40, 300]}
+  - {type: person, name: p, hip: [160, 356], face: front, mood: happy, hands: {l: [120, 440], r: [200, 440]}, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: line, pts: [[140, 340], [180, 340]], w: 12, col: red}
+  - {type: sun, at: [430, 280], scale: 0.8}
+  - {type: orbit, at: [430, 280], rx: 110, ry: 40, a0: 0, a1: 360, col: ink}
+  - {type: stone, at: [330, 290], r: 10, col: ink}
+  - {type: stone, at: [520, 270], r: 10, col: ink}
+  - {type: stone, at: [430, 320], r: 10, col: ink}
+  - {type: stone, at: [470, 245], r: 8, col: ink}

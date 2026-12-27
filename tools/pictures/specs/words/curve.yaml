@@ -1,0 +1,7 @@
+id: curve
+kind: word
+chain: 线不走直路，弯成弧 → 曲线；弯曲
+idea: 坐标里一条先急升后变平的光滑曲线，一支笔正在画
+items:
+  - {type: b96_graph, at: [280, 300], scale: 3.0, kind: curve}
+  - {type: pen, at: [500, 140], scale: 1.0, ang: 30}

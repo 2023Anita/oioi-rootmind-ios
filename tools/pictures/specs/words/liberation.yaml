@@ -1,0 +1,11 @@
+id: liberation
+kind: word
+root: liber
+chain: 使自由 → 挣断锁链 → 解放
+idea: 人高举双手，手腕上的锁链断开飞散
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [300, 360], face: front, mood: happy, hands: {l: [200, 170], r: [400, 170]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: chain, at: [200, 200], scale: 0.8, a: [150, 230], b: [200, 180], broken: true}
+  - {type: chain, at: [400, 200], scale: 0.8, a: [400, 180], b: [450, 230], broken: true}
+  - {type: effort, at: [300, 160], r: 160, angles: [-150, -30], len: 18, col: red}

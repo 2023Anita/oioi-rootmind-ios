@@ -1,0 +1,9 @@
+id: connection
+kind: word
+chain: 一根线把月亮和大脑连起来 → 联系；连接
+idea: 左边月亮（睡眠），右边大脑，中间一根红线把两者连住
+items:
+  - {type: moon, at: [150, 280], scale: 1.4}
+  - {type: brain, at: [450, 280], scale: 1.6}
+  - {type: thread, pts: [[210, 290], [300, 340], [380, 290]], col: red}
+  - {type: knot, at: [300, 330], scale: 0.5}

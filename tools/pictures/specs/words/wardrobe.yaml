@@ -1,0 +1,13 @@
+id: wardrobe
+kind: word
+root: ward
+chain: 看管衣服的地方 → 衣柜 → 全部衣服
+idea: 打开的衣柜里挂满各种戏服
+items:
+  - {type: poly, pts: [[120, 100], [480, 100], [480, 470], [120, 470]], fill: gold, opacity: 0.35}
+  - {type: line, pts: [[120, 100], [480, 100], [480, 470], [120, 470], [120, 100]], w: 5, smooth: false}
+  - {type: line, pts: [[130, 150], [470, 150]], w: 4}
+  - {type: coat, at: [200, 270]}
+  - {type: coat, at: [300, 280], col: gold}
+  - {type: coat, at: [400, 270], col: sky}
+  - {type: lock, at: [500, 300], scale: 0.4}

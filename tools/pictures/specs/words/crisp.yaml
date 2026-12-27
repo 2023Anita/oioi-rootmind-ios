@@ -1,0 +1,9 @@
+id: crisp
+kind: word
+chain: 一口咬下脆生生 → 脆的；清新的
+idea: 咬了一口的苹果，缺口旁蹦出咔嚓线，旁边飘着秋叶
+items:
+  - {type: b98_fruit, at: [300, 320], scale: 3.6, kind: apple}
+  - {type: wash, pts: [[380, 250], [420, 280], [410, 330], [380, 340]], col: paper, opacity: 0.95}
+  - {type: effort, at: [420, 290], r: 50, angles: [-60, -20, 20, 60], len: 14, col: red}
+  - {type: b98_leaf, at: [130, 160], scale: 0.6, col: gold}

@@ -1,0 +1,11 @@
+id: photography
+kind: word
+chain: 用相机把光留下来 → 摄影
+idea: 人举着相机对准一棵树按下快门，闪光一亮
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: happy, hands: {r: [240, 260], l: [230, 270]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: b97_camera, at: [250, 255], scale: 0.8}
+  - {type: effort, at: [250, 230], r: 50, angles: [-120, -90, -60], len: 14, col: gold}
+  - {type: cone, from: [280, 260], to: [460, 290], spread: 25, opacity: 0.3}
+  - {type: tree, at: [470, 330], scale: 1.4}

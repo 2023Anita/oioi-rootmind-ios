@@ -1,0 +1,12 @@
+id: frequent
+kind: word
+chain: 风暴一次接一次地来 → 频繁的；常去
+idea: 海上的船头上一排乌云一个接一个，闪电接连落下
+items:
+  - {type: water, y: 440, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [300, 420], scale: 0.7}
+  - {type: cloud, at: [120, 140], scale: 0.8, dark: true, rain: true}
+  - {type: cloud, at: [300, 120], scale: 0.8, dark: true, rain: true}
+  - {type: cloud, at: [480, 140], scale: 0.8, dark: true, rain: true}
+  - {type: bolt, at: [200, 260], scale: 0.5}
+  - {type: bolt, at: [400, 260], scale: 0.5}

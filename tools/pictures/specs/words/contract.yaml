@@ -1,0 +1,12 @@
+id: contract
+kind: word
+root: tract
+chain: 拉到一起 → 收缩；把双方拉拢 → 订约
+idea: 两个人各拉一头把一卷合同拉在中间握手，红箭头向内
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50], [430, 50]]}
+  - {type: person, name: a, hip: [170, 356], face: right, mood: happy, hands: {r: [290, 320]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: person, name: b, hip: [430, 356], face: left, mood: happy, hands: {l: [310, 320]}, feet: {l: [408, 466], r: [452, 466]}}
+  - {type: scroll, at: [300, 220], lines: 3}
+  - {type: arrow, pts: [[100, 160], [220, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[500, 160], [380, 200]], col: red, w: 5}

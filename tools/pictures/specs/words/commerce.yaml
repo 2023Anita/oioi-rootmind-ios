@@ -1,0 +1,13 @@
+id: commerce
+kind: word
+root: merc
+chain: 一起做交易 → 买卖往来 → 商业；贸易
+idea: 两条船靠在一起，两边的人互相递钱和箱子，红箭头来回
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [160, 380]}
+  - {type: boat, at: [440, 380], flip: true}
+  - {type: box, at: [230, 190], size: [60, 50], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: coin, at: [370, 200], scale: 0.6, stack: 3}
+  - {type: arrow, pts: [[250, 140], [360, 140]], col: red, w: 5}
+  - {type: arrow, pts: [[350, 280], [240, 280]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: diplomat
+kind: word
+root: diplom
+chain: 带着对折公文的人 → 外交官
+idea: 人拿着对折封好的公文，从一面旗走向另一面旗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flag, at: [80, 260], scale: 0.7}
+  - {type: flag, at: [520, 260], scale: 0.7, flip: true}
+  - {type: person, name: p, hip: [290, 358], face: right, mood: calm, hands: {r: [340, 320]}, feet: {l: [264, 466], r: [316, 466]}, scarf: red, hat: ink}
+  - {type: envelope, at: [355, 315], scale: 0.5}
+  - {type: bold_arrow, pts: [[150, 160], [450, 160]], width: 14, col: red}

@@ -1,0 +1,10 @@
+id: statute
+kind: word
+root: sist
+chain: 立下的规矩 → 法令；法规
+idea: 一块刻着几行条文的石碑稳稳立在台座上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: box, at: [220, 400], size: [160, 70], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: tablet, at: [300, 290], scale: 2.0}
+  - {type: gavel, at: [470, 420], scale: 0.7}

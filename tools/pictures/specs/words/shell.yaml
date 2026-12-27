@@ -1,0 +1,9 @@
+id: shell
+kind: word
+chain: 包住身体的硬外壳 → 壳
+idea: 一只乌龟背着硬壳，旁边一个扇贝壳
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_turtle, at: [270, 390], scale: 2.6}
+  - {type: b96_shell, at: [480, 430], scale: 0.7}
+  - {type: bold_arrow, pts: [[150, 180], [220, 280]], width: 14, col: red}

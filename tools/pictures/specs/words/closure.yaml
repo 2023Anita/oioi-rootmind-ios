@@ -1,0 +1,11 @@
+id: closure
+kind: word
+root: clud
+chain: 关闭 → 关闭；了结
+idea: 路上拦了一道栅栏，挂着红叉，路走不通了
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: path, at: [0, 0], near: [150, 450, 520], far: [300, 260]}
+  - {type: fence, at: [300, 400], scale: 1.6}
+  - {type: line, pts: [[270, 250], [330, 310]], w: 7, col: red}
+  - {type: line, pts: [[330, 250], [270, 310]], w: 7, col: red}

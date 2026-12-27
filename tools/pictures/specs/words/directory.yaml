@@ -1,0 +1,10 @@
+id: directory
+kind: word
+root: reg
+chain: 指引方向的东西 → 一份名录 → 目录；名录
+idea: 路口一根指路牌伸出好几块牌子，旁边一张列着条目的单子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: signpost, at: [220, 330], scale: 1.6}
+  - {type: signpost, at: [220, 250], scale: 1.1, flip: true}
+  - {type: paper, at: [440, 300], scale: 1.4, lines: 5}

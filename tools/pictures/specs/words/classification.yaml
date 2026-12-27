@@ -1,0 +1,14 @@
+id: classification
+kind: word
+chain: 按样子分进不同格子 → 分类
+idea: 三个格子，鱼进鱼格、鸟进鸟格、鼠进鼠格，一条正被放进去
+items:
+  - {type: poly, pts: [[60, 360], [540, 360], [540, 480], [60, 480]], fill: gold}
+  - {type: line, pts: [[220, 360], [220, 480]], w: 4}
+  - {type: line, pts: [[380, 360], [380, 480]], w: 4}
+  - {type: fish, at: [140, 420], scale: 0.8}
+  - {type: bird, at: [300, 420], scale: 0.7}
+  - {type: mouse, at: [460, 425], scale: 0.7}
+  - {type: fish, at: [150, 220], scale: 0.7, ang: 40}
+  - {type: hand, at: [180, 160], scale: 0.8, ang: 160}
+  - {type: bold_arrow, pts: [[150, 260], [140, 340]], width: 14, col: red}

@@ -1,0 +1,12 @@
+id: relation
+kind: word
+root: fer
+chain: 带回来 → 两头连上 → 关系
+idea: 两个人各握绳子一头，绳上红箭头来回
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45], [450, 45]]}
+  - {type: person, hip: [150, 360], face: right, mood: happy, hands: {r: [230, 320], l: [120, 400]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: person, hip: [450, 360], face: left, mood: happy, hands: {l: [370, 320], r: [480, 400]}, feet: {l: [420, 466], r: [480, 466]}}
+  - {type: rope, pts: [[230, 320], [300, 340], [370, 320]], thick: 6}
+  - {type: arrow, pts: [[250, 270], [350, 270]], col: red, w: 5}
+  - {type: arrow, pts: [[350, 240], [250, 240]], col: red, w: 5}

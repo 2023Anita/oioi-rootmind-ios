@@ -1,0 +1,15 @@
+id: assemble
+kind: word
+root: simil
+chain: 聚到一起 → 集合；组装
+idea: 几个人从四面八方走向中间插着旗的地方
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: flag, at: [300, 380], scale: 0.8}
+  - {type: person, name: p, hip: [110, 385], face: right, mood: happy, scale: 0.8, feet: {l: [95.6, 466], r: [124.4, 466]}, scarf: red}
+  - {type: person, name: b, hip: [490, 385], face: left, mood: calm, scale: 0.8, feet: {l: [475.6, 466], r: [504.4, 466]}}
+  - {type: person, name: c, hip: [300, 367], face: right, mood: happy, scale: 0.5, feet: {l: [291.0, 416], r: [309.0, 416]}}
+  - {type: crowd, at: [300, 230], scale: 0.6, n: 3, rows: 1, gap: 50}
+  - {type: bold_arrow, pts: [[160, 340], [250, 360]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[440, 340], [350, 360]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[300, 250], [300, 300]], width: 12, col: red}

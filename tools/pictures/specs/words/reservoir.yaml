@@ -1,0 +1,11 @@
+id: reservoir
+kind: word
+root: serv
+chain: 存水的地方 → 水库；储藏
+idea: 一道大坝拦住一大片水，下游只流出一小股
+items:
+  - {type: poly, pts: [[40, 260], [330, 260], [330, 470], [40, 470]], fill: sky}
+  - {type: water, y: 280, x: [60, 320], rows: 3, col: sky}
+  - {type: poly, pts: [[330, 200], [380, 200], [420, 470], [330, 470]], fill: gold}
+  - {type: river, at: [0, 0], from: [420, 450], to: [560, 470], w0: 10, w1: 16}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

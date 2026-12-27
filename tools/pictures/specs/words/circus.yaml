@@ -1,0 +1,10 @@
+id: circus
+kind: word
+root: circ
+chain: 圆形的场子 → 马戏团
+idea: 大帐篷下的圆形场地里，人站在球上表演
+items:
+  - {type: tent, at: [170, 330], scale: 1.6}
+  - {type: orbit, at: [380, 470], rx: 170, ry: 40, a0: 0, a1: 360}
+  - {type: ball, at: [400, 430], r: 40, col: red}
+  - {type: person, name: p, hip: [400, 314], face: front, mood: happy, scale: 0.7, hands: {l: [230, 300], r: [370, 300]}, feet: {l: [382, 388], r: [418, 388]}, scarf: red}

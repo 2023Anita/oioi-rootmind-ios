@@ -1,0 +1,12 @@
+id: sentiment
+kind: word
+root: sent
+chain: 心里的感受 → 情感；观点
+idea: 人捧着一封旧信，胸前冒出一串小红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40]]}
+  - {type: person, name: p, hip: [260, 364], face: right, mood: happy, feet: {l: [242.0, 466], r: [278.0, 466]}, hands: {r: [320, 300], l: [310, 310]}, scarf: red}
+  - {type: envelope, at: [330, 290], scale: 0.6}
+  - {type: heart, at: [360, 200], r: 14}
+  - {type: heart, at: [400, 150], r: 18}
+  - {type: heart, at: [450, 100], r: 22}

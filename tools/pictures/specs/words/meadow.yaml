@@ -1,0 +1,14 @@
+id: meadow
+kind: word
+chain: 开满野花的一大片草地 → 草地；牧场
+idea: 远山前一片草地，到处是小花，几只羊在吃草
+items:
+  - {type: mountain, at: [300, 220], scale: 2.0}
+  - {type: poly, pts: [[40, 300], [560, 300], [560, 540], [40, 540]], fill: sage, opacity: 0.3}
+  - {type: flower, at: [120, 420], scale: 0.5}
+  - {type: flower, at: [250, 480], scale: 0.4}
+  - {type: flower, at: [480, 440], scale: 0.5}
+  - {type: flower, at: [360, 380], scale: 0.4}
+  - {type: sheep, at: [260, 380], scale: 0.8}
+  - {type: sheep, at: [420, 360], scale: 0.6}
+  - {type: grass, at: [80, 500], n: 5, gap: 30}

@@ -1,0 +1,11 @@
+id: gossip
+kind: word
+chain: 凑到耳边悄悄说别人 → 闲话；八卦
+idea: 一人捂嘴对着另一人耳朵说，旁边第三人竖耳偷听
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: happy, lean: 15, hands: {r: [252, 236]}, feet: {l: [178.0, 466], r: [222.0, 466]}, scarf: red}
+  - {type: person, name: a, hip: [300, 360], face: left, mood: surprise, feet: {l: [322.0, 466], r: [278.0, 466]}, scarf: gold}
+  - {type: person, name: b, hip: [440, 360], face: left, mood: think, lean: -10, feet: {l: [462.0, 466], r: [418.0, 466]}, scarf: sky}
+  - {type: sound, at: [250, 220], ang: 0, span: 30, n: 2}
+  - {type: dashes, pts: [[430, 200], [340, 180]], w: 3, head: 10}

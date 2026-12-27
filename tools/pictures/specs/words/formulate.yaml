@@ -1,0 +1,16 @@
+id: formulate
+kind: word
+root: form
+chain: 做成公式 → 把想法理成条 → 制定；阐述
+idea: 人在纸上画出方框和箭头，把头上一团乱线理成一条清楚的流程
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45]]}
+  - {type: person, hip: [150, 360], face: right, mood: think, hands: {r: [230, 330], l: [200, 340]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: line, pts: [[120, 120], [160, 90], [140, 140], [190, 100], [170, 150]], w: 3}
+  - {type: paper, at: [380, 320], scale: 2.4, lines: 0}
+  - {type: box, at: [300, 220], size: [60, 40], depth: 8, faces: {front: gold, top: gold}}
+  - {type: box, at: [400, 220], size: [60, 40], depth: 8, faces: {front: gold, top: gold}}
+  - {type: box, at: [350, 330], size: [60, 40], depth: 8, faces: {front: gold, top: gold}}
+  - {type: arrow, pts: [[360, 240], [400, 240]], col: red, w: 4}
+  - {type: arrow, pts: [[430, 270], [390, 330]], col: red, w: 4}
+  - {type: pen, at: [250, 300], scale: 1.0, ang: 30}

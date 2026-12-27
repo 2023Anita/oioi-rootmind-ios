@@ -1,0 +1,11 @@
+id: emotional
+kind: word
+root: mov
+chain: 心向外涌动的 → 情绪的；情感的
+idea: 人捧着脸流泪，胸口一颗红心冒出一圈圈波纹
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: sad, hands: {l: [270, 240], r: [330, 240]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: heart, at: [300, 300], r: 22, col: red}
+  - {type: effort, at: [300, 300], r: 50, angles: [-160, -20, 20, 160, 0, 180], len: 16, col: red}
+  - {type: drops, pts: [[280, 250], [320, 250]], scale: 0.15}

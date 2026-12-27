@@ -1,0 +1,10 @@
+id: completion
+kind: word
+root: ple
+chain: 填满 → 完成；结束
+idea: 一根进度条被一格格填满，最后一格变红，终点插旗
+items:
+  - {type: line, pts: [[60, 300], [500, 300], [500, 370], [60, 370], [60, 300]], w: 4, smooth: false}
+  - {type: poly, pts: [[60, 300], [400, 300], [400, 370], [60, 370]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[400, 300], [500, 300], [500, 370], [400, 370]], fill: red, opacity: 0.6}
+  - {type: flag, at: [530, 290], scale: 0.8}

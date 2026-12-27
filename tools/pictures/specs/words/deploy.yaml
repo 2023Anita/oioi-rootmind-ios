@@ -1,0 +1,14 @@
+id: deploy
+kind: word
+root: plic
+chain: 展开 → 部署
+idea: 一队小兵从一个点向四面八方展开站好位置
+items:
+  - {type: flag, at: [300, 250], scale: 0.7}
+  - {type: person, name: a, hip: [300, 277], face: front, mood: calm, scale: 0.5, feet: {l: [289, 326], r: [311, 326]}}
+  - {type: person, name: b, hip: [130, 417], face: front, mood: calm, scale: 0.5, feet: {l: [119, 466], r: [141, 466]}}
+  - {type: person, name: c, hip: [470, 417], face: front, mood: calm, scale: 0.5, feet: {l: [459, 466], r: [481, 466]}}
+  - {type: person, name: p, hip: [300, 467], face: front, mood: calm, scale: 0.5, feet: {l: [289, 516], r: [311, 516]}, scarf: red}
+  - {type: arrow, pts: [[270, 330], [170, 400]], col: red, w: 5}
+  - {type: arrow, pts: [[330, 330], [430, 400]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 350], [300, 420]], col: red, w: 5}

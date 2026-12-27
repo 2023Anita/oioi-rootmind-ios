@@ -1,0 +1,10 @@
+id: existence
+kind: word
+root: sist
+chain: 站出来活着 → 存在；生活
+idea: 太阳下，一棵小苗从土里钻出来站得直直的
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: sun, at: [440, 130], scale: 0.9}
+  - {type: sprout, at: [300, 430], scale: 1.6, stage: 2}
+  - {type: bold_arrow, pts: [[180, 440], [180, 280]], width: 16, col: red}

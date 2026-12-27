@@ -1,0 +1,13 @@
+id: ferry
+kind: word
+chain: 来回把人和车送过河 → 渡船；运送
+idea: 一只平底渡船载着一辆车和几个人从此岸驶向彼岸
+items:
+  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
+  - {type: poly, pts: [[40, 340], [100, 340], [100, 380], [40, 380]], fill: gold}
+  - {type: poly, pts: [[500, 340], [560, 340], [560, 380], [500, 380]], fill: gold}
+  - {type: poly, pts: [[160, 380], [440, 380], [420, 420], [180, 420]], fill: red}
+  - {type: b97_car, at: [260, 350], scale: 0.8}
+  - {type: person, name: p, hip: [390, 330], scale: 0.5, face: right, mood: happy, hands: {l: [380, 340], r: [400, 340]}, feet: {l: [385, 377], r: [395, 377]}, scarf: red}
+  - {type: dashes, pts: [[110, 470], [490, 470]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[490, 500], [110, 500]], w: 3, head: 12}

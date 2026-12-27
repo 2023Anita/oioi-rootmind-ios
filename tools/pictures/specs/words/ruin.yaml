@@ -1,0 +1,11 @@
+id: ruin
+kind: word
+chain: 塌了只剩断墙残柱 → 废墟；毁灭
+idea: 几根断掉的石柱和倒塌的墙块，后面是冒烟的火山
+items:
+  - {type: volcano, at: [430, 220], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pillar, at: [130, 370], scale: 1.3}
+  - {type: poly, pts: [[230, 470], [230, 360], [260, 340], [270, 380], [290, 470]], fill: gold}
+  - {type: pillar, at: [360, 430], scale: 0.9, ang: 80}
+  - {type: pile, at: [470, 450], scale: 0.6}

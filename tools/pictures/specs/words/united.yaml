@@ -1,0 +1,14 @@
+id: united
+kind: word
+root: uni
+chain: 合成一体的 → 团结的；联合的
+idea: 村民们肩并肩站成一排，挡在推土的机器前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [200, 400], scale: 1.6, n: 4}
+  - {type: factory, at: [460, 400]}
+  - {type: ball, at: [200, 200], r: 20, col: red}
+  - {type: dashes, pts: [[90, 300], [185, 215]], w: 3, head: 8}
+  - {type: dashes, pts: [[310, 300], [215, 215]], w: 3, head: 8}
+  - {type: line, pts: [[434, 234], [486, 286]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[486, 234], [434, 286]], w: 8, col: red, smooth: false}

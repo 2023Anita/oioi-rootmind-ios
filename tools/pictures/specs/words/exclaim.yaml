@@ -1,0 +1,10 @@
+id: exclaim
+kind: word
+root: claim
+chain: 喊出口 → 惊叫
+idea: 人看到东西吓了一跳，张大嘴喊出声来，声波向外散
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [250, 358], face: right, mood: shout, hands: {l: [200, 200], r: [310, 200]}, feet: {l: [224, 466], r: [276, 466]}, scarf: red}
+  - {type: sound, at: [290, 230], ang: 0, span: 100, n: 4, r0: 30, step: 24}
+  - {type: bold_arrow, pts: [[330, 120], [450, 100]], width: 14, col: red}

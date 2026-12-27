@@ -1,0 +1,9 @@
+id: rare
+kind: word
+chain: 悬崖上只开着一朵花 → 稀有的
+idea: 高高的石壁缝里只开着一朵红花，周围光秃秃
+items:
+  - {type: poly, pts: [[260, 80], [560, 80], [560, 560], [320, 560], [300, 400], [330, 260]], fill: gold}
+  - {type: flower, at: [300, 300], scale: 0.9}
+  - {type: star, at: [230, 230], r: 12, col: gold}
+  - {type: magnifier, at: [150, 380], scale: 1.4}

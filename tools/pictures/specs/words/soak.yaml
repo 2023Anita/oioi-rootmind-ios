@@ -1,0 +1,10 @@
+id: soak
+kind: word
+chain: 豆子泡在水里一整夜 → 浸泡
+idea: 大碗里的水没过豆子，旁边月亮表示过一夜
+items:
+  - {type: bowl, at: [300, 380], scale: 2.6, food: false}
+  - {type: wash, pts: [[200, 350], [400, 350], [370, 420], [230, 420]], col: sky, opacity: 0.5}
+  - {type: b98_beans, at: [300, 390], scale: 1.4}
+  - {type: moon, at: [470, 140], scale: 0.8}
+  - {type: arrow, pts: [[300, 200], [300, 320]], col: red, w: 5}

@@ -1,0 +1,13 @@
+id: worthy
+kind: word
+chain: 好到配得上特别对待 → 值得的；有价值的
+idea: 几封旧信被放进玻璃展柜，上方的灯光照着，旁边一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[160, 250], [440, 250], [440, 470], [160, 470]], fill: sky}
+  - {type: line, pts: [[160, 250], [440, 250], [440, 470], [160, 470], [160, 250]], w: 5, smooth: false}
+  - {type: envelope, at: [240, 380], scale: 0.7, ang: -10}
+  - {type: paper, at: [360, 370], scale: 0.6, ang: 8}
+  - {type: wash, pts: [[280, 60], [320, 60], [420, 250], [180, 250]], col: gold, opacity: 0.35}
+  - {type: bulb, at: [300, 60], scale: 0.4, true: true}
+  - {type: star, at: [500, 180], r: 22, col: gold}

@@ -1,0 +1,14 @@
+id: statistical
+kind: word
+root: sist
+chain: 统计的 → 用数据说话
+idea: 放大镜对着一张画着柱子和折线的图
+items:
+  - {type: paper, at: [280, 300], scale: 2.6, lines: 0}
+  - {type: line, pts: [[190, 400], [190, 200]], w: 3, col: ink}
+  - {type: line, pts: [[190, 400], [380, 400]], w: 3, col: ink}
+  - {type: line, pts: [[220, 400], [220, 330]], w: 14, col: gold}
+  - {type: line, pts: [[260, 400], [260, 280]], w: 14, col: red}
+  - {type: line, pts: [[300, 400], [300, 310]], w: 14, col: gold}
+  - {type: line, pts: [[340, 400], [340, 240]], w: 14, col: sky}
+  - {type: magnifier, at: [440, 200], ang: -30}

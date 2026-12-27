@@ -1,0 +1,13 @@
+id: scope
+kind: word
+root: scope
+chain: 看得到的那一片 → 范围；视野
+idea: 从望远镜射出的视线圈出一片区域，里面有树和房子，外面的都看不到
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [110, 364], face: right, mood: think, feet: {l: [92.0, 466], r: [128.0, 466]}, hands: {r: [160, 240], l: [150, 250]}, scarf: red}
+  - {type: telescope, at: [170, 240], scale: 0.5, ang: -10}
+  - {type: sight, from: [200, 230], to: [430, 340], spread: 120, opacity: 0.22}
+  - {type: house, at: [420, 440], scale: 0.6}
+  - {type: tree, at: [470, 400], scale: 0.5}
+  - {type: line, pts: [[540, 380], [534, 414], [517, 444], [490, 467], [457, 478], [423, 478], [390, 467], [363, 444], [346, 414], [340, 380], [346, 346], [363, 316], [390, 293], [423, 282], [457, 282], [490, 293], [517, 316], [534, 346], [540, 380]], w: 4, col: red}

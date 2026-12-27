@@ -1,0 +1,13 @@
+id: defendant
+kind: word
+root: fend
+chain: 为自己挡开的人 → 被人告的那方 → 被告
+idea: 法官桌前，一个人举着小盾，几根指过来的手指被挡开
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45]]}
+  - {type: box, at: [380, 330], size: [160, 140], depth: 20, faces: {front: gold, top: gold}}
+  - {type: gavel, at: [470, 290], scale: 1.0, ang: -30}
+  - {type: person, hip: [160, 360], face: right, mood: sad, hands: {r: [236, 300], l: [228, 322]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: shield, at: [262, 300], scale: 1.4}
+  - {type: hand, at: [360, 200], scale: 0.8, ang: -90, flip: true}
+  - {type: dashes, pts: [[330, 210], [290, 250]], w: 3, head: 12, col: red}

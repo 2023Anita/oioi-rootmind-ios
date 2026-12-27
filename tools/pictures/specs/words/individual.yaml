@@ -1,0 +1,8 @@
+id: individual
+kind: word
+chain: 一大群里的一个 → 个人；个别的
+idea: 一群人里，只有一个人被红圈圈出来
+items:
+  - {type: crowd, at: [300, 300], scale: 2.4, n: 4, rows: 2}
+  - {type: dashes, pts: [[340, 180], [420, 180], [420, 290], [340, 290], [340, 180]], w: 4, head: 0, col: red}
+  - {type: arrow, pts: [[500, 120], [430, 180]], col: red, w: 5}

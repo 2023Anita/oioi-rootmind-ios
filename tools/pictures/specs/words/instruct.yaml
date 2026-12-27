@@ -1,0 +1,12 @@
+id: instruct
+kind: word
+root: struct
+chain: 把做法建进人脑子里 → 指导 → 命令
+idea: 导游伸手掌示意“别碰”，游客停在画架前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [420, 40]]}
+  - {type: easel, at: [300, 330], scale: 1.2}
+  - {type: person, name: g, hip: [150, 356], face: right, mood: calm, hands: {r: [230, 250], l: [130, 400]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: hand, at: [240, 236], scale: 0.5, ang: 90}
+  - {type: person, hip: [440, 373], face: left, mood: surprise, scale: 0.85, hands: {l: [380, 330]}, feet: {l: [421, 466], r: [459, 466]}}
+  - {type: dashes, pts: [[280, 220], [330, 260]], w: 3, head: 0, col: red}

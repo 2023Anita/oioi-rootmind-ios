@@ -1,0 +1,14 @@
+id: migration
+kind: word
+root: migr
+chain: 成群迁移 → 季节性远行 → 迁移；迁徙
+idea: 一群鸟排成人字形，沿长长的虚线飞往远方的太阳
+items:
+  - {type: bird, at: [150, 300], scale: 0.8}
+  - {type: bird, at: [200, 260], scale: 0.8}
+  - {type: bird, at: [200, 340], scale: 0.8}
+  - {type: bird, at: [250, 220], scale: 0.8}
+  - {type: bird, at: [250, 380], scale: 0.8}
+  - {type: dashes, pts: [[300, 300], [420, 260], [520, 220]], w: 3, head: 12}
+  - {type: sun, at: [520, 160], scale: 0.5}
+  - {type: mountain, at: [480, 425], scale: 0.9}

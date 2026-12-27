@@ -1,0 +1,15 @@
+id: compartment
+kind: word
+root: part
+chain: 分成一格一格 → 隔间；车厢
+idea: 一节车厢被隔成几个小间，每间坐着一个人
+items:
+  - {type: poly, pts: [[60, 200], [540, 200], [540, 420], [60, 420]], fill: gold, opacity: 0.4}
+  - {type: line, pts: [[60, 200], [540, 200], [540, 420], [60, 420], [60, 200]], w: 4, smooth: false}
+  - {type: line, pts: [[220, 200], [220, 420]], w: 3}
+  - {type: line, pts: [[380, 200], [380, 420]], w: 3}
+  - {type: person, name: a, hip: [140, 357], face: front, mood: calm, scale: 0.5, feet: {l: [129, 406], r: [151, 406]}}
+  - {type: person, name: p, hip: [300, 357], face: front, mood: happy, scale: 0.5, feet: {l: [289, 406], r: [311, 406]}, scarf: red}
+  - {type: person, name: b, hip: [460, 357], face: front, mood: calm, scale: 0.5, feet: {l: [449, 406], r: [471, 406]}}
+  - {type: wheel, at: [150, 440], scale: 0.4}
+  - {type: wheel, at: [450, 440], scale: 0.4}

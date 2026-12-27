@@ -1,0 +1,10 @@
+id: guilty
+kind: word
+chain: 错过朋友生日，心里过意不去 → 内疚的；有罪的
+idea: 人低着头抓着后脑勺，面前日历上一个蛋糕日子被红叉划掉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: sad, look: 25, hands: {r: [200, 230], l: [170, 400]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: gift, at: [420, 330], scale: 1.1}
+  - {type: b96_cross_x, at: [420, 330], scale: 1.0}
+  - {type: drops, pts: [[250, 200]], scale: 0.25}

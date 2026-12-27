@@ -1,0 +1,10 @@
+id: gesture
+kind: word
+root: gest
+chain: 做出的动作 → 手势；姿态
+idea: 人抬手挥动打招呼，手边有挥动线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [280, 360], face: right, mood: happy, hands: {r: [370, 200], l: [250, 400]}, feet: {l: [250, 466], r: [310, 466]}, scarf: red}
+  - {type: hand, at: [390, 170], scale: 1.0, ang: 20}
+  - {type: sound, at: [390, 170], ang: -90, span: 100, n: 2, r0: 60, step: 18}

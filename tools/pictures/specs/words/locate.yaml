@@ -1,0 +1,11 @@
+id: locate
+kind: word
+root: loc
+chain: 放到某地 → 找出在哪 → 找到…位置；位于
+idea: 放大镜扫过地图，找到红定位针的位置
+items:
+  - {type: paper, at: [280, 320], scale: 3.6, lines: 0}
+  - {type: line, pts: [[180, 260], [260, 300], [360, 270]], w: 4, col: sky}
+  - {type: pin, at: [330, 330], scale: 0.9}
+  - {type: magnifier, at: [330, 330], scale: 1.4}
+  - {type: dashes, pts: [[180, 420], [300, 360]], w: 3, head: 12, col: red}

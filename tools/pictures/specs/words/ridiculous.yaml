@@ -1,0 +1,12 @@
+id: ridiculous
+kind: word
+chain: 牛插上小翅膀想飞 → 让人笑出声 → 荒谬的；可笑的
+idea: 一头大牛背上粘着两根小羽毛想起飞，旁边的人捧腹大笑
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 100], [470, 40]]}
+  - {type: ox, at: [230, 390], scale: 2.0}
+  - {type: b97_feather, at: [200, 280], scale: 0.7, ang: -60}
+  - {type: b97_feather, at: [250, 275], scale: 0.7, ang: -40}
+  - {type: effort, at: [230, 300], r: 60, angles: [-130, -90, -50], len: 14}
+  - {type: person, name: p, hip: [480, 370], lean: -10, face: left, mood: happy, hands: {l: [460, 330], r: [500, 330]}, feet: {l: [450, 466], r: [510, 466]}, scarf: red}
+  - {type: effort, at: [470, 240], r: 40, angles: [-150, -90, -30], len: 14, col: red}

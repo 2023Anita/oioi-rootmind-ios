@@ -1,0 +1,13 @@
+id: exceptionally
+kind: word
+root: cept
+chain: 超出一般地 → 格外地
+idea: 一排矮花中间，一朵向日葵格外地高
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flower, at: [120, 420], scale: 0.8}
+  - {type: flower, at: [220, 420], scale: 0.8}
+  - {type: flower, at: [380, 420], scale: 0.8}
+  - {type: flower, at: [480, 420], scale: 0.8}
+  - {type: flower, at: [300, 330], scale: 2.0}
+  - {type: star, at: [300, 100], r: 18, col: gold}

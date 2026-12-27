@@ -1,0 +1,11 @@
+id: poet
+kind: word
+chain: 望着山写诗句的人 → 诗人
+idea: 一人手持羽毛笔，望着远山写字，纸上一行行短句
+items:
+  - {type: mountain, at: [440, 260], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: think, look: -15, hands: {r: [270, 300], l: [250, 310]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: paper, at: [290, 320], scale: 0.6, lines: 4}
+  - {type: pen, at: [270, 280], scale: 0.6, ang: 20}
+  - {type: moon, at: [130, 110], scale: 0.6}

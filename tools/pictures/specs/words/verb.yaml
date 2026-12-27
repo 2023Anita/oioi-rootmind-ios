@@ -1,0 +1,11 @@
+id: verb
+kind: word
+root: verb
+chain: 一个词 → 表示动作的词 → 动词
+idea: 一排词块中间是一块红色的，里面画着奔跑的小人
+items:
+  - {type: poly, pts: [[60, 260], [190, 260], [190, 340], [60, 340]], fill: sky, opacity: 0.5}
+  - {type: poly, pts: [[220, 220], [380, 220], [380, 380], [220, 380]], fill: red, opacity: 0.35}
+  - {type: poly, pts: [[410, 260], [540, 260], [540, 340], [410, 340]], fill: sage, opacity: 0.5}
+  - {type: person, name: p, hip: [300, 307], lean: 20, face: right, mood: happy, scale: 0.55, feet: {l: [280, 366], r: [330, 350]}, scarf: red}
+  - {type: motion, at: [250, 300], ang: 180, n: 3, len: 20, gap: 14}

@@ -1,0 +1,15 @@
+id: jungle
+kind: word
+chain: 树藤密密麻麻的热带森林 → 丛林
+idea: 密密的大叶树和藤蔓交缠，树上挂着鸟，树丛里一双眼睛
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: b97_palm, at: [130, 250], scale: 1.6}
+  - {type: tree, at: [320, 230], scale: 2.2}
+  - {type: b97_palm, at: [470, 280], scale: 1.4}
+  - {type: line, pts: [[200, 160], [230, 260], [210, 360]], w: 3, col: sage}
+  - {type: line, pts: [[400, 150], [380, 250], [410, 340]], w: 3, col: sage}
+  - {type: grass, at: [300, 470], n: 10, gap: 26}
+  - {type: eye_small, at: [280, 440], scale: 0.4}
+  - {type: eye_small, at: [305, 440], scale: 0.4}
+  - {type: bird, at: [320, 100], scale: 0.6}

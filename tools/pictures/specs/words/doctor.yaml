@@ -1,0 +1,10 @@
+id: doctor
+kind: word
+root: doc
+chain: 教人、懂行的人 → 医生；博士
+idea: 穿白衣的医生一手拿药瓶，一手拿书
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: calm, hands: {r: [380, 320], l: [220, 320]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red, dress: sky}
+  - {type: bottle, at: [395, 300], scale: 0.6}
+  - {type: book, at: [200, 320], scale: 0.6}

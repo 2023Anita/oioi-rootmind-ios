@@ -1,0 +1,12 @@
+id: species
+kind: word
+root: spect
+chain: 外观样子不同 → 一类一类 → 物种
+idea: 羊、鸟、鱼、老鼠各排一格，每一格是一种
+items:
+  - {type: line, pts: [[60, 300], [540, 300]], w: 3, col: ink}
+  - {type: line, pts: [[300, 100], [300, 500]], w: 3, col: ink}
+  - {type: sheep, at: [170, 220], scale: 0.9}
+  - {type: bird, at: [430, 200]}
+  - {type: fish, at: [170, 410]}
+  - {type: mouse, at: [430, 410]}

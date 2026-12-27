@@ -1,0 +1,19 @@
+id: fishery
+kind: word
+chain: 一大片专门捕鱼的海 → 渔场；渔业
+idea: 海面上几条渔船撒网，水下鱼群
+items:
+  - {type: water, y: 200, x: [40, 560], rows: 2, col: sky}
+  - {type: boat, at: [160, 170], scale: 0.6, sail: false}
+  - {type: boat, at: [420, 170], scale: 0.6, sail: false}
+  - {type: line, pts: [[200, 200], [240, 360], [340, 380], [380, 200]], w: 2}
+  - {type: fish, at: [120, 330], scale: 0.6}
+  - {type: fish, at: [210, 330], scale: 0.6}
+  - {type: fish, at: [300, 330], scale: 0.6}
+  - {type: fish, at: [390, 330], scale: 0.6}
+  - {type: fish, at: [480, 330], scale: 0.6}
+  - {type: fish, at: [120, 410], scale: 0.6}
+  - {type: fish, at: [210, 410], scale: 0.6}
+  - {type: fish, at: [300, 410], scale: 0.6}
+  - {type: fish, at: [390, 410], scale: 0.6}
+  - {type: fish, at: [480, 410], scale: 0.6}

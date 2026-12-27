@@ -1,0 +1,11 @@
+id: horror
+kind: word
+chain: 吓得浑身发抖，说不出话 → 恐惧；恐怖
+idea: 人双手捂脸，瞪大眼往后缩，背后是一个巨大的黑影
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wash, pts: [[340, 470], [340, 200], [400, 100], [480, 90], [540, 180], [540, 470]], col: ink, opacity: 0.6}
+  - {type: eye, at: [430, 170], size: 20}
+  - {type: eye, at: [480, 170], size: 20}
+  - {type: person, name: p, hip: [200, 356], lean: -15, face: right, mood: surprise, hands: {r: [230, 230], l: [200, 230]}, feet: {l: [160, 466], r: [240, 466]}, scarf: red}
+  - {type: effort, at: [210, 220], r: 50, angles: [-150, -120, -60, -30], len: 14, col: red}

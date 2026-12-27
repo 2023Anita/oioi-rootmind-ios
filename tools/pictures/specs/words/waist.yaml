@@ -1,0 +1,9 @@
+id: waist
+kind: word
+chain: 胸和臀之间最细的那一圈 → 腰
+idea: 正面站着的人，腰上围着一圈红色软尺
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: happy, hands: {l: [250, 360], r: [350, 360]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: orbit, at: [300, 352], rx: 36, ry: 12, a0: 0, a1: 360, col: red}
+  - {type: line, pts: [[336, 352], [380, 400], [370, 440]], w: 4, col: red}

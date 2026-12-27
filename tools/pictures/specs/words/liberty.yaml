@@ -1,0 +1,11 @@
+id: liberty
+kind: word
+root: liber
+chain: 自由 → 无拘无束 → 自由
+idea: 打开的鸟笼旁一段断开的锁链，小鸟飞向天空
+items:
+  - {type: cage, at: [180, 340], scale: 1.6, open: true}
+  - {type: chain, at: [200, 470], scale: 1.0, a: [100, 470], b: [300, 470], broken: true}
+  - {type: bird, at: [400, 150], scale: 1.4}
+  - {type: bird, at: [480, 220], scale: 0.8}
+  - {type: bold_arrow, pts: [[260, 260], [340, 200]], width: 14, col: red}

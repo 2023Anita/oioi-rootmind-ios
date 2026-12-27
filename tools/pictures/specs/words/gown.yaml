@@ -1,0 +1,11 @@
+id: gown
+kind: word
+chain: 毕业生穿长袍戴方帽 → 长袍；礼服
+idea: 人穿垂到脚边的长袍，头戴方帽，手举卷起的证书
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [230, 360], r: [380, 200]}, feet: {l: [278.0, 466], r: [322.0, 466]}}
+  - {type: poly, pts: [[280, 260], [320, 260], [380, 460], [220, 460]], fill: ink, opacity: 0.55}
+  - {type: poly, pts: [[260, 210], [300, 196], [340, 210], [300, 224]], fill: ink, opacity: 0.8}
+  - {type: line, pts: [[340, 210], [350, 240]], w: 3, col: red}
+  - {type: scroll, at: [400, 180], scale: 0.5, ang: 30}

@@ -1,0 +1,12 @@
+id: create
+kind: word
+root: cre
+chain: 生出来 → 创造
+idea: 两只手把一团泥捏成一只罐子，周围闪着光
+items:
+  - {type: pot, at: [300, 330], scale: 1.8}
+  - {type: hand, at: [180, 330], scale: 0.9, ang: 70}
+  - {type: hand, at: [420, 330], scale: 0.9, ang: -70, flip: true}
+  - {type: star, at: [300, 130], r: 22, col: gold}
+  - {type: star, at: [180, 180], r: 14, col: gold}
+  - {type: star, at: [420, 180], r: 14, col: gold}

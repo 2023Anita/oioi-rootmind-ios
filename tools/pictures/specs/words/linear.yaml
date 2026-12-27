@@ -1,0 +1,12 @@
+id: linear
+kind: word
+chain: 各个点都落在一条直线上 → 线性的；直线的
+idea: 坐标轴上一串点，被一条红直线连成斜线
+items:
+  - {type: arrow, pts: [[100, 500], [100, 100]], col: ink, w: 5}
+  - {type: arrow, pts: [[100, 500], [520, 500]], col: ink, w: 5}
+  - {type: line, pts: [[110, 480], [500, 140]], w: 6, col: red}
+  - {type: ball, at: [180, 419], r: 12, col: gold}
+  - {type: ball, at: [270, 341], r: 12, col: gold}
+  - {type: ball, at: [360, 262], r: 12, col: gold}
+  - {type: ball, at: [450, 184], r: 12, col: gold}

@@ -1,0 +1,10 @@
+id: achievement
+kind: word
+root: capit
+chain: 到达顶点 → 做成的事 → 成就
+idea: 人站在山顶举着奖杯，身后插着旗
+items:
+  - {type: mountain, at: [300, 450], scale: 2.5}
+  - {type: person, name: p, hip: [310, 308], face: front, mood: happy, scale: 0.75, hands: {r: [345, 205], l: [275, 205]}, feet: {l: [290, 388], r: [330, 388]}, scarf: red}
+  - {type: trophy, at: [310, 185], scale: 0.4}
+  - {type: flag, at: [230, 300], scale: 0.5}

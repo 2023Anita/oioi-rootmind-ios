@@ -1,0 +1,13 @@
+id: fade
+kind: word
+chain: 颜色一点点变淡 → 褪色；逐渐消失
+idea: 一排同样的花从左到右颜色越来越淡，最后只剩轮廓
+items:
+  - {type: flower, at: [110, 320], scale: 1.0}
+  - {type: ringshape, at: [230, 260], r: 30, fill: red, opacity: 0.5}
+  - {type: ringshape, at: [350, 260], r: 30, fill: red, opacity: 0.25}
+  - {type: ringshape, at: [470, 260], r: 30}
+  - {type: line, pts: [[230, 290], [230, 400]], w: 4, col: sage}
+  - {type: line, pts: [[350, 290], [350, 400]], w: 4, col: sage}
+  - {type: dashes, pts: [[470, 290], [470, 400]], w: 3}
+  - {type: bold_arrow, pts: [[100, 480], [500, 480]], width: 12, col: red}

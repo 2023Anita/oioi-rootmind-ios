@@ -1,0 +1,11 @@
+id: rub
+kind: word
+chain: 来回蹭，摩擦生电 → 摩擦；擦
+idea: 手拿气球在头发上来回蹭，头发竖起，气球边冒火花
+items:
+  - {type: profile_head, at: [230, 330], scale: 1.3}
+  - {type: ball, at: [300, 200], r: 60, col: red}
+  - {type: hand, at: [360, 240], scale: 0.8, ang: -40, flip: true}
+  - {type: bold_arrow, pts: [[220, 110], [380, 110]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[380, 140], [220, 140]], width: 12, col: red}
+  - {type: bolt, at: [400, 300], scale: 0.4}

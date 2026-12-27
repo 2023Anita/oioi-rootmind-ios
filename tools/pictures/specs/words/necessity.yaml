@@ -1,0 +1,11 @@
+id: necessity
+kind: word
+root: cede
+chain: 离不开的东西 → 必需品；必要
+idea: 人手里捧着面包和水壶，离了它们不行
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: calm, hands: {l: [240, 330], r: [360, 330]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: bread, at: [230, 320], scale: 0.6}
+  - {type: jug, at: [370, 320], scale: 0.6, level: 0.6}
+  - {type: heart, at: [300, 120], r: 22}

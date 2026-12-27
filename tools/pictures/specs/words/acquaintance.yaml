@@ -1,0 +1,10 @@
+id: acquaintance
+kind: word
+chain: 街上碰到以前见过的人 → 熟人；了解
+idea: 商店门口两人认出对方，抬手打招呼
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 468], scale: 1.2}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: happy, hands: {r: [180, 200]}, feet: {l: [108.0, 466], r: [152.0, 466]}, scarf: red}
+  - {type: person, name: a, hip: [470, 360], face: left, mood: surprise, hands: {l: [420, 210]}, feet: {l: [492.0, 466], r: [448.0, 466]}, scarf: gold, hair: bun}
+  - {type: bubble, at: [300, 110], rx: 60, ry: 36, kind: thought, tail: [200, 180]}

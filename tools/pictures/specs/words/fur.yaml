@@ -1,0 +1,10 @@
+id: fur
+kind: word
+chain: 动物身上厚厚的软毛 → 毛皮
+idea: 一只海獭浮在水上，身上一层浓密蓬松的毛，手摸上去陷进去
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 3, col: sky}
+  - {type: b97_seal, at: [300, 330], scale: 2.2, col: gold}
+  - {type: effort, at: [260, 330], r: 60, angles: [-160, -130, -100, -70, -40], len: 14}
+  - {type: effort, at: [330, 360], r: 40, angles: [-150, -100, -50], len: 12}
+  - {type: hand, at: [200, 200], scale: 0.8, ang: 160}

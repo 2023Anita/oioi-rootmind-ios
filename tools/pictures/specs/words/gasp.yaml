@@ -1,0 +1,10 @@
+id: gasp
+kind: word
+chain: 憋气后从水里探头大口吸气 → 喘气；倒抽一口气
+idea: 人头冒出水面张大嘴，气流往嘴里吸
+items:
+  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
+  - {type: profile_head, at: [280, 290], scale: 1.0}
+  - {type: arrow, pts: [[450, 270], [370, 300]], col: sky, w: 5}
+  - {type: arrow, pts: [[450, 320], [370, 320]], col: sky, w: 5}
+  - {type: drops, pts: [[200, 200], [370, 200]], scale: 0.25}

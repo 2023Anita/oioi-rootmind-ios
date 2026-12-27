@@ -1,0 +1,12 @@
+id: episode
+kind: word
+chain: 一连串里单独的一段 → 一集；一段经历
+idea: 一条胶片带分成几格，其中一格被红框圈出
+items:
+  - {type: poly, pts: [[40, 220], [560, 220], [560, 380], [40, 380]], fill: ink, opacity: 0.5}
+  - {type: poly, pts: [[60, 240], [160, 240], [160, 360], [60, 360]], fill: paper, opacity: 0.9}
+  - {type: poly, pts: [[180, 240], [290, 240], [290, 360], [180, 360]], fill: paper, opacity: 0.9}
+  - {type: poly, pts: [[310, 240], [420, 240], [420, 360], [310, 360]], fill: gold, opacity: 0.9}
+  - {type: poly, pts: [[440, 240], [540, 240], [540, 360], [440, 360]], fill: paper, opacity: 0.9}
+  - {type: line, pts: [[300, 230], [430, 230], [430, 370], [300, 370], [300, 230]], w: 6, col: red, smooth: false}
+  - {type: heart, at: [365, 300], r: 20}

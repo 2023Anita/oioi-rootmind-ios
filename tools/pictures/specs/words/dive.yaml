@@ -1,0 +1,10 @@
+id: dive
+kind: word
+chain: 从跳台一头扎进水里 → 跳水；潜水；猛跌
+idea: 人从高台上头朝下扎向水面，虚线画出弧
+items:
+  - {type: poly, pts: [[40, 180], [200, 180], [200, 196], [40, 196]], fill: gold}
+  - {type: line, pts: [[60, 196], [60, 560]], w: 6}
+  - {type: water, y: 470, x: [180, 560], rows: 3, col: sky}
+  - {type: person, name: p, hip: [360, 300], face: right, mood: happy, lean: 150, hands: {l: [380, 400], r: [395, 395]}, feet: {l: [330, 220], r: [345, 215]}, scarf: red}
+  - {type: dashes, pts: [[200, 170], [300, 150], [390, 260], [420, 450]], w: 3, head: 14}

@@ -1,0 +1,10 @@
+id: hostile
+kind: word
+root: host
+chain: 敌人的 → 不友好 → 敌对的；不友好的
+idea: 一只狼弓背龇牙，对着人低吼
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45]]}
+  - {type: person, hip: [150, 360], face: right, mood: surprise, hands: {l: [110, 300], r: [200, 300]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red, lean: -10}
+  - {type: wolf, at: [400, 410], scale: 1.6, flip: true}
+  - {type: effort, at: [330, 380], r: 30, angles: [-160, -120, 160], len: 14, col: red}

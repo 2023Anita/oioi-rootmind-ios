@@ -1,0 +1,17 @@
+id: forum
+kind: word
+chain: 大家把想法贴出来讨论 → 论坛
+idea: 一块大布告板上贴满纸条，几个人围着贴纸、讨论
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[150, 100], [450, 100], [450, 300], [150, 300]], fill: gold}
+  - {type: line, pts: [[150, 100], [450, 100], [450, 300], [150, 300], [150, 100]], w: 5, smooth: false}
+  - {type: line, pts: [[200, 300], [200, 470]], w: 5}
+  - {type: line, pts: [[400, 300], [400, 470]], w: 5}
+  - {type: paper, at: [200, 160], scale: 0.4, ang: -8}
+  - {type: paper, at: [280, 200], scale: 0.4, ang: 5}
+  - {type: paper, at: [360, 150], scale: 0.4, ang: -4}
+  - {type: paper, at: [410, 240], scale: 0.35, ang: 10}
+  - {type: person, name: a, hip: [100, 390], scale: 0.75, face: right, mood: happy, hands: {r: [180, 260], l: [80, 400]}, feet: {l: [80, 468], r: [120, 468]}, scarf: red}
+  - {type: person, name: b, hip: [300, 395], scale: 0.7, face: left, mood: think, hands: {l: [270, 330], r: [320, 400]}, feet: {l: [285, 468], r: [315, 468]}}
+  - {type: person, name: c, hip: [500, 390], scale: 0.75, face: left, mood: happy, hands: {l: [460, 300], r: [520, 400]}, feet: {l: [480, 468], r: [520, 468]}}

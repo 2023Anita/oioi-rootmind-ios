@@ -1,0 +1,10 @@
+id: exit
+kind: word
+root: it
+chain: 走出去 → 出口；退出
+idea: 人从敞开的门里走出来，红箭头向外
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 45]]}
+  - {type: door, at: [120, 180], size: [150, 290], open: 0.8}
+  - {type: person, hip: [380, 360], face: right, mood: happy, hands: {l: [346, 400], r: [414, 400]}, feet: {l: [340, 466], r: [420, 460]}, scarf: red, lean: 10}
+  - {type: bold_arrow, pts: [[240, 300], [330, 300], [480, 300]], width: 18, col: red}

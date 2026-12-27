@@ -1,0 +1,12 @@
+id: route
+kind: word
+root: rupt
+chain: 劈开的道路 → 一条路线
+idea: 群山之间一条红虚线从小屋一路弯到插旗的地方
+items:
+  - {type: mountain, at: [180, 200]}
+  - {type: mountain, at: [420, 220], scale: 1.1}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [100, 470], scale: 0.6}
+  - {type: flag, at: [500, 400], scale: 0.6}
+  - {type: dashes, pts: [[130, 440], [230, 400], [300, 320], [380, 380], [480, 420]], w: 3, col: red, head: 14}

@@ -1,0 +1,12 @@
+id: underlying
+kind: word
+root: lie
+chain: 躺在下面的 → 水面下看不见的 → 根本的；潜在的
+idea: 冰山露出水面一小角，水下藏着巨大的部分
+items:
+  - {type: water, y: 220, x: [40, 560], rows: 2, col: sky}
+  - {type: poly, pts: [[250, 220], [300, 140], [350, 220]], fill: paper}
+  - {type: line, pts: [[250, 220], [300, 140], [350, 220]], w: 4, smooth: false}
+  - {type: poly, pts: [[180, 240], [420, 240], [480, 400], [360, 520], [200, 500], [130, 380]], fill: sky, opacity: 0.5}
+  - {type: line, pts: [[180, 240], [130, 380], [200, 500], [360, 520], [480, 400], [420, 240]], w: 4}
+  - {type: bold_arrow, pts: [[540, 260], [540, 450]], width: 14, col: red}

@@ -1,0 +1,9 @@
+id: highlight
+kind: word
+chain: 用荧光笔把重点涂亮 → 强调；亮点
+idea: 一张写满字的纸，其中一行被黄色荧光笔涂亮
+items:
+  - {type: paper, at: [280, 300], scale: 3.0, lines: 6}
+  - {type: poly, pts: [[180, 260], [400, 260], [400, 300], [180, 300]], fill: gold, opacity: 0.8}
+  - {type: pen, at: [460, 260], scale: 1.2, ang: 40}
+  - {type: star, at: [140, 280], r: 12, col: red}

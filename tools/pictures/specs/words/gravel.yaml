@@ -1,0 +1,15 @@
+id: gravel
+kind: word
+chain: 一地细碎的小石子 → 砾石
+idea: 公园小路上铺满一粒粒小石子，脚踩上去发出沙沙声
+items:
+  - {type: poly, pts: [[200, 100], [400, 100], [560, 540], [40, 540]], fill: gold}
+  - {type: pile, at: [200, 460], scale: 0.6}
+  - {type: pile, at: [400, 470], scale: 0.5}
+  - {type: pile, at: [300, 300], scale: 0.4}
+  - {type: stone, at: [240, 200], r: 8}
+  - {type: stone, at: [350, 220], r: 7}
+  - {type: stone, at: [180, 360], r: 9}
+  - {type: stone, at: [420, 380], r: 8}
+  - {type: footprints, pts: [[280, 520], [320, 150]], n: 5, scale: 0.4}
+  - {type: sound, at: [480, 470], ang: 0, span: 40, n: 2}

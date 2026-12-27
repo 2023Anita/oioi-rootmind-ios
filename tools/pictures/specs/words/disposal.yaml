@@ -1,0 +1,13 @@
+id: disposal
+kind: word
+root: pos
+chain: 分开放掉 → 扔到一边去 → 处置；处理
+idea: 人把一只旧瓶子扔进旁边的大箱子，虚线弧落进去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [440, 70]]}
+  - {type: box, at: [380, 360], size: [120, 106], depth: 18, faces: {front: ink, top: ink}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: calm, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [250, 220], l: [150, 360]}, scarf: red}
+  - {type: bottle, at: [330, 200], scale: 0.5, ang: 60}
+  - {type: dashes, pts: [[262, 210], [380, 170], [440, 330]], w: 3, col: red, head: 14}
+  - {type: bold_arrow, pts: [[200, 120], [80, 120]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[400, 110], [520, 110]], width: 16, col: red}

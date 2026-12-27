@@ -1,0 +1,10 @@
+id: mirror
+kind: word
+root: mir
+chain: 照出叫人惊奇的影子 → 镜子；反映
+idea: 红围巾的人站在穿衣镜前，镜里有一个一样的自己，他吃了一惊
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: mirror, at: [380, 300], scale: 1.6}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: surprise, hands: {l: [150, 250], r: [220, 250]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: person, name: q, hip: [380, 360], face: left, mood: surprise, scale: 0.75, hands: {l: [400, 320], r: [350, 320]}, feet: {l: [364, 436], r: [396, 436]}, scarf: red}

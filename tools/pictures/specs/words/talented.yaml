@@ -1,0 +1,13 @@
+id: talented
+kind: word
+chain: 天生一双巧手 → 小小年纪就出众 → 有天赋的
+idea: 小孩抱着竖琴弹奏，四周闪着星星，身旁一座奖杯
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [240, 400], scale: 0.7, face: right, mood: happy, hands: {r: [290, 370], l: [285, 350]}, feet: {l: [225, 468], r: [255, 468]}, scarf: red}
+  - {type: lyre, at: [305, 370], scale: 0.7}
+  - {type: note, at: [380, 280], scale: 0.5}
+  - {type: trophy, at: [450, 410], scale: 0.9}
+  - {type: star, at: [170, 200], r: 18, col: gold}
+  - {type: star, at: [300, 150], r: 22, col: gold}
+  - {type: star, at: [440, 180], r: 16, col: gold}

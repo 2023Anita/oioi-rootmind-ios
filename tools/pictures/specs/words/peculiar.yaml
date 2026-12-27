@@ -1,0 +1,13 @@
+id: peculiar
+kind: word
+chain: 鸭嘴、海狸尾，还下蛋 → 怎么看都怪 → 奇怪的；特有的
+idea: 一只长着鸭嘴、扁尾巴的怪动物趴着，身旁放着一颗蛋，人歪头看
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[150, 420], [180, 370], [280, 360], [350, 380], [360, 430], [170, 440]], fill: gold}
+  - {type: poly, pts: [[350, 390], [420, 380], [430, 405], [355, 415]], fill: ink}
+  - {type: poly, pts: [[60, 420], [150, 410], [160, 440], [60, 450]], fill: ink}
+  - {type: ball, at: [330, 390], r: 4, col: ink}
+  - {type: egg, at: [470, 440], scale: 0.4}
+  - {type: person, name: p, hip: [250, 200], scale: 0.7, face: right, look: 25, mood: think, hands: {r: [280, 160], l: [230, 210]}, feet: {l: [235, 275], r: [265, 275]}, scarf: red}
+  - {type: bubble, at: [380, 100], rx: 40, ry: 28, kind: thought, tail: [300, 140]}

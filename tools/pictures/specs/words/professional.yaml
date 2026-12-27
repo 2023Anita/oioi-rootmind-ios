@@ -1,0 +1,12 @@
+id: professional
+kind: word
+root: fess
+chain: 公开以此为业 → 干这行的行家 → 职业的；专业人士
+idea: 木匠熟练地钉好一把完美的椅子，旁边星星和红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [380, 45]]}
+  - {type: person, hip: [160, 360], face: right, mood: happy, hands: {r: [230, 300], l: [200, 340]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: hammer, at: [270, 270], scale: 0.9, ang: 45}
+  - {type: chair, at: [370, 400], scale: 1.6}
+  - {type: star, at: [450, 250], r: 16, col: gold}
+  - {type: line, pts: [[440.0, 160], [462.0, 186.0], [506.0, 126.0]], w: 8, col: red, smooth: false}

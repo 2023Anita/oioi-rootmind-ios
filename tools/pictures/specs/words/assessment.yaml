@@ -1,0 +1,12 @@
+id: assessment
+kind: word
+root: sed
+chain: 坐在旁边打分 → 评估
+idea: 一张评分单上画着三颗星，两颗涂满，一颗空着
+items:
+  - {type: paper, at: [300, 300], scale: 2.6, lines: 0}
+  - {type: star, at: [220, 240], r: 34, col: gold}
+  - {type: star, at: [300, 240], r: 34, col: gold}
+  - {type: star, at: [380, 240], r: 34, col: paper}
+  - {type: line, pts: [[210, 330], [390, 330]], w: 4, col: ink}
+  - {type: line, pts: [[210, 370], [360, 370]], w: 4, col: ink}

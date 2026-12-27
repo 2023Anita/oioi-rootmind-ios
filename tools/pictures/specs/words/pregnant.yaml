@@ -1,0 +1,9 @@
+id: pregnant
+kind: word
+root: nat
+chain: 出生之前 → 怀着宝宝 → 怀孕的
+idea: 穿裙子的人双手轻轻捧着圆圆的肚子，头上一颗小红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, hands: {l: [330, 330], r: [335, 345]}, feet: {l: [278, 466], r: [322, 466]}, dress: red, hair: long}
+  - {type: heart, at: [300, 140], r: 16, col: red}

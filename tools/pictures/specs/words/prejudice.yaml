@@ -1,0 +1,13 @@
+id: prejudice
+kind: word
+root: jus
+chain: 预先判断 → 没看就下结论 → 偏见
+idea: 法槌已经落下，可证据书还合着没打开，红叉
+items:
+  - {type: box, at: [280, 420], size: [200, 30], depth: 14, faces: {front: gold, top: gold}}
+  - {type: gavel, at: [380, 340], scale: 1.4, ang: -60}
+  - {type: book, at: [160, 400], scale: 1.0}
+  - {type: lock, at: [160, 370], scale: 0.5}
+  - {type: line, pts: [[130, 220], [190, 280]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[190, 220], [130, 280]], w: 9, col: red, smooth: false}
+  - {type: bold_arrow, pts: [[300, 200], [220, 230]], width: 12, col: red}

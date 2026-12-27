@@ -1,0 +1,8 @@
+id: peak
+kind: word
+chain: 线一路爬到最高点 → 山顶；高峰
+idea: 一座尖山顶上插旗，背后一条曲线也正好在山尖处最高
+items:
+  - {type: mountain, at: [300, 330], scale: 3.0, flag: true}
+  - {type: line, pts: [[60, 420], [200, 300], [300, 120], [400, 300], [540, 420]], w: 4, col: red}
+  - {type: star, at: [300, 80], r: 14, col: gold}

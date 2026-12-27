@@ -1,0 +1,12 @@
+id: measure
+kind: word
+root: mens
+chain: 用尺子量 → 量出多少 → 测量；措施
+idea: 红围巾的人拿尺子量一只箱子的长度，两头虚线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[350, 80], [150, 40]]}
+  - {type: box, at: [290, 370], size: [140, 96], depth: 30, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: ruler, at: [360, 330], scale: 1.5}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: think, hands: {l: [160, 370], r: [280, 330]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: dashes, pts: [[290, 300], [290, 360]], w: 3, col: red}
+  - {type: dashes, pts: [[430, 300], [430, 360]], w: 3, col: red}

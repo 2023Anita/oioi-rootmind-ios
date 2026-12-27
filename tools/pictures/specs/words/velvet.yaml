@@ -1,0 +1,9 @@
+id: velvet
+kind: word
+chain: 摸起来又软又亮的绒布 → 天鹅绒；丝绒
+idea: 一块垂着的红丝绒布，手轻轻摸上去，布面有光泽
+items:
+  - {type: curtain, at: [300, 300], scale: 2.4, col: red}
+  - {type: hand, at: [330, 360], scale: 0.7, ang: -20}
+  - {type: star, at: [200, 220], r: 12, col: gold}
+  - {type: star, at: [420, 260], r: 10, col: gold}

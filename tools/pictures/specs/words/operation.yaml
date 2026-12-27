@@ -1,0 +1,11 @@
+id: operation
+kind: word
+root: oper
+chain: 工作起来 → 操作；手术；运作
+idea: 机器的操纵杆被拉下，齿轮转起来，灯亮了
+items:
+  - {type: lever, at: [300, 360], scale: 2.0}
+  - {type: gear, at: [150, 200], scale: 0.8}
+  - {type: orbit, at: [150, 200], rx: 60, ry: 60, a0: 200, a1: 320, col: red}
+  - {type: bulb, at: [460, 190], scale: 0.7, 'on': true}
+  - {type: ground, y: 470, x: [40, 560]}

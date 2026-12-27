@@ -1,0 +1,10 @@
+id: strap
+kind: word
+chain: 背包上那根勒在肩上的带子 → 带子；捆扎
+idea: 人背着书包，手把肩带往下拉紧
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_backpack, at: [250, 290], scale: 1.4}
+  - {type: person, name: p, hip: [300, 360], face: right, mood: strain, hands: {r: [330, 340], l: [310, 350]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: line, pts: [[300, 230], [330, 340]], w: 8, col: red}
+  - {type: arrow, pts: [[360, 280], [360, 360]], col: red, w: 5}

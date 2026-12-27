@@ -1,0 +1,12 @@
+id: award
+kind: word
+root: ward
+chain: 看过之后判给 → 授予 → 奖
+idea: 评委看过作品，把奖杯递给导演
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: person, name: a, hip: [180, 356], face: right, mood: happy, hands: {r: [290, 290]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: trophy, at: [300, 270], scale: 0.8}
+  - {type: person, name: b, hip: [420, 356], face: left, mood: happy, hands: {l: [320, 290]}, feet: {l: [398, 466], r: [442, 466]}}
+  - {type: eye_small, at: [180, 120], scale: 0.9}
+  - {type: star_sky, pts: [[300, 130], [260, 180], [350, 170]], r: 8}

@@ -1,0 +1,13 @@
+id: frustration
+kind: word
+root: frustr
+chain: 一次次落空 → 心里憋闷 → 挫败感；沮丧
+idea: 靶子周围插满偏掉的箭，人双手抱头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: angry, hands: {r: [180, 220], l: [150, 220]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: target, at: [420, 290], scale: 1.6}
+  - {type: line, pts: [[330, 160], [360, 190]], w: 4}
+  - {type: line, pts: [[520, 380], [490, 350]], w: 4}
+  - {type: line, pts: [[530, 200], [500, 230]], w: 4}
+  - {type: effort, at: [170, 200], r: 40, angles: [-150, -90, -30], len: 14, col: red}

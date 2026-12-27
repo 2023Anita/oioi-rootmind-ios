@@ -1,0 +1,12 @@
+id: patronage
+kind: word
+root: patr
+chain: 父辈般的扶持 → 赞助；光顾
+idea: 老顾客又一次走进小店，把钱币放在柜台上，店主笑着
+items:
+  - {type: tent, at: [400, 320], scale: 2.0}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: f, hip: [160, 364], face: right, mood: happy, hands: {r: [290, 390]}, feet: {l: [138, 466], r: [182, 466]}, beard: true}
+  - {type: poly, pts: [[280, 400], [520, 400], [520, 412], [280, 412]], fill: gold}
+  - {type: coin, at: [300, 390], scale: 0.5, stack: 2}
+  - {type: person, name: p, hip: [430, 336], face: left, mood: happy, scale: 0.7, feet: {l: [415, 406], r: [445, 406]}, scarf: red}

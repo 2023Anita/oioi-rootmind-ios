@@ -1,0 +1,11 @@
+id: terminate
+kind: word
+root: termin
+chain: 走到界限终点 → 到此为止 → 终止
+idea: 一条红线走到界桩前被截断，界桩上打一个红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[60, 300], [330, 300]], w: 8, col: red}
+  - {type: stake, at: [380, 380], scale: 1.6}
+  - {type: line, pts: [[350, 190], [410, 250]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[410, 190], [350, 250]], w: 8, col: red, smooth: false}

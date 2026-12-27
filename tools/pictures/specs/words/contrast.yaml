@@ -1,0 +1,11 @@
+id: contrast
+kind: word
+root: sist
+chain: 对着站 → 一比就分明 → 对比；对照
+idea: 一个高个子和一个小矮个面对面站着，一边太阳一边月亮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 30]]}
+  - {type: sun, at: [180, 100], scale: 0.6}
+  - {type: moon, at: [420, 120], scale: 0.6}
+  - {type: person, name: a, hip: [180, 340], face: right, mood: calm, scale: 1.2, feet: {l: [158.4, 466], r: [201.6, 466]}, scarf: red}
+  - {type: person, name: b, hip: [420, 406], face: left, mood: surprise, scale: 0.6, feet: {l: [409.2, 466], r: [430.8, 466]}}

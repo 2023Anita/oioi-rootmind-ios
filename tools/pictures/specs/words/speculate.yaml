@@ -1,0 +1,11 @@
+id: speculate
+kind: word
+root: spect
+chain: 反复观望 → 推测；投机
+idea: 人举着望远镜左右来回张望，头上想法泡在打转
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: think, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {r: [340, 240], l: [330, 250]}, scarf: red}
+  - {type: telescope, at: [360, 240], scale: 0.5}
+  - {type: bold_arrow, pts: [[160, 140], [300, 100], [440, 140]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[440, 170], [300, 140], [160, 170]], width: 12, col: gold}

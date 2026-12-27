@@ -1,0 +1,9 @@
+id: satellite
+kind: word
+chain: 绕着地球转、往回传图像 → 卫星
+idea: 一颗卫星沿轨道绕地球，向下发出信号波
+items:
+  - {type: globe, at: [280, 360], scale: 2.0}
+  - {type: orbit, at: [280, 360], rx: 230, ry: 120, a0: 180, a1: 360, col: ink}
+  - {type: b96_satellite, at: [430, 160], scale: 1.4, ang: 20}
+  - {type: sound, at: [400, 210], ang: 130, span: 50, n: 3, r0: 18, step: 14, col: red}

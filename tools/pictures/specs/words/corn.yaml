@@ -1,0 +1,10 @@
+id: corn
+kind: word
+chain: 一根金黄的玉米棒 → 玉米；谷物
+idea: 一株玉米秆上挂着剥开叶子的玉米棒
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: line, pts: [[300, 480], [300, 100]], w: 7, col: sage}
+  - {type: b96_corn, at: [360, 260], scale: 1.6, ang: 20}
+  - {type: b96_corn, at: [220, 330], scale: 1.0, ang: -25}
+  - {type: grass, at: [300, 480], n: 6, gap: 60}

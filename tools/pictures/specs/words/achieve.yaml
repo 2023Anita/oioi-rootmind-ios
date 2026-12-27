@@ -1,0 +1,10 @@
+id: achieve
+kind: word
+root: capit
+chain: 到达顶端 → 做到 → 实现；取得
+idea: 人登上台阶最高处，把旗子插在顶上
+items:
+  - {type: stairs, at: [300, 420], scale: 2.0}
+  - {type: person, name: p, hip: [420, 208], face: right, mood: happy, scale: 0.75, hands: {r: [470, 190]}, feet: {l: [400, 288], r: [440, 288]}, scarf: red}
+  - {type: flag, at: [490, 170], scale: 0.5}
+  - {type: bold_arrow, pts: [[150, 450], [250, 360]], width: 14, col: red}

@@ -1,0 +1,13 @@
+id: romance
+kind: word
+chain: 月下送花，心怦怦跳 → 浪漫；恋爱
+idea: 月光下一人把一枝花递给另一人，两人之间飘着几颗心
+items:
+  - {type: moon, at: [480, 100], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [210, 360], face: right, mood: happy, hands: {r: [290, 300], l: [180, 380]}, feet: {l: [180, 466], r: [240, 466]}, scarf: red}
+  - {type: flower, at: [300, 280], scale: 0.5}
+  - {type: person, name: b, hip: [400, 360], face: left, mood: happy, hair: long, dress: sky, hands: {l: [330, 310], r: [430, 370]}, feet: {l: [380, 466], r: [420, 466]}}
+  - {type: heart, at: [300, 170], r: 20}
+  - {type: heart, at: [250, 130], r: 14}
+  - {type: heart, at: [350, 120], r: 12}

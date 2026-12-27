@@ -1,0 +1,11 @@
+id: attempt
+kind: word
+root: tempt
+chain: 朝着目标试一下 → 尝试；企图
+idea: 人纵身一跳去够高处的星星，虚线显示差一点
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: person, name: p, hip: [240, 306], face: right, mood: strain, hands: {r: [300, 220], l: [210, 260]}, feet: {l: [210, 420], r: [250, 430]}, bend: {r_arm: 1}, scarf: red}
+  - {type: star, at: [400, 110], r: 30}
+  - {type: dashes, pts: [[310, 210], [360, 140]], w: 3, head: 12, col: red}
+  - {type: motion, at: [240, 460], ang: 90, n: 3, len: 20, gap: 14}

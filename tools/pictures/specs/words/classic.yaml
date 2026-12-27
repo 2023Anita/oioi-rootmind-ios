@@ -1,0 +1,10 @@
+id: classic
+kind: word
+chain: 多年后仍被人人捧读的书 → 经典的；经典作品
+idea: 一本厚书立在底座上，周围几代人围着读
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: book, at: [300, 240], scale: 1.8}
+  - {type: star, at: [300, 110], r: 20, col: gold}
+  - {type: person, name: a, hip: [130, 380], face: right, mood: happy, beard: true, scale: 0.8, feet: {l: [115, 466], r: [145, 466]}}
+  - {type: person, name: b, hip: [470, 390], face: left, mood: happy, scale: 0.65, feet: {l: [455, 466], r: [485, 466]}, scarf: red}

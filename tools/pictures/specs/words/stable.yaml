@@ -1,0 +1,13 @@
+id: stable
+kind: word
+root: sist
+chain: 能站得稳 → 稳定的
+idea: 人站在四条腿的结实桌子上，桌子纹丝不动
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: box, at: [160, 340], size: [280, 30], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: line, pts: [[180, 372], [180, 470]], w: 9, col: ink}
+  - {type: line, pts: [[420, 372], [420, 470]], w: 9, col: ink}
+  - {type: line, pts: [[240, 372], [240, 470]], w: 7, col: ink}
+  - {type: line, pts: [[360, 372], [360, 470]], w: 7, col: ink}
+  - {type: person, name: p, hip: [300, 234], face: front, mood: happy, feet: {l: [282.0, 336], r: [318.0, 336]}, hands: {l: [240, 200], r: [360, 200]}, scarf: red}

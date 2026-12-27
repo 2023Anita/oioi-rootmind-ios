@@ -1,0 +1,19 @@
+id: pottery
+kind: word
+root: pot
+chain: 一只只陶罐 → 陶器
+idea: 架子上摆满大大小小的罐子、壶和碗
+items:
+  - {type: line, pts: [[80, 330], [520, 330]], w: 7, col: ink}
+  - {type: line, pts: [[96, 332], [96, 468]], w: 5, col: ink}
+  - {type: line, pts: [[504, 332], [504, 468]], w: 5, col: ink}
+  - {type: line, pts: [[80, 200], [520, 200]], w: 7, col: ink}
+  - {type: line, pts: [[96, 202], [96, 328]], w: 5, col: ink}
+  - {type: line, pts: [[504, 202], [504, 328]], w: 5, col: ink}
+  - {type: pot, at: [160, 290], scale: 0.7}
+  - {type: jug, at: [300, 280], scale: 0.7}
+  - {type: bowl, at: [440, 300], scale: 0.7}
+  - {type: pot, at: [160, 160], scale: 0.6, col: gold}
+  - {type: bottle, at: [300, 150], scale: 0.6}
+  - {type: pot, at: [440, 160], scale: 0.6, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

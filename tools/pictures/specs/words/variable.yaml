@@ -1,0 +1,13 @@
+id: variable
+kind: word
+root: var
+chain: 能变的 → 可变的 → 变量
+idea: 实验台上只有温度计在动，其他瓶子都不变
+items:
+  - {type: line, pts: [[60, 400], [540, 400]], w: 6}
+  - {type: bottle, at: [120, 360], scale: 0.6}
+  - {type: bottle, at: [220, 360], scale: 0.6}
+  - {type: thermometer, at: [380, 300], scale: 1.4, level: 0.6}
+  - {type: arrow, pts: [[440, 360], [440, 240]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 240], [480, 360]], col: red, w: 5}
+  - {type: bottle, at: [520, 360], scale: 0.6}

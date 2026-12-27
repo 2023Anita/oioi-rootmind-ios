@@ -1,0 +1,11 @@
+id: disastrous
+kind: word
+root: astr
+chain: 坏星当头 → 后果惨重 → 灾难性的
+idea: 乌云里劈下闪电，房子倒塌成一堆砖
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [300, 130], scale: 1.6, dark: true, rain: true}
+  - {type: bolt, at: [320, 250], scale: 0.8}
+  - {type: blocks, at: [260, 470], size: [50, 34], cells: [[0, 0], [1, 0], [2, 0], [0.5, 1], [1.6, 1]], cols: [gold, red]}
+  - {type: effort, at: [340, 430], r: 80, angles: [-160, -20], len: 20}

@@ -1,0 +1,11 @@
+id: transplant
+kind: word
+root: plant
+chain: 挪过去再栽 → 移植
+idea: 一只手把小苗从一个花盆挪到另一个花盆，红箭头越过去
+items:
+  - {type: pot, at: [150, 420]}
+  - {type: pot, at: [450, 420]}
+  - {type: sprout, at: [300, 250], scale: 0.8, stage: 2}
+  - {type: hand, at: [300, 300], scale: 0.8, ang: 0}
+  - {type: bold_arrow, pts: [[170, 330], [300, 170], [430, 330]], width: 16, col: red}

@@ -1,0 +1,12 @@
+id: fraction
+kind: word
+root: frag
+chain: 打碎的一部分 → 整体中的几分之几 → 部分；分数
+idea: 一个圆饼被切掉一角，那一块被拿开
+items:
+  - {type: ringshape, at: [280, 320], r: 140, fill: gold, opacity: 0.5}
+  - {type: line, pts: [[280, 320], [420, 320]], w: 5}
+  - {type: line, pts: [[280, 320], [280, 180]], w: 5}
+  - {type: poly, pts: [[340, 260], [340, 120], [480, 260]], fill: red, opacity: 0.6}
+  - {type: line, pts: [[340, 260], [340, 120], [480, 260], [340, 260]], w: 4, smooth: false}
+  - {type: bold_arrow, pts: [[300, 230], [330, 200]], width: 12, col: red}

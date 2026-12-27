@@ -1,0 +1,10 @@
+id: fluid
+kind: word
+root: flu
+chain: 会流动的 → 流体；流动的
+idea: 壶里的水倒出来，弯弯流进碗里
+items:
+  - {type: jug, at: [220, 220], scale: 1.4, ang: -60, level: 0.6}
+  - {type: line, pts: [[300, 220], [330, 280], [330, 360]], w: 10, col: sky}
+  - {type: bowl, at: [330, 420], scale: 1.4, food: false}
+  - {type: drops, pts: [[380, 320], [280, 330]], scale: 0.25}

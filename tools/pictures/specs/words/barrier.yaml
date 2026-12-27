@@ -1,0 +1,11 @@
+id: barrier
+kind: word
+chain: 一道堤墙把大浪挡在外面 → 障碍；屏障
+idea: 大浪拍在一道矮墙上被挡住，墙后的小房子安然无恙
+items:
+  - {type: water, y: 400, x: [40, 300], rows: 3, col: sky}
+  - {type: wave, at: [180, 300], scale: 1.8}
+  - {type: blocks, at: [290, 470], size: [40, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [gold]}
+  - {type: ground, y: 470, x: [330, 560]}
+  - {type: house, at: [450, 470], scale: 1.0}
+  - {type: b96_cross_x, at: [270, 200], scale: 0.6}

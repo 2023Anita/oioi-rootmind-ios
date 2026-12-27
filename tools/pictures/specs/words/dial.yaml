@@ -1,0 +1,9 @@
+id: dial
+kind: word
+chain: 转动收音机上的旋钮找台 → 表盘；拨号
+idea: 手指捏着收音机的圆旋钮慢慢转，旁边声波
+items:
+  - {type: b98_radio, at: [280, 320], scale: 2.6}
+  - {type: hand, at: [400, 420], scale: 0.7, ang: -30}
+  - {type: orbit, at: [363, 336], rx: 60, ry: 60, a0: 200, a1: 330, col: red}
+  - {type: sound, at: [120, 300], ang: 180, span: 50, n: 3}

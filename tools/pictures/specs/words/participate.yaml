@@ -1,0 +1,10 @@
+id: participate
+kind: word
+root: cept
+chain: 去拿一份 → 加入其中 → 参加
+idea: 一圈人手拉手，红围巾的人从外面走进圈子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [330, 440], scale: 1.12, n: 4, rows: 1}
+  - {type: person, name: p, hip: [110, 358], lean: 10, face: right, mood: calm, hands: {r: [180, 330]}, feet: {l: [84, 466], r: [136, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[150, 220], [280, 300]], width: 14, col: red}

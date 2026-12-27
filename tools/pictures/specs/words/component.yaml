@@ -1,0 +1,13 @@
+id: component
+kind: word
+root: pos
+chain: 放到一起的一块 → 整体里的一部分 → 组成部分
+idea: 一堆积木缺一格，红围巾的人把最后一块红积木放进空位
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 40]]}
+  - {type: blocks, at: [360, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [2, 1]], cols: [gold, ink]}
+  - {type: blocks, at: [416, 300], size: [60, 44], cells: [[0, 0]], cols: [red]}
+  - {type: person, name: p, hip: [320, 364], face: right, mood: happy, feet: {l: [302.0, 466], r: [338.0, 466]}, hands: {l: [412, 286], r: [418, 296]}, scarf: red}
+  - {type: dashes, pts: [[446, 312], [450, 370]], w: 3, col: red, head: 14}
+  - {type: arrow, pts: [[370, 230], [420, 260]], col: red, w: 5}
+  - {type: arrow, pts: [[530, 230], [480, 260]], col: red, w: 5}

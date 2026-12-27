@@ -1,0 +1,18 @@
+id: tile
+kind: word
+chain: 一块块方砖拼满墙面 → 瓷砖；瓦
+idea: 墙上贴满一格格带花纹的蓝白方砖，一块正被贴上
+items:
+  - {type: poly, pts: [[80, 80], [440, 80], [440, 440], [80, 440]], fill: sky}
+  - {type: line, pts: [[80, 80], [440, 80], [440, 440], [80, 440], [80, 80]], w: 5, smooth: false}
+  - {type: line, pts: [[170, 80], [170, 440]], w: 3}
+  - {type: line, pts: [[260, 80], [260, 440]], w: 3}
+  - {type: line, pts: [[350, 80], [350, 440]], w: 3}
+  - {type: line, pts: [[80, 170], [440, 170]], w: 3}
+  - {type: line, pts: [[80, 260], [440, 260]], w: 3}
+  - {type: line, pts: [[80, 350], [440, 350]], w: 3}
+  - {type: flower, at: [125, 125], scale: 0.3}
+  - {type: flower, at: [305, 215], scale: 0.3}
+  - {type: flower, at: [215, 395], scale: 0.3}
+  - {type: poly, pts: [[470, 300], [550, 300], [550, 380], [470, 380]], fill: sky}
+  - {type: arrow, pts: [[470, 340], [450, 340]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: narrator
+kind: word
+chain: 一人把故事讲给大家听 → 叙述者
+idea: 人坐着捧书讲，孩子们围坐，气泡里是故事里的小房子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [180, 410]}
+  - {type: person, name: p, hip: [186, 380], face: right, mood: happy, hands: {r: [250, 320], l: [242, 330]}, feet: {l: [250, 466], r: [266, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: book, at: [260, 318], scale: 0.6}
+  - {type: bubble, at: [330, 150], rx: 90, ry: 60, kind: speech, tail: [250, 230]}
+  - {type: house, at: [330, 190], scale: 0.45}
+  - {type: crowd, at: [450, 440], n: 3, rows: 1, gap: 50, happy: true}

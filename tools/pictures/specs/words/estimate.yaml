@@ -1,0 +1,11 @@
+id: estimate
+kind: word
+root: estim
+chain: 估价 → 不细数先看个大概 → 估计
+idea: 人眯眼盯着一堆金币，头上一个思考泡里画着一个约数的天平
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45]]}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: think, hands: {l: [190, 250], r: [240, 310]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: pile, at: [420, 420], scale: 1.6}
+  - {type: bubble, at: [260, 110], rx: 60, ry: 40, kind: thought, fill: gold, tail: [200, 190], dots: [[238, 110], [260, 110], [282, 110]]}
+  - {type: magnifier, at: '@p.hand_r+[30,-10]', scale: 0.9}

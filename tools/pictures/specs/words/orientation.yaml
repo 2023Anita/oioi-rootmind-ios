@@ -1,0 +1,12 @@
+id: orientation
+kind: word
+root: ori
+chain: 朝向日出的方向 → 定方向 → 方向；迎新；取向
+idea: 红围巾的人站在路牌下，转身面朝东方升起的太阳
+items:
+  - {type: sun, at: [470, 300], scale: 0.8, half: true}
+  - {type: ground, y: 330, x: [380, 560]}
+  - {type: signpost, at: [320, 330], scale: 1.2}
+  - {type: ground, y: 470, x: [40, 380], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: arrow, pts: [[280, 170], [400, 170]], col: red, w: 5}

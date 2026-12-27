@@ -1,0 +1,12 @@
+id: struggle
+kind: word
+chain: 小苗在大树阴影里拼命往上长 → 挣扎；奋斗
+idea: 大树底下的阴影里，一棵小苗弯着身子往光那边钻
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [200, 260], scale: 2.4}
+  - {type: wash, pts: [[60, 470], [340, 470], [300, 420], [100, 420]], col: ink, opacity: 0.25}
+  - {type: sprout, at: [360, 430], scale: 0.7, stage: 1, ang: 20}
+  - {type: effort, at: [370, 400], r: 40, angles: [-60, -20, 20], len: 12, col: red}
+  - {type: sun, at: [500, 120], scale: 0.7}
+  - {type: arrow, pts: [[380, 380], [450, 200]], col: red, w: 5}

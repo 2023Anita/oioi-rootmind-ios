@@ -1,0 +1,12 @@
+id: geography
+kind: word
+root: graph
+chain: 描写大地 → 研究山川河流 → 地理
+idea: 一支笔在纸上画出山、河和树，旁边一个地球仪
+items:
+  - {type: paper, at: [260, 320], scale: 3.0, lines: 0}
+  - {type: mountain, at: [210, 280], scale: 0.7}
+  - {type: line, pts: [[180, 380], [240, 350], [300, 380], [340, 340]], w: 5, col: sky}
+  - {type: tree, at: [320, 270], scale: 0.4}
+  - {type: globe, at: [470, 190], scale: 1.1}
+  - {type: pen, at: [380, 400], scale: 1.2, ang: 30}

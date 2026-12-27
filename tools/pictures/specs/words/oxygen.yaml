@@ -1,0 +1,14 @@
+id: oxygen
+kind: word
+root: gen
+chain: 生成酸的元素 → 氧
+idea: 树叶冒出一串小气泡，飘到人鼻子前被吸进去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 45], [430, 45]]}
+  - {type: tree, at: [130, 300], scale: 1.6}
+  - {type: ringshape, at: [220, 220], r: 10}
+  - {type: ringshape, at: [260, 200], r: 12}
+  - {type: ringshape, at: [300, 220], r: 10}
+  - {type: ringshape, at: [340, 210], r: 12}
+  - {type: person, hip: [440, 360], face: left, mood: happy, hands: {l: [400, 400], r: [480, 400]}, feet: {l: [410, 466], r: [470, 466]}, scarf: red}
+  - {type: arrow, pts: [[360, 220], [400, 230]], col: red, w: 4}

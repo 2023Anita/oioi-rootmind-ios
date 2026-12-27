@@ -1,0 +1,10 @@
+id: sharply
+kind: word
+root: sharp
+chain: 像刀口一样陡 → 一下猛跌 → 急剧地；严厉地
+idea: 一条线平平走着，突然像悬崖一样直落下去，红箭头向下
+items:
+  - {type: line, pts: [[60, 120], [60, 480]], w: 4, col: ink}
+  - {type: line, pts: [[60, 480], [540, 480]], w: 4, col: ink}
+  - {type: line, pts: [[80, 180], [200, 190], [300, 170], [330, 420], [520, 430]], w: 6, smooth: false}
+  - {type: bold_arrow, pts: [[380, 160], [380, 380]], width: 18, col: red}

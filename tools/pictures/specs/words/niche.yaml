@@ -1,0 +1,13 @@
+id: niche
+kind: word
+chain: 每种动物守着自己那一格 → 生态位；合适的位置
+idea: 树顶住鸟、树下兔子、水里有鱼，各在各的位置
+items:
+  - {type: tree, at: [200, 260], scale: 2.6}
+  - {type: b98_pigeon, at: [200, 120], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 380]}
+  - {type: b98_rabbit, at: [280, 430], scale: 0.7}
+  - {type: water, y: 430, x: [380, 560], rows: 3, col: sky}
+  - {type: fish, at: [470, 470], scale: 0.5}
+  - {type: dashes, pts: [[120, 120], [80, 120]], w: 3, head: 0}
+  - {type: dashes, pts: [[320, 400], [360, 400]], w: 3, head: 0}

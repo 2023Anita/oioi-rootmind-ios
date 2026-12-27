@@ -1,0 +1,14 @@
+id: complaint
+kind: word
+root: plain
+chain: 诉苦的话 → 抱怨；投诉
+idea: 人在柜台前把一封投诉信拍到桌上，头上冒火
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: angry, hands: {r: [300, 370]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: poly, pts: [[280, 380], [520, 380], [520, 392], [280, 392]], fill: gold}
+  - {type: poly, pts: [[280, 392], [520, 392], [520, 466], [280, 466]], fill: gold, opacity: 0.4}
+  - {type: envelope, at: [330, 360], scale: 0.6}
+  - {type: fire, at: [180, 140], scale: 0.3}
+  - {type: person, name: q, hip: [440, 295], face: left, mood: surprise, scale: 0.8, feet: {l: [422, 376], r: [458, 376]}}
+  - {type: effort, at: [330, 350], r: 40, angles: [-150, -90, -30], len: 12}

@@ -1,0 +1,10 @@
+id: architectural
+kind: word
+root: arch
+chain: 建造者的 → 房子的式样 → 建筑的
+idea: 城堡和石柱的轮廓，旁边一把曲尺
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [240, 410], scale: 1.6}
+  - {type: pillar, at: [470, 380], scale: 1.4}
+  - {type: square_tool, at: [480, 150], scale: 0.6}

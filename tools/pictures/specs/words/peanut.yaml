@@ -1,0 +1,13 @@
+id: peanut
+kind: word
+chain: 花开了果子钻进土里长 → 花生
+idea: 地上一株小苗，地下根上挂着一串串花生
+items:
+  - {type: poly, pts: [[40, 260], [560, 260], [560, 540], [40, 540]], fill: gold}
+  - {type: sprout, at: [300, 210], scale: 1.4, stage: 2}
+  - {type: line, pts: [[300, 260], [260, 340], [230, 400]], w: 3}
+  - {type: line, pts: [[300, 260], [340, 340], [380, 400]], w: 3}
+  - {type: b97_peanut, at: [230, 430], scale: 0.6, ang: 20}
+  - {type: b97_peanut, at: [380, 430], scale: 0.6, ang: -20}
+  - {type: b97_peanut, at: [300, 360], scale: 0.6}
+  - {type: shovel, at: [480, 240], scale: 0.9, ang: 20}

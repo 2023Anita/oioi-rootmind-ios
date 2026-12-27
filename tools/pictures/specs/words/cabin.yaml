@@ -1,0 +1,15 @@
+id: cabin
+kind: word
+chain: 原木搭成的小木屋 → 小屋；船舱
+idea: 树林边一座原木叠成的小屋，烟囱冒烟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_pine, at: [90, 380], scale: 1.0}
+  - {type: b96_pine, at: [510, 380], scale: 1.0}
+  - {type: poly, pts: [[180, 270], [300, 180], [420, 270]], fill: red}
+  - {type: log, at: [300, 290], scale: 2.4}
+  - {type: log, at: [300, 330], scale: 2.4}
+  - {type: log, at: [300, 370], scale: 2.4}
+  - {type: log, at: [300, 410], scale: 2.4}
+  - {type: log, at: [300, 450], scale: 2.4}
+  - {type: door, at: [270, 380], size: [50, 90], open: 0}

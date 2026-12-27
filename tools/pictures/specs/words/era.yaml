@@ -1,0 +1,11 @@
+id: era
+kind: word
+chain: 蒸汽机响起，新的一段时代开始 → 时代
+idea: 一条时间线上，左边是马车，右边是冒烟的工厂，中间一道分隔
+items:
+  - {type: line, pts: [[60, 420], [540, 420]], w: 5}
+  - {type: cart_wagon, at: [150, 360], scale: 1.0}
+  - {type: factory, at: [430, 330], scale: 1.4}
+  - {type: line, pts: [[300, 200], [300, 460]], w: 4, col: red}
+  - {type: hourglass, at: [300, 140], scale: 0.7}
+  - {type: bold_arrow, pts: [[80, 500], [520, 500]], width: 16, col: red}

@@ -1,0 +1,12 @@
+id: stage
+kind: word
+chain: 一级一级的台阶 → 阶段；舞台
+idea: 四级台阶上依次放着蛋、小苗、花和果实，人正站在第二级
+items:
+  - {type: stairs, at: [300, 327], scale: 2.2, n: 4}
+  - {type: egg, at: [159, 380], scale: 0.3}
+  - {type: sprout, at: [345, 210], scale: 0.5, stage: 1}
+  - {type: flower, at: [438, 110], scale: 0.5}
+  - {type: person, name: p, hip: [252, 254], face: right, mood: happy, scale: 0.6, feet: {l: [239, 318], r: [265, 318]}, scarf: red}
+  - {type: arrow, pts: [[90, 200], [200, 140]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

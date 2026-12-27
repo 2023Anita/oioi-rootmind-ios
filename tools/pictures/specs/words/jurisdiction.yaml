@@ -1,0 +1,10 @@
+id: jurisdiction
+kind: word
+root: dict
+chain: 法律说了算的地方 → 司法权；管辖范围
+idea: 法槌悬在一块用篱笆围起来的地上，红圈标出范围
+items:
+  - {type: orbit, at: [300, 380], rx: 230, ry: 90, a0: 0, a1: 360, col: red}
+  - {type: house, at: [240, 420], scale: 0.7}
+  - {type: house, at: [360, 410], scale: 0.7}
+  - {type: gavel, at: [300, 160], scale: 1.3}

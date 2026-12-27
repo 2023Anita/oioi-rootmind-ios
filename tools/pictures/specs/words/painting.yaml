@@ -1,0 +1,12 @@
+id: painting
+kind: word
+root: pict
+chain: 画出来的作品 → 绘画；油画
+idea: 墙上挂着一幅油画，下面的人背着手欣赏
+items:
+  - {type: poly, pts: [[160, 70], [440, 70], [440, 250], [160, 250]], fill: sky, opacity: 0.3}
+  - {type: line, pts: [[160, 70], [440, 70], [440, 250], [160, 250], [160, 70]], w: 7, smooth: false}
+  - {type: flower, at: [300, 190], scale: 0.8}
+  - {type: sun, at: [390, 110], scale: 0.3}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[320, 40]]}
+  - {type: person, name: p, hip: [330, 385], face: back, mood: calm, scale: 0.8, feet: {l: [312, 466], r: [348, 466]}, scarf: red}

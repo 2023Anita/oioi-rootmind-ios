@@ -1,0 +1,11 @@
+id: insist
+kind: word
+root: sist
+chain: 站在原地不动 → 坚持
+idea: 对面的人用绳子使劲拉，红围巾的人抱着胳膊站得纹丝不动
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [430, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: angry, feet: {l: [150, 466], r: [210, 466]}, hands: {l: [200, 290], r: [160, 290]}, scarf: red}
+  - {type: person, name: b, hip: [430, 364], face: left, mood: strain, lean: -30, feet: {l: [400, 466], r: [480, 466]}, hands: {l: [370, 300], r: [376, 310]}}
+  - {type: rope, pts: [[200, 300], [370, 300]], thick: 5}
+  - {type: effort, at: [180, 466], r: 30, angles: [160, 180, 0, 20], len: 12, col: ink}

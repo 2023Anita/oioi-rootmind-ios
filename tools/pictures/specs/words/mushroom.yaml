@@ -1,0 +1,11 @@
+id: mushroom
+kind: word
+chain: 雨后一下子冒出一片 → 蘑菇；迅速增长
+idea: 雨后草地上冒出一大一小几朵蘑菇，红箭头向上
+items:
+  - {type: cloud, at: [300, 90], scale: 1.0, rain: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_mushroom, at: [260, 380], scale: 2.0}
+  - {type: b97_mushroom, at: [420, 430], scale: 0.9}
+  - {type: b97_mushroom, at: [130, 440], scale: 0.6}
+  - {type: bold_arrow, pts: [[500, 420], [500, 250]], width: 14, col: red}

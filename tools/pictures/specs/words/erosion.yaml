@@ -1,0 +1,12 @@
+id: erosion
+kind: word
+root: rod
+chain: 一点点啃掉 → 侵蚀
+idea: 海浪一次次拍打岩壁，岩壁被啃出缺口，碎石往外掉
+items:
+  - {type: poly, pts: [[300, 150], [560, 150], [560, 560], [300, 560], [330, 420], [290, 380], [330, 320]], fill: gold}
+  - {type: wave, at: [200, 420], scale: 1.4}
+  - {type: water, y: 480, x: [40, 300], rows: 3, col: sky}
+  - {type: stone, at: [260, 300], r: 12, col: gold}
+  - {type: stone, at: [230, 340], r: 9, col: gold}
+  - {type: bold_arrow, pts: [[300, 240], [160, 200]], width: 14, col: red}

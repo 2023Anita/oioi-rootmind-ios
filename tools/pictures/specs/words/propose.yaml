@@ -1,0 +1,11 @@
+id: propose
+kind: word
+root: pos
+chain: 放到前面 → 提议
+idea: 人把一个打开的小盒子举到对方面前，提出想法
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [430, 40]]}
+  - {type: person, name: p, hip: [200, 414], face: right, mood: happy, hands: {l: [290, 330], r: [300, 320]}, feet: {l: [130, 466], r: [240, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: box, at: [290, 290], size: [40, 34], depth: 10, faces: {front: red, top: gold}, opacity: {top: 0.3}}
+  - {type: heart, at: [310, 250], r: 14, col: red}
+  - {type: person, name: q, hip: [430, 364], face: left, mood: surprise, feet: {l: [408, 466], r: [452, 466]}, dress: gold, hair: long}

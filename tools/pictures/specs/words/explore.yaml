@@ -1,0 +1,12 @@
+id: explore
+kind: word
+root: plor
+chain: 喊着出去找 → 探索；探究
+idea: 人提着灯走进黑黑的山洞，一边喊一边找
+items:
+  - {type: poly, pts: [[300, 160], [560, 160], [560, 470], [300, 470]], fill: ink, opacity: 0.2}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: shout, hands: {r: [290, 300]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: candle, at: [300, 290], scale: 0.5, glow: true}
+  - {type: sound, at: [260, 220], ang: -10, span: 40, n: 3}
+  - {type: dashes, pts: [[330, 380], [480, 380]], w: 3, head: 12}

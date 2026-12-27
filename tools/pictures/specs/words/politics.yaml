@@ -1,0 +1,14 @@
+id: politics
+kind: word
+root: polit
+chain: 城邦事务之学 → 政治
+idea: 议会大楼前，两群人各举旗，话泡来回辩论
+items:
+  - {type: temple, at: [300, 220], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [130, 364], face: right, mood: shout, hands: {r: [170, 280]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: flag, at: [170, 252], scale: 0.7}
+  - {type: person, name: b, hip: [470, 364], face: left, mood: shout, hands: {l: [430, 280]}, feet: {l: [448, 466], r: [492, 466]}}
+  - {type: flag, at: [430, 252], scale: 0.7, flip: true}
+  - {type: bubble, at: [120, 150], rx: 50, ry: 30, kind: speech, tail: [130, 210], fill: gold}
+  - {type: bubble, at: [480, 150], rx: 50, ry: 30, kind: speech, tail: [470, 210], fill: gold}

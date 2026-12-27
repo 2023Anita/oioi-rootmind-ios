@@ -1,0 +1,13 @@
+id: royalty
+kind: word
+root: reg
+chain: 国王那一家 → 王权 → 王室；版税
+idea: 王冠下面一本书，钱币一枚枚流向书的作者
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40]]}
+  - {type: crown, at: [300, 120]}
+  - {type: book, at: [300, 260], scale: 0.8}
+  - {type: coin, at: [260, 360], scale: 0.4}
+  - {type: coin, at: [220, 400], scale: 0.4}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: happy, feet: {l: [112.0, 466], r: [148.0, 466]}, hands: {r: [190, 400]}, scarf: red}
+  - {type: dashes, pts: [[300, 300], [200, 390]], w: 3, col: red, head: 14}

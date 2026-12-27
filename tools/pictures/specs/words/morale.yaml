@@ -1,0 +1,13 @@
+id: morale
+kind: word
+root: mor
+chain: 群体的心气 → 士气
+idea: 一群士兵举起手欢呼，中间一面高高的旗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flag, at: [300, 300], scale: 1.4}
+  - {type: person, name: a, hip: [150, 364], face: right, mood: happy, hands: {l: [120, 190], r: [190, 180]}, feet: {l: [128, 466], r: [172, 466]}}
+  - {type: person, name: p, hip: [450, 364], face: left, mood: happy, hands: {l: [410, 180], r: [480, 190]}, feet: {l: [428, 466], r: [472, 466]}, scarf: red}
+  - {type: person, name: b, hip: [230, 385], face: right, mood: happy, scale: 0.8, hands: {r: [260, 200]}, feet: {l: [212, 466], r: [248, 466]}}
+  - {type: star, at: [150, 120], r: 14, col: gold}
+  - {type: star, at: [450, 120], r: 14, col: gold}

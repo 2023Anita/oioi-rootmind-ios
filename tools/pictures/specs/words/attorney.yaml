@@ -1,0 +1,10 @@
+id: attorney
+kind: word
+chain: 替人出面办法律事的人 → 律师；代理人
+idea: 代理人拿着委托书站在委托人前面替他说话
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50], [400, 40]]}
+  - {type: person, name: c, hip: [400, 373], face: left, mood: sad, scale: 0.85, feet: {l: [381, 466], r: [419, 466]}}
+  - {type: person, name: a, hip: [240, 356], face: right, mood: shout, hands: {r: [300, 250], l: [180, 330]}, feet: {l: [218, 466], r: [262, 466]}, bend: {r_arm: 1}, scarf: red, hat: ink}
+  - {type: paper, at: [310, 230], scale: 0.6, lines: 2, seal: true}
+  - {type: gavel, at: [90, 220], scale: 0.7}

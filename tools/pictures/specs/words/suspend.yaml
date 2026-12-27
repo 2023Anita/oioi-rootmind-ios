@@ -1,0 +1,12 @@
+id: suspend
+kind: word
+root: pend
+chain: 吊在下面 → 悬着；停下 → 悬挂；暂停
+idea: 一盏灯从天花板上吊着，旁边的钟停在半空的时刻
+items:
+  - {type: line, pts: [[60, 80], [540, 80]], w: 8}
+  - {type: rope, pts: [[220, 82], [220, 240]], thick: 5}
+  - {type: bulb, at: [220, 290], ang: 180}
+  - {type: clock, at: [430, 280]}
+  - {type: line, pts: [[410, 260], [450, 300]], w: 5, col: red}
+  - {type: line, pts: [[450, 260], [410, 300]], w: 5, col: red}

@@ -1,0 +1,12 @@
+id: constant
+kind: word
+root: sist
+chain: 始终站着不动 → 持续的；恒定的
+idea: 太阳落下月亮升起，那人一直原地站着没动
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: calm, feet: {l: [282.0, 466], r: [318.0, 466]}, scarf: red}
+  - {type: sun, at: [120, 140], scale: 0.6}
+  - {type: moon, at: [480, 140], scale: 0.6}
+  - {type: bold_arrow, pts: [[180, 100], [300, 70], [420, 100]], width: 14, col: red}
+  - {type: dashes, pts: [[300, 470], [300, 120]], w: 3, col: red}

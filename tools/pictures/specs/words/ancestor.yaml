@@ -1,0 +1,13 @@
+id: ancestor
+kind: word
+root: cede
+chain: 走在最前面的人 → 祖先
+idea: 拄拐杖的老人走在最前，一代代后人跟在身后
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [450, 358], lean: 10, face: right, mood: calm, hands: {r: [500, 380]}, feet: {l: [424, 466], r: [476, 466]}, beard: true}
+  - {type: cane, at: [500, 380], to: [510, 466]}
+  - {type: person, name: p, hip: [300, 375], face: right, mood: calm, scale: 0.85, feet: {l: [278, 466], r: [322, 466]}}
+  - {type: person, name: p, hip: [170, 392], face: right, mood: calm, scale: 0.7, feet: {l: [152, 466], r: [188, 466]}, scarf: red}
+  - {type: person, name: p, hip: [80, 414], face: right, mood: calm, scale: 0.5, feet: {l: [67, 466], r: [93, 466]}}
+  - {type: bold_arrow, pts: [[140, 150], [460, 150]], width: 14, col: red}

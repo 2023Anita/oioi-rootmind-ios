@@ -1,0 +1,10 @@
+id: tragedy
+kind: word
+chain: 舞台上英雄因骄傲倒下 → 悲剧
+idea: 一张哭脸面具挂在舞台中央，下面倒着一顶王冠
+items:
+  - {type: curtain, at: [100, 260], scale: 1.0, open: 0.0}
+  - {type: mask, at: [300, 230], scale: 2.0, sad: true}
+  - {type: crown, at: [300, 450], scale: 0.8, ang: 160}
+  - {type: line, pts: [[60, 480], [540, 480]], w: 5}
+  - {type: drops, pts: [[260, 310]], scale: 0.3}

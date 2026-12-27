@@ -1,0 +1,10 @@
+id: halt
+kind: word
+chain: 举掌一挡 → 全都停下 → 停止
+idea: 一只大手掌立在路中央，前面的船停在河上不动
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 4, col: sky}
+  - {type: boat, at: [150, 370], scale: 0.7}
+  - {type: boat, at: [290, 375], scale: 0.6}
+  - {type: hand, at: [450, 240], scale: 1.8, ang: 0, flip: true}
+  - {type: line, pts: [[380, 380], [380, 500]], w: 8, col: red}

@@ -1,0 +1,12 @@
+id: unemployment
+kind: word
+root: plic
+chain: 没被雇用 → 失业
+idea: 工厂门上大红叉，门外的人坐在箱子上低头
+items:
+  - {type: factory, at: [400, 371], scale: 1.8}
+  - {type: line, pts: [[360, 320], [440, 400]], w: 9, col: red}
+  - {type: line, pts: [[440, 320], [360, 400]], w: 9, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: box, at: [110, 410], size: [90, 56], depth: 20, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: person, name: p, hip: [150, 380], face: right, mood: sad, feet: {l: [200, 466], r: [215, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}

@@ -1,0 +1,12 @@
+id: leadership
+kind: word
+chain: 走在最前面带路 → 领导能力 → 领导层
+idea: 举旗的人走在队伍最前面，后面的人跟着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: l, hip: [430, 356], face: right, mood: happy, hands: {r: [470, 200]}, feet: {l: [408, 466], r: [452, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: flag, at: [500, 160], scale: 0.9}
+  - {type: person, name: a, hip: [300, 384], face: right, mood: calm, scale: 0.75, feet: {l: [284, 466], r: [316, 466]}}
+  - {type: person, name: b, hip: [200, 384], face: right, mood: calm, scale: 0.75, feet: {l: [184, 466], r: [216, 466]}}
+  - {type: person, name: c, hip: [100, 384], face: right, mood: calm, scale: 0.75, feet: {l: [84, 466], r: [116, 466]}}
+  - {type: arrow, pts: [[60, 120], [380, 120]], col: red, w: 5}

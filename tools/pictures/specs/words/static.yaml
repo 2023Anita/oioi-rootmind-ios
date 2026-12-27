@@ -1,0 +1,11 @@
+id: static
+kind: word
+root: sist
+chain: 站着不动的 → 静止的
+idea: 平静的水面上一只小船停着，没有一丝波纹
+items:
+  - {type: boat, at: [300, 330], scale: 1.2}
+  - {type: line, pts: [[60, 380], [540, 380]], w: 4, col: sky}
+  - {type: line, pts: [[100, 420], [500, 420]], w: 3, col: sky}
+  - {type: dashes, pts: [[150, 250], [150, 330]], w: 3, col: red}
+  - {type: dashes, pts: [[450, 250], [450, 330]], w: 3, col: red}

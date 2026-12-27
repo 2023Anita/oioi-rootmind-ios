@@ -1,0 +1,11 @@
+id: solve
+kind: word
+root: solv
+chain: 把结解开 → 解决
+idea: 两只手把一个缠紧的绳结拉松解开，绳子两头散开
+items:
+  - {type: knot, at: [300, 300], scale: 2.0}
+  - {type: hand, at: [130, 310], ang: 80}
+  - {type: hand, at: [470, 310], ang: -80, flip: true}
+  - {type: bold_arrow, pts: [[260, 180], [130, 180]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[340, 180], [470, 180]], width: 14, col: red}

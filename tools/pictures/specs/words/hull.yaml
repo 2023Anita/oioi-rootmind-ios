@@ -1,0 +1,15 @@
+id: hull
+kind: word
+chain: 船身外面那层壳 → 船体；外壳
+idea: 海底沙里埋着一条古船的木壳，潜水的人游过去看
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: sky, opacity: 0.2}
+  - {type: poly, pts: [[40, 470], [560, 450], [560, 560], [40, 560]], fill: gold, opacity: 0.5}
+  - {type: poly, pts: [[150, 400], [450, 400], [410, 470], [190, 470]], fill: gold}
+  - {type: line, pts: [[190, 402], [210, 468]], w: 3}
+  - {type: line, pts: [[240, 402], [254, 468]], w: 3}
+  - {type: line, pts: [[290, 402], [298, 468]], w: 3}
+  - {type: line, pts: [[340, 402], [342, 468]], w: 3}
+  - {type: line, pts: [[390, 402], [386, 468]], w: 3}
+  - {type: person, name: p, hip: [300, 220], face: right, mood: happy, lean: 80, scale: 0.8, hands: {l: [400, 280], r: [390, 300]}, feet: {l: [190, 200], r: [200, 230]}, scarf: red}
+  - {type: drops, pts: [[370, 150], [380, 110]], scale: 0.2}

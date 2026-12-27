@@ -1,0 +1,11 @@
+id: protein
+kind: word
+chain: 豆子坚果里长肌肉的营养 → 蛋白质
+idea: 一碗豆子和坚果，旁边一个鼓起的手臂肌肉
+items:
+  - {type: bowl, at: [220, 380], scale: 1.6, food: true}
+  - {type: b96_pod, at: [200, 220], scale: 1.0}
+  - {type: nut, at: [360, 240], scale: 0.6}
+  - {type: fist, at: [460, 330], scale: 1.0, ang: -90}
+  - {type: ball, at: [460, 400], r: 30, col: red}
+  - {type: arrow, pts: [[330, 380], [410, 380]], col: red, w: 5}

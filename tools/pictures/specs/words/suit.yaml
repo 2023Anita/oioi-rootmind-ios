@@ -1,0 +1,12 @@
+id: suit
+kind: word
+root: sequ
+chain: 跟着身形配好的一套 → 西装；适合
+idea: 衣架上挂着一件外套，人站在旁边比一比正合身
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: line, pts: [[360, 150], [360, 470]], w: 5, col: ink}
+  - {type: line, pts: [[320, 470], [400, 470]], w: 5, col: ink}
+  - {type: coat, at: [360, 270], scale: 1.4}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [280, 280]}, scarf: red}
+  - {type: line, pts: [[430, 150], [450, 170], [490, 120]], w: 7, col: red}

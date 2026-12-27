@@ -1,0 +1,11 @@
+id: scrutiny
+kind: word
+root: scrutin
+chain: 一寸寸细查 → 仔细检查；审查
+idea: 人弯腰拿放大镜，一行一行地看一张大纸
+items:
+  - {type: paper, at: [360, 330], scale: 2.6, lines: 6}
+  - {type: person, name: p, hip: [140, 364], face: right, mood: think, lean: 30, feet: {l: [122.0, 466], r: [158.0, 466]}, hands: {r: [260, 300]}, scarf: red}
+  - {type: magnifier, at: [290, 290], scale: 0.9, ang: -20}
+  - {type: dashes, pts: [[300, 220], [440, 220]], w: 3, col: red, head: 14}
+  - {type: ground, y: 470, x: [40, 220], shadows: []}

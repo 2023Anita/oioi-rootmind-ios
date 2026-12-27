@@ -1,0 +1,10 @@
+id: bizarre
+kind: word
+chain: 深海怪鱼头顶挂盏灯 → 长得古里古怪 → 怪异的
+idea: 黑乎乎的深海里一条大眼怪鱼，头上伸出一根挂灯的须
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.25}
+  - {type: fish, at: [300, 340], scale: 3.2, col: gold}
+  - {type: line, pts: [[360, 300], [380, 200], [440, 180]], w: 4}
+  - {type: bulb, at: [450, 170], scale: 0.6}
+  - {type: eye, at: [370, 320], size: 20}

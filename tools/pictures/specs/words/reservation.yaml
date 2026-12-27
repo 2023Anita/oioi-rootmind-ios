@@ -1,0 +1,14 @@
+id: reservation
+kind: word
+root: serv
+chain: 提前留着 → 预订；保留意见
+idea: 餐桌上摆着一块预留牌，两把空椅子等着客人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[200, 380], [400, 380]], w: 7, col: ink}
+  - {type: line, pts: [[216, 382], [216, 468]], w: 5, col: ink}
+  - {type: line, pts: [[384, 382], [384, 468]], w: 5, col: ink}
+  - {type: chair, at: [140, 420]}
+  - {type: chair, at: [460, 420], flip: true}
+  - {type: tag, at: [300, 350], scale: 0.6}
+  - {type: clock, at: [300, 150], scale: 0.6}

@@ -1,0 +1,11 @@
+id: assert
+kind: word
+root: sert
+chain: 把自己的话连上去 → 坚决说出 → 断言；维护
+idea: 人一手握拳一手指着地面，大声说话，脚下站得很稳
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50]]}
+  - {type: person, name: p, hip: [260, 364], face: right, mood: shout, feet: {l: [242.0, 466], r: [278.0, 466]}, hands: {r: [340, 230], l: [200, 300]}, scarf: red}
+  - {type: fist, at: [345, 210], scale: 0.6}
+  - {type: sound, at: [320, 220], ang: -20, span: 60, n: 3}
+  - {type: effort, at: [260, 466], r: 30, angles: [160, 180, 0, 20], len: 12, col: ink}

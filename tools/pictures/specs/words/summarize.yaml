@@ -1,0 +1,12 @@
+id: summarize
+kind: word
+root: summ
+chain: 把一大堆归到最上一句 → 概括
+idea: 一摞乱纸经过漏斗似的红箭头，变成一张只写一行的纸
+items:
+  - {type: paper, at: [110, 260], scale: 0.9, lines: 5, ang: -10}
+  - {type: paper, at: [150, 300], scale: 0.9, lines: 5, ang: 8}
+  - {type: paper, at: [120, 360], scale: 0.9, lines: 5}
+  - {type: bold_arrow, pts: [[230, 300], [340, 300]], width: 26, col: red}
+  - {type: paper, at: [450, 300], scale: 0.9, lines: 1}
+  - {type: star, at: [450, 190], r: 22}

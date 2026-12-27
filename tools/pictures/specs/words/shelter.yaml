@@ -1,0 +1,12 @@
+id: shelter
+kind: word
+chain: 风雨里躲进山洞 → 庇护所；遮蔽
+idea: 外面下着雨刮着风，人躲在山洞里烤火
+items:
+  - {type: cloud, at: [460, 90], scale: 1.2, dark: true, rain: true}
+  - {type: poly, pts: [[40, 470], [40, 200], [180, 120], [340, 150], [400, 260], [380, 470]], fill: gold}
+  - {type: poly, pts: [[100, 470], [110, 300], [200, 250], [300, 280], [330, 470]], fill: paper, opacity: 0.9}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fire, at: [160, 430], scale: 0.7}
+  - {type: person, name: p, hip: [250, 420], face: left, mood: happy, scale: 0.75, hands: {l: [200, 410]}, feet: {l: [200, 466], r: [280, 466]}, bend: {l_leg: 1}, scarf: red}
+  - {type: motion, at: [480, 330], ang: 180, n: 3, len: 40, gap: 16}

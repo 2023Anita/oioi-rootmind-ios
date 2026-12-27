@@ -1,0 +1,11 @@
+id: fury
+kind: word
+root: fur
+chain: 狂怒 → 怒火像暴风雨
+idea: 人怒吼，头顶乌云打下闪电
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: cloud, at: [300, 90], scale: 1.6, dark: true}
+  - {type: bolt, at: [300, 160], scale: 0.8}
+  - {type: person, hip: [300, 360], face: front, mood: shout, hands: {l: [220, 240], r: [380, 240]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red, head_wash: red}
+  - {type: effort, at: [300, 240], r: 60, angles: [-170, -10], len: 16, col: red}

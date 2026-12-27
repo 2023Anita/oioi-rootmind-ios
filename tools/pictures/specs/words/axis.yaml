@@ -1,0 +1,8 @@
+id: axis
+kind: word
+chain: 地球绕着中间一根轴自转 → 轴
+idea: 地球穿着一根直轴，旁边箭头绕轴转
+items:
+  - {type: b98_planet_axis, at: [300, 300], scale: 2.2, tilt: 0}
+  - {type: orbit, at: [300, 300], rx: 160, ry: 40, a0: 20, a1: 160, col: red}
+  - {type: sun, at: [80, 100], scale: 0.6}

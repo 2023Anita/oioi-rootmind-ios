@@ -1,0 +1,10 @@
+id: alteration
+kind: word
+root: alter
+chain: 改成另一个 → 文稿上的涂改 → 改动
+idea: 一张纸上有一行被红笔划掉，旁边写上新的一行
+items:
+  - {type: paper, at: [300, 300], scale: 3.2, lines: 6}
+  - {type: line, pts: [[200, 260], [400, 260]], w: 6, col: red}
+  - {type: line, pts: [[220, 300], [380, 300]], w: 4, col: red}
+  - {type: pen, at: [440, 360], scale: 0.9, ang: -30}

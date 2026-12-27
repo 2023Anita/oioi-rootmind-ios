@@ -1,0 +1,12 @@
+id: splendid
+kind: word
+chain: 金碧辉煌，美得惊人 → 壮丽的；极好的
+idea: 一座城堡前喷泉、花园盛开，上空彩虹和星星
+items:
+  - {type: rainbow, at: [300, 230], scale: 1.8}
+  - {type: castle, at: [300, 380], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flower, at: [120, 440], scale: 0.6}
+  - {type: flower, at: [480, 440], scale: 0.6}
+  - {type: star, at: [100, 100], r: 18, col: gold}
+  - {type: star, at: [500, 90], r: 20, col: gold}

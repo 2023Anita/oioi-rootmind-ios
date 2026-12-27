@@ -1,0 +1,10 @@
+id: remedy
+kind: word
+root: medic
+chain: 治回原样 → 补好 → 疗法；补救
+idea: 一只裂开的罐子缠上绷带，红色掉头箭头表示变回原样
+items:
+  - {type: pot, at: [300, 330], scale: 1.8}
+  - {type: line, pts: [[280, 240], [300, 300], [285, 350]], w: 3}
+  - {type: bandage, at: [295, 300], scale: 0.8, ang: 70}
+  - {type: bold_arrow, pts: [[470, 380], [500, 250], [430, 170], [380, 200]], width: 18, col: red}

@@ -1,0 +1,10 @@
+id: complicated
+kind: word
+root: plic
+chain: 折在一起的 → 复杂的
+idea: 一团缠在一起的乱线，人挠着头看不懂
+items:
+  - {type: rope, pts: [[300, 200], [420, 260], [340, 340], [260, 250], [380, 180], [460, 340], [300, 400], [240, 300], [350, 280]], thick: 4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 30]]}
+  - {type: person, name: p, hip: [110, 385], face: right, mood: think, scale: 0.8, hands: {l: [100, 270]}, feet: {l: [92, 466], r: [128, 466]}, scarf: red}
+  - {type: effort, at: [110, 220], r: 30, angles: [-150, -90, -30], len: 10}

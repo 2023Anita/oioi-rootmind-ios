@@ -1,0 +1,10 @@
+id: convinced
+kind: word
+root: vinc
+chain: 被说服了的 → 确信的
+idea: 考古队员拍着古墙，满脸肯定地竖起大拇指
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 60]]}
+  - {type: blocks, at: [70, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0.5, 2], [1.5, 2]], cols: [gold, ink]}
+  - {type: person, name: p, hip: [380, 356], face: left, mood: happy, hands: {l: [270, 360], r: [420, 230]}, feet: {l: [358, 466], r: [402, 466]}, bend: {r_arm: 1}, scarf: red, hat: gold}
+  - {type: line, pts: [[450, 150], [471.0, 171.0], [510, 126.0]], w: 9, col: red, smooth: false}

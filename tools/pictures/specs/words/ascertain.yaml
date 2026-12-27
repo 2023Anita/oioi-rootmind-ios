@@ -1,0 +1,11 @@
+id: ascertain
+kind: word
+root: cern
+chain: 去筛出确定的 → 查明
+idea: 人举着放大镜沿着地上的脚印一路查过去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 358], lean: 25, face: right, mood: calm, hands: {r: [270, 400]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: magnifier, at: [290, 410], scale: 0.8, ang: -30}
+  - {type: footprints, pts: [[300, 500], [540, 500]], n: 4, scale: 0.6, gap: 8}
+  - {type: bold_arrow, pts: [[330, 300], [470, 300]], width: 12, col: red}

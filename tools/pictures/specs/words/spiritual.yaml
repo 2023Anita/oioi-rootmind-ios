@@ -1,0 +1,12 @@
+id: spiritual
+kind: word
+root: spir
+chain: 关于气息心灵的 → 精神的；宗教的
+idea: 人盘腿静坐，闭着眼，身边散出柔和的光
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [300, 440], face: front, mood: sleep, feet: {l: [340, 466], r: [260, 466]}, hands: {l: [250, 440], r: [350, 440]}, scarf: red, bend: {l_leg: -1, r_leg: 1}}
+  - {type: line, pts: [[430, 360], [422, 404], [400, 444], [365, 473], [323, 488], [277, 488], [235, 473], [200, 444], [178, 404], [170, 360], [178, 316], [200, 276], [235, 247], [277, 232], [323, 232], [365, 247], [400, 276], [422, 316], [430, 360]], w: 4, col: gold}
+  - {type: dashes, pts: [[300, 190], [300, 120]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[200, 240], [150, 190]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[400, 240], [450, 190]], w: 3, col: red, head: 14}

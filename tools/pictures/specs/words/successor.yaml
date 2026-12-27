@@ -1,0 +1,11 @@
+id: successor
+kind: word
+root: cede
+chain: 跟在后面走上来的人 → 继任者
+idea: 老人把王冠递给身后走上来的年轻人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 358], lean: 10, face: right, mood: calm, hands: {r: [290, 290]}, feet: {l: [174, 466], r: [226, 466]}, beard: true}
+  - {type: crown, at: [300, 280], scale: 0.45}
+  - {type: person, name: p, hip: [380, 358], face: left, mood: happy, hands: {l: [320, 290]}, feet: {l: [354, 466], r: [406, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[250, 180], [360, 180]], width: 14, col: red}

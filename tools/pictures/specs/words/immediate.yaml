@@ -1,0 +1,13 @@
+id: immediate
+kind: word
+root: medi
+chain: 中间没隔着 → 直接挨着 → 立即的；直接的
+idea: 两只手直接相握，中间原本的空隙（虚线）被红叉划掉
+items:
+  - {type: dashes, pts: [[250, 180], [350, 180]], w: 3}
+  - {type: line, pts: [[282, 162], [318, 198]], w: 6, col: red}
+  - {type: line, pts: [[318, 162], [282, 198]], w: 6, col: red}
+  - {type: hand, at: [220, 320], scale: 1.2, ang: 80}
+  - {type: hand, at: [380, 320], scale: 1.2, ang: -80, flip: true}
+  - {type: arrow, pts: [[150, 440], [260, 440]], col: red, w: 5}
+  - {type: arrow, pts: [[450, 440], [340, 440]], col: red, w: 5}

@@ -1,0 +1,10 @@
+id: applicable
+kind: word
+root: plic
+chain: 能贴上去的 → 用得上 → 适用的
+idea: 一块形状刚好的拼块贴进缺口，旁边打了个红勾
+items:
+  - {type: blocks, at: [150, 420], size: [90, 80], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [2, 1]], cols: [gold, ink]}
+  - {type: blocks, at: [240, 230], size: [90, 80], cells: [[0, 0]], cols: [red]}
+  - {type: arrow, pts: [[285, 240], [285, 290]], col: red, w: 5}
+  - {type: line, pts: [[440, 190], [470, 220], [520, 160]], w: 7, col: red}

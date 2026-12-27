@@ -1,0 +1,8 @@
+id: bracket
+kind: word
+chain: 墙上托住板子的三角支架 → 支架；括号；档次
+idea: 墙上一个三角铁支架托着木板，板上一摞书
+items:
+  - {type: b98_bracket, at: [300, 330], scale: 2.4}
+  - {type: poly, pts: [[250, 180], [330, 180], [330, 228], [250, 228]], fill: red}
+  - {type: poly, pts: [[340, 160], [400, 160], [400, 228], [340, 228]], fill: sky}

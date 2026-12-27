@@ -1,0 +1,17 @@
+id: sway
+kind: word
+chain: 风一吹，高草左右摆 → 摇摆；影响
+idea: 一丛高草被风吹弯，两侧弧形箭头来回
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[140, 466], [150, 360], [190, 250]], w: 4, col: sage}
+  - {type: line, pts: [[180, 466], [190, 360], [230, 250]], w: 4, col: sage}
+  - {type: line, pts: [[220, 466], [230, 360], [270, 250]], w: 4, col: sage}
+  - {type: line, pts: [[260, 466], [270, 360], [310, 250]], w: 4, col: sage}
+  - {type: line, pts: [[300, 466], [310, 360], [350, 250]], w: 4, col: sage}
+  - {type: line, pts: [[340, 466], [350, 360], [390, 250]], w: 4, col: sage}
+  - {type: line, pts: [[380, 466], [390, 360], [430, 250]], w: 4, col: sage}
+  - {type: line, pts: [[420, 466], [430, 360], [470, 250]], w: 4, col: sage}
+  - {type: motion, at: [80, 260], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: motion, at: [80, 330], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: orbit, at: [300, 300], rx: 200, ry: 60, a0: 200, a1: 340, col: red}

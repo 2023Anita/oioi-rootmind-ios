@@ -1,0 +1,10 @@
+id: distinct
+kind: word
+root: stinct
+chain: 刺记号分开 → 一眼看出不同 → 明显的；截然不同的
+idea: 一条线两边，一边是红色方块，一边是金色圆球，完全不一样
+items:
+  - {type: line, pts: [[300, 100], [300, 500]], w: 4, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [110, 320], size: [120, 120], depth: 18, faces: {front: red, top: red}, opacity: {top: 0.35}}
+  - {type: ball, at: [440, 380], r: 70, col: gold}

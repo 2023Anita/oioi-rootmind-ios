@@ -1,0 +1,10 @@
+id: shuttle
+kind: word
+chain: 来回跑同一条线 → 穿梭班车；往返
+idea: 地球和空间站之间，一架飞船沿虚线一趟去一趟回
+items:
+  - {type: globe, at: [130, 420], scale: 1.8}
+  - {type: b97_rocket, at: [300, 250], scale: 1.0, ang: 45}
+  - {type: box, at: [440, 80], size: [80, 40], depth: 16}
+  - {type: dashes, pts: [[200, 340], [300, 220], [440, 130]], w: 3, head: 14, col: red}
+  - {type: dashes, pts: [[480, 150], [400, 300], [230, 400]], w: 3, head: 14}

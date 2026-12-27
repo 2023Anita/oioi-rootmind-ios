@@ -1,0 +1,14 @@
+id: propaganda
+kind: word
+chain: 墙上贴海报，喇叭天天喊 → 宣传；鼓吹
+idea: 墙上并排贴满海报，喇叭对着一群人喊
+items:
+  - {type: b98_poster, at: [130, 190], scale: 1.1}
+  - {type: b98_poster, at: [270, 190], scale: 1.1, col: gold}
+  - {type: b98_poster, at: [410, 190], scale: 1.1}
+  - {type: fist, at: [130, 190], scale: 0.6}
+  - {type: fist, at: [410, 190], scale: 0.6}
+  - {type: star, at: [270, 190], r: 24, col: red}
+  - {type: megaphone, at: [480, 360], flip: true}
+  - {type: sound, at: [420, 370], ang: 180, span: 50, n: 3}
+  - {type: crowd, at: [220, 450], n: 5, rows: 1, gap: 50}

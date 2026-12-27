@@ -1,0 +1,10 @@
+id: tuck
+kind: word
+chain: 把东西塞进窄缝里 → 塞进；掖好
+idea: 一只手把一封信塞进挂着的外套口袋里
+items:
+  - {type: coat, at: [300, 320], scale: 2.6}
+  - {type: poly, pts: [[340, 360], [400, 360], [400, 410], [340, 410]], fill: ink}
+  - {type: envelope, at: [370, 340], scale: 0.6, ang: 80}
+  - {type: hand, at: [400, 250], scale: 0.8, ang: 160}
+  - {type: bold_arrow, pts: [[480, 220], [480, 340]], width: 14, col: red}

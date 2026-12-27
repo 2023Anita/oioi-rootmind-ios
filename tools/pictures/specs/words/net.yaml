@@ -1,0 +1,10 @@
+id: net
+kind: word
+chain: 渔网撒开捞起鱼 → 网；净的
+idea: 一张大网兜住几条鱼被两只手提起
+items:
+  - {type: weave, at: [300, 330], scale: 2.4}
+  - {type: fish, at: [260, 320], scale: 0.8, col: red}
+  - {type: fish, at: [350, 360], scale: 0.7, col: gold}
+  - {type: hand, at: [170, 200], scale: 0.8, ang: 20}
+  - {type: hand, at: [430, 200], scale: 0.8, ang: -20, flip: true}

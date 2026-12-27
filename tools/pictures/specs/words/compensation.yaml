@@ -1,0 +1,10 @@
+id: compensation
+kind: word
+root: pend
+chain: 一起称平 → 抵消损失 → 补偿；赔偿
+idea: 打翻的杯子旁，一只手往秤盘里补上钱币，秤平了
+items:
+  - {type: scale, at: [340, 160], arm: 150, tilt: 0, height: 300, left: {type: cup, scale: 0.5}, right: {type: coin, scale: 0.5, stack: 3}}
+  - {type: cup, at: [100, 450], scale: 0.6, ang: 90}
+  - {type: hand, at: [520, 120], scale: 0.7, ang: 200}
+  - {type: arrow, pts: [[520, 200], [490, 260]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: impulse
+kind: word
+root: pel
+chain: 心里推一把 → 冲动
+idea: 人心里一个小火苗一推，他猛地扑向蛋糕
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[240, 40]]}
+  - {type: person, name: p, hip: [240, 364], face: right, mood: surprise, lean: 35, hands: {l: [370, 300], r: [380, 320]}, feet: {l: [180, 460], r: [290, 450]}, scarf: red}
+  - {type: fire, at: [200, 280], scale: 0.4}
+  - {type: bread, at: [450, 330], scale: 0.8}
+  - {type: arrow, pts: [[150, 250], [220, 230]], col: red, w: 5}
+  - {type: motion, at: [130, 320], ang: 180, n: 3, len: 30, gap: 14}

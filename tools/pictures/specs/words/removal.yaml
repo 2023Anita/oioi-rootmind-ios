@@ -1,0 +1,13 @@
+id: removal
+kind: word
+root: mov
+chain: 移开 → 搬走 → 移除；搬迁
+idea: 一辆装满箱子的小车离开房子，地上留下空位
+items:
+  - {type: house, at: [120, 470], scale: 1.2}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 90]]}
+  - {type: cart, at: [380, 380], size: [160, 90], col: gold}
+  - {type: box, at: [330, 320], size: [60, 50], depth: 16, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: box, at: [400, 320], size: [60, 50], depth: 16, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: person, name: p, hip: [520, 364], face: right, mood: strain, lean: 20, hands: {l: [470, 400], r: [470, 410]}, feet: {l: [498, 466], r: [542, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[300, 200], [480, 200]], width: 16, col: red}

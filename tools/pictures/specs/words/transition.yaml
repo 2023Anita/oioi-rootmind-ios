@@ -1,0 +1,14 @@
+id: transition
+kind: word
+root: it
+chain: 走过去 → 从这边到那边 → 过渡；转变
+idea: 人走过一座桥，桥左边下雪的冬天，右边开花的春天
+items:
+  - {type: bridge, at: [300, 400], scale: 2.2}
+  - {type: cloud, at: [100, 120], scale: 0.9, dark: true}
+  - {type: ball, at: [80, 200], r: 6, col: sky}
+  - {type: ball, at: [120, 230], r: 6, col: sky}
+  - {type: sun, at: [500, 120], scale: 0.8}
+  - {type: flower, at: [520, 380], scale: 0.6}
+  - {type: person, hip: [300, 230], face: right, mood: happy, hands: {l: [266, 270], r: [334, 270]}, feet: {l: [270, 336], r: [330, 330]}, scarf: red, lean: 10}
+  - {type: bold_arrow, pts: [[180, 160], [300, 130], [420, 160]], width: 14, col: red}

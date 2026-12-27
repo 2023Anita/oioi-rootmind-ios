@@ -1,0 +1,10 @@
+id: tread
+kind: word
+chain: 在悬崖边窄道上一步步小心踩 → 踩；行走
+idea: 人张开手臂，沿崖边窄小路慢慢迈步，下面是深谷
+items:
+  - {type: poly, pts: [[40, 360], [380, 360], [350, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[40, 40], [200, 40], [160, 240], [40, 260]], fill: ink, opacity: 0.2}
+  - {type: person, name: p, hip: [260, 250], face: right, mood: strain, hands: {l: [180, 260], r: [340, 260]}, feet: {l: [238.0, 356], r: [282.0, 356]}, scarf: red}
+  - {type: footprints, pts: [[80, 350], [200, 350]], n: 3, scale: 0.4}
+  - {type: dashes, pts: [[450, 380], [450, 520]], w: 3, head: 12}

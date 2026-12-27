@@ -1,0 +1,11 @@
+id: reduction
+kind: word
+root: duc
+chain: 往回缩 → 减少；降低
+idea: 一个大气球漏气缩成小气球
+items:
+  - {type: sphere, at: [190, 280], scale: 2.0, col: red}
+  - {type: line, pts: [[190, 380], [190, 470]], w: 3}
+  - {type: bold_arrow, pts: [[300, 280], [380, 280]], width: 14, col: red}
+  - {type: sphere, at: [460, 330], scale: 0.8, col: red}
+  - {type: line, pts: [[460, 370], [460, 470]], w: 3}

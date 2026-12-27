@@ -1,0 +1,12 @@
+id: physician
+kind: word
+root: phys
+chain: 懂自然和身体的人 → 医生
+idea: 医生拿听诊器听病人的胸口
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 40]]}
+  - {type: person, name: d, hip: [200, 364], face: right, mood: calm, hands: {r: [340, 300]}, feet: {l: [178, 466], r: [222, 466]}, hat: sky}
+  - {type: line, pts: [[200, 250], [260, 300], [330, 300]], w: 2}
+  - {type: ball, at: [340, 300], r: 8, col: sky}
+  - {type: person, name: p, hip: [400, 364], face: left, mood: calm, feet: {l: [378, 466], r: [422, 466]}, scarf: red}
+  - {type: heart, at: [400, 290], r: 12, col: red}

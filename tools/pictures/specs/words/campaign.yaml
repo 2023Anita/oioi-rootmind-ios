@@ -1,0 +1,12 @@
+id: campaign
+kind: word
+root: camp
+chain: 在战场上一路行动 → 运动；战役；竞选
+idea: 红围巾的人举着喇叭和旗子，后面一群人跟着往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [380, 358], face: right, mood: calm, hands: {r: [440, 270], l: [330, 240]}, feet: {l: [354, 466], r: [406, 466]}, scarf: red}
+  - {type: megaphone, at: [460, 260], scale: 0.6}
+  - {type: flag, at: [320, 180], scale: 0.6}
+  - {type: crowd, at: [150, 440], scale: 0.96, n: 4, rows: 1}
+  - {type: bold_arrow, pts: [[200, 330], [300, 330]], width: 14, col: red}

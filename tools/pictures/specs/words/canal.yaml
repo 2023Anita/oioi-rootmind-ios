@@ -1,0 +1,13 @@
+id: canal
+kind: word
+root: can
+chain: 人工挖的水渠 → 运河
+idea: 两岸之间一条笔直的运河，小船在上面行驶
+items:
+  - {type: wash, pts: [[40, 260], [560, 260], [560, 380], [40, 380]], col: sky, opacity: 0.4}
+  - {type: line, pts: [[40, 260], [560, 260]], w: 5}
+  - {type: line, pts: [[40, 380], [560, 380]], w: 5}
+  - {type: boat, at: [300, 300], scale: 0.8}
+  - {type: tree, at: [120, 200], scale: 0.8}
+  - {type: tree, at: [480, 200], scale: 0.8}
+  - {type: bold_arrow, pts: [[380, 450], [500, 450]], width: 14, col: red}

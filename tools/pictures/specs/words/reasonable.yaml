@@ -1,0 +1,8 @@
+id: reasonable
+kind: word
+root: rat
+chain: 讲道理的 → 两头都顾到 → 合理的；适度的
+idea: 天平两边各放一样大的球，摆得平平的
+items:
+  - {type: scale, at: [300, 170], arm: 160, tilt: 0, height: 300, left: {type: ball, r: 28, col: gold}, right: {type: ball, r: 28, col: gold}}
+  - {type: dashes, pts: [[100, 160], [500, 160]], w: 3, col: red}

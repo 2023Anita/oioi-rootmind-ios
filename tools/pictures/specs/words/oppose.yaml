@@ -1,0 +1,11 @@
+id: oppose
+kind: word
+root: pos
+chain: 放到对面 → 和你对着干 → 反对
+idea: 两个人面对面伸手相抵，两支红箭头迎头相撞
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: angry, lean: 14, feet: {l: [130, 466], r: [196, 466]}, hands: {l: [262, 290], r: [258, 300]}, scarf: red}
+  - {type: person, name: b, hip: [430, 364], face: left, mood: angry, lean: -14, feet: {l: [404, 466], r: [470, 466]}, hands: {l: [338, 290], r: [342, 300]}}
+  - {type: bold_arrow, pts: [[120, 150], [285, 150]], width: 20, col: red}
+  - {type: bold_arrow, pts: [[480, 150], [315, 150]], width: 20, col: red}

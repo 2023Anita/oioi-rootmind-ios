@@ -1,0 +1,10 @@
+id: crystal
+kind: word
+chain: 盐水蒸干留下的规整晶体 → 水晶；晶体
+idea: 一簇棱角分明的晶体，旁边的浅盘里析出小方块
+items:
+  - {type: b96_crystal, at: [240, 320], scale: 2.4}
+  - {type: bowl, at: [450, 420], scale: 1.0}
+  - {type: box, at: [425, 370], size: [24, 24], depth: 8, faces: {front: paper}}
+  - {type: box, at: [455, 375], size: [20, 20], depth: 6, faces: {front: paper}}
+  - {type: star, at: [330, 140], r: 12, col: gold}

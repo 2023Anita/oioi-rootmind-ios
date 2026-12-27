@@ -1,0 +1,11 @@
+id: provoke
+kind: word
+root: voc
+chain: 向前叫阵 → 激起；挑衅
+idea: 一个人朝对面大喊挑衅，对方被激得火冒三丈
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: a, hip: [150, 356], lean: 15, face: right, mood: shout, hands: {r: [180, 240]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: sound, at: [190, 230], ang: 0, span: 60, n: 3, r0: 26, step: 26}
+  - {type: person, name: b, hip: [450, 356], face: left, mood: angry, hands: {l: [400, 250], r: [500, 250]}, feet: {l: [428, 466], r: [472, 466]}}
+  - {type: fire, at: [450, 150], scale: 0.5, logs: false}

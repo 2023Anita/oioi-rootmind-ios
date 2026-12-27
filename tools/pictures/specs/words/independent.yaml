@@ -1,0 +1,13 @@
+id: independent
+kind: word
+root: pend
+chain: 不挂在别人身上 → 独立的
+idea: 绳子剪断了，人自己稳稳站在地上
+items:
+  - {type: line, pts: [[100, 100], [500, 100]], w: 8}
+  - {type: rope, pts: [[300, 102], [300, 170]], thick: 7}
+  - {type: scissors, at: [340, 190], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, hands: {l: [240, 300], r: [360, 300]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: line, pts: [[280, 180], [320, 220]], w: 6, col: red}
+  - {type: line, pts: [[320, 180], [280, 220]], w: 6, col: red}

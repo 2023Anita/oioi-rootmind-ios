@@ -1,0 +1,10 @@
+id: counter
+kind: word
+chain: 药剂师隔着长台递药 → 柜台；反驳
+idea: 一条长柜台，后面的药剂师把药瓶递给前面的顾客
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: s, hip: [400, 340], face: left, mood: happy, hands: {l: [310, 280], r: [430, 360]}}
+  - {type: poly, pts: [[260, 330], [540, 330], [540, 470], [260, 470]], fill: gold}
+  - {type: bottle, at: [300, 270], scale: 0.5}
+  - {type: person, name: c, hip: [160, 356], face: right, mood: calm, hands: {r: [280, 290]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}

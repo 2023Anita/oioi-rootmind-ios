@@ -1,0 +1,10 @@
+id: obtain
+kind: word
+root: tain
+chain: 牢牢握到手里 → 拿到 → 获得
+idea: 人踮脚伸手，一把抓住高处的宝石
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50]]}
+  - {type: person, name: p, hip: [260, 356], face: right, mood: happy, hands: {r: [300, 196], l: [220, 330]}, feet: {l: [238, 466], r: [282, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: gem, at: [304, 170], scale: 0.6}
+  - {type: effort, at: [304, 170], r: 40, angles: [-160, -120, -60, -20], len: 14}

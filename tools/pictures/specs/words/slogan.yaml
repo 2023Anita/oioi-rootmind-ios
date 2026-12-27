@@ -1,0 +1,13 @@
+id: slogan
+kind: word
+chain: 印在每瓶上的同一句口号 → 标语；口号
+idea: 三瓶一模一样的果汁，标签上都印着同样的波浪，喇叭在喊
+items:
+  - {type: b98_liqbottle, at: [160, 360], scale: 1.4, col: gold, level: 0.8}
+  - {type: b98_liqbottle, at: [270, 360], scale: 1.4, col: gold, level: 0.8}
+  - {type: b98_liqbottle, at: [380, 360], scale: 1.4, col: gold, level: 0.8}
+  - {type: star, at: [160, 376], r: 10, col: red}
+  - {type: star, at: [270, 376], r: 10, col: red}
+  - {type: star, at: [380, 376], r: 10, col: red}
+  - {type: megaphone, at: [300, 140], scale: 0.9}
+  - {type: sound, at: [360, 140], ang: 0, span: 50, n: 3}

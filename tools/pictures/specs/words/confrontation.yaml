@@ -1,0 +1,10 @@
+id: confrontation
+kind: word
+root: front
+chain: 额头对额头 → 双方顶上了 → 对抗；冲突
+idea: 两人双手掌心相抵，互相顶着推，脚下用力
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [400, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: strain, hands: {r: [300, 260], l: [295, 280]}, feet: {l: [110, 466], r: [200, 466]}, scarf: red, lean: 30}
+  - {type: person, hip: [400, 360], face: left, mood: strain, hands: {l: [305, 260], r: [305, 280]}, feet: {l: [400, 466], r: [490, 466]}, lean: 30}
+  - {type: effort, at: [300, 260], r: 30, angles: [-120, -60, 60, 120], len: 14, col: red}

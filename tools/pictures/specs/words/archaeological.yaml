@@ -1,0 +1,13 @@
+id: archaeological
+kind: word
+root: log
+chain: 研究古物的学问 → 挖出古代遗物 → 考古的
+idea: 人用铲子从土坑里挖出一只古罐和一根骨头
+items:
+  - {type: ground, y: 380, x: [40, 560], shadows: [[170, 50]]}
+  - {type: poly, pts: [[40, 384], [560, 384], [560, 560], [40, 560]], fill: gold, opacity: 0.3}
+  - {type: person, name: p, hip: [170, 274], face: right, mood: strain, lean: 20, hands: {l: [250, 330], r: [262, 320]}, feet: {l: [148, 376], r: [192, 376]}, scarf: red}
+  - {type: shovel, at: [277, 370], ang: -25}
+  - {type: pot, at: [400, 470], scale: 0.8}
+  - {type: bone, at: [260, 500], scale: 0.7}
+  - {type: bold_arrow, pts: [[480, 500], [480, 420], [480, 330]], width: 16, col: red}

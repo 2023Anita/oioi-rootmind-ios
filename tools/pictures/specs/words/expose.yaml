@@ -1,0 +1,13 @@
+id: expose
+kind: word
+root: pos
+chain: 放到外面 → 摆在太阳底下 → 暴露
+idea: 人把一只箱子从屋里搬出来放到太阳底下，红箭头向外
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[340, 40], [460, 50]]}
+  - {type: house, at: [140, 470], scale: 1.3}
+  - {type: person, name: p, hip: [330, 364], face: right, mood: calm, feet: {l: [312.0, 466], r: [348.0, 466]}, hands: {l: [404, 330], r: [410, 340]}, scarf: red}
+  - {type: box, at: [410, 330], size: [90, 70], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: sun, at: [470, 120], scale: 0.9}
+  - {type: dashes, pts: [[440, 170], [450, 300]], w: 3, col: gold}
+  - {type: bold_arrow, pts: [[200, 200], [300, 200]], width: 18, col: red}

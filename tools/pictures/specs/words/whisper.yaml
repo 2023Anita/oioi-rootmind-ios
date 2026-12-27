@@ -1,0 +1,10 @@
+id: whisper
+kind: word
+chain: 图书馆里凑到耳边小声说 → 低语
+idea: 一个人捂着嘴凑到另一人耳边，只有很小的声波
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: book, at: [470, 200], scale: 0.8}
+  - {type: person, name: a, hip: [240, 360], lean: 15, face: right, mood: happy, hands: {r: [300, 260], l: [210, 400]}, feet: {l: [215, 466], r: [265, 466]}, scarf: red}
+  - {type: person, name: b, hip: [360, 360], face: left, mood: calm, feet: {l: [340, 466], r: [380, 466]}}
+  - {type: sound, at: [318, 240], ang: 0, span: 40, n: 2, r0: 6, step: 6, col: red}

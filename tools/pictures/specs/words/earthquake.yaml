@@ -1,0 +1,12 @@
+id: earthquake
+kind: word
+chain: 大地猛烈摇晃裂开 → 地震
+idea: 地面裂开一道锯齿缝，房子歪斜，周围满是震动线
+items:
+  - {type: poly, pts: [[40, 400], [560, 400], [560, 540], [40, 540]], fill: gold}
+  - {type: line, pts: [[300, 400], [280, 440], [320, 470], [290, 540]], w: 5, col: red}
+  - {type: house, at: [160, 400], scale: 1.4, ang: -12}
+  - {type: house, at: [450, 400], scale: 1.1, ang: 10}
+  - {type: effort, at: [160, 300], r: 110, angles: [-170, -10, 180, 0], len: 20}
+  - {type: motion, at: [460, 260], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: motion, at: [80, 470], ang: 180, n: 3, len: 30, gap: 14}

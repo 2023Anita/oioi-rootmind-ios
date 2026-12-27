@@ -1,0 +1,9 @@
+id: cab
+kind: word
+chain: 路边一招手就停 → 载你去目的地 → 出租车
+idea: 人在路边扬手招停一辆顶上带灯牌的黄色车
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_car, at: [350, 410], scale: 2.2, kind: cab}
+  - {type: person, name: p, hip: [100, 360], face: right, mood: happy, hands: {r: [150, 220], l: [80, 380]}, feet: {l: [70, 466], r: [130, 466]}, scarf: red}
+  - {type: motion, at: [560, 400], ang: 0, n: 3, len: 20, gap: 12}

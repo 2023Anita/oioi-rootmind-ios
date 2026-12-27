@@ -1,0 +1,13 @@
+id: vivid
+kind: word
+root: viv
+chain: 活生生的 → 生动的；鲜艳的
+idea: 回忆气泡里的画面颜色鲜亮，像活的一样闪着光
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: think, hands: {r: [180, 230]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bubble, at: [380, 210], rx: 150, ry: 110, kind: thought, tail: [240, 260], fill: paper}
+  - {type: flower, at: [330, 250], scale: 0.7}
+  - {type: sun, at: [440, 170], scale: 0.5}
+  - {type: rainbow, at: [380, 270], scale: 0.6}
+  - {type: effort, at: [380, 210], r: 120, angles: [-160, -20, 20, 160], len: 14, col: red}

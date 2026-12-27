@@ -1,0 +1,15 @@
+id: destruction
+kind: word
+root: struct
+chain: 反着建 → 一层层拆垮 → 毁坏
+idea: 砖墙从上往下垮掉，砖块四散坠落，大红箭头向下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 150]]}
+  - {type: blocks, at: [200, 470], size: [60, 44], cells: [[0, 0], [1, 0], [3, 0], [0, 1]], cols: [gold, ink]}
+  - {type: box, at: [330, 300], size: [60, 44], depth: 14, dang: -60, faces: {front: gold}}
+  - {type: box, at: [420, 360], size: [60, 44], depth: 14, dang: -10, faces: {front: ink}}
+  - {type: box, at: [250, 250], size: [60, 44], depth: 14, dang: -80, faces: {front: gold}}
+  - {type: motion, at: [300, 240], ang: -90, n: 3, len: 30, gap: 14}
+  - {type: motion, at: [450, 320], ang: -90, n: 3, len: 30, gap: 14}
+  - {type: effort, at: [330, 440], r: 50, angles: [-160, -120, -60, -20], len: 20}
+  - {type: bold_arrow, pts: [[110, 120], [110, 300]], width: 24, col: red}

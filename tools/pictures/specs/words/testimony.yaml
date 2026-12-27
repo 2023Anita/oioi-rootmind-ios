@@ -1,0 +1,12 @@
+id: testimony
+kind: word
+root: test
+chain: 见证人说出的话 → 证词 → 证明
+idea: 证人一手举起一手按书，旁边一份写满字的纸
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: line, pts: [[340, 352], [340, 466]], w: 6}
+  - {type: line, pts: [[300, 466], [380, 466]], w: 6}
+  - {type: book, at: [340, 316], scale: 0.6}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: calm, hands: {r: [226, 196], l: [312, 326]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: paper, at: [470, 280], lines: 6}

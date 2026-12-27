@@ -1,0 +1,13 @@
+id: headquarters
+kind: word
+chain: 公司最高处发号令的总楼 → 总部
+idea: 一座大楼顶上插旗，几条线连到周围的小分店
+items:
+  - {type: city, at: [300, 280], scale: 1.0}
+  - {type: flag, at: [310, 150], scale: 0.7}
+  - {type: house, at: [100, 480], scale: 0.5}
+  - {type: house, at: [500, 480], scale: 0.5}
+  - {type: house, at: [300, 520], scale: 0.4}
+  - {type: dashes, pts: [[260, 360], [120, 440]], w: 3, col: red}
+  - {type: dashes, pts: [[340, 360], [480, 440]], w: 3, col: red}
+  - {type: dashes, pts: [[300, 380], [300, 470]], w: 3, col: red}

@@ -1,0 +1,10 @@
+id: residence
+kind: word
+root: sed
+chain: 坐下不走的地方 → 住所；居住
+idea: 一座房子里亮着灯，屋里一把椅子，门口一双鞋
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
+  - {type: house, at: [300, 470], scale: 2.4}
+  - {type: chair, at: [260, 410], scale: 0.6}
+  - {type: bulb, at: [340, 300], scale: 0.4, 'on': true}

@@ -1,0 +1,15 @@
+id: trigger
+kind: word
+chain: 手指一扳 → 一连串跟着倒下 → 扳机；触发
+idea: 手指扳下一根拉杆，旁边一排骨牌接连倒下
+items:
+  - {type: line, pts: [[40, 460], [560, 460]], w: 4}
+  - {type: line, pts: [[110, 460], [160, 330]], w: 7}
+  - {type: ball, at: [160, 330], r: 12, col: red}
+  - {type: hand, at: [180, 300], scale: 0.8, ang: -70, flip: true, curl: 0.5}
+  - {type: domino, at: [250, 425], scale: 0.8, ang: 40}
+  - {type: domino, at: [320, 420], scale: 0.8, ang: 25}
+  - {type: domino, at: [390, 420], scale: 0.8, ang: 10}
+  - {type: domino, at: [460, 420], scale: 0.8}
+  - {type: domino, at: [530, 420], scale: 0.8}
+  - {type: bold_arrow, pts: [[260, 300], [400, 300]], width: 16, col: red}

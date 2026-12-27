@@ -1,0 +1,10 @@
+id: occupy
+kind: word
+root: cept
+chain: 抓住不放 → 占据；占用
+idea: 人把旗子插在小岛上，整座岛被他占住
+items:
+  - {type: island, at: [300, 400], scale: 2.4}
+  - {type: person, name: p, hip: [330, 270], face: right, mood: calm, scale: 0.8, hands: {r: [380, 250]}, feet: {l: [309, 356], r: [351, 356]}, scarf: red}
+  - {type: flag, at: [400, 220], scale: 0.6}
+  - {type: water, at: [0, 0], y: 470, x: [40, 560], rows: 2, col: sky}

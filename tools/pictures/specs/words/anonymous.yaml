@@ -1,0 +1,11 @@
+id: anonymous
+kind: word
+root: nom
+chain: 没有名字的 → 匿名的
+idea: 一封没署名的信，旁边一张空白面具，红叉打在名牌上
+items:
+  - {type: envelope, at: [200, 300], scale: 1.6}
+  - {type: mask, at: [430, 260], scale: 1.0}
+  - {type: tag, at: [430, 430], scale: 0.8}
+  - {type: line, pts: [[400, 400], [460, 460]], w: 7, col: red}
+  - {type: line, pts: [[460, 400], [400, 460]], w: 7, col: red}

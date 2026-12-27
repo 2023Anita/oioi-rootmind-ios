@@ -1,0 +1,8 @@
+id: arena
+kind: word
+chain: 四周坐满观众 → 中间是比赛场 → 竞技场；舞台
+idea: 椭圆形大看台坐满观众，中间场地上两人对阵
+items:
+  - {type: b97_arena, at: [300, 320], scale: 2.1}
+  - {type: person, name: a, hip: [250, 330], scale: 0.4, face: right, mood: strain, hands: {r: [275, 300], l: [235, 310]}, feet: {l: [240, 372], r: [260, 372]}}
+  - {type: person, name: b, hip: [350, 330], scale: 0.4, face: left, mood: strain, hands: {l: [325, 300], r: [365, 310]}, feet: {l: [340, 372], r: [360, 372]}, scarf: red}

@@ -1,0 +1,13 @@
+id: resignation
+kind: word
+root: sign
+chain: 交回职位 → 辞职；顺从
+idea: 人把一封信放在桌上，转身离开
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[220, 380], [460, 380]], w: 7, col: ink}
+  - {type: line, pts: [[236, 382], [236, 468]], w: 5, col: ink}
+  - {type: line, pts: [[444, 382], [444, 468]], w: 5, col: ink}
+  - {type: envelope, at: [340, 360], scale: 0.8}
+  - {type: person, name: p, hip: [150, 364], face: left, mood: calm, feet: {l: [132.0, 466], r: [168.0, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[200, 200], [80, 200]], width: 14, col: red}

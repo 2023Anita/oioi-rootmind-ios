@@ -1,0 +1,11 @@
+id: professor
+kind: word
+root: fess
+chain: 向前公开宣讲的人 → 教授
+idea: 戴方帽的人站在讲台后，对着下面的学生讲课
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [150, 330], size: [110, 140], depth: 16, faces: {front: gold, top: gold}}
+  - {type: person, hip: [200, 260], face: front, mood: happy, hands: {l: [150, 320], r: [270, 200]}, feet: {l: [190, 330], r: [210, 330]}, scarf: red, hat: ink}
+  - {type: sound, at: [290, 200], ang: 0, span: 60, n: 3, r0: 20, step: 16}
+  - {type: crowd, at: [440, 430], scale: 1.8, n: 3, rows: 1}

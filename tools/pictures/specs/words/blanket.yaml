@@ -1,0 +1,12 @@
+id: blanket
+kind: word
+chain: 厚厚一层盖在上面保暖 → 毯子；全面的
+idea: 一层厚雪像被子一样盖住地面，下面的小苗安睡
+items:
+  - {type: poly, pts: [[40, 320], [150, 300], [300, 310], [450, 295], [560, 320], [560, 380], [40, 380]], fill: sky, opacity: 0.3}
+  - {type: line, pts: [[40, 320], [150, 300], [300, 310], [450, 295], [560, 320]], w: 5}
+  - {type: poly, pts: [[40, 380], [560, 380], [560, 540], [40, 540]], fill: gold, opacity: 0.5}
+  - {type: sprout, at: [180, 350], scale: 0.5, stage: 1}
+  - {type: sprout, at: [400, 350], scale: 0.5, stage: 1}
+  - {type: cloud, at: [300, 120], scale: 1.0}
+  - {type: drops, pts: [[250, 200], [330, 220], [380, 180]], scale: 0.2, col: sky}

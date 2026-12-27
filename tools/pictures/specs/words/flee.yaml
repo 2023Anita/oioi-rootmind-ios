@@ -1,0 +1,11 @@
+id: flee
+kind: word
+chain: 火山喷发，一家人逃离家园 → 逃离
+idea: 背后火山喷发，几个人拎着包往前狂奔
+items:
+  - {type: volcano, at: [120, 330], scale: 2.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [340, 350], lean: 25, face: right, mood: surprise, hands: {r: [400, 290], l: [290, 330]}, feet: {l: [280, 450], r: [400, 466]}, bend: {r_leg: 1}, scarf: red}
+  - {type: person, name: b, hip: [460, 380], lean: 25, face: right, mood: surprise, scale: 0.7, hands: {r: [500, 330]}, feet: {l: [420, 450], r: [500, 466]}, bend: {r_leg: 1}}
+  - {type: sack, at: [285, 345], scale: 0.4}
+  - {type: bold_arrow, pts: [[300, 150], [520, 150]], width: 18, col: red}

@@ -1,0 +1,11 @@
+id: failure
+kind: word
+chain: 没做成 → 失败；故障
+idea: 人搭的积木塔倒了，旁边坐着垂头丧气
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: blocks, at: [330, 470], size: [50, 40], cells: [[0, 0], [1, 0]], cols: [gold, ink]}
+  - {type: box, at: [440, 420], size: [50, 40], depth: 12, dang: -60, faces: {front: gold}}
+  - {type: box, at: [400, 380], size: [50, 40], depth: 12, dang: -20, faces: {front: ink}}
+  - {type: person, name: p, hip: [170, 414], face: right, mood: sad, look: 20, hands: {r: [200, 300]}, feet: {l: [230, 466], r: [240, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bold_arrow, pts: [[520, 150], [520, 300]], width: 16, col: red}

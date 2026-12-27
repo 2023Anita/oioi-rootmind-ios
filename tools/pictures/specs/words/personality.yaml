@@ -1,0 +1,13 @@
+id: personality
+kind: word
+root: person
+chain: 面具后的那个人 → 个性；名人
+idea: 三张不同表情的面具，红围巾的人拿开面具露出自己的笑脸
+items:
+  - {type: mask, at: [120, 170], scale: 0.7}
+  - {type: mask, at: [120, 320], scale: 0.7, sad: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 40]]}
+  - {type: person, name: p, hip: [330, 364], face: left, mood: happy, hands: {l: [240, 250]}, feet: {l: [308, 466], r: [352, 466]}, scarf: red}
+  - {type: mask, at: [230, 250], scale: 0.6}
+  - {type: arrow, pts: [[280, 160], [200, 190]], col: red, w: 5}
+  - {type: star, at: [420, 180], r: 14, col: gold}

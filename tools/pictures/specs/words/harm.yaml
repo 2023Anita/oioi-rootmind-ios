@@ -1,0 +1,10 @@
+id: harm
+kind: word
+root: harm
+chain: 伤害 → 弄伤了
+idea: 锤子砸到手指上，疼得冒出红色火星
+items:
+  - {type: hand, at: [280, 380], scale: 1.6, ang: 90}
+  - {type: hammer, at: [380, 230], scale: 1.4, ang: -30}
+  - {type: effort, at: [340, 340], r: 50, angles: [-150, -100, -50, 0], len: 20, col: red}
+  - {type: star, at: [420, 330], r: 12, col: red}

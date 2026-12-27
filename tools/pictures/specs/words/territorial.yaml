@@ -1,0 +1,13 @@
+id: territorial
+kind: word
+root: terra
+chain: 守着自己土地的 → 领土的；有领地意识的
+idea: 一只鸟张开翅膀冲向闯进它那片树的另一只鸟
+items:
+  - {type: tree, at: [220, 390], scale: 1.6}
+  - {type: dashes, pts: [[90, 120], [350, 120], [350, 470], [90, 470], [90, 120]], w: 3, col: red, head: 0}
+  - {type: bird, at: [260, 200], scale: 1.4}
+  - {type: bird, at: [460, 220]}
+  - {type: arrow, pts: [[320, 200], [420, 215]], col: red, w: 5}
+  - {type: effort, at: [460, 220], r: 40, angles: [-150, -90, -30], len: 12, col: red}
+  - {type: line, pts: [[40, 470], [560, 470]], w: 4}

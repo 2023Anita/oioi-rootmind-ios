@@ -1,0 +1,12 @@
+id: coincidence
+kind: word
+root: cad
+chain: 两件事同时落在一起 → 巧合
+idea: 两个人在拐角相遇，竟拿着一模一样的礼物，中间一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: surprise, hands: {r: [240, 330]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: gift, at: [260, 320], scale: 0.5}
+  - {type: person, name: p, hip: [430, 358], face: left, mood: surprise, hands: {l: [360, 330]}, feet: {l: [404, 466], r: [456, 466]}}
+  - {type: gift, at: [340, 320], scale: 0.5}
+  - {type: star, at: [300, 180], r: 24, col: gold}

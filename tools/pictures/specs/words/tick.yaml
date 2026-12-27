@@ -1,0 +1,10 @@
+id: tick
+kind: word
+chain: 叮在皮肤上的小虫 → 蜱虫；滴答声；勾号
+idea: 腿上爬着一只小蜱虫，放大镜照着它
+items:
+  - {type: poly, pts: [[40, 300], [560, 260], [560, 380], [40, 420]], fill: gold, opacity: 0.35}
+  - {type: line, pts: [[40, 300], [560, 260]], w: 4}
+  - {type: line, pts: [[40, 420], [560, 380]], w: 4}
+  - {type: b98_tick_bug, at: [300, 330], scale: 1.2}
+  - {type: magnifier, at: [330, 340], scale: 2.2, ang: -30}

@@ -1,0 +1,14 @@
+id: rehearsal
+kind: word
+chain: 正式演出前先在台上走一遍 → 排练；彩排
+idea: 台上两个演员对戏，台下空空的椅子前导演拿着本子看
+items:
+  - {type: poly, pts: [[40, 300], [560, 300], [560, 330], [40, 330]], fill: gold}
+  - {type: curtain, at: [90, 220], scale: 0.8}
+  - {type: person, name: a, hip: [220, 215], face: right, mood: happy, scale: 0.8, hands: {r: [290, 200]}, feet: {l: [202.4, 300], r: [237.6, 300]}}
+  - {type: person, name: p, hip: [380, 215], face: left, mood: surprise, scale: 0.8, feet: {l: [397.6, 300], r: [362.4, 300]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [120, 430], scale: 0.7}
+  - {type: chair, at: [220, 430], scale: 0.7}
+  - {type: person, name: d, hip: [450, 381], face: left, mood: think, scale: 0.8, hands: {l: [410, 380]}, feet: {l: [467.6, 466], r: [432.4, 466]}, hat: gold}
+  - {type: paper, at: [400, 370], scale: 0.35}

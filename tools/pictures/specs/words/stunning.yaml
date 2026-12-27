@@ -1,0 +1,11 @@
+id: stunning
+kind: word
+chain: 看到雪山湖景惊呆了 → 极美的；令人震惊的
+idea: 人张嘴睁眼看着雪山和湖，天上闪着星光
+items:
+  - {type: mountain, at: [380, 260], scale: 2.4, flag: false}
+  - {type: mountain, at: [220, 300], scale: 1.6}
+  - {type: water, y: 390, x: [180, 560], rows: 3, col: sky}
+  - {type: person, name: p, hip: [110, 360], face: right, mood: surprise, hands: {l: [80, 220], r: [140, 220]}, feet: {l: [88.0, 466], r: [132.0, 466]}, scarf: red, look: -10}
+  - {type: star, at: [300, 100], r: 14, col: gold}
+  - {type: star, at: [460, 120], r: 10, col: gold}

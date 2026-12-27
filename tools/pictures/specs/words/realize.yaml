@@ -1,0 +1,12 @@
+id: realize
+kind: word
+root: real
+chain: 使成真 → 想法变成真的 → 实现；意识到
+idea: 人头上想法泡里是房子，旁边一座真房子立了起来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [420, 90]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, feet: {l: [132.0, 466], r: [168.0, 466]}, scarf: red}
+  - {type: bubble, at: [200, 120], rx: 70, ry: 50, kind: thought, fill: paper, tail: [160, 200]}
+  - {type: house, at: [200, 150], scale: 0.4}
+  - {type: house, at: [420, 470], scale: 1.4}
+  - {type: bold_arrow, pts: [[280, 140], [380, 240]], width: 16, col: red}

@@ -1,0 +1,11 @@
+id: inland
+kind: word
+chain: 离海很远的陆地深处 → 内陆的
+idea: 左边是海，红箭头向右深入陆地，远处的村子晒着大太阳
+items:
+  - {type: wash, pts: [[40, 100], [150, 100], [180, 300], [140, 540], [40, 540]], col: sky, opacity: 0.45}
+  - {type: line, pts: [[150, 100], [180, 300], [140, 540]], w: 4}
+  - {type: house, at: [440, 400]}
+  - {type: tree, at: [520, 360], scale: 0.6}
+  - {type: bold_arrow, pts: [[200, 300], [380, 300]], width: 20, col: red}
+  - {type: sun, at: [460, 130], scale: 0.8}

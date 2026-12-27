@@ -1,0 +1,12 @@
+id: hesitate
+kind: word
+root: hes
+chain: 粘住不动 → 迈不出那一步 → 犹豫
+idea: 人站在跳台边，一只脚抬起又缩回，脚底像被粘住
+items:
+  - {type: poly, pts: [[40, 330], [300, 330], [300, 350], [40, 350]], fill: gold}
+  - {type: line, pts: [[80, 350], [80, 560]], w: 5}
+  - {type: water, y: 520, x: [200, 560], rows: 3, col: sky}
+  - {type: person, hip: [240, 224], face: right, mood: think, hands: {l: [200, 260], r: [290, 250]}, feet: {l: [220, 330], r: [290, 310]}, scarf: red, bend: {r_leg: 1}}
+  - {type: bold_arrow, pts: [[330, 280], [360, 230], [320, 200]], width: 12, col: red}
+  - {type: bubble, at: [330, 100], rx: 50, ry: 36, kind: thought, fill: gold, tail: [260, 140], dots: [[314, 100], [330, 100], [346, 100]]}

@@ -1,0 +1,10 @@
+id: affection
+kind: word
+root: fac
+chain: 被打动 → 心里生出喜爱 → 喜爱；感情
+idea: 两个人相拥，中间升起一颗红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, hip: [260, 360], face: right, mood: happy, hands: {l: [330, 300], r: [335, 290]}, feet: {l: [230, 466], r: [290, 466]}, scarf: red, lean: 10}
+  - {type: person, hip: [350, 360], face: left, mood: happy, hands: {l: [270, 300], r: [275, 290]}, feet: {l: [320, 466], r: [380, 466]}, lean: 10}
+  - {type: heart, at: [305, 130], r: 26}

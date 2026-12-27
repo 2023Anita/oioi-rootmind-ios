@@ -1,0 +1,10 @@
+id: scar
+kind: word
+chain: 伤口长好后留下一道印 → 伤疤
+idea: 大侧脸下巴上有一道缝过针的细疤
+items:
+  - {type: profile_head, at: [280, 300], scale: 1.6}
+  - {type: line, pts: [[360, 360], [400, 400]], w: 5, col: red}
+  - {type: line, pts: [[368, 360], [358, 376]], w: 3}
+  - {type: line, pts: [[380, 372], [370, 388]], w: 3}
+  - {type: line, pts: [[392, 384], [382, 400]], w: 3}

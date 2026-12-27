@@ -1,0 +1,12 @@
+id: sustain
+kind: word
+root: tain
+chain: 从下面托住 → 撑着不倒 → 维持；支撑
+idea: 人站在下面，双手把一块木板高高托起，板上有房子和树
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: strain, hands: {l: [256, 200], r: [344, 200]}, feet: {l: [278, 466], r: [322, 466]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: line, pts: [[140, 190], [460, 190]], w: 8}
+  - {type: house, at: [220, 186], scale: 0.7}
+  - {type: tree, at: [380, 186], scale: 0.5}
+  - {type: bold_arrow, pts: [[520, 420], [520, 260]], width: 18, col: red}

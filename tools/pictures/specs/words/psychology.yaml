@@ -1,0 +1,10 @@
+id: psychology
+kind: word
+root: log
+chain: 研究心灵的学问 → 心理学
+idea: 一个侧脸的头里画着一颗心和一个想法泡，旁边一本书
+items:
+  - {type: profile_head, at: [220, 300], scale: 1.4}
+  - {type: heart, at: [200, 270], r: 22}
+  - {type: bubble, at: [400, 150], rx: 60, ry: 40, kind: thought, fill: gold, tail: [300, 220], dots: [[382, 150], [400, 150], [418, 150]]}
+  - {type: book, at: [450, 400], scale: 1.0}

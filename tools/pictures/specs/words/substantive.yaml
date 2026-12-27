@@ -1,0 +1,11 @@
+id: substantive
+kind: word
+root: sist
+chain: 站在底下撑着的 → 有分量的 → 实质性的
+idea: 一只虚线空箱子和一只装满石头的实心箱子摆在一起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: dashes, pts: [[90, 340], [250, 340], [250, 470], [90, 470], [90, 340]], w: 3, col: ink}
+  - {type: box, at: [330, 330], size: [170, 140], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: pile, at: [415, 330], scale: 0.7, rows: 2}
+  - {type: bold_arrow, pts: [[200, 220], [380, 220]], width: 14, col: red}

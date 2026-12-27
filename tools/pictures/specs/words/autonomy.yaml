@@ -1,0 +1,11 @@
+id: autonomy
+kind: word
+root: nomy
+chain: 自己给自己立法 → 自己做主 → 自治；自主权
+idea: 红围巾的人独自掌着船舵，船自己选方向
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [320, 370], scale: 1.6}
+  - {type: helm, at: [230, 300], scale: 0.8}
+  - {type: person, name: p, hip: [160, 325], face: right, mood: happy, scale: 0.8, hands: {r: [210, 290]}, feet: {l: [142, 406], r: [178, 406]}, scarf: red}
+  - {type: arrow, pts: [[430, 200], [530, 150]], col: red, w: 5}

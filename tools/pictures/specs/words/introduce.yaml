@@ -1,0 +1,11 @@
+id: introduce
+kind: word
+root: duc
+chain: 领进来 → 引入；介绍
+idea: 红围巾的人把朋友领到另一个人面前，伸手介绍
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [140, 369], face: right, mood: calm, scale: 0.9, feet: {l: [117, 466], r: [163, 466]}}
+  - {type: person, name: p, hip: [280, 358], face: right, mood: happy, hands: {l: [190, 330], r: [360, 300]}, feet: {l: [254, 466], r: [306, 466]}, scarf: red}
+  - {type: person, name: p, hip: [460, 358], face: left, mood: happy, feet: {l: [434, 466], r: [486, 466]}, hair: bun}
+  - {type: bold_arrow, pts: [[170, 170], [400, 170]], width: 12, col: red}

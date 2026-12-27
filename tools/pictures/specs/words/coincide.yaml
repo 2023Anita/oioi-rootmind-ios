@@ -1,0 +1,13 @@
+id: coincide
+kind: word
+root: cad
+chain: 一起落到同一处 → 同时发生；一致
+idea: 两棵树上的果子同时落下，正好落在同一个碗里
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [110, 330], scale: 1.6, fruit: [[-24, -40], [20, -26]]}
+  - {type: tree, at: [490, 330], scale: 1.6, fruit: [[0, -30]], flip: true}
+  - {type: dashes, pts: [[170, 260], [250, 330], [290, 400]], w: 3, head: 12}
+  - {type: dashes, pts: [[430, 260], [350, 330], [310, 400]], w: 3, head: 12}
+  - {type: bowl, at: [300, 440], scale: 0.8}
+  - {type: star, at: [300, 360], r: 14, col: gold}

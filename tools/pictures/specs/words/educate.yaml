@@ -1,0 +1,12 @@
+id: educate
+kind: word
+root: duc
+chain: 往外引 → 引出潜能 → 教育
+idea: 老师牵着孩子的手，从暗处走向亮处，孩子手里拿着书
+items:
+  - {type: wash, pts: [[40, 140], [220, 140], [220, 470], [40, 470]], col: ink, opacity: 0.25}
+  - {type: sun, at: [480, 120], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: left, mood: calm, hands: {l: [220, 380]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red, look: -10}
+  - {type: person, name: p, hip: [180, 403], face: right, mood: calm, scale: 0.6, hands: {r: '@p.hand_l'}, feet: {l: [164, 466], r: [196, 466]}}
+  - {type: bold_arrow, pts: [[340, 220], [450, 200]], width: 14, col: red}

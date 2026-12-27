@@ -1,0 +1,12 @@
+id: rid
+kind: word
+chain: 把垃圾扫出门外 → 摆脱；除去
+idea: 人用扫帚把一堆垃圾扫出门，红箭头向外
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [420, 190], size: [130, 280], open: 0.8}
+  - {type: person, name: p, hip: [220, 356], lean: 15, face: right, mood: strain, hands: {r: [290, 340], l: [270, 300]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
+  - {type: line, pts: [[260, 290], [340, 450]], w: 5}
+  - {type: bundle, at: [350, 450], scale: 0.4, ang: -30}
+  - {type: pile, at: [420, 450], scale: 0.4}
+  - {type: bold_arrow, pts: [[380, 400], [540, 400]], width: 16, col: red}

@@ -1,0 +1,13 @@
+id: erase
+kind: word
+chain: 橡皮来回一擦，字迹没了 → 擦除
+idea: 纸上一行行线条，橡皮擦过的地方只剩碎屑
+items:
+  - {type: paper, at: [300, 300], scale: 3.6, lines: 0}
+  - {type: line, pts: [[180, 200], [420, 200]], w: 4}
+  - {type: line, pts: [[180, 260], [420, 260]], w: 4}
+  - {type: line, pts: [[180, 380], [420, 380]], w: 4}
+  - {type: b98_eraser, at: [330, 320], scale: 2.0, ang: -15}
+  - {type: pile, at: [230, 330], scale: 0.2, rows: 2, r: 8, col: red}
+  - {type: arrow, pts: [[200, 450], [420, 450]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 450], [200, 450]], col: red, w: 5}

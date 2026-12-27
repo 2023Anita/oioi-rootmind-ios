@@ -1,0 +1,10 @@
+id: punch
+kind: word
+chain: 攥拳猛地一击 → 拳击；打孔
+idea: 拳头猛击吊着的沙袋，沙袋晃开，旁边冲击线
+items:
+  - {type: line, pts: [[380, 40], [380, 120]], w: 4}
+  - {type: sack, at: [380, 240], scale: 2.0, col: red}
+  - {type: b97_thumbsup, at: [160, 250], scale: 1.0, ang: 90}
+  - {type: effort, at: [300, 250], r: 30, angles: [-150, 180, 150], len: 18, col: red}
+  - {type: motion, at: [60, 250], ang: 180, n: 3, len: 30, gap: 14}

@@ -1,0 +1,11 @@
+id: toxic
+kind: word
+chain: 叶子里藏着毒 → 有毒的
+idea: 一株植物叶子上流出毒汁，旁边的毛虫翻倒，毒瓶上画着骷髅
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [220, 380], scale: 2.0, stage: 2}
+  - {type: drops, pts: [[150, 330], [290, 320]], scale: 0.25, col: sage}
+  - {type: bottle, at: [440, 380], scale: 1.4}
+  - {type: b97_skull, at: [440, 405], scale: 0.4}
+  - {type: b97_bug, at: [320, 455], scale: 0.4, ang: 160}

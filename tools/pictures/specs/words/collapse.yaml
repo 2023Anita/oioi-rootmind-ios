@@ -1,0 +1,14 @@
+id: collapse
+kind: word
+root: laps
+chain: 一起滑落 → 塌下来 → 倒塌；崩溃
+idea: 一座积木塔从中间散架倒下，块块滑落
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: blocks, at: [180, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0]], cols: [gold]}
+  - {type: box, at: [300, 280], size: [60, 44], depth: 10, faces: {front: gold, top: gold}}
+  - {type: box, at: [360, 330], size: [60, 44], depth: 10, faces: {front: gold, top: gold}}
+  - {type: box, at: [400, 400], size: [60, 44], depth: 10, faces: {front: gold, top: gold}}
+  - {type: box, at: [230, 220], size: [60, 44], depth: 10, faces: {front: gold, top: gold}}
+  - {type: bold_arrow, pts: [[380, 180], [440, 260], [460, 360]], width: 14, col: red}
+  - {type: effort, at: [300, 420], r: 80, angles: [-160, -120, -60, -20], len: 16}

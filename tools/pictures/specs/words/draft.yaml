@@ -1,0 +1,9 @@
+id: draft
+kind: word
+root: draw
+chain: 拉出的草样 → 草稿；起草
+idea: 纸上用虚线勾出一座房子的草样，铅笔还在画
+items:
+  - {type: paper, at: [280, 300], scale: 3.0, lines: 0}
+  - {type: dashes, pts: [[180, 400], [180, 280], [280, 200], [380, 280], [380, 400], [180, 400]], w: 3, head: 0}
+  - {type: pen, at: [430, 360], ang: 30}

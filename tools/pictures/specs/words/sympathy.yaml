@@ -1,0 +1,11 @@
+id: sympathy
+kind: word
+root: path
+chain: 共同的感受 → 同情；赞同
+idea: 一个人哭，另一个人搭着他的肩，两人头上一颗裂开又被拼起的心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40], [360, 40]]}
+  - {type: person, name: q, hip: [220, 364], face: right, mood: sad, feet: {l: [198, 466], r: [242, 466]}}
+  - {type: drops, pts: [[245, 245]], scale: 0.15}
+  - {type: person, name: p, hip: [360, 364], face: left, mood: sad, hands: {l: [260, 280]}, feet: {l: [338, 466], r: [382, 466]}, scarf: red}
+  - {type: heart, at: [290, 140], r: 34, col: red}

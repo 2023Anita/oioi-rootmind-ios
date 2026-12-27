@@ -1,0 +1,9 @@
+id: minimal
+kind: word
+root: min
+chain: 最小程度的 → 只剩一点点 → 极少的
+idea: 一只空空的大碗里只剩一粒米，红箭头指着它
+items:
+  - {type: bowl, at: [300, 380], scale: 2.4}
+  - {type: ball, at: [300, 370], r: 7, col: red}
+  - {type: arrow, pts: [[300, 150], [300, 320]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: allegation
+kind: word
+chain: 当众指着某人 → 说他收了礼 → 指控
+idea: 一个人伸手直指另一人，头上气泡里是礼盒和钱袋，被指的人吃惊后退
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: a, hip: [150, 360], face: right, mood: angry, hands: {r: [250, 270], l: [120, 380]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: dashes, pts: [[265, 265], [380, 245]], w: 3, head: 14, col: red}
+  - {type: person, name: b, hip: [460, 360], lean: -12, face: left, mood: surprise, hands: {l: [420, 290], r: [510, 300]}, feet: {l: [440, 466], r: [490, 466]}}
+  - {type: bubble, at: [190, 120], rx: 90, ry: 50, kind: speech, tail: [170, 200], fill: gold}
+  - {type: gift, at: [160, 120], scale: 0.45}
+  - {type: moneybag, at: [230, 118], scale: 0.4}

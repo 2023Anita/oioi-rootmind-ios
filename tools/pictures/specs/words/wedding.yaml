@@ -1,0 +1,14 @@
+id: wedding
+kind: word
+root: wed
+chain: 订下婚约的日子 → 婚礼
+idea: 新郎新娘手牵手，头上彩旗和心，亲友围在两边
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: person, name: a, hip: [250, 356], face: right, mood: happy, hands: {r: [300, 330]}, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
+  - {type: person, name: b, hip: [350, 356], face: left, mood: happy, hands: {l: [300, 330]}, feet: {l: [328, 466], r: [372, 466]}, dress: paper, hair: long}
+  - {type: rings, at: [300, 150], scale: 0.6}
+  - {type: heart, at: [200, 120], r: 16}
+  - {type: heart, at: [400, 120], r: 16}
+  - {type: crowd, at: [90, 420], scale: 0.9, n: 2, happy: true}
+  - {type: crowd, at: [510, 420], scale: 0.9, n: 2, happy: true}

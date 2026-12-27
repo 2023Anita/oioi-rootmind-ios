@@ -1,0 +1,10 @@
+id: subsidiary
+kind: word
+root: sed
+chain: 坐在下面后备的 → 子公司；附属的
+idea: 一座大工厂下方连着一座小工厂，像大树连着小枝
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: factory, at: [220, 280], scale: 1.4}
+  - {type: factory, at: [430, 430], scale: 0.8}
+  - {type: dashes, pts: [[260, 320], [330, 400]], w: 3, col: red}

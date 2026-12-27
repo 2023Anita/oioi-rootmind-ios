@@ -1,0 +1,12 @@
+id: response
+kind: word
+root: spond
+chain: 回过来的话 → 回应；反应
+idea: 一人说出一个话泡，对面的人也回了一个话泡，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: a, hip: [150, 364], face: right, mood: calm, feet: {l: [132.0, 466], r: [168.0, 466]}}
+  - {type: person, name: b, hip: [450, 364], face: left, mood: happy, feet: {l: [432.0, 466], r: [468.0, 466]}, scarf: red}
+  - {type: bubble, at: [230, 150], rx: 60, ry: 40, kind: speech, fill: paper, tail: [180, 210]}
+  - {type: bubble, at: [370, 220], rx: 60, ry: 40, kind: speech, fill: gold, tail: [420, 260]}
+  - {type: bold_arrow, pts: [[250, 90], [330, 90], [360, 150]], width: 12, col: red}

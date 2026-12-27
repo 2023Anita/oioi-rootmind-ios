@@ -1,0 +1,13 @@
+id: thoroughly
+kind: word
+chain: 手的每一处都搓洗干净 → 彻底地
+idea: 两只手在水龙头下打满泡泡来回搓，每个缝都搓到
+items:
+  - {type: line, pts: [[180, 100], [300, 100], [300, 140]], w: 12}
+  - {type: line, pts: [[300, 150], [300, 250]], w: 5, col: sky}
+  - {type: hand, at: [260, 320], scale: 1.2, ang: 40}
+  - {type: hand, at: [340, 320], scale: 1.2, ang: -40, flip: true}
+  - {type: ringshape, at: [210, 260], r: 14}
+  - {type: ringshape, at: [400, 270], r: 18}
+  - {type: ringshape, at: [380, 220], r: 10}
+  - {type: orbit, at: [300, 320], rx: 140, ry: 90, a0: 0, a1: 330, col: red}

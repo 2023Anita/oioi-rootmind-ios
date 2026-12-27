@@ -1,0 +1,10 @@
+id: influence
+kind: word
+root: flu
+chain: 流进来 → 慢慢改变它 → 影响
+idea: 一条河流进池塘，池里的水被染成红色
+items:
+  - {type: river, at: [300, 300], scale: 1.0, from: [80, 80], to: [280, 300], w0: 30, w1: 50}
+  - {type: ringshape, at: [380, 380], r: 120, fill: sky, opacity: 0.4}
+  - {type: ringshape, at: [330, 340], r: 50, fill: red, opacity: 0.4}
+  - {type: bold_arrow, pts: [[150, 200], [240, 280]], width: 14, col: red}

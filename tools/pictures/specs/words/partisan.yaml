@@ -1,0 +1,14 @@
+id: partisan
+kind: word
+root: part
+chain: 站在一边的人 → 党派的
+idea: 两群人各举一面旗，中间一条线隔开，各站一边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[300, 150], [300, 466]], w: 3, col: red}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: shout, hands: {r: [170, 230]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: flag, at: [170, 194], scale: 0.9}
+  - {type: person, name: a, hip: [220, 385], face: right, mood: shout, scale: 0.8, feet: {l: [202, 466], r: [238, 466]}}
+  - {type: person, name: b, hip: [380, 385], face: left, mood: shout, scale: 0.8, feet: {l: [362, 466], r: [398, 466]}}
+  - {type: person, name: c, hip: [470, 364], face: left, mood: shout, hands: {l: [430, 230]}, feet: {l: [448, 466], r: [492, 466]}}
+  - {type: flag, at: [430, 194], scale: 0.9, flip: true}

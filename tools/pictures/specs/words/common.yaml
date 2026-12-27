@@ -1,0 +1,12 @@
+id: common
+kind: word
+root: mun
+chain: 大家共有的 → 人人都有 → 普通的；共同的
+idea: 三个人同时握着一根绳子，绳子中间一颗球
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [120, 364], face: right, mood: happy, hands: {r: [200, 330]}, feet: {l: [98, 466], r: [142, 466]}}
+  - {type: person, name: b, hip: [480, 364], face: left, mood: happy, hands: {l: [400, 330]}, feet: {l: [458, 466], r: [502, 466]}}
+  - {type: rope, pts: [[200, 330], [300, 345], [400, 330]], thick: 5}
+  - {type: ball, at: [300, 300], r: 30, col: gold}
+  - {type: person, name: p, hip: [300, 406], face: front, mood: happy, scale: 0.6, hands: {l: [280, 420], r: [320, 420]}, feet: {l: [287, 466], r: [313, 466]}, scarf: red}

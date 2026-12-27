@@ -1,0 +1,15 @@
+id: calculation
+kind: word
+root: calc
+chain: 用石子算 → 算出结果 → 计算
+idea: 计数板上摆了几排小石子，下面合成一堆
+items:
+  - {type: line, pts: [[100, 160], [500, 160]], w: 4}
+  - {type: line, pts: [[100, 260], [500, 260]], w: 4}
+  - {type: ball, at: [150, 140], r: 12, col: ink}
+  - {type: ball, at: [190, 140], r: 12, col: ink}
+  - {type: ball, at: [230, 140], r: 12, col: ink}
+  - {type: ball, at: [150, 240], r: 12, col: ink}
+  - {type: ball, at: [190, 240], r: 12, col: ink}
+  - {type: bold_arrow, pts: [[300, 290], [300, 360]], width: 14, col: red}
+  - {type: pile, at: [300, 450], rows: 3, r: 12, col: ink}

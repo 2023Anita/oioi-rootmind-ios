@@ -1,0 +1,9 @@
+id: readily
+kind: word
+chain: 糖一放进热水就化开 → 容易地；乐意地
+idea: 一块方糖掉进冒热气的杯子，立刻化成一圈圈
+items:
+  - {type: cup, at: [300, 380], scale: 2.0, steam: true}
+  - {type: box, at: [270, 150], size: [50, 50], depth: 12, faces: {front: paper}}
+  - {type: dashes, pts: [[300, 220], [300, 300]], w: 3, head: 12, col: red}
+  - {type: orbit, at: [300, 330], rx: 50, ry: 12, a0: 0, a1: 340, col: red}

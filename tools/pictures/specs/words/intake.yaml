@@ -1,0 +1,9 @@
+id: intake
+kind: word
+chain: 一口口吃进喝进去 → 摄入量；吸入
+idea: 侧脸张嘴，盐粒和水从勺子倒进嘴里，箭头向里
+items:
+  - {type: profile_head, at: [200, 300], scale: 1.3}
+  - {type: b98_drink_glass, at: [420, 220], scale: 1.2, ang: -60, col: sky}
+  - {type: arrow, pts: [[370, 300], [320, 340]], col: red, w: 5}
+  - {type: drops, pts: [[350, 280], [335, 300]], scale: 0.2}

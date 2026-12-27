@@ -1,0 +1,11 @@
+id: political
+kind: word
+root: polit
+chain: 城邦事务的 → 政治的
+idea: 带柱子的议会楼前，人们排队往票箱里投票
+items:
+  - {type: temple, at: [300, 230], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ballot, at: [300, 420], scale: 0.8}
+  - {type: person, name: p, hip: [190, 385], face: right, mood: calm, scale: 0.8, hands: {r: [270, 380]}, feet: {l: [172, 466], r: [208, 466]}, scarf: red}
+  - {type: person, name: a, hip: [430, 385], face: left, mood: calm, scale: 0.8, feet: {l: [412, 466], r: [448, 466]}}

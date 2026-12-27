@@ -1,0 +1,11 @@
+id: denote
+kind: word
+root: gno
+chain: 标出来 → 用记号表示 → 表示
+idea: 一张地图上，一枚红定位针标出一个地点
+items:
+  - {type: paper, at: [300, 320], scale: 3.6, lines: 0}
+  - {type: line, pts: [[180, 220], [260, 260], [330, 230], [420, 280]], w: 4, col: sky}
+  - {type: tree, at: [220, 380], scale: 0.5}
+  - {type: house, at: [400, 420], scale: 0.5}
+  - {type: pin, at: [330, 300], scale: 1.2}

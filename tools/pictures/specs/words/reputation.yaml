@@ -1,0 +1,13 @@
+id: reputation
+kind: word
+root: put
+chain: 别人反复的估量 → 名声
+idea: 一群人看着红围巾的人，各自头上的想法泡里都是星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[440, 40]]}
+  - {type: crowd, at: [190, 436], n: 4, rows: 1, gap: 80}
+  - {type: person, name: p, hip: [440, 364], face: left, mood: happy, feet: {l: [422.0, 466], r: [458.0, 466]}, scarf: red}
+  - {type: bubble, at: [150, 200], rx: 50, ry: 34, kind: thought, fill: paper, tail: [150, 260]}
+  - {type: star, at: [150, 200], r: 18, col: gold}
+  - {type: bubble, at: [280, 160], rx: 50, ry: 34, kind: thought, fill: paper, tail: [260, 240]}
+  - {type: star, at: [280, 160], r: 18, col: gold}

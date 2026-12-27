@@ -1,0 +1,9 @@
+id: bow
+kind: word
+chain: 弯成弧的那张弓 → 身子也弯下 → 弓；鞠躬
+idea: 一人拉满弓瞄准，旁边另一人弯腰深深鞠躬
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [160, 360], face: right, mood: strain, hands: {l: [250, 270], r: [180, 275]}, feet: {l: [120, 466], r: [200, 466]}, scarf: red}
+  - {type: bow, at: [240, 270], scale: 1.0}
+  - {type: person, name: b, hip: [450, 360], lean: 60, face: left, mood: calm, hands: {l: [420, 380], r: [440, 390]}, feet: {l: [430, 466], r: [480, 466]}}

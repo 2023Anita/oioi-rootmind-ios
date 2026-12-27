@@ -1,0 +1,13 @@
+id: classify
+kind: word
+chain: 看特征把它归到一类 → 分类
+idea: 一张分叉图，从一个点分成两支，鲸鱼被归到哺乳动物那一支
+items:
+  - {type: line, pts: [[300, 100], [300, 180]], w: 5}
+  - {type: line, pts: [[150, 260], [150, 180], [450, 180], [450, 260]], w: 5, smooth: false}
+  - {type: ball, at: [300, 90], r: 14, col: red}
+  - {type: b97_dolphin, at: [150, 320], scale: 1.0}
+  - {type: ox, at: [150, 450], scale: 0.7}
+  - {type: fish, at: [450, 320], scale: 1.0}
+  - {type: fish, at: [450, 430], scale: 0.8}
+  - {type: ringshape, at: [150, 380], r: 110, col: red}

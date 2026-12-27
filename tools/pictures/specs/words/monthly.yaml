@@ -1,0 +1,12 @@
+id: monthly
+kind: word
+chain: 每翻过一页月历 → 就交一次钱 → 每月的；月刊
+idea: 三页月历排开，每页第一天都圈红，旁边各放一枚钱币
+items:
+  - {type: b97_calendar, at: [140, 260], scale: 1.1, mark: [0]}
+  - {type: b97_calendar, at: [300, 260], scale: 1.1, mark: [0]}
+  - {type: b97_calendar, at: [460, 260], scale: 1.1, mark: [0]}
+  - {type: coin, at: [140, 400], scale: 0.7}
+  - {type: coin, at: [300, 400], scale: 0.7}
+  - {type: coin, at: [460, 400], scale: 0.7}
+  - {type: arrow, pts: [[80, 470], [520, 470]], col: red, w: 5}

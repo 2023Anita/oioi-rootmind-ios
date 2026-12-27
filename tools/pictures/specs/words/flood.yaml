@@ -1,0 +1,12 @@
+id: flood
+kind: word
+chain: 河水漫上岸 → 淹没房子田地 → 洪水；淹没
+idea: 大雨下，水漫到房子半腰，只露出屋顶，红箭头向上
+items:
+  - {type: cloud, at: [200, 100], scale: 1.0, rain: true, dark: true}
+  - {type: cloud, at: [420, 90], scale: 0.8, rain: true}
+  - {type: house, at: [200, 470], scale: 1.2}
+  - {type: house, at: [410, 470], scale: 1.0}
+  - {type: wash, pts: [[40, 380], [560, 380], [560, 540], [40, 540]], col: sky, opacity: 0.7}
+  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
+  - {type: bold_arrow, pts: [[520, 520], [520, 400]], width: 16, col: red}

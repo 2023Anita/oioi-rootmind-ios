@@ -1,0 +1,11 @@
+id: icon
+kind: word
+chain: 一看就想到这座城 → 图标；偶像
+idea: 一张明信片上画着城市的高塔，旁边还有一座真实的塔
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_tower, at: [440, 470], scale: 1.5}
+  - {type: poly, pts: [[60, 200], [280, 180], [290, 340], [70, 360]], fill: paper}
+  - {type: line, pts: [[60, 200], [280, 180], [290, 340], [70, 360], [60, 200]], w: 4, smooth: false}
+  - {type: b97_tower, at: [170, 345], scale: 0.6}
+  - {type: star, at: [440, 100], r: 18, col: gold}

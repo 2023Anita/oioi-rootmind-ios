@@ -1,0 +1,10 @@
+id: chamber
+kind: word
+chain: 心脏里分成四个小房间 → 室；腔
+idea: 一颗心脏被切开，里面四个格子，血流箭头在格子间穿行
+items:
+  - {type: heart_organ, at: [300, 300], scale: 3.2}
+  - {type: line, pts: [[300, 180], [300, 430]], w: 4}
+  - {type: line, pts: [[190, 300], [410, 300]], w: 4}
+  - {type: arrow, pts: [[230, 250], [230, 350]], col: red, w: 4}
+  - {type: arrow, pts: [[370, 350], [370, 250]], col: red, w: 4}

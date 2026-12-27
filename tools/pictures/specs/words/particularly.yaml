@@ -1,0 +1,14 @@
+id: particularly
+kind: word
+root: part
+chain: 只挑出一部分地 → 特别；尤其
+idea: 一排一样的杯子里，只有一只被星星和红圈特别标出
+items:
+  - {type: ground, y: 420, x: [60, 540]}
+  - {type: cup, at: [110, 380], scale: 0.7}
+  - {type: cup, at: [210, 380], scale: 0.7}
+  - {type: cup, at: [310, 380], scale: 0.7, col: red}
+  - {type: cup, at: [410, 380], scale: 0.7}
+  - {type: cup, at: [500, 380], scale: 0.7}
+  - {type: ringshape, at: [310, 370], r: 70, fill: false}
+  - {type: star, at: [310, 240], r: 24, col: red}

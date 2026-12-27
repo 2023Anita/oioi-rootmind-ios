@@ -1,0 +1,11 @@
+id: geographical
+kind: word
+root: graph
+chain: 描绘大地的 → 跟地形位置有关的 → 地理的
+idea: 一张地图上画着山、河、海岸线，定位针插在河边
+items:
+  - {type: paper, at: [300, 300], scale: 4.0, lines: 0}
+  - {type: mountain, at: [220, 220], scale: 0.8}
+  - {type: line, pts: [[200, 300], [280, 320], [330, 380], [420, 420]], w: 6, col: sky}
+  - {type: line, pts: [[420, 150], [400, 220], [440, 290], [420, 360]], w: 4}
+  - {type: pin, at: [330, 350], scale: 0.7}

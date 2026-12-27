@@ -1,0 +1,8 @@
+id: oyster
+kind: word
+chain: 硬壳里藏着肉和珍珠的贝 → 牡蛎
+idea: 张开的牡蛎壳里含着一颗珍珠，水从壳里流过
+items:
+  - {type: b98_oyster, at: [300, 320], scale: 3.2}
+  - {type: arrow, pts: [[80, 280], [160, 300]], col: sky, w: 5}
+  - {type: arrow, pts: [[440, 300], [520, 280]], col: sky, w: 5}

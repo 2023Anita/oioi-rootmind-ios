@@ -1,0 +1,11 @@
+id: manipulate
+kind: word
+root: manu
+chain: 用手抓一把 → 牵线摆弄 → 操纵；操作
+idea: 一只大手在上面，几根线吊着一个小木偶人
+items:
+  - {type: hand, at: [300, 120], scale: 1.3, ang: 180, spread: 8}
+  - {type: line, pts: [[260, 170], [230, 290]], w: 2}
+  - {type: line, pts: [[340, 170], [370, 300]], w: 2}
+  - {type: line, pts: [[300, 180], [300, 240]], w: 2}
+  - {type: person, name: p, hip: [300, 395], face: front, mood: surprise, scale: 0.8, hands: {l: [230, 290], r: [370, 300]}, feet: {l: [282, 476], r: [318, 476]}, scarf: red}

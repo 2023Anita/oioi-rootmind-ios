@@ -1,0 +1,11 @@
+id: harsh
+kind: word
+chain: 山顶风雪刮个不停 → 小草也难活 → 严酷的；刺耳的
+idea: 寒风裹着乌云扫过山顶，一株小草在峰顶缩着身子
+items:
+  - {type: poly, pts: [[40, 540], [300, 220], [560, 540]], fill: sky}
+  - {type: poly, pts: [[250, 282], [300, 220], [350, 282], [320, 270], [300, 290], [280, 268]], fill: paper}
+  - {type: sprout, at: [300, 205], scale: 0.3, stage: 1}
+  - {type: cloud, at: [140, 110], scale: 1.0, dark: true}
+  - {type: motion, at: [470, 160], ang: 180, n: 4, len: 70, gap: 22}
+  - {type: effort, at: [300, 200], r: 30, angles: [-150, -30, -90], len: 12, col: red}

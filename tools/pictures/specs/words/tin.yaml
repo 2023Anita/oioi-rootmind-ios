@@ -1,0 +1,12 @@
+id: tin
+kind: word
+chain: 一个铁皮小罐头 → 锡；罐头
+idea: 一个圆柱罐头打开了盖，里面装着鱼
+items:
+  - {type: poly, pts: [[200, 250], [400, 250], [400, 450], [200, 450]], fill: sky}
+  - {type: orbit, at: [300, 250], rx: 100, ry: 26, a0: 0, a1: 360, col: ink}
+  - {type: orbit, at: [300, 450], rx: 100, ry: 26, a0: 0, a1: 180, col: ink}
+  - {type: line, pts: [[200, 320], [400, 320]], w: 3}
+  - {type: line, pts: [[200, 380], [400, 380]], w: 3}
+  - {type: fish, at: [300, 220], scale: 0.8}
+  - {type: ringshape, at: [420, 170], r: 40, fill: sky}

@@ -1,0 +1,10 @@
+id: attachment
+kind: word
+root: tach
+chain: 像被钉在一起 → 分不开 → 依恋；附件
+idea: 小孩紧紧抱住大人的腿，中间一颗红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 60]]}
+  - {type: person, name: a, hip: [300, 356], face: right, mood: happy, hands: {l: [250, 360], r: [330, 400]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: person, name: c, hip: [250, 407], face: right, mood: happy, scale: 0.55, hands: {r: [295, 400], l: [290, 410]}, feet: {l: [238, 466], r: [262, 466]}}
+  - {type: heart, at: [300, 160], r: 26}

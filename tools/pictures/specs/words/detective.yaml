@@ -1,0 +1,10 @@
+id: detective
+kind: word
+root: tect
+chain: 揭开盖子找真相的人 → 侦探
+idea: 戴帽子的侦探弯腰拿放大镜看地上的脚印
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 50]]}
+  - {type: footprints, pts: [[280, 455], [540, 440]], n: 4, scale: 0.5, gap: 8}
+  - {type: person, name: p, hip: [180, 356], lean: 25, face: right, mood: think, hands: {r: [270, 380], l: [240, 390]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red, hat: ink}
+  - {type: magnifier, at: [300, 400], scale: 0.8}

@@ -1,0 +1,15 @@
+id: fancy
+kind: word
+chain: 花样多、装饰满 → 花哨的；精致的
+idea: 一座屋子挂满彩旗、宝石和鲜花，房顶上闪着星星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 470], scale: 2.2}
+  - {type: flower, at: [160, 440], scale: 0.5}
+  - {type: flower, at: [440, 440], scale: 0.5}
+  - {type: gem, at: [300, 180], scale: 0.6}
+  - {type: flag, at: [200, 220], scale: 0.4}
+  - {type: flag, at: [420, 220], scale: 0.4}
+  - {type: star, at: [140, 120], r: 16, col: gold}
+  - {type: star, at: [470, 110], r: 18, col: gold}
+  - {type: rainbow, at: [300, 120], scale: 0.9}

@@ -1,0 +1,12 @@
+id: suggest
+kind: word
+root: gest
+chain: 从下面递上去 → 轻轻提出 → 建议；暗示
+idea: 矮处的人把一只亮着的灯泡往上递给高处的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [340, 330], size: [180, 140], depth: 20, faces: {front: gold, top: gold}}
+  - {type: person, hip: [430, 224], face: left, mood: think, hands: {l: [396, 264], r: [464, 264]}, feet: {l: [410, 330], r: [450, 330]}}
+  - {type: person, hip: [180, 360], face: right, mood: happy, hands: {r: [290, 250], l: [280, 260]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: bulb, at: [300, 220], scale: 0.8, 'on': true}
+  - {type: bold_arrow, pts: [[210, 180], [300, 120], [370, 160]], width: 14, col: red}

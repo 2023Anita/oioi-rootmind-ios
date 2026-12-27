@@ -1,0 +1,12 @@
+id: rebel
+kind: word
+root: bell
+chain: 回过头再开战 → 反叛者
+idea: 红围巾的人转身举拳对着戴王冠的人，掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [140, 358], face: right, mood: angry, hands: {r: [200, 200]}, feet: {l: [114, 466], r: [166, 466]}, scarf: red}
+  - {type: fist, at: [200, 190], scale: 0.4, ang: -90}
+  - {type: person, name: p, hip: [450, 369], face: left, mood: calm, scale: 0.9, hands: {l: [390, 330]}, feet: {l: [427, 466], r: [473, 466]}}
+  - {type: crown, at: [440, 220], scale: 0.45}
+  - {type: bold_arrow, pts: [[330, 300], [270, 264.0], [312.0, 222.0], [366.0, 240.0]], width: 18, col: red}

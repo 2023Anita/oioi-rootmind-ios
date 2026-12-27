@@ -1,0 +1,10 @@
+id: engagement
+kind: word
+chain: 单膝跪下递上戒指 → 订婚；约定
+idea: 一人单膝跪地捧出戒指，对面的人双手捂嘴，中间一颗红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50], [430, 40]]}
+  - {type: person, name: a, hip: [200, 414], face: right, mood: happy, hands: {r: [290, 340], l: [250, 380]}, feet: {l: [130, 466], r: [240, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: rings, at: [300, 320], scale: 0.5}
+  - {type: person, name: b, hip: [430, 360], face: left, mood: surprise, hair: long, dress: red, hands: {l: [410, 250], r: [430, 250]}, feet: {l: [410, 466], r: [450, 466]}}
+  - {type: heart, at: [350, 160], r: 28}

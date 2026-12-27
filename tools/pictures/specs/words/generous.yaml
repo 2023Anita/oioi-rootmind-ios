@@ -1,0 +1,14 @@
+id: generous
+kind: word
+root: gen
+chain: 出身高贵的 → 大大方方给出去 → 慷慨的
+idea: 人打开大钱袋，把硬币一把把分给身边的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [420, 45]]}
+  - {type: person, hip: [160, 360], face: right, mood: happy, hands: {r: [260, 300], l: [180, 320]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: moneybag, at: [200, 330], scale: 0.9}
+  - {type: crowd, at: [430, 430], scale: 1.6, n: 3, rows: 1, happy: true}
+  - {type: coin_face, at: [300, 250], scale: 0.3}
+  - {type: coin_face, at: [360, 280], scale: 0.3}
+  - {type: coin_face, at: [330, 220], scale: 0.3}
+  - {type: bold_arrow, pts: [[260, 180], [380, 200]], width: 14, col: red}

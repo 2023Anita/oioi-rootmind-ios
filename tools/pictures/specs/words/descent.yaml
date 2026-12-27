@@ -1,0 +1,10 @@
+id: descent
+kind: word
+root: scend
+chain: 往下走的过程 → 下降；血统
+idea: 人沿着长长的台阶一路往下走，红箭头顺着台阶向下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: stairs, at: [300, 366], scale: 1.6, n: 5, step: [50, 26], flip: true}
+  - {type: person, name: p, hip: [200, 198], face: right, mood: calm, feet: {l: [182.0, 300], r: [218.0, 300]}, scarf: red}
+  - {type: bold_arrow, pts: [[280, 170], [470, 360]], width: 18, col: red}

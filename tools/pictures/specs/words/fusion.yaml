@@ -1,0 +1,13 @@
+id: fusion
+kind: word
+root: fus
+chain: 熔化在一起 → 合成一体 → 融合；聚变
+idea: 两块金属在火上熔化，流到一起合成一大块
+items:
+  - {type: fire, at: [300, 430], scale: 1.4}
+  - {type: ringshape, at: [210, 300], r: 40, fill: gold}
+  - {type: ringshape, at: [390, 300], r: 40, fill: red}
+  - {type: bold_arrow, pts: [[250, 230], [300, 250]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[350, 230], [300, 250]], width: 12, col: red}
+  - {type: ringshape, at: [300, 150], r: 50, fill: gold}
+  - {type: ringshape, at: [300, 150], r: 30, fill: red, opacity: 0.5}

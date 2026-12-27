@@ -1,0 +1,11 @@
+id: validity
+kind: word
+root: val
+chain: 有没有力量站住 → 有效性
+idea: 一份调查只有零星几个人回答，天平那头轻得翘起来
+items:
+  - {type: paper, at: [150, 300], scale: 1.2, lines: 5}
+  - {type: scale, at: [400, 210], arm: 110, tilt: -20, height: 250, left: {type: ball, r: 12, col: gold}, right: {type: stone, r: 30}}
+  - {type: arrow, pts: [[200, 150], [320, 180]], col: red, w: 5}
+  - {type: line, pts: [[130, 280], [170, 320]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[170, 280], [130, 320]], w: 8, col: red, smooth: false}

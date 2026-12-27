@@ -1,0 +1,9 @@
+id: loyalty
+kind: word
+chain: 狗一直守在主人身边 → 忠诚
+idea: 小狗坐在主人脚边仰头望着他，主人摸着它的头，中间一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50], [380, 40]]}
+  - {type: person, name: p, hip: [250, 360], face: right, mood: happy, hands: {r: [330, 360], l: [220, 380]}, feet: {l: [220, 466], r: [280, 466]}, scarf: red}
+  - {type: b97_dog, at: [370, 420], scale: 1.0, flip: true, collar: true}
+  - {type: heart, at: [320, 220], r: 26}

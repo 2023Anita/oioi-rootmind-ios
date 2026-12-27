@@ -1,0 +1,8 @@
+id: roar
+kind: word
+chain: 狮子张大嘴一声吼 → 吼叫；轰鸣
+idea: 狮子张口吼叫，声波一圈圈传出去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_lion, at: [250, 380], scale: 2.2}
+  - {type: sound, at: [380, 320], ang: -10, span: 70, n: 4}

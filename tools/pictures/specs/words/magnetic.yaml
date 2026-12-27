@@ -1,0 +1,12 @@
+id: magnetic
+kind: word
+chain: 一块铁能把别的铁吸过去 → 磁的；有吸引力的
+idea: 马蹄形磁铁下方，几根钉子被吸得飞起来贴过去
+items:
+  - {type: b97_magnet, at: [300, 180], scale: 2.0}
+  - {type: nail, at: [240, 340], scale: 0.7, ang: 20}
+  - {type: nail, at: [320, 370], scale: 0.7, ang: -10}
+  - {type: nail, at: [380, 330], scale: 0.7, ang: -30}
+  - {type: arrow, pts: [[180, 420], [200, 320]], col: red, w: 4}
+  - {type: arrow, pts: [[420, 420], [400, 320]], col: red, w: 4}
+  - {type: line, pts: [[60, 470], [540, 470]], w: 4}

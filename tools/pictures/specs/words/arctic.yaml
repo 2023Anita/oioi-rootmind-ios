@@ -1,0 +1,10 @@
+id: arctic
+kind: word
+chain: 冰天雪地的北极 → 北极的；极冷的
+idea: 海上漂着冰山，远处一块浮冰上站着一只熊
+items:
+  - {type: water, y: 330, x: [40, 560], rows: 4, col: sky}
+  - {type: b98_iceberg, at: [200, 320], scale: 2.0}
+  - {type: poly, pts: [[380, 330], [520, 330], [500, 350], [400, 350]], fill: sky, opacity: 0.3}
+  - {type: b98_bear, at: [450, 300], scale: 0.6, col: paper}
+  - {type: thermometer, at: [520, 140], scale: 0.6, level: 0.1}

@@ -1,0 +1,10 @@
+id: miniature
+kind: word
+root: min
+chain: 小型的东西 → 缩小的模型 → 微型的；缩影
+idea: 人手心里托着一座小房子，身后是一样的大房子
+items:
+  - {type: house, at: [430, 470], scale: 1.8}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {l: [250, 340], r: [260, 330]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: house, at: [265, 320], scale: 0.35}

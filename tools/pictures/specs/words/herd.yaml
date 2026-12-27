@@ -1,0 +1,10 @@
+id: herd
+kind: word
+chain: 一大群大象一起走 → 兽群；放牧
+idea: 三头大象一前一后成群前行，箭头同一个方向
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_elephant, at: [420, 400], scale: 1.3}
+  - {type: b98_elephant, at: [260, 410], scale: 1.1}
+  - {type: b98_elephant, at: [120, 420], scale: 0.9}
+  - {type: arrow, pts: [[150, 220], [450, 220]], col: red, w: 5}

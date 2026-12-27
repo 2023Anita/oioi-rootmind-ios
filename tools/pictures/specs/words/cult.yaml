@@ -1,0 +1,12 @@
+id: cult
+kind: word
+root: cult
+chain: 精心供奉 → 狂热崇拜 → 邪教；崇拜
+idea: 一群人围着柱子上的面具俯身膜拜
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pillar, at: [300, 380], scale: 1.2}
+  - {type: mask, at: [300, 210], scale: 0.8}
+  - {type: crowd, at: [140, 445], scale: 0.96, n: 2, rows: 1}
+  - {type: crowd, at: [460, 445], scale: 0.96, n: 2, rows: 1}
+  - {type: star_sky, pts: [[327, 96], [308, 149], [250, 102], [427, 140]], r: 8}

@@ -1,0 +1,11 @@
+id: valuation
+kind: word
+root: val
+chain: 估出价值 → 估价
+idea: 专家拿放大镜看老房子，旁边一摞金币表示估出的价钱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 50]]}
+  - {type: house, at: [400, 470], scale: 1.4}
+  - {type: person, name: p, hip: [160, 356], face: right, mood: think, hands: {r: [250, 300]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red, hat: sky}
+  - {type: magnifier, at: [270, 300], scale: 0.8}
+  - {type: coin, at: [530, 450], scale: 0.8, stack: 5}

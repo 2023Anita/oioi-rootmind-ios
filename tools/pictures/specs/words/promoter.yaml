@@ -1,0 +1,10 @@
+id: promoter
+kind: word
+root: mov
+chain: 往前推的人 → 推动者；促进者
+idea: 红围巾的人举着喇叭吆喝，一边把一只大箱子往前推
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: strain, lean: 30, hands: {l: [250, 340], r: [260, 350]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
+  - {type: box, at: [260, 300], size: [140, 140], depth: 40, faces: {front: red, top: gold}, opacity: {top: 0.3}}
+  - {type: bold_arrow, pts: [[290, 240], [430, 240]], width: 18, col: red}

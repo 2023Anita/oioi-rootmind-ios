@@ -1,0 +1,12 @@
+id: alien
+kind: word
+root: alien
+chain: 别人家的 → 外来的、陌生的 → 外国的；外星人
+idea: 篱笆里的一家人，篱笆外站着一个从星星那边来的陌生人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [180, 420], scale: 1.4}
+  - {type: crowd, at: [170, 400], scale: 0.96, n: 3, rows: 1}
+  - {type: star_sky, pts: [[504, 151], [499, 156], [406, 161], [423, 81], [451, 126]], r: 8}
+  - {type: person, name: p, hip: [440, 358], face: left, mood: surprise, feet: {l: [414, 466], r: [466, 466]}, scarf: red, hat: sky}
+  - {type: dashes, pts: [[520, 150], [470, 200]], w: 3, head: 12}

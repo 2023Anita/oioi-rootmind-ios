@@ -1,0 +1,9 @@
+id: gear
+kind: word
+chain: 一个齿轮带动另一个转 → 齿轮；装备
+idea: 一大一小两个齿轮咬合，转向相反
+items:
+  - {type: gear, at: [230, 300], scale: 2.4}
+  - {type: gear, at: [420, 260], scale: 1.4}
+  - {type: orbit, at: [230, 300], rx: 150, ry: 150, a0: 120, a1: 220, col: red}
+  - {type: orbit, at: [420, 260], rx: 100, ry: 100, a0: -60, a1: 30, col: red}

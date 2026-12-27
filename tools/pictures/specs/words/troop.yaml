@@ -1,0 +1,11 @@
+id: troop
+kind: word
+chain: 成群的兵 → 军队；一群
+idea: 一队士兵扛着长矛整齐地向边界走去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [120, 384], face: right, mood: calm, scale: 0.75, hands: {r: [150, 280]}, feet: {l: [104, 466], r: [136, 466]}, hat: ink}
+  - {type: person, name: b, hip: [230, 384], face: right, mood: calm, scale: 0.75, hands: {r: [260, 280]}, feet: {l: [214, 466], r: [246, 466]}, hat: ink}
+  - {type: person, name: c, hip: [340, 384], face: right, mood: calm, scale: 0.75, hands: {r: [370, 280]}, feet: {l: [324, 466], r: [356, 466]}, scarf: red, hat: ink}
+  - {type: flag, at: [470, 380]}
+  - {type: dashes, pts: [[460, 300], [460, 470]], w: 3, head: 0, col: red}

@@ -1,0 +1,13 @@
+id: fleet
+kind: word
+chain: 一大队船一起出海 → 船队；车队
+idea: 日出前，一排排帆船一起驶出港口
+items:
+  - {type: water, y: 360, x: [40, 560], rows: 4, col: sky}
+  - {type: boat, at: [140, 330], scale: 0.6}
+  - {type: boat, at: [260, 310], scale: 0.6}
+  - {type: boat, at: [380, 330], scale: 0.6}
+  - {type: boat, at: [200, 420], scale: 0.6}
+  - {type: boat, at: [330, 430], scale: 0.6}
+  - {type: sun, at: [480, 200], scale: 0.9, half: true}
+  - {type: bold_arrow, pts: [[100, 500], [500, 500]], width: 12, col: red}

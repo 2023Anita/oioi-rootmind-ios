@@ -1,0 +1,10 @@
+id: optimism
+kind: word
+root: opt
+chain: 相信会有最好的 → 乐观主义
+idea: 雨后天边出彩虹，红围巾的人张开双臂笑着
+items:
+  - {type: rainbow, at: [380, 260], scale: 2.0}
+  - {type: cloud, at: [150, 130], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, hands: {l: [150, 220], r: [260, 220]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}

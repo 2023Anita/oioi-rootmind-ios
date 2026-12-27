@@ -1,0 +1,12 @@
+id: campus
+kind: word
+root: camp
+chain: 一片田野 → 学校的大片地 → 校园
+idea: 草地上一座学院大楼，前面有树，学生走在路上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [380, 400], scale: 1.6}
+  - {type: tree, at: [120, 330], scale: 1.4}
+  - {type: grass, at: [250, 460]}
+  - {type: person, name: p, hip: [220, 392], face: right, mood: calm, scale: 0.7, hands: {r: [250, 380]}, feet: {l: [202, 466], r: [238, 466]}, scarf: red}
+  - {type: book, at: [255, 380], scale: 0.4}

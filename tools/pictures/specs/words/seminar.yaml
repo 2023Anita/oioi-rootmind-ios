@@ -1,0 +1,13 @@
+id: seminar
+kind: word
+chain: 一小群人围着桌子讨论 → 研讨会
+idea: 几个人围坐在长桌边，一人站起来指着黑板讲
+items:
+  - {type: board, at: [440, 170], scale: 1.4}
+  - {type: poly, pts: [[80, 380], [400, 380], [380, 410], [100, 410]], fill: gold}
+  - {type: line, pts: [[110, 410], [110, 470]], w: 4}
+  - {type: line, pts: [[370, 410], [370, 470]], w: 4}
+  - {type: crowd, at: [240, 350], scale: 1.0, happy: true}
+  - {type: person, name: p, hip: [480, 370], face: left, mood: happy, hands: {l: [430, 230], r: [500, 380]}, feet: {l: [460, 466], r: [500, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: book, at: [180, 372], scale: 0.4}

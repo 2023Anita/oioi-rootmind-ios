@@ -1,0 +1,12 @@
+id: privilege
+kind: word
+root: leg
+chain: 针对个人的法律 → 别人不能走的门 → 特权
+idea: 一排人在绳子后排队，一个人被请着直接走进另一扇门
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [160, 430], scale: 1.8, n: 3, rows: 1}
+  - {type: line, pts: [[60, 360], [280, 360]], w: 4, col: red}
+  - {type: door, at: [380, 180], size: [130, 290], open: 0.7}
+  - {type: person, hip: [340, 360], face: right, mood: happy, hands: {l: [306, 400], r: [374, 400]}, feet: {l: [310, 466], r: [370, 466]}, scarf: red, lean: 10, hat: gold}
+  - {type: star, at: [340, 120], r: 16, col: gold}

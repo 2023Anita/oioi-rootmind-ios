@@ -1,0 +1,15 @@
+id: fairy
+kind: word
+chain: 长翅膀的小仙子挥棒变魔法 → 仙女；小精灵
+idea: 带翅膀的小人挥着星星棒，女孩身上变出一条新裙子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wash, pts: [[140, 160], [100, 110], [90, 180]], col: sky, opacity: 0.5}
+  - {type: wash, pts: [[140, 170], [80, 200], [110, 240]], col: sky, opacity: 0.5}
+  - {type: person, name: f, hip: [160, 200], face: right, mood: happy, scale: 0.5, hands: {r: [220, 150]}, feet: {l: [150, 250], r: [170, 252]}, hair: long}
+  - {type: line, pts: [[220, 150], [260, 130]], w: 3}
+  - {type: star, at: [266, 126], r: 12, col: gold}
+  - {type: dashes, pts: [[270, 140], [350, 200]], w: 3, head: 10}
+  - {type: person, name: p, hip: [380, 360], face: front, mood: happy, feet: {l: [358.0, 466], r: [402.0, 466]}, dress: red, hair: long}
+  - {type: star, at: [430, 300], r: 8, col: gold}
+  - {type: star, at: [330, 330], r: 8, col: gold}

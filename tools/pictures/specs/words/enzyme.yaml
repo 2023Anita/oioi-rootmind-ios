@@ -1,0 +1,16 @@
+id: enzyme
+kind: word
+chain: 像小剪刀把长链剪成小段 → 酶
+idea: 一长串珠子被一把剪刀剪开，碎成几小段
+items:
+  - {type: line, pts: [[60, 240], [300, 240]], w: 3}
+  - {type: ball, at: [80, 240], r: 16, col: gold}
+  - {type: ball, at: [130, 240], r: 16, col: red}
+  - {type: ball, at: [180, 240], r: 16, col: gold}
+  - {type: ball, at: [230, 240], r: 16, col: red}
+  - {type: ball, at: [280, 240], r: 16, col: gold}
+  - {type: scissors, at: [320, 240], ang: 180}
+  - {type: ball, at: [420, 330], r: 16, col: red}
+  - {type: ball, at: [480, 380], r: 16, col: gold}
+  - {type: ball, at: [430, 430], r: 16, col: red}
+  - {type: arrow, pts: [[360, 280], [400, 320]], col: red, w: 5}

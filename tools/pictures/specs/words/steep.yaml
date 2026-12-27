@@ -1,0 +1,9 @@
+id: steep
+kind: word
+chain: 坡几乎直上直下 → 陡峭的；急剧的
+idea: 一个人手脚并用地攀爬一面几乎垂直的陡坡
+items:
+  - {type: poly, pts: [[120, 560], [380, 80], [560, 80], [560, 560]], fill: gold}
+  - {type: person, name: p, hip: [235, 360], lean: 30, face: right, mood: strain, hands: {r: [300, 260], l: [290, 300]}, feet: {l: [210, 450], r: [255, 400]}, bend: {r_leg: 1}, scarf: red}
+  - {type: bold_arrow, pts: [[120, 400], [250, 140]], width: 16, col: red}
+  - {type: flag, at: [430, 40], scale: 0.5}

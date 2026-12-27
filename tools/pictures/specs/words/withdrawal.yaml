@@ -1,0 +1,12 @@
+id: withdrawal
+kind: word
+root: draw
+chain: 往后撤 → 撤退；取款；戒断
+idea: 一队人转身往回走，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 386], face: left, mood: calm, scale: 0.75, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: person, name: p, hip: [270, 386], face: left, mood: calm, scale: 0.75, feet: {l: [250, 466], r: [290, 466]}}
+  - {type: person, name: p, hip: [380, 386], face: left, mood: calm, scale: 0.75, feet: {l: [360, 466], r: [400, 466]}, scarf: red}
+  - {type: flag, at: [480, 280], scale: 0.6}
+  - {type: bold_arrow, pts: [[200, 230], [280, 182.0], [224.0, 126.0], [152.0, 150.0]], width: 18, col: red}

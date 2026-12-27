@@ -1,0 +1,11 @@
+id: outset
+kind: word
+root: set
+chain: 出发那一下 → 开端
+idea: 人蹲在起跑线上准备出发，前面一面小旗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[160, 470], [160, 420]], w: 6, col: red}
+  - {type: person, name: p, hip: [200, 400], face: right, mood: calm, lean: 50, feet: {l: [130, 466], r: [220, 466]}, hands: {l: [270, 466], r: [280, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: flag, at: [480, 380], scale: 0.8}
+  - {type: bold_arrow, pts: [[280, 260], [430, 260]], width: 18, col: red}

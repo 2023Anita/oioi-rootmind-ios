@@ -1,0 +1,9 @@
+id: slash
+kind: word
+chain: 价签上一刀砍掉一半 → 大幅削减；砍
+idea: 大价签被一道红色斜线劈开，旁边大剪刀
+items:
+  - {type: tag, at: [280, 300], scale: 3.0}
+  - {type: line, pts: [[160, 420], [420, 160]], w: 10, col: red}
+  - {type: scissors, at: [470, 430], ang: -135}
+  - {type: bold_arrow, pts: [[480, 200], [480, 330]], width: 16, col: red}

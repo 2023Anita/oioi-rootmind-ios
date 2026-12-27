@@ -1,0 +1,12 @@
+id: mob
+kind: word
+chain: 一大群人怒气冲冲围住宫门 → 暴民；围攻
+idea: 城门前挤满举拳头大喊的人群
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [440, 360], scale: 1.6}
+  - {type: crowd, at: [170, 430], scale: 1.5, n: 8, rows: 2, gap: 50}
+  - {type: fist, at: [100, 260], scale: 0.5, ang: -90}
+  - {type: fist, at: [200, 250], scale: 0.5, ang: -90}
+  - {type: fist, at: [280, 270], scale: 0.5, ang: -90}
+  - {type: effort, at: [190, 300], r: 90, angles: [-150, -90, -30], len: 14, col: red}

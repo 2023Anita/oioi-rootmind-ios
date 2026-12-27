@@ -1,0 +1,11 @@
+id: joint
+kind: word
+root: junct
+chain: 连接 → 骨头接上的地方 → 关节；联合的
+idea: 一条弯曲的手臂，肘部关节被红圈圈出
+items:
+  - {type: line, pts: [[120, 200], [300, 360]], w: 26, col: gold}
+  - {type: line, pts: [[300, 360], [480, 240]], w: 26, col: gold}
+  - {type: hand, at: [500, 210], scale: 0.9, ang: 60}
+  - {type: ringshape, at: [300, 360], r: 40, fill: red, opacity: 0.3}
+  - {type: dashes, pts: [[240, 440], [300, 460], [360, 440]], w: 3, col: red}

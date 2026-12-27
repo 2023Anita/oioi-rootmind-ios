@@ -1,0 +1,13 @@
+id: garbage
+kind: word
+chain: 吃剩用完扔掉的东西 → 垃圾
+idea: 一只装满的垃圾桶，瓶子、废纸和果皮从里面溢出来，苍蝇绕着飞
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: b97_bin, at: [300, 380], scale: 1.8, open: true}
+  - {type: bottle, at: [260, 270], scale: 0.6, ang: -30}
+  - {type: paper, at: [340, 270], scale: 0.5, ang: 30}
+  - {type: bottle, at: [420, 460], scale: 0.5, ang: 90}
+  - {type: paper, at: [170, 460], scale: 0.4, ang: -20}
+  - {type: b97_bug, at: [400, 180], scale: 0.3}
+  - {type: dashes, pts: [[350, 200], [380, 160], [420, 200]], w: 2}

@@ -1,0 +1,9 @@
+id: efficiency
+kind: word
+root: fac
+chain: 做出成果的程度 → 用时少成果多 → 效率
+idea: 沙漏只漏了一点，旁边已经堆起一大摞做好的箱子
+items:
+  - {type: hourglass, at: [170, 320], scale: 2.0, top: 0.9}
+  - {type: blocks, at: [300, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0.5, 2], [1.5, 2], [1, 3]], cols: [gold]}
+  - {type: bold_arrow, pts: [[300, 140], [440, 140]], width: 16, col: red}

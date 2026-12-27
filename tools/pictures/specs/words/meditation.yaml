@@ -1,0 +1,9 @@
+id: meditation
+kind: word
+chain: 盘腿闭眼静静坐着 → 冥想；沉思
+idea: 人盘腿坐在垫子上闭眼，双手放在膝上，周围几圈淡淡的弧线
+items:
+  - {type: b98_cushion, at: [300, 450], scale: 2.0}
+  - {type: person, name: p, hip: [300, 410], face: front, mood: sleep, hands: {l: [240, 410], r: [360, 410]}, feet: {l: [230, 440], r: [370, 440]}, scarf: red, bend: {l_leg: -1, r_leg: 1}}
+  - {type: orbit, at: [300, 300], rx: 170, ry: 170, a0: 200, a1: 340, col: sky}
+  - {type: orbit, at: [300, 300], rx: 210, ry: 210, a0: 210, a1: 330, col: sky}

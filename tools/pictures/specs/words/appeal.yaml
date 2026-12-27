@@ -1,0 +1,13 @@
+id: appeal
+kind: word
+root: pel
+chain: 推向某人 → 求助 → 呼吁；上诉
+idea: 人跪着把一张纸高高推向坐着的法官
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 414], face: right, mood: sad, hands: {l: [290, 260], r: [300, 270]}, feet: {l: [130, 466], r: [240, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: paper, at: [320, 250], scale: 0.6, lines: 3}
+  - {type: chair, at: [470, 410], flip: true}
+  - {type: person, name: j, hip: [464, 380], face: left, mood: calm, hands: {l: [400, 330]}, feet: {l: [406, 466], r: [390, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: gavel, at: [400, 306], scale: 0.6}
+  - {type: arrow, pts: [[240, 190], [340, 190]], col: red, w: 5}

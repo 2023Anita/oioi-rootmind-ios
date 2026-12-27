@@ -1,0 +1,13 @@
+id: wilderness
+kind: word
+chain: 没路没房的大片野地 → 荒野
+idea: 连绵的山、野树和草地，没有一条路和房子，一只狼站在高处
+items:
+  - {type: mountain, at: [180, 300], scale: 2.0}
+  - {type: mountain, at: [420, 280], scale: 2.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [110, 400], scale: 0.8}
+  - {type: tree, at: [490, 410], scale: 0.7}
+  - {type: grass, at: [300, 460], n: 8, gap: 20}
+  - {type: wolf, at: [300, 420], scale: 0.8}
+  - {type: bird, at: [300, 120], scale: 0.6}

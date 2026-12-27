@@ -1,0 +1,11 @@
+id: unpleasant
+kind: word
+chain: 一口苦药下肚直皱眉 → 令人不快的
+idea: 人捏着鼻子吞下一勺药水，表情扭成一团，药瓶在旁
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [260, 360], face: right, mood: strain, hands: {r: [310, 250], l: [290, 230]}, feet: {l: [230, 466], r: [290, 466]}, scarf: red}
+  - {type: line, pts: [[310, 250], [370, 260]], w: 4}
+  - {type: bowl, at: [380, 258], scale: 0.25}
+  - {type: bottle, at: [460, 410], scale: 1.0}
+  - {type: effort, at: [270, 230], r: 50, angles: [-150, -110, -70, -30], len: 14, col: sage}

@@ -1,0 +1,11 @@
+id: recover
+kind: word
+chain: 卧床几天后又站起来 → 恢复；找回
+idea: 左边躺在床上的人，红色弯箭头指向右边站起来伸懒腰的同一人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bed, at: [160, 430], scale: 1.4}
+  - {type: person, name: s, hip: [170, 400], lean: 90, face: right, mood: sad, scale: 0.6, feet: {l: [100, 405], r: [100, 400]}}
+  - {type: person, name: p, hip: [450, 356], face: front, mood: happy, hands: {l: [390, 220], r: [510, 220]}, feet: {l: [425, 466], r: [475, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[180, 300], [280, 200], [380, 250]], width: 18, col: red}
+  - {type: sun, at: [520, 90], scale: 0.5}

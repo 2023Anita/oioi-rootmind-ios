@@ -1,0 +1,11 @@
+id: versus
+kind: word
+root: vert
+chain: 转过来面对面 → 对；与…相对
+idea: 城市和乡村各占一边，中间一道闪电似的对峙线
+items:
+  - {type: city, at: [160, 300], scale: 0.9}
+  - {type: house, at: [440, 360], scale: 0.9}
+  - {type: tree, at: [520, 330], scale: 0.5}
+  - {type: line, pts: [[300, 100], [280, 200], [320, 300], [280, 400], [300, 480]], w: 6, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

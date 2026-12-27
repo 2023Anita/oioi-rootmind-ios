@@ -1,0 +1,13 @@
+id: barn
+kind: word
+chain: 农场里堆草放粮的大屋 → 谷仓
+idea: 一座大红谷仓，门口堆着干草，一头牛站在旁边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[150, 470], [150, 260], [300, 140], [450, 260], [450, 470]], fill: red}
+  - {type: line, pts: [[150, 470], [150, 260], [300, 140], [450, 260], [450, 470]], w: 5, smooth: false}
+  - {type: poly, pts: [[250, 470], [250, 340], [350, 340], [350, 470]], fill: gold}
+  - {type: line, pts: [[250, 340], [350, 470]], w: 3}
+  - {type: line, pts: [[350, 340], [250, 470]], w: 3}
+  - {type: pile, at: [200, 450], scale: 0.6}
+  - {type: ox, at: [500, 420], scale: 0.7, flip: true}

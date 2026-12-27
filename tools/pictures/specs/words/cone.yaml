@@ -1,0 +1,13 @@
+id: cone
+kind: word
+chain: 底圆顶尖的形状 → 圆锥体；球果
+idea: 一个圆锥体，旁边是同样形状的火山和松果
+items:
+  - {type: b98_cone3d, at: [180, 300], scale: 2.4}
+  - {type: volcano, at: [430, 260], scale: 1.4}
+  - {type: poly, pts: [[420, 380], [450, 400], [440, 470], [400, 470], [390, 400]], fill: gold}
+  - {type: line, pts: [[396, 400], [444, 404]], w: 2}
+  - {type: line, pts: [[404, 414], [440, 418]], w: 2}
+  - {type: line, pts: [[412, 428], [436, 432]], w: 2}
+  - {type: line, pts: [[420, 442], [432, 446]], w: 2}
+  - {type: line, pts: [[428, 456], [428, 460]], w: 2}

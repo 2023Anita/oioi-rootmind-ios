@@ -1,0 +1,14 @@
+id: dispose
+kind: word
+root: pos
+chain: 分开放置 → 各放各处 → 处理；排列
+idea: 人站在中间，左手把球放到左边一堆，右手把盒子放到右边一堆
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: calm, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [214, 340], r: [386, 340]}, scarf: red}
+  - {type: ball, at: [200, 330], r: 16, col: gold}
+  - {type: box, at: [370, 320], size: [40, 34], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: pile, at: [120, 466], scale: 0.7, rows: 2, col: gold}
+  - {type: blocks, at: [440, 470], size: [44, 34], cells: [[0, 0], [1, 0], [0.5, 1]], cols: [gold]}
+  - {type: bold_arrow, pts: [[260, 200], [110, 200]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[340, 200], [490, 200]], width: 16, col: red}

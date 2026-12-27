@@ -1,0 +1,10 @@
+id: carriage
+kind: word
+root: carr
+chain: 装人的车 → 马车；车厢
+idea: 牛拉着一辆车，车上坐着人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart_wagon, at: [200, 400], scale: 1.6}
+  - {type: person, name: p, hip: [190, 330], face: right, mood: happy, hands: {r: [240, 300]}, feet: {l: [230, 360], r: [240, 362]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: ox, at: [450, 400], scale: 1.2}

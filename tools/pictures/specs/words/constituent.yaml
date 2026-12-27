@@ -1,0 +1,11 @@
+id: constituent
+kind: word
+root: sist
+chain: 构成整体的一份 → 成分；选民
+idea: 一个人把选票投进票箱，他也是这群人里的一员
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: ballot, at: [400, 400], scale: 1.2}
+  - {type: person, name: p, hip: [270, 364], face: right, mood: calm, feet: {l: [252.0, 466], r: [288.0, 466]}, hands: {r: [380, 330]}, scarf: red}
+  - {type: crowd, at: [120, 436], scale: 0.8, n: 3, rows: 1, gap: 50}
+  - {type: dashes, pts: [[380, 320], [400, 350]], w: 3, col: red, head: 14}

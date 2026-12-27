@@ -1,0 +1,13 @@
+id: notably
+kind: word
+root: gno
+chain: 值得知道地 → 特别突出地 → 尤其；显著地
+idea: 一排灰色小球里，一个大红球被放大镜照着
+items:
+  - {type: ball, at: [100, 400], r: 22, col: ink}
+  - {type: ball, at: [170, 400], r: 22, col: ink}
+  - {type: ball, at: [240, 400], r: 22, col: ink}
+  - {type: ball, at: [330, 380], r: 42, col: red}
+  - {type: ball, at: [430, 400], r: 22, col: ink}
+  - {type: ball, at: [500, 400], r: 22, col: ink}
+  - {type: magnifier, at: [330, 250], scale: 1.4}

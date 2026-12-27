@@ -1,0 +1,11 @@
+id: prescription
+kind: word
+root: scrib
+chain: 预先写好的用药单 → 处方
+idea: 一张写着几行的单子，旁边放着药瓶和药丸
+items:
+  - {type: paper, at: [230, 300], scale: 2.2, lines: 4}
+  - {type: pen, at: [330, 380], scale: 0.8, ang: 30}
+  - {type: bottle, at: [440, 330], scale: 1.2}
+  - {type: ball, at: [420, 460], r: 10, col: red}
+  - {type: ball, at: [450, 466], r: 10, col: paper}

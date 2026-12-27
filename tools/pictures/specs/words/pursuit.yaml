@@ -1,0 +1,12 @@
+id: pursuit
+kind: word
+root: sequ
+chain: 一路往前追 → 追赶；追求
+idea: 风把帽子吹跑了，人在后面拼命追
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: strain, lean: 24, feet: {l: [140, 466], r: [250, 440]}, hands: {r: [300, 240], l: [130, 300]}, scarf: red}
+  - {type: poly, pts: [[400, 230], [460, 230], [450, 200], [410, 200]], fill: gold}
+  - {type: line, pts: [[380, 232], [480, 232]], w: 5, col: ink}
+  - {type: motion, at: [370, 220], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: dashes, pts: [[480, 210], [540, 180]], w: 3, col: red, head: 14}

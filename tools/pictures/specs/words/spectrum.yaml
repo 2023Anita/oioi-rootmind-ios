@@ -1,0 +1,12 @@
+id: spectrum
+kind: word
+root: spect
+chain: 看得见的一串颜色 → 光谱；范围
+idea: 一束光穿过三棱镜，散开成一条彩色光带
+items:
+  - {type: poly, pts: [[240, 400], [300, 200], [360, 400]], fill: sky, opacity: 0.4}
+  - {type: line, pts: [[60, 330], [270, 310]], w: 8, col: gold}
+  - {type: line, pts: [[330, 300], [540, 200]], w: 10, col: red}
+  - {type: line, pts: [[330, 310], [540, 250]], w: 10, col: gold}
+  - {type: line, pts: [[330, 320], [540, 300]], w: 10, col: sage}
+  - {type: line, pts: [[330, 330], [540, 350]], w: 10, col: sky}

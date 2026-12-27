@@ -1,0 +1,11 @@
+id: accessible
+kind: word
+root: cede
+chain: 能走到跟前的 → 可接近的；易懂的
+idea: 一道平缓的坡道通到敞开的门口，人轻松走上去
+items:
+  - {type: poly, pts: [[80, 470], [380, 330], [380, 470]], fill: gold}
+  - {type: door, at: [380, 140], size: [130, 190], open: 0.7}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [260, 278], lean: 10, face: right, mood: happy, feet: {l: [234, 386], r: [286, 386]}, scarf: red}
+  - {type: bold_arrow, pts: [[150, 300], [330, 230]], width: 14, col: red}

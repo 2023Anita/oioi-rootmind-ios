@@ -1,0 +1,13 @@
+id: multiply
+kind: word
+root: plic
+chain: 折很多层 → 成倍增加 → 繁殖；乘
+idea: 一个方块变两个，两个变四个，红箭头一路翻倍
+items:
+  - {type: blocks, at: [60, 340], size: [50, 50], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: arrow, pts: [[120, 315], [170, 315]], col: red, w: 5}
+  - {type: blocks, at: [190, 340], size: [50, 50], cells: [[0, 0], [0, 1]], cols: [gold, ink]}
+  - {type: arrow, pts: [[250, 315], [300, 315]], col: red, w: 5}
+  - {type: blocks, at: [320, 340], size: [50, 50], cells: [[0, 0], [1, 0], [0, 1], [1, 1]], cols: [gold, ink]}
+  - {type: arrow, pts: [[430, 315], [470, 315]], col: red, w: 5}
+  - {type: blocks, at: [480, 360], size: [35, 35], cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0, 2], [1, 2], [0, 3], [1, 3]], cols: [gold, ink]}

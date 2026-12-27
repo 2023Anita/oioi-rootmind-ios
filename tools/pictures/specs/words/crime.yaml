@@ -1,0 +1,12 @@
+id: crime
+kind: word
+root: cern
+chain: 被筛出来判为坏事 → 罪行；犯罪
+idea: 一个人背着偷来的麻袋从房子边溜走，留下一串脚印
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [130, 470], scale: 1.4}
+  - {type: person, name: p, hip: [350, 358], lean: 20, face: right, mood: calm, hands: {r: [330, 250], l: [320, 260]}, feet: {l: [300, 466], r: [390, 460]}, hat: ink}
+  - {type: sack, at: [300, 250], scale: 0.9}
+  - {type: footprints, pts: [[220, 500], [300, 500]], n: 3, scale: 0.5, gap: 8}
+  - {type: bold_arrow, pts: [[420, 200], [520, 200]], width: 12, col: ink}

@@ -1,0 +1,13 @@
+id: environmental
+kind: word
+chain: 关于周围自然的 → 环境的
+idea: 一条新路要把森林劈成两半，环保人士举起牌子护着小树
+items:
+  - {type: tree, at: [120, 380], scale: 0.8}
+  - {type: tree, at: [470, 380], scale: 0.8}
+  - {type: tree, at: [540, 400], scale: 0.5}
+  - {type: path, near: [220, 380, 470], far: [300, 220]}
+  - {type: person, name: p, hip: [390, 356], face: right, mood: shout, hands: {r: [430, 200]}, feet: {l: [368, 466], r: [412, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: line, pts: [[430, 200], [430, 300]], w: 4}
+  - {type: poly, pts: [[400, 150], [470, 150], [470, 210], [400, 210]], fill: sage, opacity: 0.7}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

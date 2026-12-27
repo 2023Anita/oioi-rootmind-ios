@@ -1,0 +1,11 @@
+id: literacy
+kind: word
+root: liter
+chain: 识字的状态 → 会读会写 → 读写能力
+idea: 孩子一手拿书一手拿笔，开心地读写，红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 45]]}
+  - {type: person, hip: [260, 380], face: right, mood: happy, hands: {l: [210, 330], r: [320, 330]}, feet: {l: [230, 486], r: [290, 486]}, scarf: red, scale: 0.8}
+  - {type: book, at: [200, 330], scale: 0.6}
+  - {type: pen, at: [330, 310], scale: 0.6, ang: 30}
+  - {type: line, pts: [[420.0, 200], [442.0, 226.0], [486.0, 166.0]], w: 8, col: red, smooth: false}

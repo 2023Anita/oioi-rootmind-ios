@@ -1,0 +1,12 @@
+id: determine
+kind: word
+root: termin
+chain: 把界限完全划定 → 定下来 → 决定；确定
+idea: 人把界桩一锤钉进地里，红线从此分出两边
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: dashes, pts: [[340, 200], [340, 520]], w: 3.4, col: red, head: 0}
+  - {type: stake, at: [340, 400], scale: 1.4}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: strain, hands: {r: [320, 260], l: [310, 270]}, feet: {l: [198, 466], r: [242, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: hammer, at: [330, 250], scale: 0.8, ang: -30}
+  - {type: effort, at: [340, 340], r: 30, angles: [-160, -20], len: 14}

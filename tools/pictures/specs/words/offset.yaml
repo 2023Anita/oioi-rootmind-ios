@@ -1,0 +1,10 @@
+id: offset
+kind: word
+root: set
+chain: 放到另一边 → 两头抵消 → 抵消
+idea: 天平一边放着石头，人在另一边放上一样重的砖，天平回平
+items:
+  - {type: scale, at: [300, 190], arm: 150, tilt: 0, height: 280, left: {type: stone, r: 26, col: gold}, right: {type: ball, r: 26, col: red}}
+  - {type: hand, at: [450, 90], scale: 0.7, ang: 180}
+  - {type: dashes, pts: [[450, 140], [450, 180]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[120, 190], [480, 190]], w: 3, col: red}

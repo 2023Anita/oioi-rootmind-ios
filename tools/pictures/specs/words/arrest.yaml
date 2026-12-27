@@ -1,0 +1,10 @@
+id: arrest
+kind: word
+chain: 警察抓住偷画的人的手腕 → 逮捕；阻止
+idea: 戴帽子的警察抓住一个抱着画框的人的手臂
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: t, hip: [380, 356], lean: 10, face: right, mood: surprise, hands: {r: [440, 300], l: [330, 300]}, feet: {l: [350, 466], r: [420, 466]}}
+  - {type: easel, at: [480, 300], scale: 0.6}
+  - {type: person, name: c, hip: [220, 356], face: right, mood: angry, hat: sky, hands: {r: [330, 300], l: [190, 400]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
+  - {type: effort, at: [330, 300], r: 26, angles: [-90, -45, 0], len: 12, col: red}

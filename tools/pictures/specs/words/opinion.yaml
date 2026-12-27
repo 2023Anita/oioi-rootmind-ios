@@ -1,0 +1,14 @@
+id: opinion
+kind: word
+chain: 各人脑子里的看法 → 意见
+idea: 几个人头上各冒出不同的想法气泡，一个红勾一个叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [150, 356], face: right, mood: think, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: person, name: b, hip: [450, 356], face: left, mood: think, feet: {l: [428, 466], r: [472, 466]}}
+  - {type: bubble, at: [150, 120], rx: 60, ry: 40, kind: thought, tail: [150, 200], fill: gold}
+  - {type: bubble, at: [450, 120], rx: 60, ry: 40, kind: thought, tail: [450, 200], fill: gold}
+  - {type: line, pts: [[132, 120], [144.6, 132.6], [168, 105.6]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[434, 104], [466, 136]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[466, 104], [434, 136]], w: 8, col: red, smooth: false}
+  - {type: paper, at: [300, 300], scale: 0.8, lines: 3}

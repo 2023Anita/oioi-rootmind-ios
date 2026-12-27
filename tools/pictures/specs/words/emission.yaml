@@ -1,0 +1,10 @@
+id: emission
+kind: word
+root: mit
+chain: 送出去的东西 → 排放（物）
+idea: 工厂烟囱往外冒出一团团黑烟，红箭头向外向上
+items:
+  - {type: factory, at: [250, 360], scale: 2.0}
+  - {type: cloud, at: [360, 170], scale: 0.8, dark: true}
+  - {type: cloud, at: [450, 110], scale: 0.6, dark: true}
+  - {type: arrow, pts: [[360, 280], [440, 180]], col: red, w: 5}

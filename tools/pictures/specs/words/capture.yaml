@@ -1,0 +1,12 @@
+id: capture
+kind: word
+root: cept
+chain: 一把抓住 → 捕获
+idea: 人挥网扣住一只飞鸟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], lean: 15, face: right, mood: calm, hands: {r: [290, 230], l: [260, 260]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: line, pts: [[240, 280], [350, 180]], w: 5}
+  - {type: sieve, at: [380, 160], ang: -40}
+  - {type: bird, at: [390, 170], scale: 0.5}
+  - {type: motion, at: [480, 150], ang: 0, n: 2, len: 20, gap: 14}

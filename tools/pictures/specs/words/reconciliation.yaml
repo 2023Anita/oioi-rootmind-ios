@@ -1,0 +1,11 @@
+id: reconciliation
+kind: word
+root: cil
+chain: 重新聚拢 → 和解
+idea: 一颗裂成两半的心被拉回来，用创可贴粘好
+items:
+  - {type: heart, at: [300, 300], r: 120}
+  - {type: line, pts: [[300, 200], [280, 260], [320, 320], [300, 400]], w: 5}
+  - {type: bandage, at: [300, 300], ang: -30}
+  - {type: bold_arrow, pts: [[60, 300], [150, 300]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[540, 300], [450, 300]], width: 14, col: red}

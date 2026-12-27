@@ -1,0 +1,12 @@
+id: cocktail
+kind: word
+chain: 几样东西倒进一个杯子摇匀 → 鸡尾酒；混合物
+idea: 三个瓶子往中间一只高脚杯里倒，虚线汇到杯里
+items:
+  - {type: b98_cocktail, at: [300, 380], scale: 2.0}
+  - {type: jug, at: [130, 170], scale: 0.6, ang: 50, level: 0.6}
+  - {type: jug, at: [470, 170], scale: 0.6, ang: -50, level: 0.6}
+  - {type: cup, at: [300, 120], scale: 0.6, ang: 180}
+  - {type: dashes, pts: [[160, 200], [270, 300]], w: 3, head: 10}
+  - {type: dashes, pts: [[440, 200], [330, 300]], w: 3, head: 10}
+  - {type: dashes, pts: [[300, 150], [300, 280]], w: 3, head: 10}

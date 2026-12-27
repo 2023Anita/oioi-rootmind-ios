@@ -1,0 +1,13 @@
+id: division
+kind: word
+chain: 一个分成几份 → 分割；除法
+idea: 一个大蛋糕被刀分成四块，分给四个人
+items:
+  - {type: ball, at: [300, 300], r: 120, col: gold}
+  - {type: line, pts: [[300, 180], [300, 420]], w: 5, col: red}
+  - {type: line, pts: [[180, 300], [420, 300]], w: 5, col: red}
+  - {type: knife, at: [300, 120], ang: 90}
+  - {type: arrow, pts: [[380, 380], [470, 450]], col: red, w: 5}
+  - {type: arrow, pts: [[220, 380], [130, 450]], col: red, w: 5}
+  - {type: arrow, pts: [[380, 220], [470, 150]], col: red, w: 5}
+  - {type: arrow, pts: [[220, 220], [130, 150]], col: red, w: 5}

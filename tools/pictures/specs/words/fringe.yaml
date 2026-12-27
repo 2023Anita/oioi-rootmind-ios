@@ -1,0 +1,13 @@
+id: fringe
+kind: word
+chain: 中心外面那一圈边上 → 边缘；刘海
+idea: 中间一片高楼，外围虚线圈外的边上散着小农田和小屋
+items:
+  - {type: city, at: [300, 300], scale: 1.4}
+  - {type: orbit, at: [300, 300], rx: 160, ry: 140, a0: 0, a1: 360}
+  - {type: poly, pts: [[60, 420], [150, 430], [140, 500], [60, 500]], fill: sage}
+  - {type: poly, pts: [[450, 430], [540, 420], [540, 500], [460, 500]], fill: gold}
+  - {type: house, at: [100, 410], scale: 0.4}
+  - {type: house, at: [500, 410], scale: 0.4}
+  - {type: orbit, at: [300, 300], rx: 250, ry: 230, a0: 100, a1: 260, col: red}
+  - {type: orbit, at: [300, 300], rx: 250, ry: 230, a0: -80, a1: 80, col: red}

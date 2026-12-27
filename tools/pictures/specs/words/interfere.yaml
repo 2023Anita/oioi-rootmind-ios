@@ -1,0 +1,13 @@
+id: interfere
+kind: word
+root: fer
+chain: 在中间插手 → 横插一杠 → 干扰；干涉
+idea: 两人抛球，第三人冲到中间一把截住球
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 45], [300, 45], [490, 45]]}
+  - {type: person, hip: [100, 376], face: right, mood: surprise, hands: {l: [66, 416], r: [134, 416]}, feet: {l: [70, 482], r: [130, 482]}, scale: 0.85}
+  - {type: person, hip: [500, 376], face: left, mood: surprise, hands: {l: [466, 416], r: [534, 416]}, feet: {l: [470, 482], r: [530, 482]}, scale: 0.85}
+  - {type: person, hip: [300, 360], face: front, mood: happy, hands: {l: [250, 200], r: [350, 200]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: ball, at: [300, 180], r: 20, col: red}
+  - {type: dashes, pts: [[150, 300], [220, 220], [270, 190]], w: 3, head: 12}
+  - {type: arrow, pts: [[300, 100], [300, 140]], col: red, w: 5}

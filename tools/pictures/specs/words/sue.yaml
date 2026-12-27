@@ -1,0 +1,11 @@
+id: sue
+kind: word
+chain: 把医院告上法庭 → 起诉
+idea: 一家人递交一份文书给法官，法官举起槌子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [150, 356], face: right, mood: angry, hands: {r: [250, 300]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: paper, at: [280, 290], scale: 0.6}
+  - {type: poly, pts: [[340, 330], [540, 330], [540, 470], [340, 470]], fill: gold}
+  - {type: gavel, at: [440, 250], scale: 1.0}
+  - {type: bold_arrow, pts: [[200, 180], [380, 180]], width: 14, col: red}

@@ -1,0 +1,11 @@
+id: ethics
+kind: word
+root: ethic
+chain: 风俗品性 → 讲做人该怎样的学问 → 伦理；道德规范
+idea: 一本打开的书，上面浮出年轻人扶老人过路的小画
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, hip: [200, 360], face: right, mood: happy, hands: {l: [260, 330], r: [270, 320]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 5}
+  - {type: person, hip: [330, 360], face: right, mood: calm, hands: {l: [380, 400], r: [290, 330]}, feet: {l: [310, 466], r: [350, 466]}, scale: 0.85, lean: 20}
+  - {type: cane, at: [380, 395], to: [395, 466]}
+  - {type: heart, at: [240, 180], r: 20}

@@ -1,0 +1,8 @@
+id: mammal
+kind: word
+chain: 小鲸贴着妈妈吃奶，还要浮上来换气 → 哺乳动物
+idea: 大鲸鱼浮在水面喷着水，小鲸贴在妈妈肚子下
+items:
+  - {type: water, y: 200, x: [40, 560], rows: 2, col: sky}
+  - {type: b98_whale, at: [300, 300], scale: 2.4, spout: true}
+  - {type: b98_whale, at: [300, 410]}

@@ -1,0 +1,9 @@
+id: society
+kind: word
+root: soci
+chain: 同伴聚成一大群 → 社会；协会
+idea: 一座城市里住着很多人，大家各忙各的
+items:
+  - {type: city, at: [300, 330], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [300, 436], n: 7, rows: 1, gap: 70}

@@ -1,0 +1,9 @@
+id: fierce
+kind: word
+chain: 龇牙往前扑 → 凶猛的；激烈的
+idea: 一只狼弓身龇牙向前扑，身后爆出红色怒气线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: wolf, at: [300, 380], scale: 2.6, ang: -8}
+  - {type: effort, at: [440, 330], r: 60, angles: [-60, -20, 20, 60], len: 20, col: red}
+  - {type: motion, at: [100, 340], ang: 180, n: 3, len: 40, gap: 16}

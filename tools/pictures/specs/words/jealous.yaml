@@ -1,0 +1,11 @@
+id: jealous
+kind: word
+root: jeal
+chain: 热过了头 → 看人家有就眼红 → 嫉妒的
+idea: 一个人抱着大红心开心，旁边的人咬牙斜眼瞪着，脸发青
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [430, 45]]}
+  - {type: person, hip: [430, 360], face: left, mood: happy, hands: {l: [390, 300], r: [440, 300]}, feet: {l: [400, 466], r: [460, 466]}}
+  - {type: heart, at: [410, 290], r: 30}
+  - {type: person, hip: [170, 360], face: right, mood: angry, hands: {r: [200, 300], l: [150, 300]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, look: 10, head_wash: sage}
+  - {type: dashes, pts: [[210, 230], [370, 270]], w: 3, head: 12, col: red}

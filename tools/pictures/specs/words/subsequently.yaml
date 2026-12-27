@@ -1,0 +1,12 @@
+id: subsequently
+kind: word
+root: sequ
+chain: 随后 → 先种子后发芽再长树
+idea: 一颗种子、一棵小苗、一棵大树排成一行，红箭头依次向后
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: sprout, at: [100, 450], scale: 0.6, stage: 0, seed: true}
+  - {type: sprout, at: [260, 440], scale: 0.8, stage: 2}
+  - {type: tree, at: [450, 340], scale: 1.4}
+  - {type: arrow, pts: [[140, 380], [210, 380]], col: red, w: 5}
+  - {type: arrow, pts: [[310, 380], [370, 380]], col: red, w: 5}

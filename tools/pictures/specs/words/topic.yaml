@@ -1,0 +1,11 @@
+id: topic
+kind: word
+chain: 从一堆主题里挑出要写的那个 → 话题；主题
+idea: 黑板上贴着几张卡片，一只手挑出中间一张（画着城堡）
+items:
+  - {type: board, at: [300, 280], scale: 3.2}
+  - {type: paper, at: [190, 250], scale: 0.6}
+  - {type: paper, at: [410, 250], scale: 0.6}
+  - {type: paper, at: [300, 300], scale: 0.8, seal: true}
+  - {type: castle, at: [300, 300], scale: 0.35}
+  - {type: hand, at: [360, 360], scale: 0.8, ang: -30, flip: true}

@@ -1,0 +1,10 @@
+id: injure
+kind: word
+root: jus
+chain: 做不合法的事 → 弄伤 → 伤害
+idea: 人被绊倒摔在地上，膝盖处冒出红色疼痛线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: stone, at: [180, 452], scale: 0.6, r: 20}
+  - {type: person, hip: [300, 420], face: right, mood: strain, hands: {r: [420, 460], l: [400, 456]}, feet: {l: [200, 450], r: [230, 466]}, scarf: red, lean: 70}
+  - {type: effort, at: [300, 440], r: 30, angles: [-150, -110, -70], len: 14, col: red}

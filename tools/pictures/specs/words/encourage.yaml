@@ -1,0 +1,11 @@
+id: encourage
+kind: word
+root: cord
+chain: 让人有心气 → 鼓励
+idea: 红围巾的人拍着同伴的背，指着上坡，头上一颗心
+items:
+  - {type: poly, pts: [[300, 470], [560, 260], [560, 470]], fill: gold}
+  - {type: person, name: p, hip: [200, 358], face: right, mood: calm, hands: {r: [300, 280]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
+  - {type: person, name: p, hip: [330, 375], lean: 20, face: right, mood: strain, scale: 0.85, feet: {l: [300, 466], r: [360, 440]}}
+  - {type: heart, at: [260, 140], r: 22}
+  - {type: bold_arrow, pts: [[380, 260], [500, 160]], width: 14, col: red}

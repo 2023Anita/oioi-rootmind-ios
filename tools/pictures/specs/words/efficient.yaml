@@ -1,0 +1,15 @@
+id: efficient
+kind: word
+root: fac
+chain: 做出成果多 → 不费时不费力 → 高效的
+idea: 人一锤一个，身后已经钉好一排木箱，旁边的钟只走了一点
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45], [400, 45]]}
+  - {type: box, at: [210, 380], size: [120, 86], depth: 26, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, hip: [120, 356], face: right, mood: strain, hands: {r: [182, 292], l: [148, 340]}, feet: {l: [80, 466], r: [152, 466]}, scarf: red, lean: 8}
+  - {type: hammer, at: [220, 252], scale: 0.9, ang: 45}
+  - {type: box, at: [380, 430], size: [60, 40], depth: 12, faces: {front: gold, top: gold}}
+  - {type: box, at: [450, 430], size: [60, 40], depth: 12, faces: {front: gold, top: gold}}
+  - {type: box, at: [415, 390], size: [60, 40], depth: 12, faces: {front: gold, top: gold}}
+  - {type: clock, at: [470, 160], scale: 0.9, time: [12, 10]}
+  - {type: line, pts: [[290.0, 140], [312.0, 166.0], [356.0, 106.0]], w: 8, col: red, smooth: false}

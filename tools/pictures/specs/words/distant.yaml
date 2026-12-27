@@ -1,0 +1,11 @@
+id: distant
+kind: word
+root: sist
+chain: 分开站得很远 → 遥远的
+idea: 一条长长的路伸向天边，尽头的小房子小得像个点
+items:
+  - {type: path, near: [180, 420, 560], far: [300, 280]}
+  - {type: ground, y: 280, x: [40, 560], shadows: []}
+  - {type: house, at: [300, 280], scale: 0.3}
+  - {type: person, name: p, hip: [120, 425], face: right, mood: think, scale: 0.9, feet: {l: [103.8, 516], r: [136.2, 516]}, scarf: red}
+  - {type: dashes, pts: [[160, 330], [270, 290]], w: 3, col: red, head: 14}

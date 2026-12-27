@@ -1,0 +1,11 @@
+id: ideology
+kind: word
+root: log
+chain: 关于观念的学说 → 一群人信的那套想法 → 意识形态
+idea: 一面旗子上画着灯泡，一群人跟着旗子走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: flag, at: [150, 200], scale: 1.6}
+  - {type: bulb, at: [190, 170], scale: 0.5, 'on': true}
+  - {type: crowd, at: [380, 430], scale: 2.0, n: 4, rows: 2}
+  - {type: bold_arrow, pts: [[320, 300], [220, 290]], width: 14, col: red}

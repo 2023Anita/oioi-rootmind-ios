@@ -1,0 +1,13 @@
+id: cultural
+kind: word
+root: cult
+chain: 培育出来的 → 和文化有关的 → 文化的
+idea: 两个人互相交换手里的面具和书
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [250, 300]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: mask, at: [260, 290], scale: 0.5}
+  - {type: person, name: p, hip: [440, 358], face: left, mood: calm, hands: {l: [350, 300]}, feet: {l: [414, 466], r: [466, 466]}, hat: sky}
+  - {type: book, at: [340, 300], scale: 0.5}
+  - {type: bold_arrow, pts: [[230, 200], [370, 200]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[370, 240], [230, 240]], width: 12, col: ink}

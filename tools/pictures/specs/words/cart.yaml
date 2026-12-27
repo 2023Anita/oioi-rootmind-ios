@@ -1,0 +1,9 @@
+id: cart
+kind: word
+chain: 带轮子的车 → 拉着粮食去集市 → 手推车；马车
+idea: 一头牛拉着装满粮袋的木轮车往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart_wagon, at: [200, 390], scale: 1.6}
+  - {type: ox, at: [440, 400], scale: 1.2}
+  - {type: line, pts: [[290, 400], [380, 390]], w: 5}

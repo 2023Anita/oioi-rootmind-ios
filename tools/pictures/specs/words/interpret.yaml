@@ -1,0 +1,14 @@
+id: interpret
+kind: word
+chain: 站在两人中间来回转述 → 解释；口译
+idea: 中间的人左右传话，左右两人各说一种话，气泡里图案不同
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [100, 370], face: right, mood: calm, scale: 0.85, feet: {l: [85, 466], r: [115, 466]}}
+  - {type: person, name: m, hip: [300, 356], face: front, mood: happy, hands: {l: [220, 280], r: [380, 280]}, feet: {l: [275, 466], r: [325, 466]}, scarf: red}
+  - {type: person, name: b, hip: [500, 370], face: left, mood: calm, scale: 0.85, feet: {l: [485, 466], r: [515, 466]}}
+  - {type: bubble, at: [140, 140], rx: 50, ry: 34, kind: speech, tail: [110, 220], fill: gold}
+  - {type: star, at: [140, 140], r: 14, col: red}
+  - {type: bubble, at: [460, 140], rx: 50, ry: 34, kind: speech, tail: [490, 220], fill: sky}
+  - {type: star, at: [460, 140], r: 14, col: red}
+  - {type: arrow, pts: [[230, 120], [370, 120]], col: red, w: 5}

@@ -1,0 +1,9 @@
+id: unfair
+kind: word
+chain: 干一样的活拿的却差一截 → 不公平的
+idea: 天平一边是大钱袋一边是一枚小硬币，旁边的工人生气地挥拳
+items:
+  - {type: scale, at: [300, 150], arm: 150, tilt: -20, height: 300, left: {type: moneybag, scale: 0.8, false: [0, -40]}, right: {type: coin, scale: 0.5, false: [0, -14]}}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[490, 40]]}
+  - {type: person, name: p, hip: [490, 370], scale: 0.9, face: left, mood: angry, hands: {l: [460, 230], r: [520, 380]}, feet: {l: [470, 468], r: [510, 468]}, scarf: red}
+  - {type: effort, at: [470, 220], r: 26, angles: [-120, -60, 0], len: 12, col: red}

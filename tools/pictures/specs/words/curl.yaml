@@ -1,0 +1,8 @@
+id: curl
+kind: word
+chain: 刺猬一受惊就缩成一团 → 卷曲；蜷缩
+idea: 一只刺猬缩成满是尖刺的圆球，旁边红弧箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_hedgehog, at: [300, 380], scale: 1.8}
+  - {type: orbit, at: [300, 370], rx: 140, ry: 140, a0: 200, a1: 340, col: red}

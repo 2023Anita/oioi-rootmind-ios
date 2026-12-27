@@ -1,0 +1,12 @@
+id: enormous
+kind: word
+root: norm
+chain: 超出标准 → 大得出格 → 巨大的
+idea: 直角尺只框得住一小块，旁边一块巨大的石头远远超出
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: square_tool, at: [120, 400], scale: 0.8}
+  - {type: blocks, at: [90, 466], size: [50, 50], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: stone, at: [380, 330], r: 170, col: gold}
+  - {type: arrow, pts: [[200, 200], [250, 140]], col: red, w: 5}
+  - {type: arrow, pts: [[200, 300], [240, 300]], col: red, w: 5}

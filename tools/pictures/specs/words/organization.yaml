@@ -1,0 +1,15 @@
+id: organization
+kind: word
+root: organ
+chain: 让各部分像器官一样配合 → 组织；机构
+idea: 几个人被线连成一张网，每人各管一块，中间一个领头
+items:
+  - {type: person, name: p, hip: [300, 166], face: front, mood: calm, scale: 0.6, feet: {l: [287, 226], r: [313, 226]}, scarf: red}
+  - {type: person, name: a, hip: [150, 382], face: front, mood: calm, scale: 0.55, feet: {l: [138, 436], r: [162, 436]}}
+  - {type: person, name: b, hip: [300, 382], face: front, mood: calm, scale: 0.55, feet: {l: [288, 436], r: [312, 436]}}
+  - {type: person, name: c, hip: [450, 382], face: front, mood: calm, scale: 0.55, feet: {l: [438, 436], r: [462, 436]}}
+  - {type: line, pts: [[300, 240], [300, 320]], w: 3}
+  - {type: line, pts: [[150, 320], [450, 320]], w: 3}
+  - {type: line, pts: [[150, 320], [150, 350]], w: 3}
+  - {type: line, pts: [[300, 320], [300, 350]], w: 3}
+  - {type: line, pts: [[450, 320], [450, 350]], w: 3}

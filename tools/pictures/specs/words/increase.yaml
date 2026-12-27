@@ -1,0 +1,11 @@
+id: increase
+kind: word
+root: cre
+chain: 往上长 → 增加
+idea: 三棵小苗一棵比一棵高，红箭头向上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [130, 460], scale: 0.6, stage: 0}
+  - {type: sprout, at: [280, 460], stage: 1}
+  - {type: sprout, at: [430, 460], scale: 1.6, stage: 2}
+  - {type: bold_arrow, pts: [[520, 440], [520, 200]], width: 16, col: red}

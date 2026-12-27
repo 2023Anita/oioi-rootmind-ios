@@ -1,0 +1,12 @@
+id: stimulate
+kind: word
+root: stimul
+chain: 刺一下 → 激发；刺激
+idea: 阳光和水一起落到小苗上，小苗一下蹿高，红箭头向上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: sun, at: [140, 120], scale: 0.8}
+  - {type: cloud, at: [440, 110], scale: 0.9, rain: true}
+  - {type: sprout, at: [300, 440], scale: 1.6, stage: 2}
+  - {type: bold_arrow, pts: [[400, 420], [400, 260]], width: 16, col: red}
+  - {type: dashes, pts: [[190, 160], [280, 300]], w: 3, col: gold, head: 14}

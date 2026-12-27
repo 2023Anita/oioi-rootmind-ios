@@ -1,0 +1,15 @@
+id: administrator
+kind: word
+root: min
+chain: 管事的人 → 管理者
+idea: 红围巾的人坐在桌后，一边是文件，一边是钟和钥匙，手里拿着笔
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: chair, at: [180, 410], flip: false}
+  - {type: person, name: p, hip: [186, 380], face: right, mood: calm, hands: {l: [280, 390], r: [290, 380]}, feet: {l: [244, 466], r: [260, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: poly, pts: [[270, 400], [520, 400], [520, 410], [270, 410]], fill: gold}
+  - {type: line, pts: [[290, 410], [290, 466]], w: 4}
+  - {type: line, pts: [[500, 410], [500, 466]], w: 4}
+  - {type: paper, at: [330, 390], scale: 0.5}
+  - {type: clock, at: [470, 340], scale: 0.5}
+  - {type: key, at: [400, 395], scale: 0.5}

@@ -1,0 +1,9 @@
+id: tract
+kind: word
+root: tract
+chain: 拉出来的一长片 → 一片土地；（器官）道
+idea: 一条长长的管道弯弯曲曲拉开，像一段消化道
+items:
+  - {type: rope, pts: [[80, 120], [300, 140], [480, 180], [300, 260], [120, 300], [300, 380], [500, 420]], thick: 30, col: red}
+  - {type: ball, at: [90, 120], r: 14, col: gold}
+  - {type: arrow, pts: [[440, 470], [540, 470]], col: red, w: 5}

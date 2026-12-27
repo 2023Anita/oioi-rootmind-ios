@@ -1,0 +1,12 @@
+id: agricultural
+kind: word
+root: cult
+chain: 在田里耕种的 → 农业的
+idea: 牛在田里拉犁，翻出一行行土垄
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ox, at: [360, 390], scale: 1.4}
+  - {type: person, name: p, hip: [150, 358], lean: 15, face: right, mood: calm, hands: {r: [240, 380]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
+  - {type: line, pts: [[240, 380], [260, 450]], w: 5}
+  - {type: line, pts: [[60, 480], [250, 480]], w: 3}
+  - {type: line, pts: [[60, 500], [250, 500]], w: 3}

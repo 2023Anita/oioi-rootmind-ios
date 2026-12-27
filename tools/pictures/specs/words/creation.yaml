@@ -1,0 +1,12 @@
+id: creation
+kind: word
+root: cre
+chain: 创造出来的东西 → 创造；创作
+idea: 画架上刚画完一幅画，旁边闪着星光
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [330, 330], scale: 2.2}
+  - {type: person, name: p, hip: [130, 358], face: right, mood: calm, hands: {r: [240, 280]}, feet: {l: [104, 466], r: [156, 466]}, scarf: red}
+  - {type: brush, at: [245, 270], scale: 0.6}
+  - {type: star, at: [480, 140], r: 20, col: gold}
+  - {type: star, at: [180, 130], r: 14, col: gold}

@@ -1,0 +1,10 @@
+id: depend
+kind: word
+root: pend
+chain: 挂在下面 → 靠着 → 依靠；取决于
+idea: 横梁上吊着一个人，全靠一根绳子拉着
+items:
+  - {type: line, pts: [[100, 100], [500, 100]], w: 8}
+  - {type: rope, pts: [[300, 102], [300, 200]], thick: 7}
+  - {type: person, name: p, hip: [300, 330], face: front, mood: surprise, hands: {l: [290, 200], r: [310, 200]}, feet: {l: [285, 430], r: [315, 430]}, scarf: red}
+  - {type: arrow, pts: [[420, 180], [420, 260]], col: red, w: 5}

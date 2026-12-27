@@ -1,0 +1,11 @@
+id: scrape
+kind: word
+chain: 小铲子一点点刮去泥土 → 刮；擦伤
+idea: 考古的人跪在地上，用小铲刮开泥土，露出一只陶罐
+items:
+  - {type: ground, y: 380, x: [40, 560]}
+  - {type: poly, pts: [[40, 380], [560, 380], [560, 540], [40, 540]], fill: gold, opacity: 0.35}
+  - {type: pot, at: [380, 410], scale: 0.8}
+  - {type: person, name: p, hip: [200, 324], face: right, mood: think, lean: 30, hands: {r: [320, 360], l: [300, 370]}, feet: {l: [130, 376], r: [190, 376]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: shovel, at: [340, 370], scale: 0.4, ang: 60}
+  - {type: pile, at: [470, 370], scale: 0.4, rows: 2, r: 10}

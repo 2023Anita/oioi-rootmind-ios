@@ -1,0 +1,11 @@
+id: privacy
+kind: word
+root: priv
+chain: 私人的状态 → 拉上帘子不给看 → 隐私
+idea: 窗帘拉得严严的，外面一只眼睛想看却被红叉挡住
+items:
+  - {type: curtain, at: [360, 280], scale: 2.2, open: 0}
+  - {type: eye, at: [130, 280], size: 70, look: [0.6, 0]}
+  - {type: dashes, pts: [[180, 280], [250, 280]], w: 3, col: ink}
+  - {type: line, pts: [[198, 258], [242, 302]], w: 8, col: red}
+  - {type: line, pts: [[242, 258], [198, 302]], w: 8, col: red}

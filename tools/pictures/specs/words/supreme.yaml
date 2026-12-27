@@ -1,0 +1,8 @@
+id: supreme
+kind: word
+chain: 楼梯最顶上那一层 → 最高的
+idea: 一段长楼梯，最顶层站着戴王冠的人
+items:
+  - {type: stairs, at: [300, 380], scale: 3.2, n: 5}
+  - {type: crown, at: [470, 120], scale: 0.8}
+  - {type: bold_arrow, pts: [[120, 300], [250, 200], [400, 120]], width: 16, col: red}

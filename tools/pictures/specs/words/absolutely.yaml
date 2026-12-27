@@ -1,0 +1,8 @@
+id: absolutely
+kind: word
+root: solv
+chain: 完全不受限 → 毫无保留 → 绝对地；完全
+idea: 一只手高高举起表示完全赞同，旁边一个大大的红勾
+items:
+  - {type: hand, at: [220, 330], scale: 1.8, ang: 0, curl: 0.6}
+  - {type: line, pts: [[330, 300], [380, 360], [500, 200]], w: 14, col: red}

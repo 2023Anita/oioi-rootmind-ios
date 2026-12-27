@@ -1,0 +1,10 @@
+id: reflection
+kind: word
+root: flect
+chain: 弯回去的影 → 水里的倒影 → 反射；倒影；反思
+idea: 湖边一棵树，水面上倒映出一棵倒过来的树
+items:
+  - {type: line, pts: [[40, 330], [560, 330]], w: 4}
+  - {type: tree, at: [300, 230], scale: 1.4}
+  - {type: water, y: 340, x: [60, 540], rows: 5, col: sky, gap: 26}
+  - {type: tree, at: [300, 430], scale: 1.4, ang: 180, col: sky}

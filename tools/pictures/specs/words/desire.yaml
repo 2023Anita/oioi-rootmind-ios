@@ -1,0 +1,10 @@
+id: desire
+kind: word
+root: sider
+chain: 盼着星星 → 想要得不得了 → 渴望
+idea: 人踮起脚伸长手臂，够向高高挂着的一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40]]}
+  - {type: person, name: p, hip: [260, 364], face: right, mood: happy, lean: 10, feet: {l: [240, 462], r: [280, 458]}, hands: {r: [340, 150], l: [320, 170]}, scarf: red}
+  - {type: star, at: [420, 90], r: 34, col: gold}
+  - {type: dashes, pts: [[350, 140], [390, 110]], w: 3, col: red, head: 14}

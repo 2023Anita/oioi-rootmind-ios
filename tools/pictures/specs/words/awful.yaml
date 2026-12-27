@@ -1,0 +1,11 @@
+id: awful
+kind: word
+chain: 狂风暴雨，糟透了 → 糟糕的
+idea: 暴雨中人撑的伞被吹翻，愁眉苦脸
+items:
+  - {type: cloud, at: [300, 110], scale: 2.0, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 356], lean: -10, face: right, mood: sad, hands: {r: [350, 230], l: [270, 400]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: umbrella, at: [390, 200], scale: 1.0, ang: 160}
+  - {type: motion, at: [480, 300], ang: 180, n: 3, len: 40, gap: 16}
+  - {type: bolt, at: [130, 230], scale: 0.7}

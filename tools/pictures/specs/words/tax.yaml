@@ -1,0 +1,11 @@
+id: tax
+kind: word
+chain: 交给国家的钱 → 税 → 使负重担
+idea: 人把手里的一部分硬币投进一个大钱袋，钱袋盖着官印
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 50]]}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: sad, hands: {r: [270, 300]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: coin_face, at: [280, 290], scale: 0.4}
+  - {type: dashes, pts: [[290, 280], [360, 320]], w: 3, head: 10, col: red}
+  - {type: moneybag, at: [420, 380], scale: 1.4}
+  - {type: stamp, at: [470, 260], scale: 0.5}

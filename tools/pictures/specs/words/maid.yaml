@@ -1,0 +1,9 @@
+id: maid
+kind: word
+chain: 端茶打扫的女佣 → 女仆；侍女
+idea: 系围裙的女子盘着发，端着放茶杯的托盘
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [280, 360], face: right, mood: calm, hands: {r: [350, 300], l: [340, 310]}, feet: {l: [258.0, 466], r: [302.0, 466]}, dress: sky, hair: bun}
+  - {type: line, pts: [[320, 296], [400, 296]], w: 4}
+  - {type: cup, at: [370, 280], scale: 0.4, steam: true}

@@ -1,0 +1,12 @@
+id: inherit
+kind: word
+root: hered
+chain: 成为继承人 → 接过来 → 继承；遗传
+idea: 老人把钱袋交到年轻人手里，红箭头指向年轻人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [420, 45]]}
+  - {type: person, hip: [160, 360], face: right, mood: calm, hands: {r: [270, 330], l: [140, 400]}, feet: {l: [130, 466], r: [190, 466]}, beard: true}
+  - {type: cane, at: [140, 400], to: [130, 466]}
+  - {type: moneybag, at: [290, 320], scale: 0.8}
+  - {type: person, hip: [420, 360], face: left, mood: happy, hands: {l: [310, 330], r: [450, 400]}, feet: {l: [390, 466], r: [450, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[240, 200], [360, 200]], width: 14, col: red}

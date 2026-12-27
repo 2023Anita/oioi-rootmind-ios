@@ -1,0 +1,11 @@
+id: rational
+kind: word
+root: rat
+chain: 讲理的 → 一步一步想明白 → 理性的；合理的
+idea: 侧脸头部里是一组咬合的齿轮，前方台阶一级级向上
+items:
+  - {type: profile_head, at: [200, 320], scale: 1.4}
+  - {type: gear, at: [180, 260], scale: 0.6}
+  - {type: gear, at: [240, 230], scale: 0.4}
+  - {type: stairs, at: [450, 400], n: 4, step: [40, 30]}
+  - {type: bold_arrow, pts: [[360, 300], [470, 200]], width: 14, col: red}

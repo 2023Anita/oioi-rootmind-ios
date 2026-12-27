@@ -1,0 +1,12 @@
+id: wool
+kind: word
+chain: 从羊身上剪下的软毛 → 纺成毛线 → 羊毛
+idea: 一只毛茸茸的羊，旁边一把剪刀和一团毛线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 100]]}
+  - {type: sheep, at: [220, 370], scale: 2.2}
+  - {type: scissors, at: [420, 260], scale: 0.9, ang: 160}
+  - {type: ball, at: [460, 420], r: 42, col: gold}
+  - {type: orbit, at: [460, 420], rx: 40, ry: 18, a0: 0, a1: 360}
+  - {type: orbit, at: [460, 420], rx: 20, ry: 40, a0: 0, a1: 360}
+  - {type: thread, pts: [[420, 440], [380, 460], [340, 450]]}

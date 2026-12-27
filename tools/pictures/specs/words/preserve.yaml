@@ -1,0 +1,17 @@
+id: preserve
+kind: word
+root: serv
+chain: 提前保住 → 保存；保护
+idea: 架子上一排封好口的罐子，里面装着果子，能放很久
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[80, 380], [520, 380]], w: 7, col: ink}
+  - {type: line, pts: [[96, 382], [96, 468]], w: 5, col: ink}
+  - {type: line, pts: [[504, 382], [504, 468]], w: 5, col: ink}
+  - {type: jug, at: [150, 330], scale: 0.8, level: 0.8}
+  - {type: jug, at: [300, 330], scale: 0.8, level: 0.8}
+  - {type: jug, at: [450, 330], scale: 0.8, level: 0.8}
+  - {type: ball, at: [150, 345], r: 12, col: red}
+  - {type: ball, at: [300, 345], r: 12, col: red}
+  - {type: ball, at: [450, 345], r: 12, col: gold}
+  - {type: hourglass, at: [300, 160], scale: 0.6}

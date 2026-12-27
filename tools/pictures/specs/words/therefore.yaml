@@ -1,0 +1,10 @@
+id: therefore
+kind: word
+chain: 因为这样 → 所以得出 → 因此
+idea: 雨从云里落下，所以人撑起了伞，中间一个红箭头
+items:
+  - {type: cloud, at: [140, 180], scale: 1.2, dark: true, rain: true}
+  - {type: bold_arrow, pts: [[250, 260], [340, 260]], width: 22, col: red}
+  - {type: umbrella, at: [450, 260]}
+  - {type: person, name: p, hip: [450, 379], face: front, mood: happy, scale: 0.8, hands: {r: [455, 330]}, feet: {l: [432, 466], r: [468, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [360, 540], shadows: [[450, 40]]}

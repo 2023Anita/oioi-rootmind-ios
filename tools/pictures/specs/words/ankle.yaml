@@ -1,0 +1,10 @@
+id: ankle
+kind: word
+chain: 小腿和脚相连的关节 → 脚踝
+idea: 人坐在地上捂着脚，脚和小腿相接处一个红圈
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 120]]}
+  - {type: stone, at: [520, 450], r: 22}
+  - {type: person, name: p, hip: [200, 440], lean: 5, face: right, mood: strain, hands: {r: [285, 440], l: [150, 462]}, feet: {l: [305, 466], r: [290, 430]}, bend: {r_leg: -1}, scarf: red}
+  - {type: ringshape, at: [300, 458], r: 26, col: red}
+  - {type: effort, at: [300, 458], r: 36, angles: [-120, -60, -20], len: 14, col: red}

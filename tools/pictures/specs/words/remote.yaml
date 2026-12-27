@@ -1,0 +1,13 @@
+id: remote
+kind: word
+root: mov
+chain: 被移到远处的 → 离得老远 → 偏远的
+idea: 一条长长的路伸向远方，尽头一座小小的房子
+items:
+  - {type: line, pts: [[200, 480], [430, 205]], w: 4}
+  - {type: line, pts: [[540, 480], [450, 205]], w: 4}
+  - {type: house, at: [440, 200], scale: 0.4}
+  - {type: mountain, at: [520, 190], scale: 0.6}
+  - {type: ground, y: 200, x: [40, 560]}
+  - {type: person, name: p, hip: [110, 385], face: right, mood: think, scale: 0.8, feet: {l: [92, 466], r: [128, 466]}, scarf: red}
+  - {type: arrow, pts: [[200, 320], [380, 230]], col: red, w: 5}

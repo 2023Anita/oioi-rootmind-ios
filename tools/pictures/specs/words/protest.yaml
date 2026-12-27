@@ -1,0 +1,11 @@
+id: protest
+kind: word
+root: test
+chain: 向前站出来作证 → 公开说不 → 抗议
+idea: 一群学生举着旗站出来，带头的人大声喊
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 60]]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: shout, hands: {r: [260, 200], l: [150, 380]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: flag, at: [290, 160], scale: 0.9}
+  - {type: crowd, at: [400, 400], scale: 1.4, n: 3, rows: 2}
+  - {type: bold_arrow, pts: [[60, 160], [150, 160]], width: 18, col: red}

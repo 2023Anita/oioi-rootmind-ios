@@ -1,0 +1,13 @@
+id: interpretation
+kind: word
+chain: 同一幅画，三人各说各的意思 → 解释；诠释
+idea: 一幅画前站着三个人，各自头上冒出不同的想法气泡
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [300, 230], scale: 1.4}
+  - {type: person, name: a, hip: [130, 380], face: right, mood: think, scale: 0.75, feet: {l: [115, 466], r: [145, 466]}}
+  - {type: person, name: b, hip: [470, 380], face: left, mood: think, scale: 0.75, feet: {l: [455, 466], r: [485, 466]}, scarf: red}
+  - {type: bubble, at: [100, 160], rx: 50, ry: 36, kind: thought, tail: [125, 270], fill: gold, dots: [[100, 160]]}
+  - {type: heart, at: [100, 160], r: 16}
+  - {type: bubble, at: [500, 160], rx: 50, ry: 36, kind: thought, tail: [475, 270], fill: sky}
+  - {type: star, at: [500, 160], r: 16, col: gold}

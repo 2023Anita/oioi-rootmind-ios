@@ -1,0 +1,10 @@
+id: jar
+kind: word
+chain: 大肚小口的陶罐 → 罐子
+idea: 几只大肚陶罐半埋在地里，一只罐口露出油光
+items:
+  - {type: poly, pts: [[40, 380], [560, 380], [560, 540], [40, 540]], fill: gold}
+  - {type: pot, at: [180, 360], scale: 1.6}
+  - {type: pot, at: [400, 370], scale: 1.3, col: gold}
+  - {type: line, pts: [[60, 400], [540, 400]], w: 4}
+  - {type: drops, pts: [[400, 290]], scale: 0.3, col: gold}

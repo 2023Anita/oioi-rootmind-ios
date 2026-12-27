@@ -1,0 +1,11 @@
+id: architect
+kind: word
+root: arch
+chain: 首席建造者 → 设计房子的人 → 建筑师
+idea: 红围巾的人举着图纸，指着身后搭起的房子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: house, at: [420, 470], scale: 1.6}
+  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [230, 270], l: [230, 300]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
+  - {type: paper, at: [255, 280], scale: 0.8}
+  - {type: square_tool, at: [90, 280], scale: 0.5}

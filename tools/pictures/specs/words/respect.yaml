@@ -1,0 +1,11 @@
+id: respect
+kind: word
+root: spect
+chain: 一再回头看 → 尊重；方面
+idea: 年轻人回过身向拄拐杖的老人弯腰行礼
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [420, 40]]}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: calm, lean: 35, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {l: [230, 370], r: [250, 380]}, scarf: red}
+  - {type: person, name: o, hip: [420, 364], face: left, mood: happy, lean: -8, feet: {l: [402.0, 466], r: [438.0, 466]}, hands: {l: [370, 360]}, beard: true}
+  - {type: cane, at: [370, 360], to: [360, 466]}
+  - {type: bold_arrow, pts: [[200, 140], [300, 110], [360, 160]], width: 14, col: red}

@@ -1,0 +1,14 @@
+id: fiction
+kind: word
+root: fig
+chain: 捏造出来的 → 编的故事 → 小说；虚构
+idea: 人在桌前写书，想法泡里一条鱼在天上飞、月亮挂着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [180, 410], scale: 1.0}
+  - {type: person, hip: [186, 380], face: right, mood: think, hands: {r: [300, 320], l: [290, 330]}, feet: {l: [250, 466], r: [266, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: box, at: [280, 330], size: [160, 20], depth: 10, faces: {front: gold, top: gold}}
+  - {type: book, at: [330, 316], scale: 0.6}
+  - {type: bubble, at: [380, 150], rx: 110, ry: 70, kind: thought, fill: gold, tail: [260, 220]}
+  - {type: fish, at: [360, 160], scale: 0.8}
+  - {type: moon, at: [440, 130], scale: 0.4}

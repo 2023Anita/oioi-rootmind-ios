@@ -1,0 +1,12 @@
+id: disguise
+kind: word
+chain: 飞蛾装成一片枯叶 → 伪装；掩饰
+idea: 树干上贴着一片枯叶模样的蛾子，鸟在旁边找不到
+items:
+  - {type: poly, pts: [[160, 40], [240, 40], [240, 560], [160, 560]], fill: gold, opacity: 0.45}
+  - {type: b98_leaf, at: [250, 300], scale: 1.4, col: gold}
+  - {type: line, pts: [[240, 252], [230, 232]], w: 2}
+  - {type: line, pts: [[256, 252], [262, 232]], w: 2}
+  - {type: b98_pigeon, at: [450, 260], scale: 1.2, flip: true}
+  - {type: bubble, at: [470, 140], rx: 50, ry: 36, kind: thought, tail: [460, 220]}
+  - {type: magnifier, at: [470, 140], scale: 0.4}

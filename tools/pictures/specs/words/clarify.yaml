@@ -1,0 +1,11 @@
+id: clarify
+kind: word
+root: clar
+chain: 使清楚 → 澄清；阐明
+idea: 浑水倒进筛子，流到下面变成清水
+items:
+  - {type: jug, at: [160, 180], scale: 0.9, level: 0.6, ang: -40}
+  - {type: wash, pts: [[140, 160], [200, 160], [200, 220], [140, 220]], col: gold, opacity: 0.6}
+  - {type: sieve, at: [300, 290], scale: 1.2}
+  - {type: dashes, pts: [[300, 320], [300, 380]], w: 3, head: 12}
+  - {type: jug, at: [300, 450], level: 0.7}

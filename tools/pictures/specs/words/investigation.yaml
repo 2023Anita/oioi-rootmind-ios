@@ -1,0 +1,11 @@
+id: investigation
+kind: word
+root: vestig
+chain: 循着脚印走进去查 → 调查
+idea: 警察拿着放大镜沿着地上的脚印一路找进一间屋子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: footprints, pts: [[220, 460], [440, 460]], n: 4, scale: 0.5, gap: 8}
+  - {type: door, at: [450, 190], size: [110, 270], open: 0.5}
+  - {type: person, name: p, hip: [150, 356], lean: 20, face: right, mood: think, hands: {r: [230, 400]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red, hat: ink}
+  - {type: magnifier, at: [250, 420], scale: 0.8}

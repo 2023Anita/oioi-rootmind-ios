@@ -1,0 +1,11 @@
+id: coordinate
+kind: word
+root: ord
+chain: 排在同一顺序 → 步调一致 → 协调
+idea: 两个人迈着一样的步子抬着一根杆，脚下虚线对齐
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: calm, hands: {r: [220, 280]}, feet: {l: [150, 466], r: [220, 466]}, scarf: red}
+  - {type: person, name: q, hip: [400, 364], face: right, mood: calm, hands: {r: [440, 280]}, feet: {l: [370, 466], r: [440, 466]}}
+  - {type: line, pts: [[200, 280], [460, 280]], w: 6}
+  - {type: dashes, pts: [[150, 500], [440, 500]], w: 3}

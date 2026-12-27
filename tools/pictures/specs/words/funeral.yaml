@@ -1,0 +1,11 @@
+id: funeral
+kind: word
+chain: 大家穿黑衣为逝者送别 → 葬礼
+idea: 墓碑前放着鲜花，几个人低着头站着默哀
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tombstone, at: [420, 390], scale: 1.4}
+  - {type: flower, at: [360, 440], scale: 0.5}
+  - {type: person, name: a, hip: [120, 360], face: right, mood: sad, look: 20, feet: {l: [100, 466], r: [140, 466]}, dress: ink}
+  - {type: person, name: b, hip: [230, 360], face: right, mood: sad, look: 20, feet: {l: [210, 466], r: [250, 466]}, scarf: red}
+  - {type: cloud, at: [300, 100], scale: 0.9, dark: true}

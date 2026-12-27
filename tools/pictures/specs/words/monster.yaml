@@ -1,0 +1,10 @@
+id: monster
+kind: word
+root: mon
+chain: 警示 → 吓人的东西 → 怪物
+idea: 一个巨大的影子怪兽（大狼形）张着嘴，小人吓得往后退
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[350, 120]]}
+  - {type: wolf, at: [390, 330], scale: 3.0}
+  - {type: person, name: p, hip: [90, 406], face: left, mood: surprise, scale: 0.6, lean: -15, hands: {l: [80, 330], r: [140, 330]}, feet: {l: [77, 466], r: [103, 466]}, scarf: red}
+  - {type: motion, at: [160, 380], ang: 0, n: 3, len: 30, gap: 14}

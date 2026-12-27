@@ -1,0 +1,14 @@
+id: concept
+kind: word
+root: cept
+chain: 把零散的抓到一起 → 脑中形成的想法 → 概念
+idea: 几块零碎被抓拢到头脑里，聚成一个亮着的灯泡
+items:
+  - {type: profile_head, at: [200, 340], scale: 1.3}
+  - {type: bulb, at: [220, 230], scale: 0.8, 'on': true}
+  - {type: box, at: [450, 120], size: [40, 40], depth: 10}
+  - {type: ball, at: [500, 300], r: 18, col: red}
+  - {type: star, at: [430, 450], r: 18, col: gold}
+  - {type: bold_arrow, pts: [[440, 170], [300, 220]], width: 10, col: red}
+  - {type: bold_arrow, pts: [[480, 300], [320, 260]], width: 10, col: red}
+  - {type: bold_arrow, pts: [[420, 420], [320, 300]], width: 10, col: red}

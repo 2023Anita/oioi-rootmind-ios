@@ -1,0 +1,15 @@
+id: manufacture
+kind: word
+root: fac
+chain: 用手做 → 成批做出来 → 制造
+idea: 工人在台前组装，传送带上一排一样的箱子往外送
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45]]}
+  - {type: person, hip: [150, 360], face: right, mood: strain, hands: {l: [220, 330], r: [230, 320]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: gear, at: [260, 260], scale: 0.8}
+  - {type: line, pts: [[210, 380], [540, 380]], w: 5}
+  - {type: box, at: [240, 340], size: [46, 40], depth: 10, faces: {front: gold, top: gold}}
+  - {type: box, at: [320, 340], size: [46, 40], depth: 10, faces: {front: gold, top: gold}}
+  - {type: box, at: [400, 340], size: [46, 40], depth: 10, faces: {front: gold, top: gold}}
+  - {type: box, at: [480, 340], size: [46, 40], depth: 10, faces: {front: gold, top: gold}}
+  - {type: bold_arrow, pts: [[300, 430], [500, 430]], width: 14, col: red}

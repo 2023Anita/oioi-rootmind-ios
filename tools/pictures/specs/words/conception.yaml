@@ -1,0 +1,10 @@
+id: conception
+kind: word
+root: cept
+chain: 合拢抓住 → 心里怀上一个想法 → 构想；受孕
+idea: 两只手合拢捧着一颗正在发芽的种子
+items:
+  - {type: hand, at: [210, 380], scale: 1.2, ang: 50, curl: 0.4}
+  - {type: hand, at: [390, 380], scale: 1.2, ang: -50, flip: true, curl: 0.4}
+  - {type: sprout, at: [300, 250], scale: 0.9, stage: 1}
+  - {type: star, at: [300, 180], r: 18, col: gold}

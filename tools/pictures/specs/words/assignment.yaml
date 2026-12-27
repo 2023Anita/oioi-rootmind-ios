@@ -1,0 +1,14 @@
+id: assignment
+kind: word
+root: sign
+chain: 分给你的活 → 任务；作业
+idea: 书桌上摊着本子和笔，一张纸上插着红色小旗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[100, 380], [500, 380]], w: 7, col: ink}
+  - {type: line, pts: [[116, 382], [116, 468]], w: 5, col: ink}
+  - {type: line, pts: [[484, 382], [484, 468]], w: 5, col: ink}
+  - {type: book, at: [220, 350], scale: 0.9}
+  - {type: paper, at: [380, 340], scale: 0.8, lines: 4, ang: -80}
+  - {type: pen, at: [300, 340], scale: 0.6, ang: 40}
+  - {type: flag, at: [420, 300], scale: 0.5}

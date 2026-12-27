@@ -1,0 +1,16 @@
+id: contribution
+kind: word
+root: tribut
+chain: 大家一起给出 → 贡献
+idea: 几个人各自把一块砖放进中间的同一个筐里，红箭头向中间
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[100, 30], [300, 60], [500, 30]]}
+  - {type: bowl, at: [300, 430], scale: 1.6}
+  - {type: person, name: a, hip: [110, 373], face: right, mood: happy, scale: 0.85, hands: {r: [200, 330]}, feet: {l: [91, 466], r: [129, 466]}}
+  - {type: person, name: b, hip: [490, 373], face: left, mood: happy, scale: 0.85, hands: {l: [400, 330]}, feet: {l: [471, 466], r: [509, 466]}, scarf: red}
+  - {type: ball, at: [210, 320], r: 16, col: gold}
+  - {type: ball, at: [390, 320], r: 16, col: red}
+  - {type: dashes, pts: [[220, 320], [270, 380]], w: 3, head: 10, col: red}
+  - {type: dashes, pts: [[380, 320], [330, 380]], w: 3, head: 10, col: red}
+  - {type: ball, at: [300, 280], r: 16, col: sky}
+  - {type: dashes, pts: [[300, 300], [300, 380]], w: 3, head: 10, col: red}

@@ -1,0 +1,11 @@
+id: factor
+kind: word
+root: fac
+chain: 起作用的东西 → 导致结果的一环 → 因素
+idea: 三个咬合的齿轮带动一个灯泡亮起，其中一个齿轮是红色
+items:
+  - {type: gear, at: [160, 340], scale: 1.6}
+  - {type: gear, at: [272, 288], scale: 1.2, col: red}
+  - {type: gear, at: [385, 340], scale: 1.6}
+  - {type: line, pts: [[440, 300], [470, 230]], w: 4}
+  - {type: bulb, at: [490, 170], scale: 0.8, 'on': true}

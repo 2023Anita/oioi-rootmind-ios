@@ -1,0 +1,11 @@
+id: occur
+kind: word
+root: cur
+chain: 冲到眼前来 → 发生；出现
+idea: 人走着走着，前面突然劈下一道闪电
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 358], lean: -10, face: right, mood: surprise, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
+  - {type: cloud, at: [380, 120], scale: 1.2, dark: true}
+  - {type: bolt, at: [380, 300], scale: 1.2}
+  - {type: effort, at: [380, 450], r: 50, angles: [-160, -120, -60, -20], len: 16, col: red}

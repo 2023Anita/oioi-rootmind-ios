@@ -1,0 +1,14 @@
+id: private
+kind: word
+root: priv
+chain: 属于个人的 → 围起来不让进 → 私人的
+idea: 人站在围栏里自己的小屋前，围栏外的人进不来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: house, at: [330, 470], scale: 1.2}
+  - {type: fence, at: [200, 430], scale: 0.9}
+  - {type: fence, at: [460, 430], scale: 0.9}
+  - {type: person, name: p, hip: [240, 364], face: right, mood: calm, feet: {l: [222.0, 466], r: [258.0, 466]}, scarf: red}
+  - {type: person, name: b, hip: [90, 385], face: right, mood: surprise, scale: 0.8, feet: {l: [75.6, 466], r: [104.4, 466]}}
+  - {type: line, pts: [[132, 312], [168, 348]], w: 7, col: red}
+  - {type: line, pts: [[168, 312], [132, 348]], w: 7, col: red}

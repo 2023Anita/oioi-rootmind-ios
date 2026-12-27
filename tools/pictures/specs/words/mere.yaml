@@ -1,0 +1,10 @@
+id: mere
+kind: word
+chain: 才一眨眼，光就到了 → 仅仅的
+idea: 月亮到地球一条短短的光线，旁边一个几乎没漏的小沙漏
+items:
+  - {type: moon, at: [130, 150], scale: 1.0}
+  - {type: globe, at: [450, 420], scale: 1.2}
+  - {type: dashes, pts: [[170, 190], [390, 370]], w: 3, head: 14, col: gold}
+  - {type: hourglass, at: [150, 420], scale: 0.8, top: 0.9}
+  - {type: ringshape, at: [380, 140], r: 12, fill: red}

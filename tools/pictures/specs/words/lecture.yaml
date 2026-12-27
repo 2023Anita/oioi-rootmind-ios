@@ -1,0 +1,11 @@
+id: lecture
+kind: word
+root: lect
+chain: 读出来 → 照书讲给大家听 → 讲座；讲课
+idea: 老师捧书朗读，声波传向下面的听众
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {r: [240, 300], l: [230, 310]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: book, at: [250, 300], scale: 0.7}
+  - {type: sound, at: [280, 240], ang: 10, span: 60, n: 3, r0: 26, step: 20}
+  - {type: crowd, at: [430, 430], scale: 2.0, n: 3, rows: 2}

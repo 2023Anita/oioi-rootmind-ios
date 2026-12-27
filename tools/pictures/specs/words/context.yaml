@@ -1,0 +1,9 @@
+id: context
+kind: word
+root: text
+chain: 前后编织在一起 → 上下文 → 背景
+idea: 一块织布中间一格是红色，周围的经纬线把它包住
+items:
+  - {type: weave, at: [300, 300], scale: 2.6, n: 7}
+  - {type: poly, pts: [[270, 270], [330, 270], [330, 330], [270, 330]], fill: red, opacity: 0.7}
+  - {type: magnifier, at: [420, 410], scale: 1.2}

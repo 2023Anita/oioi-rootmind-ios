@@ -1,0 +1,11 @@
+id: chew
+kind: word
+chain: 上下牙一磨一嚼 → 咀嚼
+idea: 一头牛嘴里嚼着青草，嘴边有上下动的小线条
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ox, at: [260, 380], scale: 2.4}
+  - {type: grass, at: [470, 400], n: 3, gap: 10, h: 30}
+  - {type: motion, at: [470, 330], ang: -90, n: 2, len: 20, gap: 12}
+  - {type: motion, at: [470, 370], ang: 90, n: 2, len: 20, gap: 12}
+  - {type: grass, at: [120, 465], n: 5}

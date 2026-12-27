@@ -1,0 +1,14 @@
+id: vacuum
+kind: word
+root: vac
+chain: 空空的 → 什么都没有 → 真空
+idea: 罩子里的空气被抽光，里面的铃怎么敲都没有声音
+items:
+  - {type: poly, pts: [[180, 160], [420, 160], [440, 440], [160, 440]], fill: sky, opacity: 0.15}
+  - {type: line, pts: [[180, 160], [420, 160], [440, 440], [160, 440], [180, 160]], w: 4}
+  - {type: bell, at: [300, 300]}
+  - {type: sound, at: [300, 300], ang: 0, span: 60, n: 2, r0: 60, step: 20}
+  - {type: line, pts: [[380, 220], [420, 260]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[420, 220], [380, 260]], w: 8, col: red, smooth: false}
+  - {type: arrow, pts: [[300, 150], [300, 80]], col: red, w: 5}
+  - {type: ground, y: 440, x: [120, 480], shadows: []}

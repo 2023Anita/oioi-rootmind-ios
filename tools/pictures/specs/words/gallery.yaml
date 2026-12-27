@@ -1,0 +1,10 @@
+id: gallery
+kind: word
+chain: 墙上一幅幅画供人观看 → 美术馆；画廊
+idea: 一面墙挂着三个画框，一个人背着手在看
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [140, 230], scale: 1.0}
+  - {type: easel, at: [300, 210], scale: 1.1}
+  - {type: easel, at: [460, 230], scale: 1.0}
+  - {type: person, name: p, hip: [300, 400], face: back, mood: calm, scale: 0.7, feet: {l: [285, 466], r: [315, 466]}, scarf: red}

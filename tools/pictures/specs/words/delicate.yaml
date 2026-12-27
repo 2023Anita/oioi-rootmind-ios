@@ -1,0 +1,10 @@
+id: delicate
+kind: word
+chain: 蝴蝶翅膀薄得一碰就坏 → 精致的；脆弱的
+idea: 一只花纹精美的蝴蝶停在花上，一根手指小心翼翼地靠近，又停住
+items:
+  - {type: flower, at: [260, 400], scale: 1.6}
+  - {type: b97_butterfly, at: [270, 250], scale: 1.8}
+  - {type: hand, at: [480, 230], scale: 0.9, ang: -90, flip: true, curl: 0.5}
+  - {type: line, pts: [[380, 200], [400, 260]], w: 5, col: red}
+  - {type: line, pts: [[400, 200], [380, 260]], w: 5, col: red}

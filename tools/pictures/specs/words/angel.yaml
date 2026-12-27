@@ -1,0 +1,10 @@
+id: angel
+kind: word
+chain: 你跌倒时伸手扶起你的人 → 天使；好人
+idea: 一个人弯腰伸手把摔倒的人拉起来，头上一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: f, hip: [200, 440], lean: -40, face: right, mood: sad, scale: 0.85, hands: {r: [300, 350]}, feet: {l: [100, 466], r: [140, 466]}}
+  - {type: person, name: h, hip: [370, 356], lean: -15, face: left, mood: happy, hands: {l: [305, 350], r: [400, 400]}, feet: {l: [350, 466], r: [400, 466]}, scarf: red}
+  - {type: heart, at: [370, 140], r: 28}
+  - {type: bold_arrow, pts: [[120, 300], [120, 200]], width: 14, col: red}

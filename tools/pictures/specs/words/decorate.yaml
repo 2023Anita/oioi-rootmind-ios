@@ -1,0 +1,14 @@
+id: decorate
+kind: word
+root: dec
+chain: 让它好看 → 装饰
+idea: 人站在梯子上，把一串彩旗挂到房檐上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [330, 470], scale: 2.0}
+  - {type: ladder, at: [150, 330], h: 260}
+  - {type: person, name: p, hip: [160, 252], face: right, mood: calm, scale: 0.7, hands: {r: [220, 200]}, feet: {l: [142, 326], r: [178, 326]}, scarf: red}
+  - {type: line, pts: [[210, 200], [330, 260], [460, 200]], w: 3}
+  - {type: poly, pts: [[240, 210], [260, 212], [250, 236]], fill: red}
+  - {type: poly, pts: [[300, 240], [320, 242], [310, 266]], fill: gold}
+  - {type: poly, pts: [[380, 240], [400, 236], [392, 260]], fill: red}

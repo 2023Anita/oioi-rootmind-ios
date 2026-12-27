@@ -1,0 +1,13 @@
+id: spontaneous
+kind: word
+chain: 歌手一出场，大家不约而同鼓掌 → 自发的；即兴的
+idea: 台上歌手刚出现，台下观众同时举起双手欢呼
+items:
+  - {type: poly, pts: [[180, 260], [420, 260], [420, 280], [180, 280]], fill: gold}
+  - {type: person, name: p, hip: [300, 175], face: front, mood: happy, scale: 0.8, hands: {l: [250, 160], r: [350, 160]}, feet: {l: [282.4, 260], r: [317.6, 260]}, scarf: red}
+  - {type: crowd, at: [300, 450], scale: 1.6, n: 6, rows: 1, gap: 68, happy: true}
+  - {type: effort, at: [100, 390], r: 30, angles: [-120, -60], len: 14}
+  - {type: effort, at: [200, 390], r: 30, angles: [-120, -60], len: 14}
+  - {type: effort, at: [300, 390], r: 30, angles: [-120, -60], len: 14}
+  - {type: effort, at: [400, 390], r: 30, angles: [-120, -60], len: 14}
+  - {type: effort, at: [500, 390], r: 30, angles: [-120, -60], len: 14}

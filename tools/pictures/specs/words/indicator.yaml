@@ -1,0 +1,10 @@
+id: indicator
+kind: word
+root: dict
+chain: 指示的东西 → 指标；指示器
+idea: 仪表盘上的指针指向红区
+items:
+  - {type: ringshape, at: [300, 330], r: 170, fill: gold}
+  - {type: line, pts: [[300, 330], [420, 230]], w: 8, col: red}
+  - {type: ball, at: [300, 330], r: 14, col: ink}
+  - {type: wash, pts: [[400, 200], [460, 250], [470, 300], [430, 280]], col: red, opacity: 0.6}

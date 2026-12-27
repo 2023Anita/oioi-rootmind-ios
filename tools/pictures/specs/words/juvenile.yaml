@@ -1,0 +1,15 @@
+id: juvenile
+kind: word
+chain: 小鱼躲在树根间慢慢长大 → 幼年的；青少年的
+idea: 红树林的根泡在水里，几条小鱼藏在根缝中，一条大鱼在外
+items:
+  - {type: water, y: 250, x: [40, 560], rows: 2, col: sky}
+  - {type: wash, pts: [[40, 240], [560, 240], [560, 540], [40, 540]], col: sky, opacity: 0.2}
+  - {type: tree, at: [260, 130], scale: 1.4, roots: false}
+  - {type: line, pts: [[250, 200], [200, 300], [170, 450]], w: 5}
+  - {type: line, pts: [[260, 200], [260, 460]], w: 5}
+  - {type: line, pts: [[270, 200], [330, 300], [360, 450]], w: 5}
+  - {type: fish, at: [220, 380], scale: 0.4}
+  - {type: fish, at: [300, 420], scale: 0.35}
+  - {type: fish, at: [310, 330], scale: 0.35}
+  - {type: fish, at: [470, 430], col: gold}

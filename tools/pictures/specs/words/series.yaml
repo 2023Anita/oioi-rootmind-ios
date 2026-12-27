@@ -1,0 +1,14 @@
+id: series
+kind: word
+root: sert
+chain: 连成一串 → 系列
+idea: 一根线上串着一颗颗一样的珠子，排得整整齐齐
+items:
+  - {type: thread, pts: [[60, 300], [540, 300]]}
+  - {type: ball, at: [110, 300], r: 24, col: gold}
+  - {type: ball, at: [180, 300], r: 24, col: gold}
+  - {type: ball, at: [250, 300], r: 24, col: red}
+  - {type: ball, at: [320, 300], r: 24, col: gold}
+  - {type: ball, at: [390, 300], r: 24, col: gold}
+  - {type: ball, at: [460, 300], r: 24, col: red}
+  - {type: arrow, pts: [[200, 400], [400, 400]], col: red, w: 5}

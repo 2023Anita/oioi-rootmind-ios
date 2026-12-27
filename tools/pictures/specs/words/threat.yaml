@@ -1,0 +1,11 @@
+id: threat
+kind: word
+chain: 随时可能伤害你 → 威胁
+idea: 海鸟正要啄一块漂在海上的塑料，红色警示
+items:
+  - {type: wash, pts: [[66, 360], [534, 360], [534, 500], [66, 500]], col: sky, opacity: 0.35}
+  - {type: water, y: 380, x: [85, 515], rows: 3, col: sky}
+  - {type: bird, at: [260, 200], scale: 1.6}
+  - {type: poly, pts: [[320, 360], [380, 350], [390, 372], [330, 380]], fill: paper}
+  - {type: dashes, pts: [[270, 230], [350, 350]], w: 3, head: 10, col: red}
+  - {type: effort, at: [355, 365], r: 30, angles: [-150, -90, -30], len: 14, col: red}

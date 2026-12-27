@@ -1,0 +1,11 @@
+id: spectacular
+kind: word
+root: spect
+chain: 值得一看 → 壮观的
+idea: 城市上空绽开大朵烟花，下面的人仰头看呆了
+items:
+  - {type: city, at: [300, 400]}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: effort, at: [200, 150], r: 60, angles: [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330], len: 30, col: red}
+  - {type: effort, at: [400, 120], r: 50, angles: [15, 45, 75, 105, 135, 165, 195, 225, 255, 285, 315, 345], len: 26, col: gold}
+  - {type: crowd, at: [300, 436], scale: 0.9, n: 5, rows: 1, gap: 80}

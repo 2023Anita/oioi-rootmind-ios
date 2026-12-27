@@ -1,0 +1,12 @@
+id: appreciate
+kind: word
+root: preci
+chain: 给它估个价 → 看出它的好 → 欣赏；感激
+idea: 人站在画架前手托下巴细看，画旁冒出闪光的星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [400, 50]]}
+  - {type: easel, at: [400, 340], scale: 1.4}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [230, 240], l: [150, 360]}, scarf: red}
+  - {type: star, at: [500, 180], r: 18, col: gold}
+  - {type: star, at: [300, 170], r: 12, col: gold}
+  - {type: bold_arrow, pts: [[240, 300], [310, 300]], width: 16, col: red}

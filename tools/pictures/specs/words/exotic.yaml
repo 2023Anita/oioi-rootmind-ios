@@ -1,0 +1,12 @@
+id: exotic
+kind: word
+chain: 从很远的地方运来 → 稀奇少见 → 异国的；奇异的
+idea: 一艘船从地球另一边沿虚线运来一盆奇特的大花，本地人好奇张望
+items:
+  - {type: globe, at: [110, 160], scale: 1.0}
+  - {type: dashes, pts: [[170, 180], [300, 120], [380, 220]], w: 3, head: 12, col: red}
+  - {type: boat, at: [400, 260], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flower, at: [300, 400], scale: 1.6}
+  - {type: pot, at: [300, 450], scale: 0.6}
+  - {type: person, name: p, hip: [470, 380], scale: 0.85, face: left, mood: surprise, hands: {l: [430, 320], r: [500, 390]}, feet: {l: [450, 468], r: [490, 468]}, scarf: red}

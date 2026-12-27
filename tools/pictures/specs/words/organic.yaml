@@ -1,0 +1,12 @@
+id: organic
+kind: word
+root: organ
+chain: 有器官的 → 有生命的 → 有机的
+idea: 一个篮子里装着沾着泥土的蔬菜和果子，旁边的嫩芽在长
+items:
+  - {type: ground, y: 460, x: [40, 560]}
+  - {type: pile, at: [250, 440], scale: 1.0, rows: 3}
+  - {type: ball, at: [200, 370], r: 24, col: red}
+  - {type: ball, at: [290, 360], r: 24, col: sage}
+  - {type: sprout, at: [440, 440], scale: 1.2, stage: 2}
+  - {type: sun, at: [470, 140], scale: 0.5}

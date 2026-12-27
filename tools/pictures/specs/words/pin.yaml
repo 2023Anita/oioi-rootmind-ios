@@ -1,0 +1,9 @@
+id: pin
+kind: word
+chain: 尖头针一扎 → 钉住 → 别针；钉住
+idea: 一张便条被一枚红头图钉钉在木板上，手指刚按下
+items:
+  - {type: poly, pts: [[80, 100], [520, 100], [520, 480], [80, 480]], fill: gold}
+  - {type: paper, at: [300, 300], scale: 1.6, ang: -5}
+  - {type: pin, at: [300, 170], scale: 0.6}
+  - {type: hand, at: [390, 120], scale: 0.8, ang: -120, flip: true, curl: 0.5}

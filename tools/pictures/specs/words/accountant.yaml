@@ -1,0 +1,13 @@
+id: accountant
+kind: word
+chain: 拿着算盘核对账本的人 → 会计
+idea: 戴眼镜的人坐在桌前打算盘、翻账本
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [200, 410], scale: 1.0}
+  - {type: person, name: p, hip: [206, 380], face: right, mood: think, hands: {r: [310, 330], l: [300, 335]}, feet: {l: [280, 466], r: [290, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: line, pts: [[260, 350], [520, 350]], w: 6}
+  - {type: line, pts: [[290, 350], [290, 470]], w: 4}
+  - {type: line, pts: [[500, 350], [500, 470]], w: 4}
+  - {type: abacus, at: [350, 320], scale: 0.7}
+  - {type: book, at: [450, 330], scale: 0.6}

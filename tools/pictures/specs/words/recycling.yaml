@@ -1,0 +1,13 @@
+id: recycling
+kind: word
+root: cycl
+chain: 转回去再用 → 回收利用
+idea: 人把旧报纸放进回收箱，三支箭头首尾相接
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 340], size: [160, 130], depth: 30, faces: {front: sage}}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [320, 320]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: paper, at: [330, 300], scale: 0.6}
+  - {type: bold_arrow, pts: [[340, 440], [380, 390]], width: 10, col: red}
+  - {type: bold_arrow, pts: [[410, 390], [440, 440]], width: 10, col: red}
+  - {type: bold_arrow, pts: [[420, 460], [360, 460]], width: 10, col: red}

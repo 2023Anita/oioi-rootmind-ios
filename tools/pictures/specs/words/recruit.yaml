@@ -1,0 +1,13 @@
+id: recruit
+kind: word
+root: cre
+chain: 重新长出新人手 → 招募；新成员
+idea: 人举旗招手，新来的人排着队加入
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [450, 358], face: left, mood: calm, hands: {l: [390, 200], r: [500, 300]}, feet: {l: [424, 466], r: [476, 466]}, scarf: red}
+  - {type: flag, at: [380, 180], scale: 0.6}
+  - {type: person, name: p, hip: [270, 386], face: right, mood: calm, scale: 0.75, feet: {l: [250, 466], r: [290, 466]}}
+  - {type: person, name: p, hip: [160, 386], face: right, mood: calm, scale: 0.75, feet: {l: [140, 466], r: [180, 466]}}
+  - {type: person, name: p, hip: [60, 403], face: right, mood: calm, scale: 0.6, feet: {l: [44, 466], r: [76, 466]}}
+  - {type: bold_arrow, pts: [[120, 160], [340, 160]], width: 12, col: red}

@@ -1,0 +1,12 @@
+id: embark
+kind: word
+chain: 踏上船板出发 → 上船；开始
+idea: 探险队员背着包沿着跳板走上一艘大船，远处是冰山
+items:
+  - {type: water, y: 430, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [380, 340], scale: 2.2}
+  - {type: ground, y: 430, x: [40, 160]}
+  - {type: line, pts: [[150, 430], [300, 350]], w: 6}
+  - {type: person, name: p, hip: [210, 300], lean: 10, face: right, mood: happy, hands: {r: [250, 330], l: [180, 330]}, feet: {l: [190, 405], r: [235, 385]}, scarf: red}
+  - {type: sack, at: [175, 250], scale: 0.5}
+  - {type: mountain, at: [530, 360], scale: 0.6, col: sky}

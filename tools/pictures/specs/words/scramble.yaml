@@ -1,0 +1,13 @@
+id: scramble
+kind: word
+chain: 大家一拥而上抢东西 → 争抢；攀爬
+idea: 货架上只剩一瓶水，几只手同时扑过去抢
+items:
+  - {type: line, pts: [[100, 300], [500, 300]], w: 6}
+  - {type: line, pts: [[100, 300], [100, 470]], w: 5}
+  - {type: line, pts: [[500, 300], [500, 470]], w: 5}
+  - {type: bottle, at: [300, 250], scale: 0.9}
+  - {type: hand, at: [180, 200], scale: 0.8, ang: 70}
+  - {type: hand, at: [420, 200], scale: 0.8, ang: -70, flip: true}
+  - {type: hand, at: [300, 90], scale: 0.8, ang: 180}
+  - {type: effort, at: [300, 250], r: 80, angles: [-160, -20, 200, 20], len: 14, col: red}

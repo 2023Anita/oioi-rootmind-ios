@@ -1,0 +1,11 @@
+id: ram
+kind: word
+chain: 公羊低头用角猛撞 → 公羊；猛撞
+idea: 两只长角的公羊头顶头猛撞在一起，中间冒出用力线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sheep, at: [190, 380], scale: 1.6}
+  - {type: sheep, at: [410, 380], scale: 1.6, flip: true}
+  - {type: line, pts: [[250, 340], [270, 320], [266, 345]], w: 5, col: gold}
+  - {type: line, pts: [[350, 340], [330, 320], [334, 345]], w: 5, col: gold}
+  - {type: effort, at: [300, 340], r: 30, angles: [-120, -90, -60], len: 14, col: red}

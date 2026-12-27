@@ -1,0 +1,10 @@
+id: sock
+kind: word
+chain: 套在脚上的布筒 → 袜子
+idea: 晾衣绳上挂着两只颜色不一样的袜子
+items:
+  - {type: line, pts: [[60, 140], [300, 170], [540, 140]], w: 3}
+  - {type: b97_sock, at: [220, 260], scale: 1.6, col: red}
+  - {type: b97_sock, at: [400, 260], scale: 1.6, col: sky}
+  - {type: pin, at: [205, 160], scale: 0.25}
+  - {type: pin, at: [390, 160], scale: 0.25}

@@ -1,0 +1,10 @@
+id: initiative
+kind: word
+root: it
+chain: 起头的能力 → 自己先走出来 → 主动性；倡议
+idea: 一群人站着犹豫，一个红围巾的人主动走到前面举手
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [390, 420], scale: 2.0, n: 4, rows: 1}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {l: [140, 400], r: [210, 170]}, feet: {l: [130, 466], r: [210, 460]}, scarf: red, lean: 10}
+  - {type: bold_arrow, pts: [[340, 280], [240, 270]], width: 16, col: red}

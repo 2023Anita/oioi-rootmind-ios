@@ -1,0 +1,10 @@
+id: substantial
+kind: word
+root: sist
+chain: 站在下面撑着的 → 很结实 → 大量的；实质的
+idea: 一根粗大的石柱稳稳撑着上面沉重的大石板
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: pillar, at: [300, 340], scale: 2.0}
+  - {type: box, at: [140, 150], size: [320, 50], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: bold_arrow, pts: [[500, 400], [500, 260]], width: 16, col: red}

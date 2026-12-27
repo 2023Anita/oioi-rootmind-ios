@@ -1,0 +1,13 @@
+id: league
+kind: word
+root: lig
+chain: 绑在一起的团体 → 联盟；联赛
+idea: 几面不同颜色的旗子用一根绳串起，中间一座奖杯
+items:
+  - {type: trophy, at: [300, 330], scale: 1.2}
+  - {type: rope, pts: [[80, 170], [300, 220], [520, 170]], thick: 4}
+  - {type: flag, at: [120, 200], scale: 0.6}
+  - {type: flag, at: [230, 230], scale: 0.6}
+  - {type: flag, at: [370, 230], scale: 0.6}
+  - {type: flag, at: [480, 200], scale: 0.6}
+  - {type: line, pts: [[150, 470], [450, 470]], w: 4}

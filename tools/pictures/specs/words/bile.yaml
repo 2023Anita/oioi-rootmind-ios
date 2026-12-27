@@ -1,0 +1,13 @@
+id: bile
+kind: word
+chain: 肝流出的苦绿汁把油打散 → 胆汁；坏脾气
+idea: 大块红棕色的肝，下面绿色汁液滴下，把大油滴打碎成小油珠
+items:
+  - {type: poly, pts: [[140, 150], [460, 130], [430, 230], [300, 280], [180, 250]], fill: red}
+  - {type: drops, pts: [[300, 320], [300, 370]], scale: 0.35, col: sage}
+  - {type: ball, at: [200, 450], r: 40, col: gold}
+  - {type: bold_arrow, pts: [[270, 450], [330, 450]], width: 14, col: red}
+  - {type: ball, at: [380, 430], r: 14, col: gold}
+  - {type: ball, at: [420, 470], r: 12, col: gold}
+  - {type: ball, at: [460, 425], r: 14, col: gold}
+  - {type: ball, at: [500, 470], r: 10, col: gold}

@@ -1,0 +1,10 @@
+id: premise
+kind: word
+root: mit
+chain: 预先放出的话 → 先摆好的基础 → 前提
+idea: 先放下一块红色地基石，上面才盖起房子，红箭头指着地基
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[180, 410], [420, 410], [420, 466], [180, 466]], fill: red, opacity: 0.6}
+  - {type: house, at: [300, 410], scale: 1.4}
+  - {type: arrow, pts: [[520, 300], [440, 420]], col: red, w: 5}

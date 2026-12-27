@@ -1,0 +1,11 @@
+id: patient
+kind: word
+root: pati
+chain: 忍受病痛的人 → 病人 / 能忍的 → 耐心的
+idea: 病人躺在床上，额头一块冰袋，乌云在他头上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: bed, at: [300, 412], scale: 1.6}
+  - {type: person, name: p, hip: [380, 352], face: right, mood: sad, lean: -90, feet: {l: [190, 372], r: [190, 362]}, scarf: red}
+  - {type: cloud, at: [300, 150], scale: 0.8, dark: true}
+  - {type: thermometer, at: [470, 240], scale: 0.6, level: 0.8}

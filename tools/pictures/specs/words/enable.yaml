@@ -1,0 +1,11 @@
+id: enable
+kind: word
+chain: 给你一样东西让你能做 → 使能够
+idea: 卫星在天上发信号，海上的船就知道了自己的位置
+items:
+  - {type: wash, pts: [[66, 400], [534, 400], [534, 500], [66, 500]], col: sky, opacity: 0.35}
+  - {type: poly, pts: [[120, 120], [180, 120], [180, 160], [120, 160]], fill: gold}
+  - {type: line, pts: [[80, 140], [220, 140]], w: 4}
+  - {type: sound, at: [150, 170], ang: 60, span: 40, n: 3, r0: 20, step: 24}
+  - {type: boat, at: [400, 380], scale: 1.2}
+  - {type: pin, at: [400, 250], scale: 0.8}

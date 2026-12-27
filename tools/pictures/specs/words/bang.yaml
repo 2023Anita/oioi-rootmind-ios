@@ -1,0 +1,10 @@
+id: bang
+kind: word
+chain: 嘭地一声炸开 → 巨响；猛撞
+idea: 中间一团炸开的火花，声波一圈圈往外扩散
+items:
+  - {type: star, at: [300, 300], r: 60, col: red}
+  - {type: effort, at: [300, 300], r: 90, angles: [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330], len: 36, col: gold}
+  - {type: orbit, at: [300, 300], rx: 190, ry: 190, a0: 0, a1: 360}
+  - {type: orbit, at: [300, 300], rx: 240, ry: 240, a0: 20, a1: 160}
+  - {type: orbit, at: [300, 300], rx: 240, ry: 240, a0: 200, a1: 340}

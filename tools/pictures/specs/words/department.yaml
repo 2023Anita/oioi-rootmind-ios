@@ -1,0 +1,13 @@
+id: department
+kind: word
+root: part
+chain: 分出去的一部分 → 部门；系
+idea: 一座大楼被分成几格，其中一格亮着灯，里面有人在办公
+items:
+  - {type: poly, pts: [[120, 130], [480, 130], [480, 470], [120, 470]], fill: gold, opacity: 0.4}
+  - {type: line, pts: [[120, 130], [480, 130], [480, 470], [120, 470], [120, 130]], w: 4, smooth: false}
+  - {type: line, pts: [[120, 300], [480, 300]], w: 3}
+  - {type: line, pts: [[300, 130], [300, 470]], w: 3}
+  - {type: poly, pts: [[300, 300], [480, 300], [480, 470], [300, 470]], fill: red, opacity: 0.35}
+  - {type: person, name: p, hip: [390, 413], face: front, mood: calm, scale: 0.5, feet: {l: [379, 462], r: [401, 462]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}

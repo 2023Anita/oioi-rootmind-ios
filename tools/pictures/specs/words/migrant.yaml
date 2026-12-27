@@ -1,0 +1,12 @@
+id: migrant
+kind: word
+root: migr
+chain: 迁来迁去的人 → 流动工人；移民
+idea: 背着麻袋的人在两座房子之间的路上走，脚下一串脚印
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: house, at: [90, 470], scale: 0.8}
+  - {type: house, at: [510, 470], scale: 0.8}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: calm, lean: 15, hands: {l: [280, 250], r: [290, 250]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: sack, at: [270, 240], scale: 0.8}
+  - {type: footprints, pts: [[160, 462], [250, 462]], n: 4, scale: 0.5}

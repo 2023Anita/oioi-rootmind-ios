@@ -1,0 +1,13 @@
+id: during
+kind: word
+root: dur
+chain: 持续着的那段 → 在…期间
+idea: 一条时间带上标出一段，那段里人在月下睡觉
+items:
+  - {type: line, pts: [[60, 420], [540, 420]], w: 5}
+  - {type: line, pts: [[200, 400], [200, 440]], w: 6, col: red}
+  - {type: line, pts: [[420, 400], [420, 440]], w: 6, col: red}
+  - {type: bold_arrow, pts: [[210, 470], [410, 470]], width: 10, col: red}
+  - {type: moon, at: [310, 120], scale: 0.6}
+  - {type: bed, at: [310, 360], scale: 1.2}
+  - {type: person, name: p, hip: [320, 345], lean: 90, face: right, mood: sleep, scale: 0.5, feet: {l: [250, 350], r: [250, 356]}}

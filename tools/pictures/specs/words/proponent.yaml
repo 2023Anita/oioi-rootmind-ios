@@ -1,0 +1,11 @@
+id: proponent
+kind: word
+root: pos
+chain: 往前推的人 → 支持者；提倡者
+idea: 人弓身推着插旗的小车往前走，红箭头向前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[190, 40], [360, 70]]}
+  - {type: cart, at: [300, 380], size: [120, 70], col: gold}
+  - {type: flag, at: [380, 300], scale: 0.8}
+  - {type: person, name: p, hip: [190, 364], face: right, mood: strain, lean: 30, feet: {l: [130, 466], r: [214, 466]}, hands: {l: [290, 380], r: [296, 390]}, scarf: red}
+  - {type: bold_arrow, pts: [[330, 140], [500, 140]], width: 20, col: red}

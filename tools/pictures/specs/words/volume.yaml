@@ -1,0 +1,11 @@
+id: volume
+kind: word
+root: volv
+chain: 一卷书 → 有大小的一卷 → 体积；音量；卷
+idea: 一卷卷书立在一起，旁边量杯装着水显示体积
+items:
+  - {type: scroll, at: [150, 300], scale: 1.4, ang: 90}
+  - {type: book, at: [290, 330], scale: 0.9}
+  - {type: jug, at: [450, 330], scale: 1.2, level: 0.6}
+  - {type: arrow, pts: [[520, 380], [520, 260]], col: red, w: 5}
+  - {type: ground, y: 470, x: [60, 540], shadows: []}

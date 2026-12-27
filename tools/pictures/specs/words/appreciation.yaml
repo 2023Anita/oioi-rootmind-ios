@@ -1,0 +1,12 @@
+id: appreciation
+kind: word
+root: preci
+chain: 看出它值钱 → 价值往上涨 → 欣赏；升值
+idea: 价签旁的钱币一摞摞变高，红箭头向上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: coin, at: [180, 450], scale: 0.8, stack: 2}
+  - {type: coin, at: [300, 450], scale: 0.8, stack: 4}
+  - {type: coin, at: [420, 450], scale: 0.8, stack: 7}
+  - {type: tag, at: [160, 200], scale: 0.8}
+  - {type: bold_arrow, pts: [[200, 380], [330, 300], [480, 160]], width: 20, col: red}

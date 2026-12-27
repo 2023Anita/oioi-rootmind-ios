@@ -1,0 +1,16 @@
+id: admiration
+kind: word
+root: mir
+chain: 对着惊叹 → 佩服之情 → 钦佩
+idea: 一群人仰头望着台上的冠军，头上飘着心和星
+items:
+  - {type: poly, pts: [[220, 320], [380, 320], [380, 470], [220, 470]], fill: gold, opacity: 0.4}
+  - {type: person, name: p, hip: [300, 235], face: front, mood: happy, scale: 0.8, hands: {l: [260, 200], r: [340, 200]}, feet: {l: [282, 316], r: [318, 316]}, scarf: red}
+  - {type: trophy, at: [345, 190], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40], [490, 40]]}
+  - {type: person, name: a, hip: [110, 396], face: right, mood: happy, scale: 0.7, feet: {l: [95, 466], r: [125, 466]}, look: -20}
+  - {type: person, name: b, hip: [490, 396], face: left, mood: happy, scale: 0.7, feet: {l: [475, 466], r: [505, 466]}, look: 20}
+  - {type: heart, at: [160, 250], r: 14, col: red}
+  - {type: heart, at: [440, 250], r: 14, col: red}
+  - {type: star, at: [130, 220], r: 10, col: gold}
+  - {type: star, at: [470, 220], r: 10, col: gold}

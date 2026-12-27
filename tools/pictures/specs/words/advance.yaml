@@ -1,0 +1,8 @@
+id: advance
+kind: word
+chain: 一步步往前推进 → 前进；进步
+idea: 人沿着一级级台阶往上往前走，前方大红箭头
+items:
+  - {type: stairs, at: [320, 400], scale: 2.4, n: 4}
+  - {type: person, name: p, hip: [250, 330], lean: 10, face: right, mood: happy, scale: 0.8, hands: {r: [300, 270], l: [210, 300]}, feet: {l: [220, 410], r: [290, 380]}, bend: {r_leg: 1}, scarf: red}
+  - {type: bold_arrow, pts: [[150, 200], [300, 140], [450, 100]], width: 18, col: red}

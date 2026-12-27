@@ -1,0 +1,17 @@
+id: hospitality
+kind: word
+root: host
+chain: 待客之道 → 热情款待 → 好客；款待
+idea: 主人给坐着的客人倒茶，桌上摆着面包，一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [240, 360], size: [140, 20], depth: 10, faces: {front: gold, top: gold}}
+  - {type: line, pts: [[260, 380], [260, 470]], w: 5}
+  - {type: line, pts: [[360, 380], [360, 470]], w: 5}
+  - {type: cup, at: [330, 340], scale: 0.5}
+  - {type: bread, at: [280, 345], scale: 0.4}
+  - {type: person, hip: [160, 360], face: right, mood: happy, hands: {r: [300, 280], l: [290, 290]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red, lean: 10}
+  - {type: jug, at: [320, 270], scale: 0.6, ang: -40}
+  - {type: chair, at: [460, 410], scale: 1.0, flip: true}
+  - {type: person, hip: [454, 380], face: left, mood: happy, hands: {l: [380, 340], r: [400, 350]}, feet: {l: [390, 466], r: [374, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: heart, at: [300, 150], r: 20}

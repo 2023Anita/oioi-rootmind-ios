@@ -1,0 +1,12 @@
+id: estate
+kind: word
+root: sist
+chain: 站稳的那块地 → 地产；庄园
+idea: 围栏围着一大片地，里面有大房子和果树
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
+  - {type: fence, at: [100, 430], scale: 0.7}
+  - {type: fence, at: [500, 430], scale: 0.7}
+  - {type: house, at: [300, 470], scale: 1.5}
+  - {type: tree, at: [160, 380], scale: 0.8, fruit: [[-20, -30], [20, -20], [0, -50]]}
+  - {type: tree, at: [450, 380], scale: 0.8, fruit: [[-20, -30], [20, -20], [0, -50]]}

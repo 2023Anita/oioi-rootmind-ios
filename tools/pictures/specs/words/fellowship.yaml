@@ -1,0 +1,12 @@
+id: fellowship
+kind: word
+chain: 一笔钱资助你去外校做研究 → 奖学金；研究员职位
+idea: 人接过装着钱的信封，远处飞机飞向一座大学楼
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: happy, hands: {r: [240, 280]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red}
+  - {type: envelope, at: [260, 270], scale: 0.6}
+  - {type: coin, at: [260, 230], scale: 0.4}
+  - {type: temple, at: [450, 420]}
+  - {type: paper_plane, at: [400, 160], scale: 0.8, ang: -10}
+  - {type: dashes, pts: [[300, 220], [380, 170]], w: 3, head: 0}

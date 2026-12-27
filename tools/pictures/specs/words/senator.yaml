@@ -1,0 +1,10 @@
+id: senator
+kind: word
+chain: 在议会里提出法案的代表 → 参议员
+idea: 西装人站在议会柱子前举着一卷法案，旁边一棵树
+items:
+  - {type: temple, at: [400, 250], scale: 2.0}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: calm, hands: {r: [250, 250], l: [150, 400]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: scroll, at: [270, 230], scale: 0.7}
+  - {type: tree, at: [100, 330], scale: 0.6}

@@ -1,0 +1,12 @@
+id: mechanism
+kind: word
+root: mechan
+chain: 机械装置 → 环环相扣地运转 → 机制；机械装置
+idea: 三个齿轮互相咬合，一个曲柄带动它们转，红箭头绕圈
+items:
+  - {type: gear, at: [200, 300], scale: 1.4}
+  - {type: gear, at: [335, 250]}
+  - {type: gear, at: [440, 330], scale: 1.2}
+  - {type: orbit, at: [200, 300], rx: 100, ry: 100, a0: 200, a1: 320, col: red}
+  - {type: line, pts: [[200, 300], [120, 420]], w: 6}
+  - {type: ball, at: [120, 420], r: 12, col: red}

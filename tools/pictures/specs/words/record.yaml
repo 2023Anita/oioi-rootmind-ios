@@ -1,0 +1,12 @@
+id: record
+kind: word
+root: cord
+chain: 再记到心里 → 写下来留着 → 记录
+idea: 人一边听一边在本子上写，红箭头绕回本子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [280, 330]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: book, at: [320, 340]}
+  - {type: pen, at: [300, 310], scale: 0.6, ang: 30}
+  - {type: bold_arrow, pts: [[430, 260], [380, 230.0], [415.0, 195.0], [460.0, 210.0]], width: 18, col: red}
+  - {type: note, at: [450, 120], scale: 0.5}

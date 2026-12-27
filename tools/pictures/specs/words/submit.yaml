@@ -1,0 +1,14 @@
+id: submit
+kind: word
+root: mit
+chain: 交到上面 / 低到下面 → 提交；屈服
+idea: 红围巾的人单膝跪下，双手把一份文件举高呈给桌后的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [440, 40]]}
+  - {type: person, name: p, hip: [200, 414], face: right, mood: calm, hands: {l: [290, 280], r: [300, 290]}, feet: {l: [130, 466], r: [240, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: paper, at: [320, 270], scale: 0.6, lines: 3}
+  - {type: poly, pts: [[360, 360], [540, 360], [540, 372], [360, 372]], fill: gold}
+  - {type: line, pts: [[380, 372], [380, 466]], w: 4}
+  - {type: line, pts: [[520, 372], [520, 466]], w: 4}
+  - {type: person, name: q, hip: [460, 364], face: left, mood: calm, hands: {l: [390, 350]}, feet: {l: [438, 466], r: [482, 466]}}
+  - {type: arrow, pts: [[320, 400], [320, 320]], col: red, w: 5}

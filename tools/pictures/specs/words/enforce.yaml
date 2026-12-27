@@ -1,0 +1,12 @@
+id: enforce
+kind: word
+root: fort
+chain: 使有强制力 → 让规定真正执行 → 执行；强制
+idea: 戴帽的人一手拿法槌一手指路，另一人照着路线走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [400, 45]]}
+  - {type: person, hip: [160, 360], face: right, mood: angry, hands: {r: [260, 230], l: [200, 320]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red, hat: ink}
+  - {type: gavel, at: [230, 300], scale: 0.8, ang: -30}
+  - {type: person, hip: [400, 360], face: right, mood: sad, hands: {l: [366, 400], r: [434, 400]}, feet: {l: [370, 466], r: [430, 466]}}
+  - {type: dashes, pts: [[300, 470], [420, 470], [520, 470]], w: 3, head: 12}
+  - {type: bold_arrow, pts: [[330, 200], [480, 200]], width: 16, col: red}

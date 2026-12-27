@@ -1,0 +1,9 @@
+id: circulation
+kind: word
+root: circ
+chain: 绕着圈流 → 循环；流通
+idea: 一颗心脏，周围红箭头绕成一个圈
+items:
+  - {type: heart_organ, at: [300, 300], scale: 1.6}
+  - {type: bold_arrow, pts: [[140, 300], [180, 160], [300, 110], [420, 160]], width: 18, col: red}
+  - {type: bold_arrow, pts: [[460, 300], [420, 440], [300, 490], [180, 440]], width: 18, col: red}

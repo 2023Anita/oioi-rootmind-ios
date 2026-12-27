@@ -1,0 +1,11 @@
+id: discharge
+kind: word
+chain: 从管子里往外排 → 排出；释放；出院
+idea: 工厂一根粗管子把污水哗哗排进河里，河水变色
+items:
+  - {type: factory, at: [140, 280], scale: 1.6}
+  - {type: poly, pts: [[220, 330], [360, 330], [360, 360], [220, 360]], fill: ink}
+  - {type: water, y: 440, x: [40, 560], rows: 4, col: sky}
+  - {type: wash, pts: [[360, 360], [400, 440], [520, 470], [380, 480]], col: sage, opacity: 0.7}
+  - {type: drops, pts: [[380, 380], [390, 410]], scale: 0.25, col: sage}
+  - {type: bold_arrow, pts: [[420, 280], [500, 380]], width: 14, col: red}

@@ -1,0 +1,11 @@
+id: honor
+kind: word
+chain: 为纪念救人的医生立雕像 → 荣誉；尊敬
+idea: 广场上一座底座上的雕像人，前面的人献上一束花
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[340, 380], [480, 380], [480, 470], [340, 470]], fill: gold}
+  - {type: person, name: s, hip: [410, 270], face: front, mood: calm, head_wash: ink, feet: {l: [390, 378], r: [430, 378]}, hands: {l: [370, 300], r: [450, 300]}}
+  - {type: person, name: p, hip: [190, 356], face: right, mood: happy, hands: {r: [290, 320]}, feet: {l: [165, 466], r: [215, 466]}, scarf: red}
+  - {type: flower, at: [310, 320], scale: 0.7}
+  - {type: star, at: [410, 120], r: 18, col: gold}

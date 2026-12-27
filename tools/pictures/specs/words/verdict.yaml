@@ -1,0 +1,11 @@
+id: verdict
+kind: word
+root: dict
+chain: 说出真相的判定 → 裁决；结论
+idea: 法官落下法槌，天平停在一边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 360], size: [200, 110], depth: 26}
+  - {type: person, name: p, hip: [400, 358], face: left, mood: calm, hands: {l: [320, 260]}, feet: {l: [374, 466], r: [426, 466]}, beard: true}
+  - {type: gavel, at: [320, 240], scale: 0.9}
+  - {type: scale, at: [170, 200], arm: 80, tilt: -12, height: 270}

@@ -1,0 +1,15 @@
+id: presidency
+kind: word
+root: sed
+chain: 坐在最前面的位子 → 总统职位；任期
+idea: 长桌最前端一把高背大椅，插着旗，旁边沙漏在漏
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[80, 380], [380, 380]], w: 7, col: ink}
+  - {type: line, pts: [[96, 382], [96, 468]], w: 5, col: ink}
+  - {type: line, pts: [[364, 382], [364, 468]], w: 5, col: ink}
+  - {type: chair, at: [460, 400], scale: 1.4}
+  - {type: flag, at: [500, 230], scale: 0.6}
+  - {type: chair, at: [130, 420], scale: 0.8}
+  - {type: chair, at: [230, 420], scale: 0.8}
+  - {type: hourglass, at: [260, 160], scale: 0.7}

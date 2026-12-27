@@ -1,0 +1,12 @@
+id: restriction
+kind: word
+root: strict
+chain: 被拉住的界线 → 限制
+idea: 一圈围栏围住一块地，入口画着红叉，人只能停在外面
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: fence, at: [400, 430], scale: 1.4}
+  - {type: line, pts: [[370, 230], [430, 290]], w: 9, col: red}
+  - {type: line, pts: [[430, 230], [370, 290]], w: 9, col: red}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: sad, feet: {l: [132.0, 466], r: [168.0, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[200, 330], [270, 330]], width: 12, col: red}

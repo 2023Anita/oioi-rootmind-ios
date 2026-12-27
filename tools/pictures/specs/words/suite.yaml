@@ -1,0 +1,16 @@
+id: suite
+kind: word
+chain: 几间房连成一整套 → 套房；一套
+idea: 一张俯视平面图：卧室、浴室、客厅几间连在一起，外面还有小花园
+items:
+  - {type: poly, pts: [[80, 100], [440, 100], [440, 460], [80, 460]], fill: paper}
+  - {type: line, pts: [[80, 100], [440, 100], [440, 460], [80, 460], [80, 100]], w: 6, smooth: false}
+  - {type: line, pts: [[260, 100], [260, 240]], w: 5}
+  - {type: line, pts: [[80, 280], [200, 280]], w: 5}
+  - {type: line, pts: [[300, 280], [440, 280]], w: 5}
+  - {type: bed, at: [170, 190], scale: 0.8}
+  - {type: b97_bucket, at: [350, 180], scale: 0.6}
+  - {type: chair, at: [200, 400], scale: 0.6}
+  - {type: chair, at: [330, 400], scale: 0.6, flip: true}
+  - {type: tree, at: [510, 300], scale: 0.6}
+  - {type: flower, at: [510, 430], scale: 0.4}

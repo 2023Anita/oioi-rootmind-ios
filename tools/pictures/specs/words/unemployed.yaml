@@ -1,0 +1,10 @@
+id: unemployed
+kind: word
+chain: 工厂关门，工人没了活干 → 失业的
+idea: 关了门的工厂前，工人提着工具箱发愁地坐在地上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [400, 360], scale: 1.6}
+  - {type: lock, at: [400, 420], scale: 0.5}
+  - {type: person, name: p, hip: [170, 420], face: right, mood: sad, hands: {r: [210, 440], l: [140, 440]}, feet: {l: [120, 466], r: [230, 466]}, bend: {l_leg: -1}, scarf: red}
+  - {type: hammer, at: [90, 450], scale: 0.6, ang: 90}

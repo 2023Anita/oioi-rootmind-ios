@@ -1,0 +1,11 @@
+id: medium
+kind: word
+root: medi
+chain: 中间的东西 → 不大不小；居中传递 → 媒介；中等的
+idea: 三个球一小一中一大，红箭头指着中间那个
+items:
+  - {type: ball, at: [130, 360], r: 30, col: gold}
+  - {type: ball, at: [300, 330], r: 62, col: gold}
+  - {type: ball, at: [470, 300], r: 96, col: gold}
+  - {type: ground, y: 400, x: [60, 560]}
+  - {type: arrow, pts: [[300, 140], [300, 250]], col: red, w: 5}

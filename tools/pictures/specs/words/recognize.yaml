@@ -1,0 +1,12 @@
+id: recognize
+kind: word
+root: gno
+chain: 再次知道 → 一眼认出来 → 认出；承认
+idea: 人看见对面走来的人，脑中想法泡里是同一张脸，旁边红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [430, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: surprise, hands: {r: [230, 260], l: [140, 400]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: bubble, at: [210, 120], rx: 60, ry: 44, kind: thought, fill: gold, tail: [180, 190]}
+  - {type: ringshape, at: [210, 120], r: 20, fill: gold}
+  - {type: person, hip: [430, 360], face: left, mood: happy, hands: {l: [396, 400], r: [464, 400]}, feet: {l: [400, 466], r: [460, 466]}}
+  - {type: line, pts: [[306.0, 150], [323.6, 170.8], [358.8, 122.8]], w: 8, col: red, smooth: false}

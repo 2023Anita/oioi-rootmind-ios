@@ -1,0 +1,12 @@
+id: carve
+kind: word
+chain: 拿刀一点点削 → 刻出形状 → 雕刻；切
+idea: 手握小刀在木块上削，木屑飞出，木块上露出一只鸟的形状
+items:
+  - {type: log, at: [300, 380], scale: 2.4}
+  - {type: bird, at: [300, 360], scale: 1.2}
+  - {type: knife, at: [380, 280], scale: 1.4, ang: 140}
+  - {type: hand, at: [460, 210], scale: 0.9, ang: -40, flip: true, curl: 0.8}
+  - {type: poly, pts: [[230, 260], [250, 250], [245, 270]], fill: gold}
+  - {type: poly, pts: [[200, 300], [215, 285], [222, 305]], fill: gold}
+  - {type: poly, pts: [[260, 220], [280, 215], [270, 235]], fill: gold}

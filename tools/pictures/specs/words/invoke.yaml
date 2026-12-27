@@ -1,0 +1,11 @@
+id: invoke
+kind: word
+root: voc
+chain: 把声音唤进来 → 援引；祈求
+idea: 律师举着一本旧案卷，从里面喊出一个声音支持自己
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: shout, hands: {r: [290, 240]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: book, at: [300, 230], scale: 0.7}
+  - {type: sound, at: [300, 190], ang: -60, span: 60, n: 3, r0: 30, step: 24}
+  - {type: bold_arrow, pts: [[480, 160], [360, 220]], width: 16, col: red}

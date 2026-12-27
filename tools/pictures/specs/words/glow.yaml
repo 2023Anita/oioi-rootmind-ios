@@ -1,0 +1,12 @@
+id: glow
+kind: word
+chain: 铁块烧得通红发亮 → 发光；发红
+idea: 铁砧上一块铁烧得通红，周围有光线，人用钳子夹着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[300, 380], [480, 380], [450, 410], [330, 410]], fill: ink, opacity: 0.5}
+  - {type: line, pts: [[390, 410], [390, 466]], w: 12}
+  - {type: poly, pts: [[350, 350], [430, 350], [430, 378], [350, 378]], fill: red, opacity: 0.9}
+  - {type: effort, at: [390, 364], r: 60, angles: [-160, -120, -90, -60, -20], len: 14, col: red}
+  - {type: person, name: p, hip: [180, 360], face: right, mood: strain, hands: {r: [300, 340], l: [292, 350]}, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: red}
+  - {type: line, pts: [[290, 345], [355, 362]], w: 4}

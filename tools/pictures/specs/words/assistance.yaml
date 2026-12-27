@@ -1,0 +1,10 @@
+id: assistance
+kind: word
+root: sist
+chain: 站在旁边伸手 → 帮助
+idea: 一个人摔倒在地，红围巾的人伸手把他拉起来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: person, name: b, hip: [200, 430], face: right, mood: sad, lean: -30, feet: {l: [270, 466], r: [290, 460]}, hands: {r: [290, 350], l: [170, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: person, name: p, hip: [380, 364], face: left, mood: happy, lean: -15, feet: {l: [362.0, 466], r: [398.0, 466]}, hands: {l: [292, 346]}, scarf: red}
+  - {type: bold_arrow, pts: [[230, 220], [230, 150]], width: 12, col: red}

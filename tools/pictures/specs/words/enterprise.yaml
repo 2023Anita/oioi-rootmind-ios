@@ -1,0 +1,11 @@
+id: enterprise
+kind: word
+root: prehend
+chain: 动手抓住一件事 → 办起事业 → 企业；进取心
+idea: 人踮脚伸手抓住工厂屋顶上的旗杆
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40], [400, 80]]}
+  - {type: factory, at: [410, 380], scale: 1.4}
+  - {type: flag, at: [270, 180], scale: 0.9}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: strain, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [262, 184], l: [264, 200]}, scarf: red}
+  - {type: bold_arrow, pts: [[120, 360], [120, 220]], width: 16, col: red}

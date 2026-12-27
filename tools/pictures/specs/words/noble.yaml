@@ -1,0 +1,11 @@
+id: noble
+kind: word
+root: gno
+chain: 有名的 → 地位高 → 高尚的；贵族
+idea: 戴王冠的人挺直站着，把面包分给身边的穷人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [420, 45]]}
+  - {type: person, name: p, hip: [220, 360], face: right, mood: happy, hands: {r: [320, 310], l: [190, 400]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: crown, at: '@p.head+[0,-34]', scale: 0.6}
+  - {type: bread, at: [330, 300], scale: 0.5}
+  - {type: person, hip: [420, 380], face: left, mood: happy, hands: {l: [350, 320], r: [450, 400]}, feet: {l: [390, 486], r: [450, 486]}, scale: 0.8}

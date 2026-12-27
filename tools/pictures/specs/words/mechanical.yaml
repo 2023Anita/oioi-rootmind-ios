@@ -1,0 +1,11 @@
+id: mechanical
+kind: word
+root: mechan
+chain: 机械的 → 像机器一样 → 机械的；呆板的
+idea: 背上插着发条齿轮的人，僵直地抬手抬脚，一步一顿
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: calm, hands: {l: [350, 300], r: [260, 300]}, feet: {l: [270, 466], r: [340, 440]}, scarf: red}
+  - {type: gear, at: [240, 240], scale: 0.5}
+  - {type: line, pts: [[255, 250], [280, 255]], w: 4}
+  - {type: orbit, at: [240, 240], rx: 40, ry: 40, a0: 200, a1: 320, col: red}

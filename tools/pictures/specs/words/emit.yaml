@@ -1,0 +1,10 @@
+id: emit
+kind: word
+root: mit
+chain: 送出去 → 发出；排放
+idea: 亮着的灯泡往四面发出光线和热波，红箭头向外
+items:
+  - {type: bulb, at: [300, 300], scale: 2.2, 'on': true}
+  - {type: arrow, pts: [[180, 300], [90, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 300], [510, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 140], [300, 70]], col: red, w: 5}

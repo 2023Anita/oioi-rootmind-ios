@@ -1,0 +1,15 @@
+id: intellectual
+kind: word
+root: lect
+chain: 在事物间挑选的能力 → 爱动脑的人 → 智力的；知识分子
+idea: 戴眼镜的人坐在一摞书旁读书，头上灯泡和齿轮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [220, 410], scale: 1.0}
+  - {type: person, hip: [226, 380], face: right, mood: think, hands: {r: [300, 320], l: [290, 330]}, feet: {l: [290, 466], r: [306, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: book, at: [300, 315], scale: 0.6}
+  - {type: book, at: [430, 440], scale: 1.0}
+  - {type: book, at: [430, 410], scale: 1.0}
+  - {type: book, at: [430, 380], scale: 1.0}
+  - {type: bulb, at: [240, 110], scale: 0.6, 'on': true}
+  - {type: gear, at: [310, 120], scale: 0.5}

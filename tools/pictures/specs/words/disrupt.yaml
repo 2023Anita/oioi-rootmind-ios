@@ -1,0 +1,15 @@
+id: disrupt
+kind: word
+root: rupt
+chain: 打破分开 → 整齐的被冲乱 → 扰乱；使中断
+idea: 一排整齐的多米诺骨牌，被一颗滚来的球撞得东倒西歪
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
+  - {type: domino, at: [140, 430], scale: 0.6}
+  - {type: domino, at: [200, 430], scale: 0.6}
+  - {type: domino, at: [290, 450], scale: 0.6, ang: 60}
+  - {type: domino, at: [360, 440], scale: 0.6, ang: -40}
+  - {type: domino, at: [430, 455], scale: 0.6, ang: 80}
+  - {type: ball, at: [520, 440], r: 26, col: red}
+  - {type: motion, at: [470, 430], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: effort, at: [360, 420], r: 50, angles: [-150, -90, -30], len: 14, col: red}

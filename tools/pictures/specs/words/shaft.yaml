@@ -1,0 +1,11 @@
+id: shaft
+kind: word
+chain: 笔直通到地下的深井 → 竖井；杆；光束
+idea: 地面上一个方口，竖井笔直往下，矿工顺着梯子下到底
+items:
+  - {type: poly, pts: [[40, 160], [560, 160], [560, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[240, 160], [360, 160], [360, 540], [240, 540]], fill: ink}
+  - {type: ladder, at: [300, 340], scale: 1.0, h: 380}
+  - {type: person, name: p, hip: [300, 380], scale: 0.6, face: back, mood: calm, hat: gold, hands: {l: [280, 340], r: [320, 340]}, feet: {l: [290, 440], r: [310, 430]}, scarf: red}
+  - {type: bold_arrow, pts: [[450, 200], [450, 460]], width: 16, col: red}
+  - {type: ground, y: 160, x: [40, 560]}

@@ -1,0 +1,12 @@
+id: eve
+kind: word
+chain: 大战前那一晚 → 前夕
+idea: 月夜里几座营帐和一堆篝火，将军站在火边跟士兵说话
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moon, at: [460, 100], scale: 0.7}
+  - {type: tent, at: [110, 410], scale: 0.9}
+  - {type: tent, at: [500, 410], scale: 0.8}
+  - {type: fire, at: [300, 430], scale: 0.8}
+  - {type: person, name: p, hip: [220, 360], face: right, mood: calm, hands: {r: [270, 280]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red, hat: red}
+  - {type: person, name: a, hip: [390, 381], face: left, mood: think, scale: 0.8, feet: {l: [407.6, 466], r: [372.4, 466]}}

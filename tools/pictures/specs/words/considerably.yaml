@@ -1,0 +1,10 @@
+id: considerably
+kind: word
+root: sider
+chain: 相当地 → 长了一大截
+idea: 左边一棵小苗，右边同一棵已长成大树，红箭头向上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: sprout, at: [140, 450], scale: 0.8, stage: 1}
+  - {type: tree, at: [400, 300], scale: 1.8}
+  - {type: bold_arrow, pts: [[220, 420], [280, 250]], width: 16, col: red}

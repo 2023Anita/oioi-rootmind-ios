@@ -1,0 +1,14 @@
+id: demolish
+kind: word
+root: mol
+chain: 把大块拆下来 → 推倒 → 拆毁；驳倒
+idea: 大铁球撞上一堵砖墙，砖块往下掉
+items:
+  - {type: line, pts: [[150, 60], [230, 260]], w: 4}
+  - {type: ball, at: [240, 290], r: 46, col: ink}
+  - {type: blocks, at: [290, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [1, 2], [2, 2]], cols: [gold, ink]}
+  - {type: blocks, at: [300, 250], size: [40, 30], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: blocks, at: [370, 200], size: [40, 30], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: arrow, pts: [[300, 190], [310, 280]], col: red, w: 5}
+  - {type: arrow, pts: [[390, 150], [400, 230]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}

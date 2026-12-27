@@ -1,0 +1,13 @@
+id: mobile
+kind: word
+root: mov
+chain: 能移动的 → 可移动的
+idea: 装着轮子的柜子被一只手轻轻一推就走了
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [220, 280], size: [160, 150], depth: 40, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: wheel, at: [260, 450], scale: 0.4}
+  - {type: wheel, at: [360, 450], scale: 0.4}
+  - {type: hand, at: [150, 350], scale: 0.9, ang: 90}
+  - {type: motion, at: [190, 320], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: arrow, pts: [[420, 250], [520, 250]], col: red, w: 5}

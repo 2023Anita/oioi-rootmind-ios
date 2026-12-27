@@ -1,0 +1,10 @@
+id: force
+kind: word
+root: fort
+chain: 强力 → 硬推 → 力；武力；强迫
+idea: 人弓身用肩膀死命推一块巨石，红粗箭头表示力
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [400, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: strain, hands: {l: [320, 330], r: [330, 350]}, feet: {l: [120, 466], r: [220, 466]}, scarf: red, lean: 45}
+  - {type: stone, at: [420, 380], scale: 1.0, r: 90}
+  - {type: bold_arrow, pts: [[150, 200], [280, 200], [380, 220]], width: 24, col: red}

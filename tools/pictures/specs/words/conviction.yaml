@@ -1,0 +1,12 @@
+id: conviction
+kind: word
+root: vinc
+chain: 被彻底征服的信念 → 坚信 → 定罪
+idea: 演讲者握拳站得笔直，坚定地举起一本书，法槌落下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: shout, hands: {r: [250, 196], l: [150, 330]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: book, at: [255, 175], scale: 0.5}
+  - {type: gavel, at: [440, 300], ang: -30}
+  - {type: line, pts: [[380, 380], [520, 380]], w: 6}
+  - {type: effort, at: [440, 360], r: 30, angles: [-160, -20], len: 14, col: red}

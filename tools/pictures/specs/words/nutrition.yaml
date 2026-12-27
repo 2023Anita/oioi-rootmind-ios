@@ -1,0 +1,11 @@
+id: nutrition
+kind: word
+root: nutr
+chain: 滋养 → 吃得好身体壮 → 营养
+idea: 一碗热饭、面包和果子，旁边的人举着胳膊显出力气
+items:
+  - {type: bowl, at: [200, 380], scale: 1.2, steam: true}
+  - {type: bread, at: [200, 460], scale: 0.6}
+  - {type: ball, at: [320, 440], r: 20, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[440, 40]]}
+  - {type: person, name: p, hip: [440, 364], face: left, mood: happy, hands: {l: [400, 250], r: [480, 250]}, feet: {l: [418, 466], r: [462, 466]}, scarf: red, bend: {l_arm: 1, r_arm: -1}}

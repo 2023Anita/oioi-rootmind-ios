@@ -1,0 +1,10 @@
+id: pack
+kind: word
+chain: 一群狼成群出动 → 一群；打包
+idea: 三只狼排成一伙一起奔跑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wolf, at: [170, 360], scale: 1.1}
+  - {type: wolf, at: [330, 400], scale: 1.2}
+  - {type: wolf, at: [460, 340], scale: 1.0}
+  - {type: orbit, at: [320, 370], rx: 250, ry: 90, a0: 0, a1: 360, col: red}

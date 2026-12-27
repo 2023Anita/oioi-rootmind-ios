@@ -1,0 +1,13 @@
+id: provision
+kind: word
+root: vis
+chain: 预先看到要用的 → 准备 → 供应；规定
+idea: 船舱里提前堆满了一袋袋干粮和水桶
+items:
+  - {type: wash, pts: [[66, 420], [534, 420], [534, 500], [66, 500]], col: sky, opacity: 0.35}
+  - {type: boat, at: [300, 380], scale: 2.0}
+  - {type: sack, at: [230, 320], scale: 0.6}
+  - {type: sack, at: [290, 320], scale: 0.6}
+  - {type: jug, at: [350, 320], scale: 0.4}
+  - {type: bread, at: [400, 330], scale: 0.4}
+  - {type: telescope, at: [480, 160], scale: 0.6}

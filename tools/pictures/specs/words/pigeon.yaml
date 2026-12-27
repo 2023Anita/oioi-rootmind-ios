@@ -1,0 +1,9 @@
+id: pigeon
+kind: word
+chain: 认得回家路的鸽子 → 鸽子
+idea: 一只鸽子沿虚线从远处飞回屋顶上的鸽舍
+items:
+  - {type: b98_pigeon, at: [260, 220], scale: 2.0}
+  - {type: house, at: [460, 468], scale: 1.2}
+  - {type: dashes, pts: [[80, 120], [200, 180], [420, 300]], w: 3, head: 12}
+  - {type: ground, y: 470, x: [40, 560]}

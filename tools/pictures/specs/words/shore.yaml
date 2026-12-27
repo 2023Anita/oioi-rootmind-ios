@@ -1,0 +1,11 @@
+id: shore
+kind: word
+chain: 海和陆地相接的那条边 → 岸
+idea: 沙滩上两只船被拉上岸，海浪在岸边轻拍
+items:
+  - {type: water, y: 220, x: [40, 560], rows: 4, col: sky}
+  - {type: poly, pts: [[40, 340], [560, 320], [560, 560], [40, 560]], fill: gold}
+  - {type: boat, at: [200, 400], scale: 0.8, sail: false}
+  - {type: boat, at: [420, 420], scale: 0.8, sail: false}
+  - {type: rope, pts: [[150, 400], [100, 460]], thick: 4}
+  - {type: line, pts: [[40, 340], [180, 330], [320, 345], [560, 320]], w: 4, col: red}

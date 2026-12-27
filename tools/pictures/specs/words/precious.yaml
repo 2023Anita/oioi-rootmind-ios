@@ -1,0 +1,11 @@
+id: precious
+kind: word
+root: preci
+chain: 价值高的 → 捧在手心 → 珍贵的
+idea: 人双手小心捧着一颗闪亮的宝石
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [272, 330], r: [328, 330]}, scarf: red}
+  - {type: gem, at: [300, 310], scale: 0.6}
+  - {type: star, at: [230, 190], r: 12, col: gold}
+  - {type: star, at: [370, 180], r: 14, col: gold}

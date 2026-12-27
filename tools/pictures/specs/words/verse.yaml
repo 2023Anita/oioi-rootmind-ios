@@ -1,0 +1,13 @@
+id: verse
+kind: word
+root: vert
+chain: 写到头就转行 → 诗行 → 诗句
+idea: 一张纸上每一行写到尽头就拐回来另起一行
+items:
+  - {type: paper, at: [300, 300], scale: 2.6, lines: 0}
+  - {type: line, pts: [[210, 200], [380, 200]], w: 4}
+  - {type: line, pts: [[210, 260], [360, 260]], w: 4}
+  - {type: line, pts: [[210, 320], [390, 320]], w: 4}
+  - {type: line, pts: [[210, 380], [340, 380]], w: 4}
+  - {type: dashes, pts: [[390, 200], [410, 230], [220, 250]], w: 3, head: 10, col: red}
+  - {type: dashes, pts: [[370, 260], [400, 290], [220, 310]], w: 3, head: 10, col: red}

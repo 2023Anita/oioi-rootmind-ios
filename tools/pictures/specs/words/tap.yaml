@@ -1,0 +1,10 @@
+id: tap
+kind: word
+chain: 拧开水龙头，水就流出来 → 轻敲；水龙头；开发利用
+idea: 一只手拧开墙上的水龙头，水流进下面的杯子
+items:
+  - {type: line, pts: [[120, 200], [300, 200], [300, 240]], w: 14}
+  - {type: line, pts: [[260, 180], [340, 180]], w: 8, col: red}
+  - {type: hand, at: [330, 140], scale: 0.8, ang: 0}
+  - {type: line, pts: [[300, 250], [300, 400]], w: 6, col: sky}
+  - {type: cup, at: [300, 430], scale: 0.9}

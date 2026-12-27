@@ -1,0 +1,9 @@
+id: sheet
+kind: word
+chain: 薄薄平平的一大张 → 一张；床单；薄片
+idea: 两只手拎起一张又大又薄的纸，像床单一样平展
+items:
+  - {type: poly, pts: [[140, 160], [460, 160], [470, 420], [130, 420]], fill: sky}
+  - {type: hand, at: [140, 150], scale: 0.9, ang: 10}
+  - {type: hand, at: [460, 150], scale: 0.9, ang: -10, flip: true}
+  - {type: bed, at: [300, 500], scale: 1.4}

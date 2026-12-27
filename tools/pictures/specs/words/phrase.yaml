@@ -1,0 +1,12 @@
+id: phrase
+kind: word
+chain: 几个词串成一小串表达一个意思 → 短语；措辞
+idea: 讲话气泡里是几颗用线串起来的珠子，代表连在一起的词
+items:
+  - {type: profile_head, at: [160, 360], scale: 1.1}
+  - {type: bubble, at: [400, 200], rx: 150, ry: 80, kind: speech, tail: [260, 300], fill: gold}
+  - {type: line, pts: [[290, 200], [510, 200]], w: 3}
+  - {type: ball, at: [310, 200], r: 20, col: red}
+  - {type: ball, at: [370, 200], r: 20, col: sky}
+  - {type: ball, at: [430, 200], r: 20, col: red}
+  - {type: ball, at: [490, 200], r: 20, col: sky}

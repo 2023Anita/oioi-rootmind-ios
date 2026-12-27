@@ -1,0 +1,13 @@
+id: consume
+kind: word
+root: sum
+chain: 全部拿去吃掉 → 吃光 → 消耗
+idea: 人抱着空碗把最后一口面包塞进嘴里，脚边摞着几个空碗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 60]]}
+  - {type: person, name: p, hip: [280, 356], face: right, mood: happy, hands: {r: [300, 240], l: [260, 320]}, feet: {l: [258, 466], r: [302, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bread, at: [320, 236], scale: 0.4}
+  - {type: bowl, at: [420, 450], scale: 0.7}
+  - {type: bowl, at: [420, 425], scale: 0.7}
+  - {type: bowl, at: [420, 400], scale: 0.7}
+  - {type: arrow, pts: [[380, 200], [330, 230]], col: red, w: 5}

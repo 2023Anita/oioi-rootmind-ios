@@ -1,0 +1,11 @@
+id: trophy
+kind: word
+chain: 赢下比赛捧回的金杯 → 奖杯；战利品
+idea: 两个人一起高举金色奖杯欢呼，彩带飞舞
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [230, 360], face: right, mood: happy, hands: {r: [280, 210], l: [180, 250]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
+  - {type: person, name: b, hip: [370, 360], face: left, mood: happy, hands: {l: [320, 210], r: [420, 250]}, feet: {l: [340, 466], r: [400, 466]}}
+  - {type: trophy, at: [300, 160], scale: 1.2}
+  - {type: star, at: [160, 130], r: 16, col: gold}
+  - {type: star, at: [450, 120], r: 18, col: gold}

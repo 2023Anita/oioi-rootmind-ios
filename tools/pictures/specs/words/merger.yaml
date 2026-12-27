@@ -1,0 +1,11 @@
+id: merger
+kind: word
+root: merg
+chain: 合到一起 → 并成一家 → 合并
+idea: 两座小工厂的红箭头汇进中间一座大工厂
+items:
+  - {type: factory, at: [100, 240], scale: 0.8}
+  - {type: factory, at: [100, 426], scale: 0.8}
+  - {type: arrow, pts: [[170, 230], [290, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[170, 440], [290, 380]], col: red, w: 5}
+  - {type: factory, at: [430, 382], scale: 1.6}

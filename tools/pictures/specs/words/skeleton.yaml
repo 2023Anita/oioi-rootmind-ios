@@ -1,0 +1,21 @@
+id: skeleton
+kind: word
+chain: 撑起全身的一副骨头 → 骨骼；骨架
+idea: 一副站着的骨骼模型：头骨、脊柱、肋骨和四肢骨
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ringshape, at: [300, 120], r: 36, fill: paper, opacity: 0.9}
+  - {type: spine, at: [300, 240], scale: 1.2}
+  - {type: line, pts: [[300, 190], [250, 200]], w: 3}
+  - {type: line, pts: [[300, 212], [248, 222]], w: 3}
+  - {type: line, pts: [[300, 234], [246, 244]], w: 3}
+  - {type: line, pts: [[300, 256], [244, 266]], w: 3}
+  - {type: line, pts: [[300, 190], [350, 200]], w: 3}
+  - {type: line, pts: [[300, 212], [352, 222]], w: 3}
+  - {type: line, pts: [[300, 234], [354, 244]], w: 3}
+  - {type: line, pts: [[300, 256], [356, 266]], w: 3}
+  - {type: bone, at: [230, 260], scale: 0.8, ang: 70}
+  - {type: bone, at: [370, 260], scale: 0.8, ang: -70}
+  - {type: bone, at: [270, 400], scale: 0.9, ang: 80}
+  - {type: bone, at: [330, 400], scale: 0.9, ang: -80}
+  - {type: line, pts: [[260, 330], [340, 330]], w: 4}

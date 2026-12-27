@@ -1,0 +1,13 @@
+id: responsibility
+kind: word
+root: spond
+chain: 能为它回应 → 责任
+idea: 大人牵着孩子过马路，挡在车流一侧护着他
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[40, 430], [560, 430]], w: 3, col: ink}
+  - {type: dashes, pts: [[60, 450], [540, 450]], w: 3, col: ink}
+  - {type: person, name: p, hip: [280, 364], face: right, mood: calm, feet: {l: [262.0, 466], r: [298.0, 466]}, hands: {r: [330, 360]}, scarf: red}
+  - {type: person, name: c, hip: [350, 406], face: right, mood: happy, scale: 0.6, feet: {l: [339.2, 466], r: [360.8, 466]}}
+  - {type: cart, at: [440, 410], size: [80, 50], col: red}
+  - {type: bold_arrow, pts: [[480, 300], [420, 300]], width: 12, col: red}

@@ -1,0 +1,10 @@
+id: reveal
+kind: word
+root: vel
+chain: 把面纱反向掀开 → 露出来 → 揭示；透露
+idea: 一只手掀起一块布，底下露出埋在沙下的古城
+items:
+  - {type: wash, pts: [[66, 340], [534, 340], [534, 500], [66, 500]], col: gold, opacity: 0.35}
+  - {type: temple, at: [260, 380], scale: 1.4}
+  - {type: poly, pts: [[360, 300], [480, 240], [500, 470], [400, 490]], fill: sky, opacity: 0.45}
+  - {type: bold_arrow, pts: [[380, 250], [430, 160]], width: 18, col: red}

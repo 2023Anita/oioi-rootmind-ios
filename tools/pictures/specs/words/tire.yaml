@@ -1,0 +1,10 @@
+id: tire
+kind: word
+chain: 车轮外面那圈胶皮 → 使疲劳；轮胎
+idea: 一个大轮胎立着，旁边一个人累得坐在轮胎上擦汗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ringshape, at: [380, 370], r: 100, fill: ink, opacity: 0.7}
+  - {type: ringshape, at: [380, 370], r: 50, fill: paper, opacity: 0.9}
+  - {type: person, name: p, hip: [180, 410], face: right, mood: sad, hands: {r: [200, 280]}, feet: {l: [140, 466], r: [240, 466]}, bend: {l_leg: -1}, scarf: red}
+  - {type: drops, pts: [[150, 260], [240, 270]], scale: 0.25}

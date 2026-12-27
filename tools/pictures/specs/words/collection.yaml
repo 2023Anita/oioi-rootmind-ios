@@ -1,0 +1,16 @@
+id: collection
+kind: word
+root: lect
+chain: 捡到一起 → 收集来的一大堆 → 收藏；收集
+idea: 几颗宝石和贝壳沿红箭头被收进同一个箱子里
+items:
+  - {type: box, at: [200, 340], size: [200, 120], depth: 20, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: gem, at: [100, 170], scale: 0.6}
+  - {type: ball, at: [300, 120], r: 18, col: red}
+  - {type: coin_face, at: [500, 170], scale: 0.4}
+  - {type: gem, at: [500, 300], scale: 0.5, col: sky}
+  - {type: bold_arrow, pts: [[130, 210], [230, 320]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[300, 160], [300, 310]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[470, 210], [370, 320]], width: 12, col: red}
+  - {type: gem, at: [260, 320], scale: 0.4}
+  - {type: coin_face, at: [330, 320], scale: 0.3}

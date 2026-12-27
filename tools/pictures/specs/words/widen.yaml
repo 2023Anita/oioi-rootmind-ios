@@ -1,0 +1,11 @@
+id: widen
+kind: word
+chain: 两边往外推开 → 越来越宽 → 加宽；扩大
+idea: 一条路从窄变宽，两侧的红箭头把路边向外推
+items:
+  - {type: poly, pts: [[260, 80], [340, 80], [520, 520], [80, 520]], fill: gold}
+  - {type: line, pts: [[260, 80], [80, 520]], w: 5}
+  - {type: line, pts: [[340, 80], [520, 520]], w: 5}
+  - {type: dashes, pts: [[300, 100], [300, 500]], w: 4, col: paper}
+  - {type: bold_arrow, pts: [[150, 300], [60, 300]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[450, 300], [540, 300]], width: 16, col: red}

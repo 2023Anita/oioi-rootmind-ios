@@ -1,0 +1,13 @@
+id: interval
+kind: word
+chain: 每隔一段固定时间喷一次 → 间隔；间歇
+idea: 地上一个泉眼，时间线上隔着相同距离喷出三股水柱
+items:
+  - {type: line, pts: [[60, 470], [540, 470]], w: 5}
+  - {type: drops, pts: [[120, 300], [120, 380], [300, 300], [300, 380], [480, 300], [480, 380]], scale: 0.5}
+  - {type: line, pts: [[120, 470], [120, 260]], w: 6, col: sky}
+  - {type: line, pts: [[300, 470], [300, 260]], w: 6, col: sky}
+  - {type: line, pts: [[480, 470], [480, 260]], w: 6, col: sky}
+  - {type: arrow, pts: [[130, 520], [290, 520]], col: red, w: 4}
+  - {type: arrow, pts: [[310, 520], [470, 520]], col: red, w: 4}
+  - {type: clock, at: [300, 130], scale: 0.8}

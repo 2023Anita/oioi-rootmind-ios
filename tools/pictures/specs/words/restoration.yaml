@@ -1,0 +1,12 @@
+id: restoration
+kind: word
+root: stor
+chain: 重新修好的过程 → 修复；恢复
+idea: 旧房子靠着梯子，工人站在梯上把裂缝补好，刷上新颜色
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [330, 470], scale: 2.0}
+  - {type: line, pts: [[300, 360], [330, 330], [320, 300]], w: 4, col: ink}
+  - {type: ladder, at: [180, 390], h: 160}
+  - {type: person, name: p, hip: [180, 326], face: right, mood: calm, scale: 0.7, feet: {l: [167.4, 396], r: [192.6, 396]}, hands: {r: [290, 330]}, scarf: red}
+  - {type: brush, at: [300, 320], scale: 0.4, ang: 60}

@@ -1,0 +1,14 @@
+id: blade
+kind: word
+chain: 风车上细长扁平的叶片 → 刀片；叶片
+idea: 一台风力发电机的三片长叶片在转动
+items:
+  - {type: ground, y: 500, x: [40, 560]}
+  - {type: line, pts: [[300, 500], [300, 220]], w: 8}
+  - {type: poly, pts: [[300, 220], [290, 70], [312, 70]], fill: paper}
+  - {type: poly, pts: [[300, 220], [440, 290], [430, 310]], fill: paper}
+  - {type: poly, pts: [[300, 220], [160, 290], [170, 310]], fill: paper}
+  - {type: line, pts: [[300, 220], [290, 70], [312, 70], [300, 220]], w: 4, smooth: false}
+  - {type: line, pts: [[300, 220], [440, 290], [430, 310], [300, 220]], w: 4, smooth: false}
+  - {type: line, pts: [[300, 220], [160, 290], [170, 310], [300, 220]], w: 4, smooth: false}
+  - {type: orbit, at: [300, 220], rx: 180, ry: 180, a0: -60, a1: 20, col: red}

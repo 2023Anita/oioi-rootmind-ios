@@ -1,0 +1,12 @@
+id: number
+kind: word
+root: numer
+chain: 数数 → 一个个数 → 数；号码
+idea: 手指一个个点着一排球，下面一组组计数刻痕
+items:
+  - {type: ball, at: [130, 220], r: 22, col: gold}
+  - {type: ball, at: [220, 220], r: 22, col: gold}
+  - {type: ball, at: [310, 220], r: 22, col: gold}
+  - {type: ball, at: [400, 220], r: 22, col: gold}
+  - {type: hand, at: [440, 290], scale: 0.8, ang: -30}
+  - {type: tally, at: [300, 420], scale: 1.6, n: 4}

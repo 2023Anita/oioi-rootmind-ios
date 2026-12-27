@@ -1,0 +1,12 @@
+id: philosopher
+kind: word
+root: phil
+chain: 爱智慧的人 → 哲学家
+idea: 留胡子的人托腮沉思，手边一本书，头上一个问号般的弯线和灯泡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: chair, at: [200, 410], flip: false}
+  - {type: person, name: p, hip: [206, 380], face: right, mood: think, hands: {l: [230, 240], r: [290, 380]}, feet: {l: [264, 466], r: [280, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}, beard: true}
+  - {type: book, at: [300, 370], scale: 0.6}
+  - {type: heart, at: [200, 140], r: 16, col: red}
+  - {type: bulb, at: [260, 120], scale: 0.5, 'on': true}

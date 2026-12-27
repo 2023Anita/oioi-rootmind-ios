@@ -1,0 +1,10 @@
+id: roll
+kind: word
+chain: 一圈圈转着走 → 滚动；卷
+idea: 大石头顺着山坡一圈圈滚下来
+items:
+  - {type: poly, pts: [[60, 160], [540, 470], [60, 470]], fill: gold, opacity: 0.3}
+  - {type: line, pts: [[60, 160], [540, 470]], w: 5}
+  - {type: stone, at: [300, 270], r: 50}
+  - {type: orbit, at: [300, 270], rx: 70, ry: 70, a0: -140, a1: -40}
+  - {type: motion, at: [220, 210], ang: 213, n: 3, len: 40, gap: 14}

@@ -1,0 +1,12 @@
+id: administer
+kind: word
+root: min
+chain: 去当仆人 → 办理；给药 → 管理；给予（药物）
+idea: 红围巾的人弯腰端着药和水杯，递给躺在床上的病人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 100]]}
+  - {type: bed, at: [160, 412], scale: 1.4}
+  - {type: person, name: s, hip: [230, 352], face: right, mood: sad, lean: -90, feet: {l: [60, 372], r: [60, 362]}}
+  - {type: person, name: p, hip: [400, 364], face: left, mood: calm, lean: -20, hands: {l: [310, 330], r: [330, 340]}, feet: {l: [378, 466], r: [422, 466]}, scarf: red}
+  - {type: cup, at: [300, 320], scale: 0.4}
+  - {type: bottle, at: [350, 330], scale: 0.35}

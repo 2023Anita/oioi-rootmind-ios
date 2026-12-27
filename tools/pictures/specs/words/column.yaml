@@ -1,0 +1,10 @@
+id: column
+kind: word
+chain: 撑着屋檐的一根根石柱 → 柱；专栏
+idea: 一排石柱有的立着有的倒了，最中间一根完好
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pillar, at: [150, 360], scale: 1.4}
+  - {type: pillar, at: [300, 360], scale: 1.4}
+  - {type: pillar, at: [450, 360], scale: 1.4}
+  - {type: line, pts: [[100, 230], [500, 230]], w: 7}

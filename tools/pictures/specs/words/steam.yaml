@@ -1,0 +1,10 @@
+id: steam
+kind: word
+chain: 水烧开冒出白汽推动机器 → 蒸汽
+idea: 壶嘴喷出一大股蒸汽，推着旁边的齿轮转动
+items:
+  - {type: fire, at: [200, 450], scale: 1.0}
+  - {type: pot, at: [200, 320], scale: 1.6}
+  - {type: b96_steam, at: [210, 150], scale: 1.4}
+  - {type: gear, at: [440, 200], scale: 1.4}
+  - {type: bold_arrow, pts: [[270, 140], [360, 170]], width: 14, col: red}

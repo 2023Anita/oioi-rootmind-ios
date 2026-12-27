@@ -1,0 +1,9 @@
+id: trail
+kind: word
+chain: 蚂蚁一只跟一只留下的路 → 小径；踪迹
+idea: 一串脚印弯弯曲曲从窝口通到面包屑
+items:
+  - {type: hole, at: [100, 480], scale: 0.9}
+  - {type: footprints, pts: [[120, 460], [250, 360], [380, 360], [460, 260]], n: 10, scale: 0.6}
+  - {type: dashes, pts: [[120, 440], [250, 340], [380, 340], [460, 240]], w: 2, col: red, head: 12}
+  - {type: bread, at: [480, 200], scale: 0.8}

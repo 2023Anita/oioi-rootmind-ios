@@ -1,0 +1,10 @@
+id: jockey
+kind: word
+chain: 伏在马背上冲向终点的骑手 → 骑师；争夺
+idea: 骑手弓身伏在飞奔的马背上，前面立着终点旗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_horse, at: [260, 380], scale: 1.8, gallop: true}
+  - {type: person, name: p, hip: [230, 300], face: right, mood: strain, lean: 60, hands: {r: [340, 290], l: [334, 296]}, feet: {l: [240, 360], r: [250, 362]}, scarf: red, hat: red}
+  - {type: flag, at: [500, 360], col: red}
+  - {type: motion, at: [90, 330], ang: 180, n: 3, len: 30, gap: 14}

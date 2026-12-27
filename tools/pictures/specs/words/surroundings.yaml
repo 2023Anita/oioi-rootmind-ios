@@ -1,0 +1,15 @@
+id: surroundings
+kind: word
+root: und
+chain: 水波漫到四周 → 周围的一切 → 环境
+idea: 一只变色的蜥蜴趴在树枝上，颜色和周围融为一体，一圈圈波纹向外
+items:
+  - {type: dashes, pts: [[300, 80], [480, 160], [520, 320], [420, 480], [180, 480], [80, 320], [120, 160], [300, 80]], w: 3, head: 0, col: red}
+  - {type: person, name: p, hip: [300, 299], face: front, mood: happy, scale: 0.8, feet: {l: [282, 386], r: [318, 386]}, scarf: red}
+  - {type: tree, at: [140, 290], scale: 0.6}
+  - {type: house, at: [460, 330], scale: 0.6}
+  - {type: sun, at: [300, 130], scale: 0.5}
+  - {type: mountain, at: [430, 190], scale: 0.4}
+  - {type: flower, at: [160, 420], scale: 0.5}
+  - {type: bird, at: [190, 170], scale: 0.5}
+  - {type: line, pts: [[220, 390], [380, 390]], w: 3}

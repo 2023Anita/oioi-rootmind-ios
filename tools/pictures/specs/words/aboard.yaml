@@ -1,0 +1,12 @@
+id: aboard
+kind: word
+chain: 顺着跳板走上大船 → 在船上
+idea: 大船停在水边，人沿跳板走上甲板，甲板上已站着人
+items:
+  - {type: water, y: 440, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [380, 360], scale: 2.2, sail: false}
+  - {type: ground, y: 440, x: [40, 160]}
+  - {type: line, pts: [[150, 440], [260, 360]], w: 6}
+  - {type: person, name: p, hip: [210, 326], face: right, mood: calm, lean: 15, scale: 0.7, feet: {l: [194.6, 400], r: [225.4, 400]}, scarf: red}
+  - {type: person, name: a, hip: [380, 284], face: right, mood: calm, scale: 0.7, feet: {l: [364.6, 358], r: [395.4, 358]}}
+  - {type: person, name: b, hip: [460, 284], face: right, mood: calm, scale: 0.7, feet: {l: [444.6, 358], r: [475.4, 358]}}

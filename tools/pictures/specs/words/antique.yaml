@@ -1,0 +1,12 @@
+id: antique
+kind: word
+root: antiqu
+chain: 古老的东西 → 有年头的老物件 → 古董
+idea: 人拿放大镜细看展台上一只带裂纹的老陶罐
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 390], size: [160, 80], depth: 20}
+  - {type: pot, at: [380, 320], scale: 1.2}
+  - {type: line, pts: [[360, 290], [375, 320], [365, 345]], w: 3}
+  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [260, 300]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
+  - {type: magnifier, at: [280, 290], scale: 0.7, ang: -20}

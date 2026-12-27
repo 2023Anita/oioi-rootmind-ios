@@ -1,0 +1,11 @@
+id: couch
+kind: word
+chain: 累了一天倒在长沙发上睡着 → 长沙发
+idea: 一张长沙发，人躺在上面睡着，冒出睡觉的小圈
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_sofa, at: [300, 400], scale: 2.2}
+  - {type: person, name: p, hip: [320, 352], lean: 90, face: right, mood: sleep, scale: 0.85, feet: {l: [180, 352], r: [185, 348]}, hands: {l: [350, 370], r: [340, 366]}, scarf: red}
+  - {type: ringshape, at: [470, 250], r: 8}
+  - {type: ringshape, at: [500, 220], r: 12}
+  - {type: ringshape, at: [530, 180], r: 16}

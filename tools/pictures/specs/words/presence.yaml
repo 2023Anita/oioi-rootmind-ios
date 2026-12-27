@@ -1,0 +1,12 @@
+id: presence
+kind: word
+root: ess
+chain: 在面前 → 人就在场 → 出席；存在
+idea: 会议桌边一排椅子，一个人坐在其中，头上一个红定位针
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [160, 400], scale: 1.0}
+  - {type: chair, at: [300, 400], scale: 1.0}
+  - {type: chair, at: [440, 400], scale: 1.0}
+  - {type: person, hip: [306, 370], face: right, mood: calm, hands: {l: [340, 330], r: [350, 340]}, feet: {l: [360, 466], r: [372, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: pin, at: [300, 110], scale: 0.6}

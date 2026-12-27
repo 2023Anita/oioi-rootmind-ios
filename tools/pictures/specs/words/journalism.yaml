@@ -1,0 +1,15 @@
+id: journalism
+kind: word
+root: journ
+chain: 每日新闻的行当 → 新闻业
+idea: 一张大报纸铺开，几个人围着读
+items:
+  - {type: poly, pts: [[140, 140], [460, 140], [460, 360], [140, 360]], fill: paper}
+  - {type: line, pts: [[140, 140], [460, 140], [460, 360], [140, 360], [140, 140]], w: 5, smooth: false}
+  - {type: poly, pts: [[160, 160], [440, 160], [440, 190], [160, 190]], fill: ink, opacity: 0.5}
+  - {type: poly, pts: [[160, 210], [290, 210], [290, 300], [160, 300]], fill: sky}
+  - {type: line, pts: [[310, 220], [440, 220]], w: 3}
+  - {type: line, pts: [[310, 250], [440, 250]], w: 3}
+  - {type: line, pts: [[310, 280], [440, 280]], w: 3}
+  - {type: line, pts: [[310, 310], [440, 310]], w: 3}
+  - {type: crowd, at: [300, 470], scale: 1.6, n: 4, rows: 1}

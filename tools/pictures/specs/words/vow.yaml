@@ -1,0 +1,10 @@
+id: vow
+kind: word
+root: vot
+chain: 郑重许下的誓 → 誓言；发誓
+idea: 两个人举起手对着彼此郑重发誓，中间一对戒指
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: person, name: a, hip: [180, 356], face: right, mood: happy, hands: {r: [210, 200]}, feet: {l: [158, 466], r: [202, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: person, name: b, hip: [420, 356], face: left, mood: happy, hands: {l: [390, 200]}, feet: {l: [398, 466], r: [442, 466]}, bend: {l_arm: -1}, hair: long}
+  - {type: rings, at: [300, 300], scale: 0.8}

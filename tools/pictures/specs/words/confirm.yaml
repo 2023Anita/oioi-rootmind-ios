@@ -1,0 +1,10 @@
+id: confirm
+kind: word
+root: firm
+chain: 使坚定 → 敲定下来 → 确认；证实
+idea: 一只手拿印章在纸上盖下，纸上出现红勾
+items:
+  - {type: paper, at: [300, 380], scale: 2.2, lines: 3}
+  - {type: line, pts: [[261.0, 400], [289.6, 433.8], [346.8, 355.8]], w: 8, col: red, smooth: false}
+  - {type: stamp, at: [430, 200], scale: 1.4}
+  - {type: bold_arrow, pts: [[400, 270], [340, 330]], width: 14, col: red}

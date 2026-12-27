@@ -1,0 +1,14 @@
+id: flourish
+kind: word
+root: flor
+chain: 开花 → 长得旺 → 繁荣；茁壮成长
+idea: 满地花朵盛开，太阳照着，一棵树枝叶茂盛
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: sun, at: [480, 110], scale: 0.9}
+  - {type: tree, at: [150, 300], scale: 1.8, fruit: [[-22, -30], [16, -46], [28, -14]]}
+  - {type: flower, at: [280, 410], scale: 0.9}
+  - {type: flower, at: [360, 420], scale: 1.0}
+  - {type: flower, at: [440, 410], scale: 0.9}
+  - {type: flower, at: [520, 420], scale: 0.8}
+  - {type: bold_arrow, pts: [[540, 320], [540, 230]], width: 14, col: red}

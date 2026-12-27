@@ -1,0 +1,13 @@
+id: include
+kind: word
+root: clud
+chain: 关进里面 → 算在里头 → 包括
+idea: 手把一个红球放进已装着几样东西的箱子里
+items:
+  - {type: box, at: [180, 300], size: [240, 160], depth: 40}
+  - {type: ball, at: [240, 290], r: 24, col: gold}
+  - {type: star, at: [300, 285], r: 22, col: gold}
+  - {type: ball, at: [360, 290], r: 22, col: sky}
+  - {type: hand, at: [300, 140], scale: 0.8, ang: 180}
+  - {type: ball, at: [300, 190], r: 24, col: red}
+  - {type: bold_arrow, pts: [[300, 210], [300, 260]], width: 12, col: red}

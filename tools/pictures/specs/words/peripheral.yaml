@@ -1,0 +1,11 @@
+id: peripheral
+kind: word
+chain: 眼睛看前方，眼角瞥到边上 → 外围的；次要的
+idea: 一只大眼睛直视前方，视野边缘有一只鸟飞过被注意到
+items:
+  - {type: eye, at: [140, 300], size: 60, look: [10, 0]}
+  - {type: sight, from: [200, 300], to: [520, 300], spread: 200, opacity: 0.15}
+  - {type: ball, at: [480, 300], r: 20, col: red}
+  - {type: bird, at: [460, 110]}
+  - {type: arrow, pts: [[400, 140], [340, 130]], col: red, w: 5}
+  - {type: dashes, pts: [[200, 300], [520, 120]], w: 3, head: 0, col: red}

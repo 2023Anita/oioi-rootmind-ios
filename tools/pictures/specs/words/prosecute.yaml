@@ -1,0 +1,14 @@
+id: prosecute
+kind: word
+root: sequ
+chain: 一路追到底 → 告上法庭 → 起诉
+idea: 人沿着脚印一路追到法官桌前，手指着桌上的法槌
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: footprints, at: [0, 0], pts: [[60, 490], [200, 490]], n: 4, scale: 0.6, gap: 8}
+  - {type: person, name: p, hip: [240, 364], face: right, mood: angry, feet: {l: [222.0, 466], r: [258.0, 466]}, hands: {r: [330, 300]}, scarf: red}
+  - {type: line, pts: [[360, 350], [520, 350]], w: 7, col: ink}
+  - {type: line, pts: [[376, 352], [376, 468]], w: 5, col: ink}
+  - {type: line, pts: [[504, 352], [504, 468]], w: 5, col: ink}
+  - {type: gavel, at: [440, 300], scale: 0.8}
+  - {type: bold_arrow, pts: [[90, 140], [300, 140]], width: 14, col: red}

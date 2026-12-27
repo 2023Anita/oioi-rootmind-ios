@@ -1,0 +1,12 @@
+id: perception
+kind: word
+root: cept
+chain: 完全抓住外面的信号 → 感知；看法
+idea: 侧脸睁眼看花，声音和花香一起流进头里
+items:
+  - {type: profile_head, at: [180, 320], scale: 1.3}
+  - {type: flower, at: [480, 330], scale: 1.4}
+  - {type: dashes, pts: [[300, 290], [420, 300]], w: 3, head: 0}
+  - {type: note, at: [440, 160], scale: 0.5}
+  - {type: bold_arrow, pts: [[420, 190], [290, 270]], width: 10, col: red}
+  - {type: nose_breath, at: [380, 380], scale: 0.8}

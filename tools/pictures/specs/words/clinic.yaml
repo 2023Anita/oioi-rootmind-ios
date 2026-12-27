@@ -1,0 +1,10 @@
+id: clinic
+kind: word
+root: clin
+chain: 病人躺的床 → 看病的地方 → 诊所
+idea: 小诊所里一张病床，医生拿着听诊器站在旁边
+items:
+  - {type: house, at: [300, 470], scale: 3.0}
+  - {type: bed, at: [300, 440], scale: 1.2}
+  - {type: person, name: p, hip: [420, 392], face: right, mood: calm, scale: 0.7, hands: {l: [360, 420]}, feet: {l: [402, 466], r: [438, 466]}}
+  - {type: bottle, at: [180, 420], scale: 0.5}

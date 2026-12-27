@@ -1,0 +1,10 @@
+id: trunk
+kind: word
+chain: 粗粗长长的一根 → 树干；象鼻
+idea: 大象站在大树旁，用长鼻子卷起地上的小东西
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 100]]}
+  - {type: tree, at: [480, 260], scale: 2.0}
+  - {type: b97_elephant, at: [240, 360], scale: 1.9}
+  - {type: coin, at: [425, 462], scale: 0.35}
+  - {type: ringshape, at: [420, 400], r: 46, col: red}

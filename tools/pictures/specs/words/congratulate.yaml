@@ -1,0 +1,15 @@
+id: congratulate
+kind: word
+root: grat
+chain: 一起高兴 → 为你欢呼 → 祝贺
+idea: 中间的人举着奖杯，两边的人鼓掌，星星彩屑飞
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45], [300, 45], [450, 45]]}
+  - {type: person, hip: [300, 360], face: front, mood: happy, hands: {l: [250, 330], r: [350, 190]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: trophy, at: [360, 160], scale: 0.7}
+  - {type: person, hip: [120, 360], face: right, mood: happy, hands: {l: [170, 280], r: [180, 270]}, feet: {l: [90, 466], r: [150, 466]}}
+  - {type: person, hip: [480, 360], face: left, mood: happy, hands: {l: [420, 280], r: [430, 270]}, feet: {l: [450, 466], r: [510, 466]}}
+  - {type: star, at: [200, 120], r: 12, col: gold}
+  - {type: star, at: [420, 90], r: 12, col: gold}
+  - {type: star, at: [300, 70], r: 10, col: gold}
+  - {type: star, at: [480, 160], r: 10, col: gold}

@@ -1,0 +1,8 @@
+id: grasp
+kind: word
+chain: 一把抓住 → 心里也抓住了 → 抓住；领会
+idea: 一只手稳稳攥住一个球，上方的灯泡亮了
+items:
+  - {type: ball, at: [300, 370], r: 60, col: red}
+  - {type: hand, at: [300, 370], scale: 1.6, ang: 180, curl: 0.7}
+  - {type: bulb, at: [300, 130], scale: 0.9, true: true}

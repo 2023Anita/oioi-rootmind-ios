@@ -1,0 +1,15 @@
+id: fame
+kind: word
+root: fa
+chain: 大家都在说 → 名字传遍了 → 名声
+idea: 一个人站在台上，周围一圈人都朝他张嘴说，说话泡里有星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [240, 400], size: [120, 70], depth: 16, faces: {front: gold, top: gold}}
+  - {type: person, hip: [300, 290], face: front, mood: happy, hands: {l: [250, 250], r: [350, 250]}, feet: {l: [285, 398], r: [315, 398]}, scarf: red}
+  - {type: crowd, at: [110, 430], scale: 1.3, n: 2, rows: 1}
+  - {type: crowd, at: [490, 430], scale: 1.3, n: 2, rows: 1}
+  - {type: bubble, at: [110, 290], rx: 50, ry: 34, kind: speech, fill: gold, tail: [110, 360], dots: [[110, 290]]}
+  - {type: bubble, at: [490, 290], rx: 50, ry: 34, kind: speech, fill: gold, tail: [490, 360], dots: [[490, 290]]}
+  - {type: star, at: [110, 290], r: 14, col: gold}
+  - {type: star, at: [490, 290], r: 14, col: gold}

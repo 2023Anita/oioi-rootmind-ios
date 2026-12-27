@@ -1,0 +1,17 @@
+id: polymer
+kind: word
+chain: 小单元一节节连成长链 → 聚合物
+idea: 同样的小球单元一个接一个连成一条弯弯的长链
+items:
+  - {type: line, pts: [[60, 300], [140, 220], [220, 300], [300, 220], [380, 300], [460, 220], [540, 300]], w: 4}
+  - {type: ball, at: [60, 300], r: 20, col: gold}
+  - {type: ball, at: [140, 220], r: 20, col: red}
+  - {type: ball, at: [220, 300], r: 20, col: gold}
+  - {type: ball, at: [300, 220], r: 20, col: red}
+  - {type: ball, at: [380, 300], r: 20, col: gold}
+  - {type: ball, at: [460, 220], r: 20, col: red}
+  - {type: ball, at: [540, 300], r: 20, col: gold}
+  - {type: ball, at: [180, 440], r: 20, col: gold}
+  - {type: ball, at: [240, 440], r: 20, col: red}
+  - {type: arrow, pts: [[290, 440], [400, 440]], col: red, w: 5}
+  - {type: line, pts: [[420, 440], [500, 410], [540, 450]], w: 4}

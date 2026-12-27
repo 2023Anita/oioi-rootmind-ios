@@ -1,0 +1,13 @@
+id: harmony
+kind: word
+chain: 各不相同却合成一首歌 → 和谐；和声
+idea: 几个不同打扮的人手拉手围成一圈，头顶飘着音符
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [120, 370], scale: 0.85, face: right, mood: happy, hat: ink, hands: {r: [190, 340], l: [90, 380]}, feet: {l: [100, 468], r: [140, 468]}}
+  - {type: person, name: b, hip: [250, 370], scale: 0.85, face: front, mood: happy, hair: long, dress: red, hands: {l: [192, 340], r: [320, 340]}, feet: {l: [235, 468], r: [265, 468]}}
+  - {type: person, name: c, hip: [380, 370], scale: 0.85, face: front, mood: happy, beard: true, hands: {l: [322, 340], r: [450, 340]}, feet: {l: [365, 468], r: [395, 468]}, scarf: red}
+  - {type: person, name: d, hip: [500, 370], scale: 0.85, face: left, mood: happy, hair: bun, dress: sky, hands: {l: [452, 340], r: [530, 380]}, feet: {l: [485, 468], r: [520, 468]}}
+  - {type: note, at: [220, 140], scale: 0.6}
+  - {type: note, at: [320, 110], scale: 0.6}
+  - {type: note, at: [420, 150], scale: 0.6}

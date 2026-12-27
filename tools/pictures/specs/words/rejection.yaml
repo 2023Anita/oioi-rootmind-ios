@@ -1,0 +1,13 @@
+id: rejection
+kind: word
+root: ject
+chain: 扔回去 → 不收 → 拒绝；排斥
+idea: 一张盖着红叉的申请书被扔回到垂头丧气的人面前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [460, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: sad, hands: {l: [136, 400], r: [204, 400]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, look: 20}
+  - {type: paper, at: [300, 400], scale: 1.0, lines: 3}
+  - {type: line, pts: [[270, 370], [330, 430]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[330, 370], [270, 430]], w: 9, col: red, smooth: false}
+  - {type: bold_arrow, pts: [[470, 200], [390, 230], [320, 330]], width: 16, col: red}
+  - {type: hand, at: [500, 160], scale: 0.8, ang: -110, flip: true}

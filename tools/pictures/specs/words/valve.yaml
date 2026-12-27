@@ -1,0 +1,9 @@
+id: valve
+kind: word
+chain: 拧动阀门，水流开或关 → 阀门；瓣膜
+idea: 管道上的红色手轮被手拧动，水从管口流出
+items:
+  - {type: b98_valve, at: [280, 340], scale: 2.0}
+  - {type: hand, at: [280, 180], scale: 0.8, ang: 180}
+  - {type: orbit, at: [280, 240], rx: 70, ry: 20, a0: 200, a1: 340, col: red}
+  - {type: drops, pts: [[480, 380], [490, 420], [470, 450]], scale: 0.3}

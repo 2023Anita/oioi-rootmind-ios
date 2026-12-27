@@ -1,0 +1,12 @@
+id: counsel
+kind: word
+chain: 老师坐下来劝学生别退学 → 建议；律师；劝告
+idea: 老师一手搭在学生肩上，指向远处的学校，学生原本要往反方向走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [480, 470], scale: 1.0}
+  - {type: person, name: t, hip: [320, 356], face: right, mood: happy, hands: {r: [420, 280], l: [250, 280]}, feet: {l: [295, 466], r: [345, 466]}, scarf: red}
+  - {type: person, name: s, hip: [200, 386], face: left, mood: sad, scale: 0.75, feet: {l: [185, 466], r: [215, 466]}}
+  - {type: dashes, pts: [[150, 250], [80, 250]], w: 3, head: 10}
+  - {type: b96_cross_x, at: [110, 220], scale: 0.4}
+  - {type: dashes, pts: [[430, 270], [470, 300]], w: 3, head: 10, col: red}

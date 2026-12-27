@@ -1,0 +1,12 @@
+id: ignorance
+kind: word
+root: gno
+chain: 不知道 → 什么都不懂 → 无知
+idea: 人闭着眼，捂住耳朵，面前一本上锁的书
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
+  - {type: person, hip: [220, 360], face: front, mood: sleep, hands: {l: [190, 230], r: [250, 230]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: book, at: [420, 380], scale: 1.2}
+  - {type: lock, at: [420, 350], scale: 0.6}
+  - {type: line, pts: [[394, 194], [446, 246]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[446, 194], [394, 246]], w: 9, col: red, smooth: false}

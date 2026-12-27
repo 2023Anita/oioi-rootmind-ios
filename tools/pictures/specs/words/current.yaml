@@ -1,0 +1,10 @@
+id: current
+kind: word
+root: cur
+chain: 一直在流 → 水流；电流；当前的
+idea: 河水顺着红箭头往前流，河上一道电线也闪着电
+items:
+  - {type: water, at: [0, 0], y: 360, x: [40, 560], rows: 4, col: sky}
+  - {type: bold_arrow, pts: [[80, 330], [500, 330]], width: 18, col: red}
+  - {type: line, pts: [[40, 160], [560, 160]], w: 4}
+  - {type: bolt, at: [300, 160], scale: 0.6}

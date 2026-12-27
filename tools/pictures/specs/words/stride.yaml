@@ -1,0 +1,8 @@
+id: stride
+kind: word
+chain: 迈开一大步往前跨 → 大步；进展
+idea: 人张开长腿大步跨过，前后两个脚印离得很远
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 340], face: right, mood: happy, lean: 10, hands: {l: [380, 300], r: [220, 330]}, feet: {l: [170, 466], r: [430, 466]}, scarf: red}
+  - {type: arrow, pts: [[170, 500], [430, 500]], col: red, w: 5}

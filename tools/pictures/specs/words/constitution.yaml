@@ -1,0 +1,11 @@
+id: constitution
+kind: word
+root: sist
+chain: 大家一起立下的根本 → 宪法；体质；构成
+idea: 一卷大卷轴立在台座上，周围的人都举起手
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: box, at: [230, 380], size: [140, 90], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: scroll, at: [300, 300], scale: 1.4, ang: 90}
+  - {type: person, name: a, hip: [120, 385], face: right, mood: happy, scale: 0.8, feet: {l: [105.6, 466], r: [134.4, 466]}, hands: {r: [150, 230]}}
+  - {type: person, name: b, hip: [480, 385], face: left, mood: happy, scale: 0.8, feet: {l: [465.6, 466], r: [494.4, 466]}, hands: {l: [450, 230]}}

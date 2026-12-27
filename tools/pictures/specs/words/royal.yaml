@@ -1,0 +1,12 @@
+id: royal
+kind: word
+root: reg
+chain: 国王的 → 皇家的；王室的
+idea: 城堡前的软垫上放着一顶王冠，旁边一根笔直的权杖
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: castle, at: [300, 300], scale: 1.4}
+  - {type: box, at: [220, 400], size: [160, 40], depth: 18, faces: {front: red, top: red}, opacity: {top: 0.35}}
+  - {type: crown, at: [300, 370], scale: 0.9}
+  - {type: line, pts: [[440, 470], [440, 300]], w: 7, col: gold}
+  - {type: ball, at: [440, 290], r: 14, col: gold}

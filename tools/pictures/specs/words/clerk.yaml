@@ -1,0 +1,11 @@
+id: clerk
+kind: word
+root: cler
+chain: 识字记账的人 → 职员；店员
+idea: 柜台后的人提笔记账，旁边放着账本
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: right, mood: calm, hands: {r: [370, 340]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: box, at: [200, 350], size: [260, 120], depth: 26}
+  - {type: pen, at: [375, 325], scale: 0.5, ang: 30}
+  - {type: book, at: [420, 335], scale: 0.5}

@@ -1,0 +1,13 @@
+id: mandate
+kind: word
+root: mand
+chain: 把命令交下去 → 有权去办 → 授权；命令
+idea: 高处戴王冠的人把盖红印的卷轴交给下面的人，红箭头向下
+items:
+  - {type: poly, pts: [[40, 330], [250, 330], [250, 470], [40, 470]], fill: gold, opacity: 0.4}
+  - {type: person, name: k, hip: [140, 224], face: right, mood: calm, hands: {r: [230, 290]}, feet: {l: [118, 326], r: [162, 326]}, scarf: red}
+  - {type: crown, at: [140, 178], scale: 0.4}
+  - {type: paper, at: [280, 300], scale: 0.7, seal: true}
+  - {type: ground, y: 470, x: [250, 560], shadows: [[400, 45]]}
+  - {type: person, name: p, hip: [400, 364], face: left, mood: happy, hands: {l: [320, 290], r: [330, 300]}, feet: {l: [378, 466], r: [422, 466]}, scarf: red}
+  - {type: arrow, pts: [[300, 320], [330, 350]], col: red, w: 5}

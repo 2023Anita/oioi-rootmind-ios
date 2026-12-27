@@ -1,0 +1,15 @@
+id: linen
+kind: word
+chain: 亚麻纤维织成的布 → 亚麻布；床单
+idea: 一株开蓝花的亚麻，旁边一摞叠好的白布
+items:
+  - {type: line, pts: [[140, 470], [140, 200]], w: 4, col: sage}
+  - {type: line, pts: [[170, 470], [180, 220]], w: 4, col: sage}
+  - {type: flower, at: [140, 190], scale: 0.5, col: sky}
+  - {type: flower, at: [180, 210], scale: 0.5, col: sky}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[280, 466], [500, 466], [500, 436], [280, 436]], fill: paper}
+  - {type: poly, pts: [[280, 430], [500, 430], [500, 400], [280, 400]], fill: paper}
+  - {type: poly, pts: [[280, 394], [500, 394], [500, 364], [280, 364]], fill: paper}
+  - {type: poly, pts: [[280, 358], [500, 358], [500, 328], [280, 328]], fill: paper}
+  - {type: line, pts: [[280, 330], [500, 330]], w: 2}

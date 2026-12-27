@@ -1,0 +1,9 @@
+id: educational
+kind: word
+root: duc
+chain: 把人引出来的 → 教育的
+idea: 黑板、书和亮着的灯泡放在一起
+items:
+  - {type: board, at: [300, 260], scale: 2.0}
+  - {type: book, at: [160, 450], scale: 0.8}
+  - {type: bulb, at: [450, 440], scale: 0.7, 'on': true}

@@ -1,0 +1,10 @@
+id: duration
+kind: word
+root: dur
+chain: 持续多长 → 持续时间
+idea: 沙漏旁一条长箭头，从开始拉到结束
+items:
+  - {type: hourglass, at: [300, 220], scale: 1.6}
+  - {type: line, pts: [[100, 420], [100, 460]], w: 6, col: red}
+  - {type: line, pts: [[500, 420], [500, 460]], w: 6, col: red}
+  - {type: bold_arrow, pts: [[110, 440], [490, 440]], width: 12, col: red}

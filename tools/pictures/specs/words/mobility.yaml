@@ -1,0 +1,13 @@
+id: mobility
+kind: word
+root: mov
+chain: 能移动 → 来去自如 → 流动性；移动能力
+idea: 坐轮椅的人往四个方向都能走，四个红箭头向外
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wheel, at: [300, 420]}
+  - {type: chair, at: [290, 410], flip: false}
+  - {type: person, name: p, hip: [296, 380], face: right, mood: happy, feet: {l: [354, 466], r: [370, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: arrow, pts: [[180, 300], [90, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 300], [510, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 160], [300, 90]], col: red, w: 5}

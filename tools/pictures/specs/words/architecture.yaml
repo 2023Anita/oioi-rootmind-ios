@@ -1,0 +1,10 @@
+id: architecture
+kind: word
+root: arch
+chain: 首要的建造者 → 造房子的学问 → 建筑学
+idea: 一座柱子大殿旁放着直尺和曲尺，人在比划
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [340, 400], scale: 2.0}
+  - {type: square_tool, at: [120, 200], scale: 0.9}
+  - {type: ruler, at: [140, 300], scale: 1.2, ang: -20}

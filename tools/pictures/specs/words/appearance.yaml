@@ -1,0 +1,10 @@
+id: appearance
+kind: word
+root: par
+chain: 显现出来 → 出现；外表
+idea: 帘子拉开，一个人走出来亮相，身上闪着光
+items:
+  - {type: curtain, at: [300, 290], scale: 2.4, open: 0.8}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, hands: {l: [240, 240], r: [360, 240]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: star_sky, pts: [[200, 150], [400, 150]], r: 10}

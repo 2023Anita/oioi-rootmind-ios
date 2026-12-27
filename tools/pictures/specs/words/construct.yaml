@@ -1,0 +1,12 @@
+id: construct
+kind: word
+root: struct
+chain: 堆在一起往上建 → 建造；构建
+idea: 人把一块砖搬上一座砖块堆成的金字塔顶，红箭头向内合拢
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40], [380, 150]]}
+  - {type: blocks, at: [230, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0.5, 1], [1.5, 1], [2.5, 1], [1, 2], [2, 2]], cols: [gold, gold]}
+  - {type: box, at: [320, 300], size: [60, 44], depth: 14, faces: {front: red}}
+  - {type: person, name: p, hip: [130, 356], lean: 24, face: right, mood: strain, hands: {l: [300, 330], r: [310, 320]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: arrow, pts: [[500, 200], [420, 270]], col: red, w: 5}
+  - {type: arrow, pts: [[250, 200], [330, 260]], col: red, w: 5}

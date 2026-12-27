@@ -1,0 +1,13 @@
+id: dictate
+kind: word
+root: dict
+chain: 说给别人写 → 口述；规定
+idea: 一个人说话，另一个人低头飞快地记下来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [220, 270]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: sound, at: [210, 230], ang: 0, span: 60, n: 3, r0: 20, step: 18}
+  - {type: box, at: [310, 380], size: [180, 90], depth: 20}
+  - {type: person, name: p, hip: [450, 358], lean: -15, face: left, mood: calm, hands: {l: [380, 370]}, feet: {l: [424, 466], r: [476, 466]}}
+  - {type: pen, at: [370, 355], scale: 0.5}
+  - {type: paper, at: [360, 370], scale: 0.5}

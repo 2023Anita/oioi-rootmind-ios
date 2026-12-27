@@ -1,0 +1,11 @@
+id: drag
+kind: word
+root: draw
+chain: 拉 → 拖；拉
+idea: 人弓着背，在地上拖着一个沉重的大麻袋
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 358], lean: -30, face: left, mood: strain, hands: {r: [300, 380], l: [290, 390]}, feet: {l: [140, 466], r: [220, 466]}, scarf: red}
+  - {type: sack, at: [380, 410], scale: 1.2, ang: -60}
+  - {type: motion, at: [470, 420], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: line, pts: [[300, 385], [340, 390]], w: 5}

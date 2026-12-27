@@ -1,0 +1,11 @@
+id: overturn
+kind: word
+chain: 整个翻个底朝天 → 推翻；翻倒
+idea: 一辆车被翻过来，轮子朝天，旁边一个大大的翻转箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[160, 380], [400, 380], [400, 440], [160, 440]], fill: gold}
+  - {type: wheel, at: [200, 360], scale: 0.3}
+  - {type: wheel, at: [360, 360], scale: 0.3}
+  - {type: bold_arrow, pts: [[440, 420], [500, 300], [440, 200], [330, 200]], width: 20, col: red}
+  - {type: effort, at: [280, 450], r: 30, angles: [-150, -30], len: 14}

@@ -1,0 +1,11 @@
+id: element
+kind: word
+chain: 构成东西的一小块 → 要素 → 元素
+idea: 一个大球由几块不同颜色的拼块组成，其中一块被拿出来
+items:
+  - {type: ball, at: [250, 300], r: 120, col: gold}
+  - {type: line, pts: [[250, 180], [250, 420]], w: 4}
+  - {type: line, pts: [[130, 300], [370, 300]], w: 4}
+  - {type: poly, pts: [[250, 300], [370, 300], [360, 360], [310, 410], [250, 420]], fill: paper}
+  - {type: poly, pts: [[400, 330], [520, 330], [510, 390], [460, 440], [400, 450]], fill: red, opacity: 0.6}
+  - {type: arrow, pts: [[360, 380], [400, 390]], col: red, w: 5}

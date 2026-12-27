@@ -1,0 +1,10 @@
+id: skull
+kind: word
+chain: 包着大脑的那块硬骨头 → 颅骨
+idea: 考古刷子正刷去泥土，露出一个古老的头骨
+items:
+  - {type: poly, pts: [[40, 380], [560, 380], [560, 520], [40, 520]], fill: gold}
+  - {type: b97_skull, at: [280, 340], scale: 2.0}
+  - {type: brush, at: [450, 240], scale: 1.0, ang: 40}
+  - {type: hand, at: [490, 180], scale: 0.8, ang: -30, flip: true, curl: 0.7}
+  - {type: dashes, pts: [[400, 300], [360, 330]], w: 3}

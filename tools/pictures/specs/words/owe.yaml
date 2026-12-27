@@ -1,0 +1,11 @@
+id: owe
+kind: word
+chain: 借了钱还没还，欠着一笔 → 欠
+idea: 学生背上压着一个钱袋，手里一张写着欠条的纸，对面是银行
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 366], lean: 20, face: right, mood: sad, hands: {r: [290, 320], l: [200, 260]}, feet: {l: [195, 466], r: [250, 466]}, scarf: red}
+  - {type: moneybag, at: [180, 220], scale: 1.0}
+  - {type: paper, at: [310, 320], scale: 0.5}
+  - {type: temple, at: [460, 370], scale: 1.0}
+  - {type: dashes, pts: [[330, 300], [400, 300]], w: 3, head: 12, col: red}

@@ -1,0 +1,7 @@
+id: neutral
+kind: word
+chain: 两边一样重，不偏不倚 → 中立的；中性的
+idea: 一架水平的天平，两边各放一个同样的球，中间的人站着不动
+items:
+  - {type: scale, at: [300, 150], arm: 170, tilt: 0, height: 300, left: {type: ball, r: 30, col: red, false: [0, -26]}, right: {type: ball, r: 30, col: sky, false: [0, -26]}}
+  - {type: dashes, pts: [[100, 150], [500, 150]], w: 2, col: red}

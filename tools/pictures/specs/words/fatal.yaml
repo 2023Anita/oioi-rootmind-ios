@@ -1,0 +1,9 @@
+id: fatal
+kind: word
+root: fa
+chain: 命中注定的 → 逃不过的结局 → 致命的
+idea: 一块墓碑，旁边枯倒的花
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: [[300, 45]]}
+  - {type: tombstone, at: [300, 360], scale: 2.0}
+  - {type: flower, at: [440, 430], scale: 0.8, ang: 70}

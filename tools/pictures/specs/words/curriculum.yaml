@@ -1,0 +1,13 @@
+id: curriculum
+kind: word
+root: cur
+chain: 要跑完的跑道 → 课程
+idea: 跑道上一本本书排成路标，学生沿着跑道跑过去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: path, at: [0, 0], near: [60, 540, 520], far: [300, 260]}
+  - {type: book, at: [210, 440], scale: 0.5}
+  - {type: book, at: [320, 370], scale: 0.4}
+  - {type: book, at: [300, 300], scale: 0.3}
+  - {type: person, name: p, hip: [120, 392], lean: 20, face: right, mood: calm, scale: 0.7, hands: {r: [170, 330]}, feet: {l: [102, 466], r: [138, 466]}, scarf: red}
+  - {type: flag, at: [300, 220], scale: 0.4}

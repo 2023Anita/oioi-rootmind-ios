@@ -1,0 +1,12 @@
+id: receipt
+kind: word
+root: cept
+chain: 拿回来的凭条 → 收据；收到
+idea: 人付了钱，对面递回一张盖章的小单子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [260, 300]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: paper, at: [275, 300], scale: 0.6, seal: true}
+  - {type: person, name: p, hip: [440, 358], face: left, mood: calm, hands: {l: [340, 330]}, feet: {l: [414, 466], r: [466, 466]}}
+  - {type: coin_face, at: [330, 340], scale: 0.3}
+  - {type: bold_arrow, pts: [[400, 200], [260, 220]], width: 12, col: red}

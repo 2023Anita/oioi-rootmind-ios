@@ -1,0 +1,12 @@
+id: alliance
+kind: word
+root: lig
+chain: 绑在一起 → 结成联盟
+idea: 两座城堡之间拉着一根绳，绳中间打着结
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: castle, at: [130, 380], scale: 0.9}
+  - {type: castle, at: [470, 380], scale: 0.9}
+  - {type: rope, pts: [[200, 300], [300, 330], [400, 300]], thick: 6}
+  - {type: knot, at: [300, 330], scale: 0.8}
+  - {type: heart, at: [300, 200], r: 20}

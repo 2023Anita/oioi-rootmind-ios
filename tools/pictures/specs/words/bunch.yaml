@@ -1,0 +1,15 @@
+id: bunch
+kind: word
+chain: 几枝花扎成一大束 → 一束；一群
+idea: 一只手握着用丝带扎起来的一大束花
+items:
+  - {type: line, pts: [[300, 460], [200, 230]], w: 4, col: sage}
+  - {type: line, pts: [[300, 460], [260, 190]], w: 4, col: sage}
+  - {type: line, pts: [[300, 460], [330, 180]], w: 4, col: sage}
+  - {type: line, pts: [[300, 460], [400, 220]], w: 4, col: sage}
+  - {type: flower, at: [200, 200], scale: 0.9}
+  - {type: flower, at: [262, 160], scale: 0.9}
+  - {type: flower, at: [334, 150], scale: 0.9}
+  - {type: flower, at: [404, 190], scale: 0.9}
+  - {type: knot, at: [290, 380], scale: 0.5, col: red}
+  - {type: hand, at: [300, 420], scale: 0.8, ang: 0, curl: 0.7}

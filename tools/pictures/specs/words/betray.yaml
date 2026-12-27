@@ -1,0 +1,10 @@
+id: betray
+kind: word
+chain: 背着同伴把钥匙偷递给外人 → 背叛；泄露
+idea: 中间的人和左边朋友握手，背后的手却把钥匙递给右边的陌生人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [120, 360], face: right, mood: happy, hands: {r: [200, 300]}, feet: {l: [98.0, 466], r: [142.0, 466]}, scarf: gold}
+  - {type: person, name: p, hip: [280, 360], face: left, mood: happy, hands: {l: [204, 300], r: [360, 360]}, feet: {l: [302.0, 466], r: [258.0, 466]}, scarf: red}
+  - {type: key, at: [380, 360], scale: 0.6}
+  - {type: person, name: b, hip: [460, 360], face: left, mood: angry, hands: {l: [395, 362]}, feet: {l: [482.0, 466], r: [438.0, 466]}, hat: ink}

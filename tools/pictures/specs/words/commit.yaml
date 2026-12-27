@@ -1,0 +1,10 @@
+id: commit
+kind: word
+root: mit
+chain: 全部交出去 → 托付；承诺 → 犯（错）
+idea: 一只手把一整箱东西全推给另一只手，红箭头
+items:
+  - {type: hand, at: [130, 360], scale: 1.1, ang: 80}
+  - {type: box, at: [220, 300], size: [160, 110], depth: 40, faces: {front: red, top: gold}, opacity: {top: 0.3}}
+  - {type: hand, at: [470, 360], scale: 1.1, ang: -80, flip: true}
+  - {type: bold_arrow, pts: [[160, 200], [300, 180], [440, 200]], width: 18, col: red}

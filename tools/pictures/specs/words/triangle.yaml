@@ -1,0 +1,10 @@
+id: triangle
+kind: word
+root: angl
+chain: 三个角 → 三角形
+idea: 一个大三角形，三个角上各一颗红点
+items:
+  - {type: poly, pts: [[300, 120], [510, 470], [90, 470]], fill: gold}
+  - {type: ball, at: [300, 140], r: 14, col: red}
+  - {type: ball, at: [480, 456], r: 14, col: red}
+  - {type: ball, at: [120, 456], r: 14, col: red}

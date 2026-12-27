@@ -1,0 +1,13 @@
+id: infection
+kind: word
+root: fac
+chain: 放进去作怪 → 病菌钻进身体 → 感染
+idea: 红色小病菌顺着红箭头钻进人身上的伤口，人发烧捂头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 45]]}
+  - {type: person, hip: [330, 360], face: right, mood: sad, hands: {l: [320, 220], r: [400, 380]}, feet: {l: [300, 466], r: [360, 466]}, scarf: red}
+  - {type: thermometer, at: [420, 200], scale: 0.8, level: 0.9}
+  - {type: ball, at: [130, 250], r: 12, col: red}
+  - {type: ball, at: [160, 300], r: 10, col: red}
+  - {type: ball, at: [110, 320], r: 9, col: red}
+  - {type: bold_arrow, pts: [[170, 270], [260, 300]], width: 16, col: red}

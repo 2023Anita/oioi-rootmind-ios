@@ -1,0 +1,8 @@
+id: bulletin
+kind: word
+chain: 贴在公告栏上的通知 → 公告；简报
+idea: 公告栏上钉着几张通知，一人凑近看
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_bulletin, at: [330, 300], scale: 1.6}
+  - {type: person, name: p, hip: [110, 360], face: right, mood: think, hands: {r: [180, 260]}, feet: {l: [88.0, 466], r: [132.0, 466]}, scarf: red}

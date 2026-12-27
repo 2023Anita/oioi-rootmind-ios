@@ -1,0 +1,10 @@
+id: lender
+kind: word
+chain: 把钱借给别人的人 → 贷方；出借人
+idea: 左边人把钱袋递给右边人，右边人伸手接
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: happy, hands: {r: [250, 310]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red}
+  - {type: moneybag, at: [280, 300], scale: 0.8}
+  - {type: person, name: a, hip: [440, 360], face: left, mood: happy, hands: {l: [320, 316]}, feet: {l: [462.0, 466], r: [418.0, 466]}, scarf: gold}
+  - {type: arrow, pts: [[200, 220], [400, 220]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: apologize
+kind: word
+root: log
+chain: 离开 + 言 → 说话求原谅 → 道歉
+idea: 人鞠躬递上一朵花，旁边一只打碎的杯子，对方消了气
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [430, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: sad, hands: {r: [300, 330], l: [290, 340]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 35}
+  - {type: flower, at: [320, 300], scale: 0.6, ang: 60}
+  - {type: poly, pts: [[120, 466], [140, 440], [160, 466]], fill: red}
+  - {type: person, hip: [440, 360], face: left, mood: calm, hands: {l: [406, 400], r: [474, 400]}, feet: {l: [410, 466], r: [470, 466]}}
+  - {type: bubble, at: [300, 150], rx: 50, ry: 34, kind: speech, fill: gold, tail: [260, 220], dots: [[286, 150], [300, 150], [314, 150]]}

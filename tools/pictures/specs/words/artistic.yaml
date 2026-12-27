@@ -1,0 +1,11 @@
+id: artistic
+kind: word
+chain: 画画、奏乐、跳舞样样在行 → 艺术的
+idea: 画架上的画、调色笔，旁边音符和跳舞的人
+items:
+  - {type: easel, at: [180, 280], scale: 1.6}
+  - {type: brush, at: [300, 220], scale: 1.0, ang: 30}
+  - {type: ground, y: 470, x: [300, 560]}
+  - {type: person, name: d, hip: [440, 350], lean: -10, face: left, mood: happy, hands: {l: [380, 220], r: [510, 260]}, feet: {l: [420, 466], r: [500, 420]}, dress: red}
+  - {type: note, at: [330, 120], scale: 0.7}
+  - {type: note, at: [520, 140], scale: 0.6}

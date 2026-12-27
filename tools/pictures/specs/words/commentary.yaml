@@ -1,0 +1,10 @@
+id: commentary
+kind: word
+root: ment
+chain: 边看边讲想法 → 评论；解说
+idea: 电视屏幕里一场比赛，下面一个长长的对话泡讲个不停
+items:
+  - {type: board, at: [300, 230], scale: 1.8}
+  - {type: ball, at: [260, 240], r: 14, col: gold}
+  - {type: person, name: t, hip: [330, 238], face: left, mood: happy, scale: 0.4, feet: {l: [321, 276], r: [339, 276]}}
+  - {type: bubble, at: [300, 430], rx: 180, ry: 46, kind: speech, tail: [300, 360], fill: gold, dots: [[220, 430], [260, 430], [300, 430], [340, 430], [380, 430]]}

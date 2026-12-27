@@ -1,0 +1,12 @@
+id: legislation
+kind: word
+root: leg
+chain: 提出法律 → 定出法规 → 立法；法规
+idea: 一群人举手表决，中间一块新刻好的法律石板
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: tablet, at: [300, 220], scale: 1.8}
+  - {type: person, hip: [100, 376], face: right, mood: happy, hands: {r: [140, 180], l: [80, 400]}, feet: {l: [70, 482], r: [130, 482]}, scarf: red, scale: 0.85}
+  - {type: person, hip: [500, 376], face: left, mood: happy, hands: {l: [460, 180], r: [520, 400]}, feet: {l: [470, 482], r: [530, 482]}, scale: 0.85}
+  - {type: crowd, at: [300, 440], scale: 1.6, n: 3, rows: 1}
+  - {type: pen, at: [400, 150], scale: 0.9, ang: 30}

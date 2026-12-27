@@ -1,0 +1,11 @@
+id: attend
+kind: word
+root: tend
+chain: 把心伸向那里 → 注意 → 出席
+idea: 台下坐满学生，都朝讲台上的老师看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[430, 40]]}
+  - {type: board, at: [480, 190], scale: 0.9}
+  - {type: person, name: t, hip: [420, 356], face: left, mood: happy, hands: {l: [350, 240]}, feet: {l: [398, 466], r: [442, 466]}, bend: {l_arm: 1}, scarf: red}
+  - {type: crowd, at: [180, 400], scale: 1.6, n: 3, rows: 2, happy: true}
+  - {type: arrow, pts: [[200, 250], [330, 230]], col: red, w: 5}

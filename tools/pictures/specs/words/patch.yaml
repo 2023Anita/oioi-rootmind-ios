@@ -1,0 +1,9 @@
+id: patch
+kind: word
+chain: 衣服破洞上缝一小块布 → 补丁；小块
+idea: 一件外套肘部缝着一块方形红补丁，针线还在
+items:
+  - {type: coat, at: [280, 300], scale: 2.6, col: sky}
+  - {type: poly, pts: [[360, 340], [420, 340], [420, 400], [360, 400]], fill: red}
+  - {type: dashes, pts: [[360, 340], [420, 340], [420, 400], [360, 400], [360, 340]], w: 2, dash: 6, gap: 6}
+  - {type: b96_needle, at: [480, 440], scale: 0.8, ang: -30}

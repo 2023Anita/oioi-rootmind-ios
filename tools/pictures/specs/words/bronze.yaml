@@ -1,0 +1,13 @@
+id: bronze
+kind: word
+chain: 铜里掺进锡 → 铸成钟和器物 → 青铜
+idea: 一块红铜和一块锡倒在一起熔化，箭头后变成一口金色的钟
+items:
+  - {type: ball, at: [110, 200], r: 40, col: red}
+  - {type: ball, at: [110, 360], r: 40, col: sky}
+  - {type: arrow, pts: [[160, 220], [240, 270]], col: ink, w: 4}
+  - {type: arrow, pts: [[160, 340], [240, 300]], col: ink, w: 4}
+  - {type: fire, at: [280, 400], scale: 0.8}
+  - {type: pot, at: [280, 290], scale: 0.7}
+  - {type: bold_arrow, pts: [[340, 290], [400, 290]], width: 16, col: red}
+  - {type: bell, at: [480, 290], scale: 1.4}

@@ -1,0 +1,11 @@
+id: rebuild
+kind: word
+chain: 倒了的房子 → 一块块砖再砌起来 → 重建
+idea: 左边一堆塌下的砖，右边人正把砖一块块垒回房子的墙
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pile, at: [130, 440], scale: 0.9}
+  - {type: blocks, at: [300, 470], size: [56, 40], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [2, 1], [3, 1], [0.5, 2], [1.5, 2]], cols: [gold, red]}
+  - {type: person, name: p, hip: [500, 360], face: left, mood: strain, hands: {l: [430, 330], r: [440, 340]}, feet: {l: [470, 466], r: [530, 466]}, scarf: red}
+  - {type: blocks, at: [400, 350], size: [56, 40], cells: [[0, 0]], cols: [red]}
+  - {type: bold_arrow, pts: [[180, 360], [250, 260], [400, 240]], width: 16, col: red}

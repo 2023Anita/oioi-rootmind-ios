@@ -1,0 +1,12 @@
+id: customer
+kind: word
+root: custom
+chain: 习惯常来的人 → 顾客
+idea: 人提着篮子在店前买面包，店员递过来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 360], size: [200, 110], depth: 26}
+  - {type: bread, at: [380, 340], scale: 0.6}
+  - {type: person, name: p, hip: [470, 358], face: left, mood: calm, hands: {l: [400, 320]}, feet: {l: [444, 466], r: [496, 466]}}
+  - {type: person, name: p, hip: [180, 358], face: right, mood: happy, hands: {r: [300, 330]}, feet: {l: [154, 466], r: [206, 466]}, scarf: red}
+  - {type: coin_face, at: [300, 320], scale: 0.3}

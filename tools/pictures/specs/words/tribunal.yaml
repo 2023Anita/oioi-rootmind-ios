@@ -1,0 +1,11 @@
+id: tribunal
+kind: word
+root: tribut
+chain: 护民官坐的高位 → 判决的地方 → 法庭
+idea: 高台上法官举起法槌，下面站着被审的人
+items:
+  - {type: poly, pts: [[80, 300], [300, 300], [300, 470], [80, 470]], fill: gold, opacity: 0.6}
+  - {type: person, name: j, hip: [190, 209], face: right, mood: calm, scale: 0.8, hands: {r: [250, 200]}, feet: {l: [172, 296], r: [208, 296]}, bend: {r_arm: 1}, scarf: red}
+  - {type: gavel, at: [270, 200], scale: 0.7, ang: 30}
+  - {type: person, name: d, hip: [450, 373], face: left, mood: sad, scale: 0.85, feet: {l: [431, 466], r: [469, 466]}}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[450, 40]]}

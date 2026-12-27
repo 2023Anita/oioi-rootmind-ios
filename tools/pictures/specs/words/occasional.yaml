@@ -1,0 +1,9 @@
+id: occasional
+kind: word
+root: cad
+chain: 零星地落 → 不是常常有 → 偶尔的
+idea: 一朵云下只零零星星落下两滴雨
+items:
+  - {type: cloud, at: [300, 180], scale: 1.8}
+  - {type: drops, at: [0, 0], pts: [[240, 320], [370, 420]], scale: 0.4}
+  - {type: ground, y: 480, x: [40, 560]}

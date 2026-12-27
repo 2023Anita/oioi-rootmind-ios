@@ -1,0 +1,9 @@
+id: ordinary
+kind: word
+root: ord
+chain: 按常规顺序的 → 普普通通 → 普通的
+idea: 一排同样大小的方块整整齐齐排着，一个也不特别
+items:
+  - {type: ground, y: 420, x: [60, 540]}
+  - {type: blocks, at: [90, 420], size: [70, 70], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [5, 0]], cols: [gold, ink]}
+  - {type: arrow, pts: [[90, 300], [510, 300]], col: red, w: 5}

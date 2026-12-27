@@ -1,0 +1,11 @@
+id: purchase
+kind: word
+chain: 付钱换回一样东西 → 购买
+idea: 柜台前，一手递出钱，另一手接过一摞书
+items:
+  - {type: hand, at: [180, 330], scale: 1.0, ang: 90}
+  - {type: coin, at: [250, 330], scale: 0.8, stack: 2}
+  - {type: hand, at: [440, 300], scale: 1.0, ang: -90, flip: true}
+  - {type: book, at: [360, 290], scale: 0.9}
+  - {type: arrow, pts: [[220, 230], [360, 230]], col: red, w: 5}
+  - {type: arrow, pts: [[360, 420], [220, 420]], col: red, w: 5}

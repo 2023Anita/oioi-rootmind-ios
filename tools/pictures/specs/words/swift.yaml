@@ -1,0 +1,11 @@
+id: swift
+kind: word
+chain: 猎豹一闪而过 → 迅速的
+idea: 一只身带斑点的猎豹四腿伸展飞奔，后面长长的速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wolf, at: [340, 380], scale: 2.4, col: gold}
+  - {type: ball, at: [300, 360], r: 5, col: ink}
+  - {type: ball, at: [330, 375], r: 5, col: ink}
+  - {type: ball, at: [370, 362], r: 5, col: ink}
+  - {type: motion, at: [160, 360], ang: 180, n: 4, len: 60, gap: 18}

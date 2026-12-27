@@ -1,0 +1,13 @@
+id: transmission
+kind: word
+root: mit
+chain: 送过去 → 一站接一站 → 传播；传输
+idea: 两座塔之间，一道道信号波从一座传到另一座
+items:
+  - {type: pillar, at: [110, 350], scale: 1.6}
+  - {type: pillar, at: [490, 350], scale: 1.6}
+  - {type: sound, at: [160, 190], ang: 0, span: 40, n: 4}
+  - {type: sound, at: [340, 190], ang: 0, span: 40, n: 4}
+  - {type: paper_plane, at: [300, 250], scale: 0.6}
+  - {type: dashes, pts: [[160, 230], [440, 230]], w: 3, head: 12}
+  - {type: ground, y: 470, x: [40, 560]}

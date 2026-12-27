@@ -1,0 +1,11 @@
+id: consult
+kind: word
+chain: 拿着药去问医生行不行 → 咨询；查阅
+idea: 病人拿着药瓶问医生，医生翻着厚书回答
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: think, hands: {r: [250, 290], l: [150, 400]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: bottle, at: [265, 270], scale: 0.5}
+  - {type: person, name: d, hip: [430, 356], face: left, mood: calm, hands: {l: [370, 300], r: [380, 310]}, feet: {l: [410, 466], r: [450, 466]}}
+  - {type: book, at: [360, 300], scale: 0.7}
+  - {type: bubble, at: [300, 140], rx: 40, ry: 30, kind: speech, tail: [240, 200], fill: gold, dots: [[290, 140], [310, 140]]}

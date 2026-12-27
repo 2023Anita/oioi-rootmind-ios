@@ -1,0 +1,12 @@
+id: excitement
+kind: word
+root: cite
+chain: 心被唤起来 → 兴奋
+idea: 人捧着礼物高高跳起，周围冒出星星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 300], face: front, mood: happy, hands: {l: [220, 180], r: [380, 180]}, feet: {l: [250, 400], r: [350, 400]}, scarf: red}
+  - {type: gift, at: [300, 150], scale: 0.6}
+  - {type: star, at: [150, 160], r: 18, col: gold}
+  - {type: star, at: [460, 160], r: 18, col: gold}
+  - {type: motion, at: [300, 440], ang: 90, n: 3, len: 20, gap: 14}

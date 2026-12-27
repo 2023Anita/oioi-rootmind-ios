@@ -1,0 +1,9 @@
+id: dangle
+kind: word
+chain: 挂在树枝上晃来晃去 → 悬挂；摇晃
+idea: 人双手抓着树枝吊着，双脚悬空左右晃
+items:
+  - {type: tree, at: [200, 200], scale: 2.0}
+  - {type: line, pts: [[200, 180], [520, 160]], w: 10}
+  - {type: person, name: p, hip: [400, 330], face: front, mood: happy, hands: {l: [380, 168], r: [420, 166]}, feet: {l: [380, 440], r: [420, 440]}, scarf: red}
+  - {type: orbit, at: [400, 330], rx: 120, ry: 50, a0: 30, a1: 150, col: red}

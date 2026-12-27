@@ -1,0 +1,11 @@
+id: memory
+kind: word
+root: memor
+chain: 记住的东西 → 脑中留下的画面 → 记忆
+idea: 侧脸的头里装着一幅小画面：房子、树和太阳
+items:
+  - {type: profile_head, at: [230, 330], scale: 1.5}
+  - {type: bubble, at: [440, 190], rx: 120, ry: 90, kind: thought, tail: [330, 260], fill: gold}
+  - {type: house, at: [420, 230], scale: 0.6}
+  - {type: tree, at: [490, 210], scale: 0.35}
+  - {type: sun, at: [380, 150], scale: 0.25}

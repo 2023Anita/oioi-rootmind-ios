@@ -1,0 +1,12 @@
+id: transport
+kind: word
+root: port
+chain: 拿着越过去 → 运输
+idea: 人推着装满箱子的小车走过一座桥
+items:
+  - {type: bridge, at: [300, 400], scale: 2.4}
+  - {type: cart, at: [320, 320], size: [130, 70], col: gold}
+  - {type: box, at: [280, 270], size: [50, 40], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: box, at: [340, 270], size: [50, 40], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: person, name: p, hip: [190, 287], face: right, mood: strain, scale: 0.8, lean: 20, hands: {r: [255, 320]}, feet: {l: [172, 368], r: [208, 368]}, scarf: red}
+  - {type: arrow, pts: [[180, 150], [440, 150]], col: red, w: 5}

@@ -1,0 +1,10 @@
+id: unfortunately
+kind: word
+chain: 一场大火烧了图书馆 → 不幸地
+idea: 书架上的书被火焰吞没，一个人捂着脸难过
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: book, at: [380, 400], scale: 1.0}
+  - {type: book, at: [460, 420], scale: 0.9, ang: 20}
+  - {type: fire, at: [420, 330], scale: 1.6}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: sad, hands: {r: [190, 250], l: [170, 255]}, feet: {l: [145, 466], r: [195, 466]}, scarf: red}

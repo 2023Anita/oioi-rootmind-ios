@@ -1,0 +1,10 @@
+id: stab
+kind: word
+chain: 尖针猛地扎进去 → 刺；捅
+idea: 一只手握着长针用力扎进针垫，周围冒出用力线
+items:
+  - {type: b98_cushion, at: [300, 420], scale: 2.4}
+  - {type: line, pts: [[300, 410], [300, 200]], w: 4}
+  - {type: fist, at: [300, 200], scale: 0.9, ang: -90}
+  - {type: arrow, pts: [[380, 180], [380, 320]], col: red, w: 5}
+  - {type: effort, at: [300, 400], r: 40, angles: [-160, -130, -50, -20], len: 14}

@@ -1,0 +1,14 @@
+id: deserve
+kind: word
+root: serv
+chain: 认真服务到底 → 应得
+idea: 端着托盘服务的人收到一只奖杯，周围星星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [430, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [280, 300], l: [150, 300]}, scarf: red}
+  - {type: line, pts: [[110, 300], [180, 300]], w: 6, col: ink}
+  - {type: bowl, at: [140, 286], scale: 0.4}
+  - {type: person, name: b, hip: [430, 364], face: left, mood: happy, feet: {l: [412.0, 466], r: [448.0, 466]}, hands: {l: [300, 290]}}
+  - {type: trophy, at: [296, 270], scale: 0.6}
+  - {type: star, at: [260, 160], r: 14, col: gold}
+  - {type: star, at: [360, 140], r: 12, col: gold}

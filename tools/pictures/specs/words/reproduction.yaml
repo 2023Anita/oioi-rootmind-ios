@@ -1,0 +1,14 @@
+id: reproduction
+kind: word
+root: duc
+chain: 再引出一份 → 复制品；繁殖
+idea: 印章一下下盖出一模一样的图案
+items:
+  - {type: stamp, at: [150, 260], scale: 1.4}
+  - {type: paper, at: [300, 420], scale: 0.8, lines: 0}
+  - {type: star, at: [300, 420], r: 16, col: red}
+  - {type: paper, at: [420, 420], scale: 0.8, lines: 0}
+  - {type: star, at: [420, 420], r: 16, col: red}
+  - {type: paper, at: [180, 420], scale: 0.8, lines: 0}
+  - {type: star, at: [180, 420], r: 16, col: red}
+  - {type: bold_arrow, pts: [[250, 330], [450, 330]], width: 12, col: red}

@@ -1,0 +1,11 @@
+id: pasture
+kind: word
+chain: 山坡上围起来放牛的草地 → 牧场
+idea: 远山下一片围着篱笆的青草地，几头牛在吃草
+items:
+  - {type: mountain, at: [300, 200], scale: 2.2}
+  - {type: poly, pts: [[40, 300], [560, 290], [560, 540], [40, 540]], fill: sage, opacity: 0.35}
+  - {type: fence, at: [300, 300], n: 12, gap: 44}
+  - {type: ox, at: [200, 420]}
+  - {type: ox, at: [420, 400], scale: 0.8}
+  - {type: grass, at: [80, 500], n: 4}

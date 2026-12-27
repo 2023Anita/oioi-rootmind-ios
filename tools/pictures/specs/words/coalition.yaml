@@ -1,0 +1,13 @@
+id: coalition
+kind: word
+root: al
+chain: 一起长成一体 → 联合起来 → 联盟
+idea: 三个人手拉手站在一面旗下，两侧红箭头向中间合拢
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [240, 340]}, feet: {l: [144, 466], r: [196, 466]}}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: calm, hands: {l: [240, 340], r: [360, 340]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: person, name: p, hip: [430, 358], face: left, mood: calm, hands: {l: [360, 340]}, feet: {l: [404, 466], r: [456, 466]}}
+  - {type: flag, at: [300, 110], scale: 0.8}
+  - {type: bold_arrow, pts: [[60, 250], [120, 300]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[540, 250], [480, 300]], width: 16, col: red}

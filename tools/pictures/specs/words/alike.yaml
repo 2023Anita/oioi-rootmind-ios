@@ -1,0 +1,10 @@
+id: alike
+kind: word
+chain: 两个长得一模一样 → 相像的；同样地
+idea: 一对双胞胎并排站着，发型、衣服、姿势都一样
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [220, 360], face: front, mood: happy, hair: bun, dress: red, hands: {l: [170, 380], r: [270, 380]}, feet: {l: [195, 466], r: [245, 466]}}
+  - {type: person, name: b, hip: [380, 360], face: front, mood: happy, hair: bun, dress: red, hands: {l: [330, 380], r: [430, 380]}, feet: {l: [355, 466], r: [405, 466]}}
+  - {type: arrow, pts: [[260, 180], [340, 180]], col: red, w: 4}
+  - {type: arrow, pts: [[340, 180], [260, 180]], col: red, w: 4}

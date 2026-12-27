@@ -1,0 +1,10 @@
+id: monarchy
+kind: word
+root: arch
+chain: 一人统治的 → 国家归君主 → 君主制
+idea: 城堡顶上一顶大王冠，城下一群人
+items:
+  - {type: ground, y: 400, x: [40, 560]}
+  - {type: castle, at: [300, 330], scale: 1.3}
+  - {type: crown, at: [300, 120], scale: 0.9}
+  - {type: crowd, at: [300, 520], scale: 0.96, n: 5, rows: 1}

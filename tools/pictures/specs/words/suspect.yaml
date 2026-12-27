@@ -1,0 +1,11 @@
+id: suspect
+kind: word
+root: spect
+chain: 从下往上偷偷看 → 怀疑；嫌疑人
+idea: 人躲在箱子后面偷偷探头，盯着一个压低帽子的人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[440, 40]]}
+  - {type: box, at: [100, 340], size: [130, 130], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [200, 400], face: right, mood: think, lean: 10, feet: {l: [170, 466], r: [210, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: person, name: b, hip: [440, 364], face: left, mood: calm, feet: {l: [422.0, 466], r: [458.0, 466]}, hat: ink}
+  - {type: dashes, pts: [[230, 280], [400, 240]], w: 3, col: red, head: 14}

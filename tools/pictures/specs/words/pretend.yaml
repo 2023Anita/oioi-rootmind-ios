@@ -1,0 +1,10 @@
+id: pretend
+kind: word
+root: tend
+chain: 在前面伸出一张假脸 → 假装
+idea: 人把一张笑脸面具举在脸前，面具后面的真脸在哭
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: sad, hands: {r: [340, 240], l: [250, 380]}, feet: {l: [278, 466], r: [322, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: mask, at: [360, 220], scale: 0.8}
+  - {type: bold_arrow, pts: [[480, 300], [420, 260]], width: 14, col: red}

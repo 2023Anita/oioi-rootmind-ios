@@ -1,0 +1,10 @@
+id: thrill
+kind: word
+chain: 车子冲下陡坡，心怦怦直跳 → 激动；震颤
+idea: 过山车从高处俯冲下来，车上的人张嘴举手尖叫
+items:
+  - {type: line, pts: [[40, 120], [200, 140], [340, 480], [560, 500]], w: 6}
+  - {type: poly, pts: [[230, 220], [300, 280], [270, 310], [200, 250]], fill: red}
+  - {type: person, name: p, hip: [260, 230], face: right, mood: shout, lean: 40, scale: 0.5, hands: {l: [220, 170], r: [260, 160]}, feet: {l: [270, 260], r: [280, 262]}, scarf: red}
+  - {type: motion, at: [160, 200], ang: 210, n: 3, len: 30, gap: 14}
+  - {type: effort, at: [260, 160], r: 70, angles: [-150, -90, -30], len: 14}

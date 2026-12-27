@@ -1,0 +1,13 @@
+id: grid
+kind: word
+chain: 一张横竖交织的网 → 网格；电网
+idea: 几座电塔用电线连成一张网，把电送到每座房子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_tower, at: [120, 470], scale: 0.9}
+  - {type: b97_tower, at: [300, 470], scale: 0.9}
+  - {type: b97_tower, at: [480, 470], scale: 0.9}
+  - {type: line, pts: [[120, 300], [210, 320], [300, 300], [390, 320], [480, 300]], w: 3}
+  - {type: line, pts: [[120, 340], [210, 360], [300, 340], [390, 360], [480, 340]], w: 3}
+  - {type: bolt, at: [210, 200], scale: 0.4}
+  - {type: bolt, at: [390, 200], scale: 0.4}

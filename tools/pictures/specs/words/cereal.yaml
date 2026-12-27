@@ -1,0 +1,10 @@
+id: cereal
+kind: word
+chain: 麦子稻子玉米这些粮食 → 谷物；麦片
+idea: 一碗麦片，后面立着麦穗和玉米
+items:
+  - {type: grass, at: [120, 330], n: 4, gap: 24, h: 140, ear: true, col: gold}
+  - {type: line, pts: [[470, 330], [470, 160]], w: 5, col: sage}
+  - {type: poly, pts: [[450, 200], [490, 200], [480, 280], [460, 280]], fill: gold}
+  - {type: bowl, at: [300, 420], scale: 2.0}
+  - {type: ground, y: 480, x: [40, 560]}

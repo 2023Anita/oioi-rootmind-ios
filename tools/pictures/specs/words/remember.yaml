@@ -1,0 +1,12 @@
+id: remember
+kind: word
+root: memor
+chain: 再一次想起 → 浮现在脑中 → 记得
+idea: 人托着下巴，思考泡里又浮现出从前的小房子，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: think, hands: {l: [200, 250], r: [210, 330]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: bubble, at: [390, 190], rx: 140, ry: 100, kind: thought, tail: [250, 240], fill: gold}
+  - {type: house, at: [390, 250], scale: 0.8}
+  - {type: tree, at: [470, 230], scale: 0.4}
+  - {type: bold_arrow, pts: [[520, 370], [540, 300], [500, 240]], width: 14, col: red}

@@ -1,0 +1,11 @@
+id: delivery
+kind: word
+root: liber
+chain: 放开交出 → 一路送到家 → 递送；分娩；表达
+idea: 装满箱子的马车沿路驶向一座小房子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: cart_wagon, at: [230, 410], scale: 1.4}
+  - {type: house, at: [470, 470], scale: 1.2}
+  - {type: dashes, pts: [[330, 450], [400, 450]], w: 3, head: 12, col: red}
+  - {type: motion, at: [100, 400], ang: 180, n: 3, len: 30, gap: 14}

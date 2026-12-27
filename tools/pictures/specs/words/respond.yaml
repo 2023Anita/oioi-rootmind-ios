@@ -1,0 +1,11 @@
+id: respond
+kind: word
+root: spond
+chain: 回答承诺 → 回应；作出反应
+idea: 老师在板前提问，下面一人马上举手回答
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: board, at: [420, 270]}
+  - {type: person, name: t, hip: [300, 364], face: right, mood: calm, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {r: [360, 250]}}
+  - {type: person, name: p, hip: [140, 364], face: right, mood: happy, feet: {l: [122.0, 466], r: [158.0, 466]}, hands: {r: [180, 160]}, scarf: red}
+  - {type: bubble, at: [240, 140], rx: 50, ry: 34, kind: speech, fill: paper, tail: [180, 190], dots: [[225, 140], [240, 140], [255, 140]]}

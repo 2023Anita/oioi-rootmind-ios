@@ -1,0 +1,12 @@
+id: plot
+kind: word
+chain: 每家分到的一小块菜地 → 情节；小块地；密谋
+idea: 一块用篱笆围起的小菜地，人在里面浇水
+items:
+  - {type: poly, pts: [[100, 320], [500, 320], [540, 480], [60, 480]], fill: gold, opacity: 0.6}
+  - {type: fence, at: [300, 330], scale: 1.4}
+  - {type: sprout, at: [160, 430], scale: 0.6, stage: 2}
+  - {type: sprout, at: [260, 440], scale: 0.6, stage: 2}
+  - {type: sprout, at: [360, 430], scale: 0.6, stage: 2}
+  - {type: person, name: p, hip: [450, 370], face: left, mood: happy, scale: 0.8, hands: {l: [400, 340]}, feet: {l: [430, 456], r: [470, 456]}, scarf: red}
+  - {type: drops, pts: [[380, 370], [370, 400]], scale: 0.25}

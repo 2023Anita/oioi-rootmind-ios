@@ -1,0 +1,13 @@
+id: concentrate
+kind: word
+root: centr
+chain: 一起聚到中心 → 集中；浓缩
+idea: 放大镜把阳光聚成一个小亮点，纸上冒烟
+items:
+  - {type: sun, at: [110, 110], scale: 0.7}
+  - {type: magnifier, at: [300, 260], scale: 1.6}
+  - {type: dashes, pts: [[160, 150], [300, 400]], w: 3, head: 12}
+  - {type: dashes, pts: [[200, 120], [300, 400]], w: 3, head: 12}
+  - {type: ball, at: [300, 410], r: 10, col: red}
+  - {type: paper, at: [300, 440], scale: 1.2}
+  - {type: motion, at: [300, 380], ang: -90, n: 2, len: 14, gap: 14}

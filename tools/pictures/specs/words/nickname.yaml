@@ -1,0 +1,13 @@
+id: nickname
+kind: word
+chain: 大家给他起的外号 → 绰号
+idea: 人脖子上挂着一块新名牌，周围的人笑着朝他喊
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: line, pts: [[290, 240], [300, 300], [310, 240]], w: 2}
+  - {type: tag, at: [300, 310], scale: 0.7, ang: 90}
+  - {type: person, name: a, hip: [120, 381], face: right, mood: happy, scale: 0.8, feet: {l: [102.4, 466], r: [137.6, 466]}, scarf: gold}
+  - {type: person, name: b, hip: [480, 381], face: left, mood: happy, scale: 0.8, feet: {l: [497.6, 466], r: [462.4, 466]}, scarf: sky}
+  - {type: bubble, at: [130, 140], rx: 40, ry: 28, kind: speech, tail: [130, 200]}
+  - {type: bubble, at: [470, 140], rx: 40, ry: 28, kind: speech, tail: [470, 200]}

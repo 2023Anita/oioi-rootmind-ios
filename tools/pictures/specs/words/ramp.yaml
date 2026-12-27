@@ -1,0 +1,11 @@
+id: ramp
+kind: word
+chain: 门口一段斜斜的坡 → 坡道
+idea: 图书馆门口修了一道斜坡，轮椅顺着坡往上走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [470, 468], scale: 1.4}
+  - {type: b98_ramp, at: [300, 430], scale: 1.4}
+  - {type: b98_wheelchair, at: [230, 380], scale: 0.9, ang: -20}
+  - {type: person, name: p, hip: [226, 360], face: right, mood: happy, scale: 0.7, feet: {l: [256, 376], r: [262, 372]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: arrow, pts: [[180, 300], [360, 240]], col: red, w: 5}

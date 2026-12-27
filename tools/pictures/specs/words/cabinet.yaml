@@ -1,0 +1,9 @@
+id: cabinet
+kind: word
+chain: 两扇门的柜子装杯碗 → 橱柜
+idea: 一个双门木柜，顶上摆着杯子和碗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_cabinet, at: [300, 360], scale: 1.2}
+  - {type: cup, at: [240, 230], scale: 0.6}
+  - {type: bowl, at: [350, 240], scale: 0.7}

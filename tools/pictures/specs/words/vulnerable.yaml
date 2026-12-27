@@ -1,0 +1,10 @@
+id: vulnerable
+kind: word
+chain: 低矮小岛一碰就被浪淹 → 易受伤的；脆弱的
+idea: 一个比海面高不了多少的小岛，海水已经漫到房子门口
+items:
+  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
+  - {type: poly, pts: [[180, 385], [420, 385], [380, 360], [220, 360]], fill: gold}
+  - {type: house, at: [300, 362], scale: 0.7}
+  - {type: wave, at: [500, 330], scale: 1.0}
+  - {type: bold_arrow, pts: [[530, 200], [450, 300]], width: 14, col: red}

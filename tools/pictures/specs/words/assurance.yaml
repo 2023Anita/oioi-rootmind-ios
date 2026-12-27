@@ -1,0 +1,11 @@
+id: assurance
+kind: word
+root: sure
+chain: 给人的“放心”承诺 → 保证 → 自信
+idea: 经理和顾客握手，头顶一个打勾的盾牌
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: person, name: a, hip: [180, 356], face: right, mood: happy, hands: {r: [300, 330]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: person, name: b, hip: [420, 356], face: left, mood: happy, hands: {l: [300, 330]}, feet: {l: [398, 466], r: [442, 466]}}
+  - {type: shield, at: [300, 150], col: gold}
+  - {type: line, pts: [[280, 150], [296, 170], [324, 130]], w: 7, col: red, smooth: false}

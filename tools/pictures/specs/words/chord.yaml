@@ -1,0 +1,10 @@
+id: chord
+kind: word
+root: chord
+chain: 几根弦一起响 → 和弦；弦
+idea: 竖琴上三根弦同时被拨响，几个音符一起飘出
+items:
+  - {type: lyre, at: [250, 330], scale: 2.4}
+  - {type: note, at: [430, 150], scale: 0.6}
+  - {type: note, at: [480, 240], scale: 0.6}
+  - {type: sound, at: [370, 260], ang: -20, span: 80, n: 3, r0: 30, step: 26}

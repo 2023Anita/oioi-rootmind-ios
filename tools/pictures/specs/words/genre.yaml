@@ -1,0 +1,13 @@
+id: genre
+kind: word
+root: gen
+chain: 种类 → 作品的类型 → 体裁；类型
+idea: 书架上三本书，封面分别是剑、心和星星
+items:
+  - {type: box, at: [80, 430], size: [440, 20], depth: 10, faces: {front: gold, top: gold}}
+  - {type: poly, pts: [[110, 430], [110, 220], [210, 220], [210, 430]], fill: sky}
+  - {type: poly, pts: [[250, 430], [250, 200], [350, 200], [350, 430]], fill: red}
+  - {type: poly, pts: [[390, 430], [390, 240], [490, 240], [490, 430]], fill: gold}
+  - {type: sword, at: [160, 320], scale: 0.7}
+  - {type: heart, at: [300, 310], r: 20}
+  - {type: star, at: [440, 330], r: 22, col: gold}

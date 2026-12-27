@@ -1,0 +1,10 @@
+id: tumble
+kind: word
+chain: 从坡上骨碌碌滚下去 → 跌倒；暴跌
+idea: 人沿陡坡翻滚而下，身后虚线和转圈箭头
+items:
+  - {type: poly, pts: [[40, 140], [560, 480], [560, 540], [40, 540]], fill: sage, opacity: 0.3}
+  - {type: line, pts: [[40, 140], [560, 480]], w: 4}
+  - {type: person, name: p, hip: [340, 290], face: right, mood: surprise, lean: 120, hands: {l: [380, 380], r: [420, 360]}, feet: {l: [300, 200], r: [270, 230]}, scarf: red}
+  - {type: dashes, pts: [[100, 160], [200, 200], [260, 260]], w: 3, head: 0}
+  - {type: orbit, at: [340, 280], rx: 90, ry: 90, a0: 180, a1: 360, col: red}

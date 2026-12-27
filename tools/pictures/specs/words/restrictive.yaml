@@ -1,0 +1,12 @@
+id: restrictive
+kind: word
+root: strict
+chain: 限制着的 → 限制性的
+idea: 人被关在窄窄的一圈栅栏里，只能站着转不开身
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: fence, at: [220, 430], scale: 0.7}
+  - {type: fence, at: [380, 430], scale: 0.7}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: sad, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [280, 360], r: [320, 360]}, scarf: red}
+  - {type: arrow, pts: [[150, 330], [210, 330]], col: red, w: 5}
+  - {type: arrow, pts: [[450, 330], [390, 330]], col: red, w: 5}

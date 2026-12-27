@@ -1,0 +1,10 @@
+id: brick
+kind: word
+chain: 泥土晒干做成的方块 → 砖
+idea: 一面砖墙正在砌，人手里拿着一块砖往上放
+items:
+  - {type: blocks, at: [200, 470], size: [70, 40], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0.5, 1], [1.5, 1], [2.5, 1], [1, 2], [2, 2]], cols: [red]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [120, 356], face: right, mood: calm, hands: {r: [240, 320], l: [100, 400]}, feet: {l: [95, 466], r: [145, 466]}, scarf: red}
+  - {type: blocks, at: [230, 340], size: [70, 40], cells: [[0, 0]], cols: [red]}
+  - {type: sun, at: [480, 120], scale: 0.7}

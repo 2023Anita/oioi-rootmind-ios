@@ -1,0 +1,11 @@
+id: trap
+kind: word
+chain: 掉进去就出不来的陷阱 → 陷阱；困住
+idea: 一个倒扣的笼子用小棍撑着，下面放着奶酪，老鼠走过来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [200, 230], size: [180, 160], depth: 30, opacity: {front: 0.2}}
+  - {type: line, pts: [[250, 390], [260, 470]], w: 5}
+  - {type: poly, pts: [[290, 470], [340, 430], [340, 470]], fill: gold}
+  - {type: mouse, at: [470, 450], scale: 1.0}
+  - {type: dashes, pts: [[440, 440], [360, 450]], w: 2, head: 10, col: red}

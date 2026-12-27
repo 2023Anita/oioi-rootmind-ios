@@ -1,0 +1,12 @@
+id: coverage
+kind: word
+chain: 记者话筒对准洪水，大家都看到 → 报道；覆盖范围
+idea: 记者举着话筒站在被水淹的房子前，镜头大喇叭向外广播
+items:
+  - {type: water, y: 440, x: [300, 560], rows: 3, col: sky}
+  - {type: house, at: [440, 450], scale: 1.0}
+  - {type: ground, y: 470, x: [40, 300]}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: calm, hands: {r: [240, 260], l: [150, 400]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: megaphone, at: [260, 240], scale: 0.7}
+  - {type: sound, at: [300, 230], ang: -30, span: 60, n: 3, r0: 20, step: 18}
+  - {type: orbit, at: [300, 300], rx: 240, ry: 220, a0: 200, a1: 340, col: red}

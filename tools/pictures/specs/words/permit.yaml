@@ -1,0 +1,12 @@
+id: permit
+kind: word
+root: mit
+chain: 放过去 → 允许 → 许可证
+idea: 横杆抬起，红围巾的人举着一张盖章的通行证穿过关口
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: pillar, at: [180, 380], scale: 0.9}
+  - {type: line, pts: [[180, 300], [260, 170]], w: 7, col: red}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, hands: {r: [360, 240]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: paper, at: [380, 220], scale: 0.6, seal: true}
+  - {type: arrow, pts: [[300, 140], [440, 140]], col: red, w: 5}

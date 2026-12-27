@@ -1,0 +1,10 @@
+id: demonstrate
+kind: word
+root: mon
+chain: 完全指给人看 → 当面演示 → 证明；示范
+idea: 红围巾的人指着黑板上的图讲解，几个人在下面看
+items:
+  - {type: board, at: [360, 230], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: happy, hands: {r: [290, 220]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
+  - {type: crowd, at: [360, 450], n: 3}

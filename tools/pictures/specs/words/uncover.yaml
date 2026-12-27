@@ -1,0 +1,11 @@
+id: uncover
+kind: word
+chain: 把盖着的东西掀开 → 揭开；发现
+idea: 一只手把蒙在上面的布掀起，下面露出一颗闪亮的宝石
+items:
+  - {type: line, pts: [[60, 440], [540, 440]], w: 4}
+  - {type: gem, at: [300, 380], scale: 1.2}
+  - {type: effort, at: [300, 370], r: 70, angles: [-150, -110, -70, -30], len: 16, col: gold}
+  - {type: poly, pts: [[360, 120], [520, 150], [500, 300], [380, 260]], fill: red}
+  - {type: hand, at: [450, 110], scale: 0.9, ang: -30, flip: true, curl: 0.7}
+  - {type: bold_arrow, pts: [[250, 260], [300, 160], [370, 140]], width: 14, col: red}

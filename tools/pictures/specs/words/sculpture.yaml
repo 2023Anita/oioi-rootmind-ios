@@ -1,0 +1,11 @@
+id: sculpture
+kind: word
+chain: 大理石雕出的运动员像 → 雕塑
+idea: 底座上一尊掷铁饼姿势的灰色人像，雕刻刀和锤在旁边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[200, 390], [400, 390], [400, 470], [200, 470]], fill: gold}
+  - {type: person, name: s, hip: [300, 290], lean: 15, face: right, mood: calm, head_wash: ink, hands: {r: [380, 220], l: [230, 300]}, feet: {l: [260, 388], r: [340, 388]}}
+  - {type: ball, at: [385, 210], r: 18, col: sky}
+  - {type: hammer, at: [470, 420], scale: 0.7, ang: 80}
+  - {type: nail, at: [520, 430], scale: 0.6, ang: 70}

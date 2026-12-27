@@ -1,0 +1,11 @@
+id: patron
+kind: word
+root: patr
+chain: 像父亲一样扶持的人 → 赞助人；顾客
+idea: 留胡子的老人把一袋钱交给画画的年轻人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [420, 40]]}
+  - {type: person, name: f, hip: [150, 364], face: right, mood: happy, hands: {r: [250, 330]}, feet: {l: [128, 466], r: [172, 466]}, beard: true}
+  - {type: moneybag, at: [265, 320], scale: 0.5}
+  - {type: person, name: p, hip: [420, 364], face: left, mood: happy, hands: {l: [310, 320], r: [480, 300]}, feet: {l: [398, 466], r: [442, 466]}, scarf: red}
+  - {type: easel, at: [520, 340], scale: 0.7}

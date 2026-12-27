@@ -1,0 +1,9 @@
+id: utterance
+kind: word
+root: utter
+chain: 说到外面来的话 → 话语；发声
+idea: 婴儿张开嘴，第一声“咿呀”从嘴里冒出来
+items:
+  - {type: baby, at: [220, 330], scale: 2.0}
+  - {type: sound, at: [300, 300], ang: -10, span: 60, n: 3, r0: 30, step: 26}
+  - {type: bubble, at: [450, 180], rx: 70, ry: 46, kind: speech, tail: [380, 250], fill: gold, dots: [[430, 180], [470, 180]]}

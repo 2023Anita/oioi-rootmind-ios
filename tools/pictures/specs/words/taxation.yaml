@@ -1,0 +1,12 @@
+id: taxation
+kind: word
+chain: 每笔钱都被抽走一块交给国家 → 征税
+idea: 一排硬币从人手里滑进写着政府大楼的罐子
+items:
+  - {type: temple, at: [430, 220], scale: 1.4}
+  - {type: pot, at: [430, 400], scale: 1.0}
+  - {type: hand, at: [140, 300], scale: 1.0, ang: 90}
+  - {type: coin, at: [220, 300], scale: 0.7}
+  - {type: coin, at: [300, 330], scale: 0.7}
+  - {type: coin, at: [370, 360], scale: 0.7}
+  - {type: dashes, pts: [[200, 280], [390, 360]], w: 2, head: 12, col: red}

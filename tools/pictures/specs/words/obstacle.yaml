@@ -1,0 +1,12 @@
+id: obstacle
+kind: word
+root: sist
+chain: 挡在对面站着的东西 → 障碍
+idea: 一块大石头横在路中间，人停下脚步，前进的红箭头被挡住
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: stone, at: [330, 400], r: 80, col: gold}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: surprise, feet: {l: [112.0, 466], r: [148.0, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[180, 260], [280, 280]], width: 16, col: red}
+  - {type: line, pts: [[280, 180], [320, 220]], w: 7, col: red}
+  - {type: line, pts: [[320, 180], [280, 220]], w: 7, col: red}

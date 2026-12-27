@@ -1,0 +1,9 @@
+id: gulf
+kind: word
+chain: 一大片被陆地半围起的海 → 海湾；鸿沟
+idea: 大陆像手臂一样环抱一大片海，海上卷起风暴
+items:
+  - {type: water, y: 180, x: [40, 560], rows: 10, gap: 34, col: sky}
+  - {type: poly, pts: [[40, 40], [560, 40], [560, 300], [480, 200], [300, 140], [140, 200], [80, 320], [120, 520], [40, 560]], fill: sage}
+  - {type: orbit, at: [330, 360], rx: 60, ry: 30, a0: 0, a1: 330, col: red}
+  - {type: orbit, at: [330, 360], rx: 30, ry: 14, a0: 0, a1: 330, col: red}

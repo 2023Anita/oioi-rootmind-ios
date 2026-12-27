@@ -1,0 +1,13 @@
+id: mandatory
+kind: word
+root: mand
+chain: 命令规定的 → 非做不可 → 强制的
+idea: 一张盖红印的告示钉在柱子上，一排人都只能顺着红箭头走过去
+items:
+  - {type: pillar, at: [120, 330], scale: 1.2}
+  - {type: paper, at: [120, 240], scale: 0.8, seal: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 30], [400, 30], [500, 30]]}
+  - {type: person, name: a, hip: [300, 390], face: right, mood: sad, scale: 0.75, feet: {l: [284, 466], r: [316, 466]}}
+  - {type: person, name: p, hip: [400, 390], face: right, mood: sad, scale: 0.75, feet: {l: [384, 466], r: [416, 466]}, scarf: red}
+  - {type: person, name: b, hip: [500, 390], face: right, mood: sad, scale: 0.75, feet: {l: [484, 466], r: [516, 466]}}
+  - {type: bold_arrow, pts: [[230, 250], [400, 230], [540, 250]], width: 18, col: red}

@@ -1,0 +1,11 @@
+id: transportation
+kind: word
+root: port
+chain: 运过去 → 运输；交通工具
+idea: 一列马车和一艘船、一架纸飞机，都在载东西往前
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart_wagon, at: [170, 410], scale: 1.4}
+  - {type: boat, at: [430, 440], scale: 0.8}
+  - {type: paper_plane, at: [420, 180]}
+  - {type: arrow, pts: [[260, 300], [380, 300]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: export
+kind: word
+root: port
+chain: 运出去 → 出口；输出
+idea: 装满箱子的船从港口往外开，红箭头向外
+items:
+  - {type: water, y: 400, x: [40, 560], rows: 3, col: sky}
+  - {type: poly, pts: [[40, 330], [160, 330], [160, 560], [40, 560]], fill: gold, opacity: 0.5}
+  - {type: boat, at: [330, 350], scale: 1.3}
+  - {type: box, at: [290, 270], size: [50, 40], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: box, at: [350, 270], size: [50, 40], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: bold_arrow, pts: [[200, 180], [400, 180], [530, 180]], width: 18, col: red}

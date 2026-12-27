@@ -1,0 +1,10 @@
+id: spill
+kind: word
+chain: 杯子一歪 → 水洒了一桌 → 溢出；洒
+idea: 桌上一只杯子倒下，水流出来铺成一摊
+items:
+  - {type: line, pts: [[60, 400], [540, 400]], w: 5}
+  - {type: cup, at: [200, 350], scale: 1.6, ang: 80}
+  - {type: wash, pts: [[260, 380], [380, 375], [500, 390], [470, 400], [260, 400]], col: sky, opacity: 0.8}
+  - {type: drops, pts: [[480, 430], [500, 470]], scale: 0.3}
+  - {type: motion, at: [200, 280], ang: -150, n: 3, len: 28, gap: 14}

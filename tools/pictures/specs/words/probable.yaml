@@ -1,0 +1,11 @@
+id: probable
+kind: word
+root: prob
+chain: 可被证明的 → 八成会这样 → 很可能的
+idea: 天上乌云压得很低，人抬头一看就撑开了伞
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: cloud, at: [300, 120], scale: 1.6, dark: true}
+  - {type: umbrella, at: [330, 230]}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: think, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {r: [330, 280], l: [270, 360]}, scarf: red}
+  - {type: arrow, pts: [[500, 180], [500, 260]], col: red, w: 5}

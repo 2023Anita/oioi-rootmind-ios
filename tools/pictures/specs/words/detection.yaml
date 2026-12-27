@@ -1,0 +1,10 @@
+id: detection
+kind: word
+root: tect
+chain: 揭开遮盖 → 早早发现 → 察觉；探测
+idea: 放大镜照着一颗心脏，发现上面一个小红点
+items:
+  - {type: heart_organ, at: [280, 320], scale: 2.0}
+  - {type: ball, at: [310, 300], r: 10, col: red}
+  - {type: magnifier, at: [335, 325], scale: 1.4}
+  - {type: eye_small, at: [470, 140], scale: 1.2}

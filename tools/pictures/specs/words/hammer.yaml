@@ -1,0 +1,11 @@
+id: hammer
+kind: word
+chain: 锤子一下下敲钉子 → 锤子；锤打
+idea: 人挥起锤子敲木板上的钉子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[280, 430], [520, 430], [520, 466], [280, 466]], fill: gold}
+  - {type: nail, at: [400, 400], scale: 1.4, ang: 8}
+  - {type: person, name: p, hip: [230, 360], face: right, mood: strain, hands: {r: [300, 200], l: [280, 330]}, feet: {l: [208.0, 466], r: [252.0, 466]}, scarf: red}
+  - {type: hammer, at: [340, 220], ang: 50}
+  - {type: effort, at: [400, 400], r: 30, angles: [-150, -90, -30], len: 14}

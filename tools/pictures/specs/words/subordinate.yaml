@@ -1,0 +1,11 @@
+id: subordinate
+kind: word
+root: ord
+chain: 排在下面的 → 下级的；从属的
+idea: 台阶上，高处站着戴帽子的上司，下面一级站着红围巾的下属
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stairs, at: [360, 366], scale: 2.0, n: 4}
+  - {type: person, name: b, hip: [443, 188], face: left, mood: calm, scale: 0.7, feet: {l: [428, 258], r: [458, 258]}, hat: ink}
+  - {type: person, name: p, hip: [190, 385], face: right, mood: calm, scale: 0.8, feet: {l: [172, 466], r: [208, 466]}, scarf: red}
+  - {type: arrow, pts: [[220, 200], [220, 260]], col: red, w: 5}

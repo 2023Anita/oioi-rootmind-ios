@@ -1,0 +1,11 @@
+id: addict
+kind: word
+root: dict
+chain: 被一样东西牢牢占住 → 成瘾者；使上瘾
+idea: 人手腕被绳子拴在一块发亮的平板上，离不开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 358], face: right, mood: think, hands: {r: [300, 330]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
+  - {type: rope, pts: [[300, 330], [360, 340], [420, 330]], thick: 5}
+  - {type: tablet, at: [450, 320], scale: 0.9}
+  - {type: effort, at: [450, 320], r: 70, angles: [-150, -90, -30], len: 12}

@@ -1,0 +1,9 @@
+id: robe
+kind: word
+chain: 法官身穿宽大的长袍 → 长袍；浴袍
+idea: 人穿着垂到脚边的深色长袍，手拿法槌
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: calm, hands: {l: [230, 360], r: [380, 330]}, feet: {l: [278.0, 466], r: [322.0, 466]}}
+  - {type: poly, pts: [[280, 260], [320, 260], [380, 460], [220, 460]], fill: ink, opacity: 0.6}
+  - {type: gavel, at: [400, 310], scale: 0.6}

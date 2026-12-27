@@ -1,0 +1,7 @@
+id: lobster
+kind: word
+chain: 长着大钳子的海底红虾 → 龙虾
+idea: 一只伸着两只大钳的龙虾趴在海底
+items:
+  - {type: poly, pts: [[40, 440], [560, 430], [560, 540], [40, 540]], fill: gold, opacity: 0.4}
+  - {type: b98_lobster, at: [300, 340], scale: 2.2}

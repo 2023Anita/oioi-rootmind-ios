@@ -1,0 +1,11 @@
+id: density
+kind: word
+root: dens
+chain: 挤得多密 → 密度
+idea: 两个一样大的瓶子，一个只有几颗球，一个塞得满满的
+items:
+  - {type: poly, pts: [[80, 200], [260, 200], [260, 470], [80, 470]], fill: sky}
+  - {type: poly, pts: [[340, 200], [520, 200], [520, 470], [340, 470]], fill: sky}
+  - {type: ball, at: [130, 420], r: 18, col: gold}
+  - {type: ball, at: [210, 300], r: 18, col: gold}
+  - {type: pile, at: [430, 470], rows: 6, r: 17, col: gold}

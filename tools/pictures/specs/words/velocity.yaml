@@ -1,0 +1,12 @@
+id: velocity
+kind: word
+chain: 往下掉得越来越快 → 速度
+idea: 一颗球往下掉，旁边红箭头一个比一个长
+items:
+  - {type: ball, at: [240, 120], r: 20, col: gold}
+  - {type: ball, at: [240, 220], r: 20, col: gold}
+  - {type: ball, at: [240, 360], r: 20, col: gold}
+  - {type: arrow, pts: [[320, 110], [320, 140]], col: red, w: 5}
+  - {type: arrow, pts: [[340, 200], [340, 260]], col: red, w: 5}
+  - {type: arrow, pts: [[360, 320], [360, 440]], col: red, w: 5}
+  - {type: ground, y: 500, x: [40, 560]}

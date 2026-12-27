@@ -1,0 +1,12 @@
+id: correspondent
+kind: word
+root: spond
+chain: 常常写信回来的人 → 记者；通信者
+idea: 记者站在远方的城市里，一边记笔记，一边把信寄回去
+items:
+  - {type: city, at: [420, 360]}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: think, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [260, 320], l: [252, 330]}, scarf: red}
+  - {type: paper, at: [270, 310], scale: 0.4, lines: 3}
+  - {type: envelope, at: [120, 150], scale: 0.6}
+  - {type: dashes, pts: [[200, 200], [140, 170]], w: 3, col: red, head: 14}

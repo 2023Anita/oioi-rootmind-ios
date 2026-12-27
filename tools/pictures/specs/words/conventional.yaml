@@ -1,0 +1,11 @@
+id: conventional
+kind: word
+root: ven
+chain: 大家都这样做的 → 常规的 → 传统的
+idea: 一排一模一样的房子按老规矩排着，人也照常走路
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [110, 400], scale: 0.9}
+  - {type: house, at: [240, 400], scale: 0.9}
+  - {type: house, at: [370, 400], scale: 0.9}
+  - {type: house, at: [500, 400], scale: 0.9}

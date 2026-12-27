@@ -1,0 +1,13 @@
+id: observe
+kind: word
+root: serv
+chain: 守在对面看着 → 观察；遵守
+idea: 人蹲在草丛后面用望远镜观察树上的小鸟
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: grass, at: [230, 460], n: 4}
+  - {type: tree, at: [470, 330], scale: 1.4}
+  - {type: bird, at: [480, 220], scale: 0.6}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: think, feet: {l: [132.0, 466], r: [168.0, 466]}, hands: {r: [230, 250], l: [220, 260]}, scarf: red}
+  - {type: telescope, at: [260, 250], scale: 0.6, ang: -10}
+  - {type: dashes, pts: [[300, 240], [450, 220]], w: 3, col: red, head: 14}

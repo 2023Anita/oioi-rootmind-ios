@@ -1,0 +1,12 @@
+id: terminal
+kind: word
+root: termin
+chain: 走到界限的尽头 → 终点站 → 晚期的
+idea: 铁轨的尽头立着挡车桩和一面旗，火车停在终点
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[40, 440], [440, 440]], w: 4}
+  - {type: line, pts: [[40, 460], [440, 460]], w: 4}
+  - {type: cart_wagon, at: [260, 400], scale: 1.3}
+  - {type: stake, at: [470, 420], scale: 1.4}
+  - {type: flag, at: [500, 300], scale: 0.8}

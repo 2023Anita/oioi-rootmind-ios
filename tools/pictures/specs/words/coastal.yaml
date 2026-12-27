@@ -1,0 +1,12 @@
+id: coastal
+kind: word
+chain: 挨着大海的那一带 → 沿海的
+idea: 一排小房子沿着海岸线排开，海浪拍到岸边
+items:
+  - {type: water, y: 360, x: [40, 560], rows: 5, col: sky}
+  - {type: poly, pts: [[40, 330], [200, 300], [400, 320], [560, 290], [560, 120], [40, 120]], fill: gold}
+  - {type: house, at: [120, 300], scale: 0.6}
+  - {type: house, at: [250, 300], scale: 0.7}
+  - {type: house, at: [400, 310], scale: 0.6}
+  - {type: boat, at: [440, 430], scale: 0.6}
+  - {type: wave, at: [180, 460], scale: 0.6}

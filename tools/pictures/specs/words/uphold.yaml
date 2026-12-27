@@ -1,0 +1,11 @@
+id: uphold
+kind: word
+root: hold
+chain: 向上举起扶住 → 撑着不让倒 → 维护；支持
+idea: 两个人双手向上托住一块正要塌的屋顶板，红箭头向上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [400, 45]]}
+  - {type: poly, pts: [[100, 200], [500, 180], [500, 210], [100, 230]], fill: gold}
+  - {type: person, hip: [200, 360], face: front, mood: strain, hands: {l: [180, 228], r: [220, 226]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: person, hip: [400, 360], face: front, mood: strain, hands: {l: [380, 220], r: [420, 218]}, feet: {l: [370, 466], r: [430, 466]}}
+  - {type: bold_arrow, pts: [[300, 360], [300, 260]], width: 18, col: red}

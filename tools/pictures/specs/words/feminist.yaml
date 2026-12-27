@@ -1,0 +1,10 @@
+id: feminist
+kind: word
+root: femin
+chain: 女性 → 为女性争平等的人 → 女权主义者
+idea: 长发穿裙的女子举着红旗，脚边天平两边一样平
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: happy, hands: {l: [180, 400], r: [270, 200]}, feet: {l: [190, 466], r: [250, 466]}, hair: long, dress: red}
+  - {type: flag, at: [300, 170], scale: 1.2}
+  - {type: scale, at: [450, 300], arm: 70, tilt: 0, height: 160, left: {type: ball, r: 16, col: gold, 'off': [0, -12]}, right: {type: ball, r: 16, col: gold, 'off': [0, -12]}}

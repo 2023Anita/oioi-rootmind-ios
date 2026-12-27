@@ -1,0 +1,13 @@
+id: neglect
+kind: word
+root: lect
+chain: 不去挑 → 不管不顾 → 忽视
+idea: 人背过身看书，角落里一盆花枯萎低头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
+  - {type: person, hip: [220, 360], face: left, mood: calm, hands: {l: [160, 300], r: [170, 310]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: book, at: [150, 300], scale: 0.6}
+  - {type: pot, at: [440, 430], scale: 0.8, col: gold}
+  - {type: flower, at: [440, 360], scale: 0.9, ang: 60}
+  - {type: line, pts: [[426, 196], [474, 244]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[474, 196], [426, 244]], w: 9, col: red, smooth: false}

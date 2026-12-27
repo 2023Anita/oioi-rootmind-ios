@@ -1,0 +1,10 @@
+id: embody
+kind: word
+chain: 把力量和自由铸进一座像 → 体现
+idea: 高台上一座举旗的金色人像，红心和箭头注入它
+items:
+  - {type: poly, pts: [[210, 380], [390, 380], [390, 520], [210, 520]], fill: gold}
+  - {type: person, name: p, hip: [300, 270], face: front, mood: calm, hands: {l: [240, 300], r: [360, 180]}, feet: {l: [278.0, 376], r: [322.0, 376]}, scarf: red, head_wash: gold}
+  - {type: flag, at: [380, 140], scale: 0.8}
+  - {type: heart, at: [100, 200], r: 30}
+  - {type: arrow, pts: [[140, 220], [260, 280]], col: red, w: 5}

@@ -1,0 +1,14 @@
+id: dividend
+kind: word
+chain: 公司赚了钱，把一块分给股东 → 股息；红利
+idea: 一个大钱袋里分出几枚金币，分别落到几只伸出的手里
+items:
+  - {type: moneybag, at: [300, 160], scale: 1.6}
+  - {type: hand, at: [140, 430], scale: 0.8, ang: 20}
+  - {type: hand, at: [300, 450], scale: 0.8}
+  - {type: hand, at: [460, 430], scale: 0.8, ang: -20}
+  - {type: coin, at: [180, 330], scale: 0.6}
+  - {type: coin, at: [300, 340], scale: 0.6}
+  - {type: coin, at: [420, 330], scale: 0.6}
+  - {type: dashes, pts: [[270, 240], [190, 310]], w: 2, head: 10}
+  - {type: dashes, pts: [[330, 240], [410, 310]], w: 2, head: 10}

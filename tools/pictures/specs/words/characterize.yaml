@@ -1,0 +1,11 @@
+id: characterize
+kind: word
+root: charact
+chain: 刻画出特征 → 描述…的特征
+idea: 人在画板上一笔笔画出一张有特点的脸
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [360, 340], scale: 2.0}
+  - {type: mask, at: [360, 300], scale: 0.8}
+  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [290, 300]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
+  - {type: brush, at: [295, 290], scale: 0.6, ang: -30}

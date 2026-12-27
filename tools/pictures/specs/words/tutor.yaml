@@ -1,0 +1,14 @@
+id: tutor
+kind: word
+root: tut
+chain: 在一旁照看的人 → 家庭教师 → 辅导
+idea: 老师坐在孩子旁边，手指着书上的一行耐心讲解
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 60], [380, 40]]}
+  - {type: line, pts: [[240, 380], [480, 380]], w: 6}
+  - {type: line, pts: [[260, 382], [260, 466]], w: 4}
+  - {type: line, pts: [[460, 382], [460, 466]], w: 4}
+  - {type: book, at: [360, 360], scale: 0.7}
+  - {type: person, name: t, hip: [200, 356], face: right, mood: happy, hands: {r: [340, 350]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: person, name: c, hip: [420, 390], face: left, mood: think, scale: 0.7, feet: {l: [405, 466], r: [435, 466]}}
+  - {type: heart, at: [300, 180], r: 18}

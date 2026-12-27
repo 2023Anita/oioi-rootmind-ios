@@ -1,0 +1,10 @@
+id: mutter
+kind: word
+chain: 低头小声叨叨 → 别人听不清 → 嘀咕
+idea: 白胡子老人在车站牌下皱眉自言自语，嘴边一个小小的气泡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 40]]}
+  - {type: signpost, at: [450, 340], scale: 1.1}
+  - {type: clock, at: [450, 130], scale: 0.6}
+  - {type: person, name: p, hip: [250, 360], face: right, look: 15, mood: angry, beard: true, hands: {r: [300, 370], l: [215, 375]}, feet: {l: [220, 466], r: [280, 466]}}
+  - {type: bubble, at: [330, 190], rx: 40, ry: 24, kind: speech, tail: [285, 230], fill: ink, dots: [[316, 190], [330, 190], [344, 190]]}

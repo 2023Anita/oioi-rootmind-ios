@@ -1,0 +1,13 @@
+id: helmet
+kind: word
+chain: 护住脑袋的硬壳帽 → 头盔
+idea: 骑车的人戴着硬壳头盔，头盔上用红圈标出
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wheel, at: [190, 420], scale: 0.9}
+  - {type: wheel, at: [410, 420], scale: 0.9}
+  - {type: line, pts: [[190, 420], [280, 330], [410, 420]], w: 5}
+  - {type: line, pts: [[280, 330], [370, 330], [410, 420]], w: 5}
+  - {type: person, name: p, hip: [280, 320], lean: 20, face: right, mood: happy, hands: {r: [370, 300], l: [360, 310]}, feet: {l: [300, 420], r: [260, 410]}, scarf: red}
+  - {type: helmet, at: '@p.head+[2,-12]', scale: 0.6}
+  - {type: ringshape, at: [330, 190], r: 50, col: red}

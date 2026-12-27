@@ -1,0 +1,13 @@
+id: laboratory
+kind: word
+root: labor
+chain: 劳动的场所 → 做实验的地方 → 实验室
+idea: 桌上摆满瓶瓶罐罐，人拿放大镜观察一个冒泡的瓶子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 45]]}
+  - {type: box, at: [220, 360], size: [300, 30], depth: 14, faces: {front: gold, top: gold}}
+  - {type: bottle, at: [280, 320], scale: 0.7}
+  - {type: jug, at: [360, 320], scale: 0.7, level: 0.6}
+  - {type: pot, at: [450, 330], scale: 0.6, steam: true}
+  - {type: person, name: p, hip: [140, 360], face: right, mood: think, hands: {r: [220, 300], l: [110, 400]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
+  - {type: magnifier, at: [240, 280], scale: 0.8}

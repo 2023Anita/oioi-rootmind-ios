@@ -1,0 +1,9 @@
+id: definitely
+kind: word
+root: fin
+chain: 界限分明地 → 毫无疑问 → 肯定地
+idea: 印章重重盖下，纸上一个红印，旁边大红勾
+items:
+  - {type: stamp, at: [280, 260], scale: 2.0, print: true}
+  - {type: effort, at: [280, 370], r: 40, angles: [-160, -20], len: 16}
+  - {type: line, pts: [[421.0, 180], [449.6, 213.8], [506.8, 135.8]], w: 8, col: red, smooth: false}

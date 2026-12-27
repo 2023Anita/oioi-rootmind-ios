@@ -1,0 +1,12 @@
+id: chop
+kind: word
+chain: 举斧往下一砍 → 木头劈开 → 砍；剁
+idea: 人举起斧头砍向木墩上的木头，木头裂成两半飞开
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 360], lean: 10, face: right, mood: strain, hands: {r: [260, 230], l: [250, 240]}, feet: {l: [160, 466], r: [230, 466]}, scarf: red}
+  - {type: axe, at: [300, 220], scale: 1.2, ang: 60}
+  - {type: poly, pts: [[360, 400], [460, 400], [460, 470], [360, 470]], fill: gold}
+  - {type: log, at: [380, 370], scale: 0.6, ang: -70}
+  - {type: log, at: [450, 370], scale: 0.6, ang: 70}
+  - {type: effort, at: [410, 380], r: 30, angles: [-150, -90, -30], len: 16, col: red}

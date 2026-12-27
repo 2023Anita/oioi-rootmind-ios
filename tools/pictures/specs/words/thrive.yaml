@@ -1,0 +1,12 @@
+id: thrive
+kind: word
+chain: 在沙地里越长越旺 → 繁荣；茁壮成长
+idea: 干沙地上一株小苗长成枝叶繁茂的大株，红箭头一级级往上
+items:
+  - {type: sun, at: [480, 90], scale: 0.7}
+  - {type: poly, pts: [[40, 440], [560, 440], [560, 540], [40, 540]], fill: gold}
+  - {type: sprout, at: [110, 420], scale: 0.5, stage: 0}
+  - {type: sprout, at: [240, 400], scale: 1.0, stage: 1}
+  - {type: tree, at: [420, 280], scale: 1.8, fruit: [[-20, -30], [20, -20], [0, -50], [30, -45]]}
+  - {type: arrow, pts: [[140, 360], [200, 320]], col: red, w: 4}
+  - {type: arrow, pts: [[280, 300], [340, 250]], col: red, w: 4}

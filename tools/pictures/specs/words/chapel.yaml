@@ -1,0 +1,10 @@
+id: chapel
+kind: word
+chain: 山顶上的小石屋，有彩绘屋顶 → 小教堂
+idea: 小山顶上一座带尖屋顶和圆窗的石头小屋，钟在顶上
+items:
+  - {type: poly, pts: [[40, 520], [180, 400], [420, 400], [560, 520]], fill: sage}
+  - {type: poly, pts: [[220, 400], [220, 250], [300, 170], [380, 250], [380, 400]], fill: gold}
+  - {type: ringshape, at: [300, 280], r: 26, fill: sky}
+  - {type: poly, pts: [[275, 400], [275, 340], [300, 320], [325, 340], [325, 400]], fill: ink, opacity: 0.6}
+  - {type: bell, at: [300, 140], scale: 0.4}

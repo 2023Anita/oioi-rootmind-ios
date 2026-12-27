@@ -1,0 +1,14 @@
+id: upset
+kind: word
+root: set
+chain: 翻过来放 → 打翻了 → 使心烦；难过的
+idea: 桌上的杯子被打翻，水洒了一桌，人抱头发愁
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[240, 380], [520, 380]], w: 7, col: ink}
+  - {type: line, pts: [[256, 382], [256, 468]], w: 5, col: ink}
+  - {type: line, pts: [[504, 382], [504, 468]], w: 5, col: ink}
+  - {type: cup, at: [380, 360], scale: 0.8, ang: 90}
+  - {type: drops, at: [0, 0], pts: [[440, 390], [470, 410], [450, 440]], scale: 0.3}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: sad, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {l: [150, 230], r: [175, 230]}, scarf: red}
+  - {type: bold_arrow, pts: [[330, 240], [400, 200], [430, 270]], width: 12, col: red}

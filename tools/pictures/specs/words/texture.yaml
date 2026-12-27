@@ -1,0 +1,9 @@
+id: texture
+kind: word
+root: text
+chain: 编织出来的手感 → 质地；纹理
+idea: 手指轻轻摸过一块织布，感受上面的纹路
+items:
+  - {type: weave, at: [300, 340], scale: 2.2, n: 7}
+  - {type: hand, at: [360, 230], scale: 1.2, ang: 200, curl: 0.1}
+  - {type: motion, at: [300, 230], ang: 180, n: 3, len: 26, gap: 14}

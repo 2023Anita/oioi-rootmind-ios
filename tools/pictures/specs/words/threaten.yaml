@@ -1,0 +1,10 @@
+id: threaten
+kind: word
+chain: 大浪压向岛上的小屋 → 威胁
+idea: 一座小岛上的房子，旁边一道巨浪高高扑过来
+items:
+  - {type: water, y: 450, x: [40, 560], rows: 3, col: sky}
+  - {type: island, at: [200, 420], scale: 2.0}
+  - {type: house, at: [200, 370], scale: 0.6}
+  - {type: wave, at: [450, 300], scale: 2.2}
+  - {type: bold_arrow, pts: [[460, 150], [360, 180], [290, 240]], width: 18, col: red}

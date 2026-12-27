@@ -1,0 +1,12 @@
+id: injunction
+kind: word
+root: junct
+chain: 加在身上的命令 → 不许做 → 禁令
+idea: 门上贴着一张盖红章的纸，前面伸出一只手掌示意停下
+items:
+  - {type: door, at: [140, 140], size: [200, 330], open: 0.0}
+  - {type: paper, at: [240, 260], scale: 1.2, lines: 3, seal: true}
+  - {type: hand, at: [440, 280], scale: 1.4, ang: -90, flip: true}
+  - {type: line, pts: [[210, 370], [270, 430]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[270, 370], [210, 430]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[40, 470], [560, 470]], w: 4}

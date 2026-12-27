@@ -1,0 +1,10 @@
+id: operate
+kind: word
+root: oper
+chain: 工作 → 让机器转起来 → 操作；运转
+idea: 红围巾的人拉动操纵杆，机器的齿轮转动
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: lever, at: [360, 380], scale: 1.7}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: strain, lean: 10, hands: {r: [320, 250]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: orbit, at: [410, 380], rx: 50, ry: 50, a0: 200, a1: 330, col: red}

@@ -1,0 +1,8 @@
+id: lone
+kind: word
+chain: 一只狼独自走在山岗上 → 孤独的；唯一的
+idea: 月亮下空旷山岗上，只有一只狼慢慢走
+items:
+  - {type: moon, at: [430, 130]}
+  - {type: poly, pts: [[40, 400], [300, 340], [560, 410], [560, 540], [40, 540]], fill: sage, opacity: 0.3}
+  - {type: wolf, at: [290, 300], scale: 1.2}

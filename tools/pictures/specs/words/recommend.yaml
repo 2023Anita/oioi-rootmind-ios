@@ -1,0 +1,14 @@
+id: recommend
+kind: word
+root: mand
+chain: 一再郑重托付 → 把好东西交给你 → 推荐
+idea: 红围巾的人一手把带星的卷轴递给朋友，一手指向远处的一本好书
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45], [480, 40]]}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, hands: {l: [220, 260], r: [380, 300]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: book, at: [150, 200], scale: 0.8}
+  - {type: star, at: [150, 140], r: 16, col: gold}
+  - {type: scroll, at: [410, 290], scale: 0.6}
+  - {type: star, at: [410, 240], r: 12, col: gold}
+  - {type: person, name: q, hip: [490, 364], face: left, mood: calm, hands: {l: [430, 310]}, feet: {l: [468, 466], r: [512, 466]}}
+  - {type: arrow, pts: [[240, 240], [180, 215]], col: red, w: 5}

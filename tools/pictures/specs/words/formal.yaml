@@ -1,0 +1,10 @@
+id: formal
+kind: word
+root: form
+chain: 合乎形式的 → 规规矩矩 → 正式的
+idea: 两个戴礼帽、穿外套的人站得笔直，郑重握手
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [380, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: calm, hands: {r: [300, 330], l: [190, 400]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red, hat: ink}
+  - {type: person, hip: [380, 360], face: left, mood: calm, hands: {l: [300, 330], r: [410, 400]}, feet: {l: [350, 466], r: [410, 466]}, hat: ink}
+  - {type: line, pts: [[180, 470], [180, 470]], w: 1}

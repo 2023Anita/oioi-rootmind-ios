@@ -1,0 +1,11 @@
+id: crisis
+kind: word
+root: crit
+chain: 定生死的转折 → 危机
+idea: 小船在大浪里颠簸，乌云压顶
+items:
+  - {type: cloud, at: [300, 100], scale: 1.6, dark: true}
+  - {type: bolt, at: [420, 190], scale: 0.5}
+  - {type: wave, at: [400, 390], scale: 1.9}
+  - {type: boat, at: [230, 340], ang: -25}
+  - {type: water, at: [0, 0], y: 460, x: [40, 560], rows: 2, col: sky}

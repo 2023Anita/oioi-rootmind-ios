@@ -1,0 +1,12 @@
+id: sunset
+kind: word
+root: set
+chain: 太阳放下去 → 日落
+idea: 半个太阳沉到海平线下，水面泛着光，两只鸟飞回
+items:
+  - {type: sun, at: [300, 380], scale: 1.4, half: true}
+  - {type: line, pts: [[40, 380], [560, 380]], w: 5, col: ink}
+  - {type: water, y: 430, x: [40, 560], rows: 3, col: sky}
+  - {type: bird, at: [200, 200], scale: 0.6}
+  - {type: bird, at: [260, 170], scale: 0.5}
+  - {type: bold_arrow, pts: [[480, 180], [480, 330]], width: 16, col: red}

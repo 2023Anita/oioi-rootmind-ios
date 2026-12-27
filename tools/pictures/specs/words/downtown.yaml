@@ -1,0 +1,11 @@
+id: downtown
+kind: word
+chain: 高楼挤在一起的城中心 → 市中心
+idea: 中间高楼林立的城区，郊外的小房子用火车线连过来
+items:
+  - {type: city, at: [300, 280], scale: 1.8}
+  - {type: ground, y: 400, x: [40, 560]}
+  - {type: house, at: [80, 470], scale: 0.4}
+  - {type: house, at: [520, 470], scale: 0.4}
+  - {type: line, pts: [[100, 500], [300, 420], [500, 500]], w: 3}
+  - {type: pin, at: [300, 110], scale: 0.8}

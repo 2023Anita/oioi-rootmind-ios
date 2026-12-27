@@ -1,0 +1,12 @@
+id: recession
+kind: word
+root: cede
+chain: 往回退着走 → 经济往下滑 → 经济衰退；后退
+idea: 一条往下走的折线，钱币沿着它往下掉，人往后退
+items:
+  - {type: line, pts: [[80, 140], [200, 200], [300, 190], [420, 330], [520, 420]], w: 6, col: red}
+  - {type: coin_face, at: [220, 170], scale: 0.4}
+  - {type: coin_face, at: [440, 310], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 380], lean: -12, face: right, mood: sad, scale: 0.8, feet: {l: [129, 466], r: [171, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[280, 440], [170, 440]], width: 12, col: red}

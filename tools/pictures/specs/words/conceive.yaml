@@ -1,0 +1,11 @@
+id: conceive
+kind: word
+root: cept
+chain: 在心里抓住一个想法 → 构想；怀孕
+idea: 人抱着手臂想，头上思考泡里亮起灯泡和房子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: think, hands: {r: [210, 300], l: [200, 310]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: bubble, at: [380, 160], rx: 120, ry: 90, kind: thought, fill: sky, tail: [240, 230]}
+  - {type: house, at: [350, 220], scale: 0.6}
+  - {type: bulb, at: [450, 150], scale: 0.5, 'on': true}

@@ -1,0 +1,8 @@
+id: dim
+kind: word
+chain: 光太弱，几乎看不清 → 昏暗的；变暗
+idea: 黑屋子里只剩一支快灭的小蜡烛，周围一片昏暗
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.45}
+  - {type: candle, at: [300, 360], scale: 1.2, glow: false}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: think, feet: {l: [138.0, 466], r: [182.0, 466]}}

@@ -1,0 +1,12 @@
+id: pose
+kind: word
+chain: 站在镜头前摆个姿势 → 摆姿势；提出；造成
+idea: 人一手叉腰一手举起摆造型，对面相机（画框）对着他
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, hands: {r: [240, 200], l: [180, 330]}, feet: {l: [160, 466], r: [240, 466]}, bend: {l_arm: 1}, scarf: red}
+  - {type: box, at: [400, 250], size: [110, 70], depth: 20}
+  - {type: ringshape, at: [455, 285], r: 22, fill: sky}
+  - {type: line, pts: [[455, 340], [420, 470]], w: 4}
+  - {type: line, pts: [[455, 340], [490, 470]], w: 4}
+  - {type: star, at: [340, 200], r: 14, col: gold}

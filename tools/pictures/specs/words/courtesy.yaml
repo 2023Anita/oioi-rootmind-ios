@@ -1,0 +1,11 @@
+id: courtesy
+kind: word
+root: court
+chain: 宫廷里的举止 → 礼貌
+idea: 人扶着门，弯腰请另一个人先进
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [260, 200], size: [120, 270], open: 0.8}
+  - {type: person, name: p, hip: [170, 358], lean: 20, face: right, mood: happy, hands: {r: [260, 330], l: [240, 400]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: person, name: p, hip: [420, 358], face: left, mood: happy, feet: {l: [394, 466], r: [446, 466]}, hair: bun}
+  - {type: bold_arrow, pts: [[440, 200], [340, 200]], width: 12, col: red}

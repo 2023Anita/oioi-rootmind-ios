@@ -1,0 +1,10 @@
+id: occasionally
+kind: word
+root: cad
+chain: 隔很久才落下一个 → 时有时无 → 偶尔
+idea: 五个空格只有一格落进一个红果子，其余都空着
+items:
+  - {type: blocks, at: [50, 430], size: [100, 70], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0]], cols: [gold]}
+  - {type: ball, at: [300, 390], r: 22, col: red}
+  - {type: dashes, pts: [[300, 150], [300, 350]], w: 3, head: 12}
+  - {type: ball, at: [300, 130], r: 16, col: red}

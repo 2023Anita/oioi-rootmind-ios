@@ -1,0 +1,11 @@
+id: hunt
+kind: word
+chain: 狮子夜里悄悄扑向猎物 → 打猎；搜寻
+idea: 月下一只狼伏低身子，盯着前面的羊，准备扑上去
+items:
+  - {type: moon, at: [480, 90], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wolf, at: [180, 420], scale: 1.4}
+  - {type: sheep, at: [440, 400], scale: 1.0}
+  - {type: dashes, pts: [[260, 380], [330, 320], [400, 360]], w: 3, head: 12, col: red}
+  - {type: grass, at: [300, 470], n: 6, gap: 60}

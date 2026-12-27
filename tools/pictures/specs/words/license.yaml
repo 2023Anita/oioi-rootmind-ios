@@ -1,0 +1,12 @@
+id: license
+kind: word
+chain: 考过才发给你的许可证 → 执照；许可
+idea: 一张带照片和印章的卡片，旁边是一辆大巴车
+items:
+  - {type: poly, pts: [[80, 160], [330, 160], [330, 320], [80, 320]], fill: paper}
+  - {type: ringshape, at: [140, 230], r: 34, fill: gold}
+  - {type: line, pts: [[200, 210], [300, 210]], w: 4}
+  - {type: line, pts: [[200, 250], [290, 250]], w: 4}
+  - {type: ringshape, at: [290, 290], r: 18, fill: red}
+  - {type: b96_car, at: [400, 440], scale: 1.8, col: gold}
+  - {type: b96_check, at: [460, 230], scale: 1.0}

@@ -1,0 +1,11 @@
+id: offense
+kind: word
+root: fend
+chain: 迎面去打 → 冒犯别人 → 冒犯；罪行
+idea: 一个人气冲冲地用手指戳向另一个人的胸口，对方后仰
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [400, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: angry, hands: {r: [330, 270], l: [170, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 15}
+  - {type: person, hip: [400, 360], face: left, mood: surprise, hands: {l: [350, 330], r: [450, 330]}, feet: {l: [370, 466], r: [430, 466]}, lean: -15}
+  - {type: bold_arrow, pts: [[240, 180], [350, 200]], width: 16, col: red}
+  - {type: effort, at: [345, 270], r: 24, angles: [-120, -60, 0, 60], len: 12, col: red}

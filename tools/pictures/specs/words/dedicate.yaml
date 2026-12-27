@@ -1,0 +1,11 @@
+id: dedicate
+kind: word
+root: dict
+chain: 郑重说定献出 → 献出；致力于
+idea: 人双手把一颗心献给一本书
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], lean: 10, face: right, mood: happy, hands: {r: [290, 300], l: [280, 310]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: heart, at: [310, 290], r: 30}
+  - {type: book, at: [440, 330], scale: 1.2}
+  - {type: bold_arrow, pts: [[340, 200], [420, 250]], width: 12, col: red}

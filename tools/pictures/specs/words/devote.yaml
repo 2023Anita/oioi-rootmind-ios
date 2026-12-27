@@ -1,0 +1,15 @@
+id: devote
+kind: word
+root: vot
+chain: 把自己完全许出去 → 献身；致力于
+idea: 科学家几十年如一日伏案看显微镜，沙漏一次次倒转
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: line, pts: [[240, 380], [480, 380]], w: 6}
+  - {type: line, pts: [[260, 382], [260, 466]], w: 4}
+  - {type: line, pts: [[460, 382], [460, 466]], w: 4}
+  - {type: magnifier, at: [330, 340], scale: 0.8}
+  - {type: person, name: p, hip: [200, 356], lean: 20, face: right, mood: think, hands: {r: [310, 350]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red, hair: bun}
+  - {type: hourglass, at: [430, 320], scale: 0.6}
+  - {type: hourglass, at: [480, 180], scale: 0.6, ang: 180}
+  - {type: heart, at: [150, 150], r: 18}

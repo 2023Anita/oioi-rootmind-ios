@@ -1,0 +1,10 @@
+id: guidance
+kind: word
+chain: 老教师在旁边手把手指点 → 指导
+idea: 年长的老师站在新老师身后，手搭在他肩上指向黑板
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [440, 220], scale: 1.4}
+  - {type: person, name: n, hip: [280, 356], face: right, mood: think, hands: {r: [360, 260]}, feet: {l: [255, 466], r: [305, 466]}, scarf: red}
+  - {type: person, name: o, hip: [150, 356], face: right, mood: happy, beard: true, hands: {r: [270, 260], l: [130, 400]}, feet: {l: [125, 466], r: [175, 466]}}
+  - {type: dashes, pts: [[370, 250], [410, 230]], w: 3, head: 10, col: red}

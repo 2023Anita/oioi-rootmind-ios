@@ -1,0 +1,10 @@
+id: boundary
+kind: word
+chain: 篱笆划出两块地的界线 → 边界；界限
+idea: 一道长篱笆从近到远把草地分成两边，两边各一只羊
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [300, 430], scale: 1.6}
+  - {type: sheep, at: [150, 300], scale: 1.0}
+  - {type: sheep, at: [460, 300], scale: 1.0}
+  - {type: dashes, pts: [[300, 120], [300, 380]], w: 3, col: red}

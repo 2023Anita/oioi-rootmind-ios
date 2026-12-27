@@ -1,0 +1,12 @@
+id: negotiate
+kind: word
+root: neg
+chain: 不得闲 → 做生意 → 谈判；协商
+idea: 两个人各伸一只手，一边比划一边说，中间一杆秤在找平衡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40], [470, 40]]}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: think, hands: {r: [200, 280]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: person, name: q, hip: [470, 364], face: left, mood: think, hands: {l: [400, 280]}, feet: {l: [448, 466], r: [492, 466]}}
+  - {type: scale, at: [300, 220], arm: 80, tilt: 8, height: 240, left: {type: coin, scale: 0.4}, right: {type: box, size: [30, 26], depth: 8}}
+  - {type: bubble, at: [140, 140], rx: 50, ry: 34, kind: speech, tail: [150, 200], fill: gold}
+  - {type: bubble, at: [460, 140], rx: 50, ry: 34, kind: speech, tail: [450, 200], fill: gold}

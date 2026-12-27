@@ -1,0 +1,12 @@
+id: separate
+kind: word
+root: par
+chain: 分开准备 → 各归各 → 分开；分离的
+idea: 两个人背对背各往一边走，中间一条红色分隔线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: left, mood: calm, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: person, name: q, hip: [420, 364], face: right, mood: calm, feet: {l: [398, 466], r: [442, 466]}}
+  - {type: dashes, pts: [[300, 140], [300, 466]], w: 3, col: red}
+  - {type: arrow, pts: [[130, 200], [60, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[470, 200], [540, 200]], col: red, w: 5}

@@ -1,0 +1,11 @@
+id: review
+kind: word
+root: vis
+chain: 回头再看一遍 → 复习；审查
+idea: 学生翻回笔记本前面一页再看，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: think, hands: {r: [290, 300], l: [280, 310]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: book, at: [300, 300], scale: 0.8}
+  - {type: eye_small, at: [300, 200], scale: 0.9}
+  - {type: bold_arrow, pts: [[420, 320], [460, 240], [400, 190], [340, 220]], width: 16, col: red}

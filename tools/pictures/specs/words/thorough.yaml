@@ -1,0 +1,12 @@
+id: thorough
+kind: word
+chain: 拿放大镜一格不漏地查 → 彻底的；周密的
+idea: 方格纸上，放大镜沿着之字形虚线一行一行扫过每一格
+items:
+  - {type: poly, pts: [[80, 120], [520, 120], [520, 480], [80, 480]], fill: paper}
+  - {type: line, pts: [[80, 240], [520, 240]], w: 2}
+  - {type: line, pts: [[80, 360], [520, 360]], w: 2}
+  - {type: line, pts: [[226, 120], [226, 480]], w: 2}
+  - {type: line, pts: [[372, 120], [372, 480]], w: 2}
+  - {type: dashes, pts: [[120, 180], [480, 180], [480, 300], [120, 300], [120, 420], [400, 420]], w: 3, head: 14, col: red}
+  - {type: magnifier, at: [440, 420], scale: 1.2, ang: -30}

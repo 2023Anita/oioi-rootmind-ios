@@ -1,0 +1,8 @@
+id: deficit
+kind: word
+root: fac
+chain: 做得不够 → 支出比收入多 → 赤字；不足
+idea: 天平左边一大堆硬币（支出）沉下去，右边硬币少，红向下箭头
+items:
+  - {type: scale, at: [300, 170], arm: 150, tilt: -14, height: 290, left: {type: coin, scale: 0.8, stack: 4, 'off': [0, -10]}, right: {type: coin, scale: 0.8, stack: 1, 'off': [0, -10]}}
+  - {type: bold_arrow, pts: [[520, 180], [520, 330]], width: 18, col: red}

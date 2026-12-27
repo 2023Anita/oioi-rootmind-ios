@@ -1,0 +1,11 @@
+id: calm
+kind: word
+chain: 慢慢吸气呼气 → 心静下来 → 平静的；使平静
+idea: 人闭眼坐在平静的湖边，慢慢呼出一缕长长的气
+items:
+  - {type: water, y: 440, x: [300, 560], rows: 2, col: sky}
+  - {type: ground, y: 470, x: [40, 300]}
+  - {type: person, name: p, hip: [180, 430], face: right, mood: sleep, hands: {r: [230, 420], l: [140, 420]}, feet: {l: [250, 466], r: [120, 466]}, bend: {l_leg: 1, r_leg: -1}, scarf: red}
+  - {type: nose_breath, at: [230, 290], scale: 0.8}
+  - {type: moon, at: [460, 120], scale: 0.4}
+  - {type: line, pts: [[320, 400], [540, 400]], w: 3, col: sky}

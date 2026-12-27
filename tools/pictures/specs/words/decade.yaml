@@ -1,0 +1,19 @@
+id: decade
+kind: word
+chain: 一段十年 → 十年
+idea: 一根长时间线被分成一大段，上面整整齐齐十个小刻度
+items:
+  - {type: line, pts: [[60, 320], [540, 320]], w: 5}
+  - {type: line, pts: [[90, 300], [90, 340]], w: 5}
+  - {type: line, pts: [[138, 308], [138, 332]], w: 3}
+  - {type: line, pts: [[186, 308], [186, 332]], w: 3}
+  - {type: line, pts: [[234, 308], [234, 332]], w: 3}
+  - {type: line, pts: [[282, 308], [282, 332]], w: 3}
+  - {type: line, pts: [[330, 308], [330, 332]], w: 3}
+  - {type: line, pts: [[378, 308], [378, 332]], w: 3}
+  - {type: line, pts: [[426, 308], [426, 332]], w: 3}
+  - {type: line, pts: [[474, 308], [474, 332]], w: 3}
+  - {type: line, pts: [[522, 300], [522, 340]], w: 5}
+  - {type: poly, pts: [[90, 330], [522, 330], [522, 350], [90, 350]], fill: red, opacity: 0.35}
+  - {type: sprout, at: [110, 240], scale: 0.4, stage: 0}
+  - {type: tree, at: [500, 230], scale: 0.6}

@@ -1,0 +1,12 @@
+id: accountability
+kind: word
+root: count
+chain: 账要算到人头上 → 问责；责任
+idea: 地上一只摔碎的罐子，负责的人站出来举手
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pot, at: [300, 440], scale: 0.6, ang: 60}
+  - {type: effort, at: [300, 440], r: 50, angles: [-150, -90, -30], len: 12}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: sad, hands: {r: [200, 200]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: person, name: p, hip: [450, 358], face: left, mood: calm, hands: {l: [360, 260]}, feet: {l: [424, 466], r: [476, 466]}}
+  - {type: paper, at: [350, 260], scale: 0.5}

@@ -1,0 +1,15 @@
+id: numerous
+kind: word
+root: numer
+chain: 数目多的 → 众多的
+idea: 满天密密麻麻的星星和一大群鸟
+items:
+  - {type: star_sky, pts: [[80, 80], [160, 120], [240, 70], [320, 110], [400, 80], [480, 120], [540, 70], [120, 180], [280, 170], [440, 180]], r: 10}
+  - {type: bird, at: [150, 320], scale: 0.8}
+  - {type: bird, at: [220, 300], scale: 0.8}
+  - {type: bird, at: [290, 330], scale: 0.8}
+  - {type: bird, at: [360, 300], scale: 0.8}
+  - {type: bird, at: [430, 320], scale: 0.8}
+  - {type: bird, at: [200, 380], scale: 0.8}
+  - {type: bird, at: [330, 390], scale: 0.8}
+  - {type: bird, at: [460, 380], scale: 0.8}

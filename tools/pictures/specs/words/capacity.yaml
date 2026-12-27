@@ -1,0 +1,9 @@
+id: capacity
+kind: word
+root: cept
+chain: 能抓住装下多少 → 容量；能力
+idea: 大量杯装到最上面的刻度，红箭头标出满线
+items:
+  - {type: jug, at: [300, 300], scale: 2.6, level: 0.85}
+  - {type: line, pts: [[150, 170], [450, 170]], w: 4, col: red}
+  - {type: bold_arrow, pts: [[500, 400], [500, 190]], width: 14, col: red}

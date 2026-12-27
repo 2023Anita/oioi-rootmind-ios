@@ -1,0 +1,10 @@
+id: shrug
+kind: word
+chain: 耸耸肩、摊开手，表示不知道 → 耸肩
+idea: 人肩膀高耸、两手摊开向上，头上一个小问号似的弯线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: think, hands: {l: [210, 280], r: [390, 280]}, feet: {l: [275, 466], r: [325, 466]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: arrow, pts: [[240, 250], [240, 210]], col: red, w: 5}
+  - {type: arrow, pts: [[360, 250], [360, 210]], col: red, w: 5}
+  - {type: bubble, at: [420, 130], rx: 40, ry: 30, kind: thought, tail: [340, 190], fill: gold, dots: [[420, 130]]}

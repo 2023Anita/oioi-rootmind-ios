@@ -1,0 +1,11 @@
+id: inspector
+kind: word
+root: spect
+chain: 往里看的人 → 检查员；巡视员
+idea: 戴帽子的检查员拿着夹板，弯腰往一只打开的箱子里看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [380, 70]]}
+  - {type: box, at: [320, 360], size: [130, 106], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: think, lean: 30, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [300, 330], l: [180, 360]}, scarf: red, hat: ink}
+  - {type: paper, at: [160, 360], scale: 0.4, lines: 3}
+  - {type: bold_arrow, pts: [[390, 200], [390, 320]], width: 14, col: red}

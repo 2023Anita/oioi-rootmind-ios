@@ -1,0 +1,10 @@
+id: salary
+kind: word
+chain: 每月固定领的一袋钱 → 薪水
+idea: 日历一页翻过，人从窗口接过一个钱袋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper, at: [460, 170], scale: 1.0, lines: 3}
+  - {type: person, name: p, hip: [230, 356], face: right, mood: happy, hands: {r: [320, 290], l: [310, 300]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: moneybag, at: [340, 280], scale: 1.0}
+  - {type: orbit, at: [460, 170], rx: 70, ry: 70, a0: -60, a1: 240, col: red}

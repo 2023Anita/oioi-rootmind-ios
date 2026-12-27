@@ -1,0 +1,9 @@
+id: sketch
+kind: word
+chain: 铅笔几笔先勾个轮廓 → 素描；草图；概述
+idea: 画架上一张只有几笔线条的山，人手拿铅笔在画
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: easel, at: [380, 330], scale: 1.6}
+  - {type: person, name: p, hip: [180, 360], face: right, mood: think, hands: {r: [300, 260], l: [230, 330]}, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: red}
+  - {type: pen, at: [310, 250], scale: 0.6, ang: 40}

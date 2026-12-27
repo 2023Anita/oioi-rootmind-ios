@@ -1,0 +1,11 @@
+id: policy
+kind: word
+root: polit
+chain: 城邦的治理方式 → 政策
+idea: 政府大楼里送出一张盖章的告示，贴给城里的人们看
+items:
+  - {type: temple, at: [180, 280], scale: 1.4}
+  - {type: paper, at: [400, 230], scale: 0.9, seal: true, lines: 3}
+  - {type: arrow, pts: [[260, 230], [350, 230]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [420, 460], n: 3}

@@ -1,0 +1,12 @@
+id: blink
+kind: word
+chain: 眼皮飞快一闭一睁 → 眨眼
+idea: 三只眼睛排成一排：睁开、闭上、又睁开
+items:
+  - {type: eye, at: [120, 300], size: 80}
+  - {type: line, pts: [[250, 300], [300, 320], [350, 300]], w: 8}
+  - {type: line, pts: [[270, 316], [262, 336]], w: 3}
+  - {type: line, pts: [[300, 322], [300, 344]], w: 3}
+  - {type: line, pts: [[330, 316], [338, 336]], w: 3}
+  - {type: eye, at: [480, 300], size: 80}
+  - {type: arrow, pts: [[180, 420], [420, 420]], col: red, w: 5}

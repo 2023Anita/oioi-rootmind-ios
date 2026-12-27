@@ -1,0 +1,11 @@
+id: cave
+kind: word
+root: cav
+chain: 山里的空洞 → 洞穴
+idea: 山脚一个黑洞，人举着蜡烛往里走
+items:
+  - {type: poly, pts: [[40, 470], [200, 140], [380, 100], [560, 300], [560, 470]], fill: gold}
+  - {type: wash, pts: [[300, 470], [300, 340], [360, 300], [430, 340], [430, 470]], col: ink, opacity: 0.8}
+  - {type: person, name: p, hip: [220, 358], face: right, mood: calm, hands: {r: [280, 330]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: candle, at: [288, 310], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}

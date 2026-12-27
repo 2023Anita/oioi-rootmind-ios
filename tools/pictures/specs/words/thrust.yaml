@@ -1,0 +1,9 @@
+id: thrust
+kind: word
+chain: 往后猛喷，身子往前冲 → 猛推；推力
+idea: 火箭尾部喷出大团火焰，红箭头把它往上猛推
+items:
+  - {type: b97_rocket, at: [300, 260], scale: 2.4}
+  - {type: fire, at: [300, 500], scale: 1.0}
+  - {type: bold_arrow, pts: [[450, 400], [450, 120]], width: 20, col: red}
+  - {type: arrow, pts: [[180, 400], [180, 500]], col: ink, w: 4}

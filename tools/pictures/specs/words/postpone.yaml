@@ -1,0 +1,12 @@
+id: postpone
+kind: word
+root: pos
+chain: 放到后面 → 把事挪到以后 → 推迟
+idea: 人把桌上的闹钟往身后远处一挪，红色箭头朝后
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 40]]}
+  - {type: clock, at: [110, 330], scale: 0.8, time: [9, 0]}
+  - {type: person, name: p, hip: [340, 364], face: left, mood: calm, feet: {l: [322.0, 466], r: [358.0, 466]}, hands: {l: [270, 290], r: [380, 350]}, scarf: red}
+  - {type: clock, at: [250, 290], scale: 0.35, time: [9, 0]}
+  - {type: dashes, pts: [[230, 300], [140, 320]], w: 3, col: ink}
+  - {type: bold_arrow, pts: [[420, 160], [120, 160]], width: 20, col: red}

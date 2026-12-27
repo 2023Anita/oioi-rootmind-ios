@@ -1,0 +1,11 @@
+id: career
+kind: word
+chain: 一路干下去的工作 → 职业；生涯
+idea: 一级级台阶上同一个人从学生到戴工作帽，再到举着奖杯
+items:
+  - {type: stairs, at: [300, 327], scale: 2.2, n: 3}
+  - {type: person, name: a, hip: [175, 308], face: right, mood: calm, scale: 0.55, feet: {l: [163, 367], r: [187, 367]}}
+  - {type: person, name: b, hip: [300, 209], face: right, mood: happy, scale: 0.55, feet: {l: [288, 268], r: [312, 268]}, scarf: red, hat: sky}
+  - {type: person, name: c, hip: [425, 110], face: right, mood: happy, scale: 0.55, hands: {r: [455, 85]}, feet: {l: [413, 169], r: [437, 169]}, bend: {r_arm: 1}, scarf: red}
+  - {type: trophy, at: [460, 72], scale: 0.35}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

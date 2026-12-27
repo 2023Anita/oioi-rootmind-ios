@@ -1,0 +1,11 @@
+id: publicity
+kind: word
+root: publ
+chain: 公之于众 → 拿喇叭大声宣传 → 宣传；关注
+idea: 人举着大喇叭朝一群人喊，声波一圈圈扩散
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: shout, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [230, 250], l: [222, 262]}, scarf: red}
+  - {type: megaphone, at: [260, 240], scale: 0.8}
+  - {type: sound, at: [310, 240], ang: 0, span: 70, n: 4}
+  - {type: crowd, at: [450, 436], scale: 0.9, n: 6, rows: 2, gap: 46}

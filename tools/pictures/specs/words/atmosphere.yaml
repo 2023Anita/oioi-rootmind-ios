@@ -1,0 +1,11 @@
+id: atmosphere
+kind: word
+root: sphere
+chain: 裹在外面的一层气 → 大气；气氛
+idea: 地球外面包着一圈淡蓝的空气层，上面飘着云
+items:
+  - {type: ringshape, at: [300, 300], r: 190, fill: sky, opacity: 0.25}
+  - {type: globe, at: [300, 300], scale: 2.6}
+  - {type: cloud, at: [140, 160], scale: 0.6}
+  - {type: cloud, at: [470, 200], scale: 0.5}
+  - {type: dashes, pts: [[300, 100], [300, 60]], w: 3, col: red}

@@ -1,0 +1,11 @@
+id: mainland
+kind: word
+chain: 小岛坐渡船去大陆 → 大陆；本土
+idea: 左下小岛，渡船沿虚线开往右边一大片带城市的陆地
+items:
+  - {type: water, y: 300, x: [40, 560], rows: 6, gap: 30, col: sky}
+  - {type: island, at: [120, 420], scale: 0.8}
+  - {type: poly, pts: [[360, 200], [560, 160], [560, 540], [420, 540], [380, 400]], fill: sage, opacity: 0.4}
+  - {type: city, at: [480, 220], scale: 0.6}
+  - {type: boat, at: [260, 360], scale: 0.6, sail: false}
+  - {type: dashes, pts: [[170, 400], [250, 380], [360, 300]], w: 3, head: 12}

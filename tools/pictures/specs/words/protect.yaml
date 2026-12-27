@@ -1,0 +1,12 @@
+id: protect
+kind: word
+root: tect
+chain: 挡在前面遮住 → 保护
+idea: 大人撑着伞向前挡住斜飘的雨，护着身后的孩子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[270, 80]]}
+  - {type: cloud, at: [470, 100], scale: 1.3, dark: true, rain: true}
+  - {type: umbrella, at: [330, 230], scale: 1.4, ang: 30}
+  - {type: person, name: p, hip: [260, 356], face: right, mood: calm, hands: {r: [310, 300]}, feet: {l: [238, 466], r: [282, 466]}, scarf: red}
+  - {type: person, name: c, hip: [190, 402], face: right, mood: happy, scale: 0.6, feet: {l: [177, 466], r: [203, 466]}}
+  - {type: bold_arrow, pts: [[150, 140], [250, 160]], width: 16, col: red}

@@ -1,0 +1,11 @@
+id: chase
+kind: word
+root: cept
+chain: 伸手去抓 → 追逐
+idea: 人伸手往前狂奔，追一只飞走的鸟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 358], lean: 30, face: right, mood: strain, hands: {r: [330, 260]}, feet: {l: [160, 460], r: [280, 460]}, scarf: red}
+  - {type: bird, at: [440, 200], scale: 0.8}
+  - {type: motion, at: [120, 320], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: dashes, pts: [[350, 250], [420, 210]], w: 3, head: 12}

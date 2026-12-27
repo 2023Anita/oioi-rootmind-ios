@@ -1,0 +1,11 @@
+id: authority
+kind: word
+chain: 站在高处说了算 → 权力 → 当局
+idea: 戴王冠的人站在高台上伸手一指，下面的人都停下
+items:
+  - {type: poly, pts: [[60, 280], [220, 280], [220, 470], [60, 470]], fill: gold, opacity: 0.5}
+  - {type: person, name: k, hip: [140, 183], face: right, mood: calm, scale: 0.85, hands: {r: [230, 160]}, feet: {l: [121, 276], r: [159, 276]}, bend: {r_arm: 1}, scarf: red}
+  - {type: crown, at: [140, 100], scale: 0.5}
+  - {type: crowd, at: [400, 400], scale: 1.6, n: 3, rows: 2}
+  - {type: gavel, at: [470, 160], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

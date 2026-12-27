@@ -1,0 +1,10 @@
+id: encounter
+kind: word
+chain: 潜水时迎面碰上一条鲨鱼 → 遭遇；邂逅
+idea: 水下潜水员和一条大鱼迎面相遇，两人（鱼）都吃了一惊
+items:
+  - {type: water, y: 80, x: [40, 560], rows: 1, col: sky}
+  - {type: wash, pts: [[40, 90], [560, 90], [560, 560], [40, 560]], col: sky, opacity: 0.25}
+  - {type: person, name: p, hip: [180, 320], lean: 70, face: right, mood: surprise, hands: {r: [270, 260], l: [250, 300]}, feet: {l: [80, 340], r: [90, 300]}, scarf: red}
+  - {type: fish, at: [430, 300], scale: 2.4, flip: true, col: ink}
+  - {type: effort, at: [330, 280], r: 30, angles: [-90, -60, -120], len: 14, col: red}

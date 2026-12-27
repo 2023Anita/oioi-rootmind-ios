@@ -1,0 +1,12 @@
+id: patrol
+kind: word
+chain: 沿着一条路来回走着查看 → 巡逻
+idea: 夜里护林员打着手电沿虚线来回巡走，路边是大象
+items:
+  - {type: moon, at: [500, 90], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_elephant, at: [440, 370], scale: 1.2, flip: true}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: calm, hat: sage, hands: {r: [240, 300], l: [150, 380]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: cone, from: [245, 300], to: [360, 380], spread: 20, opacity: 0.4}
+  - {type: dashes, pts: [[60, 490], [300, 490]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[300, 520], [60, 520]], w: 3, head: 12}

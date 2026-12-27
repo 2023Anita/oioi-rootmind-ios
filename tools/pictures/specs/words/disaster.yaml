@@ -1,0 +1,12 @@
+id: disaster
+kind: word
+root: astr
+chain: 坏星落下 → 大祸临头 → 灾难
+idea: 一颗拖着火尾的坏星砸向房子，房子着火
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [380, 470], scale: 1.4}
+  - {type: fire, at: [380, 330], scale: 0.9}
+  - {type: star, at: [150, 120], r: 30, col: red}
+  - {type: motion, at: [110, 90], ang: 225, n: 3, len: 40, gap: 14}
+  - {type: dashes, pts: [[180, 150], [330, 300]], w: 3, head: 12}

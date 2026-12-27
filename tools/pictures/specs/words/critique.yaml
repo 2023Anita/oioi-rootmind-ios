@@ -1,0 +1,10 @@
+id: critique
+kind: word
+root: crit
+chain: 判断后写下意见 → 评论
+idea: 稿纸上有红勾有红圈，笔在旁边写评语
+items:
+  - {type: paper, at: [280, 300], scale: 3.0, lines: 6}
+  - {type: line, pts: [[350, 220], [365, 235], [395, 200]], w: 5, col: red}
+  - {type: orbit, at: [250, 320], rx: 70, ry: 20, a0: 0, a1: 360, col: red}
+  - {type: pen, at: [440, 380], ang: -30}

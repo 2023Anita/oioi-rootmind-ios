@@ -1,0 +1,11 @@
+id: evolve
+kind: word
+root: volv
+chain: 卷着的东西慢慢展开 → 逐渐发展 → 进化
+idea: 一卷纸慢慢展开，从小鱼变成青蛙再变成会走路的动物
+items:
+  - {type: fish, at: [110, 300], scale: 0.7}
+  - {type: arrow, pts: [[160, 300], [210, 300]], col: red, w: 5}
+  - {type: mouse, at: [280, 300], scale: 0.8}
+  - {type: arrow, pts: [[340, 300], [390, 300]], col: red, w: 5}
+  - {type: ox, at: [470, 300], scale: 0.7}

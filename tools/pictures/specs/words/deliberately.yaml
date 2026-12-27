@@ -1,0 +1,11 @@
+id: deliberately
+kind: word
+chain: 鸟故意装作翅膀受伤 → 故意地
+idea: 鸟拖着一只耷拉的翅膀装受伤往远处走，狼跟着它离开了鸟窝，鸟偷偷眨眼
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bowl, at: [80, 455], scale: 0.6}
+  - {type: wolf, at: [270, 410], scale: 0.9}
+  - {type: owl, at: [440, 420], scale: 1.0}
+  - {type: b96_wing, at: [470, 440], scale: 0.9, ang: 200}
+  - {type: dashes, pts: [[200, 330], [480, 330]], w: 3, head: 12, col: red}

@@ -1,0 +1,13 @@
+id: excavation
+kind: word
+root: cav
+chain: 往外挖出空洞 → 发掘；挖掘
+idea: 人用铲子从坑里挖出一只古陶罐，土堆在一边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hole, at: [300, 472], scale: 1.6}
+  - {type: pot, at: [300, 420], scale: 0.8}
+  - {type: person, name: p, hip: [170, 358], lean: 20, face: right, mood: calm, hands: {r: [260, 380], l: [240, 360]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: shovel, at: [260, 400], scale: 0.8, ang: -30}
+  - {type: pile, at: [470, 465], rows: 2, r: 14, col: gold}
+  - {type: bold_arrow, pts: [[300, 360], [300, 270]], width: 14, col: red}

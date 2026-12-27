@@ -1,0 +1,14 @@
+id: agriculture
+kind: word
+root: cult
+chain: 耕种田地 → 农业
+idea: 农夫用锄头翻地，太阳下一排庄稼长起来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [480, 110], scale: 0.7}
+  - {type: person, name: p, hip: [160, 358], lean: 20, face: right, mood: calm, hands: {r: [240, 340], l: [230, 320]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
+  - {type: hoe, at: [260, 400], ang: -20}
+  - {type: sprout, at: [330, 460], scale: 0.6, stage: 1}
+  - {type: sprout, at: [400, 460], scale: 0.6, stage: 1}
+  - {type: sprout, at: [470, 460], scale: 0.6, stage: 1}
+  - {type: sprout, at: [540, 460], scale: 0.6, stage: 1}

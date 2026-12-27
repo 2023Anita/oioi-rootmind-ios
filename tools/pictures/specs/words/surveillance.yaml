@@ -1,0 +1,10 @@
+id: surveillance
+kind: word
+chain: 墙上摄像头一直盯着 → 一举一动都被看着 → 监视
+idea: 墙角的摄像头射出视线罩住走路的人
+items:
+  - {type: line, pts: [[80, 60], [80, 470]], w: 6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_camera, at: [150, 120], scale: 1.4, ang: 20}
+  - {type: sight, from: [210, 150], to: [400, 380], spread: 70, opacity: 0.25}
+  - {type: person, name: p, hip: [400, 360], face: right, mood: surprise, hands: {l: [370, 340], r: [440, 330]}, feet: {l: [378.0, 466], r: [422.0, 466]}, scarf: red, look: -20}

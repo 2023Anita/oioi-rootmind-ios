@@ -1,0 +1,11 @@
+id: inquiry
+kind: word
+root: quest
+chain: 往里寻问 → 查个究竟 → 调查；询问
+idea: 人弯腰拿放大镜往一个打开的箱子里看，红箭头向里
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[360, 70]]}
+  - {type: box, at: [300, 330], size: [140, 140], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: think, lean: 30, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [300, 300]}, scarf: red}
+  - {type: magnifier, at: [320, 290], scale: 0.6, ang: -20}
+  - {type: bold_arrow, pts: [[370, 160], [370, 290]], width: 16, col: red}

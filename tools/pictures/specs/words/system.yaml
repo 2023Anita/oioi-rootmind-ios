@@ -1,0 +1,10 @@
+id: system
+kind: word
+chain: 很多部件连在一起运转 → 系统；体系
+idea: 几个齿轮互相咬合，一个转动带动全部一起转
+items:
+  - {type: gear, at: [200, 300], scale: 1.6}
+  - {type: gear, at: [340, 220], col: red, teeth: 8}
+  - {type: gear, at: [380, 380], scale: 1.2}
+  - {type: gear, at: [500, 300], scale: 0.8, teeth: 8}
+  - {type: bold_arrow, pts: [[120, 150], [160, 110], [220, 120]], width: 12, col: red}

@@ -1,0 +1,11 @@
+id: rigid
+kind: word
+root: rigor
+chain: 冻僵了 → 直挺挺弯不了 → 僵硬的；严格的
+idea: 人被冻在冰块里，身子笔直，一点也弯不了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 90]]}
+  - {type: poly, pts: [[200, 120], [400, 120], [400, 470], [200, 470]], fill: sky, opacity: 0.35}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: surprise, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [270, 370], r: [330, 370]}, scarf: red}
+  - {type: line, pts: [[230, 150], [260, 140]], w: 4, col: paper}
+  - {type: line, pts: [[360, 420], [380, 400]], w: 4, col: paper}

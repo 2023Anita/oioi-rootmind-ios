@@ -1,0 +1,8 @@
+id: ultimately
+kind: word
+chain: 绕了好几道弯，最后到了终点 → 最终
+idea: 一条弯弯曲曲的虚线路线，终点插着一面红旗
+items:
+  - {type: dashes, pts: [[80, 480], [200, 420], [120, 330], [260, 280], [180, 190], [380, 200], [480, 140]], w: 3, head: 14}
+  - {type: flag, at: [500, 120], scale: 1.0}
+  - {type: person, name: p, hip: [80, 420], face: right, mood: calm, scale: 0.5, feet: {l: [70, 476], r: [90, 476]}, scarf: red}

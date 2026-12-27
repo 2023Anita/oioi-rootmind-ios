@@ -1,0 +1,12 @@
+id: exhibit
+kind: word
+root: hab
+chain: 拿出来 → 摆出来给人看 → 展出；表现；展品
+idea: 一只手把一只花瓶从箱子里拿出来放到展台上，红箭头向外
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [80, 380], size: [140, 90], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: box, at: [340, 330], size: [140, 140], depth: 18, faces: {front: gold, top: gold}}
+  - {type: pot, at: [410, 280], scale: 1.0, col: red}
+  - {type: bold_arrow, pts: [[150, 330], [230, 200], [350, 220]], width: 16, col: red}
+  - {type: star, at: [480, 200], r: 14, col: gold}

@@ -1,0 +1,12 @@
+id: infrastructure
+kind: word
+root: struct
+chain: 城市下面的结构 → 托起城市的路桥管 → 基础设施
+idea: 地面上是城市，地面下埋着管道、地基，桥梁横跨河面，红箭头指向下面
+items:
+  - {type: city, at: [300, 210], scale: 1.1}
+  - {type: line, pts: [[40, 300], [560, 300]], w: 5}
+  - {type: wash, pts: [[66, 302], [534, 302], [534, 500], [66, 500]], col: gold, opacity: 0.3}
+  - {type: channel, at: [300, 370], scale: 1.6}
+  - {type: blocks, at: [120, 470], size: [60, 30], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [5, 0]], cols: [gold, ink]}
+  - {type: bold_arrow, pts: [[520, 120], [520, 260]], width: 18, col: red}

@@ -1,0 +1,9 @@
+id: temporary
+kind: word
+root: temp
+chain: 只占一段时间 → 临时的
+idea: 一顶临时帐篷，旁边沙漏正在漏
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[270, 130]]}
+  - {type: tent, at: [270, 380], scale: 2.0}
+  - {type: hourglass, at: [470, 300], scale: 1.2, top: 0.3}

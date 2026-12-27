@@ -1,0 +1,11 @@
+id: whip
+kind: word
+chain: 一下下快速抽打 → 鞭子；搅打
+idea: 碗里的奶油被打蛋器飞快地搅打，泡沫越堆越高
+items:
+  - {type: bowl, at: [300, 400], scale: 2.4}
+  - {type: wash, pts: [[200, 370], [240, 330], [300, 310], [360, 330], [400, 370]], col: paper, opacity: 0.95}
+  - {type: line, pts: [[200, 370], [240, 330], [300, 310], [360, 330], [400, 370]], w: 4}
+  - {type: b97_whisk, at: [320, 230], scale: 1.6, ang: 20}
+  - {type: orbit, at: [320, 330], rx: 90, ry: 20, a0: 0, a1: 300, col: red}
+  - {type: motion, at: [430, 220], ang: 0, n: 3, len: 30, gap: 14}

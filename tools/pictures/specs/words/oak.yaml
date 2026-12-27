@@ -1,0 +1,9 @@
+id: oak
+kind: word
+chain: 结橡子的高大老树 → 橡树
+idea: 一棵枝繁叶茂、结满果子的老树，树下站着一个小人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: tree, at: [300, 250], scale: 3.0, fruit: [[-30, -40], [20, -30], [35, 0], [-20, 5], [0, -55]]}
+  - {type: person, name: p, hip: [460, 418], scale: 0.5, face: left, look: -30, mood: happy, hands: {l: [440, 400], r: [480, 400]}, feet: {l: [450, 468], r: [470, 468]}, scarf: red}
+  - {type: nut, at: [200, 460], scale: 0.3}

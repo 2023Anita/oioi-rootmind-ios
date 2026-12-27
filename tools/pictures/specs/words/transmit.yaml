@@ -1,0 +1,13 @@
+id: transmit
+kind: word
+root: mit
+chain: 送过去 → 传送；传播
+idea: 一架纸飞机越过中间的河，从这个人送到对岸那个人手里
+items:
+  - {type: water, y: 440, x: [200, 400], rows: 3, col: sky}
+  - {type: ground, y: 470, x: [40, 200], shadows: [[110, 30]]}
+  - {type: ground, y: 470, x: [400, 560], shadows: [[490, 30]]}
+  - {type: person, name: p, hip: [110, 364], face: right, mood: happy, hands: {r: [170, 300]}, feet: {l: [88, 466], r: [132, 466]}, scarf: red}
+  - {type: person, name: q, hip: [490, 364], face: left, mood: happy, hands: {l: [430, 300]}, feet: {l: [468, 466], r: [512, 466]}}
+  - {type: dashes, pts: [[180, 290], [300, 200], [420, 290]], w: 3, head: 12}
+  - {type: paper_plane, at: [300, 200], scale: 0.8}

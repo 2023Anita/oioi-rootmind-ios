@@ -1,0 +1,13 @@
+id: generator
+kind: word
+root: gen
+chain: 生出电的机器 → 发电机
+idea: 一台带转轮和齿轮的机器，电线连到发光的灯泡
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: box, at: [120, 300], size: [200, 130], depth: 24, faces: {front: gold, top: gold}}
+  - {type: gear, at: [190, 360], scale: 0.9, col: red}
+  - {type: wheel, at: [280, 370], scale: 0.8, spin: true}
+  - {type: line, pts: [[330, 340], [420, 340], [440, 250]], w: 4}
+  - {type: bolt, at: [380, 300], scale: 0.5}
+  - {type: bulb, at: [450, 200], scale: 1.0, 'on': true}

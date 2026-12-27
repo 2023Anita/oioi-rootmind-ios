@@ -1,0 +1,13 @@
+id: loose
+kind: word
+root: loose
+chain: 绳子没扎紧 → 松垮垮 → 松的；散的
+idea: 麻袋口的绳子松开了，几个球从袋口滚出去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 80]]}
+  - {type: sack, at: [220, 390], scale: 1.5}
+  - {type: rope, pts: [[200, 330], [240, 330], [270, 350], [260, 400], [290, 440]], thick: 4}
+  - {type: ball, at: [330, 450], r: 16, col: gold}
+  - {type: ball, at: [390, 452], r: 14, col: gold}
+  - {type: ball, at: [450, 454], r: 12, col: gold}
+  - {type: motion, at: [480, 440], ang: 0, n: 3, len: 24, gap: 14}

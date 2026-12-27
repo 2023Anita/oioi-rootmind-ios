@@ -1,0 +1,13 @@
+id: installation
+kind: word
+chain: 把板子一块块固定到屋顶 → 安装；装置
+idea: 人站在屋顶上，正把一块太阳能板拧到屋面上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [280, 470], scale: 2.2}
+  - {type: poly, pts: [[300, 230], [380, 290], [340, 320], [260, 260]], fill: sky}
+  - {type: line, pts: [[320, 245], [360, 305]], w: 2}
+  - {type: line, pts: [[280, 245], [360, 305]], w: 2}
+  - {type: sun, at: [500, 100], scale: 0.6}
+  - {type: person, name: p, hip: [450, 380], face: left, mood: strain, hands: {l: [380, 290], r: [390, 300]}, feet: {l: [420, 466], r: [480, 466]}, scarf: red}
+  - {type: b97_drill, at: [360, 290], scale: 0.5, flip: true}

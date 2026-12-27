@@ -1,0 +1,10 @@
+id: rotate
+kind: word
+root: rot
+chain: 像轮子转 → 旋转；轮换
+idea: 人用手推着一个大车轮转动，红色弧形箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[340, 70]]}
+  - {type: wheel, at: [360, 360], scale: 2.0, spin: true}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: strain, lean: 16, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [270, 330], l: [264, 340]}, scarf: red}
+  - {type: bold_arrow, pts: [[330, 180], [430, 200], [480, 260]], width: 16, col: red}

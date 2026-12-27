@@ -1,0 +1,10 @@
+id: summary
+kind: word
+root: summ
+chain: 只看最顶上的要点 → 概括 → 摘要
+idea: 一卷很长的纸顺着箭头变成一张短纸，上面标一颗星
+items:
+  - {type: scroll, at: [160, 300], scale: 2.0, lines: 7}
+  - {type: bold_arrow, pts: [[270, 300], [360, 300]], width: 22, col: red}
+  - {type: paper, at: [450, 300], lines: 2}
+  - {type: star, at: [480, 220], r: 20}

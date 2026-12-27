@@ -1,0 +1,12 @@
+id: affirm
+kind: word
+root: firm
+chain: 使坚定 → 斩钉截铁地说 → 断言；肯定
+idea: 人握拳往下一顿，大声说，说话泡里一个红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
+  - {type: person, hip: [220, 360], face: right, mood: shout, hands: {r: [300, 330], l: [190, 400]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: fist, at: [310, 330], scale: 0.8}
+  - {type: effort, at: [310, 340], r: 30, angles: [20, 60, 120], len: 14}
+  - {type: bubble, at: [400, 170], rx: 70, ry: 50, kind: speech, fill: gold, tail: [290, 230]}
+  - {type: line, pts: [[373.0, 170], [392.8, 193.4], [432.4, 139.4]], w: 8, col: red, smooth: false}

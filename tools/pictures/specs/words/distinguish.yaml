@@ -1,0 +1,17 @@
+id: distinguish
+kind: word
+root: stinct
+chain: 刺上记号分开 → 区分；使杰出
+idea: 一只手把混在一起的红球和金球分到两边，中间一道线
+items:
+  - {type: line, pts: [[300, 160], [300, 480]], w: 4, col: red}
+  - {type: ground, y: 480, x: [40, 560], shadows: []}
+  - {type: ball, at: [120, 460], r: 16, col: red}
+  - {type: ball, at: [170, 460], r: 16, col: red}
+  - {type: ball, at: [145, 430], r: 16, col: red}
+  - {type: ball, at: [430, 460], r: 16, col: gold}
+  - {type: ball, at: [480, 460], r: 16, col: gold}
+  - {type: ball, at: [455, 430], r: 16, col: gold}
+  - {type: hand, at: [300, 120], ang: 180}
+  - {type: arrow, pts: [[270, 260], [190, 330]], col: red, w: 5}
+  - {type: arrow, pts: [[330, 260], [410, 330]], col: red, w: 5}

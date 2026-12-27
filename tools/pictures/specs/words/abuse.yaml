@@ -1,0 +1,12 @@
+id: abuse
+kind: word
+root: us
+chain: 用得偏离了正道 → 滥用 → 虐待
+idea: 人把钥匙硬往锁里乱撬，钥匙都弯了，打一个红叉
+items:
+  - {type: lock, at: [360, 300], scale: 2.0}
+  - {type: key, at: [260, 330], scale: 1.4, ang: 25}
+  - {type: effort, at: [320, 320], r: 40, angles: [-160, -120, 140], len: 16, col: red}
+  - {type: arrow, pts: [[140, 220], [180, 280]], col: red, w: 5}
+  - {type: line, pts: [[444, 124], [496, 176]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[496, 124], [444, 176]], w: 8, col: red, smooth: false}

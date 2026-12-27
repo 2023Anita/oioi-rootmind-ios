@@ -1,0 +1,11 @@
+id: pure
+kind: word
+chain: 一点杂质都没有的金块 → 纯的；纯粹的
+idea: 一块闪着光的金锭，旁边筛子把杂质都筛掉了
+items:
+  - {type: poly, pts: [[180, 360], [420, 360], [380, 290], [220, 290]], fill: gold, opacity: 0.9}
+  - {type: star, at: [260, 250], r: 14, col: gold}
+  - {type: star, at: [380, 230], r: 10, col: gold}
+  - {type: sieve, at: [300, 140], scale: 1.0}
+  - {type: stone, at: [480, 450], r: 14, col: ink}
+  - {type: stone, at: [120, 450], r: 12, col: ink}

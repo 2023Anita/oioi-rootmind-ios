@@ -1,0 +1,16 @@
+id: mess
+kind: word
+chain: 纸片颜料撒得满桌都是 → 混乱；弄乱
+idea: 桌上东倒西歪的纸、打翻的颜料、到处是色点
+items:
+  - {type: line, pts: [[60, 380], [540, 380]], w: 6}
+  - {type: line, pts: [[100, 380], [100, 480]], w: 5}
+  - {type: line, pts: [[500, 380], [500, 480]], w: 5}
+  - {type: paper, at: [170, 340], scale: 0.7, ang: -30}
+  - {type: paper, at: [320, 330], scale: 0.6, ang: 25}
+  - {type: cup, at: [430, 350], scale: 0.6, ang: 90}
+  - {type: drops, pts: [[380, 360], [360, 370]], scale: 0.3, col: red}
+  - {type: ball, at: [250, 250], r: 10, col: red}
+  - {type: ball, at: [400, 200], r: 12, col: sky}
+  - {type: ball, at: [150, 220], r: 10, col: gold}
+  - {type: brush, at: [250, 450], scale: 0.7, ang: 70}

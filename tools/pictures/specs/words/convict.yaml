@@ -1,0 +1,11 @@
+id: convict
+kind: word
+root: vinc
+chain: 被证据彻底拿下 → 定罪；罪犯
+idea: 法官敲下法槌，被告被关进笼子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 80]]}
+  - {type: gavel, at: [150, 250], scale: 1.4, ang: -30}
+  - {type: line, pts: [[60, 340], [240, 340]], w: 6}
+  - {type: cage, at: [400, 380], scale: 1.6}
+  - {type: person, name: c, hip: [400, 392], face: right, mood: sad, scale: 0.6, feet: {l: [387, 456], r: [413, 456]}}

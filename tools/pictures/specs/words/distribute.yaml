@@ -1,0 +1,14 @@
+id: distribute
+kind: word
+root: tribut
+chain: 分开给到各处 → 分发 → 分布
+idea: 鸟吃了果子飞过田野，种子一路撒在各处长出小苗
+items:
+  - {type: bird, at: [300, 140], scale: 1.2}
+  - {type: dashes, pts: [[300, 160], [180, 300], [120, 400]], w: 3, head: 10}
+  - {type: dashes, pts: [[310, 160], [300, 300], [300, 400]], w: 3, head: 10}
+  - {type: dashes, pts: [[320, 160], [420, 300], [480, 400]], w: 3, head: 10}
+  - {type: sprout, at: [120, 430], scale: 0.6, stage: 1}
+  - {type: sprout, at: [300, 430], scale: 0.6, stage: 1}
+  - {type: sprout, at: [480, 430], scale: 0.6, stage: 1}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

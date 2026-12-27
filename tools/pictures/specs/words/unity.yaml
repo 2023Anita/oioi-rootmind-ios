@@ -1,0 +1,14 @@
+id: unity
+kind: word
+root: uni
+chain: 合成一体 → 统一；团结
+idea: 几块颜色不同的拼图合成一面完整的旗
+items:
+  - {type: line, pts: [[150, 470], [150, 120]], w: 6}
+  - {type: poly, pts: [[156, 120], [280, 120], [280, 200], [156, 200]], fill: red, opacity: 0.6}
+  - {type: poly, pts: [[280, 120], [420, 120], [420, 200], [280, 200]], fill: gold, opacity: 0.6}
+  - {type: poly, pts: [[156, 200], [280, 200], [280, 280], [156, 280]], fill: sky, opacity: 0.6}
+  - {type: poly, pts: [[280, 200], [420, 200], [420, 280], [280, 280]], fill: sage, opacity: 0.6}
+  - {type: line, pts: [[156, 120], [420, 120], [420, 280], [156, 280]], w: 4, smooth: false}
+  - {type: ball, at: [288, 200], r: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}

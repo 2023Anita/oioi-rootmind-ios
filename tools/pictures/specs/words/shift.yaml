@@ -1,0 +1,10 @@
+id: shift
+kind: word
+chain: 从田里转到工厂上班 → 转变；轮班
+idea: 左边的锄头和田，一个大弯箭头指向右边的工厂
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hoe, at: [110, 380], scale: 1.4}
+  - {type: sprout, at: [170, 440], scale: 0.6, stage: 2}
+  - {type: factory, at: [450, 380], scale: 1.6}
+  - {type: bold_arrow, pts: [[150, 250], [300, 150], [420, 230]], width: 20, col: red}

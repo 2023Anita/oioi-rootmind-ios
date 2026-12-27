@@ -1,0 +1,12 @@
+id: condemn
+kind: word
+chain: 大家指着坏事齐声谴责 → 谴责；判刑
+idea: 一圈人伸手指向中间被打红叉的炸弹似的黑团
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: crowd, at: [130, 440], scale: 1.4, n: 2}
+  - {type: crowd, at: [470, 440], scale: 1.4, n: 2}
+  - {type: stone, at: [300, 250], r: 60, col: ink}
+  - {type: b96_cross_x, at: [300, 250], scale: 1.4}
+  - {type: dashes, pts: [[170, 330], [240, 280]], w: 3, head: 10, col: red}
+  - {type: dashes, pts: [[430, 330], [360, 280]], w: 3, head: 10, col: red}

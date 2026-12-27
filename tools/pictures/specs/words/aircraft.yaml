@@ -1,0 +1,9 @@
+id: aircraft
+kind: word
+chain: 机翼托着机身在天上飞 → 飞机；航空器
+idea: 一架飞机穿过云朵，向右上方飞
+items:
+  - {type: cloud, at: [150, 400], scale: 1.0}
+  - {type: cloud, at: [460, 160], scale: 0.9}
+  - {type: b96_plane, at: [300, 280], scale: 2.6, ang: -12}
+  - {type: motion, at: [100, 340], ang: 168, n: 3, len: 40, gap: 16}

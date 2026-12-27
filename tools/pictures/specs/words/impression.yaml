@@ -1,0 +1,9 @@
+id: impression
+kind: word
+root: press
+chain: 压进去的印子 → 印在心里 → 印象；压痕
+idea: 一只印章往纸上一压，纸上留下一个红印
+items:
+  - {type: ground, y: 430, x: [40, 560], shadows: [[300, 80]]}
+  - {type: stamp, at: [300, 260], scale: 2.2}
+  - {type: bold_arrow, pts: [[460, 130], [460, 260]], width: 18, col: red}

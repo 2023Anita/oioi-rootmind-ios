@@ -1,0 +1,14 @@
+id: media
+kind: word
+root: medi
+chain: 中间传话的东西 → 报刊电视网络 → 媒体
+idea: 左边的人说话，中间一块屏幕和一张报纸把话传给右边一群人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40]]}
+  - {type: person, name: p, hip: [110, 385], face: right, mood: shout, scale: 0.8, hands: {r: [170, 300]}, feet: {l: [92, 466], r: [128, 466]}, scarf: red}
+  - {type: sound, at: [150, 250], ang: 0, span: 40, n: 3}
+  - {type: board, at: [300, 260]}
+  - {type: paper, at: [300, 410], scale: 0.6, lines: 3}
+  - {type: arrow, pts: [[200, 250], [240, 250]], col: red, w: 5}
+  - {type: arrow, pts: [[370, 250], [410, 250]], col: red, w: 5}
+  - {type: crowd, at: [480, 390], scale: 0.9, n: 3}

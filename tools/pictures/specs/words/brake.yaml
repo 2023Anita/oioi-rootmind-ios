@@ -1,0 +1,12 @@
+id: brake
+kind: word
+chain: 一脚踩下，车猛地停住 → 刹车
+idea: 车头前突然窜出一头鹿般的动物，车轮下拖出黑色刹车痕
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_car, at: [250, 420], scale: 1.8}
+  - {type: line, pts: [[40, 466], [160, 466]], w: 6}
+  - {type: line, pts: [[60, 460], [180, 460]], w: 3}
+  - {type: sheep, at: [480, 420], scale: 0.8, flip: true}
+  - {type: line, pts: [[400, 330], [400, 450]], w: 8, col: red}
+  - {type: effort, at: [380, 390], r: 30, angles: [-30, 0, 30], len: 14, col: red}

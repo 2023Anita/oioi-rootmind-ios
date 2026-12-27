@@ -1,0 +1,10 @@
+id: orbit
+kind: word
+chain: 绕着中心一圈圈转 → 轨道；绕…运行
+idea: 地球外一条椭圆轨道，一颗小卫星沿着箭头绕着它转
+items:
+  - {type: globe, at: [300, 300], scale: 1.8}
+  - {type: orbit, at: [300, 300], rx: 230, ry: 90, a0: 0, a1: 360, col: red}
+  - {type: b97_rocket, at: [530, 300], scale: 0.5, flame: false}
+  - {type: arrow, pts: [[160, 380], [120, 360]], col: red, w: 5}
+  - {type: moon, at: [500, 100], scale: 0.4}

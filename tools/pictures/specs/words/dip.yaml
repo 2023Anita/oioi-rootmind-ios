@@ -1,0 +1,9 @@
+id: dip
+kind: word
+chain: 往下一沾又提起 → 浸；下降
+idea: 一块饼干往一杯热饮里一沾，箭头往下又往上
+items:
+  - {type: cup, at: [300, 380], scale: 2.0, steam: true}
+  - {type: poly, pts: [[270, 160], [330, 160], [330, 300], [270, 300]], fill: gold}
+  - {type: hand, at: [300, 120], scale: 0.8, ang: 180, curl: 0.6}
+  - {type: bold_arrow, pts: [[420, 160], [420, 300], [470, 300], [470, 160]], width: 14, col: red}

@@ -1,0 +1,9 @@
+id: literally
+kind: word
+root: liter
+chain: 照字母 → 一字一字照原样 → 字面上；简直
+idea: 一根手指沿着纸上的字一行行点着读
+items:
+  - {type: paper, at: [280, 300], scale: 3.6, lines: 6}
+  - {type: hand, at: [380, 380], scale: 1.0, ang: -60, flip: true}
+  - {type: dashes, pts: [[180, 240], [380, 240]], w: 3, head: 12, col: red}

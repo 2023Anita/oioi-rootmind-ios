@@ -1,0 +1,9 @@
+id: crucial
+kind: word
+chain: 拔掉这一块，整个就塌 → 关键的
+idea: 一摞砖块中间一块红色砖，手指着它，其他砖都靠它支撑
+items:
+  - {type: blocks, at: [190, 470], size: [70, 50], cells: [[0, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0.5, 2], [1.5, 2], [1, 3]], cols: [gold]}
+  - {type: blocks, at: [190, 470], size: [70, 50], cells: [[1, 0]], cols: [red]}
+  - {type: key, at: [460, 200], scale: 1.0}
+  - {type: arrow, pts: [[460, 260], [300, 430]], col: red, w: 6}

@@ -1,0 +1,11 @@
+id: dull
+kind: word
+chain: 一页页翻不完，困得打哈欠 → 无聊的；暗淡的
+idea: 人捧着一本书打哈欠，头上冒出睡觉的气泡，书和四周都灰灰的
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [280, 410], scale: 1.0}
+  - {type: person, name: p, hip: [286, 380], face: right, look: 20, mood: sleep, hands: {r: [350, 330], l: [340, 340]}, feet: {l: [350, 466], r: [366, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: book, at: [360, 330], scale: 0.8, col: ink}
+  - {type: bubble, at: [420, 160], rx: 60, ry: 40, kind: thought, tail: [340, 230], fill: ink}
+  - {type: moon, at: [420, 160], scale: 0.4}

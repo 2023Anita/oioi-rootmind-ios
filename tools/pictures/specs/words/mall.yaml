@@ -1,0 +1,14 @@
+id: mall
+kind: word
+chain: 一栋大楼里挤满各种商店 → 购物中心
+idea: 一座宽大的商场，门口挂着彩旗，人提着购物袋出来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[80, 470], [80, 220], [520, 220], [520, 470]], fill: gold, opacity: 0.6}
+  - {type: line, pts: [[80, 470], [80, 220], [520, 220], [520, 470]], w: 5, smooth: false}
+  - {type: poly, pts: [[60, 220], [300, 150], [540, 220]], fill: red}
+  - {type: b96_window, at: [160, 300], scale: 0.6}
+  - {type: b96_window, at: [440, 300], scale: 0.6}
+  - {type: door, at: [250, 330], size: [100, 140], open: 0.6}
+  - {type: person, name: p, hip: [380, 400], face: right, mood: happy, scale: 0.65, hands: {r: [420, 420], l: [340, 420]}, feet: {l: [365, 466], r: [395, 466]}, scarf: red}
+  - {type: gift, at: [425, 440], scale: 0.35}

@@ -1,0 +1,13 @@
+id: scarcely
+kind: word
+chain: 一整年几乎不下雨 → 几乎不
+idea: 一朵云只挤出一滴雨，地面干裂，小草枯黄
+items:
+  - {type: cloud, at: [300, 120], scale: 1.4}
+  - {type: drop, at: [300, 230], scale: 0.3}
+  - {type: poly, pts: [[40, 380], [560, 380], [560, 520], [40, 520]], fill: gold}
+  - {type: line, pts: [[100, 400], [140, 440], [120, 480]], w: 3}
+  - {type: line, pts: [[260, 390], [300, 430], [280, 470], [320, 500]], w: 3}
+  - {type: line, pts: [[440, 400], [420, 450], [470, 490]], w: 3}
+  - {type: grass, at: [200, 375], n: 3, col: gold}
+  - {type: sun, at: [500, 110], scale: 0.6}

@@ -1,0 +1,15 @@
+id: arsenal
+kind: word
+chain: 城堡库房里堆满兵器 → 军火库
+idea: 库房墙上竖着一排矛和剑，地上堆着盾牌和弓
+items:
+  - {type: poly, pts: [[60, 140], [540, 140], [540, 470], [60, 470]], fill: gold, opacity: 0.25}
+  - {type: spear, at: [120, 300], scale: 2.0, ang: -90}
+  - {type: spear, at: [170, 300], scale: 2.0, ang: -90}
+  - {type: spear, at: [220, 300], scale: 2.0, ang: -90}
+  - {type: sword, at: [300, 300], scale: 1.4, ang: -90}
+  - {type: sword, at: [350, 300], scale: 1.4, ang: -90}
+  - {type: b98_shield, at: [450, 400]}
+  - {type: b98_shield, at: [500, 410], scale: 0.8}
+  - {type: bow, at: [450, 240], scale: 0.9}
+  - {type: ground, y: 470, x: [40, 560]}

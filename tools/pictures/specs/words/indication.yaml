@@ -1,0 +1,10 @@
+id: indication
+kind: word
+root: dict
+chain: 指出来的迹象 → 迹象；表明
+idea: 体温计里的红柱往上升，说明在发烧
+items:
+  - {type: thermometer, at: [240, 300], scale: 2.4}
+  - {type: bold_arrow, pts: [[360, 400], [360, 200]], width: 16, col: red}
+  - {type: profile_head, at: [460, 380], scale: 0.8}
+  - {type: drops, at: [0, 0], pts: [[440, 280]], scale: 0.25}

@@ -1,0 +1,8 @@
+id: authentic
+kind: word
+chain: 放大镜一查，印章笔迹都对 → 真正的；正宗的
+idea: 一封盖着红印的旧信，放大镜照着，旁边金星
+items:
+  - {type: paper, at: [260, 320], scale: 2.4, lines: 6, seal: true}
+  - {type: magnifier, at: [400, 230], scale: 1.6, ang: -30}
+  - {type: star, at: [470, 420], r: 30, col: gold}

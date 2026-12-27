@@ -1,0 +1,9 @@
+id: marital
+kind: word
+chain: 两枚戒指扣在一起 → 婚姻的
+idea: 一对扣在一起的金戒指，后面站着一对新人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [200, 360], face: front, mood: happy, hands: {r: [270, 300]}, feet: {l: [178.0, 466], r: [222.0, 466]}, hat: ink}
+  - {type: person, name: p, hip: [400, 360], face: front, mood: happy, hands: {l: [330, 300]}, feet: {l: [378.0, 466], r: [422.0, 466]}, dress: paper, hair: long}
+  - {type: rings, at: [300, 150], scale: 1.2}

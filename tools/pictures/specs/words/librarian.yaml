@@ -1,0 +1,12 @@
+id: librarian
+kind: word
+chain: 管书、帮人找书的人 → 图书管理员
+idea: 一排排书架前，戴眼镜的人从架上取出一本书递给学生
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [60, 460], size: [20, 60], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [0, 2], [1, 2], [2, 2], [3, 2], [4, 2], [0, 4], [1, 4], [2, 4], [3, 4]], cols: [red, sky, gold, sage]}
+  - {type: line, pts: [[60, 400], [200, 400]], w: 4}
+  - {type: line, pts: [[60, 280], [200, 280]], w: 4}
+  - {type: person, name: a, hip: [280, 360], face: right, mood: happy, hair: bun, dress: sage, hands: {r: [360, 300], l: [250, 380]}, feet: {l: [260, 466], r: [300, 466]}}
+  - {type: book, at: [375, 290], scale: 0.5}
+  - {type: person, name: b, hip: [470, 390], scale: 0.75, face: left, mood: happy, hands: {l: [400, 310], r: [490, 400]}, feet: {l: [450, 468], r: [490, 468]}, scarf: red}

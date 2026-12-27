@@ -1,0 +1,11 @@
+id: logic
+kind: word
+root: log
+chain: 言、理的学问 → 一环扣一环 → 逻辑
+idea: 三个方框用箭头一环接一环，最后亮起灯泡
+items:
+  - {type: box, at: [60, 280], size: [90, 70], depth: 12, faces: {front: gold, top: gold}}
+  - {type: box, at: [230, 280], size: [90, 70], depth: 12, faces: {front: sky, top: sky}}
+  - {type: arrow, pts: [[160, 315], [220, 315]], col: red, w: 5}
+  - {type: arrow, pts: [[330, 315], [390, 315]], col: red, w: 5}
+  - {type: bulb, at: [450, 310], scale: 1.0, 'on': true}

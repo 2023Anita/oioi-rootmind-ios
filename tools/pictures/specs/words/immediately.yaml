@@ -1,0 +1,12 @@
+id: immediately
+kind: word
+root: medi
+chain: 中间不耽搁 → 马上就办 → 立即
+idea: 铃一响，红围巾的人立刻冲出去，带着速度线和小闪电
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[350, 45]]}
+  - {type: bell, at: [120, 180], scale: 0.8}
+  - {type: effort, at: [120, 180], r: 60, angles: [-160, -20, 20, 160], len: 14}
+  - {type: bolt, at: [230, 250], scale: 0.6}
+  - {type: person, name: p, hip: [360, 364], face: right, mood: surprise, lean: 25, hands: {l: [290, 320], r: [430, 300]}, feet: {l: [300, 460], r: [430, 450]}, scarf: red}
+  - {type: motion, at: [270, 340], ang: 180, n: 3, len: 30, gap: 14}

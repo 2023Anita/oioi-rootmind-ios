@@ -1,0 +1,9 @@
+id: mathematical
+kind: word
+chain: 黑板上画三角和圆 → 用尺子推算 → 数学的
+idea: 人拿着直尺站在黑板旁，板上画着三角形和圆，旁边有算盘
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[470, 40]]}
+  - {type: board, at: [260, 250], scale: 1.8}
+  - {type: person, name: p, hip: [470, 360], face: left, mood: think, hands: {l: [400, 250], r: [500, 330]}, feet: {l: [492.0, 466], r: [448.0, 466]}, scarf: red}
+  - {type: ruler, at: [380, 240], scale: 0.7, ang: -30}

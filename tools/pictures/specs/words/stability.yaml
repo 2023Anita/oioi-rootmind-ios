@@ -1,0 +1,10 @@
+id: stability
+kind: word
+root: sist
+chain: 站得稳的状态 → 稳定
+idea: 一座底宽顶尖的积木塔，旁边风吹来，塔一动不动
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
+  - {type: blocks, at: [150, 470], size: [70, 50], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0.5, 1], [1.5, 1], [2.5, 1], [1, 2], [2, 2], [1.5, 3]], cols: [gold]}
+  - {type: motion, at: [110, 250], ang: 0, n: 3, len: 50, gap: 14}
+  - {type: dashes, pts: [[300, 470], [300, 220]], w: 3, col: red}

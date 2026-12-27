@@ -1,0 +1,10 @@
+id: ballet
+kind: word
+chain: 踮起脚尖、裙摆旋转的舞 → 芭蕾舞
+idea: 穿蓬蓬裙的舞者踮着脚尖，一条腿高抬，双臂举成圆弧
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 350], face: front, mood: happy, hair: bun, dress: red, hands: {l: [250, 200], r: [350, 200]}, feet: {l: [300, 466], r: [400, 330]}}
+  - {type: orbit, at: [300, 220], rx: 50, ry: 30, a0: 180, a1: 360, col: red}
+  - {type: note, at: [160, 160], scale: 0.5}
+  - {type: note, at: [460, 160], scale: 0.4}

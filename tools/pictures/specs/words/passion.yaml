@@ -1,0 +1,13 @@
+id: passion
+kind: word
+root: pati
+chain: 强烈的感受 → 激情；热爱
+idea: 人拉着琴，胸口一团火焰般的红心
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40]]}
+  - {type: person, name: p, hip: [260, 364], face: right, mood: happy, hands: {l: [310, 280], r: [330, 300]}, feet: {l: [238, 466], r: [282, 466]}, scarf: red}
+  - {type: lyre, at: [340, 300], scale: 0.6}
+  - {type: fire, at: [250, 180], scale: 0.5}
+  - {type: heart, at: [250, 280], r: 16, col: red}
+  - {type: note, at: [420, 170], scale: 0.6}
+  - {type: note, at: [480, 240], scale: 0.5}

@@ -1,0 +1,11 @@
+id: motive
+kind: word
+root: mov
+chain: 让人行动的原因 → 动机
+idea: 人想着钱袋（思考泡），伸手去够桌上的东西
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: think, hands: {r: [290, 360]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: bubble, at: [360, 160], rx: 100, ry: 70, kind: thought, tail: [240, 220], fill: gold}
+  - {type: moneybag, at: [360, 160], scale: 0.6}
+  - {type: box, at: [300, 380], size: [70, 80], depth: 20, faces: {front: gold, top: gold}, opacity: {top: 0.3}}

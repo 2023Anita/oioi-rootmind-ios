@@ -1,0 +1,11 @@
+id: entitle
+kind: word
+root: titl
+chain: 给人挂上名分 → 使有权
+idea: 一张写着名字的标签挂到人身上，他就能走进门去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: happy, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: tag, at: [250, 260], scale: 0.7, ang: 10}
+  - {type: door, at: [380, 190], size: [130, 280], open: 0.6}
+  - {type: arrow, pts: [[270, 400], [370, 400]], col: red, w: 5}

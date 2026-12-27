@@ -1,0 +1,10 @@
+id: warranty
+kind: word
+chain: 坏了免费修的保证 → 保修单
+idea: 一台洗衣机前立着盾牌，旁边一张盖章的保修纸
+items:
+  - {type: box, at: [120, 220], size: [200, 220], depth: 40}
+  - {type: ringshape, at: [220, 340], r: 60, fill: sky, opacity: 0.4}
+  - {type: b98_shield, at: [430, 280], scale: 1.4}
+  - {type: paper, at: [450, 450], scale: 0.6, seal: true}
+  - {type: ground, y: 470, x: [40, 360]}

@@ -1,0 +1,9 @@
+id: collar
+kind: word
+chain: 围在脖子上的一圈 → 衣领；项圈
+idea: 小狗脖子上套着一圈红项圈，下面挂着名牌
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_dog, at: [300, 360], scale: 2.6, collar: true}
+  - {type: line, pts: [[298, 262], [330, 276], [362, 270]], w: 12, col: red}
+  - {type: tag, at: [330, 310], scale: 0.4, ang: 90}

@@ -1,0 +1,12 @@
+id: announce
+kind: word
+root: nunc
+chain: 向众人宣告 → 宣布
+idea: 红围巾的人站在高台上吹号，台下的人都抬头听
+items:
+  - {type: poly, pts: [[100, 300], [300, 300], [300, 470], [100, 470]], fill: gold, opacity: 0.5}
+  - {type: person, name: p, hip: [190, 194], face: right, mood: calm, hands: {l: [240, 180], r: [250, 170]}, feet: {l: [168, 296], r: [212, 296]}, scarf: red}
+  - {type: trumpet, at: [281, 162], scale: 0.8, ang: -15}
+  - {type: sound, at: [330, 140], ang: -10, span: 50, n: 3}
+  - {type: ground, y: 470, x: [300, 560]}
+  - {type: crowd, at: [440, 450], n: 3}

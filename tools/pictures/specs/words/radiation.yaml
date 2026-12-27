@@ -1,0 +1,15 @@
+id: radiation
+kind: word
+root: radi
+chain: 发出光线 → 向四面放射 → 辐射
+idea: 一个发光的圆球，一道道光线像辐条一样向四周射出
+items:
+  - {type: sphere, at: [300, 300], col: gold}
+  - {type: dashes, pts: [[360, 300], [520, 300]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[240, 300], [80, 300]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[300, 240], [300, 80]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[300, 360], [300, 520]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[345, 255], [460, 140]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[255, 345], [140, 460]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[345, 345], [460, 460]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[255, 255], [140, 140]], w: 3, col: red, head: 14}

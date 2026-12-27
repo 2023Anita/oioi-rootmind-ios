@@ -1,0 +1,13 @@
+id: conscience
+kind: word
+root: sci
+chain: 心里明白是非 → 良心
+idea: 人捡到别人掉的钱袋，胸口小红心亮着，把它还给失主
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: calm, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [270, 320]}, scarf: red}
+  - {type: moneybag, at: [290, 320], scale: 0.5}
+  - {type: heart, at: [170, 290], r: 14}
+  - {type: dashes, pts: [[170, 270], [170, 220]], w: 3, col: red, head: 14}
+  - {type: person, name: b, hip: [430, 364], face: left, mood: happy, feet: {l: [412.0, 466], r: [448.0, 466]}, hands: {l: [340, 330]}}
+  - {type: bold_arrow, pts: [[230, 210], [360, 230]], width: 12, col: red}

@@ -1,0 +1,12 @@
+id: precaution
+kind: word
+root: caut
+chain: 预先小心 → 预防措施
+idea: 天还晴着，人已经撑起伞，远处乌云飘来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 358], face: right, mood: calm, hands: {r: [250, 300]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
+  - {type: umbrella, at: [260, 220], scale: 1.4}
+  - {type: sun, at: [100, 100], scale: 0.6}
+  - {type: cloud, at: [460, 140], dark: true, rain: true}
+  - {type: bold_arrow, pts: [[380, 220], [330, 220]], width: 12, col: red}

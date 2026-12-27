@@ -1,0 +1,7 @@
+id: dominant
+kind: word
+root: dom
+chain: 像主人一样占上风 → 占优势的
+idea: 跷跷板一头坐着大块头，把另一头的小个子高高翘起
+items:
+  - {type: scale, at: [300, 170], arm: 150, tilt: -20, height: 290, left: {type: stone, r: 40, 'off': [0, -30]}, right: {type: ball, r: 14, col: gold, 'off': [0, -14]}}

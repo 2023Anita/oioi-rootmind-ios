@@ -1,0 +1,12 @@
+id: peer
+kind: word
+chain: 一样高的同龄人互相看着学 → 同龄人；凝视
+idea: 三个一样高的年轻人并排站，头顶连成一条红色虚线，彼此对看
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [150, 360], face: right, mood: happy, scale: 0.9, feet: {l: [135, 466], r: [165, 466]}}
+  - {type: person, name: b, hip: [300, 360], face: front, mood: happy, scale: 0.9, feet: {l: [285, 466], r: [315, 466]}, scarf: red}
+  - {type: person, name: c, hip: [450, 360], face: left, mood: happy, scale: 0.9, feet: {l: [435, 466], r: [465, 466]}}
+  - {type: dashes, pts: [[80, 222], [520, 222]], w: 3, col: red}
+  - {type: dashes, pts: [[180, 250], [270, 250]], w: 2, head: 10}
+  - {type: dashes, pts: [[420, 250], [330, 250]], w: 2, head: 10}

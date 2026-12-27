@@ -1,0 +1,10 @@
+id: exemption
+kind: word
+root: empt
+chain: 被拿出去 → 不用排在里面 → 免除
+idea: 一排人排队交钱，一个人被红箭头从队伍里拿出来，脸上轻松
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: crowd, at: [200, 400], scale: 1.8, n: 4, rows: 1}
+  - {type: person, hip: [460, 380], face: left, mood: happy, hands: {l: [426, 420], r: [494, 420]}, feet: {l: [430, 486], r: [490, 486]}, scarf: red, scale: 0.8}
+  - {type: bold_arrow, pts: [[300, 280], [390, 220], [450, 240]], width: 18, col: red}

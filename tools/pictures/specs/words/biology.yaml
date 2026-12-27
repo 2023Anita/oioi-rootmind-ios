@@ -1,0 +1,11 @@
+id: biology
+kind: word
+root: log
+chain: 研究生命的学问 → 生物学
+idea: 一本打开的书冒出大气泡，泡里是嫩芽、小鱼和小鸟——讲生命的学问
+items:
+  - {type: book, at: [300, 440], scale: 1.5}
+  - {type: bubble, at: [300, 220], rx: 170, ry: 110, kind: speech, tail: [300, 380], fill: gold}
+  - {type: sprout, at: [220, 230], scale: 0.9, stage: 2}
+  - {type: fish, at: [350, 250], scale: 0.8}
+  - {type: bird, at: [360, 175], scale: 0.6}

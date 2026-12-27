@@ -1,0 +1,13 @@
+id: chemist
+kind: word
+chain: 拿着烧瓶做实验的人 → 化学家；药剂师
+idea: 人举起冒泡的烧瓶仔细看，桌上还有几个烧瓶
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[340, 380], [540, 380], [540, 396], [340, 396]], fill: gold}
+  - {type: line, pts: [[360, 396], [360, 466]], w: 5}
+  - {type: line, pts: [[520, 396], [520, 466]], w: 5}
+  - {type: b98_flask, at: [400, 340], scale: 0.8}
+  - {type: b98_flask, at: [480, 340], scale: 0.8, col: red}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: think, hands: {r: [270, 220], l: [150, 330]}, feet: {l: [178.0, 466], r: [222.0, 466]}, scarf: red}
+  - {type: b98_flask, at: [280, 200], scale: 0.9}

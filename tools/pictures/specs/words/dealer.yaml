@@ -1,0 +1,10 @@
+id: dealer
+kind: word
+chain: 车行里给车标价卖车的人 → 商人；经销商
+idea: 戴帽子的人站在汽车旁，手拿价签向客人推荐
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_car, at: [380, 420], scale: 1.8}
+  - {type: person, name: d, hip: [160, 356], face: right, mood: happy, hat: red, hands: {r: [240, 290], l: [130, 400]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}
+  - {type: tag, at: [270, 270], scale: 0.8}
+  - {type: coin, at: [500, 220], scale: 0.7, stack: 3}

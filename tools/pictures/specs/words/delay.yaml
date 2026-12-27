@@ -1,0 +1,10 @@
+id: delay
+kind: word
+chain: 大雪里飞机停着不能起飞 → 延误；推迟
+idea: 飞机停在雪地上，旁边时钟指针多转了一大圈
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_plane, at: [300, 420], scale: 2.4}
+  - {type: cloud, at: [150, 130], scale: 1.0, rain: true}
+  - {type: clock, at: [450, 160], scale: 1.0}
+  - {type: orbit, at: [450, 160], rx: 70, ry: 70, a0: -90, a1: 200, col: red}

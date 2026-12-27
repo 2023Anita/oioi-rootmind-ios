@@ -1,0 +1,11 @@
+id: porch
+kind: word
+chain: 房门前带顶的小平台 → 门廊
+idea: 房子前门外有屋檐遮着的平台，一家人坐在那里乘凉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 470], scale: 2.6}
+  - {type: poly, pts: [[120, 360], [480, 360], [480, 380], [120, 380]], fill: red}
+  - {type: line, pts: [[140, 380], [140, 470]], w: 5}
+  - {type: line, pts: [[460, 380], [460, 470]], w: 5}
+  - {type: moon, at: [500, 90], scale: 0.5}

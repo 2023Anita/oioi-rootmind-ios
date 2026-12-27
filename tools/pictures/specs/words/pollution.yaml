@@ -1,0 +1,13 @@
+id: pollution
+kind: word
+root: pollut
+chain: 弄脏 → 污染
+idea: 工厂冒黑烟，排水管把脏水排进河里，鱼翻了肚皮
+items:
+  - {type: factory, at: [180, 330], scale: 1.4}
+  - {type: cloud, at: [260, 110], scale: 0.8, dark: true}
+  - {type: water, y: 430, x: [40, 560], rows: 3, col: ink}
+  - {type: line, pts: [[240, 380], [300, 420]], w: 8}
+  - {type: fish, at: [450, 430], scale: 0.7, ang: 180}
+  - {type: line, pts: [[434, 414], [466, 446]], w: 4, col: red}
+  - {type: line, pts: [[466, 414], [434, 446]], w: 4, col: red}

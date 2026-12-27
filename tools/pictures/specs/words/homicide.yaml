@@ -1,0 +1,10 @@
+id: homicide
+kind: word
+root: cis
+chain: 把人杀死 → 杀人；命案
+idea: 法槌敲响，旁边是一座墓碑和一枚放大镜
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tombstone, at: [180, 380], scale: 1.4}
+  - {type: gavel, at: [420, 250], scale: 1.2}
+  - {type: magnifier, at: [420, 420], scale: 0.8}

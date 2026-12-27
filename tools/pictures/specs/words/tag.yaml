@@ -1,0 +1,13 @@
+id: tag
+kind: word
+chain: 挂上一张小牌子 → 标签；贴标签
+idea: 一条海龟背上贴着小标签，身后一条虚线记录它游过的路线
+items:
+  - {type: water, y: 120, x: [40, 560], rows: 2, col: sky}
+  - {type: poly, pts: [[200, 300], [240, 240], [320, 230], [380, 260], [400, 310], [360, 350], [260, 350]], fill: sage}
+  - {type: ball, at: [420, 290], r: 22, col: sage}
+  - {type: ball, at: [428, 284], r: 3, col: ink}
+  - {type: line, pts: [[230, 350], [200, 380]], w: 6}
+  - {type: line, pts: [[360, 350], [390, 380]], w: 6}
+  - {type: tag, at: [300, 220], scale: 0.6, ang: -10}
+  - {type: dashes, pts: [[180, 320], [100, 400], [60, 500]], w: 3, col: red}

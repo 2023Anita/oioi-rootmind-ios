@@ -1,0 +1,14 @@
+id: oversee
+kind: word
+root: see
+chain: 从上面看着 → 监督
+idea: 人站在高台上俯看下面干活的两个人
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [60, 310], size: [120, 160], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [120, 204], face: right, mood: calm, feet: {l: [102.0, 306], r: [138.0, 306]}, scarf: red, look: 30}
+  - {type: sight, from: [150, 190], to: [430, 420], spread: 80, opacity: 0.2}
+  - {type: person, name: a, hip: [330, 396], face: right, mood: strain, scale: 0.7, lean: 30, feet: {l: [317.4, 466], r: [342.6, 466]}, hands: {r: [380, 440]}}
+  - {type: box, at: [370, 430], size: [40, 36], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: b, hip: [500, 396], face: left, mood: strain, scale: 0.7, lean: -30, feet: {l: [487.4, 466], r: [512.6, 466]}, hands: {l: [450, 440]}}
+  - {type: box, at: [410, 430], size: [40, 36], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}

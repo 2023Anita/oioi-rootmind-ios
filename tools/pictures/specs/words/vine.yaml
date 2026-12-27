@@ -1,0 +1,7 @@
+id: vine
+kind: word
+chain: 攀着架子长的藤，结着葡萄 → 藤；葡萄树
+idea: 山坡上的木架爬满葡萄藤，挂着一串串葡萄
+items:
+  - {type: b98_vine, at: [300, 300], scale: 2.6}
+  - {type: ground, y: 460, x: [40, 560]}

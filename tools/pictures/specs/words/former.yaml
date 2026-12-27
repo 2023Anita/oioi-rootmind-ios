@@ -1,0 +1,11 @@
+id: former
+kind: word
+chain: 以前的那个 → 以前的；前者
+idea: 退休的人回头看着自己以前坐过的总统椅，现在在教书
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 50]]}
+  - {type: dashes, pts: [[120, 470], [120, 330], [200, 330], [200, 470]], w: 3, head: 0}
+  - {type: crown, at: [160, 300], scale: 0.4}
+  - {type: bold_arrow, pts: [[260, 250], [180, 200]], width: 14, col: red}
+  - {type: board, at: [420, 240], scale: 0.8}
+  - {type: person, name: p, hip: [380, 356], face: left, mood: happy, look: -10, hands: {r: [440, 250]}, feet: {l: [358, 466], r: [402, 466]}, scarf: red, beard: true}

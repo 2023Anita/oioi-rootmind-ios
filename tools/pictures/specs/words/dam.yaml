@@ -1,0 +1,12 @@
+id: dam
+kind: word
+chain: 横在河上的大墙 → 把水拦住 → 水坝
+idea: 一道厚厚的大坝拦住左边高高的水，坝下只放出一小股，旁边灯泡亮着
+items:
+  - {type: wash, pts: [[40, 200], [260, 200], [260, 480], [40, 480]], col: sky, opacity: 0.7}
+  - {type: water, y: 200, x: [40, 260], rows: 2, col: sky}
+  - {type: poly, pts: [[260, 160], [320, 160], [380, 480], [260, 480]], fill: gold}
+  - {type: water, y: 440, x: [380, 560], rows: 2, col: sky}
+  - {type: line, pts: [[330, 400], [400, 440]], w: 6, col: sky}
+  - {type: line, pts: [[290, 160], [450, 100]], w: 3}
+  - {type: bulb, at: [470, 100], scale: 0.6, true: true}

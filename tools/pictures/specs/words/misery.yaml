@@ -1,0 +1,10 @@
+id: misery
+kind: word
+root: miser
+chain: 可怜的处境 → 受苦受难 → 痛苦；苦难
+idea: 乌云下着雨，红围巾的人坐在地上捧着空碗发抖
+items:
+  - {type: cloud, at: [300, 120], scale: 1.4, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: person, name: p, hip: [300, 414], face: right, mood: sad, hands: {l: [340, 400], r: [350, 405]}, feet: {l: [230, 466], r: [340, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bowl, at: [360, 400], scale: 0.5}

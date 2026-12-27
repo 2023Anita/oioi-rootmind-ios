@@ -1,0 +1,10 @@
+id: elementary
+kind: word
+chain: 小学生学写字和简单算术 → 初级的；基本的
+idea: 小孩踮脚在黑板上画简单的计数线，脚边是积木
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [340, 210], scale: 1.3}
+  - {type: tally, at: [340, 200], scale: 0.7, n: 3}
+  - {type: person, name: c, hip: [180, 396], face: right, mood: happy, scale: 0.65, hands: {r: [270, 250], l: [160, 430]}, feet: {l: [165, 466], r: [195, 466]}, scarf: red}
+  - {type: blocks, at: [60, 470], size: [40, 40], cells: [[0, 0], [1, 0], [0.5, 1]], cols: [red, gold, sky]}

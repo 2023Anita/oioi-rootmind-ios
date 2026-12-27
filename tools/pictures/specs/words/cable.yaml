@@ -1,0 +1,11 @@
+id: cable
+kind: word
+chain: 海底一根粗线连通两岸 → 电缆；缆绳
+idea: 一根粗电缆从左岸沉到海底再爬上右岸，两端各一座房子
+items:
+  - {type: water, y: 280, x: [140, 460], rows: 6, gap: 30, col: sky}
+  - {type: poly, pts: [[40, 280], [150, 280], [150, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[450, 280], [560, 280], [560, 560], [450, 560]], fill: gold}
+  - {type: house, at: [90, 280], scale: 0.6}
+  - {type: house, at: [510, 280], scale: 0.6}
+  - {type: rope, pts: [[120, 270], [160, 320], [200, 500], [400, 500], [440, 320], [480, 270]], thick: 6, col: ink}

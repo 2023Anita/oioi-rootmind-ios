@@ -1,0 +1,9 @@
+id: recovery
+kind: word
+chain: 曲线跌到谷底又慢慢回升 → 恢复；复苏
+idea: 一条线先往下掉到底，再慢慢往上爬，回升段是红色
+items:
+  - {type: line, pts: [[90, 100], [90, 480], [520, 480]], w: 5, smooth: false}
+  - {type: line, pts: [[110, 160], [200, 260], [280, 400]], w: 5}
+  - {type: line, pts: [[280, 400], [360, 340], [440, 260], [500, 200]], w: 6, col: red}
+  - {type: sprout, at: [500, 160], scale: 0.6, stage: 2}

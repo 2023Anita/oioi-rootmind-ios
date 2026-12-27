@@ -1,0 +1,9 @@
+id: seize
+kind: word
+chain: 一把夺过来抓在手里 → 抓住；夺取
+idea: 一只大手从上方一把攥住王冠
+items:
+  - {type: crown, at: [300, 380], scale: 2.0}
+  - {type: hand, at: [300, 250], scale: 1.6, ang: 180, curl: 0.6}
+  - {type: motion, at: [300, 110], ang: -90, n: 3, len: 30, gap: 18}
+  - {type: effort, at: [300, 330], r: 80, angles: [-20, 20, 160, 200], len: 18, col: red}

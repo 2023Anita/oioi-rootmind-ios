@@ -1,0 +1,11 @@
+id: extent
+kind: word
+root: tend
+chain: 向外伸到哪里 → 范围 → 程度
+idea: 人张开双臂，一圈虚线把一大片冰面圈住，四个箭头向外
+items:
+  - {type: wash, pts: [[66, 300], [534, 300], [520, 500], [80, 500]], col: sky, opacity: 0.3}
+  - {type: person, name: p, hip: [300, 346], face: front, mood: strain, hands: {l: [210, 290], r: [390, 290]}, feet: {l: [278, 456], r: [322, 456]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: dashes, pts: [[80, 260], [300, 160], [520, 260], [500, 500], [100, 500], [80, 260]], w: 3, head: 0}
+  - {type: arrow, pts: [[200, 230], [90, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[400, 230], [510, 200]], col: red, w: 5}

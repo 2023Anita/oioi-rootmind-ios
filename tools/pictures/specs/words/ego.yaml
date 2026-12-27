@@ -1,0 +1,11 @@
+id: ego
+kind: word
+chain: 心里那个大大的“我” → 自我；自尊心
+idea: 人对着镜子挺胸欣赏自己，镜中的影子头上戴着王冠
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: mirror, at: [420, 300], scale: 1.8}
+  - {type: person, name: p, hip: [180, 360], face: right, mood: happy, hands: {r: [210, 300], l: [150, 300]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: person, name: q, hip: [420, 360], scale: 0.8, face: left, mood: happy, hands: {l: [400, 320], r: [440, 320]}, feet: {l: [405, 445], r: [435, 445]}}
+  - {type: crown, at: [420, 220], scale: 0.4}
+  - {type: star, at: [180, 130], r: 16, col: gold}

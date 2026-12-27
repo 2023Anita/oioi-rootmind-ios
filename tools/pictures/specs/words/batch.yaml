@@ -1,0 +1,13 @@
+id: batch
+kind: word
+chain: 同一炉做出的一批 → 一批；一炉
+idea: 托盘里整齐排着一排一样的药瓶，放大镜逐一检查
+items:
+  - {type: poly, pts: [[60, 420], [540, 420], [520, 450], [80, 450]], fill: gold}
+  - {type: b98_flask, at: [110, 370], scale: 0.7, bubbles: false, col: sky}
+  - {type: b98_flask, at: [186, 370], scale: 0.7, bubbles: false, col: sky}
+  - {type: b98_flask, at: [262, 370], scale: 0.7, bubbles: false, col: sky}
+  - {type: b98_flask, at: [338, 370], scale: 0.7, bubbles: false, col: sky}
+  - {type: b98_flask, at: [414, 370], scale: 0.7, bubbles: false, col: sky}
+  - {type: b98_flask, at: [490, 370], scale: 0.7, bubbles: false, col: sky}
+  - {type: magnifier, at: [470, 220], ang: -30}

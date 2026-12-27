@@ -1,0 +1,11 @@
+id: questionable
+kind: word
+root: quest
+chain: 能被质疑的 → 让人起疑 → 可疑的
+idea: 人皱眉拿放大镜看一枚硬币，硬币边缘有裂缝
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: coin_face, at: [400, 300], scale: 1.4}
+  - {type: line, pts: [[380, 270], [400, 300], [390, 330]], w: 4, col: red}
+  - {type: person, name: p, hip: [190, 364], face: right, mood: think, feet: {l: [172.0, 466], r: [208.0, 466]}, hands: {r: [300, 290]}, scarf: red}
+  - {type: magnifier, at: [320, 290], scale: 0.7, ang: -30}

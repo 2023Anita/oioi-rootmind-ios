@@ -1,0 +1,13 @@
+id: gut
+kind: word
+chain: 肚子里一阵不对劲 → 肠；直觉
+idea: 人看着递来的合同，肚子里盘着的肠子一紧，冒出红色警告线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [220, 380], face: right, mood: think, hands: {r: [280, 330], l: [200, 350]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: orbit, at: [222, 345], rx: 26, ry: 18, a0: 0, a1: 700, col: red}
+  - {type: effort, at: [222, 345], r: 36, angles: [-30, 0, 30], len: 14, col: red}
+  - {type: paper, at: [430, 300], scale: 0.9}
+  - {type: hand, at: [460, 380], scale: 0.7, ang: -60, flip: true}
+  - {type: line, pts: [[300, 200], [330, 230]], w: 5, col: red}
+  - {type: line, pts: [[330, 200], [300, 230]], w: 5, col: red}

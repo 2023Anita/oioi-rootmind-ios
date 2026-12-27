@@ -1,0 +1,11 @@
+id: earnings
+kind: word
+chain: 干活一点点攒起来的收入 → 收入；收益
+idea: 几摞硬币一摞比一摞高，旁边的人提着装满钱的袋子
+items:
+  - {type: coin, at: [120, 440], scale: 1.0, stack: 2}
+  - {type: coin, at: [210, 440], scale: 1.0, stack: 4}
+  - {type: coin, at: [300, 440], scale: 1.0, stack: 6}
+  - {type: ground, y: 470, x: [350, 560]}
+  - {type: person, name: p, hip: [450, 356], face: left, mood: happy, hands: {l: [410, 380]}, feet: {l: [430, 466], r: [470, 466]}, scarf: red}
+  - {type: moneybag, at: [410, 410], scale: 0.7}

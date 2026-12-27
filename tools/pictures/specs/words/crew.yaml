@@ -1,0 +1,11 @@
+id: crew
+kind: word
+root: cre
+chain: 添进来的人手 → 全体船员；工作组
+idea: 一条船上几个人一起划桨
+items:
+  - {type: water, at: [0, 0], y: 440, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [300, 400], scale: 2.0, sail: false}
+  - {type: crowd, at: [300, 360], scale: 0.96, n: 4, rows: 1}
+  - {type: line, pts: [[150, 360], [110, 450]], w: 5}
+  - {type: line, pts: [[450, 360], [490, 450]], w: 5}

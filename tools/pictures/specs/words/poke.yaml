@@ -1,0 +1,10 @@
+id: poke
+kind: word
+chain: 拿根棍子轻轻一戳 → 戳
+idea: 男孩伸长木棍去戳沙滩上一个怪东西，身子往后缩
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 380], scale: 0.85, lean: -10, face: right, mood: surprise, hands: {r: [230, 340], l: [220, 345]}, feet: {l: [140, 468], r: [190, 468]}, scarf: red}
+  - {type: line, pts: [[220, 345], [400, 430]], w: 6, col: gold}
+  - {type: b97_puzzle, at: [440, 440], scale: 0.6, col: sky}
+  - {type: effort, at: [430, 430], r: 40, angles: [-150, -90, -30], len: 12, col: red}

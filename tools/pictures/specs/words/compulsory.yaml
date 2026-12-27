@@ -1,0 +1,12 @@
+id: compulsory
+kind: word
+root: pel
+chain: 被一起推着 → 不得不做 → 义务的；强制的
+idea: 一只大手从背后推着几个人一起往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hand, at: [110, 300], scale: 1.4, ang: 90}
+  - {type: person, name: p, hip: [250, 364], face: right, mood: sad, lean: 15, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
+  - {type: person, name: a, hip: [370, 375], face: right, mood: sad, scale: 0.9, lean: 15, feet: {l: [350, 466], r: [390, 466]}}
+  - {type: person, name: b, hip: [480, 380], face: right, mood: sad, scale: 0.85, lean: 15, feet: {l: [461, 466], r: [499, 466]}}
+  - {type: arrow, pts: [[200, 180], [520, 180]], col: red, w: 5}

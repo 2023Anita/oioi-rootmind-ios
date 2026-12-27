@@ -1,0 +1,12 @@
+id: competitor
+kind: word
+root: pet
+chain: 一起追求的人 → 竞争者；对手
+idea: 两个拳击手套般的人面对面摆好架势，中间一个奖杯
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: angry, hands: {l: [200, 290], r: [220, 270]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red, bend: {r_arm: 1}}
+  - {type: person, name: q, hip: [450, 364], face: left, mood: angry, hands: {l: [380, 270], r: [400, 290]}, feet: {l: [428, 466], r: [472, 466]}}
+  - {type: trophy, at: [300, 400], scale: 0.8}
+  - {type: arrow, pts: [[220, 180], [270, 180]], col: red, w: 5}
+  - {type: arrow, pts: [[380, 180], [330, 180]], col: red, w: 5}

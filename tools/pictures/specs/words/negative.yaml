@@ -1,0 +1,11 @@
+id: negative
+kind: word
+root: neg
+chain: 说“不”的 → 否定的；消极的
+idea: 人耷拉着脑袋，头上乌云，面前一个大红叉
+items:
+  - {type: cloud, at: [260, 120], scale: 1.1, dark: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40]]}
+  - {type: person, name: p, hip: [260, 364], face: right, mood: sad, feet: {l: [238, 466], r: [282, 466]}, scarf: red, look: 25}
+  - {type: line, pts: [[390, 250], [490, 350]], w: 10, col: red}
+  - {type: line, pts: [[490, 250], [390, 350]], w: 10, col: red}

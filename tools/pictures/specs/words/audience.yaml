@@ -1,0 +1,11 @@
+id: audience
+kind: word
+root: aud
+chain: 听的人 → 台下一群 → 观众；听众
+idea: 台上的人在唱歌，台下一群人朝着他听
+items:
+  - {type: box, at: [300, 300], size: [220, 40], depth: 20}
+  - {type: person, name: p, hip: [410, 188], face: left, mood: happy, hands: {l: [360, 200]}, feet: {l: [384, 296], r: [436, 296]}, scarf: red}
+  - {type: note, at: [320, 160], scale: 0.5}
+  - {type: sound, at: [350, 220], ang: 180, span: 60, n: 3, r0: 20, step: 16}
+  - {type: crowd, at: [240, 470], scale: 1.12, n: 5, rows: 1}

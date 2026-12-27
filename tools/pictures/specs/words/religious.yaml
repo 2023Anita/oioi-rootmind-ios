@@ -1,0 +1,11 @@
+id: religious
+kind: word
+chain: 一群人虔诚地守着节日 → 宗教的；虔诚的
+idea: 丰收时节人们围着谷堆点起蜡烛，静静低头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: bundle, at: [300, 360], scale: 1.4}
+  - {type: candle, at: [190, 420], scale: 0.6, glow: true}
+  - {type: candle, at: [410, 420], scale: 0.6, glow: true}
+  - {type: person, name: a, hip: [110, 379], face: right, mood: calm, scale: 0.8, look: 20, feet: {l: [92, 466], r: [128, 466]}}
+  - {type: person, name: b, hip: [490, 379], face: left, mood: calm, scale: 0.8, look: -20, feet: {l: [472, 466], r: [508, 466]}, scarf: red}

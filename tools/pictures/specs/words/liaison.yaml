@@ -1,0 +1,13 @@
+id: liaison
+kind: word
+chain: 站在两方中间来回传话 → 联络；联络人
+idea: 中间的人两手各连一根线，一头通向学校，一头通向市府
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [90, 468], scale: 0.9}
+  - {type: temple, at: [510, 420], scale: 0.9}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [220, 300], r: [380, 300]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: dashes, pts: [[220, 300], [140, 360]], w: 3, head: 10}
+  - {type: dashes, pts: [[380, 300], [460, 360]], w: 3, head: 10}
+  - {type: bold_arrow, pts: [[240, 200], [300, 170], [360, 200]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[360, 220], [300, 250], [240, 220]], width: 12, col: ink}

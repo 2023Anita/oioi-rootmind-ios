@@ -1,0 +1,12 @@
+id: nowadays
+kind: word
+chain: 以前看报纸 → 现在都看手机 → 如今
+idea: 左边一叠旧报纸被打上红叉，右边一只手拿着发亮的平板
+items:
+  - {type: paper, at: [170, 300], scale: 1.4}
+  - {type: line, pts: [[100, 220], [240, 380]], w: 7, col: red}
+  - {type: line, pts: [[240, 220], [100, 380]], w: 7, col: red}
+  - {type: bold_arrow, pts: [[260, 300], [330, 300]], width: 16, col: red}
+  - {type: tablet, at: [440, 290], scale: 1.2}
+  - {type: hand, at: [440, 400], scale: 0.9, ang: 0}
+  - {type: effort, at: [440, 280], r: 80, angles: [-150, -90, -30], len: 14, col: gold}

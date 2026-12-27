@@ -1,0 +1,11 @@
+id: maintain
+kind: word
+root: tain
+chain: 用手一直握住 → 保持不变 → 维持
+idea: 人用手稳稳托着一颗球，旁边钟表走过一圈，球一直没掉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: calm, hands: {r: [300, 250], l: [190, 400]}, feet: {l: [198, 466], r: [242, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: ball, at: [304, 220], r: 30, col: gold}
+  - {type: effort, at: [304, 220], r: 48, angles: [-150, -90, -30], len: 12}
+  - {type: clock, at: [450, 220], scale: 0.8, time: [3, 0]}

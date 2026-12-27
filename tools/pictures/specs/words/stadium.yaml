@@ -1,0 +1,11 @@
+id: stadium
+kind: word
+chain: 四周围着看台的大球场 → 体育场
+idea: 一座椭圆体育场，看台坐满观众，绿草场中间一个球，两边高高的照明灯
+items:
+  - {type: line, pts: [[60, 380], [60, 100]], w: 5}
+  - {type: line, pts: [[540, 380], [540, 100]], w: 5}
+  - {type: bulb, at: [60, 90], scale: 0.4, true: true}
+  - {type: bulb, at: [540, 90], scale: 0.4, true: true}
+  - {type: b97_arena, at: [300, 330], scale: 2.0}
+  - {type: person, name: p, hip: [300, 330], scale: 0.35, face: right, mood: happy, hands: {r: [320, 310], l: [285, 320]}, feet: {l: [292, 366], r: [312, 366]}, scarf: red}

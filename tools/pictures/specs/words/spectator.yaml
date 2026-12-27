@@ -1,0 +1,11 @@
+id: spectator
+kind: word
+root: spect
+chain: 看的人 → 观众
+idea: 一排排观众坐着看台上的表演
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [150, 260], size: [300, 30], depth: 10, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: a, hip: [300, 196], face: right, mood: happy, scale: 0.6, feet: {l: [289.2, 256], r: [310.8, 256]}, hands: {l: [260, 130], r: [340, 130]}}
+  - {type: crowd, at: [300, 430], scale: 1.2, n: 10, rows: 2, gap: 55}
+  - {type: dashes, pts: [[300, 340], [300, 300]], w: 3, col: red, head: 14}

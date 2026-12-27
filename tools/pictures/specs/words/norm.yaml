@@ -1,0 +1,10 @@
+id: norm
+kind: word
+root: norm
+chain: 木匠的直角尺 → 衡量的标准 → 规范；常态
+idea: 木匠用直角尺卡住木板的角，看它方不方
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: think, hands: {l: [280, 350], r: [300, 330]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: poly, pts: [[280, 350], [500, 350], [500, 380], [280, 380]], fill: gold, opacity: 0.6}
+  - {type: square_tool, at: [330, 300], scale: 1.2}

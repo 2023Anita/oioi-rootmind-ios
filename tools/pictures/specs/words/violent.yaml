@@ -1,0 +1,13 @@
+id: violent
+kind: word
+root: viol
+chain: 用强力的 → 猛烈的；暴力的
+idea: 火山猛烈爆发，石块和灰飞得到处都是
+items:
+  - {type: volcano, at: [300, 380], scale: 2.4}
+  - {type: stone, at: [160, 150], r: 18}
+  - {type: stone, at: [450, 130], r: 20}
+  - {type: stone, at: [380, 90], r: 14}
+  - {type: cloud, at: [300, 130], scale: 1.2, dark: true}
+  - {type: effort, at: [300, 260], r: 100, angles: [-170, -140, -40, -10], len: 26, col: red}
+  - {type: ground, y: 492, x: [40, 560], shadows: []}

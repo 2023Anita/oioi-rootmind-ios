@@ -1,0 +1,11 @@
+id: load
+kind: word
+root: load
+chain: 装载 → 把货装上车 → 负荷；装载
+idea: 人把一个大口袋扛上马车，车上已经堆着几袋
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45]]}
+  - {type: cart_wagon, at: [400, 410], scale: 1.6}
+  - {type: person, hip: [170, 360], face: right, mood: strain, hands: {r: [240, 250], l: [230, 260]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: sack, at: [260, 230], scale: 0.9}
+  - {type: bold_arrow, pts: [[280, 170], [340, 230]], width: 12, col: red}

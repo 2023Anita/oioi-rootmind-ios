@@ -1,0 +1,10 @@
+id: margin
+kind: word
+chain: 两根柱子只差那么一点点 → 边缘；差额
+idea: 两根几乎一样高的柱子，差距用红色小括号标出
+items:
+  - {type: blocks, at: [160, 480], size: [100, 300], cells: [[0, 0]], cols: [red]}
+  - {type: blocks, at: [340, 480], size: [100, 288], cells: [[0, 0]], cols: [sky]}
+  - {type: dashes, pts: [[150, 180], [470, 180]], w: 2}
+  - {type: line, pts: [[470, 180], [480, 186], [470, 192]], w: 4, col: red}
+  - {type: arrow, pts: [[530, 120], [480, 180]], col: red, w: 5}

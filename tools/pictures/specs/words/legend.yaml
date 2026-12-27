@@ -1,0 +1,10 @@
+id: legend
+kind: word
+root: lect
+chain: 该读的故事 → 代代传下来的 → 传说；图例
+idea: 一卷古卷轴上画着一个举剑的英雄和一头狼
+items:
+  - {type: scroll, at: [300, 310], scale: 3.6}
+  - {type: person, hip: [240, 320], face: right, mood: angry, hands: {r: [280, 270], l: [220, 340]}, feet: {l: [230, 372], r: [250, 372]}, scarf: red, scale: 0.5}
+  - {type: sword, at: [290, 250], scale: 0.5, ang: 45}
+  - {type: wolf, at: [370, 340], scale: 0.6, flip: true}

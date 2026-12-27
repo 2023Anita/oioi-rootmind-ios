@@ -1,0 +1,12 @@
+id: appointment
+kind: word
+root: punct
+chain: 约好的点 → 约会；预约
+idea: 两人从两边走向中间，头顶的钟指着约好的时间
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: clock, at: [300, 150], time: [3, 0]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, feet: {l: [162.0, 466], r: [198.0, 466]}, scarf: red}
+  - {type: person, name: b, hip: [420, 364], face: left, mood: happy, feet: {l: [402.0, 466], r: [438.0, 466]}}
+  - {type: bold_arrow, pts: [[230, 300], [270, 300]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[370, 300], [330, 300]], width: 14, col: red}

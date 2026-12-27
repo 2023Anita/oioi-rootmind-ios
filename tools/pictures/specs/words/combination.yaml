@@ -1,0 +1,15 @@
+id: combination
+kind: word
+root: bin
+chain: 几样凑在一起 → 组合；结合
+idea: 圆球、方块和星星被红箭头拢到一起，排成一组
+items:
+  - {type: ball, at: [110, 150], r: 30, col: red}
+  - {type: box, at: [270, 110], size: [60, 60], depth: 16}
+  - {type: star, at: [470, 150], r: 32, col: gold}
+  - {type: bold_arrow, pts: [[140, 200], [240, 330]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[300, 200], [300, 320]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[460, 200], [360, 330]], width: 14, col: red}
+  - {type: ball, at: [230, 410], r: 28, col: red}
+  - {type: box, at: [275, 380], size: [56, 56], depth: 14}
+  - {type: star, at: [385, 410], r: 28, col: gold}

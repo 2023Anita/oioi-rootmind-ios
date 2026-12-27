@@ -1,0 +1,14 @@
+id: company
+kind: word
+root: pan
+chain: 一起吃面包的人 → 伙伴 → 公司；陪伴
+idea: 几个人围着桌子分一块面包
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 150]]}
+  - {type: person, name: a, hip: [170, 364], face: right, mood: happy, hands: {r: [250, 370]}, feet: {l: [148, 466], r: [192, 466]}}
+  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, hands: {l: [270, 370], r: [330, 370]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
+  - {type: person, name: b, hip: [430, 364], face: left, mood: happy, hands: {l: [350, 370]}, feet: {l: [408, 466], r: [452, 466]}}
+  - {type: poly, pts: [[200, 390], [400, 390], [400, 402], [200, 402]], fill: gold}
+  - {type: line, pts: [[220, 402], [220, 466]], w: 4}
+  - {type: line, pts: [[380, 402], [380, 466]], w: 4}
+  - {type: bread, at: [300, 370], scale: 0.8}

@@ -1,0 +1,10 @@
+id: reproduce
+kind: word
+root: duc
+chain: 再生出来 → 繁殖；复制
+idea: 一只鸟下面一窝蛋，一只只孵出小鸡
+items:
+  - {type: bird, at: [300, 200], scale: 3.5}
+  - {type: egg, at: [170, 400], scale: 1.2}
+  - {type: egg, at: [300, 410], scale: 1.2}
+  - {type: egg, at: [430, 400], scale: 1.2, cracked: true}

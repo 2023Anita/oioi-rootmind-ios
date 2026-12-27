@@ -1,0 +1,11 @@
+id: indictment
+kind: word
+root: dict
+chain: 宣说进去的罪状 → 起诉书；控告
+idea: 一张盖印的状纸，一根手指指着被告
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper, at: [170, 280], scale: 1.6, seal: true, lines: 5}
+  - {type: hand, at: [330, 220], scale: 0.9, ang: 90}
+  - {type: bold_arrow, pts: [[380, 220], [440, 260]], width: 12, col: red}
+  - {type: person, name: p, hip: [480, 375], face: left, mood: sad, scale: 0.85, feet: {l: [458, 466], r: [502, 466]}}

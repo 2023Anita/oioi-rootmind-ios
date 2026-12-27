@@ -1,0 +1,10 @@
+id: remarkable
+kind: word
+chain: 一秒内变色，令人称奇 → 非凡的
+idea: 一条鱼身体一半变成另一种颜色，周围闪着星星
+items:
+  - {type: fish, at: [300, 300], scale: 3.0, col: gold}
+  - {type: wash, pts: [[300, 230], [420, 260], [440, 300], [420, 340], [300, 370]], col: red, opacity: 0.5}
+  - {type: star, at: [140, 160], r: 16, col: gold}
+  - {type: star, at: [470, 150], r: 20, col: gold}
+  - {type: star, at: [480, 450], r: 12, col: gold}

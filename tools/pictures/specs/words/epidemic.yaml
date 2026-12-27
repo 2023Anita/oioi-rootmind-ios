@@ -1,0 +1,14 @@
+id: epidemic
+kind: word
+root: dem
+chain: 落到众人头上的病 → 流行病
+idea: 一群人病恹恹，红点从一个人蔓延到另一个人
+items:
+  - {type: crowd, at: [300, 440], scale: 1.28, n: 5, rows: 1}
+  - {type: ball, at: [140, 300], r: 10, col: red}
+  - {type: ball, at: [220, 260], r: 10, col: red}
+  - {type: ball, at: [300, 300], r: 10, col: red}
+  - {type: ball, at: [380, 260], r: 10, col: red}
+  - {type: ball, at: [460, 300], r: 10, col: red}
+  - {type: bold_arrow, pts: [[140, 200], [300, 160], [460, 200]], width: 12, col: red}
+  - {type: thermometer, at: [500, 120], scale: 0.5}

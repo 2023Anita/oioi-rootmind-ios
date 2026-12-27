@@ -1,0 +1,11 @@
+id: injection
+kind: word
+root: ject
+chain: 扔进去 → 把药打进身体 → 注射
+idea: 针管样的瓶口把红药滴推进手臂，红箭头向里
+items:
+  - {type: hand, at: [300, 420], scale: 1.4, ang: 90, sleeve: true}
+  - {type: bottle, at: [380, 200], scale: 1.0, ang: -30}
+  - {type: line, pts: [[350, 260], [320, 330]], w: 4}
+  - {type: drops, pts: [[330, 300]], scale: 0.25}
+  - {type: bold_arrow, pts: [[450, 230], [380, 320]], width: 14, col: red}

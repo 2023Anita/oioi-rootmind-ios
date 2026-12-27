@@ -1,0 +1,13 @@
+id: adjust
+kind: word
+root: jus
+chain: 使对准 → 拧到合适 → 调整；适应
+idea: 一只手把歪着的画框扶正，红色转动箭头
+items:
+  - {type: poly, pts: [[180, 160], [420, 200], [400, 360], [160, 320]], fill: paper, opacity: 0.3}
+  - {type: dashes, pts: [[180, 160], [420, 200], [400, 360], [160, 320], [180, 160]], w: 3}
+  - {type: poly, pts: [[180, 180], [420, 180], [420, 340], [180, 340]], fill: paper}
+  - {type: line, pts: [[180, 180], [420, 180], [420, 340], [180, 340], [180, 180]], w: 6, smooth: false}
+  - {type: mountain, at: [300, 300], scale: 0.7}
+  - {type: hand, at: [470, 360], scale: 1.0, ang: -60, flip: true}
+  - {type: bold_arrow, pts: [[470, 160], [510, 220], [480, 280]], width: 12, col: red}

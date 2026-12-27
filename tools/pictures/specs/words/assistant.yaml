@@ -1,0 +1,14 @@
+id: assistant
+kind: word
+root: sist
+chain: 站在旁边的人 → 助手
+idea: 医生在前面看病，旁边的助手捧着药瓶和工具递过去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [460, 420], scale: 1.0, flip: true}
+  - {type: person, name: b, hip: [454, 410], face: left, mood: sad, feet: {l: [396, 466], r: [380, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: person, name: d, hip: [330, 364], face: right, mood: calm, feet: {l: [312.0, 466], r: [348.0, 466]}, hands: {r: [400, 300]}}
+  - {type: thermometer, at: [410, 280], scale: 0.4}
+  - {type: person, name: p, hip: [170, 380], face: right, mood: happy, scale: 0.85, feet: {l: [154.7, 466], r: [185.3, 466]}, hands: {r: [250, 340]}, scarf: red}
+  - {type: bottle, at: [260, 320], scale: 0.4}
+  - {type: bold_arrow, pts: [[200, 220], [280, 240]], width: 10, col: red}

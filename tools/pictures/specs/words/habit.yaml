@@ -1,0 +1,11 @@
+id: habit
+kind: word
+root: hab
+chain: 所拥有的状态 → 天天都这样 → 习惯
+idea: 每天早上太阳升起，人都端着一杯热茶，红色循环箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
+  - {type: sun, at: [440, 150], scale: 0.9}
+  - {type: person, hip: [220, 360], face: right, mood: happy, hands: {r: [280, 300], l: [260, 310]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: cup, at: [295, 290], scale: 0.6, steam: true}
+  - {type: bold_arrow, pts: [[440, 260], [520, 330], [440, 400], [360, 330]], width: 14, col: red}

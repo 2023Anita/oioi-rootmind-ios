@@ -1,0 +1,10 @@
+id: dolphin
+kind: word
+chain: 会跃出水面、吹口哨的聪明海兽 → 海豚
+idea: 两只海豚从海面跃起，彼此发出声波
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 4, col: sky}
+  - {type: b97_dolphin, at: [200, 280], scale: 1.8, ang: -25}
+  - {type: b97_dolphin, at: [420, 330], scale: 1.4, ang: 20, flip: true}
+  - {type: sound, at: [310, 260], ang: 0, span: 40, n: 2}
+  - {type: drops, pts: [[120, 390], [480, 400]], scale: 0.25}

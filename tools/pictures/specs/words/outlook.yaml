@@ -1,0 +1,11 @@
+id: outlook
+kind: word
+root: look
+chain: 往外看 → 看到远处的景象 → 前景；观点
+idea: 人趴在矮墙上往外看，远处的山后太阳正升起
+items:
+  - {type: mountain, at: [430, 330], scale: 1.3}
+  - {type: sun, at: [460, 200], scale: 0.7, half: false}
+  - {type: poly, pts: [[40, 360], [260, 360], [260, 470], [40, 470]], fill: gold, opacity: 0.6}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, lean: 20, hands: {l: [250, 350], r: [265, 355]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[280, 300], [350, 270]], width: 16, col: red}

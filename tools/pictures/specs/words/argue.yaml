@@ -1,0 +1,14 @@
+id: argue
+kind: word
+chain: 各说各的理 → 争论 → 主张
+idea: 两个人指着一棵树，一个说要种，一个摇头，各说各的
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40], [300, 50]]}
+  - {type: person, name: a, hip: [150, 356], face: right, mood: shout, hands: {r: [220, 250]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: person, name: b, hip: [450, 356], face: left, mood: angry, hands: {l: [380, 250]}, feet: {l: [428, 466], r: [472, 466]}, bend: {l_arm: -1}}
+  - {type: tree, at: [300, 380], scale: 0.9}
+  - {type: bubble, at: [150, 120], rx: 50, ry: 34, kind: speech, tail: [170, 190], fill: gold}
+  - {type: bubble, at: [450, 120], rx: 50, ry: 34, kind: speech, tail: [430, 190], fill: gold}
+  - {type: line, pts: [[134, 120], [145.2, 131.2], [166, 107.2]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[436, 106], [464, 134]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[464, 106], [436, 134]], w: 8, col: red, smooth: false}

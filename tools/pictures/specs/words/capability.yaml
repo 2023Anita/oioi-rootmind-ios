@@ -1,0 +1,10 @@
+id: capability
+kind: word
+root: cept
+chain: 拿得起的本事 → 能力
+idea: 人一次扛起好几只箱子，脚下很稳
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: happy, hands: {r: [340, 200], l: [260, 200]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: blocks, at: [245, 200], size: [110, 38], cells: [[0, 0], [0, 1], [0, 2]], cols: [gold, red]}
+  - {type: star, at: [450, 160], r: 16, col: gold}

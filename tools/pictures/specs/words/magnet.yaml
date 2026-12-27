@@ -1,0 +1,11 @@
+id: magnet
+kind: word
+chain: 一块会把铁吸过来的石头 → 磁铁；有吸引力的人或地方
+idea: 红色马蹄形磁铁吸住几颗铁钉，钉子朝它飞去
+items:
+  - {type: b98_magnet, at: [300, 200], scale: 2.0}
+  - {type: nail, at: [260, 380], scale: 0.8, ang: 10}
+  - {type: nail, at: [340, 400], scale: 0.8, ang: -10}
+  - {type: nail, at: [300, 330], scale: 0.8}
+  - {type: dashes, pts: [[200, 480], [250, 400]], w: 3, head: 10}
+  - {type: dashes, pts: [[400, 480], [350, 420]], w: 3, head: 10}

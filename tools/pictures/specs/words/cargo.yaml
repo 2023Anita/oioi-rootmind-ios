@@ -1,0 +1,11 @@
+id: cargo
+kind: word
+root: carr
+chain: 车上装的东西 → 货物
+idea: 车上摞满箱子和麻袋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart, at: [170, 400], size: [260, 70]}
+  - {type: box, at: [190, 340], size: [70, 60], depth: 18}
+  - {type: box, at: [270, 340], size: [70, 60], depth: 18}
+  - {type: sack, at: [380, 366], scale: 0.6}

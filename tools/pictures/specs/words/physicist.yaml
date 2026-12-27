@@ -1,0 +1,14 @@
+id: physicist
+kind: word
+root: phys
+chain: 研究自然的人 → 物理学家
+idea: 人看着苹果下落和一颗球绕圈的轨道，思考泡里是齿轮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: think, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
+  - {type: ball, at: [330, 180], r: 14, col: red}
+  - {type: arrow, pts: [[330, 200], [330, 300]], col: red, w: 5}
+  - {type: orbit, at: [450, 300], rx: 80, ry: 50, a0: 0, a1: 320, col: ink}
+  - {type: ball, at: [450, 300], r: 20, col: gold}
+  - {type: ball, at: [530, 300], r: 8, col: red}
+  - {type: gear, at: [160, 100], scale: 0.5}

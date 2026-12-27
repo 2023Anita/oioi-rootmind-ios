@@ -1,0 +1,12 @@
+id: authorize
+kind: word
+chain: 盖上大印、交出钥匙 → 授权；批准
+idea: 官员在修路的图纸上盖下红印，另一只手把钥匙递出去
+items:
+  - {type: line, pts: [[60, 430], [540, 430]], w: 4}
+  - {type: paper, at: [260, 330], scale: 1.6}
+  - {type: line, pts: [[200, 330], [320, 330]], w: 6, col: gold}
+  - {type: stamp, at: [330, 230], scale: 1.2}
+  - {type: ball, at: [300, 380], r: 22, col: red}
+  - {type: key, at: [470, 300], scale: 0.9}
+  - {type: hand, at: [480, 380], scale: 0.7, ang: -60, flip: true}

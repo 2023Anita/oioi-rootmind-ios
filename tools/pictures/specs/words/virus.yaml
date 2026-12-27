@@ -1,0 +1,11 @@
+id: virus
+kind: word
+chain: 门把手上沾着看不见的小病菌 → 病毒
+idea: 放大镜下门把手上趴着几个带刺的小球
+items:
+  - {type: door, at: [80, 120], size: [200, 360], open: 0}
+  - {type: ball, at: [250, 300], r: 14, col: gold}
+  - {type: magnifier, at: [400, 260], scale: 2.4}
+  - {type: ball, at: [380, 240], r: 26, col: red}
+  - {type: effort, at: [380, 240], r: 30, angles: [0, 45, 90, 135, 180, 225, 270, 315], len: 12, col: red}
+  - {type: dashes, pts: [[270, 300], [330, 270]], w: 2}

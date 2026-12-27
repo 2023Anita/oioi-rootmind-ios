@@ -1,0 +1,11 @@
+id: property
+kind: word
+root: propri
+chain: 自己的东西 → 房子钥匙都归我 → 财产；属性
+idea: 人举着钥匙站在自家房子和围栏前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[350, 100]]}
+  - {type: house, at: [380, 470], scale: 1.5}
+  - {type: fence, at: [180, 430], scale: 0.8}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [270, 220]}, scarf: red}
+  - {type: key, at: [290, 210], scale: 0.7, ang: -30}

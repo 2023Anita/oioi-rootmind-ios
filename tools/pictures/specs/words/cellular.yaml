@@ -1,0 +1,16 @@
+id: cellular
+kind: word
+root: cell
+chain: 由小房间组成的 → 细胞的；蜂窝式的
+idea: 许多小格子挨在一起，像一片蜂窝
+items:
+  - {type: ringshape, at: [200, 220], r: 70, fill: sage}
+  - {type: ringshape, at: [340, 220], r: 70, fill: sage}
+  - {type: ringshape, at: [270, 340], r: 70, fill: sage}
+  - {type: ringshape, at: [410, 340], r: 70, fill: gold}
+  - {type: ringshape, at: [130, 340], r: 70, fill: sage}
+  - {type: ball, at: [200, 220], r: 14, col: red}
+  - {type: ball, at: [340, 220], r: 14, col: red}
+  - {type: ball, at: [270, 340], r: 14, col: red}
+  - {type: ball, at: [410, 340], r: 14, col: red}
+  - {type: ball, at: [130, 340], r: 14, col: red}

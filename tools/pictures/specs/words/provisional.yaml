@@ -1,0 +1,10 @@
+id: provisional
+kind: word
+root: vis
+chain: 预先应急看着的 → 临时的
+idea: 一顶临时帐篷搭在空地上，旁边沙漏和以后要盖的房子虚线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 120]]}
+  - {type: tent, at: [200, 380], scale: 1.6}
+  - {type: dashes, pts: [[380, 470], [380, 340], [450, 280], [520, 340], [520, 470]], w: 3, head: 0}
+  - {type: hourglass, at: [460, 140], scale: 0.8, top: 0.4}

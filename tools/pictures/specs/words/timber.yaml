@@ -1,0 +1,12 @@
+id: timber
+kind: word
+chain: 砍下的树干堆成一垛 → 木材
+idea: 一堆截好的原木，旁边一棵被砍的树桩和斧头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: log, at: [300, 440], scale: 1.4}
+  - {type: log, at: [260, 400], scale: 1.4}
+  - {type: log, at: [340, 400], scale: 1.4}
+  - {type: log, at: [300, 360], scale: 1.4}
+  - {type: poly, pts: [[470, 470], [470, 420], [530, 420], [530, 470]], fill: gold}
+  - {type: axe, at: [500, 360], scale: 0.9, ang: 20}

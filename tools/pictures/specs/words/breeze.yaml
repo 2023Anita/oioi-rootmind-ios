@@ -1,0 +1,12 @@
+id: breeze
+kind: word
+chain: 海上吹来的轻风 → 微风
+idea: 海边几缕弯弯的风线吹过来，小草和风筝轻轻摆动
+items:
+  - {type: water, y: 450, x: [40, 300], rows: 3, col: sky}
+  - {type: ground, y: 450, x: [300, 560]}
+  - {type: dashes, pts: [[60, 200], [160, 180], [260, 210]], w: 3, col: sky}
+  - {type: dashes, pts: [[80, 290], [200, 270], [300, 300]], w: 3, col: sky}
+  - {type: grass, at: [420, 440], n: 6, gap: 20}
+  - {type: poly, pts: [[420, 120], [460, 170], [420, 230], [380, 170]], fill: red}
+  - {type: line, pts: [[420, 230], [430, 330], [460, 430]], w: 2}

@@ -1,0 +1,14 @@
+id: jerk
+kind: word
+chain: 车一个急刹，人往前一闪 → 猛拉；猛然一动
+idea: 公交车猛地停下，车里站着的人身体往前倾
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[60, 240], [520, 240], [540, 420], [60, 420]], fill: gold, opacity: 0.4}
+  - {type: line, pts: [[60, 240], [520, 240], [540, 420], [60, 420], [60, 240]], w: 5, smooth: false}
+  - {type: wheel, at: [140, 430], scale: 0.4}
+  - {type: wheel, at: [460, 430], scale: 0.4}
+  - {type: person, name: p, hip: [250, 340], face: right, mood: surprise, lean: 30, scale: 0.7, hands: {l: [320, 300], r: [330, 280]}, feet: {l: [234.6, 414], r: [265.4, 414]}, scarf: red}
+  - {type: person, name: a, hip: [380, 340], face: right, mood: surprise, lean: 30, scale: 0.7, feet: {l: [364.6, 414], r: [395.4, 414]}, scarf: gold}
+  - {type: effort, at: [540, 420], r: 30, angles: [-60, 0, 60], len: 14}
+  - {type: arrow, pts: [[200, 200], [360, 200]], col: red, w: 5}

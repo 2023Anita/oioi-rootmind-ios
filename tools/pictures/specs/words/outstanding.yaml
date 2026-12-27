@@ -1,0 +1,14 @@
+id: outstanding
+kind: word
+root: stand
+chain: 站得比别人高 → 杰出的；未偿付的
+idea: 一排人中，红围巾的人站在高台上，头上一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [100, 390], face: right, mood: calm, scale: 0.75, feet: {l: [86.5, 466], r: [113.5, 466]}}
+  - {type: person, name: b, hip: [190, 390], face: right, mood: calm, scale: 0.75, feet: {l: [176.5, 466], r: [203.5, 466]}}
+  - {type: box, at: [250, 380], size: [100, 90], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [300, 274], face: right, mood: happy, feet: {l: [282.0, 376], r: [318.0, 376]}, hands: {l: [250, 230], r: [350, 230]}, scarf: red}
+  - {type: person, name: c, hip: [410, 390], face: right, mood: calm, scale: 0.75, feet: {l: [396.5, 466], r: [423.5, 466]}}
+  - {type: person, name: d, hip: [500, 390], face: right, mood: calm, scale: 0.75, feet: {l: [486.5, 466], r: [513.5, 466]}}
+  - {type: star, at: [300, 120], r: 26, col: gold}

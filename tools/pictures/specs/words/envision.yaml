@@ -1,0 +1,13 @@
+id: envision
+kind: word
+root: vis
+chain: 使在眼前看见 → 设想；展望
+idea: 人望着空空的河岸，脑中气泡里那里已经是一排绿树公园
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: happy, hands: {r: [180, 220]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: bubble, at: [390, 190], rx: 140, ry: 90, kind: thought, tail: [240, 250], fill: gold}
+  - {type: tree, at: [340, 200], scale: 0.4}
+  - {type: tree, at: [400, 200], scale: 0.4}
+  - {type: tree, at: [460, 200], scale: 0.4}
+  - {type: wash, pts: [[260, 400], [534, 400], [534, 470], [260, 470]], col: sky, opacity: 0.4}

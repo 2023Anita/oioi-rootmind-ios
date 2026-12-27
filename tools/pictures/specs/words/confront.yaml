@@ -1,0 +1,11 @@
+id: confront
+kind: word
+root: front
+chain: 额头对额头 → 迎面站着 → 面对；对抗
+idea: 两个人额头几乎相碰，互相瞪着，红箭头相向
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[240, 45], [360, 45]]}
+  - {type: person, hip: [240, 360], face: right, mood: angry, hands: {l: [210, 400], r: [260, 400]}, feet: {l: [210, 466], r: [270, 466]}, scarf: red, lean: 15}
+  - {type: person, hip: [360, 360], face: left, mood: angry, hands: {l: [340, 400], r: [390, 400]}, feet: {l: [330, 466], r: [390, 466]}, lean: 15}
+  - {type: bold_arrow, pts: [[80, 180], [230, 180]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[520, 180], [370, 180]], width: 16, col: red}

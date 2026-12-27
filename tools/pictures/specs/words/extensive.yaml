@@ -1,0 +1,13 @@
+id: extensive
+kind: word
+root: tend
+chain: 伸展得很开 → 范围大 → 广泛的
+idea: 大水漫过整片农田，房子和树泡在水里，四面箭头往外散
+items:
+  - {type: wash, pts: [[66, 240], [534, 240], [534, 500], [66, 500]], col: sky, opacity: 0.4}
+  - {type: water, y: 430, x: [85, 515], rows: 3, col: sky}
+  - {type: house, at: [200, 380], scale: 0.7}
+  - {type: tree, at: [400, 380], scale: 0.5}
+  - {type: arrow, pts: [[300, 200], [300, 110]], col: red, w: 5}
+  - {type: arrow, pts: [[180, 220], [80, 160]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 220], [520, 160]], col: red, w: 5}

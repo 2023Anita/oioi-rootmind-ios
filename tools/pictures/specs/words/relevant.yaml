@@ -1,0 +1,13 @@
+id: relevant
+kind: word
+root: lev
+chain: 再举起来对一对 → 正好对得上 → 相关的
+idea: 手拿起一块拼图，正好嵌进缺口，红勾
+items:
+  - {type: poly, pts: [[120, 200], [480, 200], [480, 420], [120, 420]], fill: sky, opacity: 0.5}
+  - {type: line, pts: [[120, 200], [480, 200], [480, 420], [120, 420], [120, 200]], w: 4, smooth: false}
+  - {type: poly, pts: [[260, 260], [340, 260], [340, 360], [260, 360]], fill: paper}
+  - {type: poly, pts: [[270, 120], [330, 120], [330, 200], [270, 200]], fill: red}
+  - {type: hand, at: [300, 110], scale: 0.8, ang: 180}
+  - {type: dashes, pts: [[300, 210], [300, 250]], w: 3, head: 12, col: red}
+  - {type: line, pts: [[446.0, 120], [463.6, 140.8], [498.8, 92.8]], w: 8, col: red, smooth: false}

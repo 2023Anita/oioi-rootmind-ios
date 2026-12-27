@@ -1,0 +1,11 @@
+id: pillar
+kind: word
+chain: 粗石柱撑起沉重的屋顶 → 柱子；支柱
+idea: 三根粗石柱顶着一块厚屋顶石板
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pillar, at: [160, 320], scale: 1.6}
+  - {type: pillar, at: [300, 320], scale: 1.6}
+  - {type: pillar, at: [440, 320], scale: 1.6}
+  - {type: poly, pts: [[80, 150], [520, 150], [520, 190], [80, 190]], fill: gold}
+  - {type: poly, pts: [[80, 150], [300, 80], [520, 150]], fill: gold}

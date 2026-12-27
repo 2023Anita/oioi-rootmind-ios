@@ -1,0 +1,9 @@
+id: mighty
+kind: word
+chain: 大河奔腾冲向大海 → 强大的；巨大的
+idea: 从高山奔流下来的宽阔大河，水浪翻滚，小船显得很小
+items:
+  - {type: mountain, at: [160, 160], scale: 1.8}
+  - {type: river, from: [180, 220], to: [420, 560], w0: 40, w1: 180, bend: 60}
+  - {type: boat, at: [380, 440], scale: 0.4}
+  - {type: arrow, pts: [[300, 300], [400, 480]], col: red, w: 6}

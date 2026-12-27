@@ -1,0 +1,10 @@
+id: prevalence
+kind: word
+root: val
+chain: 力量占先 → 很常见 → 流行；普遍
+idea: 一群人里大部分都拿着同一种东西，比例条红了一大截
+items:
+  - {type: crowd, at: [300, 330], scale: 2.0, n: 5, rows: 2}
+  - {type: poly, pts: [[100, 450], [500, 450], [500, 480], [100, 480]], fill: paper}
+  - {type: poly, pts: [[100, 450], [400, 450], [400, 480], [100, 480]], fill: red, opacity: 0.6}
+  - {type: line, pts: [[100, 450], [500, 450], [500, 480], [100, 480], [100, 450]], w: 3, smooth: false}

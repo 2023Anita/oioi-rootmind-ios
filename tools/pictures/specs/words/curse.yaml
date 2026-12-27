@@ -1,0 +1,11 @@
+id: curse
+kind: word
+chain: 打开古墓，乌云和霹雳跟着来 → 诅咒；咒骂
+idea: 被撬开的古箱冒出黑气，头顶乌云劈下闪电，人吓得后退
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [320, 380], size: [140, 90], depth: 30}
+  - {type: wash, pts: [[340, 370], [440, 370], [470, 250], [320, 260]], col: ink, opacity: 0.4}
+  - {type: cloud, at: [400, 120], scale: 1.2, dark: true}
+  - {type: bolt, at: [340, 220], scale: 0.6}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: surprise, lean: -15, hands: {l: [110, 240], r: [190, 240]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red}

@@ -1,0 +1,10 @@
+id: casual
+kind: word
+root: cad
+chain: 随它落在哪 → 不讲究 → 随便的
+idea: 人懒懒地靠在椅子上，外套随手扔在地上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [230, 410]}
+  - {type: person, name: p, hip: [240, 382], lean: -20, face: right, mood: happy, hands: {r: [300, 380], l: [180, 300]}, feet: {l: [330, 466], r: [350, 460]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: coat, at: [450, 440], scale: 0.6, ang: 80}

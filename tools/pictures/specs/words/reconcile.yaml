@@ -1,0 +1,12 @@
+id: reconcile
+kind: word
+root: cil
+chain: 重新召集到一起 → 和解；调和
+idea: 吵翻的两个人转身回来握手，头顶一颗心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [190, 358], face: right, mood: happy, hands: {r: [300, 330]}, feet: {l: [164, 466], r: [216, 466]}, scarf: red}
+  - {type: person, name: p, hip: [410, 358], face: left, mood: happy, hands: {l: [300, 330]}, feet: {l: [384, 466], r: [436, 466]}}
+  - {type: heart, at: [300, 160], r: 24}
+  - {type: bold_arrow, pts: [[100, 300], [150, 270.0], [115.0, 235.0], [70.0, 250.0]], width: 18, col: red}
+  - {type: bold_arrow, pts: [[500, 300], [450, 270.0], [485.0, 235.0], [530.0, 250.0]], width: 18, col: red}

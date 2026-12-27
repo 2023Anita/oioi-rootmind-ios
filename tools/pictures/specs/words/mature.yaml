@@ -1,0 +1,15 @@
+id: mature
+kind: word
+root: matur
+chain: 果子熟透了 → 长成了 → 成熟的
+idea: 树枝上三个果子从青到黄到红，最后一个红果熟了
+items:
+  - {type: line, pts: [[60, 180], [300, 200], [540, 170]], w: 6}
+  - {type: line, pts: [[150, 190], [150, 230]], w: 3}
+  - {type: ball, at: [150, 260], r: 28, col: sage}
+  - {type: line, pts: [[300, 200], [300, 240]], w: 3}
+  - {type: ball, at: [300, 272], r: 32, col: gold}
+  - {type: line, pts: [[450, 180], [450, 220]], w: 3}
+  - {type: ball, at: [450, 258], r: 38, col: red}
+  - {type: arrow, pts: [[180, 380], [420, 380]], col: red, w: 5}
+  - {type: star, at: [460, 330], r: 14, col: gold}

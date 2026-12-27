@@ -1,0 +1,9 @@
+id: dual
+kind: word
+chain: 一人手里同时拿两面旗 → 双重的
+idea: 人两手各举一面不同颜色的旗，身上一半红一半金
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [210, 220], r: [390, 220]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: flag, at: [230, 150]}
+  - {type: flag, at: [410, 150], col: gold}

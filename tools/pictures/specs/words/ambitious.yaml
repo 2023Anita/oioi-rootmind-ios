@@ -1,0 +1,11 @@
+id: ambitious
+kind: word
+root: it
+chain: 满怀抱负的 → 一心往上 → 雄心勃勃的
+idea: 人爬在高梯子上伸手去够天上的星星
+items:
+  - {type: ground, y: 480, x: [40, 560], shadows: []}
+  - {type: ladder, at: [280, 340], scale: 3.0}
+  - {type: person, hip: [280, 200], face: right, mood: happy, hands: {l: [300, 140], r: [380, 60]}, feet: {l: [270, 300], r: [290, 270]}, scarf: red, scale: 0.9}
+  - {type: star, at: [440, 80], r: 26, col: gold}
+  - {type: bold_arrow, pts: [[180, 300], [180, 150]], width: 14, col: red}

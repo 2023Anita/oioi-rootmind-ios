@@ -1,0 +1,13 @@
+id: indirect
+kind: word
+root: reg
+chain: 不直的 → 绕个大弯 → 间接的；迂回的
+idea: 从人到旗子的直路被红叉挡住，虚线绕了一个大弯才到
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40]]}
+  - {type: person, name: p, hip: [110, 364], face: right, mood: calm, feet: {l: [92.0, 466], r: [128.0, 466]}, scarf: red}
+  - {type: flag, at: [500, 380], scale: 0.9}
+  - {type: dashes, pts: [[160, 440], [450, 440]], w: 3, col: ink}
+  - {type: line, pts: [[282, 422], [318, 458]], w: 7, col: red}
+  - {type: line, pts: [[318, 422], [282, 458]], w: 7, col: red}
+  - {type: dashes, pts: [[160, 330], [230, 160], [400, 140], [470, 340]], w: 3, col: red, head: 14}

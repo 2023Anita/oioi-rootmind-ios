@@ -1,0 +1,13 @@
+id: hierarchy
+kind: word
+root: arch
+chain: 神圣的统治 → 一层压一层 → 等级制度
+idea: 人排成金字塔，一层比一层少，最上面的人戴着王冠
+items:
+  - {type: crowd, at: [300, 470], scale: 0.96, n: 5, rows: 1}
+  - {type: crowd, at: [300, 380], scale: 0.96, n: 3, rows: 1}
+  - {type: crowd, at: [300, 290], scale: 0.96, n: 1, rows: 1}
+  - {type: crown, at: [300, 190], scale: 0.6}
+  - {type: line, pts: [[80, 474], [520, 474]], w: 4}
+  - {type: line, pts: [[150, 384], [450, 384]], w: 4}
+  - {type: line, pts: [[220, 294], [380, 294]], w: 4}

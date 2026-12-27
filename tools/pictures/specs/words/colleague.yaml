@@ -1,0 +1,13 @@
+id: colleague
+kind: word
+root: leg
+chain: 一同被委派的人 → 同事
+idea: 两个人提着一样的公文包并肩走向同一栋楼
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [300, 45]]}
+  - {type: factory, at: [470, 350], scale: 1.2}
+  - {type: person, hip: [160, 360], face: right, mood: happy, hands: {l: [130, 400], r: [190, 400]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: box, at: [175, 400], size: [40, 30], depth: 8, faces: {front: gold, top: gold}}
+  - {type: person, hip: [290, 360], face: right, mood: happy, hands: {l: [260, 400], r: [320, 400]}, feet: {l: [260, 466], r: [320, 466]}}
+  - {type: box, at: [305, 400], size: [40, 30], depth: 8, faces: {front: gold, top: gold}}
+  - {type: bold_arrow, pts: [[180, 160], [330, 160]], width: 14, col: red}

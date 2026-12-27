@@ -1,0 +1,11 @@
+id: equip
+kind: word
+root: equip
+chain: 装备 → 给人配齐工具 → 装备
+idea: 一个人头戴头盔、手拿铁锹，另一只手正把背包挎上肩
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, name: p, hip: [300, 360], face: right, mood: happy, hands: {l: [250, 380], r: [370, 330]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: helmet, at: '@p.head+[2,-14]', scale: 0.55}
+  - {type: shovel, at: '@p.hand_r+[6,20]', scale: 1.2}
+  - {type: sack, at: [250, 300], scale: 0.8}

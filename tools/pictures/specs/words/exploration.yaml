@@ -1,0 +1,12 @@
+id: exploration
+kind: word
+root: plor
+chain: 出去探寻 → 探索；勘探
+idea: 小船上的人举着望远镜，向远处未知的岛望去
+items:
+  - {type: water, y: 400, x: [40, 560], rows: 3, col: sky}
+  - {type: boat, at: [180, 360], scale: 1.2}
+  - {type: person, name: p, hip: [180, 316], face: right, mood: think, scale: 0.6, hands: {r: [220, 250]}, feet: {l: [167, 376], r: [193, 376]}, scarf: red}
+  - {type: telescope, at: [250, 250], scale: 0.5, ang: -20}
+  - {type: island, at: [470, 370]}
+  - {type: dashes, pts: [[280, 240], [430, 300]], w: 3, head: 12}

@@ -1,0 +1,12 @@
+id: official
+kind: word
+chain: 代表政府办事的人 → 官员；官方的
+idea: 戴帽子的官员举着盖了红章的告示，提醒大家别喝自来水
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: calm, hands: {r: [270, 260]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red, hat: ink}
+  - {type: paper, at: [320, 250], lines: 3, seal: true}
+  - {type: line, pts: [[440, 470], [440, 340], [480, 340]], w: 6}
+  - {type: drops, pts: [[480, 370]], scale: 0.3}
+  - {type: line, pts: [[460, 390], [500, 430]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[500, 390], [460, 430]], w: 8, col: red, smooth: false}

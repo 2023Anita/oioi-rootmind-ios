@@ -1,0 +1,11 @@
+id: slope
+kind: word
+chain: 朝着太阳的倾斜山坡 → 斜坡；倾斜
+idea: 一面斜坡上种着一排排葡萄藤，太阳照在坡上
+items:
+  - {type: poly, pts: [[40, 500], [520, 200], [560, 200], [560, 540], [40, 540]], fill: sage}
+  - {type: sprout, at: [160, 400], scale: 0.6, stage: 2}
+  - {type: sprout, at: [280, 325], scale: 0.6, stage: 2}
+  - {type: sprout, at: [400, 250], scale: 0.6, stage: 2}
+  - {type: sun, at: [140, 140], scale: 1.0}
+  - {type: dashes, pts: [[180, 180], [300, 280]], w: 2, col: gold}

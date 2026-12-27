@@ -1,0 +1,12 @@
+id: sacred
+kind: word
+root: sacr
+chain: 神圣的 → 不可冒犯 → 神圣的
+idea: 古老的殿堂四周发出柔光，人在台阶下静静低头站着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 140]]}
+  - {type: temple, at: [300, 330], scale: 1.8}
+  - {type: dashes, pts: [[300, 160], [300, 80]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[180, 190], [110, 130]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[420, 190], [490, 130]], w: 3, col: red, head: 14}
+  - {type: person, name: p, hip: [470, 396], face: left, mood: calm, scale: 0.7, feet: {l: [457.4, 466], r: [482.6, 466]}, hands: {l: [450, 380], r: [470, 380]}, scarf: red}

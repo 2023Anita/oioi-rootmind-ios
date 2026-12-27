@@ -1,0 +1,11 @@
+id: brilliant
+kind: word
+chain: 夕阳光芒四射、色彩耀眼 → 灿烂的；杰出的
+idea: 海平面上的落日放出一圈圈金红光芒，天空一片亮色
+items:
+  - {type: poly, pts: [[40, 60], [560, 60], [560, 360], [40, 360]], fill: gold, opacity: 0.35}
+  - {type: poly, pts: [[40, 220], [560, 220], [560, 360], [40, 360]], fill: red, opacity: 0.3}
+  - {type: sun, at: [300, 340], scale: 2.4, half: true}
+  - {type: water, y: 370, x: [40, 560], rows: 4, col: sky}
+  - {type: star, at: [120, 120], r: 14, col: gold}
+  - {type: star, at: [480, 110], r: 18, col: gold}

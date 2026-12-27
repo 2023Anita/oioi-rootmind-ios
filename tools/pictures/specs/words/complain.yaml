@@ -1,0 +1,12 @@
+id: complain
+kind: word
+root: plain
+chain: 捶胸诉苦 → 抱怨
+idea: 红围巾的人一手捶胸，一手指着坏掉的杯子，对着另一个人大声诉苦
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [440, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: angry, hands: {l: [190, 280], r: [270, 330]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: cup, at: [290, 450], scale: 0.5, ang: 90}
+  - {type: line, pts: [[270, 460], [310, 440]], w: 2}
+  - {type: bubble, at: [310, 170], rx: 70, ry: 44, kind: speech, tail: [220, 230], fill: gold, dots: [[285, 170], [310, 170], [335, 170]]}
+  - {type: person, name: q, hip: [440, 364], face: left, mood: sad, feet: {l: [418, 466], r: [462, 466]}}

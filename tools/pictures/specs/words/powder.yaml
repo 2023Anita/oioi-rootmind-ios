@@ -1,0 +1,10 @@
+id: powder
+kind: word
+chain: 磨成细细的一撮粉 → 粉末
+idea: 石臼里杵子把东西碾碎，旁边一小堆细粉
+items:
+  - {type: bowl, at: [260, 380], scale: 2.0}
+  - {type: line, pts: [[300, 180], [270, 360]], w: 14, col: gold}
+  - {type: hand, at: [310, 170], scale: 0.8, ang: 10}
+  - {type: poly, pts: [[400, 470], [450, 430], [500, 470]], fill: paper}
+  - {type: drops, pts: [[420, 420], [450, 410], [480, 425]], scale: 0.12, col: ink}

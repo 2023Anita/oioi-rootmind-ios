@@ -1,0 +1,13 @@
+id: solidarity
+kind: word
+root: solid
+chain: 像一整块那样坚实 → 团结
+idea: 一排人胳膊挽着胳膊站成一堵人墙，风吹不动
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [120, 364], face: right, mood: happy, feet: {l: [102.0, 466], r: [138.0, 466]}, hands: {r: [180, 340]}}
+  - {type: person, name: b, hip: [240, 364], face: right, mood: happy, feet: {l: [222.0, 466], r: [258.0, 466]}, hands: {l: [180, 340], r: [300, 340]}}
+  - {type: person, name: p, hip: [360, 364], face: right, mood: happy, feet: {l: [342.0, 466], r: [378.0, 466]}, hands: {l: [300, 340], r: [420, 340]}, scarf: red}
+  - {type: person, name: d, hip: [480, 364], face: right, mood: happy, feet: {l: [462.0, 466], r: [498.0, 466]}, hands: {l: [420, 340]}}
+  - {type: motion, at: [80, 200], ang: 0, n: 3, len: 50, gap: 14}
+  - {type: line, pts: [[100, 340], [500, 340]], w: 4, col: red}

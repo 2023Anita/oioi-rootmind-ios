@@ -1,0 +1,12 @@
+id: succession
+kind: word
+root: cede
+chain: 一个接一个地走 → 连续；继承
+idea: 一队人一个接一个往前走，脚印连成一串
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [110, 392], face: right, mood: calm, scale: 0.7, feet: {l: [92, 466], r: [128, 466]}}
+  - {type: person, name: p, hip: [230, 392], face: right, mood: calm, scale: 0.7, feet: {l: [212, 466], r: [248, 466]}}
+  - {type: person, name: p, hip: [350, 392], face: right, mood: calm, scale: 0.7, feet: {l: [332, 466], r: [368, 466]}}
+  - {type: person, name: p, hip: [470, 392], face: right, mood: calm, scale: 0.7, feet: {l: [452, 466], r: [488, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[140, 220], [500, 220]], width: 14, col: red}

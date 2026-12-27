@@ -1,0 +1,10 @@
+id: flesh
+kind: word
+chain: 果皮里面软软的果肉 → 肉；果肉
+idea: 一个被切开的桃子，露出厚厚的果肉和中间的核
+items:
+  - {type: ringshape, at: [300, 300], r: 160, fill: red, opacity: 0.6}
+  - {type: ringshape, at: [300, 300], r: 140, fill: gold, opacity: 0.7}
+  - {type: stone, at: [300, 300], r: 40, col: ink}
+  - {type: knife, at: [480, 480], scale: 1.0, ang: -40}
+  - {type: arrow, pts: [[520, 180], [420, 240]], col: red, w: 5}

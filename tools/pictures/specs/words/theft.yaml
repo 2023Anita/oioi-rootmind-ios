@@ -1,0 +1,12 @@
+id: theft
+kind: word
+chain: 趁黑偷偷拿走别人东西 → 盗窃
+idea: 月夜里一人背着鼓鼓的袋子，踮脚从窗边溜走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 50]]}
+  - {type: moon, at: [500, 100], scale: 0.6}
+  - {type: house, at: [160, 470], scale: 1.4}
+  - {type: person, name: p, hip: [380, 360], lean: 25, face: right, mood: calm, look: -20, hat: ink, hands: {r: [380, 250], l: [360, 260]}, feet: {l: [330, 460], r: [430, 462]}}
+  - {type: sack, at: [340, 245], scale: 0.9, ang: -20}
+  - {type: footprints, pts: [[200, 460], [300, 460]], n: 4, scale: 0.4}
+  - {type: motion, at: [300, 320], ang: 180, n: 3, len: 30, gap: 14}

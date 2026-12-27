@@ -1,0 +1,10 @@
+id: witch
+kind: word
+chain: 戴尖帽骑扫帚飞的人 → 女巫
+idea: 夜空圆月前，戴尖帽的人骑着扫帚飞过
+items:
+  - {type: moon, at: [300, 250], scale: 2.4}
+  - {type: line, pts: [[150, 340], [450, 290]], w: 6}
+  - {type: poly, pts: [[130, 330], [160, 336], [150, 370], [110, 360]], fill: gold}
+  - {type: person, name: p, hip: [320, 300], face: right, mood: happy, scale: 0.9, hands: {r: [400, 300], l: [390, 305]}, feet: {l: [300, 380], r: [350, 370]}, scarf: red, hair: long}
+  - {type: poly, pts: [[290, 172], [350, 172], [330, 100]], fill: ink, opacity: 0.8}

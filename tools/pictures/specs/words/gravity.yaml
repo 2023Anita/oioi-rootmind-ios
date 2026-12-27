@@ -1,0 +1,11 @@
+id: gravity
+kind: word
+root: grav
+chain: 重 → 东西往下坠 → 重力；严重性
+idea: 树上的苹果掉下来，正落向树下坐着的人，红箭头向下
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: tree, at: [250, 250], scale: 1.8}
+  - {type: ball, at: [330, 250], r: 16, col: red}
+  - {type: bold_arrow, pts: [[330, 280], [330, 340]], width: 14, col: red}
+  - {type: person, hip: [280, 420], face: right, mood: surprise, hands: {r: [330, 400], l: [250, 430]}, feet: {l: [350, 466], r: [370, 466]}, scarf: red, look: -30, bend: {l_leg: 1, r_leg: 1}}

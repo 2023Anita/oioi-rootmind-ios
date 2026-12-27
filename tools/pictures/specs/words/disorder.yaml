@@ -1,0 +1,16 @@
+id: disorder
+kind: word
+root: ord
+chain: 失去秩序 → 乱成一团 → 混乱；失调
+idea: 原本排好的积木（虚线）全被打乱，东倒西歪散了一地
+items:
+  - {type: dashes, pts: [[100, 200], [400, 200]], w: 3}
+  - {type: dashes, pts: [[100, 140], [400, 140]], w: 3}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [100, 470], size: [60, 50], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: blocks, at: [220, 420], size: [60, 50], cells: [[0, 0]], cols: [ink]}
+  - {type: blocks, at: [330, 470], size: [60, 50], cells: [[0, 0]], cols: [red]}
+  - {type: blocks, at: [450, 450], size: [60, 50], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: ball, at: [190, 460], r: 12, col: gold}
+  - {type: ball, at: [400, 380], r: 12, col: gold}
+  - {type: effort, at: [300, 330], r: 90, angles: [-150, -30, 30, 150], len: 14, col: red}

@@ -1,0 +1,12 @@
+id: technical
+kind: word
+root: techn
+chain: 跟手艺机器有关的 → 技术的
+idea: 发动机齿轮卡住冒出红色火花，技术员拿着工具检修
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 50]]}
+  - {type: gear, at: [380, 300], scale: 1.5}
+  - {type: gear, at: [470, 400], scale: 0.8, teeth: 8}
+  - {type: effort, at: [430, 350], r: 30, angles: [-160, -90, -20, 60, 120], len: 16, col: red}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: think, hands: {r: [280, 300], l: [160, 400]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: hammer, at: [300, 290], scale: 0.6, ang: -80}

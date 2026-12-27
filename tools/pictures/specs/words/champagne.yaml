@@ -1,0 +1,11 @@
+id: champagne
+kind: word
+root: camp
+chain: 田野之乡出的酒 → 香槟酒
+idea: 一瓶酒的塞子砰地弹开，气泡往上冒，旁边是田野
+items:
+  - {type: grass, at: [300, 480], scale: 2.0}
+  - {type: bottle, at: [300, 340], scale: 2.0}
+  - {type: ball, at: [300, 140], r: 12, col: gold}
+  - {type: motion, at: [300, 180], ang: 90, n: 3, len: 20, gap: 14}
+  - {type: drops, at: [0, 0], pts: [[250, 160], [350, 150], [280, 110]], scale: 0.25, col: gold}

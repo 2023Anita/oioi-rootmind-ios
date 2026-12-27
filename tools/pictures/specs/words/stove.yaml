@@ -1,0 +1,12 @@
+id: stove
+kind: word
+chain: 烧火做饭的炉灶 → 炉子
+idea: 一只铁炉子里火在烧，上面坐着锅冒热气，烟囱往上冒烟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[180, 300], [420, 300], [420, 460], [180, 460]], fill: ink}
+  - {type: poly, pts: [[240, 360], [360, 360], [360, 430], [240, 430]], fill: paper}
+  - {type: fire, at: [300, 410], scale: 0.5}
+  - {type: pot, at: [270, 250], scale: 0.9, steam: true}
+  - {type: line, pts: [[380, 300], [380, 120]], w: 14}
+  - {type: cloud, at: [400, 80], scale: 0.6, dark: true}

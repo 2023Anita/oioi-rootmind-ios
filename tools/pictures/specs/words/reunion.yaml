@@ -1,0 +1,14 @@
+id: reunion
+kind: word
+root: uni
+chain: 分开后再合成一个 → 团聚；重聚
+idea: 从两边走来的家人张开手臂拥抱在一起，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 40], [370, 40]]}
+  - {type: person, name: a, hip: [230, 356], face: right, mood: happy, hands: {r: [320, 290]}, feet: {l: [208, 466], r: [252, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: person, name: b, hip: [370, 356], face: left, mood: happy, hands: {l: [280, 290]}, feet: {l: [348, 466], r: [392, 466]}, bend: {l_arm: -1}, hair: long}
+  - {type: person, name: c, hip: [110, 402], face: right, mood: happy, scale: 0.6, feet: {l: [97, 466], r: [123, 466]}}
+  - {type: person, name: d, hip: [490, 402], face: left, mood: happy, scale: 0.6, feet: {l: [477, 466], r: [503, 466]}}
+  - {type: heart, at: [300, 160], r: 26}
+  - {type: bold_arrow, pts: [[120, 200], [200, 110], [260, 130]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[480, 200], [400, 110], [340, 130]], width: 14, col: red}

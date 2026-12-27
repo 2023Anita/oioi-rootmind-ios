@@ -1,0 +1,13 @@
+id: summon
+kind: word
+root: mon
+chain: 悄悄提醒 → 叫过来 → 召唤；召集
+idea: 红围巾的人摇着铃，远处的人们朝他走来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: shout, hands: {r: [220, 220]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: bell, at: [235, 200], scale: 0.5}
+  - {type: effort, at: [235, 200], r: 40, angles: [-150, -30, 30], len: 10}
+  - {type: person, name: a, hip: [400, 396], face: left, mood: calm, scale: 0.7, feet: {l: [385, 466], r: [415, 466]}}
+  - {type: person, name: b, hip: [500, 396], face: left, mood: calm, scale: 0.7, feet: {l: [485, 466], r: [515, 466]}}
+  - {type: arrow, pts: [[480, 260], [300, 260]], col: red, w: 5}

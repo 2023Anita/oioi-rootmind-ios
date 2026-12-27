@@ -1,0 +1,8 @@
+id: target
+kind: word
+chain: 要瞄准打中的地方 → 目标；靶子
+idea: 箭稳稳插在靶心正中
+items:
+  - {type: target, at: [380, 300], scale: 2.4}
+  - {type: dashes, pts: [[60, 420], [200, 360], [330, 300]], w: 3, head: 14, col: red}
+  - {type: bow, at: [100, 380], scale: 0.8}

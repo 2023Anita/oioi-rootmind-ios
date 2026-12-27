@@ -1,0 +1,14 @@
+id: debris
+kind: word
+chain: 撞碎后散落的碎块 → 碎片；残骸
+idea: 地球周围飘着许多碎片和破损的零件
+items:
+  - {type: globe, at: [300, 320], scale: 2.0}
+  - {type: orbit, at: [300, 320], rx: 230, ry: 100, a0: 0, a1: 360}
+  - {type: poly, pts: [[80, 290], [110, 280], [100, 310]], fill: ink}
+  - {type: poly, pts: [[500, 360], [530, 350], [520, 385]], fill: ink}
+  - {type: poly, pts: [[180, 210], [200, 200], [195, 225]], fill: gold}
+  - {type: poly, pts: [[420, 420], [445, 410], [440, 440]], fill: gold}
+  - {type: gear, at: [460, 230], scale: 0.3}
+  - {type: poly, pts: [[300, 430], [330, 420], [320, 445]], fill: red}
+  - {type: b97_rocket, at: [130, 420], scale: 0.4, ang: 120, flame: false}

@@ -1,0 +1,12 @@
+id: scenario
+kind: word
+root: scen
+chain: 剧本里的一幕 → 想象中的情景 → 设想；情景
+idea: 人托腮想象，头上的想法泡里是一个小舞台
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 364], face: right, mood: think, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [200, 230]}, scarf: red}
+  - {type: bubble, at: [380, 200], rx: 150, ry: 110, kind: thought, fill: paper, tail: [230, 240]}
+  - {type: line, pts: [[290, 260], [470, 260]], w: 5, col: ink}
+  - {type: person, name: a, hip: [340, 218], face: right, mood: happy, scale: 0.4, feet: {l: [332.8, 256], r: [347.2, 256]}}
+  - {type: person, name: b, hip: [420, 218], face: left, mood: calm, scale: 0.4, feet: {l: [412.8, 256], r: [427.2, 256]}}

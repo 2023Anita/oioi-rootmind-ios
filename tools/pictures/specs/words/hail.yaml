@@ -1,0 +1,20 @@
+id: hail
+kind: word
+chain: 云里砸下一颗颗冰球 → 冰雹；欢呼；招呼
+idea: 乌云下落下许多冰球，砸在果树上，果子掉了一地
+items:
+  - {type: cloud, at: [300, 110], scale: 1.8, dark: true}
+  - {type: ball, at: [120, 200], r: 10, col: sky}
+  - {type: ball, at: [210, 200], r: 10, col: sky}
+  - {type: ball, at: [300, 200], r: 10, col: sky}
+  - {type: ball, at: [390, 200], r: 10, col: sky}
+  - {type: ball, at: [480, 200], r: 10, col: sky}
+  - {type: ball, at: [160, 270], r: 10, col: sky}
+  - {type: ball, at: [250, 270], r: 10, col: sky}
+  - {type: ball, at: [340, 270], r: 10, col: sky}
+  - {type: ball, at: [430, 270], r: 10, col: sky}
+  - {type: ball, at: [520, 270], r: 10, col: sky}
+  - {type: tree, at: [300, 380], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_fruit, at: [220, 456], scale: 0.3, kind: apple}
+  - {type: b98_fruit, at: [400, 456], scale: 0.3, kind: apple}

@@ -1,0 +1,11 @@
+id: doubtful
+kind: word
+root: dub
+chain: 在两头间犹豫 → 怀疑的；不确定的
+idea: 人挠着头看两条岔路，眉头紧皱
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: think, hands: {r: [330, 230], l: [230, 360]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[240, 160], [100, 140]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[360, 160], [500, 140]], width: 14, col: red}
+  - {type: bubble, at: [300, 80], rx: 40, ry: 26, kind: thought, fill: sky, dots: [[300, 80]]}

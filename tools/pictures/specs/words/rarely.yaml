@@ -1,0 +1,9 @@
+id: rarely
+kind: word
+chain: 一辈子难得遇上几次 → 很少
+idea: 日历一样排着几十个格子，只有一格里画着日食
+items:
+  - {type: blocks, at: [100, 480], size: [80, 70], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [0, 1], [1, 1], [3, 1], [4, 1], [0, 2], [1, 2], [2, 2], [3, 2], [4, 2]], cols: [paper]}
+  - {type: blocks, at: [100, 480], size: [80, 70], cells: [[2, 1]], cols: [gold]}
+  - {type: moon_phase, at: [280, 375], scale: 0.5, phase: 0.5}
+  - {type: star, at: [280, 120], r: 20, col: red}

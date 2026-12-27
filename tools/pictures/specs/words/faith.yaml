@@ -1,0 +1,11 @@
+id: faith
+kind: word
+root: fid
+chain: 相信 → 心里认定会成 → 信念；信仰
+idea: 人把一颗种子埋进土里，头上的想法泡里已是一棵大树
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: happy, hands: {r: [300, 420], l: [290, 410]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 30}
+  - {type: sprout, at: [330, 440], scale: 0.7, stage: 0, seed: true}
+  - {type: bubble, at: [390, 170], rx: 90, ry: 80, kind: thought, fill: gold, tail: [280, 240]}
+  - {type: tree, at: [390, 180], scale: 0.8}

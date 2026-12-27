@@ -1,0 +1,12 @@
+id: academic
+kind: word
+root: academ
+chain: 林园里的学园 → 读书做研究 → 学术的
+idea: 树下的学者捧着书思考，头顶的灯泡亮起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50]]}
+  - {type: tree, at: [120, 300], scale: 1.7}
+  - {type: person, name: p, hip: [270, 358], face: right, mood: think, hands: {r: [330, 300], l: [318, 312]}, feet: {l: [244, 466], r: [296, 466]}, scarf: red}
+  - {type: book, at: [344, 296], scale: 0.8}
+  - {type: bulb, at: [300, 130], scale: 0.7, 'on': true}
+  - {type: tree, at: [480, 310], scale: 1.4}

@@ -1,0 +1,12 @@
+id: principal
+kind: word
+root: prim
+chain: 拿第一份的 → 领头的人 → 主要的；校长
+idea: 一个大人走在最前面，后面跟着一串背书包的孩子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 40]]}
+  - {type: person, name: p, hip: [420, 364], face: right, mood: happy, feet: {l: [402.0, 466], r: [438.0, 466]}, hands: {l: [380, 330]}, scarf: red}
+  - {type: person, name: a, hip: [300, 406], face: right, mood: happy, scale: 0.6, feet: {l: [289.2, 466], r: [310.8, 466]}}
+  - {type: person, name: b, hip: [220, 406], face: right, mood: happy, scale: 0.6, feet: {l: [209.2, 466], r: [230.8, 466]}}
+  - {type: person, name: c, hip: [140, 406], face: right, mood: happy, scale: 0.6, feet: {l: [129.2, 466], r: [150.8, 466]}}
+  - {type: bold_arrow, pts: [[140, 230], [340, 230]], width: 16, col: red}

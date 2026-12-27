@@ -1,0 +1,12 @@
+id: broker
+kind: word
+chain: 站在买卖双方中间牵线 → 经纪人；促成
+idea: 中间的人一手牵着卖房的人，一手牵着拿钱袋的买家
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [80, 470], scale: 0.6}
+  - {type: person, name: a, hip: [160, 380], scale: 0.85, face: right, mood: happy, hands: {r: [230, 320], l: [130, 400]}, feet: {l: [140, 468], r: [180, 468]}}
+  - {type: person, name: m, hip: [300, 360], face: front, mood: happy, hands: {l: [235, 320], r: [365, 320]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: person, name: b, hip: [440, 380], scale: 0.85, face: left, mood: happy, hands: {l: [370, 320], r: [470, 380]}, feet: {l: [420, 468], r: [460, 468]}}
+  - {type: moneybag, at: [500, 380], scale: 0.5}
+  - {type: dashes, pts: [[110, 200], [300, 150], [490, 200]], w: 3, col: red}

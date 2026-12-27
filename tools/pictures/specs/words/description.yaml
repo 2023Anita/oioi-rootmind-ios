@@ -1,0 +1,10 @@
+id: description
+kind: word
+root: scrib
+chain: 写下来的样子 → 描述
+idea: 一幅小房子的画旁边，配着一张写满几行字的说明纸
+items:
+  - {type: paper, at: [180, 300], scale: 1.8, lines: 0}
+  - {type: house, at: [180, 360], scale: 0.6}
+  - {type: paper, at: [420, 300], scale: 1.8, lines: 5}
+  - {type: bold_arrow, pts: [[260, 480], [340, 480]], width: 14, col: red}

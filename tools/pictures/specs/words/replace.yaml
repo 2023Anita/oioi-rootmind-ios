@@ -1,0 +1,12 @@
+id: replace
+kind: word
+chain: 拿新的换掉旧的 → 代替；替换
+idea: 手把旧灯泡拿下，换上一只亮着的新灯泡
+items:
+  - {type: bulb, at: [180, 330], scale: 1.2}
+  - {type: hand, at: [180, 440], scale: 0.8}
+  - {type: bulb, at: [420, 220], scale: 1.2, 'on': true}
+  - {type: hand, at: [420, 340], scale: 0.8}
+  - {type: bold_arrow, pts: [[200, 200], [300, 120], [380, 150]], width: 16, col: red}
+  - {type: line, pts: [[150, 140], [210, 200]], w: 5, col: red}
+  - {type: line, pts: [[210, 140], [150, 200]], w: 5, col: red}

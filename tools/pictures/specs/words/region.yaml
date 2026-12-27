@@ -1,0 +1,14 @@
+id: region
+kind: word
+root: reg
+chain: 统治到的范围 → 一片地方 → 地区
+idea: 国王站在山坡上，一圈红虚线圈出他脚下的一片村庄
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
+  - {type: house, at: [220, 450], scale: 0.6}
+  - {type: house, at: [330, 440], scale: 0.6}
+  - {type: tree, at: [420, 410], scale: 0.6}
+  - {type: person, name: k, hip: [300, 226], face: right, mood: calm, scale: 0.7, feet: {l: [287.4, 296], r: [312.6, 296]}, hands: {r: [340, 200]}}
+  - {type: crown, at: [300, 118], scale: 0.35}
+  - {type: line, pts: [[345, 250], [345, 180]], w: 5, col: gold}
+  - {type: dashes, pts: [[120, 460], [140, 360], [300, 320], [480, 350], [500, 460], [300, 490], [120, 460]], w: 3, col: red}

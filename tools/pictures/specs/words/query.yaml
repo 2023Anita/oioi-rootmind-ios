@@ -1,0 +1,11 @@
+id: query
+kind: word
+root: quest
+chain: 问 → 举手发问 → 询问；疑问
+idea: 坐着的人高高举手，头上一个想法泡
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: board, at: [450, 260]}
+  - {type: chair, at: [200, 420], scale: 1.0}
+  - {type: person, name: p, hip: [206, 410], face: right, mood: think, feet: {l: [264, 466], r: [280, 466]}, hands: {r: [250, 150], l: [260, 380]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bubble, at: [330, 130], rx: 50, ry: 34, kind: thought, fill: paper, tail: [270, 180], dots: [[315, 130], [330, 130], [345, 130]]}

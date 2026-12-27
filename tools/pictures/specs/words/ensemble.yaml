@@ -1,0 +1,16 @@
+id: ensemble
+kind: word
+root: simil
+chain: 在一起 → 合奏组；全体
+idea: 三个人一起演奏：一个吹号、一个打鼓、一个弹琴，音符飘在上面
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: p, hip: [130, 364], face: right, mood: happy, feet: {l: [112.0, 466], r: [148.0, 466]}, hands: {r: [190, 240]}, scarf: red}
+  - {type: trumpet, at: [210, 240], scale: 0.6}
+  - {type: person, name: b, hip: [300, 364], face: right, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [270, 380], r: [330, 380]}}
+  - {type: drum, at: [300, 420], scale: 0.7}
+  - {type: person, name: c, hip: [470, 364], face: left, mood: happy, feet: {l: [452.0, 466], r: [488.0, 466]}, hands: {l: [420, 330]}}
+  - {type: lyre, at: [420, 320], scale: 0.6}
+  - {type: note, at: [220, 140], scale: 0.6}
+  - {type: note, at: [320, 110], scale: 0.6}
+  - {type: note, at: [420, 140], scale: 0.6}

@@ -1,0 +1,12 @@
+id: advertising
+kind: word
+root: vert
+chain: 让人掉头转向 → 广告
+idea: 路人看见路边大广告牌，掉头转身走过去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 40]]}
+  - {type: poly, pts: [[120, 120], [320, 120], [320, 260], [120, 260]], fill: gold, opacity: 0.6}
+  - {type: line, pts: [[220, 260], [220, 466]], w: 5}
+  - {type: bottle, at: [220, 190], scale: 0.8}
+  - {type: person, name: p, hip: [400, 356], face: left, mood: surprise, look: -10, feet: {l: [378, 466], r: [422, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[500, 330], [540, 250], [470, 200], [380, 210]], width: 18, col: red}

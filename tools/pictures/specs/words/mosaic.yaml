@@ -1,0 +1,8 @@
+id: mosaic
+kind: word
+chain: 小彩石一块块拼起来 → 拼成一幅图 → 马赛克；镶嵌画
+idea: 一块由小方石拼成的彩色地面，一只手正放下最后一小块
+items:
+  - {type: b98_mosaic, at: [290, 320], scale: 2.6}
+  - {type: hand, at: [480, 160], scale: 0.7, ang: -140}
+  - {type: poly, pts: [[440, 200], [460, 200], [460, 220], [440, 220]], fill: red}

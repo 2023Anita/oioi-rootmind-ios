@@ -1,0 +1,11 @@
+id: optional
+kind: word
+root: opt
+chain: 可以挑的 → 不是非要 → 可选择的
+idea: 两盘点心摆着，手悬在上面，拿哪个都行，也可以不拿
+items:
+  - {type: bowl, at: [190, 380], food: true}
+  - {type: bowl, at: [410, 380], food: true}
+  - {type: hand, at: [300, 190], scale: 0.9, ang: 180}
+  - {type: dashes, pts: [[260, 250], [200, 320]], w: 3, head: 12}
+  - {type: dashes, pts: [[340, 250], [400, 320]], w: 3, head: 12}

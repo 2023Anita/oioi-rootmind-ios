@@ -1,0 +1,11 @@
+id: institute
+kind: word
+root: sist
+chain: 立起来的研究机构 → 研究所；设立
+idea: 一座屋顶装着望远镜的楼，门口插着旗
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 140]]}
+  - {type: house, at: [300, 470], scale: 2.0}
+  - {type: telescope, at: [300, 170], scale: 0.7}
+  - {type: flag, at: [470, 380], scale: 0.7}
+  - {type: book, at: [300, 360], scale: 0.5}

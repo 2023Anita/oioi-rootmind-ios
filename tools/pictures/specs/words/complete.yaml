@@ -1,0 +1,10 @@
+id: complete
+kind: word
+root: ple
+chain: 彻底填满 → 完成
+idea: 拼图最后一块红色的拼块被放进空位，整幅拼满
+items:
+  - {type: blocks, at: [140, 430], size: [80, 70], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [3, 1], [0, 2], [1, 2], [2, 2], [3, 2]], cols: [gold, ink]}
+  - {type: blocks, at: [300, 200], size: [80, 70], cells: [[0, 0]], cols: [red]}
+  - {type: arrow, pts: [[340, 200], [340, 270]], col: red, w: 5}
+  - {type: star, at: [460, 120], r: 18, col: gold}

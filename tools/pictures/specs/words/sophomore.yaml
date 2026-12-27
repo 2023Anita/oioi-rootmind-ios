@@ -1,0 +1,13 @@
+id: sophomore
+kind: word
+chain: 四级台阶站在第二级 → 二年级学生
+idea: 四级台阶，背书包的学生站在第二级上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[100, 420], [460, 420], [460, 470], [100, 470]], fill: gold}
+  - {type: poly, pts: [[190, 370], [460, 370], [460, 420], [190, 420]], fill: gold}
+  - {type: poly, pts: [[280, 320], [460, 320], [460, 370], [280, 370]], fill: gold}
+  - {type: poly, pts: [[370, 270], [460, 270], [460, 320], [370, 320]], fill: gold}
+  - {type: person, name: p, hip: [235, 285], face: right, mood: happy, scale: 0.8, feet: {l: [217.4, 370], r: [252.6, 370]}, scarf: red}
+  - {type: b98_backpack, at: [215, 290], scale: 0.4}
+  - {type: star, at: [300, 395], r: 12, col: red}

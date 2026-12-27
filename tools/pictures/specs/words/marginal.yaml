@@ -1,0 +1,7 @@
+id: marginal
+kind: word
+chain: 只在边上动了一点点 → 边缘的；微小的
+idea: 一大块饼图里只切去极细的一小条，放大镜才看得见
+items:
+  - {type: b96_pie, at: [260, 300], scale: 3.0, frac: 0.03}
+  - {type: magnifier, at: [430, 180], scale: 1.2}

@@ -1,0 +1,15 @@
+id: compose
+kind: word
+root: pos
+chain: 放在一起 → 把音符排成曲子 → 组成；作曲
+idea: 人把飘着的几个音符一个个放到一起，红箭头向中间合拢
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, feet: {l: [132.0, 466], r: [168.0, 466]}, hands: {r: [236, 250], l: [120, 360]}, scarf: red}
+  - {type: note, at: [262, 240], scale: 0.6}
+  - {type: note, at: [380, 160], scale: 0.6}
+  - {type: note, at: [470, 250], scale: 0.6}
+  - {type: note, at: [380, 330], scale: 0.6}
+  - {type: arrow, pts: [[300, 160], [350, 210]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 170], [420, 220]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 340], [420, 300]], col: red, w: 5}

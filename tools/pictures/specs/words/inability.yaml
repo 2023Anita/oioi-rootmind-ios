@@ -1,0 +1,11 @@
+id: inability
+kind: word
+chain: 怎么使劲也举不起来 → 无能力
+idea: 人弯腰拼命拉杠铃，杠铃纹丝不动，旁边红叉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: barbell, at: [300, 430], scale: 1.4}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: strain, hands: {l: [260, 428], r: [340, 428]}, feet: {l: [250, 466], r: [350, 466]}, scarf: red, bend: {l_leg: 1, r_leg: -1}}
+  - {type: effort, at: [300, 250], r: 50, angles: [-150, -90, -30], len: 14}
+  - {type: line, pts: [[450, 170], [510, 230]], w: 6, col: red}
+  - {type: line, pts: [[510, 170], [450, 230]], w: 6, col: red}

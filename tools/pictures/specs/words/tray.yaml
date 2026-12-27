@@ -1,0 +1,14 @@
+id: tray
+kind: word
+chain: 浅浅的一个平盘 → 托盘
+idea: 一只浅浅的长方形托盘，里面铺着土，冒出一排小苗
+items:
+  - {type: poly, pts: [[100, 330], [500, 330], [470, 400], [130, 400]], fill: gold}
+  - {type: wash, pts: [[120, 335], [480, 335], [470, 355], [130, 355]], col: ink, opacity: 0.4}
+  - {type: sprout, at: [170, 310], scale: 0.4, stage: 1}
+  - {type: sprout, at: [240, 310], scale: 0.4, stage: 2}
+  - {type: sprout, at: [310, 310], scale: 0.4, stage: 1}
+  - {type: sprout, at: [380, 310], scale: 0.4, stage: 2}
+  - {type: sprout, at: [440, 310], scale: 0.4, stage: 1}
+  - {type: hand, at: [80, 400], scale: 0.8, ang: 60}
+  - {type: hand, at: [520, 400], scale: 0.8, ang: -60, flip: true}

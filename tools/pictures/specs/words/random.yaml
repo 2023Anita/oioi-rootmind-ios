@@ -1,0 +1,12 @@
+id: random
+kind: word
+chain: 掷出骰子 → 点数谁也猜不到 → 随机的
+idea: 一只手抛出两颗骰子，在空中翻滚
+items:
+  - {type: hand, at: [140, 400], scale: 1.1, ang: 40, spread: 1}
+  - {type: die, at: [300, 270], scale: 1.0, ang: 20}
+  - {type: die, at: [440, 360], scale: 0.9, ang: -30}
+  - {type: dashes, pts: [[180, 360], [260, 200], [330, 210]], w: 3}
+  - {type: dashes, pts: [[190, 380], [360, 260], [420, 320]], w: 3}
+  - {type: motion, at: [230, 270], ang: 200, n: 3, len: 30, gap: 14}
+  - {type: bubble, at: [450, 140], rx: 50, ry: 34, kind: thought, tail: [420, 200]}

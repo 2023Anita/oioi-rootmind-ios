@@ -1,0 +1,11 @@
+id: forth
+kind: word
+chain: 钟摆一下向前一下回来 → 向前；向外
+idea: 钟摆来回摆动，前面一个大红箭头向前
+items:
+  - {type: line, pts: [[150, 100], [450, 100]], w: 6}
+  - {type: line, pts: [[300, 100], [380, 380]], w: 4}
+  - {type: ball, at: [380, 390], r: 34, col: gold}
+  - {type: dashes, pts: [[300, 100], [220, 380]], w: 2}
+  - {type: orbit, at: [300, 100], rx: 300, ry: 300, a0: 60, a1: 120, col: ink}
+  - {type: bold_arrow, pts: [[300, 480], [520, 480]], width: 22, col: red}

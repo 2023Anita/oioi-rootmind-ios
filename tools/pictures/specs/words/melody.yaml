@@ -1,0 +1,12 @@
+id: melody
+kind: word
+chain: 一串音符高低起伏连成曲 → 旋律
+idea: 人吹着笛子，一串音符沿着波浪线飘出去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: happy, hands: {r: [200, 236], l: [190, 246]}, feet: {l: [108.0, 466], r: [152.0, 466]}, scarf: red}
+  - {type: line, pts: [[160, 236], [240, 236]], w: 5, col: gold}
+  - {type: line, pts: [[250, 230], [320, 180], [390, 240], [460, 170], [540, 210]], w: 2}
+  - {type: note, at: [320, 180], scale: 0.6}
+  - {type: note, at: [460, 170], scale: 0.6}
+  - {type: note, at: [390, 240], scale: 0.5}

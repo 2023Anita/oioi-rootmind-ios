@@ -1,0 +1,11 @@
+id: intact
+kind: word
+root: tact
+chain: 没被碰过 → 原封不动 → 完整无损的
+idea: 一个罐子封得好好的，旁边的碎片对比，罐上一个红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 90]]}
+  - {type: pot, at: [260, 370], scale: 1.6, col: gold}
+  - {type: poly, pts: [[420, 466], [450, 440], [470, 466]], fill: gold}
+  - {type: poly, pts: [[480, 466], [500, 430], [530, 450], [520, 466]], fill: gold}
+  - {type: line, pts: [[370, 170], [391.0, 191.0], [430, 146.0]], w: 9, col: red, smooth: false}

@@ -1,0 +1,10 @@
+id: previous
+kind: word
+root: vi
+chain: 走在前面那段路上的 → 先前的
+idea: 人沿路往前走，身后那段走过的路涂成红色
+items:
+  - {type: path, near: [140, 460, 555], far: [310, 190]}
+  - {type: line, pts: [[300, 545], [306, 400]], w: 10, col: red}
+  - {type: person, name: p, hip: [310, 312], face: back, mood: calm, scale: 0.6, feet: {l: [297, 376], r: [323, 376]}, scarf: red}
+  - {type: arrow, pts: [[200, 470], [170, 530]], col: red, w: 5}

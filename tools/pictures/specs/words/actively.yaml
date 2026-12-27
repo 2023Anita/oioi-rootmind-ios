@@ -1,0 +1,11 @@
+id: actively
+kind: word
+root: act
+chain: 主动去做 → 干劲十足地 → 积极地
+idea: 红围巾的人笑着推着满车货往前跑，带着速度线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[240, 50], [400, 60]]}
+  - {type: cart_wagon, at: [420, 400], scale: 1.4}
+  - {type: person, name: p, hip: [240, 358], lean: 25, face: right, mood: happy, hands: {r: [340, 380], l: [335, 370]}, feet: {l: [190, 466], r: [280, 456]}, scarf: red}
+  - {type: motion, at: [140, 330], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: bold_arrow, pts: [[300, 200], [450, 200]], width: 18, col: red}

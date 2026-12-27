@@ -1,0 +1,10 @@
+id: classical
+kind: word
+chain: 乐谱架上的古老正统乐曲 → 古典的
+idea: 一位演奏者拉着竖琴，乐谱上方是希腊式石柱
+items:
+  - {type: pillar, at: [100, 300], scale: 1.4}
+  - {type: pillar, at: [500, 300], scale: 1.4}
+  - {type: lyre, at: [300, 300], scale: 1.8}
+  - {type: note, at: [200, 140], scale: 0.8}
+  - {type: note, at: [400, 140], scale: 0.8}

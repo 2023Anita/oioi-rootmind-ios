@@ -1,0 +1,10 @@
+id: cube
+kind: word
+root: cub
+chain: 立方体 → 立方体；切丁
+idea: 一个大立方体，旁边几个切好的小方丁
+items:
+  - {type: box, at: [150, 220], size: [200, 200], depth: 70}
+  - {type: box, at: [440, 380], size: [50, 50], depth: 18}
+  - {type: box, at: [500, 410], size: [40, 40], depth: 14}
+  - {type: box, at: [420, 450], size: [40, 40], depth: 14}

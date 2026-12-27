@@ -1,0 +1,12 @@
+id: postwar
+kind: word
+chain: 仗打完以后重建家园 → 战后的
+idea: 地上一把断剑，旁边新盖的房子和刚冒出的嫩芽，太阳升起
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [470, 120], scale: 0.9}
+  - {type: sword, at: [140, 450], scale: 0.9, ang: 0}
+  - {type: line, pts: [[170, 440], [190, 460]], w: 4, col: red}
+  - {type: house, at: [330, 468]}
+  - {type: house, at: [460, 468], scale: 0.8}
+  - {type: sprout, at: [220, 440], scale: 0.6, stage: 2}

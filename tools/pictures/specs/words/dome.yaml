@@ -1,0 +1,14 @@
+id: dome
+kind: word
+root: dom
+chain: 家的屋顶 → 圆顶
+idea: 柱子撑起一个半圆形的大屋顶
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wash, pts: [[120, 280], [140, 180], [220, 110], [300, 90], [380, 110], [460, 180], [480, 280]], col: gold, opacity: 0.6}
+  - {type: orbit, at: [300, 280], rx: 180, ry: 180, a0: 180, a1: 360, w: 5}
+  - {type: line, pts: [[120, 280], [480, 280]], w: 5}
+  - {type: line, pts: [[160, 280], [160, 470]], w: 5}
+  - {type: line, pts: [[240, 280], [240, 470]], w: 5}
+  - {type: line, pts: [[360, 280], [360, 470]], w: 5}
+  - {type: line, pts: [[440, 280], [440, 470]], w: 5}

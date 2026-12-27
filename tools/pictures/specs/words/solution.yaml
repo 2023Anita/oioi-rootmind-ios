@@ -1,0 +1,10 @@
+id: solution
+kind: word
+root: solv
+chain: 解开难题 → 办法；溶液
+idea: 钥匙打开了锁，头上的灯泡亮起
+items:
+  - {type: lock, at: [300, 340], scale: 2.0, open: true}
+  - {type: key, at: [160, 380]}
+  - {type: bulb, at: [300, 120], scale: 0.8, 'on': true}
+  - {type: bold_arrow, pts: [[100, 300], [200, 340]], width: 12, col: red}

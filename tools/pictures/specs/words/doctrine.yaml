@@ -1,0 +1,11 @@
+id: doctrine
+kind: word
+root: doc
+chain: 教给人的道理 → 教义；学说
+idea: 学者捧着长卷宣讲，下面学生认真听
+items:
+  - {type: box, at: [300, 340], size: [200, 60], depth: 20}
+  - {type: person, name: p, hip: [400, 228], face: left, mood: calm, hands: {l: [330, 230], r: [440, 240]}, feet: {l: [374, 336], r: [426, 336]}, beard: true}
+  - {type: scroll, at: [370, 230], scale: 0.8}
+  - {type: crowd, at: [160, 440], scale: 1.12, n: 3, rows: 1}
+  - {type: sound, at: [320, 200], ang: 200, span: 60, n: 3, r0: 20, step: 18}

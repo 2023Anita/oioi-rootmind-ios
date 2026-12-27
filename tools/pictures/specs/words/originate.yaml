@@ -1,0 +1,11 @@
+id: originate
+kind: word
+root: ori
+chain: 从源头升起 → 起源；发源
+idea: 地上一个泉眼冒出水，汇成小河往远处流
+items:
+  - {type: ground, y: 330, x: [40, 560]}
+  - {type: well, at: [160, 330]}
+  - {type: line, pts: [[200, 360], [300, 400], [450, 420], [560, 440]], w: 14, col: sky}
+  - {type: drops, pts: [[160, 200], [180, 180]], scale: 0.3}
+  - {type: arrow, pts: [[250, 240], [400, 300]], col: red, w: 5}

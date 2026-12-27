@@ -1,0 +1,13 @@
+id: interact
+kind: word
+root: act
+chain: 在彼此之间做 → 你说我答 → 交流；相互作用
+idea: 两人对面而站，各冒出一个对话气泡，中间箭头一去一回
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [130, 358], face: right, mood: calm, hands: {r: [190, 330]}, feet: {l: [104, 466], r: [156, 466]}, scarf: red}
+  - {type: person, name: p, hip: [470, 358], face: left, mood: calm, hands: {l: [410, 330]}, feet: {l: [444, 466], r: [496, 466]}, hair: bun}
+  - {type: bubble, at: [190, 140], rx: 60, ry: 40, kind: speech, fill: gold, tail: [150, 210], dots: [[170, 140], [190, 140], [210, 140]]}
+  - {type: bubble, at: [410, 140], rx: 60, ry: 40, kind: speech, fill: sky, tail: [450, 210], dots: [[390, 140], [410, 140], [430, 140]]}
+  - {type: arrow, pts: [[250, 250], [350, 250]], col: red, w: 5}
+  - {type: arrow, pts: [[350, 290], [250, 290]], col: red, w: 5}

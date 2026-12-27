@@ -1,0 +1,11 @@
+id: oral
+kind: word
+chain: 用嘴说出来 → 不写在纸上 → 口头的；口腔的
+idea: 侧脸张嘴讲话，声波飘出，旁边的纸笔被打了红叉
+items:
+  - {type: profile_head, at: [200, 300], scale: 1.5}
+  - {type: sound, at: [300, 316], ang: 0, span: 60, n: 3}
+  - {type: paper, at: [460, 420], scale: 0.8}
+  - {type: pen, at: [520, 400], scale: 0.6, ang: 20}
+  - {type: line, pts: [[400, 360], [520, 480]], w: 6, col: red}
+  - {type: line, pts: [[520, 360], [400, 480]], w: 6, col: red}

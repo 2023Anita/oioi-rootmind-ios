@@ -1,0 +1,12 @@
+id: welfare
+kind: word
+chain: 政府一双大手护着老人 → 福利；幸福
+idea: 两只大手像屋顶一样护着下面一位拄拐的老人，旁边一个钱袋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hand, at: [190, 200], scale: 1.3, ang: 60}
+  - {type: hand, at: [410, 200], scale: 1.3, ang: -60, flip: true}
+  - {type: person, name: p, hip: [300, 370], lean: 15, curve: 10, face: right, mood: happy, beard: true, scale: 0.8, hands: {r: [350, 350]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: cane, at: [352, 350], to: [360, 468]}
+  - {type: moneybag, at: [450, 420], scale: 0.6}
+  - {type: heart, at: [300, 120], r: 22}

@@ -1,0 +1,12 @@
+id: notify
+kind: word
+root: gno
+chain: 使知道 → 告诉对方 → 通知
+idea: 人摇响铃铛，把一封信递给对方
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [430, 45]]}
+  - {type: person, hip: [180, 360], face: right, mood: happy, hands: {r: [270, 300], l: [200, 220]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: bell, at: [200, 180], scale: 0.7}
+  - {type: sound, at: [200, 180], ang: -90, span: 120, n: 2, r0: 40, step: 16}
+  - {type: envelope, at: [300, 300], scale: 0.7}
+  - {type: person, hip: [430, 360], face: left, mood: surprise, hands: {l: [340, 310], r: [460, 400]}, feet: {l: [400, 466], r: [460, 466]}}

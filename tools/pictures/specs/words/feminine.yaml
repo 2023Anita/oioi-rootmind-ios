@@ -1,0 +1,8 @@
+id: feminine
+kind: word
+chain: 长发长裙、柔和的女性样子 → 女性的；阴性的
+idea: 长发穿裙的女子手拿一朵花
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [240, 340], r: [360, 260]}, feet: {l: [278.0, 466], r: [322.0, 466]}, dress: red, hair: long}
+  - {type: flower, at: [380, 240], scale: 0.6}

@@ -1,0 +1,11 @@
+id: hose
+kind: word
+chain: 长长的软管引水浇菜 → 软管；用软管冲洗
+idea: 人握着从井边拉出来的长软管，往菜地里喷水
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: well, at: [90, 400], scale: 0.9}
+  - {type: b98_hose, pts: [[130, 440], [200, 460], [280, 440], [330, 330]]}
+  - {type: person, name: p, hip: [300, 360], face: right, mood: happy, hands: {r: [330, 330], l: [320, 340]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
+  - {type: sprout, at: [430, 440], scale: 0.5, stage: 2}
+  - {type: sprout, at: [500, 440], scale: 0.5, stage: 2}

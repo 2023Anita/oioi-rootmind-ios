@@ -1,0 +1,14 @@
+id: congress
+kind: word
+root: grad
+chain: 走到一起 → 聚在一处开会 → 国会；大会
+idea: 四面的人沿红箭头走到中间一张圆桌旁聚会
+items:
+  - {type: ringshape, at: [300, 330], r: 70, fill: gold}
+  - {type: person, hip: [120, 380], face: right, mood: calm, hands: {l: [86, 420], r: [154, 420]}, feet: {l: [90, 486], r: [150, 486]}, scarf: red, scale: 0.6}
+  - {type: person, hip: [480, 380], face: left, mood: calm, hands: {l: [446, 420], r: [514, 420]}, feet: {l: [450, 486], r: [510, 486]}, scale: 0.6}
+  - {type: person, hip: [300, 150], face: front, mood: calm, hands: {l: [266, 190], r: [334, 190]}, feet: {l: [290, 214], r: [310, 214]}, scale: 0.6}
+  - {type: arrow, pts: [[170, 340], [220, 335]], col: red, w: 5}
+  - {type: arrow, pts: [[430, 340], [380, 335]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 220], [300, 255]], col: red, w: 5}
+  - {type: crowd, at: [300, 500], scale: 1.0, n: 3, rows: 1}

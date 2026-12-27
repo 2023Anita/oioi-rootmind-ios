@@ -1,0 +1,23 @@
+id: matrix
+kind: word
+chain: 一格格排成方阵 → 矩阵；基质
+idea: 一个方框里整整齐齐排着四行四列小球，颜色交错
+items:
+  - {type: line, pts: [[150, 120], [120, 120], [120, 480], [150, 480]], w: 6, smooth: false}
+  - {type: line, pts: [[450, 120], [480, 120], [480, 480], [450, 480]], w: 6, smooth: false}
+  - {type: ball, at: [180, 180], r: 20, col: red}
+  - {type: ball, at: [260, 180], r: 20, col: gold}
+  - {type: ball, at: [340, 180], r: 20, col: gold}
+  - {type: ball, at: [420, 180], r: 20, col: gold}
+  - {type: ball, at: [180, 260], r: 20, col: gold}
+  - {type: ball, at: [260, 260], r: 20, col: red}
+  - {type: ball, at: [340, 260], r: 20, col: gold}
+  - {type: ball, at: [420, 260], r: 20, col: gold}
+  - {type: ball, at: [180, 340], r: 20, col: gold}
+  - {type: ball, at: [260, 340], r: 20, col: gold}
+  - {type: ball, at: [340, 340], r: 20, col: red}
+  - {type: ball, at: [420, 340], r: 20, col: gold}
+  - {type: ball, at: [180, 420], r: 20, col: gold}
+  - {type: ball, at: [260, 420], r: 20, col: gold}
+  - {type: ball, at: [340, 420], r: 20, col: gold}
+  - {type: ball, at: [420, 420], r: 20, col: red}

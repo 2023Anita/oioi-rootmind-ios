@@ -1,0 +1,12 @@
+id: option
+kind: word
+root: opt
+chain: 可以挑的东西 → 选择；选项
+idea: 面前三扇门，红围巾的人指着其中一扇
+items:
+  - {type: door, at: [200, 200], size: [90, 270]}
+  - {type: door, at: [320, 200], size: [90, 270], col: red}
+  - {type: door, at: [440, 200], size: [90, 270]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [100, 364], face: right, mood: think, hands: {r: [190, 290]}, feet: {l: [78, 466], r: [122, 466]}, scarf: red}
+  - {type: arrow, pts: [[365, 100], [365, 180]], col: red, w: 5}

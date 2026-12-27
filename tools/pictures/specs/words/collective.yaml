@@ -1,0 +1,12 @@
+id: collective
+kind: word
+root: lect
+chain: 收集到一起的 → 大家一体 → 集体的
+idea: 一群人一起拉着同一根绳子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: rope, pts: [[60, 300], [540, 330]], thick: 7}
+  - {type: person, hip: [130, 360], face: right, mood: strain, hands: {r: [170, 305], l: [160, 308]}, feet: {l: [100, 466], r: [160, 466]}, scarf: red, lean: -20}
+  - {type: person, hip: [250, 360], face: right, mood: strain, hands: {r: [290, 312], l: [280, 314]}, feet: {l: [220, 466], r: [280, 466]}, lean: -20}
+  - {type: person, hip: [370, 360], face: right, mood: strain, hands: {r: [410, 318], l: [400, 320]}, feet: {l: [340, 466], r: [400, 466]}, lean: -20}
+  - {type: bold_arrow, pts: [[470, 200], [340, 190], [200, 200]], width: 16, col: red}

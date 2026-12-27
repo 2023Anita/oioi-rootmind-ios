@@ -1,0 +1,11 @@
+id: visa
+kind: word
+root: vis
+chain: 被人看过盖了章的 → 签证
+idea: 护照本上盖了红章，人拿着它走进国门
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: book, at: [330, 200]}
+  - {type: stamp, at: [330, 150], scale: 0.7}
+  - {type: door, at: [400, 200], size: [130, 270], open: 0.6}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: happy, hands: {r: [300, 220]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}

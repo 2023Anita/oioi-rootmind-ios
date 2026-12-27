@@ -1,0 +1,13 @@
+id: informal
+kind: word
+root: form
+chain: 不按正式形式 → 随随便便 → 非正式的
+idea: 人盘腿坐在地上捧着杯子笑，一顶礼帽扔在旁边打红叉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, hip: [260, 420], face: right, mood: happy, hands: {r: [320, 380], l: [310, 390]}, feet: {l: [330, 466], r: [200, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: cup, at: [335, 370], scale: 0.6, steam: true}
+  - {type: line, pts: [[440, 450], [500, 450]], w: 6}
+  - {type: poly, pts: [[450, 450], [455, 410], [485, 410], [490, 450]], fill: ink}
+  - {type: line, pts: [[440, 400], [500, 460]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[500, 400], [440, 460]], w: 9, col: red, smooth: false}

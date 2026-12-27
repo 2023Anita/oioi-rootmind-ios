@@ -1,0 +1,10 @@
+id: graduate
+kind: word
+root: grad
+chain: 一步步走完 → 走到最高一级 → 毕业；毕业生
+idea: 人站在台阶最高一级，戴着方帽举着卷轴
+items:
+  - {type: stairs, at: [300, 380], scale: 2.4, n: 5, step: [34, 20]}
+  - {type: person, hip: [463, 180], face: right, mood: happy, hands: {l: [430, 200], r: [520, 120]}, feet: {l: [450, 260], r: [476, 260]}, scarf: red, scale: 0.75, hat: ink}
+  - {type: scroll, at: [525, 105], scale: 0.4}
+  - {type: star, at: [380, 120], r: 14, col: gold}

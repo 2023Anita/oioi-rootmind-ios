@@ -1,0 +1,15 @@
+id: compliance
+kind: word
+root: ple
+chain: 把要求填满 → 遵守；顺从
+idea: 人在一张清单上逐项打勾，每格都填好了
+items:
+  - {type: paper, at: [330, 290], scale: 2.0, lines: 0}
+  - {type: line, pts: [[260, 200], [275, 215], [300, 185]], w: 4, col: red}
+  - {type: line, pts: [[260, 270], [275, 285], [300, 255]], w: 4, col: red}
+  - {type: line, pts: [[260, 340], [275, 355], [300, 325]], w: 4, col: red}
+  - {type: line, pts: [[320, 205], [400, 205]], w: 3}
+  - {type: line, pts: [[320, 275], [400, 275]], w: 3}
+  - {type: line, pts: [[320, 345], [400, 345]], w: 3}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 30]]}
+  - {type: person, name: p, hip: [110, 385], face: right, mood: happy, scale: 0.8, hands: {r: [220, 300]}, feet: {l: [92, 466], r: [128, 466]}, scarf: red}

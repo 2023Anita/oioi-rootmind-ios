@@ -1,0 +1,7 @@
+id: tilt
+kind: word
+chain: 地球的轴歪着一边转 → 倾斜
+idea: 地球斜着一根红色轴线，旁边太阳照来
+items:
+  - {type: b98_planet_axis, at: [340, 300], scale: 2.0, tilt: 23}
+  - {type: sun, at: [100, 300], scale: 0.8}

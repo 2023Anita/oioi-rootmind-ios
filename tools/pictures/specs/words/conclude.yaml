@@ -1,0 +1,11 @@
+id: conclude
+kind: word
+root: clud
+chain: 完全合上 → 结束；得出结论
+idea: 舞台的幕布从两边合拢，演出结束
+items:
+  - {type: poly, pts: [[60, 140], [540, 140], [540, 160], [60, 160]], fill: red}
+  - {type: curtain, at: [190, 320], scale: 1.6}
+  - {type: curtain, at: [410, 320], scale: 1.6, flip: true}
+  - {type: bold_arrow, pts: [[80, 500], [220, 500]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[520, 500], [380, 500]], width: 12, col: red}

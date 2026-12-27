@@ -1,0 +1,11 @@
+id: assist
+kind: word
+root: sist
+chain: 站在旁边 → 搭把手 → 帮助
+idea: 两个人一起抬一只大箱子，一人在旁边扶着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: box, at: [240, 300], size: [120, 90], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: strain, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [244, 330]}, scarf: red}
+  - {type: person, name: b, hip: [420, 364], face: left, mood: strain, feet: {l: [402.0, 466], r: [438.0, 466]}, hands: {l: [362, 330]}}
+  - {type: bold_arrow, pts: [[300, 260], [300, 170]], width: 14, col: red}

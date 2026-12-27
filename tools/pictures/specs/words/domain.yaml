@@ -1,0 +1,10 @@
+id: domain
+kind: word
+root: dom
+chain: 主人的地盘 → 领域；领地
+idea: 篱笆围起的一块地，插着主人的旗，中间一座房子
+items:
+  - {type: orbit, at: [300, 400], rx: 240, ry: 90, a0: 0, a1: 360, col: red}
+  - {type: house, at: [300, 430]}
+  - {type: flag, at: [460, 300], scale: 0.6}
+  - {type: fence, at: [140, 420], scale: 0.6}

@@ -1,0 +1,11 @@
+id: sickness
+kind: word
+chain: 小船颠来颠去 → 人晕得想吐 → 疾病；恶心
+idea: 小船在大浪上颠簸，船上人扶着船边捂嘴难受
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 4, col: sky}
+  - {type: boat, at: [300, 400], scale: 1.6, sail: false, ang: -10}
+  - {type: person, name: p, hip: [300, 295], face: right, mood: sad, lean: 20, scale: 0.9, hands: {r: [360, 380], l: [330, 230]}, feet: {l: [280.2, 390], r: [319.8, 390]}, scarf: red}
+  - {type: drops, pts: [[360, 220], [385, 250]], scale: 0.2}
+  - {type: line, pts: [[200, 140], [230, 130], [260, 140]], w: 3}
+  - {type: line, pts: [[340, 130], [370, 120], [400, 130]], w: 3}

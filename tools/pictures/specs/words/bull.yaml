@@ -1,0 +1,10 @@
+id: bull
+kind: word
+chain: 头顶尖角、脾气冲的公牛 → 公牛
+idea: 一头壮公牛低头喷着鼻息，前蹄刨地
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 120]]}
+  - {type: ox, at: [280, 380], scale: 2.6, ang: 5}
+  - {type: nose_breath, at: [490, 380], scale: 0.6}
+  - {type: effort, at: [200, 470], r: 30, angles: [-160, -130, -100], len: 14}
+  - {type: effort, at: [420, 250], r: 50, angles: [-120, -80, -40], len: 18, col: red}

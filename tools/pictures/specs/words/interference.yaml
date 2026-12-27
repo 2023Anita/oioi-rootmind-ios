@@ -1,0 +1,14 @@
+id: interference
+kind: word
+root: fer
+chain: 在中间插手 → 杂音盖住了话 → 干扰；干涉
+idea: 两人隔着说话，中间有人敲鼓，鼓声把说话泡打乱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[100, 45], [300, 45], [500, 45]]}
+  - {type: person, hip: [100, 376], face: right, mood: sad, hands: {r: [140, 300], l: [70, 400]}, feet: {l: [70, 482], r: [130, 482]}, scale: 0.85}
+  - {type: person, hip: [500, 376], face: left, mood: sad, hands: {l: [466, 416], r: [534, 416]}, feet: {l: [470, 482], r: [530, 482]}, scale: 0.85}
+  - {type: drum, at: [300, 420], scale: 1.0}
+  - {type: person, hip: [300, 330], face: front, mood: happy, hands: {l: [270, 380], r: [330, 380]}, feet: {l: [260, 466], r: [340, 466]}, scarf: red}
+  - {type: sound, at: [300, 330], ang: -90, span: 120, n: 3, r0: 70, step: 22}
+  - {type: bubble, at: [150, 150], rx: 50, ry: 34, kind: speech, fill: gold, tail: [120, 200]}
+  - {type: line, pts: [[120, 140], [160, 160], [140, 130], [180, 150]], w: 3}

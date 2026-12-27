@@ -1,0 +1,12 @@
+id: consumer
+kind: word
+root: sum
+chain: 把东西全拿去用的人 → 消费者
+idea: 红围巾的人推着装满面包和货物的购物车往前走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 50], [380, 100]]}
+  - {type: cart, at: [300, 330], size: [150, 90]}
+  - {type: bread, at: [360, 320], scale: 0.7}
+  - {type: gift, at: [420, 310], scale: 0.5}
+  - {type: bottle, at: [320, 300], scale: 0.5}
+  - {type: person, name: p, hip: [190, 356], lean: 10, face: right, mood: happy, hands: {r: [300, 330], l: [295, 340]}, feet: {l: [168, 466], r: [212, 466]}, scarf: red}

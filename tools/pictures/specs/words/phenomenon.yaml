@@ -1,0 +1,11 @@
+id: phenomenon
+kind: word
+root: phan
+chain: 显现出来的东西 → 现象
+idea: 雨后天空出现一道彩虹，远处还闪着一道闪电，人抬头看
+items:
+  - {type: rainbow, at: [300, 300], scale: 2.2}
+  - {type: cloud, at: [480, 110], scale: 0.8, dark: true}
+  - {type: bolt, at: [480, 190], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 30]]}
+  - {type: person, name: p, hip: [120, 406], face: right, mood: surprise, scale: 0.6, feet: {l: [107, 466], r: [133, 466]}, scarf: red, look: -20}

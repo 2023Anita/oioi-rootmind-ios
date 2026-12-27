@@ -1,0 +1,10 @@
+id: outlet
+kind: word
+chain: 让东西流出去的口子 → 插座；出口
+idea: 墙上一个插座，插头连着电线插进去，旁边灯亮了
+items:
+  - {type: poly, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], fill: paper}
+  - {type: b97_socket, at: [200, 300], scale: 1.6}
+  - {type: line, pts: [[290, 300], [380, 320], [420, 260], [450, 200]], w: 5}
+  - {type: poly, pts: [[250, 285], [290, 285], [290, 315], [250, 315]], fill: ink}
+  - {type: bulb, at: [460, 150], scale: 0.9, true: true}

@@ -1,0 +1,9 @@
+id: decrease
+kind: word
+root: cre
+chain: 往下长 → 减少
+idea: 柱子一根比一根矮，红箭头往下
+items:
+  - {type: line, pts: [[80, 140], [80, 470], [530, 470]], w: 5}
+  - {type: blocks, at: [110, 470], size: [60, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [1.6, 0], [1.6, 1], [1.6, 2], [3.2, 0], [3.2, 1], [4.8, 0]], cols: [gold]}
+  - {type: bold_arrow, pts: [[180, 160], [480, 380]], width: 16, col: red}

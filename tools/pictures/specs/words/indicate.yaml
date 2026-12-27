@@ -1,0 +1,10 @@
+id: indicate
+kind: word
+root: dict
+chain: 指着说出来 → 表明；指示
+idea: 手指着地图上的一点，红点亮起来
+items:
+  - {type: poly, pts: [[90, 160], [480, 150], [490, 400], [80, 420]], fill: sage}
+  - {type: line, pts: [[120, 370], [250, 300], [350, 320], [450, 200]], w: 3}
+  - {type: ball, at: [350, 320], r: 16, col: red}
+  - {type: hand, at: [420, 420], scale: 0.85, ang: -40, flip: true}

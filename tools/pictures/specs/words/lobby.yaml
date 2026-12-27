@@ -1,0 +1,12 @@
+id: lobby
+kind: word
+chain: 在大厅里拉住官员说情 → 大厅；游说
+idea: 柱子撑起的大厅里，一人凑到穿长袍的官员耳边说话，手里捧着麦苗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pillar, at: [80, 300], scale: 1.8}
+  - {type: pillar, at: [520, 300], scale: 1.8}
+  - {type: person, name: a, hip: [240, 360], lean: 18, face: right, mood: happy, hands: {r: [310, 240], l: [270, 320]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
+  - {type: sprout, at: [275, 300], scale: 0.4, stage: 2}
+  - {type: person, name: b, hip: [370, 360], face: left, mood: think, dress: ink, hands: {l: [340, 380], r: [400, 380]}, feet: {l: [350, 466], r: [390, 466]}}
+  - {type: sound, at: [320, 235], ang: 0, span: 40, n: 2}

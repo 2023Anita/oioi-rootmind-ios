@@ -1,0 +1,12 @@
+id: adapt
+kind: word
+root: apt
+chain: 朝着合适去改 → 修得正好 → 适应；改编
+idea: 人削掉方块多出的角，让它正好放进方孔，红箭头指向孔
+items:
+  - {type: poly, pts: [[330, 380], [530, 380], [530, 470], [330, 470]], fill: ink}
+  - {type: wash, pts: [[390, 380], [470, 380], [470, 440], [390, 440]], col: paper, opacity: 1.0}
+  - {type: box, at: [150, 260], size: [80, 80], depth: 20}
+  - {type: knife, at: [230, 220], scale: 0.6, ang: 40}
+  - {type: bold_arrow, pts: [[260, 300], [400, 350]], width: 16, col: red}
+  - {type: person, name: p, hip: [80, 392], face: right, mood: calm, scale: 0.7, hands: {r: [150, 240]}, feet: {l: [62, 466], r: [98, 466]}, scarf: red}

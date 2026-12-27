@@ -1,0 +1,11 @@
+id: reliability
+kind: word
+root: lig
+chain: 可靠的程度 → 回回都靠得住 → 可靠性
+idea: 一条结实的铁链挂着船锚，三个红勾排开
+items:
+  - {type: chain, at: [300, 200], scale: 1.0, a: [300, 80], b: [300, 300], n: 6}
+  - {type: anchor, at: [300, 370], scale: 1.6}
+  - {type: line, pts: [[452.0, 150], [465.2, 165.6], [491.6, 129.6]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[452.0, 250], [465.2, 265.6], [491.6, 229.6]], w: 8, col: red, smooth: false}
+  - {type: line, pts: [[452.0, 350], [465.2, 365.6], [491.6, 329.6]], w: 8, col: red, smooth: false}

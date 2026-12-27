@@ -1,0 +1,11 @@
+id: defensive
+kind: word
+root: fend
+chain: 挡开的 → 时时防着 → 防御的；戒备的
+idea: 人蹲在盾牌后面只露出眼睛，警惕地往外看
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 45]]}
+  - {type: person, hip: [240, 400], face: right, mood: surprise, hands: {r: [310, 330], l: [300, 350]}, feet: {l: [200, 466], r: [280, 466]}, scarf: red, look: 10, bend: {l_leg: 1, r_leg: 1}}
+  - {type: shield, at: [330, 360], scale: 2.2}
+  - {type: dashes, pts: [[400, 250], [520, 220]], w: 3}
+  - {type: eye_small, at: [520, 200], scale: 0.8}

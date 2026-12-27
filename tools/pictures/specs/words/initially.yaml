@@ -1,0 +1,12 @@
+id: initially
+kind: word
+root: it
+chain: 开头时 → 一开始 → 起初
+idea: 一开始是一颗种子（红圈标出），后来长成大树
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: sprout, at: [130, 440], scale: 0.8, stage: 0, seed: true}
+  - {type: ringshape, at: [130, 430], r: 50, opacity: 0.1}
+  - {type: dashes, pts: [[80, 400], [180, 400], [180, 470], [80, 470], [80, 400]], w: 3, col: red}
+  - {type: bold_arrow, pts: [[210, 400], [320, 400]], width: 14, col: red}
+  - {type: tree, at: [440, 330], scale: 1.6}

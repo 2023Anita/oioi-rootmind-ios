@@ -1,0 +1,15 @@
+id: controversy
+kind: word
+root: vert
+chain: 转向相反立场 → 吵来吵去 → 争议
+idea: 两拨人对着一座水坝争吵，一边点头一边摇头
+items:
+  - {type: poly, pts: [[230, 300], [370, 300], [390, 470], [210, 470]], fill: ink, opacity: 0.4}
+  - {type: water, y: 470, x: [85, 210], rows: 3, col: sky}
+  - {type: person, name: a, hip: [120, 356], face: right, mood: angry, hands: {r: [180, 250]}, feet: {l: [98, 466], r: [142, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: person, name: b, hip: [480, 356], face: left, mood: angry, hands: {l: [420, 250]}, feet: {l: [458, 466], r: [502, 466]}, bend: {l_arm: -1}}
+  - {type: sound, at: [150, 230], ang: -10, span: 40, n: 2, r0: 20, step: 16}
+  - {type: sound, at: [450, 230], ang: 190, span: 40, n: 2, r0: 20, step: 16}
+  - {type: bold_arrow, pts: [[200, 130], [270, 100]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[400, 130], [330, 100]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

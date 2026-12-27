@@ -1,0 +1,14 @@
+id: approve
+kind: word
+root: prob
+chain: 检验通过 → 盖章同意 → 批准；赞成
+idea: 人拿印章在桌上的文件上用力一盖，留下红印
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[260, 380], [500, 380]], w: 7, col: ink}
+  - {type: line, pts: [[276, 382], [276, 468]], w: 5, col: ink}
+  - {type: line, pts: [[484, 382], [484, 468]], w: 5, col: ink}
+  - {type: paper, at: [380, 360], scale: 0.6, ang: -90, lines: 2}
+  - {type: stamp, at: [380, 300], scale: 0.9}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, lean: 10, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [372, 250], l: [364, 262]}, scarf: red}
+  - {type: bold_arrow, pts: [[470, 160], [470, 240]], width: 14, col: red}

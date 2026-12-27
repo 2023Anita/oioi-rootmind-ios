@@ -1,0 +1,14 @@
+id: depart
+kind: word
+root: part
+chain: 分开离去 → 离开
+idea: 火车离开站台，站台上的人挥手
+items:
+  - {type: line, pts: [[40, 440], [560, 440]], w: 4}
+  - {type: poly, pts: [[280, 300], [520, 300], [520, 420], [280, 420]], fill: red, opacity: 0.5}
+  - {type: line, pts: [[280, 300], [520, 300], [520, 420], [280, 420], [280, 300]], w: 4, smooth: false}
+  - {type: wheel, at: [330, 430], scale: 0.4}
+  - {type: wheel, at: [470, 430], scale: 0.4}
+  - {type: person, name: p, hip: [130, 355], face: right, mood: sad, scale: 0.8, hands: {r: [190, 280]}, feet: {l: [112, 436], r: [148, 436]}, scarf: red}
+  - {type: arrow, pts: [[420, 220], [540, 220]], col: red, w: 5}
+  - {type: motion, at: [260, 360], ang: 180, n: 3, len: 30, gap: 14}

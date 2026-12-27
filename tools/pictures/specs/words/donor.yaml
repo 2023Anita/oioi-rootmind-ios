@@ -1,0 +1,10 @@
+id: donor
+kind: word
+root: don
+chain: 给出东西的人 → 捐赠者
+idea: 红围巾的人捧出一颗心送给需要的人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: happy, hands: {r: [280, 300], l: [270, 310]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
+  - {type: heart, at: [300, 290], r: 30}
+  - {type: person, name: p, hip: [440, 375], face: left, mood: sad, scale: 0.85, hands: {l: [360, 320]}, feet: {l: [418, 466], r: [462, 466]}}

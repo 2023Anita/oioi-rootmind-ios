@@ -1,0 +1,11 @@
+id: liquid
+kind: word
+chain: 会流动，倒进啥就成啥形 → 液体
+idea: 壶里的水倒出来，一股流进方杯，一股流进圆碗，各成其形
+items:
+  - {type: jug, at: [200, 150], scale: 1.0, ang: 60, level: 0.5}
+  - {type: line, pts: [[260, 180], [300, 250], [300, 300]], w: 6, col: sky}
+  - {type: b97_glass, at: [300, 370], scale: 1.2, level: 0.6}
+  - {type: bowl, at: [460, 420], scale: 1.0}
+  - {type: wash, pts: [[420, 405], [500, 405], [490, 425], [430, 425]], col: sky, opacity: 0.8}
+  - {type: drops, pts: [[400, 330], [430, 360]], scale: 0.2}

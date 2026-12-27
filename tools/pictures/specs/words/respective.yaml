@@ -1,0 +1,16 @@
+id: respective
+kind: word
+root: spect
+chain: 回头各看各的 → 各自的
+idea: 三座房子，各配一把自己的钥匙，红箭头一一对应
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [110, 470], scale: 0.7}
+  - {type: house, at: [300, 470], scale: 0.7}
+  - {type: house, at: [490, 470], scale: 0.7}
+  - {type: key, at: [110, 160], scale: 0.6, col: red}
+  - {type: key, at: [300, 160], scale: 0.6, col: gold}
+  - {type: key, at: [490, 160], scale: 0.6, col: sky}
+  - {type: arrow, pts: [[110, 200], [110, 290]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 200], [300, 290]], col: red, w: 5}
+  - {type: arrow, pts: [[490, 200], [490, 290]], col: red, w: 5}

@@ -1,0 +1,9 @@
+id: landmark
+kind: word
+chain: 一眼就认出这是哪儿 → 地标；里程碑
+idea: 一座古老的石拱桥，上方一个红色定位标插着，地图在旁边
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 3, col: sky}
+  - {type: bridge, at: [300, 340], scale: 3.0}
+  - {type: pin, at: [300, 150], scale: 1.0}
+  - {type: paper, at: [100, 120], scale: 0.6, ang: -10}

@@ -1,0 +1,14 @@
+id: entail
+kind: word
+chain: 想当医生就得连着啃这一串 → 需要；牵涉
+idea: 人想走进医院，身后一条链子连着厚厚一摞书和好几页月历
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [480, 470], scale: 1.0}
+  - {type: poly, pts: [[468, 340], [492, 340], [492, 352], [504, 352], [504, 376], [492, 376], [492, 388], [468, 388], [468, 376], [456, 376], [456, 352], [468, 352]], fill: red}
+  - {type: person, name: p, hip: [340, 360], face: right, mood: strain, hands: {r: [400, 320], l: [300, 380]}, feet: {l: [310, 466], r: [370, 466]}, scarf: red}
+  - {type: chain, a: [300, 385], b: [180, 400], n: 5}
+  - {type: book, at: [120, 430], scale: 0.7}
+  - {type: book, at: [120, 400], scale: 0.7}
+  - {type: book, at: [120, 370], scale: 0.7}
+  - {type: b97_calendar, at: [130, 230], scale: 0.9, mark: [0, 5, 10]}

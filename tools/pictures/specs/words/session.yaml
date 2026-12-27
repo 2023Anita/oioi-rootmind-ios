@@ -1,0 +1,16 @@
+id: session
+kind: word
+root: sed
+chain: 大家坐下开会 → 会议；一段时间
+idea: 几个人围着桌子坐着开会，墙上挂着钟
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: c, hip: [300, 385], face: right, mood: happy, scale: 0.8, feet: {l: [285.6, 466], r: [314.4, 466]}}
+  - {type: line, pts: [[200, 380], [400, 380]], w: 7, col: ink}
+  - {type: line, pts: [[216, 382], [216, 468]], w: 5, col: ink}
+  - {type: line, pts: [[384, 382], [384, 468]], w: 5, col: ink}
+  - {type: clock, at: [300, 140], scale: 0.6}
+  - {type: chair, at: [130, 420], scale: 1.0}
+  - {type: person, name: a, hip: [136, 410], face: right, mood: calm, feet: {l: [194, 466], r: [210, 466]}, hands: {r: [210, 370]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: chair, at: [470, 420], scale: 1.0, flip: true}
+  - {type: person, name: b, hip: [464, 410], face: left, mood: think, feet: {l: [406, 466], r: [390, 466]}, hands: {l: [390, 370]}, bend: {l_leg: -1, r_leg: -1}}

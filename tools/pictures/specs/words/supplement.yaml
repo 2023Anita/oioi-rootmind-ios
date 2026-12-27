@@ -1,0 +1,10 @@
+id: supplement
+kind: word
+root: ple
+chain: 从下面填满 → 补充
+idea: 杯子里水不够，从下面接了一根管子往上补满
+items:
+  - {type: jug, at: [300, 280], scale: 1.6, level: 0.8}
+  - {type: line, pts: [[300, 420], [300, 480], [450, 480]], w: 8, col: sky}
+  - {type: arrow, pts: [[450, 470], [330, 430]], col: red, w: 5}
+  - {type: bottle, at: [480, 430], scale: 0.6}

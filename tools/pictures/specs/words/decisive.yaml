@@ -1,0 +1,11 @@
+id: decisive
+kind: word
+root: cis
+chain: 一刀砍下去 → 决定性的；果断的
+idea: 斧头一下把绳子砍断，两端弹开
+items:
+  - {type: rope, pts: [[60, 300], [270, 300]], thick: 8}
+  - {type: rope, pts: [[330, 300], [540, 300]], thick: 8}
+  - {type: axe, at: [300, 200], scale: 1.4}
+  - {type: effort, at: [300, 300], r: 30, angles: [-160, -20, 160, 20], len: 16, col: red}
+  - {type: bold_arrow, pts: [[400, 130], [330, 240]], width: 14, col: red}

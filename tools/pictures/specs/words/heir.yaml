@@ -1,0 +1,11 @@
+id: heir
+kind: word
+root: hered
+chain: 继承人 → 接位的人
+idea: 一只手把王冠戴到年轻人头上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [266, 400], r: [334, 400]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: crown, at: '@p.head+[0,-60]', scale: 0.8}
+  - {type: hand, at: [300, 120], scale: 0.9, ang: 180}
+  - {type: dashes, pts: ['@p.head+[0,-40]', '@p.head+[0,-24]'], w: 3, head: 12, col: red}

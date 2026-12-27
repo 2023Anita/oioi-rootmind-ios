@@ -1,0 +1,11 @@
+id: intensity
+kind: word
+root: tend
+chain: 绷得多紧 → 强烈的程度 → 强度
+idea: 三根温度计一根比一根高，最后一根红到顶
+items:
+  - {type: thermometer, at: [160, 320], scale: 1.3, level: 0.3}
+  - {type: thermometer, at: [300, 320], scale: 1.3, level: 0.6}
+  - {type: thermometer, at: [440, 320], scale: 1.3, level: 0.95}
+  - {type: effort, at: [440, 200], r: 40, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: arrow, pts: [[100, 480], [500, 480]], col: red, w: 5}

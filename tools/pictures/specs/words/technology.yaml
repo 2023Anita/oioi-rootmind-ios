@@ -1,0 +1,13 @@
+id: technology
+kind: word
+root: techn
+chain: 手艺的学问 → 机器与工具 → 技术；科技
+idea: 齿轮带动亮着的灯泡，农人看着手里的平板，上面有一滴水
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: gear, at: [330, 300], scale: 1.4}
+  - {type: gear, at: [430, 380], scale: 0.9, col: red, teeth: 8}
+  - {type: bulb, at: [450, 160], scale: 0.9, 'on': true}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: happy, hands: {r: [210, 300], l: [200, 310]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: tablet, at: [220, 290], scale: 0.5}
+  - {type: drop, at: [220, 290], scale: 0.25}

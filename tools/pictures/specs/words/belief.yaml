@@ -1,0 +1,10 @@
+id: belief
+kind: word
+chain: 心里认定是真的 → 信念；信仰
+idea: 古人站在平平的大地边缘，深信地是平的
+items:
+  - {type: poly, pts: [[60, 360], [440, 360], [440, 380], [60, 380]], fill: gold, opacity: 0.7}
+  - {type: person, name: p, hip: [380, 269], face: right, mood: happy, scale: 0.8, feet: {l: [362, 356], r: [398, 356]}, scarf: red}
+  - {type: bubble, at: [250, 160], rx: 110, ry: 70, kind: thought, tail: [360, 240], fill: gold}
+  - {type: poly, pts: [[170, 160], [330, 160], [330, 172], [170, 172]], fill: gold}
+  - {type: dashes, pts: [[440, 380], [450, 480]], w: 3, head: 12}

@@ -1,0 +1,11 @@
+id: enthusiastic
+kind: word
+chain: 争着举手、跳起来 → 热情的
+idea: 几个学生争先恐后高举手臂，有人兴奋得跳起来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [140, 380], scale: 0.8, face: right, mood: happy, hands: {r: [170, 240], l: [120, 260]}, feet: {l: [120, 468], r: [160, 468]}}
+  - {type: person, name: b, hip: [300, 330], scale: 0.8, face: front, mood: happy, hands: {l: [260, 200], r: [340, 200]}, feet: {l: [280, 420], r: [320, 410]}, scarf: red}
+  - {type: person, name: c, hip: [460, 380], scale: 0.8, face: left, mood: happy, hands: {l: [440, 240], r: [490, 330]}, feet: {l: [440, 468], r: [480, 468]}}
+  - {type: effort, at: [300, 170], r: 40, angles: [-150, -90, -30], len: 16, col: red}
+  - {type: motion, at: [300, 450], ang: 90, n: 3, len: 20, gap: 14}

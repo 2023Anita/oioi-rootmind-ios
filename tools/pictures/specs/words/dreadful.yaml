@@ -1,0 +1,12 @@
+id: dreadful
+kind: word
+chain: 黑烟压着挤破的小屋 → 可怕的；糟糕的
+idea: 工厂大烟囱冒出浓黑烟雾，底下挤着矮破的小屋，人愁眉苦脸
+items:
+  - {type: cloud, at: [300, 100], scale: 2.2, dark: true}
+  - {type: factory, at: [430, 320], scale: 1.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [100, 470], scale: 0.6, ang: -5}
+  - {type: house, at: [190, 470], scale: 0.6, ang: 4}
+  - {type: house, at: [280, 470], scale: 0.6}
+  - {type: person, name: p, hip: [500, 410], scale: 0.55, face: left, mood: sad, hands: {l: [480, 420], r: [520, 420]}, feet: {l: [490, 468], r: [510, 468]}}

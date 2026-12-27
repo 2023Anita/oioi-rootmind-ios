@@ -1,0 +1,12 @@
+id: issue
+kind: word
+chain: 大家围着要解决的事 → 问题；议题
+idea: 城市里人们围着一个只滴出几滴水的水龙头发愁
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
+  - {type: city, at: [300, 180], scale: 0.8}
+  - {type: line, pts: [[300, 470], [300, 330], [340, 330]], w: 6}
+  - {type: drops, pts: [[340, 360]], scale: 0.3}
+  - {type: person, name: a, hip: [170, 356], face: right, mood: think, feet: {l: [148, 466], r: [192, 466]}}
+  - {type: person, name: b, hip: [440, 356], face: left, mood: think, feet: {l: [418, 466], r: [462, 466]}, scarf: red}
+  - {type: bowl, at: [340, 450], scale: 0.6}

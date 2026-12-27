@@ -1,0 +1,11 @@
+id: prosecutor
+kind: word
+chain: 在法庭上指控被告的人 → 检察官；公诉人
+idea: 法庭里一人站着指向被告，手里举着证据照片，法官敲槌
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: angry, hands: {r: [280, 260], l: [150, 300]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: paper, at: [130, 280], scale: 0.6}
+  - {type: person, name: d, hip: [450, 380], face: left, mood: sad, scale: 0.8, feet: {l: [435, 466], r: [465, 466]}}
+  - {type: gavel, at: [460, 140], scale: 0.9}
+  - {type: dashes, pts: [[290, 255], [390, 260]], w: 3, head: 12, col: red}

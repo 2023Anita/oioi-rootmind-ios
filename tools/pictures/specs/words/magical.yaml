@@ -1,0 +1,12 @@
+id: magical
+kind: word
+chain: 夜空里飘着彩色光带 → 神奇的；有魔力的
+idea: 雪山上空的夜空中，绿色和蓝色的极光像丝带一样飘
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.2}
+  - {type: wash, pts: [[40, 220], [200, 120], [360, 200], [560, 100], [560, 160], [360, 260], [200, 180], [40, 280]], col: sage, opacity: 0.6}
+  - {type: wash, pts: [[80, 160], [260, 80], [420, 140], [560, 60], [560, 90], [420, 170], [260, 110], [80, 190]], col: sky, opacity: 0.5}
+  - {type: mountain, at: [200, 460], scale: 1.4}
+  - {type: mountain, at: [430, 450], scale: 1.6}
+  - {type: person, name: p, hip: [300, 476], face: right, mood: surprise, scale: 0.6, hands: {l: [270, 440], r: [330, 440]}, feet: {l: [286.8, 540], r: [313.2, 540]}, scarf: red}
+  - {type: star_sky, pts: [[120, 330], [480, 300]]}

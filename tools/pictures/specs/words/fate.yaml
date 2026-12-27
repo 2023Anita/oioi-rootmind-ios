@@ -1,0 +1,10 @@
+id: fate
+kind: word
+root: fa
+chain: 神说定的事 → 早就注定 → 命运
+idea: 一条路被画好的虚线一直延伸到远处的星星，人只能沿着走
+items:
+  - {type: path, near: [140, 460, 590], far: [300, 200], center: false}
+  - {type: dashes, pts: [[300, 560], [300, 230]], w: 3, head: 12, col: red}
+  - {type: star, at: [300, 150], r: 26, col: gold}
+  - {type: person, hip: [300, 470], face: back, mood: calm, hands: {l: [280, 500], r: [320, 500]}, feet: {l: [290, 534], r: [310, 534]}, scarf: red, scale: 0.6}

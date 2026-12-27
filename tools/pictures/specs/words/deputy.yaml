@@ -1,0 +1,12 @@
+id: deputy
+kind: word
+root: put
+chain: 被指派的人 → 副手；代理人
+idea: 戴王冠的人把一面小旗交给身边的副手
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [400, 40]]}
+  - {type: person, name: k, hip: [180, 364], face: right, mood: calm, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [290, 300]}}
+  - {type: crown, at: [180, 220], scale: 0.6}
+  - {type: person, name: d, hip: [400, 380], face: left, mood: happy, scale: 0.85, feet: {l: [384.7, 466], r: [415.3, 466]}, hands: {l: [310, 300]}, scarf: red}
+  - {type: flag, at: [300, 260], scale: 0.6}
+  - {type: bold_arrow, pts: [[220, 140], [380, 140]], width: 16, col: red}

@@ -1,0 +1,9 @@
+id: weird
+kind: word
+chain: 树倒着长在半空 → 不合常理 → 古怪的
+idea: 一棵树头朝下悬在空中，树下的人瞪大眼睛歪着头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: tree, at: [380, 220], scale: 1.6, ang: 180}
+  - {type: person, name: p, hip: [180, 360], face: right, look: -30, mood: surprise, hands: {r: [230, 250], l: [150, 380]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: bubble, at: [180, 120], rx: 40, ry: 30, kind: thought, tail: [180, 200]}

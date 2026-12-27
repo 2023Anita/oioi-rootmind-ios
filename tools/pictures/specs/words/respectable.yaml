@@ -1,0 +1,13 @@
+id: respectable
+kind: word
+root: spect
+chain: 值得回头看 → 可敬的；体面的
+idea: 胸前挂着奖章的老人走过，旁边的人都回头敬重地看着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: o, hip: [380, 364], face: right, mood: happy, feet: {l: [362.0, 466], r: [398.0, 466]}, hands: {r: [440, 330]}, beard: true}
+  - {type: coin_face, at: [380, 290], scale: 0.4}
+  - {type: person, name: a, hip: [150, 364], face: right, mood: happy, feet: {l: [132.0, 466], r: [168.0, 466]}, scarf: red}
+  - {type: person, name: b, hip: [240, 385], face: right, mood: happy, scale: 0.8, feet: {l: [225.6, 466], r: [254.4, 466]}}
+  - {type: dashes, pts: [[180, 220], [340, 240]], w: 3, col: red, head: 14}
+  - {type: star, at: [380, 150], r: 18, col: gold}

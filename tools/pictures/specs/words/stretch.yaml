@@ -1,0 +1,9 @@
+id: stretch
+kind: word
+chain: 两臂伸开、身子拉长 → 伸展；延伸
+idea: 人踮着脚双臂向两边尽量伸展，左右两个箭头往外
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 346], face: front, mood: happy, hands: {l: [200, 230], r: [400, 230]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[180, 230], [70, 230]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[420, 230], [530, 230]], width: 16, col: red}

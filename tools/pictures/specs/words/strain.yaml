@@ -1,0 +1,11 @@
+id: strain
+kind: word
+root: strict
+chain: 绳子拉紧 → 用力过度 → 拉伤；压力；品系
+idea: 两边的人使劲拔河，中间的绳子绷得快要断了
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, name: a, hip: [120, 364], face: right, mood: strain, lean: -30, feet: {l: [80, 466], r: [160, 466]}, hands: {r: [190, 330], l: [184, 340]}}
+  - {type: person, name: p, hip: [480, 364], face: left, mood: strain, lean: 30, feet: {l: [520, 466], r: [440, 466]}, hands: {l: [410, 330], r: [416, 340]}, scarf: red}
+  - {type: rope, pts: [[190, 330], [410, 330]], thick: 6}
+  - {type: effort, at: [300, 330], r: 30, angles: [-90, 90], len: 14, col: red}

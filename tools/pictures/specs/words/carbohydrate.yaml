@@ -1,0 +1,11 @@
+id: carbohydrate
+kind: word
+root: carb
+chain: 炭加水 → 碳水化合物
+idea: 一小堆炭和一滴水，两支红箭头合进一块面包
+items:
+  - {type: pile, at: [130, 230], rows: 2, r: 14, col: ink}
+  - {type: drop, at: [470, 200], scale: 0.8}
+  - {type: bold_arrow, pts: [[180, 270], [260, 340]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[430, 260], [340, 340]], width: 14, col: red}
+  - {type: bread, at: [300, 420], scale: 1.6}

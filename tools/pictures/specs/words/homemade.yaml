@@ -1,0 +1,13 @@
+id: homemade
+kind: word
+chain: 在自家厨房亲手做的 → 自制的
+idea: 人从家里的烤炉取出刚烤好的面包，桌上还有一罐自制果酱
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 470], [60, 150], [540, 150], [540, 470]], w: 4, smooth: false}
+  - {type: poly, pts: [[380, 300], [520, 300], [520, 466], [380, 466]], fill: ink, opacity: 0.3}
+  - {type: fire, at: [450, 420], scale: 0.4, logs: false}
+  - {type: person, name: p, hip: [260, 360], face: right, mood: happy, hands: {r: [350, 330], l: [342, 338]}, feet: {l: [238.0, 466], r: [282.0, 466]}, scarf: red}
+  - {type: bread, at: [330, 320], scale: 0.6}
+  - {type: b98_jar, at: [130, 420], scale: 0.8}
+  - {type: line, pts: [[300, 280], [290, 250], [305, 220]], w: 3, col: sky}

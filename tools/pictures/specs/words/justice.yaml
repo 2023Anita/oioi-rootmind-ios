@@ -1,0 +1,10 @@
+id: justice
+kind: word
+root: jus
+chain: 合乎法 → 公正的判决 → 正义；司法
+idea: 天平两边平衡，法槌落下，旁边一道光
+items:
+  - {type: scale, at: [240, 170], arm: 120, tilt: 0, height: 280, left: {type: ball, r: 22, col: gold, 'off': [0, -18]}, right: {type: ball, r: 22, col: gold, 'off': [0, -18]}}
+  - {type: box, at: [380, 420], size: [130, 30], depth: 14, faces: {front: gold, top: gold}}
+  - {type: gavel, at: [450, 340], scale: 1.2, ang: -30}
+  - {type: star, at: [440, 140], r: 20, col: gold}

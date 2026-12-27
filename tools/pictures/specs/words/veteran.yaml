@@ -1,0 +1,11 @@
+id: veteran
+kind: word
+chain: 戴着勋章拄拐的老兵 → 老兵；老手
+idea: 戴头盔的老人胸前别着星形勋章，拄着拐杖站立
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [280, 360], lean: 5, face: right, mood: calm, beard: true, hands: {r: [350, 340]}, feet: {l: [255, 466], r: [310, 466]}, scarf: red}
+  - {type: helmet, at: [287, 222], scale: 0.7}
+  - {type: cane, at: [352, 340], to: [360, 468]}
+  - {type: star, at: [300, 300], r: 12, col: gold}
+  - {type: flag, at: [470, 300], scale: 1.0}

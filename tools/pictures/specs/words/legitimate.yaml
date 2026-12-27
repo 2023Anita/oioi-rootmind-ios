@@ -1,0 +1,11 @@
+id: legitimate
+kind: word
+root: leg
+chain: 合乎法律的 → 名正言顺 → 合法的；正当的
+idea: 一张盖着红印的文件，旁边两人握手，红勾
+items:
+  - {type: paper, at: [180, 260], scale: 1.6, lines: 3, seal: true}
+  - {type: line, pts: [[150.0, 120], [172.0, 146.0], [216.0, 86.0]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[320, 45], [470, 45]]}
+  - {type: person, hip: [320, 376], face: right, mood: happy, hands: {r: [395, 330], l: [300, 400]}, feet: {l: [290, 482], r: [350, 482]}, scarf: red, scale: 0.85}
+  - {type: person, hip: [470, 376], face: left, mood: happy, hands: {l: [395, 330], r: [500, 400]}, feet: {l: [440, 482], r: [500, 482]}, scale: 0.85}

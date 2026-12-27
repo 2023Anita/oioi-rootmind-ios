@@ -1,0 +1,12 @@
+id: prosperity
+kind: word
+root: sper
+chain: 向前有希望 → 繁荣
+idea: 太阳下的小城，树上结满果子，钱币堆起来，人们笑着
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: sun, at: [470, 100], scale: 0.8}
+  - {type: city, at: [270, 330], scale: 1.2}
+  - {type: tree, at: [480, 380], scale: 0.8, fruit: [[-20, -30], [20, -20], [0, -50]]}
+  - {type: coin, at: [120, 450], scale: 0.6, stack: 4}
+  - {type: crowd, at: [300, 436], scale: 0.8, n: 3, rows: 1, gap: 60, happy: true}

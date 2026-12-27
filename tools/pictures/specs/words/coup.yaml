@@ -1,0 +1,12 @@
+id: coup
+kind: word
+chain: 军队突然冲进王宫 → 夺走王权 → 政变
+idea: 戴头盔的士兵在城堡上插上新旗，王冠从城头滚落
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [300, 380], scale: 2.0}
+  - {type: person, name: p, hip: [240, 160], scale: 0.7, face: right, mood: shout, hands: {r: [290, 100], l: [270, 110]}, feet: {l: [225, 235], r: [255, 235]}, scarf: red}
+  - {type: helmet, at: '@p.head+[0,-10]', scale: 0.4}
+  - {type: flag, at: [320, 90], scale: 0.6}
+  - {type: crown, at: [470, 300], scale: 0.5, ang: 60}
+  - {type: dashes, pts: [[400, 180], [460, 230], [470, 280]], w: 3, head: 12}

@@ -1,0 +1,9 @@
+id: elderly
+kind: word
+chain: 拄拐杖、弯着背的老人 → 年老的
+idea: 白胡子的老人弯着背拄着拐杖慢慢走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [280, 360], lean: 22, curve: 14, face: right, mood: calm, beard: true, hands: {r: [360, 330]}, feet: {l: [250, 466], r: [310, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: cane, at: [362, 330], to: [380, 468]}
+  - {type: footprints, pts: [[80, 480], [200, 480]], n: 3, scale: 0.4}

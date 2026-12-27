@@ -1,0 +1,12 @@
+id: apply
+kind: word
+root: plic
+chain: 折过去贴上 → 应用；申请；涂
+idea: 一只手把一张折好的贴纸往墙上一贴，红箭头指向墙
+items:
+  - {type: poly, pts: [[400, 80], [560, 80], [560, 520], [400, 520]], fill: gold, opacity: 0.3}
+  - {type: poly, pts: [[228, 212], [300, 212], [300, 388], [228, 388]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[300, 212], [300, 388], [332, 372], [337, 196]], fill: red, opacity: 0.45}
+  - {type: dashes, pts: [[300, 206], [300, 394]], w: 3, col: red}
+  - {type: hand, at: [200, 330], scale: 1.0, ang: 80}
+  - {type: arrow, pts: [[350, 180], [400, 200]], col: red, w: 5}

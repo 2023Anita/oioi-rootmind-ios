@@ -1,0 +1,11 @@
+id: rage
+kind: word
+chain: 火越烧越猛 → 停不下来 → 狂怒；肆虐
+idea: 山坡上大火连成一片往前烧，浓烟翻滚
+items:
+  - {type: poly, pts: [[40, 470], [200, 330], [380, 380], [560, 300], [560, 560], [40, 560]], fill: gold}
+  - {type: fire, at: [180, 330], scale: 1.6}
+  - {type: fire, at: [330, 360], scale: 1.3}
+  - {type: fire, at: [470, 300], scale: 1.5}
+  - {type: cloud, at: [300, 140], scale: 1.6, dark: true}
+  - {type: bold_arrow, pts: [[100, 500], [300, 480], [500, 460]], width: 16, col: red}

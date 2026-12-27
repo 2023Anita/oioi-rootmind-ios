@@ -1,0 +1,11 @@
+id: primitive
+kind: word
+root: prim
+chain: 最早最初的 → 原始的
+idea: 围着火堆的人手拿长矛，身后一座小帐篷
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 60], [380, 40]]}
+  - {type: tent, at: [160, 400]}
+  - {type: fire, at: [290, 430], scale: 0.8}
+  - {type: person, name: p, hip: [400, 364], face: left, mood: calm, feet: {l: [382.0, 466], r: [418.0, 466]}, hands: {r: [450, 200], l: [360, 340]}, scarf: red}
+  - {type: spear, at: [450, 300], scale: 1.1, ang: -80}

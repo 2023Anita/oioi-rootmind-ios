@@ -1,0 +1,7 @@
+id: fountain
+kind: word
+chain: 水从池中央往上喷 → 喷泉；源泉
+idea: 广场上一座圆形喷泉，水柱往上喷又落回池里
+items:
+  - {type: ground, y: 500, x: [40, 560]}
+  - {type: b98_fountain, at: [300, 400], scale: 2.4}

@@ -1,0 +1,14 @@
+id: temptation
+kind: word
+root: tempt
+chain: 一直试探你的东西 → 诱惑
+idea: 孩子盯着柜台边的一碗糖果伸手，大人把他往回拉
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 80]]}
+  - {type: line, pts: [[340, 350], [520, 350]], w: 6}
+  - {type: line, pts: [[360, 352], [360, 466]], w: 4}
+  - {type: line, pts: [[500, 352], [500, 466]], w: 4}
+  - {type: bowl, at: [420, 330], scale: 0.8, food: true}
+  - {type: person, name: c, hip: [300, 396], lean: 20, face: right, mood: happy, scale: 0.65, hands: {r: [370, 340]}, feet: {l: [286, 466], r: [314, 466]}}
+  - {type: person, name: m, hip: [160, 356], lean: -10, face: right, mood: strain, hands: {r: [270, 400]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
+  - {type: arrow, pts: [[280, 300], [220, 300]], col: red, w: 5}

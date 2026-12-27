@@ -1,0 +1,13 @@
+id: canvas
+kind: word
+chain: 结实的粗布 → 绷起来作画、做帆 → 帆布；画布
+idea: 画架上绷着一块空白粗布，旁边一卷布和一艘张着帆的小船
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[210, 350], [170, 470]], w: 5}
+  - {type: line, pts: [[350, 350], [390, 470]], w: 5}
+  - {type: line, pts: [[280, 350], [280, 470]], w: 5}
+  - {type: poly, pts: [[176, 196], [384, 196], [384, 356], [176, 356]], fill: paper}
+  - {type: line, pts: [[176, 196], [384, 196], [384, 356], [176, 356], [176, 196]], w: 5, smooth: false}
+  - {type: log, at: [140, 440], scale: 0.7, col: paper}
+  - {type: boat, at: [470, 380], scale: 0.9}

@@ -1,0 +1,10 @@
+id: giant
+kind: word
+root: gigant
+chain: 巨人 → 巨大的
+idea: 一个巨人弯腰看着脚边很小的人和小房子
+items:
+  - {type: ground, y: 500, x: [40, 560], shadows: []}
+  - {type: person, hip: [220, 330], face: right, mood: happy, hands: {l: [160, 380], r: [300, 380]}, feet: {l: [170, 496], r: [270, 496]}, scarf: red, scale: 1.6}
+  - {type: house, at: [440, 500], scale: 0.6}
+  - {type: person, hip: [370, 456], face: left, mood: surprise, hands: {l: [336, 496], r: [404, 496]}, feet: {l: [365, 498], r: [375, 498]}, scale: 0.4}

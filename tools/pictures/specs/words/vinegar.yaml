@@ -1,0 +1,10 @@
+id: vinegar
+kind: word
+chain: 一口酸得直皱眉 → 醋
+idea: 醋瓶倒在小碟里，人尝一口皱着眉
+items:
+  - {type: jug, at: [430, 300], ang: 40, level: 0.5}
+  - {type: bowl, at: [380, 430], food: false}
+  - {type: drops, pts: [[390, 380], [395, 400]], scale: 0.25, col: gold}
+  - {type: profile_head, at: [150, 290], scale: 1.0}
+  - {type: effort, at: [150, 230], r: 90, angles: [-110, -80, -50], len: 14}

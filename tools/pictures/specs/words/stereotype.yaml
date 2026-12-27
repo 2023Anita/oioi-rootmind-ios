@@ -1,0 +1,12 @@
+id: stereotype
+kind: word
+root: typ
+chain: 铁板印死的模子 → 一模一样 → 刻板印象
+idea: 一块铁印板把几个不一样的人都印成同一个形状
+items:
+  - {type: poly, pts: [[150, 100], [450, 100], [450, 160], [150, 160]], fill: ink, opacity: 0.5}
+  - {type: bold_arrow, pts: [[300, 170], [300, 240]], width: 18, col: red}
+  - {type: person, name: a, hip: [150, 390], face: right, mood: sad, scale: 0.7, feet: {l: [135, 466], r: [165, 466]}, hat: gold}
+  - {type: person, name: b, hip: [300, 390], face: right, mood: sad, scale: 0.7, feet: {l: [285, 466], r: [315, 466]}, hat: gold}
+  - {type: person, name: c, hip: [450, 390], face: right, mood: sad, scale: 0.7, feet: {l: [435, 466], r: [465, 466]}, hat: gold}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

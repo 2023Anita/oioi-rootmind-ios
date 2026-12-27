@@ -1,0 +1,14 @@
+id: narrative
+kind: word
+chain: 一格格连起来讲的故事 → 叙述；叙事的
+idea: 三格连环画：种子、长成小苗、长成大树，箭头相连
+items:
+  - {type: poly, pts: [[60, 200], [190, 200], [190, 400], [60, 400]], fill: paper}
+  - {type: poly, pts: [[235, 200], [365, 200], [365, 400], [235, 400]], fill: paper}
+  - {type: poly, pts: [[410, 200], [540, 200], [540, 400], [410, 400]], fill: paper}
+  - {type: sprout, at: [125, 340], scale: 0.6, stage: 0, seed: true}
+  - {type: sprout, at: [300, 330], scale: 0.7, stage: 2}
+  - {type: tree, at: [475, 320], scale: 0.6}
+  - {type: arrow, pts: [[195, 300], [230, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[370, 300], [405, 300]], col: red, w: 5}
+  - {type: book, at: [300, 500], scale: 0.6}

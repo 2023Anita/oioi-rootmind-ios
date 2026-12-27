@@ -1,0 +1,12 @@
+id: rip
+kind: word
+chain: 两手往两边一扯 → 纸裂成两半 → 撕裂
+idea: 两只手抓着一张纸向两边扯，中间裂出锯齿口
+items:
+  - {type: poly, pts: [[140, 180], [290, 180], [270, 230], [300, 280], [265, 330], [295, 380], [280, 430], [140, 430]], fill: paper}
+  - {type: poly, pts: [[330, 170], [470, 170], [470, 420], [320, 420], [335, 370], [305, 320], [340, 270], [310, 220]], fill: paper}
+  - {type: hand, at: [130, 300], scale: 1.1, ang: 80, curl: 0.6}
+  - {type: hand, at: [480, 300], scale: 1.1, ang: -80, flip: true, curl: 0.6}
+  - {type: bold_arrow, pts: [[200, 500], [80, 500]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[400, 500], [520, 500]], width: 16, col: red}
+  - {type: effort, at: [300, 300], r: 30, angles: [-90, 90], len: 20, col: red}

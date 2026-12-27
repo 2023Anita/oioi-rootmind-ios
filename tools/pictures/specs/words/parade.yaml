@@ -1,0 +1,14 @@
+id: parade
+kind: word
+root: par
+chain: 准备好排队 → 游行；炫耀
+idea: 一队人排成一行，举着旗、打着鼓往前走
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [120, 364], face: right, mood: happy, hands: {r: [160, 250]}, feet: {l: [98, 466], r: [142, 466]}, scarf: red}
+  - {type: flag, at: [160, 214], scale: 0.9}
+  - {type: person, name: a, hip: [260, 364], face: right, mood: happy, hands: {r: [310, 350]}, feet: {l: [238, 466], r: [282, 466]}}
+  - {type: drum, at: [310, 370], scale: 0.5}
+  - {type: person, name: b, hip: [400, 364], face: right, mood: happy, hands: {r: [440, 240]}, feet: {l: [378, 466], r: [422, 466]}}
+  - {type: trumpet, at: [470, 230], scale: 0.6}
+  - {type: arrow, pts: [[450, 120], [550, 120]], col: red, w: 5}

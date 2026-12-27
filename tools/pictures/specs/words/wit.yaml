@@ -1,0 +1,12 @@
+id: wit
+kind: word
+root: wit
+chain: 脑子里知道得多 → 机智 → 风趣
+idea: 猫头鹰站在书上眨眼说笑，旁边的人笑弯了腰
+items:
+  - {type: book, at: [200, 430]}
+  - {type: owl, at: [200, 340], scale: 1.5}
+  - {type: bubble, at: [330, 170], rx: 70, ry: 46, kind: speech, tail: [250, 260], fill: gold, dots: [[310, 170], [350, 170]]}
+  - {type: person, name: p, hip: [450, 356], lean: -15, face: left, mood: happy, feet: {l: [428, 466], r: [472, 466]}, scarf: red}
+  - {type: sound, at: [440, 230], ang: -70, span: 40, n: 2, r0: 16, step: 14}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[450, 40]]}

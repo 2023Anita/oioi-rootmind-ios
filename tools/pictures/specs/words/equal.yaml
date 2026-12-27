@@ -1,0 +1,8 @@
+id: equal
+kind: word
+root: equ
+chain: 相等 → 两边一样重 → 相等的；平等的
+idea: 天平两边各放一个一样的球，横杆水平
+items:
+  - {type: scale, at: [300, 160], arm: 150, tilt: 0, height: 290, left: {type: ball, r: 30, col: gold, 'off': [0, -26]}, right: {type: ball, r: 30, col: gold, 'off': [0, -26]}}
+  - {type: line, pts: [[120, 150], [480, 150]], w: 3, col: red}

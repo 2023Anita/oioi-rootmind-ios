@@ -1,0 +1,11 @@
+id: renew
+kind: word
+root: nov
+chain: 再变新 → 更新；续订
+idea: 一张旧卡片被红色掉头箭头变成一张新卡片，盖上新章
+items:
+  - {type: paper, at: [170, 300], scale: 1.2, lines: 3}
+  - {type: line, pts: [[130, 270], [210, 330]], w: 2}
+  - {type: bold_arrow, pts: [[230, 220], [300, 150], [380, 220]], width: 16, col: red}
+  - {type: paper, at: [430, 300], scale: 1.2, lines: 3, seal: true}
+  - {type: star, at: [470, 230], r: 14, col: gold}

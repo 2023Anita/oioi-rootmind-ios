@@ -1,0 +1,11 @@
+id: bet
+kind: word
+chain: 押下钱赌油价会涨 → 打赌
+idea: 两人握手，中间桌上放着一堆硬币，一个指着上箭头，一个指着下箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [160, 356], face: right, mood: happy, hands: {r: [290, 300], l: [130, 200]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}
+  - {type: person, name: b, hip: [440, 356], face: left, mood: think, hands: {l: [310, 300], r: [480, 420]}, feet: {l: [415, 466], r: [465, 466]}}
+  - {type: coin, at: [300, 400], scale: 0.9, stack: 4}
+  - {type: arrow, pts: [[110, 220], [110, 120]], col: red, w: 6}
+  - {type: arrow, pts: [[510, 120], [510, 220]], col: ink, w: 6}

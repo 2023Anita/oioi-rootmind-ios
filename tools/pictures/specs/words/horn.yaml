@@ -1,0 +1,9 @@
+id: horn
+kind: word
+chain: 头上尖尖的角 → 也指吹的号角 → 角；喇叭
+idea: 一头牛低头露出一对弯角，角上红圈，旁边一只号角
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 100]]}
+  - {type: ox, at: [280, 380], scale: 2.4}
+  - {type: ringshape, at: [425, 250], r: 40, col: red}
+  - {type: trumpet, at: [150, 160], scale: 0.9}

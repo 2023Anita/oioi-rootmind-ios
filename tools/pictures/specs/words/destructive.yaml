@@ -1,0 +1,13 @@
+id: destructive
+kind: word
+root: struct
+chain: 一下把建好的推倒 → 很能毁坏 → 破坏性的
+idea: 巨浪砸向砖砌的房子，砖块四散飞落
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 120]]}
+  - {type: wave, at: [200, 380], scale: 1.5}
+  - {type: blocks, at: [340, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [1, 1]], cols: [gold, ink]}
+  - {type: box, at: [400, 280], size: [60, 44], depth: 14, dang: -70, faces: {front: gold}}
+  - {type: box, at: [480, 360], size: [50, 36], depth: 12, dang: -20, faces: {front: ink}}
+  - {type: effort, at: [340, 400], r: 40, angles: [-160, -130, -100], len: 18}
+  - {type: bold_arrow, pts: [[200, 120], [330, 130], [440, 190]], width: 22, col: red}

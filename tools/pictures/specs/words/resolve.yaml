@@ -1,0 +1,11 @@
+id: resolve
+kind: word
+root: solv
+chain: 彻底解开 → 下定决心 → 解决；决心
+idea: 人握紧拳头，把一面旗稳稳插在脚下，缠着的绳结已散开在地上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: angry, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [300, 300], l: [180, 250]}, scarf: red}
+  - {type: flag, at: [320, 300]}
+  - {type: line, pts: [[380, 460], [430, 440], [470, 462], [520, 440]], w: 5, col: gold}
+  - {type: effort, at: [320, 400], r: 30, angles: [-160, -20], len: 12, col: ink}

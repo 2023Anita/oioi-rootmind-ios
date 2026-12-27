@@ -1,0 +1,11 @@
+id: plenty
+kind: word
+root: ple
+chain: 满满的 → 大量；充足
+idea: 一只篮子里的果子装得冒尖，还往外滚
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bowl, at: [300, 400], scale: 2.4}
+  - {type: pile, at: [300, 360], scale: 1.6, rows: 4}
+  - {type: ball, at: [480, 450], r: 18, col: red}
+  - {type: ball, at: [130, 452], r: 16, col: red}

@@ -1,0 +1,11 @@
+id: mosquito
+kind: word
+chain: 嗡嗡叫、叮人吸血的小虫 → 蚊子
+idea: 一只蚊子落在胳膊上把细嘴扎进去，旁边起了个小红包
+items:
+  - {type: poly, pts: [[40, 380], [560, 340], [560, 420], [40, 460]], fill: gold, opacity: 0.35}
+  - {type: line, pts: [[40, 380], [560, 340]], w: 4}
+  - {type: line, pts: [[40, 460], [560, 420]], w: 4}
+  - {type: b98_mosquito, at: [280, 300], scale: 2.4}
+  - {type: ball, at: [400, 370], r: 10, col: red}
+  - {type: sound, at: [200, 220], ang: 200, span: 40, n: 3}

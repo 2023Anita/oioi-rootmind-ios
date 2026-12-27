@@ -1,0 +1,11 @@
+id: conditioning
+kind: word
+chain: 铃一响狗就流口水 → 条件作用；调节
+idea: 铃铛摇响，狗看向空碗，嘴边挂着口水滴
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bell, at: [130, 150]}
+  - {type: sound, at: [190, 160], ang: 10, span: 40, n: 3}
+  - {type: b98_dog, at: [360, 400], scale: 1.6, flip: true}
+  - {type: bowl, at: [200, 450], scale: 0.8, food: false}
+  - {type: drops, pts: [[290, 400]], scale: 0.25}

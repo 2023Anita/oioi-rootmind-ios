@@ -1,0 +1,10 @@
+id: comparable
+kind: word
+root: pari
+chain: 能放在一起比的 → 相当的
+idea: 两个一样高的人背靠背，头顶一条虚线一样平
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 40], [350, 40]]}
+  - {type: person, name: p, hip: [260, 364], face: left, mood: happy, feet: {l: [238, 466], r: [282, 466]}, scarf: red}
+  - {type: person, name: q, hip: [340, 364], face: right, mood: happy, feet: {l: [318, 466], r: [362, 466]}}
+  - {type: dashes, pts: [[150, 205], [450, 205]], w: 3, col: red}

@@ -1,0 +1,10 @@
+id: block
+kind: word
+chain: 一大块挡在前面 → 块；阻挡 → 街区
+idea: 厚厚的石墙挡住太阳的热光，墙后的人凉快
+items:
+  - {type: sun, at: [100, 140]}
+  - {type: dashes, pts: [[150, 180], [260, 240]], w: 3, head: 12, col: red}
+  - {type: blocks, at: [260, 470], size: [60, 50], cells: [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5]], cols: [gold, ink]}
+  - {type: person, name: p, hip: [430, 356], face: front, mood: happy, feet: {l: [408, 466], r: [452, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}

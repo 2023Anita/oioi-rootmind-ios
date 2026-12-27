@@ -1,0 +1,10 @@
+id: cute
+kind: word
+chain: 圆滚滚、让人想抱 → 可爱的
+idea: 一只圆滚滚的熊猫宝宝坐着，旁边几颗小心心
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_panda, at: [300, 330], scale: 2.4}
+  - {type: heart, at: [130, 180], r: 20}
+  - {type: heart, at: [470, 160], r: 24}
+  - {type: heart, at: [490, 300], r: 14}

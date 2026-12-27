@@ -1,0 +1,10 @@
+id: acute
+kind: word
+chain: 肚子突然一阵剧痛 → 急性的；敏锐的；严重的
+idea: 人捂着肚子弯腰，肚子上一道红色闪电般的痛线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [280, 370], lean: 35, face: right, mood: strain, hands: {r: [320, 330], l: [300, 335]}, feet: {l: [240, 466], r: [320, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bolt, at: [350, 330], scale: 0.6}
+  - {type: effort, at: [330, 330], r: 50, angles: [-40, 0, 40], len: 16, col: red}
+  - {type: drops, pts: [[400, 230]], scale: 0.25}

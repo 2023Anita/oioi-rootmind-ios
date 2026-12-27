@@ -1,0 +1,13 @@
+id: registration
+kind: word
+root: gest
+chain: 带回记下 → 一个个登记 → 登记；注册
+idea: 一排人排队，桌后的人在本子上一个个打勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [60, 330], size: [160, 24], depth: 10, faces: {front: gold, top: gold}}
+  - {type: paper, at: [140, 300], scale: 0.9, lines: 3}
+  - {type: line, pts: [[125.0, 290], [136.0, 303.0], [158.0, 273.0]], w: 8, col: red, smooth: false}
+  - {type: person, hip: [120, 380], face: right, mood: calm, hands: {l: [100, 340], r: [140, 330]}, feet: {l: [110, 330], r: [130, 330]}, scarf: red, scale: 0.6}
+  - {type: crowd, at: [420, 430], scale: 1.8, n: 4, rows: 1}
+  - {type: bold_arrow, pts: [[380, 300], [270, 300]], width: 14, col: red}

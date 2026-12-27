@@ -1,0 +1,12 @@
+id: follower
+kind: word
+chain: 一个人在前走，一串人跟在后 → 追随者；粉丝
+idea: 红围巾的人在前面走，后面一排小人沿着他的脚印跟上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [470, 360], face: right, mood: happy, feet: {l: [448.0, 466], r: [492.0, 466]}, scarf: red}
+  - {type: person, name: a, hip: [360, 381], face: right, mood: happy, scale: 0.8, feet: {l: [342.4, 466], r: [377.6, 466]}, scarf: gold}
+  - {type: person, name: b, hip: [260, 392], face: right, mood: happy, scale: 0.7, feet: {l: [244.6, 466], r: [275.4, 466]}, scarf: sky}
+  - {type: person, name: c, hip: [175, 402], face: right, mood: happy, scale: 0.6, feet: {l: [161.8, 466], r: [188.2, 466]}, scarf: sage}
+  - {type: person, name: d, hip: [105, 413], face: right, mood: happy, scale: 0.5, feet: {l: [94.0, 466], r: [116.0, 466]}}
+  - {type: arrow, pts: [[110, 500], [440, 500]], col: red, w: 5}

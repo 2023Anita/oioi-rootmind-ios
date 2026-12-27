@@ -1,0 +1,11 @@
+id: gasoline
+kind: word
+chain: 汽车喝的那种油 → 汽油
+idea: 加油枪的管子连着车的油箱，油滴流进去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[60, 180], [160, 180], [160, 470], [60, 470]], fill: red}
+  - {type: poly, pts: [[80, 210], [140, 210], [140, 270], [80, 270]], fill: paper}
+  - {type: rope, pts: [[160, 300], [230, 360], [290, 340]], thick: 6, col: ink}
+  - {type: b97_car, at: [400, 410], scale: 2.0}
+  - {type: drops, pts: [[300, 360], [305, 385]], scale: 0.2, col: gold}

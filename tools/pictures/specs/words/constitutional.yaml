@@ -1,0 +1,10 @@
+id: constitutional
+kind: word
+root: sist
+chain: 宪法的 → 合乎根本大法的
+idea: 一卷盖着红印的大卷轴立在台座上，旁边一把法槌
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
+  - {type: box, at: [220, 380], size: [160, 90], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: paper, at: [300, 260], scale: 1.6, lines: 4, seal: true}
+  - {type: gavel, at: [460, 420], scale: 0.8}

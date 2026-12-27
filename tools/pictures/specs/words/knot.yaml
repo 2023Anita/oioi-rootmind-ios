@@ -1,0 +1,8 @@
+id: knot
+kind: word
+chain: 绳子绕一圈拉紧 → 结；打结
+idea: 一根粗绳中间打了个大结，两只手各拉一端
+items:
+  - {type: knot, at: [300, 300], scale: 2.4}
+  - {type: hand, at: [90, 320], scale: 0.8, ang: 80}
+  - {type: hand, at: [510, 320], scale: 0.8, ang: -80, flip: true}

@@ -1,0 +1,8 @@
+id: kidney
+kind: word
+chain: 身体后腰一对蚕豆形器官 → 肾
+idea: 一对红色蚕豆形肾，下面连着细管
+items:
+  - {type: b98_kidney, at: [200, 280], scale: 2.4}
+  - {type: b98_kidney, at: [400, 280], scale: 2.4, flip: true}
+  - {type: line, pts: [[230, 300], [300, 420], [370, 300]], w: 3, col: gold}

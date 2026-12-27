@@ -1,0 +1,13 @@
+id: drainage
+kind: word
+chain: 田边挖沟把积水排走 → 排水
+idea: 菜地一侧挖了水沟，积水顺沟流走，植物根下的土是干的
+items:
+  - {type: poly, pts: [[40, 340], [380, 340], [380, 540], [40, 540]], fill: gold, opacity: 0.4}
+  - {type: ground, y: 340, x: [40, 380]}
+  - {type: sprout, at: [120, 300], scale: 0.6, stage: 2}
+  - {type: sprout, at: [220, 300], scale: 0.6, stage: 2}
+  - {type: sprout, at: [320, 300], scale: 0.6, stage: 2}
+  - {type: poly, pts: [[380, 340], [440, 340], [440, 540], [380, 540]], fill: sky}
+  - {type: arrow, pts: [[200, 400], [360, 420]], col: sky, w: 5}
+  - {type: arrow, pts: [[410, 380], [410, 520]], col: sky, w: 5}

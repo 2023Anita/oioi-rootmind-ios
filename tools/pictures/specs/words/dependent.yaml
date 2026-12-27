@@ -1,0 +1,10 @@
+id: dependent
+kind: word
+root: pend
+chain: 挂在下面的 → 依赖的；受抚养者
+idea: 小孩吊在大人的胳膊上，双脚离地
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 40]]}
+  - {type: person, name: p, hip: [250, 364], face: right, mood: happy, hands: {r: [330, 200]}, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
+  - {type: person, name: c, hip: [345, 290], face: front, mood: happy, scale: 0.55, hands: {l: [335, 205], r: [355, 205]}, feet: {l: [335, 350], r: [355, 350]}}
+  - {type: arrow, pts: [[440, 260], [440, 340]], col: red, w: 5}

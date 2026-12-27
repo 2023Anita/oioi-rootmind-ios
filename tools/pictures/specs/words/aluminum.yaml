@@ -1,0 +1,10 @@
+id: aluminum
+kind: word
+chain: 又轻又不生锈的银白金属 → 做罐子、飞机 → 铝
+idea: 一只银色易拉罐和一架飞机放在天平上，比一根羽毛还轻巧
+items:
+  - {type: b97_can, at: [180, 330], scale: 1.8, col: sky}
+  - {type: paper_plane, at: [420, 220], scale: 1.6, col: sky}
+  - {type: b97_feather, at: [430, 400], scale: 0.9, ang: 60}
+  - {type: line, pts: [[60, 430], [300, 430]], w: 4}
+  - {type: effort, at: [180, 300], r: 90, angles: [-60, -30], len: 14, col: gold}

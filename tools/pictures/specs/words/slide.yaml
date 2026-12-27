@@ -1,0 +1,11 @@
+id: slide
+kind: word
+chain: 坡上的东西顺着往下溜 → 滑动；滑梯
+idea: 孩子从滑梯上一路滑下来，带着速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ladder, at: [130, 330], scale: 1.4}
+  - {type: line, pts: [[150, 200], [300, 300], [470, 460]], w: 7}
+  - {type: line, pts: [[170, 220], [320, 320], [480, 470]], w: 5}
+  - {type: person, name: p, hip: [320, 280], lean: -30, face: right, mood: happy, scale: 0.7, hands: {r: [360, 220], l: [280, 220]}, feet: {l: [380, 330], r: [390, 320]}, scarf: red}
+  - {type: motion, at: [240, 200], ang: 210, n: 3, len: 30, gap: 14}

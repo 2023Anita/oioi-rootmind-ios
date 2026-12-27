@@ -1,0 +1,10 @@
+id: muscle
+kind: word
+chain: 举起重物时鼓起的那块 → 肌肉
+idea: 人双手举起杠铃，两只上臂鼓起红色的肌肉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: strain, hands: {l: [230, 190], r: [370, 190]}, feet: {l: [260, 466], r: [340, 466]}, scarf: red}
+  - {type: barbell, at: [300, 186], scale: 1.8}
+  - {type: ball, at: [244, 236], r: 14, col: red}
+  - {type: ball, at: [356, 236], r: 14, col: red}

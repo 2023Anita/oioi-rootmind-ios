@@ -1,0 +1,14 @@
+id: formula
+kind: word
+root: form
+chain: 小小的格式 → 固定的配方 → 公式；配方
+idea: 两个金球加一个红球，按红箭头放进罐子，变成一颗星
+items:
+  - {type: ball, at: [90, 300], r: 26, col: gold}
+  - {type: ball, at: [150, 300], r: 26, col: gold}
+  - {type: line, pts: [[190, 300], [220, 300]], w: 5}
+  - {type: line, pts: [[205, 285], [205, 315]], w: 5}
+  - {type: ball, at: [260, 300], r: 26, col: red}
+  - {type: bold_arrow, pts: [[300, 300], [370, 300]], width: 16, col: red}
+  - {type: pot, at: [450, 330], scale: 1.3, col: gold}
+  - {type: star, at: [450, 220], r: 22, col: gold}

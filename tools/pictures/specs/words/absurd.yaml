@@ -1,0 +1,10 @@
+id: absurd
+kind: word
+chain: 在沙漠里修滑雪场 → 荒唐的
+idea: 大太阳下的沙丘上，有人踩着滑雪板往下滑
+items:
+  - {type: sun, at: [460, 110]}
+  - {type: b98_dune, at: [300, 430], scale: 2.4}
+  - {type: person, name: p, hip: [260, 254], face: right, mood: happy, lean: 15, hands: {l: [200, 330], r: [330, 300]}, feet: {l: [238.0, 360], r: [282.0, 360]}, scarf: red}
+  - {type: line, pts: [[180, 370], [320, 350]], w: 5, col: red}
+  - {type: drops, pts: [[300, 210]], scale: 0.25}

@@ -1,0 +1,9 @@
+id: jam
+kind: word
+chain: 水果熬成黏稠的酱；车挤成一团 → 果酱；堵塞
+idea: 一罐红果酱和抹好果酱的吐司，勺子插在罐里
+items:
+  - {type: b98_jar, at: [220, 340], scale: 2.0}
+  - {type: line, pts: [[250, 270], [300, 180]], w: 5}
+  - {type: b98_toast, at: [420, 360], scale: 1.4}
+  - {type: wash, pts: [[390, 330], [450, 330], [450, 380], [390, 380]], col: red, opacity: 0.6}

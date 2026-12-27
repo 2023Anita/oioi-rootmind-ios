@@ -1,0 +1,13 @@
+id: statistics
+kind: word
+root: sist
+chain: 清点国家状况的数字 → 统计
+idea: 一排高低不同的柱子，人拿着清单在一根根数
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: blocks, at: [260, 470], size: [50, 40], cells: [[0, 0]], cols: [gold]}
+  - {type: blocks, at: [320, 470], size: [50, 40], cells: [[0, 0], [0, 1], [0, 2]], cols: [red]}
+  - {type: blocks, at: [380, 470], size: [50, 40], cells: [[0, 0], [0, 1]], cols: [gold]}
+  - {type: blocks, at: [440, 470], size: [50, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [sky]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: think, feet: {l: [132.0, 466], r: [168.0, 466]}, hands: {r: [210, 300]}, scarf: red}
+  - {type: tally, at: [210, 160], scale: 0.7, n: 4}

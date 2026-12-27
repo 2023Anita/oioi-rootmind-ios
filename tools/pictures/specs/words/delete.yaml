@@ -1,0 +1,13 @@
+id: delete
+kind: word
+chain: 手指一点，照片进了垃圾桶 → 删除
+idea: 手机屏幕上一张照片被拖进右边的垃圾桶，打着红叉
+items:
+  - {type: b98_phone, at: [220, 300], scale: 3.0}
+  - {type: poly, pts: [[180, 200], [260, 200], [260, 260], [180, 260]], fill: sky}
+  - {type: mountain, at: [220, 245], scale: 0.3}
+  - {type: hand, at: [240, 340], scale: 0.6, ang: 20}
+  - {type: b98_bin, at: [460, 400], col: ink}
+  - {type: dashes, pts: [[270, 230], [420, 260], [450, 330]], w: 3, head: 12}
+  - {type: line, pts: [[440, 200], [480, 240]], w: 6, col: red}
+  - {type: line, pts: [[480, 200], [440, 240]], w: 6, col: red}

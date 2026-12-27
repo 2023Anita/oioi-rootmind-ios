@@ -1,0 +1,10 @@
+id: outfit
+kind: word
+chain: 从头到脚配好的一整套 → 全套服装；装备
+idea: 一顶帽子、一件外套、一双袜子从上到下排成一整套
+items:
+  - {type: helmet, at: [300, 90], scale: 0.7, col: red}
+  - {type: coat, at: [300, 280], scale: 1.6}
+  - {type: b97_sock, at: [250, 470], scale: 0.7}
+  - {type: b97_sock, at: [350, 470], scale: 0.7}
+  - {type: orbit, at: [300, 300], rx: 190, ry: 250, a0: 0, a1: 360, col: red}

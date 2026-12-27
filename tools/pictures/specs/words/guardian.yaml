@@ -1,0 +1,11 @@
+id: guardian
+kind: word
+root: ward
+chain: 看守照顾的人 → 监护人；守护者
+idea: 大人张开双臂挡在孩子前面，一只狼在远处
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 60]]}
+  - {type: person, name: g, hip: [250, 356], face: right, mood: calm, hands: {r: [330, 270], l: [180, 270]}, feet: {l: [228, 466], r: [272, 466]}, bend: {r_arm: 1, l_arm: -1}, scarf: red}
+  - {type: person, name: c, hip: [160, 407], face: right, mood: happy, scale: 0.55, feet: {l: [148, 466], r: [172, 466]}}
+  - {type: wolf, at: [460, 430], scale: 0.9, flip: true}
+  - {type: shield, at: [340, 160], scale: 0.6}

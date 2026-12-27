@@ -1,0 +1,9 @@
+id: yell
+kind: word
+chain: 张大嘴冲着人吼 → 大喊
+idea: 大人张大嘴冲孩子吼，粗声波，孩子捂着耳朵
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [180, 356], lean: 10, face: right, mood: shout, hands: {r: [240, 300], l: [130, 300]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: sound, at: [240, 230], ang: 0, span: 70, n: 4, r0: 30, step: 24, col: red}
+  - {type: person, name: c, hip: [440, 396], face: left, mood: sad, scale: 0.65, hands: {l: [420, 300], r: [450, 300]}, feet: {l: [425, 466], r: [455, 466]}}

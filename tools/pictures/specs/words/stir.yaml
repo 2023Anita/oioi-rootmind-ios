@@ -1,0 +1,9 @@
+id: stir
+kind: word
+chain: 勺子在杯里打转搅匀 → 搅拌；激起
+idea: 一只手拿勺在杯里画圈搅拌，白色晶体正在化开
+items:
+  - {type: jug, at: [300, 360], scale: 1.8, level: 0.6}
+  - {type: line, pts: [[320, 120], [290, 400]], w: 6}
+  - {type: hand, at: [330, 110], scale: 0.8, ang: -10}
+  - {type: orbit, at: [300, 380], rx: 60, ry: 18, a0: 0, a1: 300, col: red}

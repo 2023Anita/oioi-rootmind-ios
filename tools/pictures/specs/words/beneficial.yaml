@@ -1,0 +1,13 @@
+id: beneficial
+kind: word
+root: fac
+chain: 做好事的 → 对它有好处 → 有益的
+idea: 人给小苗浇水，太阳照着，小苗长高，红箭头向上
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45]]}
+  - {type: sun, at: [480, 110], scale: 1.0}
+  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {l: [240, 300], r: [250, 310]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, lean: 10}
+  - {type: jug, at: [270, 290], scale: 0.8, ang: -40, level: 0.5}
+  - {type: drops, pts: [[320, 340], [340, 380]], scale: 0.25}
+  - {type: sprout, at: [380, 410], scale: 1.4, stage: 2}
+  - {type: bold_arrow, pts: [[470, 440], [470, 300]], width: 16, col: red}

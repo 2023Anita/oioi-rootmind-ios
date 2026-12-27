@@ -1,0 +1,11 @@
+id: undergo
+kind: word
+root: go
+chain: 从下面走过 → 硬着头皮挺过 → 经历；接受
+idea: 人顶着大雨从乌云底下走过，前面雨停出了太阳
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45]]}
+  - {type: cloud, at: [230, 110], scale: 1.6, dark: true, rain: true}
+  - {type: person, hip: [250, 360], face: right, mood: strain, hands: {l: [216, 400], r: [284, 400]}, feet: {l: [220, 466], r: [280, 466]}, scarf: red, lean: 10}
+  - {type: sun, at: [490, 130], scale: 0.9}
+  - {type: bold_arrow, pts: [[150, 400], [300, 380], [450, 400]], width: 16, col: red}

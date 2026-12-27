@@ -1,0 +1,12 @@
+id: torture
+kind: word
+root: tort
+chain: 把身体拧来扭去 → 折磨
+idea: 一条毛巾被两只手死死拧成麻花，挤出一滴滴水
+items:
+  - {type: rope, pts: [[150, 300], [220, 270], [300, 320], [380, 280], [450, 300]], thick: 34, twist: 8, col: sky}
+  - {type: fist, at: [120, 300], scale: 1.2}
+  - {type: fist, at: [480, 300], scale: 1.2, flip: true}
+  - {type: arrow, pts: [[110, 200], [80, 240], [90, 290]], col: red, w: 5}
+  - {type: arrow, pts: [[490, 400], [520, 360], [510, 310]], col: red, w: 5}
+  - {type: drops, pts: [[260, 370], [320, 390], [370, 360]], scale: 0.3}

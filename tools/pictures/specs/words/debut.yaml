@@ -1,0 +1,10 @@
+id: debut
+kind: word
+chain: 第一次登台亮相 → 首次亮相
+idea: 舞台大幕拉开，聚光灯下年轻人第一次鞠躬，台下鼓掌
+items:
+  - {type: curtain, at: [300, 220], scale: 3.5, open: 0.7}
+  - {type: poly, pts: [[60, 380], [540, 380], [540, 400], [60, 400]], fill: gold}
+  - {type: wash, pts: [[280, 60], [320, 60], [380, 380], [220, 380]], col: gold, opacity: 0.35}
+  - {type: person, name: p, hip: [300, 280], scale: 0.9, lean: 30, face: right, mood: happy, hands: {r: [320, 290], l: [290, 300]}, feet: {l: [290, 376], r: [320, 376]}, scarf: red}
+  - {type: crowd, at: [300, 480], scale: 1.6, happy: true}

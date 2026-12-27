@@ -1,0 +1,12 @@
+id: counselor
+kind: word
+chain: 坐下来听学生倾诉的辅导老师 → 顾问；辅导员
+idea: 两把椅子相对，老师微笑倾听，学生在说烦恼，头上乌云正散开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [160, 410], scale: 1.0}
+  - {type: person, name: a, hip: [166, 380], face: right, mood: happy, hands: {r: [210, 380]}, feet: {l: [230, 466], r: [240, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: chair, at: [440, 410], scale: 1.0, flip: true}
+  - {type: person, name: b, hip: [434, 390], face: left, mood: sad, scale: 0.85, feet: {l: [380, 466], r: [370, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: cloud, at: [440, 160], scale: 0.7, dark: true}
+  - {type: heart, at: [300, 220], r: 20}

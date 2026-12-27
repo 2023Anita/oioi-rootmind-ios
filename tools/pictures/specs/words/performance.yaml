@@ -1,0 +1,10 @@
+id: performance
+kind: word
+chain: 上台做出来的样子 → 表演；表现
+idea: 人在舞台上唱歌，台下观众鼓掌，评分条亮到很高
+items:
+  - {type: poly, pts: [[100, 330], [500, 330], [500, 350], [100, 350]], fill: gold, opacity: 0.6}
+  - {type: person, name: p, hip: [300, 239], face: front, mood: shout, scale: 0.8, hands: {l: [250, 190], r: [350, 190]}, feet: {l: [282, 326], r: [318, 326]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: note, at: [420, 150], scale: 0.7}
+  - {type: crowd, at: [300, 430], scale: 1.4, n: 4, happy: true}
+  - {type: star_sky, pts: [[130, 130], [480, 120]], r: 10}

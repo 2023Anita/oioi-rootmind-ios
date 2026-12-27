@@ -1,0 +1,13 @@
+id: qualify
+kind: word
+root: fac
+chain: 使具备性质 → 达到标准 → 有资格；使合格
+idea: 人跳过一道横杆，横杆上方一个红勾
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: line, pts: [[280, 470], [280, 330]], w: 5}
+  - {type: line, pts: [[360, 470], [360, 330]], w: 5}
+  - {type: line, pts: [[270, 330], [370, 330]], w: 6, col: red}
+  - {type: person, hip: [320, 220], face: right, mood: happy, hands: {l: [260, 170], r: [390, 160]}, feet: {l: [250, 270], r: [390, 300]}, scarf: red, lean: 30, bend: {r_leg: 1}}
+  - {type: dashes, pts: [[150, 460], [230, 250], [330, 180], [430, 280], [500, 460]], w: 3, head: 12}
+  - {type: line, pts: [[440.0, 120], [462.0, 146.0], [506.0, 86.0]], w: 8, col: red, smooth: false}

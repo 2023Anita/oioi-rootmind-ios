@@ -1,0 +1,11 @@
+id: terrible
+kind: word
+root: terror
+chain: 能吓坏人的 → 可怕的；糟糕的
+idea: 地震把木房子震塌，人抱头往后躲
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: house, at: [400, 470], scale: 1.4, ang: 12}
+  - {type: line, pts: [[330, 340], [360, 380], [340, 420]], w: 4, col: red, smooth: false}
+  - {type: effort, at: [400, 470], r: 60, angles: [-170, -150, -30, -10], len: 22}
+  - {type: person, name: p, hip: [150, 356], lean: -12, face: right, mood: surprise, hands: {r: [180, 236], l: [160, 240]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1, l_arm: 1}, scarf: red}

@@ -1,0 +1,13 @@
+id: panel
+kind: word
+chain: 一排专家并肩审材料 → 小组；面板
+idea: 长桌后坐着三位专家，桌上摊着文件
+items:
+  - {type: line, pts: [[80, 380], [520, 380]], w: 6}
+  - {type: line, pts: [[100, 380], [100, 470]], w: 5}
+  - {type: line, pts: [[500, 380], [500, 470]], w: 5}
+  - {type: person, name: a, hip: [180, 380], face: front, mood: think, scale: 0.8, hands: {l: [160, 370], r: [200, 370]}}
+  - {type: person, name: b, hip: [300, 380], face: front, mood: calm, scale: 0.8, hands: {l: [280, 370], r: [320, 370]}, scarf: red}
+  - {type: person, name: c, hip: [420, 380], face: front, mood: think, scale: 0.8, hands: {l: [400, 370], r: [440, 370]}}
+  - {type: paper, at: [240, 360], scale: 0.5, ang: -10}
+  - {type: paper, at: [370, 360], scale: 0.5, ang: 10}

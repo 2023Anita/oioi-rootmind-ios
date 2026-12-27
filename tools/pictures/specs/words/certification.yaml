@@ -1,0 +1,10 @@
+id: certification
+kind: word
+root: cern
+chain: 确认合格 → 盖章证明 → 证明；认证
+idea: 一枚印章重重盖在文件上，留下红印
+items:
+  - {type: paper, at: [300, 380], scale: 2.2, lines: 3}
+  - {type: stamp, at: [300, 200], scale: 1.6}
+  - {type: bold_arrow, pts: [[440, 150], [440, 280]], width: 14, col: red}
+  - {type: ball, at: [300, 420], r: 20, col: red}

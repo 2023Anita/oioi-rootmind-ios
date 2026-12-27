@@ -1,0 +1,10 @@
+id: tear
+kind: word
+chain: 大风把芭蕉叶扯成一条条 → 撕裂；眼泪
+idea: 两只手把一张纸从中间撕开，旁边一张哭脸掉下一滴泪
+items:
+  - {type: poly, pts: [[140, 180], [290, 180], [300, 260], [280, 330], [300, 420], [140, 420]], fill: gold}
+  - {type: poly, pts: [[320, 200], [470, 200], [470, 440], [320, 440], [300, 360], [320, 280]], fill: gold}
+  - {type: hand, at: [140, 180], scale: 0.8, ang: -20}
+  - {type: hand, at: [470, 200], scale: 0.8, ang: 20, flip: true}
+  - {type: drop, at: [520, 450], scale: 0.4}

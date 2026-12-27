@@ -1,0 +1,11 @@
+id: despair
+kind: word
+root: sper
+chain: 希望掉下去 → 绝望
+idea: 人跪在地上捂着脸，头顶的彩虹只剩一道虚线，乌云压下来
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: cloud, at: [300, 110], scale: 1.4, dark: true, rain: true}
+  - {type: dashes, pts: [[160, 260], [300, 200], [440, 260]], w: 3, col: red}
+  - {type: person, name: p, hip: [300, 414], face: right, mood: sad, lean: 20, feet: {l: [230, 466], r: [360, 466]}, hands: {l: [330, 320], r: [340, 330]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bold_arrow, pts: [[500, 260], [500, 400]], width: 14, col: red}

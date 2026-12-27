@@ -1,0 +1,7 @@
+id: code
+kind: word
+chain: 一行行指令告诉机器做什么 → 代码；编码
+idea: 电脑屏幕上一行行代码，一行红色，旁边齿轮在转
+items:
+  - {type: b96_screen, at: [280, 280], scale: 2.4, content: code}
+  - {type: gear, at: [490, 150], scale: 0.8}

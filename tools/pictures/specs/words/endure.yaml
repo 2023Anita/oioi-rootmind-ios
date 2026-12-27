@@ -1,0 +1,11 @@
+id: endure
+kind: word
+root: dur
+chain: 让自己挺得住 → 忍受；持续
+idea: 风雨里，人咬着牙一动不动地站着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [300, 110], scale: 1.6, dark: true, rain: true}
+  - {type: drops, at: [0, 0], pts: [[150, 260], [250, 300], [420, 250], [470, 330]], scale: 0.3}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: strain, hands: {l: [240, 360], r: [360, 360]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: motion, at: [480, 380], ang: 0, n: 3, len: 40, gap: 14}

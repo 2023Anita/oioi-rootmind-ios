@@ -1,0 +1,11 @@
+id: practically
+kind: word
+root: pract
+chain: 实际做下来 → 只差一步 → 几乎；实际上
+idea: 人爬楼梯已到倒数第二级，伸手就能够到顶上的旗子
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: stairs, at: [300, 366], scale: 1.6, n: 5, step: [50, 26]}
+  - {type: flag, at: [470, 196], scale: 0.7}
+  - {type: person, name: p, hip: [376, 198], face: right, mood: strain, lean: 10, feet: {l: [358.0, 300], r: [394.0, 300]}, hands: {r: [440, 200], l: [350, 260]}, scarf: red}
+  - {type: dashes, pts: [[300, 120], [420, 150]], w: 3, col: red, head: 14}

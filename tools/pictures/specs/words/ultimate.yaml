@@ -1,0 +1,8 @@
+id: ultimate
+kind: word
+chain: 一路走到最末端那一站 → 最终的；极限的
+idea: 一排台阶最后一级是一颗星，人站在倒数第二级伸手
+items:
+  - {type: stairs, at: [320, 420], scale: 2.6, n: 5}
+  - {type: star, at: [500, 130], r: 34, col: gold}
+  - {type: person, name: p, hip: [400, 250], face: right, mood: happy, scale: 0.6, hands: {r: [460, 180]}, feet: {l: [390, 302], r: [410, 302]}, scarf: red}

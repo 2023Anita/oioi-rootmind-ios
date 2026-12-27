@@ -1,0 +1,14 @@
+id: referendum
+kind: word
+root: fer
+chain: 交回给民众 → 人人投一票 → 全民公决
+idea: 一排人轮流把选票投进中间的票箱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: ballot, at: [300, 380], scale: 1.6}
+  - {type: crowd, at: [130, 430], scale: 1.6, n: 3, rows: 1}
+  - {type: crowd, at: [470, 430], scale: 1.6, n: 3, rows: 1}
+  - {type: paper, at: [250, 240], scale: 0.4, lines: 1}
+  - {type: paper, at: [350, 240], scale: 0.4, lines: 1}
+  - {type: bold_arrow, pts: [[200, 230], [250, 300]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[400, 230], [350, 300]], width: 12, col: red}

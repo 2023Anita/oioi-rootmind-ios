@@ -1,0 +1,14 @@
+id: regularly
+kind: word
+root: reg
+chain: 合规矩地 → 每次都一样准时 → 定期地；经常
+idea: 三只钟一字排开，指针都指在同一时刻，下面三杯热茶
+items:
+  - {type: ground, y: 460, x: [40, 560], shadows: []}
+  - {type: clock, at: [140, 220], scale: 0.8, time: [8, 0]}
+  - {type: clock, at: [300, 220], scale: 0.8, time: [8, 0]}
+  - {type: clock, at: [460, 220], scale: 0.8, time: [8, 0]}
+  - {type: cup, at: [140, 420], scale: 0.6, steam: true}
+  - {type: cup, at: [300, 420], scale: 0.6, steam: true}
+  - {type: cup, at: [460, 420], scale: 0.6, steam: true}
+  - {type: bold_arrow, pts: [[100, 320], [500, 320]], width: 12, col: red}

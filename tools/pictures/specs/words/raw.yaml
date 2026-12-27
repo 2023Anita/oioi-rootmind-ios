@@ -1,0 +1,12 @@
+id: raw
+kind: word
+chain: 刚从地里摘下、没加工的棉花 → 生的；原始的
+idea: 左边一堆蓬松棉球，箭头指向右边织好的一匹布
+items:
+  - {type: ball, at: [120, 350], r: 30, col: paper}
+  - {type: ball, at: [170, 330], r: 30, col: paper}
+  - {type: ball, at: [150, 390], r: 30, col: paper}
+  - {type: ball, at: [210, 380], r: 30, col: paper}
+  - {type: orbit, at: [165, 365], rx: 100, ry: 80, a0: 0, a1: 360, col: red}
+  - {type: bold_arrow, pts: [[290, 360], [360, 360]], width: 16, col: ink}
+  - {type: weave, at: [460, 360], scale: 1.1}

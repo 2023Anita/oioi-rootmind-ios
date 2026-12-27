@@ -1,0 +1,14 @@
+id: application
+kind: word
+root: plic
+chain: 贴上去的东西 → 申请；应用
+idea: 人把一张折好的申请表投进收件箱
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {r: [300, 280]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: poly, pts: [[298, 232], [330, 232], [330, 308], [298, 308]], fill: gold, opacity: 0.25}
+  - {type: poly, pts: [[330, 232], [330, 308], [344, 302], [346, 224]], fill: red, opacity: 0.45}
+  - {type: dashes, pts: [[330, 229], [330, 311]], w: 3, col: red}
+  - {type: box, at: [370, 330], size: [120, 100], depth: 30, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: line, pts: [[400, 330], [460, 330]], w: 6}
+  - {type: arrow, pts: [[360, 220], [420, 300]], col: red, w: 5}

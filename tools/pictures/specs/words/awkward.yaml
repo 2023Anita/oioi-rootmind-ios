@@ -1,0 +1,11 @@
+id: awkward
+kind: word
+chain: 碰面不知说啥，干站着 → 尴尬的；笨拙的
+idea: 两人隔着一段距离站着，眼睛看向别处，各挠着头冒汗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [180, 360], face: right, look: 30, mood: sad, hands: {r: [200, 240], l: [150, 380]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: person, name: b, hip: [420, 360], face: left, look: -30, mood: sad, hands: {l: [400, 240], r: [450, 380]}, feet: {l: [390, 466], r: [450, 466]}}
+  - {type: drops, pts: [[150, 220], [450, 220]], scale: 0.2}
+  - {type: dashes, pts: [[250, 300], [350, 300]], w: 3}
+  - {type: dashes, pts: [[250, 320], [350, 320]], w: 3}

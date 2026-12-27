@@ -1,0 +1,12 @@
+id: absorb
+kind: word
+root: sorb
+chain: 吸走 → 吸收；使专注
+idea: 海绵按在地上的一摊水上，水一点点被吸进去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: water, y: 462, x: [160, 440], rows: 1, col: sky}
+  - {type: sponge, at: [300, 410], scale: 1.4}
+  - {type: hand, at: [300, 290], ang: 180}
+  - {type: bold_arrow, pts: [[460, 440], [460, 340]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[140, 440], [140, 340]], width: 14, col: red}

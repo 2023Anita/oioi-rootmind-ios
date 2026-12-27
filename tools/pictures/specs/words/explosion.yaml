@@ -1,0 +1,11 @@
+id: explosion
+kind: word
+root: plaud
+chain: 轰地向外炸开 → 爆炸；激增
+idea: 一团爆炸的火光向四面迸出碎片和光芒
+items:
+  - {type: fire, at: [300, 330], scale: 2.2}
+  - {type: effort, at: [300, 300], r: 150, angles: [-170, -130, -90, -50, -10, 30, 150, 190], len: 30, col: red}
+  - {type: blocks, at: [120, 420], size: [30, 24], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: blocks, at: [470, 200], size: [30, 24], cells: [[0, 0]], cols: [gold, ink]}
+  - {type: ground, y: 470, x: [40, 560]}

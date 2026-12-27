@@ -1,0 +1,10 @@
+id: snap
+kind: word
+chain: 鳄鱼嘴“啪”地一下合上 → 折断；啪地一声
+idea: 一根树枝被双手一折两段，中间冒出啪的爆裂线
+items:
+  - {type: line, pts: [[120, 330], [280, 300]], w: 12, col: ink}
+  - {type: line, pts: [[320, 300], [480, 330]], w: 12, col: ink}
+  - {type: hand, at: [120, 330], scale: 0.9, ang: 80}
+  - {type: hand, at: [480, 330], scale: 0.9, ang: -80, flip: true}
+  - {type: effort, at: [300, 300], r: 34, angles: [-150, -110, -70, -30], len: 20, col: red}

@@ -1,0 +1,12 @@
+id: tariff
+kind: word
+chain: 进口车过关要交一笔钱 → 关税
+idea: 关卡横杆前一辆货车，司机递出金币给守关人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart, at: [160, 400], size: [160, 80]}
+  - {type: line, pts: [[330, 470], [330, 300]], w: 6}
+  - {type: line, pts: [[330, 320], [520, 320]], w: 8, col: red}
+  - {type: person, name: p, hip: [440, 360], face: left, mood: calm, hands: {l: [380, 360]}, feet: {l: [462.0, 466], r: [418.0, 466]}, scarf: red, hat: ink}
+  - {type: coin, at: [290, 330], scale: 0.6}
+  - {type: arrow, pts: [[260, 300], [370, 300]], col: red, w: 5}

@@ -1,0 +1,14 @@
+id: controversial
+kind: word
+root: vert
+chain: 转向对立的 → 有争议的
+idea: 一个问号似的大球放在中间，两边的人各拉一头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 50], [470, 50]]}
+  - {type: ball, at: [300, 300], r: 50, col: gold}
+  - {type: person, name: a, hip: [130, 356], lean: -25, face: right, mood: strain, hands: {r: [200, 310], l: [190, 320]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
+  - {type: person, name: b, hip: [470, 356], lean: 25, face: left, mood: strain, hands: {r: [400, 310], l: [410, 320]}, feet: {l: [448, 466], r: [492, 466]}}
+  - {type: rope, pts: [[200, 312], [250, 310]], thick: 5}
+  - {type: rope, pts: [[350, 310], [400, 312]], thick: 5}
+  - {type: bold_arrow, pts: [[250, 160], [300, 120], [350, 160]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[350, 440], [300, 480], [250, 440]], width: 12, col: red}

@@ -1,0 +1,12 @@
+id: association
+kind: word
+root: soci
+chain: 结成同伴的团体 → 协会；联系
+idea: 一群人一起举着同一面大旗，手拉着手
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: flag, at: [300, 200], scale: 1.4}
+  - {type: person, name: a, hip: [160, 364], face: right, mood: happy, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [230, 340]}}
+  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [230, 340], r: [370, 340]}, scarf: red}
+  - {type: person, name: c, hip: [440, 364], face: right, mood: happy, feet: {l: [422.0, 466], r: [458.0, 466]}, hands: {l: [370, 340]}}
+  - {type: line, pts: [[300, 270], [300, 160]], w: 4, col: ink}

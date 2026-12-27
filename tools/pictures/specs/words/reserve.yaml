@@ -1,0 +1,13 @@
+id: reserve
+kind: word
+root: serv
+chain: 留在后面备用 → 储备；保留
+idea: 仓库里大部分袋子在用，后面几袋被单独留着，红色掉头箭头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: sack, at: [120, 430], scale: 0.9}
+  - {type: sack, at: [210, 430], scale: 0.9}
+  - {type: box, at: [340, 360], size: [180, 106], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
+  - {type: sack, at: [390, 330], scale: 0.7}
+  - {type: sack, at: [460, 330], scale: 0.7}
+  - {type: bold_arrow, pts: [[260, 280], [300, 200], [380, 200], [420, 260]], width: 14, col: red}

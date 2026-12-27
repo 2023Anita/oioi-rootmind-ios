@@ -1,0 +1,12 @@
+id: original
+kind: word
+root: ori
+chain: 起源的 → 最早那件 → 最初的；原创的
+idea: 画架上一幅原画，旁边几张一样的复制品，红箭头指着原画
+items:
+  - {type: easel, at: [200, 330], scale: 1.6}
+  - {type: sun, at: [200, 250], scale: 0.3}
+  - {type: paper, at: [400, 250], scale: 0.6}
+  - {type: paper, at: [450, 300], scale: 0.6}
+  - {type: paper, at: [500, 350], scale: 0.6}
+  - {type: arrow, pts: [[200, 90], [200, 150]], col: red, w: 5}

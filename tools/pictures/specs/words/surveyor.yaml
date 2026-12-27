@@ -1,0 +1,12 @@
+id: surveyor
+kind: word
+root: vi
+chain: 站在高处看路的人 → 测量员
+idea: 测量员架着三脚望远镜，对着远处插着的标杆量地
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
+  - {type: telescope, at: [220, 380], scale: 1.2}
+  - {type: person, name: p, hip: [120, 356], face: right, mood: think, hands: {r: [180, 340]}, feet: {l: [98, 466], r: [142, 466]}, scarf: red, hat: gold}
+  - {type: stake, at: [480, 400], scale: 1.4}
+  - {type: flag, at: [490, 300], scale: 0.6}
+  - {type: dashes, pts: [[280, 330], [470, 330]], w: 3, head: 12, col: red}

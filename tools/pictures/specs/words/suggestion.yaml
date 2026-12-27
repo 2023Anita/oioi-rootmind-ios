@@ -1,0 +1,11 @@
+id: suggestion
+kind: word
+root: gest
+chain: 递上去的想法 → 建议
+idea: 人凑近同伴说话，说话泡里一个灯泡，同伴点头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [400, 45]]}
+  - {type: person, hip: [200, 360], face: right, mood: happy, hands: {r: [260, 330], l: [180, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 10}
+  - {type: bubble, at: [300, 160], rx: 70, ry: 50, kind: speech, fill: gold, tail: [240, 220]}
+  - {type: bulb, at: [300, 160], scale: 0.6, 'on': true}
+  - {type: person, hip: [400, 360], face: left, mood: think, hands: {l: [366, 400], r: [434, 400]}, feet: {l: [370, 466], r: [430, 466]}}

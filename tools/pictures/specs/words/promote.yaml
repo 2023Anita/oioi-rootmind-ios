@@ -1,0 +1,11 @@
+id: promote
+kind: word
+root: mov
+chain: 向前推动 → 往上推一把 → 促进；晋升
+idea: 红围巾的人在台阶下用力把同伴往上一级推
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stairs, at: [380, 376], scale: 1.8, n: 4}
+  - {type: person, name: q, hip: [360, 292], face: right, mood: happy, scale: 0.8, feet: {l: [342, 372], r: [378, 372]}}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: strain, lean: 30, hands: {l: [320, 340], r: [330, 330]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
+  - {type: arrow, pts: [[280, 180], [330, 140], [380, 130]], col: red, w: 5}

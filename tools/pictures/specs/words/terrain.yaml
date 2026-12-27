@@ -1,0 +1,10 @@
+id: terrain
+kind: word
+root: terra
+chain: 地面长什么样 → 地形
+idea: 崎岖的山地上起伏的山、河和小路，人拿着手杖往上爬
+items:
+  - {type: poly, pts: [[40, 470], [140, 330], [220, 420], [330, 260], [430, 400], [500, 330], [560, 470]], fill: gold, opacity: 0.5}
+  - {type: mountain, at: [330, 230], scale: 0.7}
+  - {type: person, name: p, hip: [200, 342], lean: 20, face: right, mood: strain, scale: 0.6, feet: {l: [180, 430], r: [210, 400]}, scarf: red}
+  - {type: line, pts: [[40, 470], [560, 470]], w: 4}

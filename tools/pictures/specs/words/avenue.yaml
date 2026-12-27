@@ -1,0 +1,12 @@
+id: avenue
+kind: word
+root: ven
+chain: 朝着来的那条路 → 林荫大道 → 途径
+idea: 两排树之间一条宽阔的大道通向远方
+items:
+  - {type: path, near: [150, 450, 555], far: [300, 200]}
+  - {type: tree, at: [110, 400]}
+  - {type: tree, at: [490, 400]}
+  - {type: tree, at: [200, 260], scale: 0.6}
+  - {type: tree, at: [400, 260], scale: 0.6}
+  - {type: bold_arrow, pts: [[300, 450], [300, 300]], width: 18, col: red}

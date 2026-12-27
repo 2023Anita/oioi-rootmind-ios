@@ -1,0 +1,11 @@
+id: treat
+kind: word
+root: tract
+chain: 拉过来好好处理 → 对待 → 治疗；款待
+idea: 人把一碗热汤递给朋友，用心对待
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 40]]}
+  - {type: person, name: a, hip: [200, 356], face: right, mood: happy, hands: {r: [290, 300], l: [280, 310]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: bowl, at: [300, 290], scale: 0.6, steam: true, food: true}
+  - {type: person, name: b, hip: [400, 356], face: left, mood: happy, hands: {l: [320, 310]}, feet: {l: [378, 466], r: [422, 466]}}
+  - {type: heart, at: [300, 160], r: 22}

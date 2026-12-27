@@ -1,0 +1,9 @@
+id: expand
+kind: word
+root: pand
+chain: 向外展开 → 扩大；膨胀
+idea: 一把折扇从合拢到展开，红箭头向两边张
+items:
+  - {type: fan, at: [300, 340], scale: 2.6}
+  - {type: arrow, pts: [[160, 200], [80, 160]], col: red, w: 5}
+  - {type: arrow, pts: [[440, 200], [520, 160]], col: red, w: 5}

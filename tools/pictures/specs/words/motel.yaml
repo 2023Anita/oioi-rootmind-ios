@@ -1,0 +1,9 @@
+id: motel
+kind: word
+chain: 公路边停车就能住一晚 → 汽车旅馆
+idea: 公路旁一排平房客房，门口停着车，旁边亮着招牌
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: b98_motel, at: [260, 420], scale: 1.4}
+  - {type: cart, at: [420, 440], size: [110, 60]}
+  - {type: moon, at: [100, 100], scale: 0.6}

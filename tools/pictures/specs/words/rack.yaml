@@ -1,0 +1,14 @@
+id: rack
+kind: word
+chain: 一格格竖着放东西的架子 → 架子
+idea: 木架上整齐插着一排试管，有的装着彩色液体
+items:
+  - {type: line, pts: [[60, 470], [540, 470]], w: 4}
+  - {type: poly, pts: [[100, 320], [500, 320], [500, 340], [100, 340]], fill: gold}
+  - {type: poly, pts: [[100, 430], [500, 430], [500, 450], [100, 450]], fill: gold}
+  - {type: line, pts: [[110, 320], [110, 470]], w: 5}
+  - {type: line, pts: [[490, 320], [490, 470]], w: 5}
+  - {type: b97_glass, at: [170, 350], scale: 0.6, level: 0.6, col: red}
+  - {type: b97_glass, at: [250, 350], scale: 0.6, level: 0.4, col: sky}
+  - {type: b97_glass, at: [330, 350], scale: 0.6, level: 0.7, col: gold}
+  - {type: b97_glass, at: [410, 350], scale: 0.6, level: 0.3, col: sage}

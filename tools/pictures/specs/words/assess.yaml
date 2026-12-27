@@ -1,0 +1,13 @@
+id: assess
+kind: word
+root: sed
+chain: 坐在旁边细看 → 估量 → 评估
+idea: 人坐在画架旁，拿着夹板边看边打分
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: easel, at: [400, 380], scale: 1.2}
+  - {type: chair, at: [180, 420], scale: 1.0}
+  - {type: person, name: p, hip: [186, 410], face: right, mood: think, feet: {l: [244, 466], r: [260, 466]}, hands: {r: [250, 330], l: [244, 340]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: paper, at: [260, 320], scale: 0.4, lines: 3}
+  - {type: pen, at: [280, 300], scale: 0.4}
+  - {type: star, at: [470, 220], r: 14, col: gold}

@@ -1,0 +1,13 @@
+id: biography
+kind: word
+root: graph
+chain: 写一生 → 把一辈子写成书 → 传记
+idea: 打开的书上方依次是婴儿、成年人、拄拐老人，红箭头串起一生
+items:
+  - {type: book, at: [300, 440], scale: 2.2}
+  - {type: baby, at: [110, 260], scale: 0.8}
+  - {type: person, hip: [300, 270], face: front, mood: happy, hands: {l: [266, 310], r: [334, 310]}, feet: {l: [290, 334], r: [310, 334]}, scarf: red, scale: 0.6}
+  - {type: person, hip: [480, 270], face: left, mood: calm, hands: {l: [450, 290], r: [500, 300]}, feet: {l: [470, 334], r: [490, 334]}, scale: 0.6, beard: true}
+  - {type: cane, at: [450, 290], to: [445, 334]}
+  - {type: bold_arrow, pts: [[150, 180], [230, 170]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[350, 170], [430, 180]], width: 12, col: red}

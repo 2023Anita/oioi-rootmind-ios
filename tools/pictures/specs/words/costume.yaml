@@ -1,0 +1,9 @@
+id: costume
+kind: word
+root: custom
+chain: 习惯穿的衣服 → 戏里穿的 → 服装；戏服
+idea: 衣架上挂着一件戏服，旁边放着面具和帽子
+items:
+  - {type: coat, at: [260, 300], scale: 2.0}
+  - {type: mask, at: [460, 230], scale: 0.8}
+  - {type: helmet, at: [460, 420], scale: 0.8}

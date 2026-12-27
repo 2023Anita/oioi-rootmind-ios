@@ -1,0 +1,10 @@
+id: considerable
+kind: word
+root: sider
+chain: 值得考虑的 → 量不小 → 相当大的
+idea: 旁边一小摞钱币，这边却堆成了一座小山
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[340, 120]]}
+  - {type: coin, at: [120, 450], scale: 0.7, stack: 1}
+  - {type: pile, at: [360, 466], scale: 1.6, rows: 6, col: gold}
+  - {type: bold_arrow, pts: [[180, 380], [240, 300]], width: 14, col: red}

@@ -1,0 +1,11 @@
+id: crown
+kind: word
+chain: 戴在国王头顶的金圈 → 王冠；加冕
+idea: 一双手把金色王冠戴到一个人头上
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: happy, feet: {l: [270, 466], r: [330, 466]}, hands: {l: [250, 440], r: [350, 440]}, scarf: red}
+  - {type: crown, at: [300, 200], scale: 1.2}
+  - {type: hand, at: [200, 190], scale: 0.9, ang: 70}
+  - {type: hand, at: [400, 190], scale: 0.9, ang: -70, flip: true}
+  - {type: arrow, pts: [[300, 90], [300, 150]], col: red, w: 5}

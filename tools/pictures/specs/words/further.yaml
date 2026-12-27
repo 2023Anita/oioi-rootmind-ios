@@ -1,0 +1,11 @@
+id: further
+kind: word
+chain: 再往前一步 → 更远；进一步
+idea: 人已经走过一个路标，还要继续往更远的路标走
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 50]]}
+  - {type: signpost, at: [160, 370], scale: 0.8}
+  - {type: person, name: p, hip: [270, 356], lean: 10, face: right, mood: calm, feet: {l: [240, 466], r: [300, 466]}, scarf: red}
+  - {type: dashes, pts: [[330, 440], [470, 440]], w: 3, head: 12, col: red}
+  - {type: signpost, at: [500, 380], scale: 0.6}
+  - {type: mountain, at: [460, 200], scale: 0.6}

@@ -1,0 +1,11 @@
+id: curiosity
+kind: word
+root: cura
+chain: 放不下地想知道 → 好奇心
+idea: 孩子掀开一只箱子的盖，里面透出亮光
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [280, 360], size: [140, 110], depth: 30}
+  - {type: wash, pts: [[290, 340], [420, 340], [470, 200], [240, 200]], col: gold, opacity: 0.4}
+  - {type: person, name: p, hip: [180, 386], lean: 15, face: right, mood: surprise, scale: 0.75, hands: {r: [280, 340]}, feet: {l: [160, 466], r: [200, 466]}, scarf: red}
+  - {type: star, at: [350, 230], r: 20, col: gold}

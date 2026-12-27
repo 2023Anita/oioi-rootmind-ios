@@ -1,0 +1,10 @@
+id: literary
+kind: word
+root: liter
+chain: 文字的 → 文学的
+idea: 打开的书上，一支羽毛笔写着，书页上飘起一颗星
+items:
+  - {type: book, at: [300, 380], scale: 2.4}
+  - {type: pen, at: [380, 280], scale: 1.4, ang: 30}
+  - {type: star, at: [250, 200], r: 20, col: gold}
+  - {type: star, at: [330, 140], r: 12, col: gold}

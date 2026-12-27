@@ -1,0 +1,15 @@
+id: proposal
+kind: word
+root: pos
+chain: 放到前面的东西 → 提议；建议
+idea: 人把一张写好的方案放到大家面前的桌上，红箭头向前
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, lean: 15, hands: {r: [300, 370]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: poly, pts: [[250, 390], [540, 390], [540, 402], [250, 402]], fill: gold}
+  - {type: line, pts: [[270, 402], [270, 466]], w: 4}
+  - {type: line, pts: [[520, 402], [520, 466]], w: 4}
+  - {type: paper, at: [330, 375], scale: 0.6, lines: 3}
+  - {type: person, name: a, hip: [430, 316], face: left, mood: think, scale: 0.7, feet: {l: [415, 386], r: [445, 386]}}
+  - {type: person, name: b, hip: [500, 316], face: left, mood: think, scale: 0.7, feet: {l: [485, 386], r: [515, 386]}}
+  - {type: arrow, pts: [[200, 250], [300, 280]], col: red, w: 5}

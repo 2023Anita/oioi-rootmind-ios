@@ -1,0 +1,11 @@
+id: realm
+kind: word
+chain: 国王管着的一片地方 → 王国；领域
+idea: 一块被虚线围起来的土地上有城堡、树和房子，上空悬着王冠
+items:
+  - {type: poly, pts: [[60, 360], [180, 250], [420, 240], [540, 340], [480, 520], [120, 520]], fill: sage}
+  - {type: dashes, pts: [[60, 360], [180, 250], [420, 240], [540, 340], [480, 520], [120, 520], [60, 360]], w: 4, col: red}
+  - {type: castle, at: [300, 380], scale: 1.0}
+  - {type: tree, at: [160, 400], scale: 0.6}
+  - {type: house, at: [440, 450], scale: 0.6}
+  - {type: crown, at: [300, 140], scale: 1.0}

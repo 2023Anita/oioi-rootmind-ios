@@ -1,0 +1,13 @@
+id: patience
+kind: word
+root: pati
+chain: 忍受着等 → 耐心
+idea: 人坐着钓鱼，沙漏一点点流，他一动不动地等
+items:
+  - {type: water, y: 420, x: [280, 560], rows: 3, col: sky}
+  - {type: ground, y: 470, x: [40, 280]}
+  - {type: chair, at: [150, 410], flip: false}
+  - {type: person, name: p, hip: [156, 380], face: right, mood: calm, hands: {r: [230, 330]}, feet: {l: [214, 466], r: [230, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
+  - {type: line, pts: [[230, 330], [380, 230]], w: 3}
+  - {type: line, pts: [[380, 230], [400, 430]], w: 1.5}
+  - {type: hourglass, at: [100, 250], scale: 0.6}

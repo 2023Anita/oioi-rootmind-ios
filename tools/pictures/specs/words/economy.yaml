@@ -1,0 +1,11 @@
+id: economy
+kind: word
+root: nomy
+chain: 管家之法 → 一国的钱粮运转 → 经济；节约
+idea: 城市上空，钱币沿着一个大圈不停流转
+items:
+  - {type: city, at: [300, 400], scale: 1.6}
+  - {type: orbit, at: [300, 250], rx: 230, ry: 90, a0: 0, a1: 340, col: red}
+  - {type: coin_face, at: [70, 250], scale: 0.4}
+  - {type: coin_face, at: [530, 250], scale: 0.4}
+  - {type: coin_face, at: [300, 160], scale: 0.4}

@@ -1,0 +1,12 @@
+id: interface
+kind: word
+root: fac
+chain: 两面之间 → 人和机器相接的那面 → 界面；接口
+idea: 人用手指点一块屏幕，屏幕另一边连着齿轮
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
+  - {type: person, hip: [170, 360], face: right, mood: calm, hands: {l: [140, 400], r: [262, 280]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: board, at: [330, 280], scale: 1.0}
+  - {type: gear, at: [480, 270], scale: 0.9}
+  - {type: line, pts: [[400, 270], [440, 270]], w: 4}
+  - {type: line, pts: [[270, 180], [270, 380]], w: 5, col: red}

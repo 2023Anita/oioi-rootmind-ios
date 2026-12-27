@@ -1,0 +1,10 @@
+id: resemble
+kind: word
+root: simil
+chain: 再次相似 → 长得像
+idea: 大人和小孩戴着一样的帽子、摆着一样的姿势
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 30]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {l: [150, 300], r: [260, 240]}, scarf: red, hat: red}
+  - {type: person, name: c, hip: [400, 401], face: right, mood: happy, scale: 0.65, feet: {l: [388.3, 466], r: [411.7, 466]}, hands: {l: [370, 380], r: [440, 340]}, hat: red}
+  - {type: dashes, pts: [[260, 200], [380, 300]], w: 3, col: red}

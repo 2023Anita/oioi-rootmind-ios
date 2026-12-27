@@ -1,0 +1,10 @@
+id: horizon
+kind: word
+root: horiz
+chain: 天地的边界 → 地平线；眼界
+idea: 人站在海边远望，太阳正落在海天交界那条线上
+items:
+  - {type: sun, at: [380, 280], scale: 1.4, half: true}
+  - {type: line, pts: [[40, 290], [560, 290]], w: 4, col: red}
+  - {type: water, y: 310, x: [40, 560], rows: 4, col: sky}
+  - {type: person, hip: [130, 440], face: back, mood: calm, hands: {l: [96, 480], r: [164, 480]}, feet: {l: [120, 514], r: [140, 514]}, scarf: red, scale: 0.7}

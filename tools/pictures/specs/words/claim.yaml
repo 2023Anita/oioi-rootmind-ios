@@ -1,0 +1,10 @@
+id: claim
+kind: word
+root: claim
+chain: 大声喊出来 → 声称；要求
+idea: 人站在箱子旁双手叉腰大喊，说这是他的
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 370], size: [120, 100], depth: 30}
+  - {type: person, name: p, hip: [200, 358], face: right, mood: shout, hands: {r: [300, 360], l: [150, 320]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
+  - {type: sound, at: [240, 200], ang: -20, span: 70, n: 3, r0: 20, step: 20}

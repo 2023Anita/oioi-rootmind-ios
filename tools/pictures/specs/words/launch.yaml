@@ -1,0 +1,10 @@
+id: launch
+kind: word
+chain: 点火往上一冲 → 发射；推出
+idea: 火箭喷着火从地面冲上天空，带着上升箭头
+items:
+  - {type: ground, y: 500, x: [40, 560]}
+  - {type: b96_rocket, at: [300, 260], scale: 2.0}
+  - {type: cloud, at: [210, 470], scale: 1.0}
+  - {type: cloud, at: [390, 470], scale: 1.0}
+  - {type: bold_arrow, pts: [[460, 360], [460, 120]], width: 20, col: red}

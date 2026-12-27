@@ -1,0 +1,12 @@
+id: cautious
+kind: word
+root: caut
+chain: 处处小心 → 谨慎的
+idea: 人用拐杖先探探冰面，再小心迈步
+items:
+  - {type: water, at: [0, 0], y: 470, x: [40, 560], rows: 2, col: sky}
+  - {type: wash, pts: [[250, 440], [560, 440], [560, 470], [250, 470]], col: sky, opacity: 0.3}
+  - {type: ground, y: 470, x: [40, 250]}
+  - {type: person, name: p, hip: [180, 358], lean: 10, face: right, mood: strain, hands: {r: [280, 380]}, feet: {l: [150, 466], r: [230, 460]}, scarf: red}
+  - {type: cane, at: [280, 380], to: [320, 450]}
+  - {type: drops, at: [0, 0], pts: [[230, 210]], scale: 0.2}

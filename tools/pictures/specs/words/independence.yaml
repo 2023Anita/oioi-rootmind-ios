@@ -1,0 +1,10 @@
+id: independence
+kind: word
+root: pend
+chain: 不吊在别人身上 → 独立
+idea: 笼门打开，锁链断开，小鸟飞了出去
+items:
+  - {type: cage, at: [190, 330], scale: 1.4, open: true}
+  - {type: chain, a: [120, 450], b: [300, 450], n: 5, broken: true}
+  - {type: bird, at: [430, 160], scale: 1.2}
+  - {type: dashes, pts: [[260, 280], [340, 220], [400, 180]], w: 3, head: 12}

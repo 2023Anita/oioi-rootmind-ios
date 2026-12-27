@@ -1,0 +1,13 @@
+id: competitive
+kind: word
+root: pet
+chain: 一起追求的 → 竞争的；有竞争力的
+idea: 两人并肩冲刺，几乎同时撞线，满是速度线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [280, 364], face: right, mood: strain, lean: 30, hands: {r: [360, 280]}, feet: {l: [220, 460], r: [340, 450]}, scarf: red}
+  - {type: person, name: q, hip: [320, 364], face: right, mood: strain, lean: 30, hands: {r: [400, 280]}, feet: {l: [260, 460], r: [380, 450]}}
+  - {type: line, pts: [[450, 240], [450, 466]], w: 3}
+  - {type: line, pts: [[450, 300], [540, 300]], w: 2, col: red}
+  - {type: motion, at: [180, 320], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: motion, at: [180, 380], ang: 180, n: 3, len: 30, gap: 14}

@@ -1,0 +1,10 @@
+id: consider
+kind: word
+root: sider
+chain: 一起观察星象 → 仔细考虑 → 考虑；认为
+idea: 人托着下巴仰头看着满天星星，认真地想
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
+  - {type: star_sky, at: [0, 0], pts: [[340, 100], [420, 160], [480, 90], [380, 220], [520, 230]], r: 14}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: think, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [250, 240], l: [180, 330]}, scarf: red, look: -30}
+  - {type: bubble, at: [110, 160], rx: 50, ry: 34, kind: thought, fill: paper, tail: [170, 220], dots: [[95, 160], [110, 160], [125, 160]]}

@@ -1,0 +1,12 @@
+id: confine
+kind: word
+root: fin
+chain: 圈在边界内 → 出不去 → 限制
+idea: 一只羊被一圈栅栏围在中间，想出去出不去
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: fence, at: [300, 470], scale: 1.5, n: 9, gap: 40}
+  - {type: sheep, at: [300, 380], scale: 1.2}
+  - {type: fence, at: [300, 330], scale: 1.0, n: 8, gap: 34}
+  - {type: line, pts: [[474, 174], [526, 226]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[526, 174], [474, 226]], w: 9, col: red, smooth: false}

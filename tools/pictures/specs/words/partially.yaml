@@ -1,0 +1,8 @@
+id: partially
+kind: word
+root: part
+chain: 只有一部分地 → 部分地
+idea: 一个杯子只装了一部分水，一轮月亮只亮了一部分
+items:
+  - {type: jug, at: [220, 330], scale: 1.6, level: 0.4}
+  - {type: moon_phase, at: [450, 240], scale: 1.2, phase: 0.4}

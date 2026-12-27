@@ -1,0 +1,9 @@
+id: jury
+kind: word
+root: jus
+chain: 宣誓的人 → 陪审团
+idea: 围栏后坐着两排人，前面是天平
+items:
+  - {type: box, at: [100, 330], size: [400, 140], depth: 14, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: crowd, at: [300, 300], scale: 2.2, n: 6, rows: 2}
+  - {type: scale, at: [300, 400], arm: 50, tilt: 0, height: 70, left: {type: ball, r: 10, col: gold, 'off': [0, -6]}, right: {type: ball, r: 10, col: gold, 'off': [0, -6]}}

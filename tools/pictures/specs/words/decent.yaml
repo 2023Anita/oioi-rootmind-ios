@@ -1,0 +1,9 @@
+id: decent
+kind: word
+root: dec
+chain: 得体 → 像个样子 → 体面的；像样的
+idea: 人穿戴整齐、戴着帽子，礼貌地鞠躬
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], lean: 20, face: right, mood: happy, hands: {r: [330, 380], l: [320, 300]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red, hat: ink}
+  - {type: star, at: [420, 140], r: 16, col: gold}

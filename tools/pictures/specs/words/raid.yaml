@@ -1,0 +1,14 @@
+id: raid
+kind: word
+chain: 船突然靠岸 → 举盾冲向村子 → 突袭
+idea: 一条船冲上岸，持盾举剑的人大步冲向岸边的房子
+items:
+  - {type: water, y: 400, x: [40, 270], rows: 3, col: sky}
+  - {type: boat, at: [150, 340], scale: 1.2}
+  - {type: ground, y: 470, x: [270, 560], shadows: [[340, 50]]}
+  - {type: house, at: [480, 470], scale: 0.9}
+  - {type: person, name: p, hip: [340, 360], lean: 25, face: right, mood: shout, hands: {r: [420, 250], l: [330, 330]}, feet: {l: [290, 466], r: [390, 450]}, scarf: red}
+  - {type: sword, at: '@p.hand_r+[24,-24]', scale: 0.7, ang: -45}
+  - {type: shield, at: '@p.hand_l+[10,0]', scale: 0.55}
+  - {type: motion, at: [250, 320], ang: 180, n: 3, len: 34, gap: 16}
+  - {type: bold_arrow, pts: [[200, 150], [330, 120], [450, 170]], width: 20, col: red}

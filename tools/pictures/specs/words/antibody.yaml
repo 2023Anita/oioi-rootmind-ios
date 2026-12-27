@@ -1,0 +1,19 @@
+id: antibody
+kind: word
+chain: 身体派出的小卫兵 → 抓住病毒 → 抗体
+idea: 几个叉形小分子牢牢夹住一颗带刺的病毒球
+items:
+  - {type: ball, at: [300, 300], r: 70, col: sage}
+  - {type: effort, at: [300, 300], r: 70, angles: [0, 45, 90, 135, 180, 225, 270, 315], len: 18}
+  - {type: line, pts: [[300, 120], [300, 200]], w: 7, col: red}
+  - {type: line, pts: [[300, 120], [270, 80]], w: 7, col: red}
+  - {type: line, pts: [[300, 120], [330, 80]], w: 7, col: red}
+  - {type: line, pts: [[300, 480], [300, 400]], w: 7, col: red}
+  - {type: line, pts: [[300, 480], [270, 520]], w: 7, col: red}
+  - {type: line, pts: [[300, 480], [330, 520]], w: 7, col: red}
+  - {type: line, pts: [[480, 300], [400, 300]], w: 7, col: red}
+  - {type: line, pts: [[480, 300], [520, 270]], w: 7, col: red}
+  - {type: line, pts: [[480, 300], [520, 330]], w: 7, col: red}
+  - {type: line, pts: [[120, 300], [200, 300]], w: 7, col: red}
+  - {type: line, pts: [[120, 300], [80, 270]], w: 7, col: red}
+  - {type: line, pts: [[120, 300], [80, 330]], w: 7, col: red}

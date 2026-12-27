@@ -1,0 +1,12 @@
+id: compromise
+kind: word
+root: mit
+chain: 双方一起许诺 → 各退一步 → 妥协
+idea: 两个人从两边各往中间走一步，握手，中间有条虚线
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40], [380, 40]]}
+  - {type: dashes, pts: [[300, 140], [300, 466]], w: 3}
+  - {type: person, name: p, hip: [230, 364], face: right, mood: calm, hands: {r: [296, 320]}, feet: {l: [208, 466], r: [252, 466]}, scarf: red}
+  - {type: person, name: q, hip: [370, 364], face: left, mood: calm, hands: {l: [304, 320]}, feet: {l: [348, 466], r: [392, 466]}}
+  - {type: arrow, pts: [[120, 200], [200, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 200], [400, 200]], col: red, w: 5}

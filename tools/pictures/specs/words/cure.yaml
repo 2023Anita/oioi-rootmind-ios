@@ -1,0 +1,12 @@
+id: cure
+kind: word
+root: cura
+chain: 细心照料 → 治好 → 治愈；疗法
+idea: 医生递上药瓶，病人头上的绷带拿掉，笑了
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [250, 320]}, feet: {l: [144, 466], r: [196, 466]}}
+  - {type: bottle, at: [265, 310], scale: 0.6}
+  - {type: person, name: p, hip: [420, 358], face: left, mood: happy, hands: {l: [300, 320]}, feet: {l: [394, 466], r: [446, 466]}, scarf: red}
+  - {type: bandage, at: [480, 430], scale: 0.5}
+  - {type: heart, at: [420, 130], r: 20}

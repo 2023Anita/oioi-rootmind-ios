@@ -1,0 +1,14 @@
+id: submission
+kind: word
+root: mit
+chain: 放到下面 → 交上去；服从 → 提交；服从
+idea: 人把文件放进桌上的收件盒，自己低头
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 364], face: right, mood: calm, lean: 30, hands: {l: [320, 355], r: [330, 350]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
+  - {type: poly, pts: [[300, 380], [520, 380], [520, 392], [300, 392]], fill: gold}
+  - {type: line, pts: [[320, 392], [320, 466]], w: 4}
+  - {type: line, pts: [[500, 392], [500, 466]], w: 4}
+  - {type: box, at: [340, 340], size: [100, 40], depth: 20, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: paper, at: [380, 330], scale: 0.4}
+  - {type: arrow, pts: [[380, 200], [380, 290]], col: red, w: 5}

@@ -1,0 +1,11 @@
+id: temper
+kind: word
+root: temp
+chain: 冷热调和 → 一个人的性情 → 脾气
+idea: 人气得冒火大喊，头顶冒烟，旁边温度计冲到顶
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 50]]}
+  - {type: person, name: p, hip: [230, 356], face: right, mood: angry, hands: {r: [300, 250], l: [180, 250]}, feet: {l: [208, 466], r: [252, 466]}, bend: {r_arm: 1, l_arm: -1}, scarf: red}
+  - {type: cloud, at: [230, 120], scale: 0.7, dark: true}
+  - {type: thermometer, at: [430, 300], scale: 1.4, level: 0.95}
+  - {type: effort, at: [240, 190], r: 40, angles: [-160, -20], len: 16, col: red}

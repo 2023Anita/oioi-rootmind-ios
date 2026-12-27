@@ -1,0 +1,8 @@
+id: bundle
+kind: word
+root: bind
+chain: 捆成小捆 → 一捆；一大堆
+idea: 一大捆木棍中间用红绳扎紧
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bundle, at: [300, 330], scale: 2.0}

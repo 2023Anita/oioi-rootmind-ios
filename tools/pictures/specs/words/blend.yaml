@@ -1,0 +1,12 @@
+id: blend
+kind: word
+chain: 两种东西搅在一起 → 分不出彼此 → 混合；交融
+idea: 两只壶分别倒下红色和蓝色，在碗里搅成一团旋涡
+items:
+  - {type: jug, at: [150, 140], scale: 0.8, ang: 60, level: 0.4}
+  - {type: jug, at: [450, 140], scale: 0.8, ang: -60, flip: true, level: 0.4}
+  - {type: dashes, pts: [[210, 170], [270, 320]], w: 4, col: red}
+  - {type: dashes, pts: [[390, 170], [330, 320]], w: 4, col: sky}
+  - {type: bowl, at: [300, 400], scale: 2.4}
+  - {type: orbit, at: [300, 370], rx: 70, ry: 18, a0: 0, a1: 300, col: red}
+  - {type: orbit, at: [300, 370], rx: 40, ry: 10, a0: 180, a1: 470, col: sky}

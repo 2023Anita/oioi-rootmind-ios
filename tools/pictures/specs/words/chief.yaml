@@ -1,0 +1,10 @@
+id: chief
+kind: word
+root: capit
+chain: 领头的人 → 首领；主要的
+idea: 戴帽子的红围巾领头人走在最前，后面跟着一群人
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [420, 358], face: right, mood: calm, hands: {r: [480, 260]}, feet: {l: [394, 466], r: [446, 466]}, scarf: red, hat: gold}
+  - {type: crowd, at: [180, 440], scale: 1.12, n: 4, rows: 1}
+  - {type: bold_arrow, pts: [[220, 320], [330, 320]], width: 14, col: red}

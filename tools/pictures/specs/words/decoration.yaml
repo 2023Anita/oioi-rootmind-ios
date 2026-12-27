@@ -1,0 +1,15 @@
+id: decoration
+kind: word
+root: dec
+chain: 用来美饰的东西 → 装饰；装饰品
+idea: 窗边挂着彩旗，门前摆着花
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 470], scale: 2.2}
+  - {type: line, pts: [[120, 220], [300, 270], [480, 220]], w: 3}
+  - {type: poly, pts: [[170, 236], [190, 240], [178, 264]], fill: red}
+  - {type: poly, pts: [[240, 256], [260, 258], [250, 282]], fill: gold}
+  - {type: poly, pts: [[350, 256], [370, 254], [360, 280]], fill: red}
+  - {type: poly, pts: [[420, 238], [440, 234], [432, 258]], fill: gold}
+  - {type: flower, at: [120, 430], scale: 0.7}
+  - {type: flower, at: [480, 430], scale: 0.7}

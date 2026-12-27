@@ -1,0 +1,11 @@
+id: landscape
+kind: word
+chain: 冰川磨出的湖、谷和山丘 → 风景；地貌
+idea: 远山、圆丘、山谷里一个湖，一眼看去的大片地貌
+items:
+  - {type: mountain, at: [180, 250], scale: 2.2}
+  - {type: mountain, at: [420, 280], scale: 1.6}
+  - {type: poly, pts: [[40, 400], [200, 330], [360, 400], [560, 340], [560, 560], [40, 560]], fill: sage}
+  - {type: water, y: 450, x: [200, 420], rows: 2, col: sky}
+  - {type: tree, at: [480, 380], scale: 0.6}
+  - {type: cloud, at: [470, 110], scale: 0.7}

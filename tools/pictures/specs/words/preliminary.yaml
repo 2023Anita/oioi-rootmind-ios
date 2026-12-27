@@ -1,0 +1,11 @@
+id: preliminary
+kind: word
+root: limin
+chain: 进门之前的 → 正式开始前 → 初步的；预赛
+idea: 人在起跑线前先压腿热身，前面才是正式跑道
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: person, hip: [200, 360], face: right, mood: calm, hands: {r: [270, 420], l: [260, 430]}, feet: {l: [150, 466], r: [280, 440]}, scarf: red, lean: 30, bend: {l_leg: 1}}
+  - {type: line, pts: [[330, 470], [330, 400]], w: 6, col: red}
+  - {type: dashes, pts: [[360, 440], [540, 440]], w: 3, head: 12}
+  - {type: flag, at: [520, 380], scale: 0.8}

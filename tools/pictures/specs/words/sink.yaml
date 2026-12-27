@@ -1,0 +1,9 @@
+id: sink
+kind: word
+chain: 重的往下沉到底 → 下沉；水槽
+idea: 水里一块石头往下沉到底，旁边的木头浮在水面
+items:
+  - {type: water, y: 160, x: [60, 540], rows: 9, gap: 36, col: sky}
+  - {type: log, at: [420, 150], scale: 0.7}
+  - {type: stone, at: [220, 450], r: 40, col: ink}
+  - {type: dashes, pts: [[220, 190], [220, 390]], w: 3, head: 14, col: red}

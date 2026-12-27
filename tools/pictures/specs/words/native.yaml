@@ -1,0 +1,10 @@
+id: native
+kind: word
+root: nat
+chain: 在这里出生的 → 本地的；本土的
+idea: 一棵扎着深根的树旁，红围巾的人站在自家小屋门前
+items:
+  - {type: tree, at: [150, 300], scale: 1.4, roots: true}
+  - {type: house, at: [420, 470], scale: 1.2}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [290, 364], face: right, mood: happy, feet: {l: [268, 466], r: [312, 466]}, scarf: red}

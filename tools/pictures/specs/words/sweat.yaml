@@ -1,0 +1,10 @@
+id: sweat
+kind: word
+chain: 大太阳下跑步 → 满头冒水珠 → 汗；出汗
+idea: 烈日下人在奔跑，额头和身上的汗珠往外飞
+items:
+  - {type: sun, at: [480, 110], scale: 1.0}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 50]]}
+  - {type: person, name: p, hip: [280, 360], lean: 15, face: right, mood: strain, hands: {r: [340, 300], l: [220, 320]}, feet: {l: [230, 466], r: [340, 450]}, bend: {r_leg: 1}, scarf: red}
+  - {type: drops, pts: [[250, 210], [330, 200], [230, 250], [350, 240]], scale: 0.25}
+  - {type: motion, at: [170, 330], ang: 180, n: 3, len: 30, gap: 14}

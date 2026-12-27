@@ -1,0 +1,9 @@
+id: accurate
+kind: word
+root: cura
+chain: 用心对准 → 准确的
+idea: 天平两边一模一样平，指针正指中间
+items:
+  - {type: scale, at: [300, 170], arm: 160, tilt: 0, height: 290, left: {type: ball, r: 28, col: gold}, right: {type: ball, r: 28, col: gold}}
+  - {type: line, pts: [[300, 130], [300, 90]], w: 5, col: red}
+  - {type: star, at: [420, 90], r: 16, col: gold}

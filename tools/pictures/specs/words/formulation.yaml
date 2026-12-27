@@ -1,0 +1,13 @@
+id: formulation
+kind: word
+root: form
+chain: 定成小样 → 按量调配 → 配方；构想；表述
+idea: 量勺把几样原料按份量舀进一只碗里调配
+items:
+  - {type: bowl, at: [300, 400], scale: 2.0, food: false}
+  - {type: jug, at: [140, 230], scale: 1.0, ang: -50, level: 0.5}
+  - {type: dashes, pts: [[200, 230], [250, 280], [280, 340]], w: 3, head: 12}
+  - {type: bottle, at: [460, 220], scale: 0.8, ang: 40}
+  - {type: drops, pts: [[420, 290], [380, 330]], scale: 0.25}
+  - {type: ball, at: [300, 160], r: 18, col: red}
+  - {type: dashes, pts: [[300, 190], [300, 340]], w: 3, head: 12, col: red}

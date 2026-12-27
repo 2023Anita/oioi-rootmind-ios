@@ -1,0 +1,12 @@
+id: skeptical
+kind: word
+root: scope
+chain: 仔细审视 → 不轻易信 → 怀疑的
+idea: 推销的人举着一瓶药水夸个不停，红围巾的人抱着胳膊斜眼打量
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: think, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {l: [190, 300], r: [150, 300]}, scarf: red}
+  - {type: person, name: b, hip: [430, 364], face: left, mood: happy, feet: {l: [412.0, 466], r: [448.0, 466]}, hands: {l: [360, 240]}}
+  - {type: bottle, at: [350, 220], scale: 0.6}
+  - {type: bubble, at: [200, 120], rx: 50, ry: 34, kind: thought, fill: paper, tail: [180, 200], dots: [[185, 120], [200, 120], [215, 120]]}
+  - {type: sound, at: [390, 260], ang: 180, span: 60, n: 2}

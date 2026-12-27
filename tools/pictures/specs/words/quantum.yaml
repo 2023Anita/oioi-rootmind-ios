@@ -1,0 +1,11 @@
+id: quantum
+kind: word
+root: quant
+chain: 多少 → 最小的一份份能量 → 量子
+idea: 一个小核心外绕着几圈轨道，轨道上各有一颗小球
+items:
+  - {type: sphere, at: [300, 300], scale: 0.6}
+  - {type: orbit, at: [300, 300], rx: 200, ry: 70, w: 3}
+  - {type: orbit, at: [300, 300], rx: 130, ry: 40, w: 3}
+  - {type: ball, at: [500, 300], r: 14, col: red}
+  - {type: ball, at: [200, 330], r: 12, col: gold}

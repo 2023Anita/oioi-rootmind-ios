@@ -1,0 +1,10 @@
+id: spin
+kind: word
+chain: 绕着中心一圈圈飞转 → 旋转；纺
+idea: 一个陀螺在地上飞快旋转，周围绕着旋转箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[220, 270], [380, 270], [300, 450]], fill: red}
+  - {type: line, pts: [[300, 200], [300, 270]], w: 7}
+  - {type: orbit, at: [300, 300], rx: 160, ry: 50, a0: 0, a1: 320, col: red}
+  - {type: motion, at: [150, 300], ang: 180, n: 3, len: 30, gap: 14}

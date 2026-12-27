@@ -1,0 +1,12 @@
+id: aware
+kind: word
+chain: 心里一下注意到 → 意识到的
+idea: 人在海滩上看见满地塑料瓶，头上灯泡一亮
+items:
+  - {type: wash, pts: [[66, 420], [534, 420], [534, 500], [66, 500]], col: gold, opacity: 0.4}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: surprise, look: 20, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: bottle, at: [330, 450], scale: 0.4, ang: 80}
+  - {type: bottle, at: [420, 455], scale: 0.4, ang: -70}
+  - {type: bottle, at: [500, 450], scale: 0.4, ang: 90}
+  - {type: bulb, at: [180, 120], scale: 0.7, 'on': true}
+  - {type: sight, from: [200, 250], to: [420, 450], spread: 40, opacity: 0.2}

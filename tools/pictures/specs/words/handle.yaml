@@ -1,0 +1,8 @@
+id: handle
+kind: word
+chain: 握在手里的那一截 → 把手 → 处理
+idea: 手稳稳握住杯子的把手，把冒热气的杯子端起来
+items:
+  - {type: cup, at: [300, 320], scale: 2.4, steam: true}
+  - {type: hand, at: [430, 340], scale: 1.2, ang: -90, flip: true, curl: 0.6}
+  - {type: bold_arrow, pts: [[150, 450], [150, 350]], width: 14, col: red}

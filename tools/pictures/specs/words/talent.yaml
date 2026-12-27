@@ -1,0 +1,13 @@
+id: talent
+kind: word
+chain: 四岁就能弹钢琴的天生本事 → 天赋；人才
+idea: 一个小孩坐在琴键前弹得满场音符飞舞，头顶一颗星
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[260, 330], [520, 330], [520, 360], [260, 360]], fill: ink, opacity: 0.6}
+  - {type: line, pts: [[280, 360], [280, 470]], w: 5}
+  - {type: line, pts: [[500, 360], [500, 470]], w: 5}
+  - {type: person, name: p, hip: [200, 390], face: right, mood: happy, scale: 0.7, hands: {r: [300, 330], l: [290, 335]}, feet: {l: [240, 466], r: [255, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: note, at: [380, 220], scale: 0.9}
+  - {type: note, at: [480, 170], scale: 0.7}
+  - {type: star, at: [190, 150], r: 24, col: gold}

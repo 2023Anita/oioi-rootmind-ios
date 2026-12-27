@@ -1,0 +1,13 @@
+id: misleading
+kind: word
+chain: 路牌指向了错的方向 → 误导的
+idea: 路牌明明指向悬崖，真正的路却往另一边，人照着路牌走了过去
+items:
+  - {type: poly, pts: [[300, 470], [560, 470], [560, 560], [300, 560]], fill: gold}
+  - {type: ground, y: 470, x: [40, 300]}
+  - {type: signpost, at: [200, 350], scale: 1.2}
+  - {type: dashes, pts: [[180, 500], [60, 500]], w: 4, col: sage, head: 12}
+  - {type: person, name: p, hip: [330, 360], lean: 15, face: right, mood: happy, hands: {r: [370, 380], l: [300, 380]}, feet: {l: [300, 466], r: [360, 466]}, scarf: red}
+  - {type: poly, pts: [[420, 470], [560, 470], [560, 560], [450, 560]], fill: paper}
+  - {type: line, pts: [[420, 470], [450, 560]], w: 4}
+  - {type: effort, at: [440, 470], r: 30, angles: [-120, -60], len: 12, col: red}

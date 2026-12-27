@@ -1,0 +1,13 @@
+id: hurricane
+kind: word
+chain: 打着旋的超级风暴 → 飓风
+idea: 一团巨大的旋转云涡压向海岸，椰树被吹得弯腰
+items:
+  - {type: orbit, at: [260, 200], rx: 160, ry: 110, a0: 0, a1: 330}
+  - {type: orbit, at: [260, 200], rx: 100, ry: 70, a0: 90, a1: 420}
+  - {type: orbit, at: [260, 200], rx: 40, ry: 30, a0: 180, a1: 500}
+  - {type: cloud, at: [160, 120], scale: 0.8, dark: true}
+  - {type: water, y: 450, x: [40, 330], rows: 3, col: sky}
+  - {type: ground, y: 450, x: [330, 560]}
+  - {type: b97_palm, at: [470, 330], scale: 1.0, ang: 25}
+  - {type: motion, at: [400, 260], ang: 0, n: 4, len: 50, gap: 18}

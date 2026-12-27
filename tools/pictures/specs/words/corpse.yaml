@@ -1,0 +1,10 @@
+id: corpse
+kind: word
+root: corp
+chain: 只剩身体 → 尸体
+idea: 一个人盖着布静静躺着，旁边一块墓碑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wash, pts: [[100, 440], [400, 430], [420, 466], [90, 466]], col: sky, opacity: 0.6}
+  - {type: line, pts: [[100, 440], [400, 430]], w: 4}
+  - {type: tombstone, at: [480, 400]}

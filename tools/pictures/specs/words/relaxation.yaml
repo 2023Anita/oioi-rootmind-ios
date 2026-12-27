@@ -1,0 +1,11 @@
+id: relaxation
+kind: word
+root: lax
+chain: 放松 → 舒舒服服歇着
+idea: 人坐在椅子上端着热茶，舒展双腿，身边一株花
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [240, 410], scale: 1.4}
+  - {type: person, hip: [246, 380], face: right, mood: happy, hands: {r: [310, 300], l: [300, 310]}, feet: {l: [360, 460], r: [380, 466]}, scarf: red}
+  - {type: cup, at: [320, 290], scale: 0.6, steam: true}
+  - {type: flower, at: [470, 420], scale: 0.9}

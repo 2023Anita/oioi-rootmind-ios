@@ -1,0 +1,12 @@
+id: fictional
+kind: word
+root: fig
+chain: 虚构的 → 书里编出来的 → 虚构的
+idea: 打开的书里伸出一座城堡和一只飞鸟
+items:
+  - {type: book, at: [300, 420], scale: 2.6}
+  - {type: castle, at: [300, 250], scale: 1.0}
+  - {type: bird, at: [420, 150], scale: 0.8}
+  - {type: bird, at: [190, 170], scale: 0.6}
+  - {type: dashes, pts: [[200, 380], [220, 300]], w: 3}
+  - {type: dashes, pts: [[400, 380], [380, 300]], w: 3}

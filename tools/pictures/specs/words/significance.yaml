@@ -1,0 +1,8 @@
+id: significance
+kind: word
+root: sign
+chain: 有记号的分量 → 重要性；意义
+idea: 天平一边一把小钥匙，却比另一边一大堆石子还重
+items:
+  - {type: scale, at: [300, 190], arm: 150, tilt: -18, height: 280, left: {type: key, scale: 0.6}, right: {type: pile, scale: 0.6, rows: 3}}
+  - {type: star, at: [150, 120], r: 18, col: gold}

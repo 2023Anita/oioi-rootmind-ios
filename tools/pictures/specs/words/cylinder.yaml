@@ -1,0 +1,8 @@
+id: cylinder
+kind: word
+chain: 上下两个一样的圆面 → 直直连成筒 → 圆柱体
+idea: 一个大圆柱，红箭头标出它的高
+items:
+  - {type: b98_cylinder, at: [290, 300], scale: 2.6}
+  - {type: arrow, pts: [[450, 440], [450, 160]], col: red, w: 5}
+  - {type: arrow, pts: [[450, 160], [450, 440]], col: red, w: 5}

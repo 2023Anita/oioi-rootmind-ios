@@ -1,0 +1,10 @@
+id: cooperation
+kind: word
+root: oper
+chain: 一起工作 → 合作
+idea: 两个人一起抬起一根长木头，步调一致
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
+  - {type: person, name: p, hip: [170, 364], face: right, mood: strain, hands: {l: [190, 280], r: [200, 270]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
+  - {type: person, name: q, hip: [430, 364], face: right, mood: strain, hands: {l: [450, 280], r: [460, 270]}, feet: {l: [408, 466], r: [452, 466]}}
+  - {type: log, at: [320, 260], scale: 2.4}

@@ -1,0 +1,12 @@
+id: conservation
+kind: word
+root: serv
+chain: 全部保住 → 保护；守恒
+idea: 两只手从两边捧着一个小地球，上面长着树
+items:
+  - {type: globe, at: [300, 330], scale: 1.6}
+  - {type: tree, at: [300, 200], scale: 0.5}
+  - {type: hand, at: [160, 380], scale: 1.2, ang: 60}
+  - {type: hand, at: [440, 380], scale: 1.2, ang: -60, flip: true}
+  - {type: arrow, pts: [[120, 260], [180, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[480, 260], [420, 300]], col: red, w: 5}

@@ -1,0 +1,12 @@
+id: significant
+kind: word
+root: sign
+chain: 做了记号的 → 很要紧 → 重要的；显著的
+idea: 一地小石子中，一块大石上插着红旗，格外显眼
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[320, 80]]}
+  - {type: pile, at: [130, 466], scale: 0.6, rows: 2}
+  - {type: pile, at: [480, 466], scale: 0.6, rows: 2}
+  - {type: stone, at: [310, 420], r: 50, col: gold}
+  - {type: flag, at: [330, 286]}
+  - {type: bold_arrow, pts: [[200, 160], [280, 240]], width: 14, col: red}

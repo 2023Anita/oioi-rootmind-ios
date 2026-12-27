@@ -1,0 +1,13 @@
+id: content
+kind: word
+root: tain
+chain: 被握在里面的东西 → 内容；含量 → 满足的
+idea: 打开的箱子里装满各样东西，人拿放大镜细看里面
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 110]]}
+  - {type: box, at: [220, 340], size: [170, 110], depth: 34, faces: {front: gold}}
+  - {type: book, at: [270, 320], scale: 0.5}
+  - {type: gem, at: [330, 320], scale: 0.4}
+  - {type: bread, at: [380, 320], scale: 0.4}
+  - {type: person, name: p, hip: [120, 356], face: right, mood: think, hands: {r: [200, 290], l: [100, 400]}, feet: {l: [98, 466], r: [142, 466]}, scarf: red}
+  - {type: magnifier, at: [230, 280], scale: 0.8}

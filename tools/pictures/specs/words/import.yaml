@@ -1,0 +1,12 @@
+id: import
+kind: word
+root: port
+chain: 运进来 → 进口；输入
+idea: 装满箱子的船从外面驶进港口，红箭头向里
+items:
+  - {type: water, y: 400, x: [40, 560], rows: 3, col: sky}
+  - {type: poly, pts: [[440, 330], [560, 330], [560, 560], [440, 560]], fill: gold, opacity: 0.5}
+  - {type: boat, at: [280, 350], scale: 1.3}
+  - {type: box, at: [240, 270], size: [50, 40], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: box, at: [300, 270], size: [50, 40], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: bold_arrow, pts: [[70, 180], [230, 180], [400, 180]], width: 18, col: red}

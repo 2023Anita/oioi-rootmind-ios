@@ -1,0 +1,12 @@
+id: chorus
+kind: word
+chain: 大家一起跟着唱的那一段 → 副歌；合唱
+idea: 台上的人和台下的人都张嘴举手一起唱，音符满天
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 275], face: front, mood: happy, scale: 0.8, hands: {l: [240, 220], r: [360, 220]}, feet: {l: [282.4, 360], r: [317.6, 360]}, scarf: red}
+  - {type: poly, pts: [[180, 360], [420, 360], [420, 380], [180, 380]], fill: gold}
+  - {type: crowd, at: [300, 450], scale: 1.5, n: 6, rows: 1, gap: 70, happy: true}
+  - {type: note, at: [120, 150], scale: 0.8}
+  - {type: note, at: [450, 130], scale: 0.8}
+  - {type: note, at: [300, 80], scale: 0.6}

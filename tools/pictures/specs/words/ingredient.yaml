@@ -1,0 +1,13 @@
+id: ingredient
+kind: word
+root: grad
+chain: 走进去的东西 → 放进锅里的料 → 成分；原料
+idea: 鸡蛋、面包和水滴沿着红箭头走进一只大碗
+items:
+  - {type: bowl, at: [300, 420], scale: 2.0, food: false}
+  - {type: egg, at: [110, 180], scale: 0.8, cracked: false}
+  - {type: bread, at: [300, 130], scale: 0.8}
+  - {type: drop, at: [490, 180], scale: 0.8}
+  - {type: bold_arrow, pts: [[150, 240], [240, 340]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[300, 190], [300, 330]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[450, 240], [360, 340]], width: 14, col: red}

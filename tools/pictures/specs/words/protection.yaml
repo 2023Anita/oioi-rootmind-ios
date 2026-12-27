@@ -1,0 +1,12 @@
+id: protection
+kind: word
+root: tect
+chain: 挡在前面的东西 → 保护
+idea: 盾牌挡在婴儿前面，飞来的石子被弹开
+items:
+  - {type: baby, at: [170, 380], scale: 1.4}
+  - {type: shield, at: [330, 320], scale: 1.6, col: gold}
+  - {type: stone, at: [470, 200], r: 14}
+  - {type: stone, at: [500, 300], r: 12}
+  - {type: dashes, pts: [[460, 210], [390, 280], [470, 360]], w: 3, head: 10, col: red}
+  - {type: motion, at: [530, 200], ang: 0, n: 2, len: 20, gap: 14}

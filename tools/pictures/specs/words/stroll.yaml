@@ -1,0 +1,12 @@
+id: stroll
+kind: word
+chain: 饭后沿着河边慢慢走 → 散步
+idea: 夕阳下一家人沿着河边的小路悠闲地走
+items:
+  - {type: sun, at: [460, 160], half: true}
+  - {type: water, y: 240, x: [40, 560], rows: 3, col: sky}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: happy, hands: {r: [260, 340]}, feet: {l: [178.0, 466], r: [222.0, 466]}, scarf: red}
+  - {type: person, name: a, hip: [300, 371], face: right, mood: happy, scale: 0.9, hands: {l: [262, 340], r: [340, 350]}, feet: {l: [280.2, 466], r: [319.8, 466]}, dress: gold, hair: long}
+  - {type: person, name: c, hip: [380, 402], face: right, mood: happy, scale: 0.6, hands: {l: [342, 352]}, feet: {l: [366.8, 466], r: [393.2, 466]}}
+  - {type: footprints, pts: [[60, 500], [160, 500]], n: 3, scale: 0.4}

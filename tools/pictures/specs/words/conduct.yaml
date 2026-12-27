@@ -1,0 +1,13 @@
+id: conduct
+kind: word
+root: duc
+chain: 一起引导 → 指挥；进行；行为
+idea: 人挥着指挥棒，几个音符跟着一起响
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 358], face: back, mood: calm, hands: {r: [380, 200], l: [220, 220]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
+  - {type: line, pts: [[380, 200], [430, 150]], w: 4}
+  - {type: note, at: [150, 150], scale: 0.6}
+  - {type: note, at: [460, 280], scale: 0.6}
+  - {type: drum, at: [160, 420], scale: 0.7}
+  - {type: lyre, at: [460, 420], scale: 0.6}

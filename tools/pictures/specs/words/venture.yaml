@@ -1,0 +1,13 @@
+id: venture
+kind: word
+root: ven
+chain: 冒险前往 → 冒险的事业
+idea: 商船扬帆驶向远方的大浪，船上堆着货物
+items:
+  - {type: wash, pts: [[66, 380], [534, 380], [534, 500], [66, 500]], col: sky, opacity: 0.35}
+  - {type: water, y: 400, x: [85, 515], rows: 3, col: sky}
+  - {type: boat, at: [250, 340], scale: 1.4}
+  - {type: sack, at: [220, 320], scale: 0.4}
+  - {type: coin, at: [280, 330], scale: 0.5, stack: 2}
+  - {type: wave, at: [480, 370], scale: 0.8}
+  - {type: bold_arrow, pts: [[350, 200], [480, 200]], width: 18, col: red}

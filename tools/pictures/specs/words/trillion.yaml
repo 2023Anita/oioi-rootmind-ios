@@ -1,0 +1,11 @@
+id: trillion
+kind: word
+root: llion
+chain: 三 + 百万 → 百万的三次方 → 万亿
+idea: 三座更高的硬币塔，高得快顶到天
+items:
+  - {type: line, pts: [[60, 480], [540, 480]], w: 4}
+  - {type: coin, at: [160, 450], scale: 1.4, stack: 14}
+  - {type: coin, at: [300, 450], scale: 1.4, stack: 14}
+  - {type: coin, at: [440, 450], scale: 1.4, stack: 14}
+  - {type: bold_arrow, pts: [[540, 420], [540, 120]], width: 12, col: red}

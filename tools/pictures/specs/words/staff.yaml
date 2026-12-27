@@ -1,0 +1,12 @@
+id: staff
+kind: word
+chain: 一家单位里干活的全体 → 全体员工
+idea: 医院门口一排穿着工作服的医生护士站在一起
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: house, at: [300, 250], scale: 1.4}
+  - {type: person, name: a, hip: [110, 384], face: right, mood: happy, scale: 0.75, feet: {l: [94, 466], r: [126, 466]}, hat: red}
+  - {type: person, name: b, hip: [200, 384], face: right, mood: happy, scale: 0.75, feet: {l: [184, 466], r: [216, 466]}, hat: sky}
+  - {type: person, name: c, hip: [300, 384], face: front, mood: happy, scale: 0.75, feet: {l: [284, 466], r: [316, 466]}, scarf: red, hat: red}
+  - {type: person, name: d, hip: [400, 384], face: right, mood: happy, scale: 0.75, feet: {l: [384, 466], r: [416, 466]}, hat: sky}
+  - {type: person, name: e, hip: [490, 384], face: left, mood: happy, scale: 0.75, feet: {l: [474, 466], r: [506, 466]}, hat: red}

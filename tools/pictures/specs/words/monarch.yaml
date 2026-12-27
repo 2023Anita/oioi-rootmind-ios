@@ -1,0 +1,10 @@
+id: monarch
+kind: word
+root: arch
+chain: 一个人统治 → 君主
+idea: 戴王冠的人站在高台上，下面一群人仰望
+items:
+  - {type: box, at: [210, 330], size: [180, 60], depth: 30}
+  - {type: person, name: p, hip: [300, 218], face: front, mood: calm, hands: {r: [360, 250]}, feet: {l: [274, 326], r: [326, 326]}, scarf: red}
+  - {type: crown, at: [300, 64], scale: 0.5}
+  - {type: crowd, at: [300, 520], scale: 1.12, n: 5, rows: 1}

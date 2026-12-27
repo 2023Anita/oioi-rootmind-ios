@@ -1,0 +1,10 @@
+id: cattle
+kind: word
+root: capit
+chain: 一头一头数的牲口 → 牛；牲畜
+idea: 草地上两头牛，旁边几道计数的竖线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ox, at: [190, 380], scale: 1.4}
+  - {type: ox, at: [420, 400], scale: 1.2}
+  - {type: tally, at: [450, 180], scale: 0.9, n: 4}

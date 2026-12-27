@@ -1,0 +1,12 @@
+id: competition
+kind: word
+root: pet
+chain: 一起追求 → 比赛 → 竞争
+idea: 三个人在跑道上一起冲向终点的红旗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [140, 364], face: right, mood: strain, lean: 25, feet: {l: [90, 460], r: [200, 450]}}
+  - {type: person, name: p, hip: [260, 364], face: right, mood: strain, lean: 25, feet: {l: [210, 460], r: [320, 450]}, scarf: red}
+  - {type: person, name: b, hip: [370, 364], face: right, mood: strain, lean: 25, feet: {l: [320, 460], r: [430, 450]}}
+  - {type: flag, at: [520, 370]}
+  - {type: motion, at: [80, 330], ang: 180, n: 3, len: 30, gap: 14}

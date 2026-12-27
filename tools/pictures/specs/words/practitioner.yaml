@@ -1,0 +1,12 @@
+id: practitioner
+kind: word
+root: pract
+chain: 天天动手做的人 → 执业者；医生
+idea: 医生给坐着的病人量体温、包扎手臂
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: chair, at: [400, 420], scale: 1.0, flip: true}
+  - {type: person, name: b, hip: [394, 410], face: left, mood: sad, feet: {l: [336, 466], r: [320, 466]}, hands: {l: [330, 380], r: [350, 390]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: person, name: p, hip: [220, 364], face: right, mood: calm, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [320, 380], l: [300, 300]}, scarf: red}
+  - {type: thermometer, at: [300, 280], scale: 0.4, level: 0.6}
+  - {type: bandage, at: [330, 382], scale: 0.5, ang: 10}

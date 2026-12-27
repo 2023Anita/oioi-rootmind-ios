@@ -1,0 +1,13 @@
+id: illegal
+kind: word
+root: leg
+chain: 不合法律 → 违法的 → 非法的
+idea: 法律石板上一个大红叉，一个人背着口袋偷偷翻过栅栏
+items:
+  - {type: tablet, at: [150, 250], scale: 1.6}
+  - {type: line, pts: [[110, 210], [190, 290]], w: 9, col: red, smooth: false}
+  - {type: line, pts: [[190, 210], [110, 290]], w: 9, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: fence, at: [420, 440], scale: 1.2, n: 4, gap: 34}
+  - {type: person, hip: [420, 300], face: right, mood: surprise, hands: {r: [470, 330], l: [380, 340]}, feet: {l: [370, 420], r: [470, 380]}, scarf: red, lean: 40, bend: {l_leg: 1}}
+  - {type: sack, at: [350, 250], scale: 0.6}
