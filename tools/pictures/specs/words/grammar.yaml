@@ -1,13 +1,16 @@
 id: grammar
 kind: word
 root: graph
-chain: 书写的规矩 → 词该怎么排 → 语法
-idea: 三块不同颜色的积木按顺序排在尺子上，第四块被手按规矩放进去
+chain: 写字的规矩 → 词块要按顺序排 → 语法
+idea: 一排积木词块按正确顺序排好打勾；下面同样的积木顺序乱了打叉；角落一支羽毛笔
 items:
-  - {type: ruler, at: [300, 400], scale: 4.0}
-  - {type: box, at: [110, 320], size: [70, 60], depth: 12, faces: {front: sky, top: sky}}
-  - {type: box, at: [200, 320], size: [70, 60], depth: 12, faces: {front: red, top: red}}
-  - {type: box, at: [290, 320], size: [70, 60], depth: 12, faces: {front: gold, top: gold}}
-  - {type: box, at: [400, 170], size: [70, 60], depth: 12, faces: {front: sage, top: sage}}
-  - {type: bold_arrow, pts: [[440, 250], [420, 300]], width: 12, col: red}
-  - {type: hand, at: [480, 130], scale: 0.8, ang: -120}
+  - {type: box, at: [100, 150], size: [100, 70], depth: 14, faces: {front: red}}
+  - {type: box, at: [220, 150], size: [100, 70], depth: 14, faces: {front: gold}}
+  - {type: box, at: [340, 150], size: [100, 70], depth: 14, faces: {front: sky}}
+  - {type: arrow, pts: [[100, 250], [440, 250]], col: red}
+  - {type: b96_check, at: [500, 180], scale: 0.6}
+  - {type: box, at: [100, 340], size: [100, 70], depth: 14, faces: {front: sky}, dang: 10}
+  - {type: box, at: [220, 340], size: [100, 70], depth: 14, faces: {front: red}, dang: -12}
+  - {type: box, at: [340, 340], size: [100, 70], depth: 14, faces: {front: gold}, dang: 8}
+  - {type: b96_cross_x, at: [500, 370], scale: 0.6}
+  - {type: pen, at: [500, 500], scale: 0.5, ang: 40}

@@ -1,10 +1,14 @@
 id: meaningful
 kind: word
-chain: 帮别人一把，心里暖暖的 → 有意义的
-idea: 年轻人搀扶拄拐的老人过路，两人头顶一颗心
+chain: 今天种下小树 → 将来给孩子们遮阴 → 有意义的
+idea: 志愿者和孩子一起种下一棵小树苗，旁边虚线画出它将来长成的大树，树下有人乘凉
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 40], [350, 40]]}
-  - {type: person, name: a, hip: [230, 360], face: right, mood: happy, hands: {r: [330, 310], l: [210, 380]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
-  - {type: person, name: b, hip: [360, 375], lean: 15, face: right, mood: happy, beard: true, hands: {l: [335, 310], r: [420, 350]}, feet: {l: [340, 466], r: [390, 466]}}
-  - {type: cane, at: [420, 350], to: [430, 466]}
-  - {type: heart, at: [300, 150], r: 30}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 380], lean: 25, face: right, mood: happy, hands: {r: [240, 430], l: [230, 440]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: shovel, at: [250, 420], scale: 0.6, ang: 20}
+  - {type: sprout, at: [300, 466], scale: 0.8, stage: 2}
+  - {type: person, hip: [360, 410], face: left, mood: happy, scale: 0.55, feet: {l: [350, 466], r: [370, 466]}}
+  - {type: dashes, pts: [[460, 466], [460, 300]], w: 3}
+  - {type: dashes, pts: [[380, 300], [370, 200], [420, 140], [500, 140], [550, 200], [540, 300], [380, 300]], w: 3}
+  - {type: bold_arrow, pts: [[320, 380], [380, 300], [400, 260]], width: 14, col: red}
+  - {type: star, at: [460, 90], r: 14, sparkle: true}

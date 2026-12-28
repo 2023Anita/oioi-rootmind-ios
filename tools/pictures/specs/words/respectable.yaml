@@ -1,13 +1,13 @@
 id: respectable
 kind: word
 root: spect
-chain: 值得回头看 → 可敬的；体面的
-idea: 胸前挂着奖章的老人走过，旁边的人都回头敬重地看着
+chain: 衣着整齐、为人正派 → 邻居都回头致意 → 体面的；可敬的
+idea: 戴帽打扮整齐、夹着书的老师站在整洁的房子前，两位邻居向他点头鞠躬
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: person, name: o, hip: [380, 364], face: right, mood: happy, feet: {l: [362.0, 466], r: [398.0, 466]}, hands: {r: [440, 330]}, beard: true}
-  - {type: coin_face, at: [380, 290], scale: 0.4}
-  - {type: person, name: a, hip: [150, 364], face: right, mood: happy, feet: {l: [132.0, 466], r: [168.0, 466]}, scarf: red}
-  - {type: person, name: b, hip: [240, 385], face: right, mood: happy, scale: 0.8, feet: {l: [225.6, 466], r: [254.4, 466]}}
-  - {type: dashes, pts: [[180, 220], [340, 240]], w: 3, col: red, head: 14}
-  - {type: star, at: [380, 150], r: 18, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [130, 466], scale: 1.6}
+  - {type: person, name: t, hip: [290, 345], face: right, mood: happy, hat: ink, hands: {r: [330, 330], l: [250, 330]}, feet: {l: [270, 466], r: [310, 466]}, scarf: red}
+  - {type: book, at: [250, 330], scale: 0.6}
+  - {type: person, name: a, hip: [420, 370], lean: -25, face: left, mood: happy, scale: 0.85, hands: {l: [380, 380], r: [440, 390]}, feet: {l: [410, 466], r: [450, 466]}}
+  - {type: person, name: b, hip: [510, 370], lean: -25, face: left, mood: happy, scale: 0.85, hands: {l: [470, 380], r: [530, 390]}, feet: {l: [500, 466], r: [540, 466]}}
+  - {type: star, at: [290, 150], r: 20, col: gold, sparkle: true}

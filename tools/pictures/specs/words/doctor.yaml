@@ -1,10 +1,15 @@
 id: doctor
 kind: word
 root: doc
-chain: 教人、懂行的人 → 医生；博士
-idea: 穿白衣的医生一手拿药瓶，一手拿书
+chain: 戴着听诊器给病人听心跳 → 医生
+idea: 医生把听诊器贴在病人胸口，耳朵上挂着听诊管，旁边放着出诊药箱
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 358], face: front, mood: calm, hands: {r: [380, 320], l: [220, 320]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red, dress: sky}
-  - {type: bottle, at: [395, 300], scale: 0.6}
-  - {type: book, at: [200, 320], scale: 0.6}
+  - {type: person, name: d, hip: [200, 360], face: right, mood: think, hands: {r: [330, 300], l: [170, 340]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: line, pts: ['@d.head+[6,10]', [220, 270], [260, 300], [330, 300]], w: 3}
+  - {type: ringshape, at: [334, 300], r: 9, k: 0.8, fill: ink}
+  - {type: person, name: q, hip: [380, 365], face: left, mood: calm, scale: 0.9, hands: {l: [350, 380], r: [410, 380]}, feet: {l: [360, 466], r: [400, 466]}}
+  - {type: b98_suitcase, at: [500, 430], scale: 0.6}
+  - {type: poly, pts: [[490, 410], [510, 410], [510, 418], [490, 418]], fill: red}
+  - {type: heart_organ, at: [470, 220], scale: 0.4}
+  - {type: sound, at: [430, 230], ang: 180, n: 2}

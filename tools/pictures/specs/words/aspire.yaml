@@ -1,11 +1,14 @@
 id: aspire
 kind: word
 root: spir
-chain: 朝着目标急切呼吸 → 一心向上 → 渴望
-idea: 山脚下的人仰望山顶的星星，伸手往上够
+chain: 孩子拿着烧瓶，梦想穿上白大褂做研究 → 渴望
+idea: 孩子举着烧瓶踮脚望向思想泡泡，泡泡里是自己长大后用显微镜做实验
 items:
-  - {type: mountain, at: [400, 330], scale: 2.4}
-  - {type: star, at: [400, 80], r: 30, col: gold}
-  - {type: ground, y: 480, x: [40, 560]}
-  - {type: person, hip: [130, 390], face: right, look: -50, mood: happy, hands: {r: [200, 250], l: [100, 430]}, feet: {l: [110, 476], r: [150, 476]}, scarf: red}
-  - {type: dashes, pts: [[180, 220], [300, 130], [370, 90]], col: red, head: 12}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: k, hip: [170, 400], face: right, scale: 0.7, mood: happy, look: -20, hands: {r: [220, 330], l: [130, 430]}, feet: {l: [155, 462], r: [185, 466]}, scarf: red}
+  - {type: b98_flask, at: [228, 312], scale: 0.5}
+  - {type: bubble, at: [400, 190], rx: 140, ry: 110, kind: thought, tail: [230, 340], fill: gold}
+  - {type: person, hip: [360, 240], face: right, scale: 0.8, mood: happy, coat: true, hands: {r: [420, 200], l: [410, 210]}, feet: {l: [345, 290], r: [375, 290]}, scarf: false}
+  - {type: magnifier, at: [440, 190], scale: 0.6}
+  - {type: b98_flask, at: [480, 250], scale: 0.4}
+  - {type: star, at: [470, 110], r: 10, col: gold}

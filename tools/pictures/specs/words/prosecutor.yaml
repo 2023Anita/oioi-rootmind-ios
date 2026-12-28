@@ -1,11 +1,14 @@
 id: prosecutor
 kind: word
-chain: 在法庭上指控被告的人 → 检察官；公诉人
-idea: 法庭里一人站着指向被告，手里举着证据照片，法官敲槌
+chain: 法庭上指控被告的人 → 检察官；公诉人
+idea: 审判席旁，拿着案卷的检察官伸手直指被告席栏杆后低头的人
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [180, 356], face: right, mood: angry, hands: {r: [280, 260], l: [150, 300]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
-  - {type: paper, at: [130, 280], scale: 0.6}
-  - {type: person, name: d, hip: [450, 380], face: left, mood: sad, scale: 0.8, feet: {l: [435, 466], r: [465, 466]}}
-  - {type: gavel, at: [460, 140], scale: 0.9}
-  - {type: dashes, pts: [[290, 255], [390, 260]], w: 3, head: 12, col: red}
+  - {type: person, name: j, hip: [465, 200], face: left, mood: angry, scale: 0.8, hands: {l: [400, 210], r: [490, 215]}, feet: {l: [445, 290], r: [470, 290]}}
+  - {type: b106_panel, pts: [400, 220, 560, 466], lines: [40]}
+  - {type: gavel, at: [430, 190], scale: 1.0, ang: -30}
+  - {type: person, name: p, hip: [110, 360], lean: 6, face: right, mood: angry, hands: {r: [230, 300], l: [80, 340]}, feet: {l: [80, 466], r: [150, 466]}, scarf: red}
+  - {type: paper, at: [70, 330], scale: 0.6, seal: true}
+  - {type: person, name: d, hip: [310, 390], face: left, mood: sad, scale: 0.85, hands: {l: [290, 410], r: [330, 410]}, feet: {l: [295, 466], r: [325, 466]}}
+  - {type: fence, at: [310, 420], scale: 0.6, n: 4}
+  - {type: dashes, pts: [[240, 300], [290, 330]], w: 3, head: 12, col: red}

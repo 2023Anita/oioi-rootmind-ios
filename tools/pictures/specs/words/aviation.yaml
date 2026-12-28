@@ -1,10 +1,13 @@
 id: aviation
 kind: word
-chain: 飞机飞上蓝天 → 航空
-idea: 一架飞机在云间飞过，下面是跑道
+chain: 飞机腾空、驶离跑道 → 航空
+idea: 一架飞机从带虚线的跑道上抬头起飞，旁边有塔台和风向袋
 items:
-  - {type: cloud, at: [140, 160]}
-  - {type: cloud, at: [460, 300], scale: 0.8}
-  - {type: paper_plane, at: [300, 230], scale: 2.6, ang: -15}
-  - {type: line, pts: [[60, 480], [540, 480]], w: 5}
-  - {type: dashes, pts: [[100, 460], [500, 460]], w: 3, head: 0, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[40, 440], [400, 440]], w: 4}
+  - {type: dashes, pts: [[60, 455], [380, 455]], col: paper, w: 5}
+  - {type: wash, pts: [[40, 440], [400, 440], [400, 470], [40, 470]], col: ink, opacity: 0.3}
+  - {type: b96_plane, at: [380, 260], scale: 1.6, ang: -18}
+  - {type: dashes, pts: [[150, 430], [260, 360], [300, 320]], col: red, w: 4}
+  - {type: flag, at: [500, 360], scale: 0.7, col: red}
+  - {type: cloud, at: [150, 140], scale: 0.7}

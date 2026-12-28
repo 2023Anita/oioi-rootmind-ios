@@ -1,16 +1,17 @@
 id: particle
 kind: word
 root: part
-chain: 小小的一部分 → 微粒；粒子
-idea: 光束里飘着许多极小的颗粒
+chain: 小小的一部分 → 放大才看见 → 微粒；粒子
+idea: 一束阳光里，放大镜下面一颗颗小微粒被放大成圆球
 items:
-  - {type: sun, at: [90, 100], scale: 0.6}
-  - {type: cone, from: [110, 120], to: [480, 420], spread: 40, opacity: 0.15}
-  - {type: ball, at: [250, 250], r: 4, col: ink}
-  - {type: ball, at: [300, 300], r: 3, col: ink}
-  - {type: ball, at: [350, 280], r: 4, col: ink}
-  - {type: ball, at: [380, 360], r: 3, col: ink}
-  - {type: ball, at: [320, 380], r: 4, col: ink}
-  - {type: ball, at: [420, 330], r: 3, col: ink}
-  - {type: ball, at: [270, 320], r: 3, col: ink}
-  - {type: magnifier, at: [350, 320], scale: 1.2}
+  - {type: sun, at: [90, 90], scale: 0.8}
+  - {type: poly, pts: [[120, 120], [560, 380], [560, 560], [80, 160]], fill: gold, opacity: 0.18}
+  - {type: magnifier, at: [330, 330], scale: 3.0}
+  - {type: ball, at: [300, 300], r: 16, col: red}
+  - {type: ball, at: [350, 280], r: 12, col: ink}
+  - {type: ball, at: [330, 350], r: 14, col: sky}
+  - {type: ball, at: [280, 345], r: 10, col: gold}
+  - {type: ball, at: [190, 200], r: 3, col: ink}
+  - {type: ball, at: [230, 230], r: 2, col: ink}
+  - {type: ball, at: [480, 360], r: 3, col: ink}
+  - {type: ball, at: [520, 420], r: 2, col: ink}

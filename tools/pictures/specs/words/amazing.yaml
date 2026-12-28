@@ -1,10 +1,11 @@
 id: amazing
 kind: word
-chain: 一口气飞几千公里不停 → 惊人的；了不起的
-idea: 一只鸟飞越海洋和地球的大弧线，人张嘴惊叹
+chain: 小鸟一口气飞越半个地球 → 惊人的
+idea: 一只小鸟沿着跨越整个地球的长弧线飞，地上的人张大嘴惊叹
 items:
-  - {type: globe, at: [400, 380], scale: 1.6}
-  - {type: dashes, pts: [[260, 350], [300, 160], [500, 120], [540, 300]], w: 3, head: 14}
-  - {type: bird, at: [380, 140], scale: 1.0}
-  - {type: ground, y: 470, x: [40, 260]}
-  - {type: person, name: p, hip: [140, 356], face: right, mood: surprise, hands: {l: [80, 240], r: [200, 240]}, feet: {l: [115, 466], r: [165, 466]}, scarf: red}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: globe, at: [380, 330], scale: 1.6}
+  - {type: dashes, pts: [[260, 300], [280, 150], [430, 120], [520, 220], [500, 320]], col: red, w: 4, head: true}
+  - {type: b98_pigeon, at: [300, 160], scale: 0.7, ang: -20}
+  - {type: person, hip: [110, 370], face: right, mood: surprise, hands: {l: [70, 280], r: [150, 280]}, feet: {l: [90, 476], r: [135, 476]}, scarf: red}
+  - {type: effort, at: [115, 250], r: 34, angles: [-150, -90, -30], len: 14, col: red}

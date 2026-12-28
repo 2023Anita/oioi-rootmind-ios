@@ -1,11 +1,13 @@
 id: dedicate
 kind: word
 root: dict
-chain: 郑重说定献出 → 献出；致力于
-idea: 人双手把一颗心献给一本书
+chain: 郑重说“献给你” → 双手奉上 → 献出；致力于
+idea: 红围巾的人躬身双手把一卷乐谱献给对面的妻子，嘴边有话语气泡
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [170, 358], lean: 10, face: right, mood: happy, hands: {r: [290, 300], l: [280, 310]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
-  - {type: heart, at: [310, 290], r: 30}
-  - {type: book, at: [440, 330], scale: 1.2}
-  - {type: bold_arrow, pts: [[340, 200], [420, 250]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[190, 50], [450, 40]]}
+  - {type: person, name: p, hip: [190, 360], lean: 25, face: right, mood: happy, hands: {l: [290, 300], r: [300, 312]}, feet: {l: [150, 466], r: [220, 466]}, scarf: red}
+  - {type: paper, at: [320, 290], scale: 0.7, ang: -10, lines: 3}
+  - {type: note, at: [322, 280], scale: 0.5}
+  - {type: person, name: q, hip: [460, 360], face: left, mood: surprise, dress: sky, hair: long, hands: {l: [370, 296], r: [380, 320]}, feet: {l: [440, 466], r: [480, 466]}}
+  - {type: bubble, at: [150, 130], rx: 60, ry: 38, kind: speech, tail: [200, 200], fill: gold, dots: [[130, 130], [150, 130], [170, 130]]}
+  - {type: bold_arrow, pts: [[240, 200], [300, 180], [370, 200]], width: 16, col: red}

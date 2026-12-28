@@ -1,9 +1,12 @@
 id: weird
 kind: word
-chain: 树倒着长在半空 → 不合常理 → 古怪的
-idea: 一棵树头朝下悬在空中，树下的人瞪大眼睛歪着头
+chain: 房子倒挂、鱼在天上游 → 不合常理 → 古怪的
+idea: 天上倒挂着一座房子，鱼在空中游，地上的人吃惊得跳起来
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
-  - {type: tree, at: [380, 220], scale: 1.6, ang: 180}
-  - {type: person, name: p, hip: [180, 360], face: right, look: -30, mood: surprise, hands: {r: [230, 250], l: [150, 380]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
-  - {type: bubble, at: [180, 120], rx: 40, ry: 30, kind: thought, tail: [180, 200]}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: house, at: [400, 220], scale: 1.0, ang: 180}
+  - {type: fish, at: [200, 150], scale: 1.0}
+  - {type: fish, at: [480, 320], scale: 0.8, flip: true}
+  - {type: tree, at: [500, 420], scale: 0.6, ang: 180}
+  - {type: person, name: p, hip: [140, 370], face: right, mood: surprise, look: -20, hands: {r: [180, 280], l: [100, 280]}, feet: {l: [120, 460], r: [160, 456]}, scarf: red}
+  - {type: effort, at: [140, 260], r: 40, angles: [-150, -90, -30], len: 12, col: red}

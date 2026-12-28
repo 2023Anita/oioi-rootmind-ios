@@ -1,11 +1,14 @@
 id: actively
 kind: word
 root: act
-chain: 主动去做 → 干劲十足地 → 积极地
-idea: 红围巾的人笑着推着满车货往前跑，带着速度线
+chain: 抢着举手、站起来发言 → 积极地
+idea: 课堂上两个学生高高举手、一人站起来大声发言，老师指着他们
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[240, 50], [400, 60]]}
-  - {type: cart_wagon, at: [420, 400], scale: 1.4}
-  - {type: person, name: p, hip: [240, 358], lean: 25, face: right, mood: happy, hands: {r: [340, 380], l: [335, 370]}, feet: {l: [190, 466], r: [280, 456]}, scarf: red}
-  - {type: motion, at: [140, 330], ang: 180, n: 3, len: 30, gap: 14}
-  - {type: bold_arrow, pts: [[300, 200], [450, 200]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [480, 260], scale: 1.0}
+  - {type: person, hip: [120, 370], face: right, scale: 0.85, mood: happy, hands: {r: [150, 190], l: [100, 420]}, feet: {l: [100, 466], r: [140, 466]}, scarf: false}
+  - {type: person, name: s, hip: [240, 360], face: right, mood: shout, hands: {r: [330, 260], l: [220, 400]}, feet: {l: [215, 466], r: [265, 466]}, scarf: red}
+  - {type: person, hip: [360, 380], face: right, scale: 0.8, mood: happy, hands: {r: [380, 210], l: [340, 420]}, feet: {l: [340, 466], r: [380, 466]}, scarf: false}
+  - {type: effort, at: [150, 190], r: 20, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: effort, at: [380, 210], r: 20, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: sound, at: [345, 240], ang: -20, n: 3}

@@ -1,9 +1,8 @@
 id: soy
 kind: word
 chain: 豆荚里一粒粒黄豆 → 大豆；酱油
-idea: 剥开的豆荚露出黄豆，旁边一小碗深色酱油
+idea: 一个大大的绿色豆荚剥开露出圆圆的黄豆，旁边几颗豆子和一罐深色酱油
 items:
-  - {type: poly, pts: [[90, 260], [300, 200], [340, 230], [120, 300]], fill: sage}
-  - {type: b98_beans, at: [210, 250], scale: 1.4}
-  - {type: bowl, at: [420, 380], scale: 1.2, food: false}
-  - {type: wash, pts: [[370, 370], [470, 370], [460, 390], [380, 390]], col: ink, opacity: 0.8}
+  - {type: b96_pod, at: [260, 260], scale: 3.2}
+  - {type: b98_beans, at: [200, 430], scale: 1.4}
+  - {type: b98_jar, at: [460, 420], scale: 1.4, col: ink}

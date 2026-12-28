@@ -1,11 +1,16 @@
 id: eventual
 kind: word
 root: ven
-chain: 最后出来的 → 最终的
-idea: 一座帝国城堡在长长的战争后最终倒塌
+chain: 打了一场又一场 → 走到最后，帝国倒塌 → 最终的
+idea: 一条长长的红色路线穿过几把交叉的剑，终点是一座正在崩塌的城堡
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: castle, at: [330, 380], scale: 1.6, ang: 8}
-  - {type: effort, at: [330, 470], r: 60, angles: [-170, -150, -30, -10], len: 22}
-  - {type: hourglass, at: [100, 200], scale: 0.8, top: 0.02}
-  - {type: bold_arrow, pts: [[500, 150], [500, 300]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[60, 440], [160, 400], [260, 430], [360, 380]], w: 4, head: 14, col: red}
+  - {type: sword, at: [110, 360], scale: 0.4, ang: 45}
+  - {type: sword, at: [110, 360], scale: 0.4, ang: -45}
+  - {type: sword, at: [220, 330], scale: 0.4, ang: 45}
+  - {type: sword, at: [220, 330], scale: 0.4, ang: -45}
+  - {type: castle, at: [430, 340], scale: 0.95, ang: 12}
+  - {type: b96_crack, at: [430, 340], scale: 0.5, ang: 80}
+  - {type: blocks, at: [400, 470], size: [30, 24], cells: [[0, 0], [1.2, 0], [3, 0]], cols: [gold]}
+  - {type: hourglass, at: [100, 140], scale: 0.6}

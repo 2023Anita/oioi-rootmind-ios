@@ -1,10 +1,13 @@
 id: constitutional
 kind: word
 root: sist
-chain: 宪法的 → 合乎根本大法的
-idea: 一卷盖着红印的大卷轴立在台座上，旁边一把法槌
+chain: 合乎根本大法的 → 新法对照宪法，合格 → 宪法的
+idea: 法官把一张新法令和一卷大法典并排对照，中间打上红勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
-  - {type: box, at: [220, 380], size: [160, 90], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
-  - {type: paper, at: [300, 260], scale: 1.6, lines: 4, seal: true}
-  - {type: gavel, at: [460, 420], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: scroll, at: [160, 230], scale: 1.4, lines: 5}
+  - {type: paper, at: [440, 230], scale: 0.8, lines: 3}
+  - {type: dashes, pts: [[250, 230], [380, 230]], w: 3, col: red}
+  - {type: b96_check, at: [310, 160], scale: 1.0}
+  - {type: person, name: j, hip: [300, 390], face: front, mood: calm, scale: 0.7, hands: {r: [350, 360]}, feet: {l: [285, 466], r: [315, 466]}}
+  - {type: gavel, at: [365, 350], scale: 0.5}

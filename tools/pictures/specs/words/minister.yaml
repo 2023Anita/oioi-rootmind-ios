@@ -1,12 +1,13 @@
 id: minister
 kind: word
 root: min
-chain: 地位低的仆人 → 侍奉的人 → 部长；牧师
-idea: 红围巾的小个子弯腰，把卷轴双手呈给坐着戴王冠的人
+chain: 侍奉的人 → 替国家管一摊事的官 → 部长；牧师
+idea: 政府大楼前，部长站在插旗的讲台后对着话筒宣布，背后是新学校
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [420, 40]]}
-  - {type: chair, at: [420, 410], flip: true}
-  - {type: person, name: k, hip: [414, 380], face: left, mood: calm, hands: {l: [350, 320]}, feet: {l: [356, 466], r: [340, 466]}, scarf: red, bend: {l_leg: -1, r_leg: -1}}
-  - {type: crown, at: [414, 236], scale: 0.4}
-  - {type: person, name: p, hip: [200, 385], face: right, mood: calm, scale: 0.8, lean: 30, hands: {l: [290, 330], r: [300, 335]}, feet: {l: [182, 466], r: [218, 466]}, scarf: red}
-  - {type: scroll, at: [320, 320], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [430, 300], scale: 1.2}
+  - {type: poly, pts: [[180, 470], [200, 360], [300, 360], [320, 470]], fill: gold}
+  - {type: person, name: p, hip: [250, 300], face: right, mood: happy, scale: 0.9, hands: {r: [310, 250], l: [210, 330]}, feet: {l: [240, 360], r: [260, 360]}, hat: ink}
+  - {type: b97_mic, at: [300, 330], scale: 0.6}
+  - {type: flag, at: [150, 300], scale: 0.7, col: red}
+  - {type: crowd, at: [430, 450], scale: 0.5, n: 5}

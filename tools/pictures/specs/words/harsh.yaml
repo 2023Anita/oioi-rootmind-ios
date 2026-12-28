@@ -1,11 +1,11 @@
 id: harsh
 kind: word
-chain: 山顶风雪刮个不停 → 小草也难活 → 严酷的；刺耳的
-idea: 寒风裹着乌云扫过山顶，一株小草在峰顶缩着身子
+chain: 狂风雪砸在山顶，小草也难活 → 严酷的
+idea: 冰冷的山顶狂风夹雪横扫，一株小草被吹得弯到地面，周围石头裂开
 items:
-  - {type: poly, pts: [[40, 540], [300, 220], [560, 540]], fill: sky}
-  - {type: poly, pts: [[250, 282], [300, 220], [350, 282], [320, 270], [300, 290], [280, 268]], fill: paper}
-  - {type: sprout, at: [300, 205], scale: 0.3, stage: 1}
-  - {type: cloud, at: [140, 110], scale: 1.0, dark: true}
-  - {type: motion, at: [470, 160], ang: 180, n: 4, len: 70, gap: 22}
-  - {type: effort, at: [300, 200], r: 30, angles: [-150, -30, -90], len: 12, col: red}
+  - {type: mountain, at: [300, 380], scale: 2.4}
+  - {type: motion, at: [100, 200], ang: 0, n: 5, len: 90, gap: 22}
+  - {type: drops, pts: [[200, 150], [260, 190], [320, 140], [380, 200], [440, 160], [500, 220]], scale: 0.2, col: sky}
+  - {type: sprout, at: [300, 230], scale: 0.7, stage: 1, ang: 50}
+  - {type: b96_crack, at: [300, 330], scale: 0.6}
+  - {type: effort, at: [310, 210], r: 40, angles: [200, 330], len: 14}

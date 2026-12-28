@@ -1,11 +1,15 @@
 id: deliberately
 kind: word
-chain: 鸟故意装作翅膀受伤 → 故意地
-idea: 鸟拖着一只耷拉的翅膀装受伤往远处走，狼跟着它离开了鸟窝，鸟偷偷眨眼
+chain: 盯着你看 → 偏把杯子推下桌 → 故意地
+idea: 猫坐在桌上盯着主人，伸爪把杯子推出桌边，杯子往下掉
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: bowl, at: [80, 455], scale: 0.6}
-  - {type: wolf, at: [270, 410], scale: 0.9}
-  - {type: owl, at: [440, 420], scale: 1.0}
-  - {type: b96_wing, at: [470, 440], scale: 0.9, ang: 200}
-  - {type: dashes, pts: [[200, 330], [480, 330]], w: 3, head: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40]]}
+  - {type: poly, pts: [[220, 300], [480, 300], [480, 316], [220, 316]], fill: gold}
+  - {type: line, pts: [[240, 316], [240, 470]]}
+  - {type: line, pts: [[460, 316], [460, 470]]}
+  - {type: b98_cat, at: [330, 250], scale: 0.9, flip: true}
+  - {type: cup, at: [205, 350], scale: 0.6, ang: -40}
+  - {type: dashes, pts: [[230, 290], [210, 320]], w: 3}
+  - {type: motion, at: [200, 300], ang: -90, n: 3, len: 24, gap: 12}
+  - {type: person, name: p, hip: [100, 360], face: right, mood: surprise, hands: {l: [60, 300], r: [150, 300]}, feet: {l: [80, 466], r: [120, 466]}, scarf: red}
+  - {type: eye_small, at: [330, 160], scale: 0.6}

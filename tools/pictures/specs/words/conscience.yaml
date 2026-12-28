@@ -1,13 +1,13 @@
 id: conscience
 kind: word
 root: sci
-chain: 心里明白是非 → 良心
-idea: 人捡到别人掉的钱袋，胸口小红心亮着，把它还给失主
+chain: 心里明白是非 → 推开不该拿的钱 → 良心
+idea: 一个人捂着胸口，伸手推开别人递来的一袋钱，钱袋打红叉
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
-  - {type: person, name: p, hip: [170, 364], face: right, mood: calm, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [270, 320]}, scarf: red}
-  - {type: moneybag, at: [290, 320], scale: 0.5}
-  - {type: heart, at: [170, 290], r: 14}
-  - {type: dashes, pts: [[170, 270], [170, 220]], w: 3, col: red, head: 14}
-  - {type: person, name: b, hip: [430, 364], face: left, mood: happy, feet: {l: [412.0, 466], r: [448.0, 466]}, hands: {l: [340, 330]}}
-  - {type: bold_arrow, pts: [[230, 210], [360, 230]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: calm, hands: {l: [180, 270], r: [270, 290]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: heart, at: [180, 266], r: 14}
+  - {type: person, name: q, hip: [440, 356], lean: 10, face: left, mood: happy, hat: ink, hands: {l: [330, 300]}, feet: {l: [415, 466], r: [465, 466]}}
+  - {type: moneybag, at: [320, 290], scale: 0.7}
+  - {type: b96_cross_x, at: [320, 190], scale: 0.5}
+  - {type: hand, at: [280, 290], scale: 0.7, ang: 90, spread: 0.2, sleeve: false}

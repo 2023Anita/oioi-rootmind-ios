@@ -1,11 +1,15 @@
 id: former
 kind: word
-chain: 以前的那个 → 以前的；前者
-idea: 退休的人回头看着自己以前坐过的总统椅，现在在教书
+chain: 曾经戴王冠，如今放下去教书 → 以前的；前者
+idea: 左边虚线画出过去戴王冠的他，红色掉头箭头指回去；右边现在的他站在黑板前教书
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 50]]}
-  - {type: dashes, pts: [[120, 470], [120, 330], [200, 330], [200, 470]], w: 3, head: 0}
-  - {type: crown, at: [160, 300], scale: 0.4}
-  - {type: bold_arrow, pts: [[260, 250], [180, 200]], width: 14, col: red}
-  - {type: board, at: [420, 240], scale: 0.8}
-  - {type: person, name: p, hip: [380, 356], face: left, mood: happy, look: -10, hands: {r: [440, 250]}, feet: {l: [358, 466], r: [402, 466]}, scarf: red, beard: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[120, 200], [100, 230], [110, 280], [100, 360], [90, 466]], col: ink}
+  - {type: dashes, pts: [[110, 280], [150, 360], [160, 466]], col: ink}
+  - {type: dashes, pts: [[105, 250], [70, 310]], col: ink}
+  - {type: dashes, pts: [[105, 250], [150, 300]], col: ink}
+  - {type: ringshape, at: [120, 178], r: 22, fill: false}
+  - {type: crown, at: [120, 140], scale: 0.4}
+  - {type: board, at: [440, 260], scale: 0.9}
+  - {type: person, hip: [320, 358], face: right, mood: happy, hands: {r: [390, 250], l: [300, 410]}, feet: {l: [290, 466], r: [350, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[270, 140], [190, 140]], width: 12, col: red}

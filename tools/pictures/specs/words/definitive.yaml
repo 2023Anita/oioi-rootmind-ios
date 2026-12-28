@@ -1,10 +1,16 @@
 id: definitive
 kind: word
 root: fin
-chain: 把边界最终定下来 → 一锤定音 → 决定性的；权威的
-idea: 法槌落下，桌上的地图被画出一条清楚的红线
+chain: 众说纷纭吵个不停 → 一本大书一锤定音 → 权威的；决定性的
+idea: 左边几个人的问号话语泡乱成一团，中间一本巨大的厚书压下来，旁边法槌落下，右边的人都打钩点头
 items:
-  - {type: paper, at: [260, 360], scale: 2.6, lines: 0}
-  - {type: line, pts: [[170, 270], [230, 330], [290, 300], [350, 420]], w: 6, col: red}
-  - {type: gavel, at: [440, 210], scale: 1.4, ang: -20}
-  - {type: effort, at: [400, 290], r: 30, angles: [100, 140, 180], len: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bubble, at: [90, 120], rx: 45, ry: 30, kind: speech, tail: [100, 170], fill: paper, dots: [[80, 120], [100, 120]]}
+  - {type: bubble, at: [170, 90], rx: 45, ry: 30, kind: speech, tail: [160, 140], fill: paper, dots: [[160, 90], [180, 90]]}
+  - {type: crowd, at: [120, 450], n: 2, gap: 60}
+  - {type: box, at: [230, 230], size: [150, 210], depth: 40, faces: {front: red, side: paper, top: paper}}
+  - {type: b97_medal, at: [305, 320], scale: 0.8}
+  - {type: gavel, at: [330, 160], scale: 0.9, ang: -30}
+  - {type: effort, at: [300, 225], r: 40, angles: [-160, -120, -60, -20], len: 14, col: red}
+  - {type: crowd, at: [490, 450], n: 2, gap: 60, happy: true}
+  - {type: b96_check, at: [490, 300], scale: 0.7}

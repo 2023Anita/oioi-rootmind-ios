@@ -1,16 +1,17 @@
 id: affair
 kind: word
 root: fac
-chain: 要去做的事 → 手头一件件事 → 事务；事件
-idea: 人坐在桌前，面前一摞纸，墙上挂钟，正一件件处理
+chain: 几国领导围桌商量用水问题 → 要办的事 → 事务
+idea: 两位领导隔着长桌商量，桌子正中浮着一颗大水滴，各自插着小旗
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: box, at: [300, 330], size: [200, 30], depth: 14, faces: {front: gold, top: gold}}
-  - {type: line, pts: [[320, 360], [320, 470]], w: 5}
-  - {type: line, pts: [[480, 360], [480, 470]], w: 5}
-  - {type: chair, at: [200, 410], scale: 1.0}
-  - {type: person, hip: [206, 380], face: right, mood: think, hands: {r: [320, 320], l: [310, 330]}, feet: {l: [270, 466], r: [286, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: paper, at: [360, 290], scale: 0.8, lines: 2}
-  - {type: paper, at: [420, 280], scale: 0.8, lines: 2}
-  - {type: paper, at: [440, 300], scale: 0.8, lines: 2}
-  - {type: clock, at: [460, 130], scale: 0.9, time: [3, 0]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wash, pts: [[150, 380], [450, 380], [470, 410], [130, 410]], col: gold, opacity: 0.5}
+  - {type: line, pts: [[130, 410], [470, 410]], w: 5}
+  - {type: line, pts: [[300, 410], [300, 466]], w: 6}
+  - {type: drop, at: [300, 250], scale: 1.6, col: sky}
+  - {type: person, hip: [110, 380], face: right, mood: think, hands: {r: [180, 330], l: [80, 420]}, feet: {l: [150, 466], r: [165, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: person, hip: [490, 380], face: left, mood: think, hands: {l: [420, 330], r: [520, 420]}, feet: {l: [450, 466], r: [440, 466]}, bend: {l_leg: -1, r_leg: -1}, scarf: false}
+  - {type: flag, at: [200, 340], scale: 0.4}
+  - {type: flag, at: [400, 340], scale: 0.4}
+  - {type: bubble, at: [150, 140], rx: 50, ry: 32, tail: [130, 220], dots: [[140, 140], [160, 140]]}
+  - {type: bubble, at: [450, 140], rx: 50, ry: 32, tail: [470, 220], dots: [[440, 140], [460, 140]]}

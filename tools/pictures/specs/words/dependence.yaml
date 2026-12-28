@@ -1,12 +1,11 @@
 id: dependence
 kind: word
 root: pend
-chain: 靠着别的东西 → 依赖
-idea: 一株软软的藤蔓靠着一根木棍才站得住
+chain: 全身重量压在拐杖上 → 离了它就站不住 → 依赖
+idea: 一个人整个身子靠在一根拐杖上，拐杖若抽走（虚线）他就会倒
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: line, pts: [[300, 466], [300, 150]], w: 7}
-  - {type: line, pts: [[300, 460], [270, 400], [330, 340], [270, 280], [320, 220], [300, 170]], w: 4, col: sage}
-  - {type: sprout, at: [300, 160], scale: 0.6, stage: 2}
-  - {type: sprout, at: [450, 450], scale: 0.6, stage: 1}
-  - {type: line, pts: [[450, 450], [500, 470]], w: 2}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: person, name: p, hip: [280, 350], lean: 18, face: right, mood: strain, hands: {r: [350, 300], l: [250, 360]}, feet: {l: [250, 466], r: [300, 466]}, bend: {r_leg: 1}, scarf: red}
+  - {type: cane, at: [352, 300], to: [372, 466]}
+  - {type: bold_arrow, pts: [[420, 200], [380, 260], [370, 300]], width: 16, col: red}
+  - {type: effort, at: [360, 300], r: 30, angles: [-60, -20, 20], len: 14, col: red}

@@ -1,12 +1,9 @@
 id: rupture
 kind: word
 root: rupt
-chain: 断开 → 撑不住裂开口子 → 破裂
-idea: 鼓胀的水管裂开一道口子，水喷了出来
+chain: 管子鼓起撑不住 → 裂口喷出水来 → 破裂
+idea: 一根水管中间鼓胀，顶上裂开红色裂口，水柱喷向空中
 items:
-  - {type: line, pts: [[60, 300], [540, 300]], w: 6}
-  - {type: line, pts: [[60, 360], [540, 360]], w: 6}
-  - {type: wash, pts: [[60, 304], [540, 304], [540, 356], [60, 356]], col: sky, opacity: 0.4}
-  - {type: line, pts: [[290, 296], [300, 280], [310, 296]], w: 5, col: red}
-  - {type: drops, pts: [[300, 230], [270, 200], [330, 190], [300, 150]], scale: 0.3}
-  - {type: effort, at: [300, 290], r: 20, angles: [-150, -110, -70, -30], len: 14, col: red}
+  - {type: b107_pipe, at: [300, 360], scale: 1.8}
+  - {type: drops, pts: [[230, 150], [280, 120], [330, 130], [370, 160], [300, 180]], col: sky, scale: 0.4}
+  - {type: effort, at: [300, 310], r: 50, angles: [-150, -30], len: 16, col: red}

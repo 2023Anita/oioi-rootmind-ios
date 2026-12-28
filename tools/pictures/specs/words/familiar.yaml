@@ -1,10 +1,11 @@
 id: familiar
 kind: word
-chain: 回到认识的家和熟人身边 → 熟悉的
-idea: 孩子扑向自家门口的妈妈，房子、门都很亲切
+chain: 一群陌生面孔里一眼认出老熟人 → 熟悉的
+idea: 一排灰色的陌生人中只有一张脸带着红围巾、头上有心，主角笑着朝他挥手，视线虚线连过去
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [430, 470], scale: 1.2}
-  - {type: person, name: m, hip: [330, 356], face: left, mood: happy, hair: long, hands: {l: [270, 320], r: [280, 330]}, feet: {l: [310, 466], r: [350, 466]}}
-  - {type: person, name: c, hip: [200, 396], face: right, mood: happy, scale: 0.65, hands: {r: [265, 330], l: [255, 340]}, feet: {l: [180, 466], r: [220, 466]}, scarf: red}
-  - {type: heart, at: [255, 220], r: 20}
+  - {type: crowd, at: [380, 440], n: 4, rows: 1, gap: 70, cols: [ink, ink, red, ink]}
+  - {type: heart, at: [415, 330], r: 18}
+  - {type: person, name: p, hip: [120, 358], face: right, mood: happy, hands: {r: [180, 220], l: [100, 410]}, feet: {l: [90, 466], r: [150, 466]}, scarf: red}
+  - {type: dashes, pts: ['@p.head+[24,0]', [395, 380]], col: red, head: true}
+  - {type: bulb, at: [120, 140], scale: 0.4, true: true}

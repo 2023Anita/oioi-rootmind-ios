@@ -1,13 +1,16 @@
 id: resentment
 kind: word
 root: sent
-chain: 一再反复去感受 → 怨恨
-idea: 人抱着胳膊坐着生闷气，头上一团乌云，眼睛斜瞪着拿走他东西的人
+chain: 干一样的活拿得少 → 心里越想越不平 → 怨恨
+idea: 两个工人扛着一样的箱子，老板给左边一大袋钱，给右边只一枚硬币，右边的人头顶乌云、怒目而视
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: chair, at: [160, 420], scale: 1.0}
-  - {type: person, name: p, hip: [166, 410], face: right, mood: angry, feet: {l: [224, 466], r: [240, 466]}, hands: {l: [180, 320], r: [150, 320]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: cloud, at: [160, 140], scale: 0.8, dark: true}
-  - {type: person, name: b, hip: [440, 364], face: right, mood: happy, feet: {l: [422.0, 466], r: [458.0, 466]}, hands: {r: [480, 300]}}
-  - {type: gift, at: [500, 290], scale: 0.5}
-  - {type: bold_arrow, pts: [[260, 330], [300, 250], [260, 200], [220, 230]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 410], size: [60, 50], depth: 16}
+  - {type: box, at: [480, 410], size: [60, 50], depth: 16}
+  - {type: person, name: a, hip: [150, 360], face: right, mood: happy, scale: 0.9, hands: {r: [210, 320], l: [110, 380]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: moneybag, at: [230, 300], scale: 1.0}
+  - {type: person, name: boss, hip: [300, 360], face: front, mood: calm, hat: gold, hands: {l: [250, 310], r: [350, 310]}, feet: {l: [285, 466], r: [315, 466]}}
+  - {type: coin, at: [370, 305], scale: 0.3}
+  - {type: person, name: b, hip: [440, 360], face: left, mood: angry, scale: 0.9, hands: {l: [385, 310], r: [480, 380]}, feet: {l: [420, 466], r: [460, 466]}, scarf: red}
+  - {type: cloud, at: [450, 150], scale: 0.8, dark: true}
+  - {type: bolt, at: [455, 200], scale: 0.4, col: red}

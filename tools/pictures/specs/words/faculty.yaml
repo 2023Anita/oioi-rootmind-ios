@@ -1,13 +1,15 @@
 id: faculty
 kind: word
 root: fac
-chain: 做事的本事 → 才能 → 能教书的一群人 → 全体教员
-idea: 黑板前站着三位老师，一个拿书，一个拿笔
+chain: 全校老师坐在一起举手表决 → 全体教员；能力
+idea: 黑板前一排老师（有的拿书、有的拿教鞭）一起举手投票
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: board, at: [300, 200], scale: 1.6}
-  - {type: person, hip: [170, 376], face: right, mood: happy, hands: {l: [140, 400], r: [220, 320]}, feet: {l: [140, 482], r: [200, 482]}, scarf: red, scale: 0.85}
-  - {type: person, hip: [300, 376], face: front, mood: calm, hands: {l: [266, 416], r: [334, 416]}, feet: {l: [270, 482], r: [330, 482]}, scale: 0.85}
-  - {type: person, hip: [430, 376], face: left, mood: happy, hands: {l: [380, 320], r: [460, 400]}, feet: {l: [400, 482], r: [460, 482]}, scale: 0.85}
-  - {type: book, at: [225, 315], scale: 0.5}
-  - {type: pen, at: [375, 310], scale: 0.6, ang: -30}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [300, 150], scale: 0.9}
+  - {type: person, name: a, hip: [100, 380], face: front, scale: 0.8, mood: happy, beard: true, hands: {r: [130, 270], l: [80, 390]}, feet: {l: [85, 466], r: [115, 466]}}
+  - {type: person, name: b, hip: [200, 380], face: front, scale: 0.8, mood: happy, hair: bun, dress: sky, hands: {r: [230, 270], l: [180, 390]}, feet: {l: [185, 466], r: [215, 466]}}
+  - {type: person, name: c, hip: [300, 380], face: front, scale: 0.8, mood: happy, hands: {r: [330, 270], l: [280, 390]}, feet: {l: [285, 466], r: [315, 466]}, scarf: red}
+  - {type: person, name: d, hip: [400, 380], face: front, scale: 0.8, mood: happy, hat: ink, hands: {r: [430, 270], l: [380, 390]}, feet: {l: [385, 466], r: [415, 466]}}
+  - {type: person, name: e, hip: [500, 380], face: front, scale: 0.8, mood: happy, hair: long, dress: sage, hands: {r: [530, 270], l: [480, 390]}, feet: {l: [485, 466], r: [515, 466]}}
+  - {type: book, at: [80, 400], scale: 0.3}
+  - {type: book, at: [380, 400], scale: 0.3}

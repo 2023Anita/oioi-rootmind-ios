@@ -1,12 +1,10 @@
 id: sip
 kind: word
-chain: 端起热茶轻轻抿一小口 → 小口喝；一小口
-idea: 人坐在窗边，双手捧杯凑到嘴边抿一口，窗外下雨
+chain: 端起热茶 → 嘴唇轻轻一抿 → 小口喝；一小口
+idea: 大大的侧脸，嘴唇贴着冒热气的茶杯边，只抿了一小口
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[360, 120], [520, 120], [520, 300], [360, 300]], fill: sky, opacity: 0.2}
-  - {type: line, pts: [[440, 120], [440, 300]], w: 3}
-  - {type: drops, pts: [[390, 170], [480, 200], [410, 250]], scale: 0.2}
-  - {type: chair, at: [200, 410]}
-  - {type: person, name: p, hip: [206, 380], face: right, mood: happy, hands: {r: [252, 250], l: [244, 258]}, feet: {l: [270, 466], r: [286, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: cup, at: [256, 244], scale: 0.4, steam: true}
+  - {type: profile_head, at: [230, 300], scale: 1.6}
+  - {type: cup, at: [400, 350], scale: 1.4, steam: true, ang: -20}
+  - {type: drops, pts: [[345, 345]], col: sky, scale: 0.25}
+  - {type: hand, at: [440, 420], scale: 0.9, ang: -30, curl: 0.8}
+  - {type: arrow, pts: [[470, 250], [380, 320]], col: red, w: 4}

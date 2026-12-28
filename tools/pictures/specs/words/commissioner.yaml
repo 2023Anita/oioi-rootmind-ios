@@ -1,11 +1,13 @@
 id: commissioner
 kind: word
 root: mit
-chain: 受委托的人 → 专员；长官
-idea: 戴王冠的人把一枚星章交给红围巾的人，他接下任务
+chain: 受委托的人 → 统管一方的长官 → 专员
+idea: 胸挂大星徽章的长官站在台上指向前方，下面一排戴帽警员整齐听令
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [420, 40]]}
-  - {type: person, name: k, hip: [160, 364], face: right, mood: calm, hands: {r: [250, 300]}, feet: {l: [138, 466], r: [182, 466]}}
-  - {type: crown, at: [160, 220], scale: 0.35}
-  - {type: star, at: [290, 300], r: 22, col: red}
-  - {type: person, name: p, hip: [420, 364], face: left, mood: happy, hands: {l: [320, 300]}, feet: {l: [398, 466], r: [442, 466]}, scarf: red, hat: ink}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 360], size: [180, 106], depth: 14}
+  - {type: person, name: p, hip: [150, 250], face: right, mood: calm, hat: sky, hands: {r: [250, 200]}, feet: {l: [130, 356], r: [170, 356]}, scarf: red}
+  - {type: star, at: [166, 186], r: 12, col: gold}
+  - {type: person, name: a, hip: [340, 400], face: left, scale: 0.6, hat: sky, feet: {l: [330, 466], r: [350, 466]}}
+  - {type: person, name: b, hip: [420, 400], face: left, scale: 0.6, hat: sky, feet: {l: [410, 466], r: [430, 466]}}
+  - {type: person, name: d, hip: [500, 400], face: left, scale: 0.6, hat: sky, feet: {l: [490, 466], r: [510, 466]}}

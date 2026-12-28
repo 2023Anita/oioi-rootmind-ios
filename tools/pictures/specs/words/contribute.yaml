@@ -1,14 +1,15 @@
 id: contribute
 kind: word
 root: tribut
-chain: 一起拿出来给 → 贡献；促成
-idea: 冰川融化的水和海水一起流进海里，海面升高
+chain: 一起拿出来给 → 每人添上一块 → 贡献；促成
+idea: 三个人各捧一块砖往同一座正在长高的塔上放，红箭头向上
 items:
-  - {type: poly, pts: [[70, 140], [220, 140], [260, 300], [70, 300]], fill: sky, opacity: 0.3}
-  - {type: line, pts: [[70, 140], [220, 140], [260, 300]], w: 4, smooth: false}
-  - {type: drops, pts: [[250, 320], [270, 360]], scale: 0.35}
-  - {type: wash, pts: [[66, 420], [534, 420], [534, 500], [66, 500]], col: sky, opacity: 0.4}
-  - {type: water, y: 440, x: [85, 515], rows: 3, col: sky}
-  - {type: sun, at: [470, 130], scale: 0.9}
-  - {type: bold_arrow, pts: [[300, 320], [380, 400]], width: 18, col: red}
-  - {type: arrow, pts: [[520, 470], [520, 390]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [250, 470], size: [100, 50], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [gold]}
+  - {type: blocks, at: [250, 270], size: [100, 50], cells: [[0, 0]], cols: [red]}
+  - {type: person, name: a, hip: [130, 356], face: right, mood: happy, hands: {r: [240, 240], l: [230, 250]}, feet: {l: [105, 466], r: [155, 466]}, scarf: red}
+  - {type: person, name: b, hip: [440, 356], face: left, mood: happy, hands: {l: [370, 300]}, feet: {l: [415, 466], r: [465, 466]}}
+  - {type: box, at: [340, 280], size: [44, 30], depth: 8}
+  - {type: person, name: c, hip: [520, 400], face: left, mood: happy, scale: 0.6, hands: {l: [490, 370]}, feet: {l: [510, 466], r: [530, 466]}}
+  - {type: box, at: [470, 360], size: [30, 22], depth: 6}
+  - {type: bold_arrow, pts: [[300, 200], [300, 140], [300, 80]], width: 18, col: red}

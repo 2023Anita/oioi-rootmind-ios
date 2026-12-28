@@ -1,11 +1,14 @@
 id: dominate
 kind: word
 root: dom
-chain: 当主人管着 → 支配；占优势
-idea: 高大的人站在台上，伸手压着下面一群小人
+chain: 一棵大树撑开枝叶 → 把周围小苗全压在阴影下 → 支配；占优势
+idea: 一棵巨大的树冠铺满上半个画面，投下大片阴影，树下几株小苗蔫在阴影里，只有树顶晒到太阳
 items:
-  - {type: box, at: [300, 300], size: [160, 170], depth: 30}
-  - {type: person, name: p, hip: [380, 188], face: left, mood: angry, hands: {l: [240, 260]}, feet: {l: [354, 296], r: [406, 296]}, scarf: red}
-  - {type: hand, at: [200, 280], ang: 180}
-  - {type: crowd, at: [160, 445], scale: 0.96, n: 3, rows: 1}
-  - {type: bold_arrow, pts: [[200, 330], [200, 390]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [520, 70], scale: 0.5}
+  - {type: wash, pts: [[60, 470], [540, 470], [480, 300], [120, 300]], col: ink, opacity: 0.25}
+  - {type: tree, at: [300, 250], scale: 2.6}
+  - {type: sprout, at: [110, 465], scale: 0.5, stage: 1}
+  - {type: sprout, at: [480, 465], scale: 0.5, stage: 1}
+  - {type: sprout, at: [170, 465], scale: 0.4, stage: 0}
+  - {type: crown, at: [300, 50], scale: 0.4}

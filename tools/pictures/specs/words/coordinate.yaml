@@ -1,11 +1,15 @@
 id: coordinate
 kind: word
 root: ord
-chain: 排在同一顺序 → 步调一致 → 协调
-idea: 两个人迈着一样的步子抬着一根杆，脚下虚线对齐
+chain: 排成同一顺序 → 大脑指挥手脚一齐配合 → 协调
+idea: 人走在一根绳索上张开双臂保持平衡，头顶的大脑用虚线连到两只手和两只脚
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: calm, hands: {r: [220, 280]}, feet: {l: [150, 466], r: [220, 466]}, scarf: red}
-  - {type: person, name: q, hip: [400, 364], face: right, mood: calm, hands: {r: [440, 280]}, feet: {l: [370, 466], r: [440, 466]}}
-  - {type: line, pts: [[200, 280], [460, 280]], w: 6}
-  - {type: dashes, pts: [[150, 500], [440, 500]], w: 3}
+  - {type: line, pts: [[40, 400], [560, 400]], w: 5}
+  - {type: line, pts: [[60, 400], [60, 470]], w: 5}
+  - {type: line, pts: [[540, 400], [540, 470]], w: 5}
+  - {type: person, name: p, hip: [300, 290], face: front, mood: calm, hands: {l: [190, 230], r: [410, 230]}, feet: {l: [280, 396], r: [320, 396]}, scarf: red}
+  - {type: brain, at: [300, 90], scale: 0.6}
+  - {type: dashes, pts: [[270, 110], [190, 225]], w: 3, col: red}
+  - {type: dashes, pts: [[330, 110], [410, 225]], w: 3, col: red}
+  - {type: dashes, pts: [[250, 100], [140, 300], [276, 390]], w: 3, col: red}
+  - {type: dashes, pts: [[350, 100], [460, 300], [324, 390]], w: 3, col: red}

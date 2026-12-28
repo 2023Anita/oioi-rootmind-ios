@@ -1,13 +1,19 @@
 id: advocacy
 kind: word
 root: voc
-chain: 为它呼喊 → 倡导；拥护
-idea: 一群人举着画有自行车的牌子一起呼喊
+chain: 举牌呼吁修自行车道 → 车道真的修好 → 倡导
+idea: 一群人举着画有自行车的牌子呼喊，下方新铺的车道上有人骑车驶过
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: crowd, at: [260, 400], scale: 1.6, n: 4}
-  - {type: line, pts: [[400, 470], [400, 200]], w: 5}
-  - {type: poly, pts: [[340, 120], [500, 120], [500, 210], [340, 210]], fill: gold, opacity: 0.7}
-  - {type: wheel, at: [390, 170], scale: 0.3}
-  - {type: wheel, at: [450, 170], scale: 0.3}
-  - {type: sound, at: [200, 240], ang: -90, span: 80, n: 3, r0: 20, step: 20}
+  - {type: ground, y: 300, x: [40, 560]}
+  - {type: person, hip: [120, 200], face: right, scale: 0.8, mood: shout, hands: {r: [180, 100], l: [80, 240]}, feet: {l: [100, 296], r: [140, 296]}, scarf: red}
+  - {type: person, hip: [210, 205], face: right, scale: 0.75, mood: shout, hands: {r: [240, 110], l: [190, 240]}, feet: {l: [195, 296], r: [230, 296]}, scarf: false}
+  - {type: line, pts: [[190, 140], [190, 70]], w: 4}
+  - {type: board, at: [250, 70], scale: 0.6}
+  - {type: b101_bike, at: [250, 64], scale: 0.6}
+  - {type: sound, at: [330, 90], ang: 0, n: 3}
+  - {type: bold_arrow, pts: [[420, 120], [440, 250]], width: 14, col: red}
+  - {type: line, pts: [[40, 420], [560, 420]], w: 4}
+  - {type: line, pts: [[40, 500], [560, 500]], w: 4}
+  - {type: dashes, pts: [[60, 460], [540, 460]], col: gold, w: 4}
+  - {type: b101_bike, at: [380, 440], scale: 1.0}
+  - {type: motion, at: [300, 430], ang: 180, n: 3, len: 30}

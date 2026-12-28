@@ -1,13 +1,14 @@
 id: detector
 kind: word
 root: tect
-chain: 揭开遮盖的东西 → 探测器
-idea: 天花板上的警报铃一闻到冒起的烟就大声响
+chain: 天花板上一闻到烟 → 立刻响起警报 → 探测器
+idea: 天花板上的圆形烟雾探测器亮红灯、发出声波，下面烤焦的面包冒烟
 items:
-  - {type: line, pts: [[80, 80], [520, 80]], w: 5}
-  - {type: bell, at: [300, 140]}
-  - {type: sound, at: [300, 140], ang: 0, span: 60, n: 3, r0: 70, step: 24}
-  - {type: sound, at: [300, 140], ang: 180, span: 60, n: 3, r0: 70, step: 24}
-  - {type: cloud, at: [300, 300]}
-  - {type: fire, at: [300, 440], scale: 0.8}
-  - {type: bold_arrow, pts: [[450, 400], [450, 250]], width: 16, col: red}
+  - {type: line, pts: [[40, 80], [560, 80]]}
+  - {type: b103_smokealarm, at: [300, 100], scale: 1.8}
+  - {type: sound, at: [300, 180], ang: 90, n: 3, span: 120}
+  - {type: effort, at: [300, 150], r: 120, angles: [-170, -10], len: 20, col: red}
+  - {type: b98_toast, at: [300, 430], scale: 1.0}
+  - {type: line, pts: [[280, 400], [270, 360], [290, 320], [280, 280]], col: ink, w: 3}
+  - {type: line, pts: [[320, 400], [330, 360], [310, 320], [320, 280]], col: ink, w: 3}
+  - {type: wash, pts: [[250, 330], [350, 330], [330, 260], [270, 260]], col: ink, opacity: 0.15}

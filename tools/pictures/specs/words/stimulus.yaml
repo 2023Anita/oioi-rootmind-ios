@@ -1,12 +1,13 @@
 id: stimulus
 kind: word
 root: stimul
-chain: 戳一下的刺棒 → 刺激；激励
-idea: 赶牛人用尖头棒轻轻一戳，牛一下跳起来往前走
+chain: 尖棒一戳 → 牛猛地一跳 → 刺激；激励
+idea: 人拿一根尖头长棒戳了牛一下，牛受刺激惊跳向前，接触处有红色冲击线
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 70]]}
-  - {type: ox, at: [400, 380], scale: 1.4}
-  - {type: person, name: p, hip: [150, 364], face: right, mood: calm, feet: {l: [132.0, 466], r: [168.0, 466]}, hands: {r: [230, 330], l: [220, 340]}, scarf: red}
-  - {type: line, pts: [[220, 340], [300, 370]], w: 5, col: gold}
-  - {type: effort, at: [310, 370], r: 24, angles: [-150, -90, 150], len: 12, col: red}
-  - {type: bold_arrow, pts: [[420, 220], [540, 220]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [120, 360], lean: 10, face: right, mood: calm, hands: {r: [190, 320], l: [175, 330]}, feet: {l: [100, 466], r: [140, 466]}, scarf: red}
+  - {type: line, pts: ['@p.hand_l', [300, 360]], w: 5}
+  - {type: ox, at: [400, 390], scale: 2.0}
+  - {type: effort, at: [306, 362], r: 22, angles: [-150, -90, 150, 90], len: 14, col: red}
+  - {type: motion, at: [300, 300], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: bold_arrow, pts: [[400, 230], [460, 210], [520, 230]], width: 16, col: red}

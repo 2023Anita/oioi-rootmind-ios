@@ -1,8 +1,14 @@
 id: somewhat
 kind: word
-chain: 只比另一边暖一点点 → 有点
-idea: 两个温度计并排，右边的只比左边高出一小格
+chain: 两边温度只差一点点 → 有点；稍微
+idea: 雪山边的温度计和海边的温度计并排，海边那支只高一点点，红色小括号标出这一点差距
 items:
-  - {type: thermometer, at: [220, 300], scale: 2.2, level: 0.5}
-  - {type: thermometer, at: [380, 300], scale: 2.2, level: 0.58}
-  - {type: arrow, pts: [[440, 230], [440, 205]], col: red, w: 4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: mountain, at: [140, 300], scale: 1.0}
+  - {type: water, y: 440, x: [330, 560], rows: 2, col: sky}
+  - {type: sun, at: [480, 110], scale: 0.6}
+  - {type: thermometer, at: [220, 340], scale: 1.3, level: 0.5}
+  - {type: thermometer, at: [400, 340], scale: 1.3, level: 0.58}
+  - {type: dashes, pts: [[230, 330], [470, 330]], w: 2}
+  - {type: line, pts: [[470, 300], [480, 300], [480, 330], [470, 330]], w: 4, col: red}
+  - {type: effort, at: [490, 315], r: 16, angles: [0], len: 10, col: red}

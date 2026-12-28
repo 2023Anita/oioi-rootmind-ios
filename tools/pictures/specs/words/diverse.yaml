@@ -1,14 +1,15 @@
 id: diverse
 kind: word
 root: vert
-chain: 转向不同方向的 → 多样的
-idea: 珊瑚礁边游着形状颜色都不一样的鱼
+chain: 珊瑚礁里鱼虾蟹龟 → 长得各不相同 → 多样的
+idea: 水下珊瑚周围有鱼、虾、蟹、海龟、贝壳、海星，形状颜色各不一样
 items:
-  - {type: wash, pts: [[66, 100], [534, 100], [534, 500], [66, 500]], col: sky, opacity: 0.25}
-  - {type: fish, at: [150, 180], scale: 0.9}
-  - {type: fish, at: [400, 160], scale: 0.6, col: gold}
-  - {type: fish, at: [260, 300], scale: 1.1, col: sky, flip: true}
-  - {type: fish, at: [450, 320], scale: 0.8, col: sage}
-  - {type: tree, at: [140, 430], scale: 0.6, col: red}
-  - {type: tree, at: [470, 440], scale: 0.5, col: gold}
-  - {type: line, pts: [[60, 490], [540, 490]], w: 3}
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: sky, opacity: 0.2}
+  - {type: b98_coral, at: [300, 450], scale: 1.4}
+  - {type: fish, at: [140, 140], scale: 0.7}
+  - {type: b96_turtle, at: [420, 150], scale: 0.8}
+  - {type: b98_crab, at: [120, 440], scale: 0.7}
+  - {type: b97_shrimp, at: [480, 330], scale: 0.7}
+  - {type: b96_shell, at: [470, 480], scale: 0.5}
+  - {type: fish, at: [260, 250], scale: 0.5, flip: true}
+  - {type: star, at: [150, 300], r: 26, col: red}

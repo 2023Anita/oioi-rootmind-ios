@@ -1,10 +1,16 @@
 id: exemption
 kind: word
 root: empt
-chain: 被拿出去 → 不用排在里面 → 免除
-idea: 一排人排队交钱，一个人被红箭头从队伍里拿出来，脸上轻松
+chain: 别人排队交钱 → 他亮出免单直接走过 → 免除
+idea: 收费窗口前一排人在交硬币，一个农夫举着打钩的纸条从旁边直接走过去
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: crowd, at: [200, 400], scale: 1.8, n: 4, rows: 1}
-  - {type: person, hip: [460, 380], face: left, mood: happy, hands: {l: [426, 420], r: [494, 420]}, feet: {l: [430, 486], r: [490, 486]}, scarf: red, scale: 0.8}
-  - {type: bold_arrow, pts: [[300, 280], [390, 220], [450, 240]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [400, 220], size: [140, 250], depth: 20, faces: {front: gold}}
+  - {type: coin, at: [400, 330], scale: 0.4, stack: 3}
+  - {type: person, name: a, hip: [330, 370], face: right, scale: 0.85, mood: sad, hands: {r: [390, 330], l: [310, 370]}, feet: {l: [310, 466], r: [350, 466]}}
+  - {type: person, name: b, hip: [250, 370], face: right, scale: 0.85, mood: sad, hands: {r: [280, 340], l: [230, 370]}, feet: {l: [230, 466], r: [270, 466]}}
+  - {type: coin_face, at: [285, 335], scale: 0.2}
+  - {type: person, name: f, hip: [130, 330], face: right, mood: happy, hat: gold, scale: 0.9, hands: {r: [180, 230], l: [110, 340]}, feet: {l: [100, 420], r: [160, 420]}, scarf: red}
+  - {type: paper, at: [190, 210], scale: 0.4, lines: 1}
+  - {type: b96_check, at: [190, 205], scale: 0.3}
+  - {type: dashes, pts: [[100, 430], [300, 440], [540, 440]], w: 3, head: 14, col: red}

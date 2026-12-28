@@ -1,9 +1,10 @@
 id: mighty
 kind: word
-chain: 大河奔腾冲向大海 → 强大的；巨大的
-idea: 从高山奔流下来的宽阔大河，水浪翻滚，小船显得很小
+chain: 大象鼻子一卷就举起大木头 → 力大无比 → 强大的
+idea: 大象用鼻子把一根粗大的原木高高举起，旁边小人显得很渺小
 items:
-  - {type: mountain, at: [160, 160], scale: 1.8}
-  - {type: river, from: [180, 220], to: [420, 560], w0: 40, w1: 180, bend: 60}
-  - {type: boat, at: [380, 440], scale: 0.4}
-  - {type: arrow, pts: [[300, 300], [400, 480]], col: red, w: 6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_elephant, at: [260, 340], scale: 2.4, trunk: up}
+  - {type: log, at: [480, 130], scale: 1.6}
+  - {type: effort, at: [480, 130], r: 90, angles: [-150, -90, -30], len: 18}
+  - {type: person, hip: [520, 430], face: left, mood: surprise, scale: 0.45, feet: {l: [514, 466], r: [526, 466]}}

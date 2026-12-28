@@ -1,12 +1,12 @@
 id: drill
 kind: word
-chain: 钻头飞转往里钻 → 钻；操练
-idea: 电钻顶着冰层往下钻，钻出一根冰芯，碎冰飞溅
+chain: 钻头飞转往里钻 → 打出一个洞 → 钻；操练
+idea: 一只手握电钻抵着厚木墙，钻头飞转打进去，木屑四溅，墙上一个洞
 items:
-  - {type: poly, pts: [[40, 300], [560, 300], [560, 560], [40, 560]], fill: sky}
-  - {type: b97_drill, at: [300, 200], scale: 1.6, ang: 90}
-  - {type: dashes, pts: [[300, 320], [300, 500]], w: 4}
-  - {type: hand, at: [240, 140], scale: 0.8, ang: 90}
-  - {type: poly, pts: [[250, 300], [265, 285], [270, 305]], fill: paper}
-  - {type: poly, pts: [[340, 290], [355, 280], [352, 300]], fill: paper}
-  - {type: motion, at: [330, 260], ang: 0, n: 2, len: 20, gap: 10}
+  - {type: poly, pts: [[360, 60], [520, 60], [520, 540], [360, 540]], fill: gold}
+  - {type: b97_drill, at: [240, 300], scale: 1.8}
+  - {type: hand, at: [210, 330], scale: 0.9, ang: 90, curl: 0.7}
+  - {type: ringshape, at: [372, 300], r: 14, k: 1.0, fill: ink, opacity: 0.6}
+  - {type: effort, at: [370, 300], r: 40, angles: [-150, -120, 150, 120], len: 16, col: red}
+  - {type: motion, at: [300, 280], ang: 180, n: 2, len: 20, gap: 30}
+  - {type: bold_arrow, pts: [[260, 160], [380, 160]], width: 16, col: red}

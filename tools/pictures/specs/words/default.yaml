@@ -1,13 +1,11 @@
 id: default
 kind: word
-chain: 借的钱到期还不上 → 违约；默认
-idea: 人翻出空空的口袋，借来的钱袋回不去，箭头上打红叉
+chain: 约好的日子到了 → 钱袋倒空也还不上 → 违约
+idea: 日历上红圈的到期日，红围巾的人倒提空钱袋，对面收款人伸手，红叉
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [180, 360], face: front, mood: sad, hands: {l: [140, 380], r: [220, 380]}, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: red}
-  - {type: poly, pts: [[128, 380], [148, 380], [140, 400]], fill: paper}
-  - {type: poly, pts: [[212, 380], [232, 380], [224, 400]], fill: paper}
-  - {type: person, name: a, hip: [460, 360], face: left, mood: angry, hands: {l: [390, 300]}, feet: {l: [482.0, 466], r: [438.0, 466]}, hat: ink}
-  - {type: bold_arrow, pts: [[250, 220], [400, 220]], width: 16, col: red}
-  - {type: line, pts: [[299, 194], [351, 246]], w: 6, col: red}
-  - {type: line, pts: [[351, 194], [299, 246]], w: 6, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [440, 45]]}
+  - {type: b97_calendar, at: [300, 110], scale: 0.9, mark: [12]}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: sad, hands: {r: [240, 270], l: [120, 330]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: moneybag, at: [250, 300], scale: 0.7, ang: 180}
+  - {type: person, name: q, hip: [440, 360], face: left, mood: angry, hat: ink, hands: {l: [360, 320], r: [470, 330]}, feet: {l: [420, 466], r: [460, 466]}}
+  - {type: b96_cross_x, at: [310, 380], scale: 0.6}

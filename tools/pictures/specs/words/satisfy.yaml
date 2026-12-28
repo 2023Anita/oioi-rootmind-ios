@@ -1,15 +1,13 @@
 id: satisfy
 kind: word
 root: sat
-chain: 做够了 → 填满需要 → 满足；使满意
-idea: 水壶把杯子倒得满满的，口渴的人笑着伸手
+chain: 饿得肚子咕咕叫 → 吃下面包 → 满足；使满意
+idea: 左边的人捂着空肚子皱眉，红箭头到右边同一个人咬着面包、拍着肚子满意地笑
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
-  - {type: line, pts: [[260, 380], [520, 380]], w: 7, col: ink}
-  - {type: line, pts: [[276, 382], [276, 468]], w: 5, col: ink}
-  - {type: line, pts: [[504, 382], [504, 468]], w: 5, col: ink}
-  - {type: cup, at: [330, 340], scale: 0.8}
-  - {type: jug, at: [420, 250], scale: 0.8, ang: -50, level: 0.4}
-  - {type: drops, at: [0, 0], pts: [[360, 290]], scale: 0.25}
-  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [300, 340]}, scarf: red}
-  - {type: dashes, pts: [[290, 310], [370, 310]], w: 3, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [130, 360], lean: 10, face: right, mood: sad, hands: {r: [150, 340], l: [120, 345]}, feet: {l: [110, 466], r: [150, 466]}, scarf: red}
+  - {type: effort, at: [140, 330], r: 34, angles: [-20, 20, 160, 200], len: 12, col: red}
+  - {type: bold_arrow, pts: [[220, 300], [270, 290], [320, 300]], width: 18, col: red}
+  - {type: person, name: b, hip: [430, 360], face: left, mood: happy, hands: {l: [380, 260], r: [430, 340]}, feet: {l: [410, 466], r: [450, 466]}, scarf: red}
+  - {type: bread, at: [370, 255], scale: 0.6}
+  - {type: heart, at: [480, 200], r: 18, col: red}

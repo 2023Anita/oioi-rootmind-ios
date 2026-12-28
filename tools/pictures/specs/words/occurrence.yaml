@@ -1,10 +1,11 @@
 id: occurrence
 kind: word
 root: cur
-chain: 发生出来的事 → 发生；事件
-idea: 地图上一个位置标记处冒出爆发的短线，几个人朝那里看
+chain: 跑到面前来的事 → 难得一见的日全食 → 发生；事件
+idea: 白天太阳被黑色月亮整个挡住，只剩一圈光芒，地上几个人仰头惊叹
 items:
-  - {type: poly, pts: [[80, 160], [520, 140], [540, 400], [60, 420]], fill: sage}
-  - {type: pin, at: [300, 230], scale: 1.2}
-  - {type: effort, at: [300, 230], r: 70, angles: [-150, -90, -30, 0, 180], len: 18, col: red}
-  - {type: crowd, at: [300, 520], scale: 0.96, n: 4, rows: 1}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [300, 170], scale: 1.2}
+  - {type: ball, at: [300, 170], r: 52, col: ink}
+  - {type: crowd, at: [300, 450], scale: 0.9, n: 5, rows: 1}
+  - {type: effort, at: [300, 170], r: 110, angles: [-150, -90, -30, 30, 150], len: 18}

@@ -1,9 +1,15 @@
 id: decent
 kind: word
 root: dec
-chain: 得体 → 像个样子 → 体面的；像样的
-idea: 人穿戴整齐、戴着帽子，礼貌地鞠躬
+chain: 得体 → 从漏雨破棚住进像样的房子 → 体面的；像样的
+idea: 左边漏雨的破棚子打红叉，红箭头指向右边干净整齐的房子，一家人在门口笑
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 358], lean: 20, face: right, mood: happy, hands: {r: [330, 380], l: [320, 300]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red, hat: ink}
-  - {type: star, at: [420, 140], r: 16, col: gold}
+  - {type: tent, at: [110, 420], scale: 0.8}
+  - {type: cloud, at: [110, 260], scale: 0.5, rain: true}
+  - {type: b96_cross_x, at: [110, 160], scale: 0.4}
+  - {type: bold_arrow, pts: [[200, 360], [250, 350], [290, 340]], width: 16, col: red}
+  - {type: house, at: [420, 468], scale: 1.4}
+  - {type: person, name: a, hip: [330, 380], face: right, mood: happy, scale: 0.7, feet: {l: [315, 466], r: [345, 466]}, scarf: red}
+  - {type: person, name: b, hip: [530, 400], face: left, mood: happy, scale: 0.55, feet: {l: [520, 466], r: [540, 466]}}
+  - {type: b96_check, at: [420, 120], scale: 0.8}

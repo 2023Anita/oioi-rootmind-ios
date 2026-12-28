@@ -1,10 +1,13 @@
 id: bizarre
 kind: word
-chain: 深海怪鱼头顶挂盏灯 → 长得古里古怪 → 怪异的
-idea: 黑乎乎的深海里一条大眼怪鱼，头上伸出一根挂灯的须
+chain: 深海里长着灯笼、獠牙的怪鱼 → 怪异的
+idea: 漆黑深海里一条大嘴獠牙鱼头顶挂着发光小灯，潜水员吓得瞪大眼睛
 items:
-  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.25}
-  - {type: fish, at: [300, 340], scale: 3.2, col: gold}
-  - {type: line, pts: [[360, 300], [380, 200], [440, 180]], w: 4}
-  - {type: bulb, at: [450, 170], scale: 0.6}
-  - {type: eye, at: [370, 320], size: 20}
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.35}
+  - {type: fish, at: [330, 330], scale: 2.6}
+  - {type: poly, pts: [[420, 345], [430, 365], [440, 345], [450, 365], [460, 345]], fill: paper}
+  - {type: line, pts: [[380, 270], [420, 180], [470, 190]], w: 4}
+  - {type: bulb, at: [475, 200], scale: 0.5, true: true}
+  - {type: eye, at: [400, 300], size: 20}
+  - {type: person, hip: [110, 420], face: right, scale: 0.6, mood: surprise, hands: {l: [80, 380], r: [140, 380]}, feet: {l: [100, 480], r: [125, 480]}, scarf: red}
+  - {type: effort, at: [110, 330], r: 30, angles: [-150, -90, -30], len: 14, col: red}

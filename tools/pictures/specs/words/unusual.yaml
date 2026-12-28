@@ -1,13 +1,18 @@
 id: unusual
 kind: word
 root: us
-chain: 不常用的 → 不寻常的
-idea: 炎热沙漠里的仙人掌上落着雪
+chain: 沙漠里竟然下雪 → 不常见 → 不寻常的
+idea: 沙丘和仙人掌上落满大片雪花，骆驼旁的人仰头吃惊
 items:
-  - {type: wash, pts: [[66, 380], [534, 380], [534, 500], [66, 500]], col: gold, opacity: 0.4}
-  - {type: line, pts: [[40, 380], [560, 380]], w: 3}
-  - {type: sun, at: [120, 110], scale: 0.8}
-  - {type: cloud, at: [400, 120], scale: 1.2}
-  - {type: star_sky, pts: [[340, 220], [420, 200], [460, 260], [380, 280]], r: 8, col: sky}
-  - {type: sprout, at: [400, 360], scale: 1.4, stage: 2, seed: false}
-  - {type: mountain, at: [200, 360], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
+  - {type: b98_dune, at: [430, 470], scale: 1.4}
+  - {type: b108_cactus, at: [210, 466], scale: 1.4}
+  - {type: cloud, at: [300, 90], scale: 1.4, dark: true}
+  - {type: star, at: [140, 200], r: 14, col: sky}
+  - {type: star, at: [260, 180], r: 12, col: sky}
+  - {type: star, at: [380, 210], r: 14, col: sky}
+  - {type: star, at: [480, 170], r: 12, col: sky}
+  - {type: star, at: [330, 290], r: 12, col: sky}
+  - {type: star, at: [520, 300], r: 12, col: sky}
+  - {type: star, at: [100, 320], r: 12, col: sky}
+  - {type: person, name: p, hip: [380, 380], face: left, mood: surprise, look: -30, hands: {l: [340, 300], r: [420, 300]}, feet: {l: [360, 466], r: [400, 466]}, scarf: red}

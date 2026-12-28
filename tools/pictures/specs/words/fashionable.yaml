@@ -1,10 +1,14 @@
 id: fashionable
 kind: word
-chain: 新衣新帽一出门大家都回头 → 时髦的
-idea: 戴帽穿裙的人摆姿势，身边闪着星星，旁人回头看
+chain: 新潮打扮一出门 → 路人纷纷回头看 → 时髦的
+idea: 中间一个戴红帽、穿红裙、拎包的人昂首走过，两边路人回头盯着看，视线和星星汇到她身上
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [260, 360], face: right, mood: happy, hands: {l: [210, 300], r: [320, 220]}, feet: {l: [238.0, 466], r: [282.0, 466]}, scarf: red, dress: red, hat: gold}
-  - {type: star, at: [360, 180], r: 14, col: gold}
-  - {type: star, at: [180, 200], r: 10, col: gold}
-  - {type: person, name: a, hip: [470, 376], face: left, mood: surprise, scale: 0.85, feet: {l: [488.7, 466], r: [451.3, 466]}}
+  - {type: person, name: m, hip: [300, 350], face: right, mood: happy, hat: red, dress: red, hands: {l: [262, 300], r: [350, 402]}, feet: {l: [270, 466], r: [334, 466]}}
+  - {type: b98_backpack, at: [356, 420], scale: 0.4}
+  - {type: person, name: a, hip: [100, 368], face: right, mood: surprise, scale: 0.85, hands: {l: [80, 420], r: [124, 420]}, feet: {l: [80, 466], r: [124, 466]}}
+  - {type: person, name: b, hip: [500, 368], face: left, mood: surprise, scale: 0.85, hands: {l: [478, 420], r: [522, 420]}, feet: {l: [478, 466], r: [522, 466]}}
+  - {type: dashes, pts: ['@a.head+[20,0]', [250, 240]], col: red, head: true}
+  - {type: dashes, pts: ['@b.head+[-20,0]', [350, 240]], col: red, head: true}
+  - {type: star, at: [230, 180], r: 14, col: gold}
+  - {type: star, at: [380, 170], r: 14, col: gold}

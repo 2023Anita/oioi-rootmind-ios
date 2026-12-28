@@ -1,10 +1,15 @@
 id: favorite
 kind: word
-chain: 一盘里最爱吃的那道菜 → 最喜欢的
-idea: 人捧着一碗饭，眼睛发亮，头顶一颗红心
+chain: 一桌菜里专挑那一盘 → 最喜欢的
+idea: 桌上三碗菜，一个人双手抱住中间那碗，碗上红圈和爱心，另两碗没人动
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 356], face: front, mood: happy, hands: {l: [260, 300], r: [340, 300]}, feet: {l: [275, 466], r: [325, 466]}, scarf: red}
-  - {type: bowl, at: [300, 290], scale: 0.9, food: true, steam: true}
-  - {type: heart, at: [440, 160], r: 30}
-  - {type: heart, at: [160, 180], r: 20}
+  - {type: line, pts: [[150, 380], [560, 380]], w: 6}
+  - {type: line, pts: [[180, 380], [180, 468]], w: 5}
+  - {type: line, pts: [[530, 380], [530, 468]], w: 5}
+  - {type: bowl, at: [250, 360], scale: 0.5, food: true}
+  - {type: bowl, at: [360, 356], scale: 0.7, food: true, steam: true}
+  - {type: bowl, at: [470, 360], scale: 0.5, food: true}
+  - {type: ringshape, at: [360, 340], r: 64, fill: false, col: red}
+  - {type: heart, at: [360, 230], r: 24}
+  - {type: person, hip: [90, 356], face: right, mood: happy, hands: {l: [300, 350], r: [296, 340]}, feet: {l: [66, 466], r: [120, 466]}, scarf: red}

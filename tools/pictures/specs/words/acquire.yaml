@@ -1,11 +1,12 @@
 id: acquire
 kind: word
 root: quest
-chain: 向这边寻 → 拿到手 → 获得；习得
-idea: 人伸手把远处的钥匙拿到自己这边，红箭头朝向他
+chain: 大人说话，孩子听着就学会了 → 习得；获得
+idea: 大人对小孩说话，气泡里的声音沿红色虚线流进小孩的耳朵，小孩也开口说出自己的小气泡
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
-  - {type: person, name: p, hip: [160, 364], face: right, mood: happy, lean: 12, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [260, 290]}, scarf: red}
-  - {type: key, at: [290, 280], scale: 0.6}
-  - {type: dashes, pts: [[320, 280], [450, 280]], w: 3, col: ink}
-  - {type: bold_arrow, pts: [[480, 180], [260, 180]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: m, hip: [160, 360], face: right, mood: happy, hands: {l: [140, 420], r: [220, 300]}, feet: {l: [135, 466], r: [185, 466]}, scarf: false}
+  - {type: bubble, at: [210, 150], rx: 70, ry: 44, tail: [180, 225], dots: [[190, 150], [210, 150], [230, 150]]}
+  - {type: person, name: c, hip: [420, 410], face: left, scale: 0.55, mood: happy, feet: {l: [405, 466], r: [435, 466]}, scarf: red}
+  - {type: dashes, pts: [[280, 160], [380, 210], [420, 330]], col: red, w: 4, head: true}
+  - {type: bubble, at: [500, 250], rx: 40, ry: 28, tail: [440, 320], dots: [[490, 250], [510, 250]]}

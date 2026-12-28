@@ -1,10 +1,10 @@
 id: substantial
 kind: word
 root: sist
-chain: 站在下面撑着的 → 很结实 → 大量的；实质的
-idea: 一根粗大的石柱稳稳撑着上面沉重的大石板
+chain: 新工厂招进一大批人 → 大量的；实质的
+idea: 一座大工厂，门口一大群工人排着长队走进去，红箭头指向工厂
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
-  - {type: pillar, at: [300, 340], scale: 2.0}
-  - {type: box, at: [140, 150], size: [320, 50], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
-  - {type: bold_arrow, pts: [[500, 400], [500, 260]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[430, 90]]}
+  - {type: factory, at: [430, 360], scale: 1.6}
+  - {type: crowd, at: [180, 420], n: 12, rows: 3, gap: 44, happy: true}
+  - {type: bold_arrow, pts: [[120, 260], [220, 250], [310, 300]], width: 20, col: red}

@@ -1,13 +1,12 @@
 id: resolution
 kind: word
 root: solv
-chain: 彻底解开 → 拍板定下 → 决议；解决
-idea: 桌上一份盖了红印的文件，法槌一锤落下
+chain: 一格格模糊 → 一下看清每片叶子 → 分辨率
+idea: 左框里是一格格粗糙的马赛克树，红箭头指向右框里线条清楚的同一棵树
 items:
-  - {type: ground, y: 430, x: [40, 560], shadows: []}
-  - {type: line, pts: [[120, 360], [480, 360]], w: 7, col: ink}
-  - {type: line, pts: [[136, 362], [136, 468]], w: 5, col: ink}
-  - {type: line, pts: [[464, 362], [464, 468]], w: 5, col: ink}
-  - {type: paper, at: [250, 340], scale: 0.8, ang: -90, seal: true, lines: 2}
-  - {type: gavel, at: [390, 290], scale: 1.2, ang: -20}
-  - {type: effort, at: [380, 340], r: 40, angles: [-150, -90, -30], len: 14, col: ink}
+  - {type: poly, pts: [[50, 170], [270, 170], [270, 430], [50, 430]], fill: paper}
+  - {type: blocks, at: [100, 410], size: [40, 40], cells: [[1, 0], [1, 1], [0, 2], [1, 2], [2, 2], [0, 3], [1, 3], [2, 3], [1, 4]], cols: [sage, gold]}
+  - {type: poly, pts: [[330, 170], [550, 170], [550, 430], [330, 430]], fill: paper}
+  - {type: tree, at: [440, 300], scale: 1.0, fruit: [[-24, -30], [10, -44], [28, -16], [-6, -12], [-30, -6]]}
+  - {type: bold_arrow, pts: [[240, 480], [300, 500], [360, 480]], width: 18, col: red}
+  - {type: magnifier, at: [500, 110], scale: 0.8}

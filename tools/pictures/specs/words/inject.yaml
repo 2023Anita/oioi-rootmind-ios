@@ -1,12 +1,13 @@
 id: inject
 kind: word
 root: ject
-chain: 往里投 → 把药液打进身体 → 注射；注入
-idea: 人把红色水滴一颗颗投进一个大罐里，红箭头向里
+chain: 往里投 → 针把药液推进手臂 → 注射；注入
+idea: 一支大注射器把药液推进一只伸出的手臂，红色箭头指向针头方向
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 70], [150, 40]]}
-  - {type: jug, at: [400, 360], scale: 1.6, level: 0.5}
-  - {type: person, name: p, hip: [150, 362], lean: 10, face: right, mood: calm, hands: {r: [230, 250], l: [90, 330]}, feet: {l: [110, 466], r: [190, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: dashes, pts: ['@p.hand_r+[10,-6]', [320, 170], [390, 260]], w: 3, head: 14}
-  - {type: drops, pts: [[300, 190], [350, 200], [390, 290]], scale: 0.3}
-  - {type: bold_arrow, pts: [[400, 120], [400, 220]], width: 20, col: red}
+  - {type: line, pts: [[40, 380], [330, 360]], w: 50, col: gold}
+  - {type: line, pts: [[40, 356], [330, 336]], w: 4}
+  - {type: line, pts: [[40, 404], [330, 384]], w: 4}
+  - {type: hand, at: [380, 360], scale: 1.0, ang: 95}
+  - {type: b97_syringe, at: [260, 230], scale: 1.6, ang: 45}
+  - {type: bold_arrow, pts: [[110, 120], [200, 210]], width: 14, col: red}
+  - {type: drop, at: [300, 330], scale: 0.3, col: sky}

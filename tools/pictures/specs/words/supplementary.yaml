@@ -1,10 +1,12 @@
 id: supplementary
 kind: word
 root: ple
-chain: 补充的 → 额外加上的
-idea: 一大壶水旁边，又多放了一小杯，红箭头指着这一杯
+chain: 主课本之外再配的材料 → 补充的
+idea: 中间一本大课本，旁边用虚线连着另加的平板视频和练习卷，红箭头指向附加材料
 items:
-  - {type: jug, at: [230, 330], scale: 1.6, level: 0.8}
-  - {type: cup, at: [420, 410], scale: 0.8, col: sky}
-  - {type: arrow, pts: [[420, 250], [420, 340]], col: red, w: 5}
-  - {type: ground, y: 470, x: [40, 560]}
+  - {type: book, at: [190, 330], scale: 1.8}
+  - {type: b98_laptop, at: [450, 200], scale: 0.9}
+  - {type: paper, at: [450, 410], scale: 0.7, lines: 5}
+  - {type: dashes, pts: [[290, 300], [380, 220]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[290, 360], [390, 400]], w: 3, col: red, head: 14}
+  - {type: line, pts: [[425, 385], [440, 400], [470, 370]], col: red, w: 5}

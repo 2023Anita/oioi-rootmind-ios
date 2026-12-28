@@ -1,12 +1,15 @@
 id: adopt
 kind: word
 root: opt
-chain: 选来归自己 → 采用；收养
-idea: 大人在几个孩子中选了一个，牵起他的手带回家
+chain: 扔下旧锄头，拿起新犁 → 选来用 → 采用
+idea: 农民丢下打红叉的破旧锄头，双手握住一把崭新闪亮的犁
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
-  - {type: house, at: [480, 470]}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, hands: {r: [270, 370]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
-  - {type: person, name: c, hip: [300, 406], face: right, mood: happy, scale: 0.6, hands: {l: [270, 370]}, feet: {l: [287, 466], r: [313, 466]}}
-  - {type: heart, at: [250, 240], r: 16, col: red}
-  - {type: arrow, pts: [[330, 300], [400, 300]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hoe, at: [120, 440], scale: 1.2, ang: 75}
+  - {type: b96_crack, at: [130, 430], scale: 0.5}
+  - {type: b96_cross_x, at: [120, 360], scale: 0.8}
+  - {type: person, name: f, hip: [330, 360], lean: 15, face: right, mood: happy, hat: gold, hands: {l: [400, 330], r: [415, 340]}, feet: {l: [300, 466], r: [360, 466]}, scarf: red}
+  - {type: line, pts: [[400, 330], [500, 450]], w: 8, col: gold}
+  - {type: poly, pts: [[490, 440], [540, 452], [500, 466]], fill: sky}
+  - {type: star, at: [520, 380], r: 10, col: gold}
+  - {type: bold_arrow, pts: [[180, 380], [270, 380]], width: 14, col: red}

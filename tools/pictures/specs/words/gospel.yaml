@@ -1,10 +1,14 @@
 id: gospel
 kind: word
-chain: 大家一起放声合唱 → 歌里传的好消息 → 福音；真理
-idea: 一排人张嘴唱歌，头顶飘着音符，中间人举手领唱
+chain: 送来一个大好消息，众人欢呼 → 福音；真理
+idea: 一个人举着展开的卷轴从远处跑来，阳光洒下，一群人举手欢呼
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: crowd, at: [300, 430], scale: 1.6, n: 5, rows: 1, gap: 60, happy: true}
-  - {type: person, name: p, hip: [300, 265], face: front, mood: happy, scale: 0.9, hands: {l: [230, 190], r: [370, 190]}, feet: {l: [280.2, 360], r: [319.8, 360]}, scarf: red}
-  - {type: note, at: [170, 150], scale: 0.9}
-  - {type: note, at: [430, 130], scale: 0.9}
+  - {type: sun, at: [480, 100], scale: 0.8}
+  - {type: person, hip: [420, 340], lean: -15, face: left, mood: happy, hands: {l: [340, 220], r: [470, 300]}, feet: {l: [370, 466], r: [470, 440]}, scarf: red}
+  - {type: scroll, at: [320, 200], scale: 0.7}
+  - {type: motion, at: [500, 350], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: crowd, at: [150, 430], n: 3, rows: 2, gap: 70}
+  - {type: hand, at: [100, 300], scale: 0.4}
+  - {type: hand, at: [200, 300], scale: 0.4}
+  - {type: sound, at: [150, 280], ang: -90, n: 3}

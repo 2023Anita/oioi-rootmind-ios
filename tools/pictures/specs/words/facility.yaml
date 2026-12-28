@@ -1,11 +1,15 @@
 id: facility
 kind: word
 root: fac
-chain: 便于做事的东西 → 建好的场所器具 → 设施；才能
-idea: 房子门口修了一道坡道，人轻松走上坡进门
+chain: 垃圾运进去、电送出来的大厂房 → 设施
+idea: 左边一车垃圾袋开进一座大厂房，厂房另一侧电线塔把电送到一排亮灯的房子
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: house, at: [420, 470], scale: 2.2}
-  - {type: poly, pts: [[120, 470], [330, 410], [330, 470]], fill: gold}
-  - {type: person, hip: [230, 330], face: right, mood: happy, hands: {l: [200, 370], r: [270, 360]}, feet: {l: [200, 446], r: [250, 432]}, scarf: red, lean: 10}
-  - {type: bold_arrow, pts: [[110, 230], [220, 180]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [280, 360], scale: 1.6}
+  - {type: cart_wagon, at: [100, 420], scale: 0.8}
+  - {type: arrow, pts: [[150, 400], [190, 400]], col: red, w: 4}
+  - {type: b98_pylon, at: [430, 340], scale: 0.7}
+  - {type: house, at: [520, 470], scale: 0.5}
+  - {type: bulb, at: [520, 330], scale: 0.4, true: true}
+  - {type: line, pts: [[360, 250], [430, 240], [500, 330]], w: 2}
+  - {type: bolt, at: [460, 200], scale: 0.4}

@@ -1,15 +1,13 @@
 id: juvenile
 kind: word
-chain: 小鱼躲在树根间慢慢长大 → 幼年的；青少年的
-idea: 红树林的根泡在水里，几条小鱼藏在根缝中，一条大鱼在外
+chain: 还没长大的小鱼 → 躲在树根里慢慢长 → 幼年的；青少年的
+idea: 海水里，一条大鱼在外面游，同样花纹的小鱼躲在一丛树根间，箭头表示长大
 items:
-  - {type: water, y: 250, x: [40, 560], rows: 2, col: sky}
-  - {type: wash, pts: [[40, 240], [560, 240], [560, 540], [40, 540]], col: sky, opacity: 0.2}
-  - {type: tree, at: [260, 130], scale: 1.4, roots: false}
-  - {type: line, pts: [[250, 200], [200, 300], [170, 450]], w: 5}
-  - {type: line, pts: [[260, 200], [260, 460]], w: 5}
-  - {type: line, pts: [[270, 200], [330, 300], [360, 450]], w: 5}
-  - {type: fish, at: [220, 380], scale: 0.4}
-  - {type: fish, at: [300, 420], scale: 0.35}
-  - {type: fish, at: [310, 330], scale: 0.35}
-  - {type: fish, at: [470, 430], col: gold}
+  - {type: wash, pts: [[40, 120], [560, 120], [560, 520], [40, 520]], col: sky, opacity: 0.25}
+  - {type: water, y: 120, x: [40, 560], rows: 1, gap: 14}
+  - {type: line, pts: [[100, 60], [90, 120], [60, 500]], w: 4}
+  - {type: line, pts: [[150, 60], [150, 500]], w: 4}
+  - {type: line, pts: [[200, 60], [210, 120], [240, 500]], w: 4}
+  - {type: fish, at: [150, 380], scale: 0.5}
+  - {type: fish, at: [430, 300], scale: 1.7}
+  - {type: bold_arrow, pts: [[210, 380], [280, 360], [330, 330]], width: 16, col: red}

@@ -1,11 +1,12 @@
 id: folly
 kind: word
-chain: 坐在树枝上锯树枝 → 傻到害自己 → 愚蠢；荒唐事
-idea: 一个人坐在树枝末端，正用刀砍自己坐着的那根树枝
+chain: 大浪就要打来还在堆沙堡 → 愚蠢；荒唐事
+idea: 海边一个人得意地在浪线边堆高高的沙堡，身后一个巨浪正要拍下来
 items:
-  - {type: ground, y: 480, x: [40, 560]}
-  - {type: line, pts: [[100, 480], [110, 300], [100, 120]], w: 14}
-  - {type: line, pts: [[105, 230], [300, 240], [480, 250]], w: 9}
-  - {type: person, name: p, hip: [400, 230], face: left, mood: happy, hands: {r: [330, 240], l: [420, 250]}, feet: {l: [420, 320], r: [440, 320]}, bend: {l_leg: 1, r_leg: 1}}
-  - {type: knife, at: [310, 230], scale: 0.7, ang: 90}
-  - {type: dashes, pts: [[300, 200], [300, 290]], col: red}
+  - {type: water, y: 470, x: [40, 260], rows: 3, gap: 14}
+  - {type: wave, at: [130, 300], scale: 1.8}
+  - {type: wash, pts: [[260, 470], [560, 470], [560, 460], [260, 462]], col: gold, opacity: 0.5}
+  - {type: castle, at: [330, 400], scale: 0.7}
+  - {type: person, hip: [470, 360], face: left, mood: happy, hands: {l: [390, 380], r: [500, 300]}, feet: {l: [440, 466], r: [500, 466]}, scarf: red}
+  - {type: shovel, at: [520, 260], scale: 0.5, ang: 20}
+  - {type: bold_arrow, pts: [[180, 200], [250, 260]], width: 12, col: red}

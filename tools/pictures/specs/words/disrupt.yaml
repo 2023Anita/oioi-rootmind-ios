@@ -1,15 +1,15 @@
 id: disrupt
 kind: word
 root: rupt
-chain: 打破分开 → 整齐的被冲乱 → 扰乱；使中断
-idea: 一排整齐的多米诺骨牌，被一颗滚来的球撞得东倒西歪
+chain: 整整齐齐的一排 → 被砸断打乱 → 扰乱；使中断
+idea: 一排整齐的方块被一块落石砸进中间，方块四散飞开，红色闪电折线
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
-  - {type: domino, at: [140, 430], scale: 0.6}
-  - {type: domino, at: [200, 430], scale: 0.6}
-  - {type: domino, at: [290, 450], scale: 0.6, ang: 60}
-  - {type: domino, at: [360, 440], scale: 0.6, ang: -40}
-  - {type: domino, at: [430, 455], scale: 0.6, ang: 80}
-  - {type: ball, at: [520, 440], r: 26, col: red}
-  - {type: motion, at: [470, 430], ang: 0, n: 3, len: 30, gap: 14}
-  - {type: effort, at: [360, 420], r: 50, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [50, 470], size: [44, 44], cells: [[0, 0], [1, 0], [2, 0]], cols: [gold, sky]}
+  - {type: blocks, at: [420, 470], size: [44, 44], cells: [[0, 0], [1, 0], [2, 0]], cols: [gold, sky]}
+  - {type: stone, at: [300, 420], r: 50}
+  - {type: box, at: [220, 330], size: [34, 34], depth: 10, faces: {front: gold}}
+  - {type: box, at: [360, 320], size: [34, 34], depth: 10, faces: {front: sky}}
+  - {type: effort, at: [300, 420], r: 70, angles: [-150, -110, -70, -30], len: 20, col: red}
+  - {type: motion, at: [300, 300], ang: -90, n: 3, len: 40, gap: 16}
+  - {type: bolt, at: [300, 180], scale: 0.6}

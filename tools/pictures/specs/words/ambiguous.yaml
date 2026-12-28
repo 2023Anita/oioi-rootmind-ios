@@ -1,12 +1,14 @@
 id: ambiguous
 kind: word
 root: act
-chain: 意思被往两边赶 → 不知走哪边 → 模棱两可的
-idea: 岔路口的路牌同时指向两边，人站在中间拿不准
+chain: 一个词既像钱袋又像河岸 → 两种意思都说得通 → 模棱两可的
+idea: 人一手托腮思考，头上一个想法分成两条虚线，一边是钱袋，一边是河岸
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: signpost, at: [300, 360], scale: 1.6}
-  - {type: bold_arrow, pts: [[260, 200], [80, 200]], width: 16, col: red}
-  - {type: bold_arrow, pts: [[340, 200], [520, 200]], width: 16, col: red}
-  - {type: person, hip: [440, 390], scale: 0.7, face: left, mood: think, hands: {r: [470, 330], l: [420, 420]}, feet: {l: [426, 466], r: [454, 466]}}
-  - {type: bubble, at: [450, 90], rx: 40, ry: 30, kind: thought, tail: [340, 150], fill: gold, dots: [[440, 90], [460, 90]]}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: think, hands: {r: [330, 250], l: [260, 420]}, feet: {l: [275, 476], r: [325, 476]}, scarf: red}
+  - {type: bubble, at: [300, 150], rx: 40, ry: 30, kind: thought, tail: [300, 230]}
+  - {type: dashes, pts: [[260, 150], [150, 150], [130, 220]], col: red, w: 4, head: true}
+  - {type: dashes, pts: [[340, 150], [450, 150], [470, 220]], col: red, w: 4, head: true}
+  - {type: moneybag, at: [120, 290], scale: 1.0}
+  - {type: river, from: [420, 240], to: [520, 380], w0: 30, w1: 40}
+  - {type: grass, at: [470, 390], scale: 0.7}

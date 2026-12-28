@@ -1,10 +1,14 @@
 id: corporate
 kind: word
 root: corp
-chain: 结成一个身体的 → 公司的；团体的
-idea: 一栋办公楼，一群人从同一扇门走进去
+chain: 结成一个身体 → 公司里西装开会 → 公司的；团体的
+idea: 公司会议室里，打着领带的职员围坐长桌，墙上是上升的业绩图，桌上公文包
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: city, at: [300, 330], scale: 1.2}
-  - {type: crowd, at: [300, 445], scale: 0.96, n: 5, rows: 1}
-  - {type: bold_arrow, pts: [[300, 120], [300, 60]], width: 10, col: red}
+  - {type: b96_graph, at: [300, 120], scale: 1.0, kind: up}
+  - {type: box, at: [120, 320], size: [360, 26], depth: 14}
+  - {type: line, pts: [[140, 346], [140, 440]], w: 4}
+  - {type: line, pts: [[460, 346], [460, 440]], w: 4}
+  - {type: crowd, at: [300, 300], n: 5, rows: 1, gap: 70, cols: [ink, ink, ink, ink, ink]}
+  - {type: b98_suitcase, at: [200, 310], scale: 0.3}
+  - {type: paper, at: [380, 316], scale: 0.3, lines: 2}
+  - {type: ground, y: 450, x: [40, 560]}

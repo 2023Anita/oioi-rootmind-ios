@@ -1,15 +1,22 @@
 id: neat
 kind: word
-chain: 东西摆得整整齐齐 → 整洁的；巧妙的
-idea: 桌上书本码得方方正正，笔一支支并排，旁边一颗小星
+chain: 乱糟糟的桌子 → 收拾得整整齐齐 → 整洁的；巧妙的
+idea: 左边书桌上纸笔东倒西歪，箭头指向右边同一张桌子书本叠得整整齐齐，闪着光
 items:
-  - {type: line, pts: [[60, 430], [540, 430]], w: 5}
-  - {type: book, at: [160, 400], scale: 1.0}
-  - {type: book, at: [160, 360], scale: 1.0}
-  - {type: book, at: [160, 320], scale: 1.0}
-  - {type: pen, at: [320, 380], scale: 0.7, ang: 90}
-  - {type: pen, at: [360, 380], scale: 0.7, ang: 90}
-  - {type: pen, at: [400, 380], scale: 0.7, ang: 90}
-  - {type: cup, at: [480, 390], scale: 0.5}
-  - {type: star, at: [300, 200], r: 24, col: gold}
-  - {type: effort, at: [300, 200], r: 40, angles: [-150, -90, -30, 30, 150], len: 12, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[50, 380], [250, 380], [250, 392], [50, 392]], fill: gold}
+  - {type: line, pts: [[70, 392], [70, 470]], w: 4}
+  - {type: line, pts: [[230, 392], [230, 470]], w: 4}
+  - {type: paper, at: [100, 340], scale: 0.4, ang: 30}
+  - {type: book, at: [170, 350], scale: 0.5, ang: -40}
+  - {type: pen, at: [220, 330], scale: 0.4, ang: 70}
+  - {type: paper, at: [140, 440], scale: 0.4, ang: -60}
+  - {type: cup, at: [80, 300], scale: 0.4, ang: 80}
+  - {type: bold_arrow, pts: [[260, 300], [330, 300]], width: 16, col: red}
+  - {type: poly, pts: [[350, 380], [550, 380], [550, 392], [350, 392]], fill: gold}
+  - {type: line, pts: [[370, 392], [370, 470]], w: 4}
+  - {type: line, pts: [[530, 392], [530, 470]], w: 4}
+  - {type: blocks, at: [400, 380], size: [70, 16], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [red, sky, gold, sage]}
+  - {type: pen, at: [500, 370], scale: 0.4, ang: 0}
+  - {type: cup, at: [520, 350], scale: 0.4}
+  - {type: star, at: [450, 260], r: 14, sparkle: true}

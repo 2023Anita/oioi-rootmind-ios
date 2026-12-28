@@ -1,15 +1,17 @@
 id: counterpart
 kind: word
 root: part
-chain: 相对的那一部分 → 对应的人/物
-idea: 两个人隔着桌子相对而坐，动作一模一样，像照镜子
+chain: 相对的另一部分 → 对方国家同职位的人 → 对应的人/物
+idea: 桌两边各坐一位外长，各插自己的国旗，姿势一模一样，中间一条虚线像镜子
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[220, 390], [380, 390], [380, 402], [220, 402]], fill: gold}
-  - {type: line, pts: [[240, 402], [240, 466]], w: 4}
-  - {type: line, pts: [[360, 402], [360, 466]], w: 4}
-  - {type: chair, at: [130, 410], flip: false}
-  - {type: person, name: p, hip: [136, 380], face: right, mood: calm, hands: {r: [230, 360]}, feet: {l: [194, 466], r: [210, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: chair, at: [470, 410], flip: true}
-  - {type: person, name: q, hip: [464, 380], face: left, mood: calm, hands: {l: [370, 360]}, feet: {l: [406, 466], r: [390, 466]}, bend: {l_leg: -1, r_leg: -1}}
-  - {type: dashes, pts: [[300, 140], [300, 380]], w: 3, col: red}
+  - {type: box, at: [190, 360], size: [220, 24], depth: 12}
+  - {type: line, pts: [[200, 384], [200, 466]], w: 4}
+  - {type: line, pts: [[400, 384], [400, 466]], w: 4}
+  - {type: person, name: a, hip: [130, 356], face: right, mood: calm, hat: ink, hands: {r: [210, 340]}, feet: {l: [105, 466], r: [155, 466]}, scarf: red}
+  - {type: person, name: b, hip: [470, 356], face: left, mood: calm, hat: ink, hands: {l: [390, 340]}, feet: {l: [445, 466], r: [495, 466]}, scarf: sky}
+  - {type: flag, at: [250, 280], scale: 0.4, col: red}
+  - {type: flag, at: [350, 280], scale: 0.4, col: sky}
+  - {type: dashes, pts: [[300, 60], [300, 470]], w: 3}
+  - {type: arrow, pts: [[200, 150], [260, 150]], col: red, w: 4}
+  - {type: arrow, pts: [[400, 150], [340, 150]], col: red, w: 4}

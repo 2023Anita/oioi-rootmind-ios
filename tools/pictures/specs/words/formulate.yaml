@@ -1,16 +1,15 @@
 id: formulate
 kind: word
 root: form
-chain: 做成公式 → 把想法理成条 → 制定；阐述
-idea: 人在纸上画出方框和箭头，把头上一团乱线理成一条清楚的流程
+chain: 把一团乱想法捏成形 → 理成条条 → 制定；阐述
+idea: 左边一团乱线条，红色箭头穿过一个人的手，右边变成一张整整齐齐分条列好的计划纸
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 45]]}
-  - {type: person, hip: [150, 360], face: right, mood: think, hands: {r: [230, 330], l: [200, 340]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
-  - {type: line, pts: [[120, 120], [160, 90], [140, 140], [190, 100], [170, 150]], w: 3}
-  - {type: paper, at: [380, 320], scale: 2.4, lines: 0}
-  - {type: box, at: [300, 220], size: [60, 40], depth: 8, faces: {front: gold, top: gold}}
-  - {type: box, at: [400, 220], size: [60, 40], depth: 8, faces: {front: gold, top: gold}}
-  - {type: box, at: [350, 330], size: [60, 40], depth: 8, faces: {front: gold, top: gold}}
-  - {type: arrow, pts: [[360, 240], [400, 240]], col: red, w: 4}
-  - {type: arrow, pts: [[430, 270], [390, 330]], col: red, w: 4}
-  - {type: pen, at: [250, 300], scale: 1.0, ang: 30}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 160], [140, 120], [90, 200], [170, 180], [80, 240], [160, 250], [110, 140], [180, 220]], w: 3}
+  - {type: bold_arrow, pts: [[200, 200], [330, 200]], width: 14, col: red}
+  - {type: paper, at: [440, 210], scale: 1.4, lines: 5}
+  - {type: ball, at: [380, 160], r: 7, col: red}
+  - {type: ball, at: [380, 200], r: 7, col: red}
+  - {type: ball, at: [380, 240], r: 7, col: red}
+  - {type: person, hip: [260, 358], face: right, mood: think, hands: {r: [330, 280], l: [230, 410]}, feet: {l: [230, 466], r: [290, 466]}, scarf: red}
+  - {type: pen, at: [344, 270], scale: 0.4, ang: 30}

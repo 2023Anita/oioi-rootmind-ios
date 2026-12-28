@@ -1,12 +1,16 @@
 id: figment
 kind: word
 root: fig
-chain: 捏塑出来的 → 脑子里编出来的 → 虚构的事物
-idea: 人在想法泡里捏出一个虚线画的怪物，现实中什么也没有
+chain: 捏出来的样子 → 夜里那“鬼”只是想象 → 虚构的事物
+idea: 夜里床上的人吓得坐起，想法泡里是一个虚线鬼影；真实的椅子上只搭着一件外衣
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [150, 380], face: right, mood: think, hands: {r: [190, 290], l: [110, 420]}, feet: {l: [130, 466], r: [170, 466]}, bend: {r_arm: 1}}
-  - {type: bubble, at: [380, 180], rx: 140, ry: 100, kind: thought, tail: [200, 260], fill: sky}
-  - {type: dashes, pts: [[320, 220], [330, 140], [380, 110], [440, 140], [450, 220], [320, 220]], col: ink}
-  - {type: eye, at: [385, 160], size: 26}
-  - {type: dashes, pts: [[400, 400], [520, 400]], col: red}
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 470], [40, 470]], col: sky, opacity: 0.2}
+  - {type: moon, at: [500, 90], scale: 0.5}
+  - {type: bed, at: [160, 420], scale: 1.1}
+  - {type: person, hip: [150, 400], face: right, mood: surprise, hands: {l: [130, 330], r: [190, 320]}, feet: {l: [240, 410], r: [250, 404]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bubble, at: [310, 150], rx: 90, ry: 70, kind: thought, tail: [190, 260]}
+  - {type: dashes, pts: [[280, 210], [280, 130], [310, 100], [340, 130], [340, 210], [325, 195], [310, 210], [295, 195], [280, 210]], col: ink}
+  - {type: ball, at: [298, 140], r: 5, col: ink}
+  - {type: ball, at: [322, 140], r: 5, col: ink}
+  - {type: chair, at: [460, 420], scale: 1.0}
+  - {type: coat, at: [456, 350], scale: 0.6, col: gold}

@@ -1,9 +1,16 @@
 id: entity
 kind: word
 root: ess
-chain: 存在的东西 → 独立的一个个体 → 实体
-idea: 空地上立着一个实实在在的方块，定位针插在上面
+chain: 两家各自的招牌摘下 → 合成一块招牌、一个整体 → 实体
+idea: 左边两座小楼各挂一面不同颜色的小旗被打叉，红箭头汇成右边一座大楼，楼顶只挂一面大旗、整栋被粗框框成一块
 items:
-  - {type: ground, y: 460, x: [40, 560], shadows: [[300, 45]]}
-  - {type: box, at: [220, 300], size: [160, 160], depth: 30, faces: {front: gold, top: gold}}
-  - {type: pin, at: [300, 200], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 330], size: [80, 140], depth: 12, faces: {front: sky}}
+  - {type: box, at: [160, 330], size: [80, 140], depth: 12, faces: {front: sage}}
+  - {type: flag, at: [110, 300], scale: 0.5, col: sky}
+  - {type: flag, at: [210, 300], scale: 0.5, col: sage}
+  - {type: b96_cross_x, at: [150, 230], scale: 0.5}
+  - {type: bold_arrow, pts: [[260, 400], [300, 380], [330, 380]], width: 16, col: red}
+  - {type: box, at: [350, 250], size: [180, 220], depth: 20, faces: {front: gold}}
+  - {type: flag, at: [470, 220], scale: 0.9, col: red}
+  - {type: poly, pts: [[338, 238], [552, 238], [552, 478], [338, 478]], w: 7}

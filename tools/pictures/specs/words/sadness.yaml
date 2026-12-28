@@ -1,10 +1,13 @@
 id: sadness
 kind: word
-chain: 好友远去，心里空落落 → 悲伤；难过
-idea: 人站在岸边低头挥手，小船载着朋友远去
+chain: 好友乘船远去 → 低头掉眼泪 → 悲伤；难过
+idea: 岸边的人低着头流泪，远处小船上的朋友在挥手离开，头顶一片乌云
 items:
-  - {type: water, y: 360, x: [260, 560], rows: 3, col: sky}
-  - {type: ground, y: 470, x: [40, 260]}
-  - {type: person, name: p, hip: [160, 360], face: right, mood: sad, hands: {r: [220, 210], l: [130, 330]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red, look: 15}
-  - {type: boat, at: [460, 330], scale: 0.6}
-  - {type: cloud, at: [300, 120], dark: true}
+  - {type: ground, y: 450, x: [40, 290]}
+  - {type: water, y: 450, x: [290, 560], rows: 3, col: sky}
+  - {type: person, name: p, hip: [170, 340], lean: 12, face: right, look: 30, mood: sad, hands: {r: [200, 400], l: [140, 400]}, feet: {l: [150, 446], r: [190, 446]}, scarf: red}
+  - {type: drops, pts: [[215, 250], [220, 280]], col: sky, scale: 0.35}
+  - {type: cloud, at: [170, 110], scale: 0.9, dark: true}
+  - {type: boat, at: [450, 410], scale: 0.6}
+  - {type: person, name: f, hip: [450, 370], face: left, mood: sad, scale: 0.45, hands: {l: [420, 320], r: [470, 370]}, feet: {l: [445, 400], r: [458, 400]}}
+  - {type: motion, at: [540, 400], ang: 0, n: 3, len: 20, gap: 10}

@@ -1,11 +1,12 @@
 id: lawyer
 kind: word
-chain: 替人打官司的人 → 律师
-idea: 律师举着卷宗站在法官台前为当事人辩护
+chain: 提着公文包替人在法庭说话 → 律师
+idea: 戴帽打扮的人提着公文包，站在当事人身前对着法官陈述
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: poly, pts: [[380, 300], [540, 300], [540, 470], [380, 470]], fill: gold, opacity: 0.5}
-  - {type: gavel, at: [460, 260], scale: 0.7}
-  - {type: person, name: l, hip: [240, 356], face: right, mood: shout, hands: {r: [320, 250]}, feet: {l: [218, 466], r: [262, 466]}, bend: {r_arm: 1}, scarf: red, hat: ink}
-  - {type: scroll, at: [330, 240], scale: 0.5, lines: 2}
-  - {type: person, name: c, hip: [110, 384], face: right, mood: sad, scale: 0.75, feet: {l: [94, 466], r: [126, 466]}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [250, 360], face: right, mood: calm, hands: {r: [330, 290], l: [220, 420]}, feet: {l: [230, 466], r: [270, 466]}, scarf: red, hat: ink}
+  - {type: b98_suitcase, at: [216, 440], scale: 0.6}
+  - {type: person, hip: [110, 370], face: right, mood: sad, scale: 0.85, feet: {l: [94, 466], r: [126, 466]}}
+  - {type: poly, pts: [[400, 470], [400, 370], [560, 370], [560, 470]], fill: gold}
+  - {type: gavel, at: [480, 330], scale: 0.8}
+  - {type: bubble, at: [380, 200], rx: 60, ry: 40, kind: speech, tail: [340, 250], fill: paper, dots: [[360, 200], [380, 200], [400, 200]]}

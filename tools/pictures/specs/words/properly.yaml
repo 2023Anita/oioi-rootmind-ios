@@ -1,15 +1,14 @@
 id: properly
 kind: word
 root: propri
-chain: 合适地 → 摆得端端正正 → 适当地；正确地
-idea: 人把书一本本竖直摆上书架，旁边直角尺对齐
+chain: 合适地 → 画挂得端端正正 → 适当地；正确地
+idea: 墙上一幅画挂得端端正正，角尺量过打勾；歪着的虚线画框被叉掉
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: line, pts: [[260, 330], [520, 330]], w: 7, col: ink}
-  - {type: line, pts: [[276, 332], [276, 468]], w: 5, col: ink}
-  - {type: line, pts: [[504, 332], [504, 468]], w: 5, col: ink}
-  - {type: book, at: [300, 292], scale: 0.5, ang: 90}
-  - {type: book, at: [340, 292], scale: 0.5, ang: 90}
-  - {type: book, at: [380, 292], scale: 0.5, ang: 90}
-  - {type: square_tool, at: [470, 280], scale: 0.6}
-  - {type: person, name: p, hip: [190, 364], face: right, mood: happy, feet: {l: [172.0, 466], r: [208.0, 466]}, hands: {r: [290, 300], l: [260, 330]}, scarf: red}
+  - {type: poly, pts: [[180, 140], [420, 140], [420, 320], [180, 320]], fill: gold, opacity: 0.35}
+  - {type: line, pts: [[180, 140], [420, 140], [420, 320], [180, 320], [180, 140]], w: 5}
+  - {type: mountain, at: [300, 270], scale: 0.9}
+  - {type: square_tool, at: [450, 350], scale: 1.0}
+  - {type: dashes, pts: [[170, 120], [420, 160], [400, 340], [150, 300], [170, 120]], w: 3}
+  - {type: b96_check, at: [510, 140], scale: 1.4}
+  - {type: person, name: p, hip: [120, 380], face: right, mood: happy, hands: {r: [180, 330], l: [90, 390]}, feet: {l: [90, 466], r: [150, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}

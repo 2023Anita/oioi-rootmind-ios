@@ -1,13 +1,14 @@
 id: excavation
 kind: word
 root: cav
-chain: 往外挖出空洞 → 发掘；挖掘
-idea: 人用铲子从坑里挖出一只古陶罐，土堆在一边
+chain: 一层层挖开河泥 → 露出底下埋着的古村 → 发掘；挖掘
+idea: 剖面地层里挖出一个大坑，坑底露出古代陶罐和房屋地基，上面的人用铲子挖、用刷子扫
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: hole, at: [300, 472], scale: 1.6}
-  - {type: pot, at: [300, 420], scale: 0.8}
-  - {type: person, name: p, hip: [170, 358], lean: 20, face: right, mood: calm, hands: {r: [260, 380], l: [240, 360]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
-  - {type: shovel, at: [260, 400], scale: 0.8, ang: -30}
-  - {type: pile, at: [470, 465], rows: 2, r: 14, col: gold}
-  - {type: bold_arrow, pts: [[300, 360], [300, 270]], width: 14, col: red}
+  - {type: b98_layers, x: [40, 560], y: 260, rows: 4, h: 70}
+  - {type: poly, pts: [[180, 260], [420, 260], [400, 470], [200, 470]], fill: paper, opacity: 0.95}
+  - {type: pot, at: [260, 430], scale: 0.6}
+  - {type: poly, pts: [[310, 470], [310, 420], [380, 420], [380, 470]], fill: gold}
+  - {type: person, name: p, hip: [120, 160], lean: 20, face: right, mood: strain, hands: {r: [190, 200], l: [170, 190]}, feet: {l: [100, 256], r: [150, 256]}, scarf: red}
+  - {type: shovel, at: [210, 230], scale: 0.6, ang: 20}
+  - {type: brush, at: [350, 390], scale: 0.4, ang: -30}
+  - {type: bold_arrow, pts: [[470, 180], [470, 100]], width: 14, col: red}

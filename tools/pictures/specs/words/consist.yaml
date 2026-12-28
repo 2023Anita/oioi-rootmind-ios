@@ -1,11 +1,12 @@
 id: consist
 kind: word
 root: sist
-chain: 站在一起 → 由…组成
-idea: 三个人手拉手站成一排，一个红圈把他们圈成一组
+chain: 站在一起 → 光环由一块块冰组成 → 由…组成
+idea: 带光环的土星，放大镜照着光环，镜里看到光环是一块块冰
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: person, name: a, hip: [180, 364], face: right, mood: happy, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [240, 340]}}
-  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [240, 340], r: [360, 340]}, scarf: red}
-  - {type: person, name: c, hip: [420, 364], face: right, mood: happy, feet: {l: [402.0, 466], r: [438.0, 466]}, hands: {l: [360, 340]}}
-  - {type: orbit, at: [300, 330], rx: 200, ry: 170, w: 4, col: red}
+  - {type: sphere, at: [220, 280], scale: 1.2, col: gold}
+  - {type: orbit, at: [220, 280], rx: 170, ry: 40, a0: 0, a1: 360}
+  - {type: magnifier, at: [430, 330], scale: 1.6}
+  - {type: b98_iceberg, at: [410, 300], scale: 0.4}
+  - {type: b98_iceberg, at: [450, 330], scale: 0.3}
+  - {type: dashes, pts: [[360, 290], [420, 300]], w: 3}

@@ -1,12 +1,13 @@
 id: enact
 kind: word
 root: act
-chain: 使法案付诸行动 → 落槌生效 → 颁布；扮演
-idea: 法槌敲下，卷轴上的条文变成了路上竖起的路牌
+chain: 法官落槌、法令盖上红印 → 正式生效 → 颁布
+idea: 一只木槌敲在桌上，旁边展开的法令卷轴盖着大红印，下面一排农民抬头看
 items:
-  - {type: scroll, at: [170, 200], scale: 1.4}
-  - {type: gavel, at: [170, 360], scale: 1.0}
-  - {type: bold_arrow, pts: [[260, 260], [360, 300]], width: 14, col: red}
-  - {type: ground, y: 470, x: [300, 560]}
-  - {type: signpost, at: [450, 380], scale: 1.2}
-  - {type: crowd, at: [450, 460], scale: 0.6, n: 3, rows: 1, gap: 40}
+  - {type: poly, pts: [[60, 300], [540, 300], [540, 330], [60, 330]], fill: gold}
+  - {type: scroll, at: [220, 210], scale: 1.2}
+  - {type: stamp, at: [250, 200], scale: 0.6}
+  - {type: gavel, at: [430, 230], scale: 1.0, ang: -30}
+  - {type: effort, at: [440, 290], r: 30, angles: [-160, -120, -60, -20], len: 14, col: red}
+  - {type: crowd, at: [300, 450], n: 5, gap: 70, happy: true}
+  - {type: grass, at: [60, 470], n: 3, gap: 20, h: 26, ear: true}

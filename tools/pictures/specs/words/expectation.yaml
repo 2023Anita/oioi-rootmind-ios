@@ -1,12 +1,15 @@
 id: expectation
 kind: word
 root: spect
-chain: 往外张望 → 盼着来 → 期望；预期
-idea: 人站在门口伸长脖子往路上望，等着远处来的信
+chain: 父母指着高处的奖杯 → 盼着孩子够到 → 期望；预期
+idea: 高架顶上放着奖杯，两个大人在下面抬手指着它，小孩站在高高的梯子脚下仰望
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: door, at: [60, 190], size: [110, 280], open: 0.7}
-  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, lean: 14, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [280, 230]}, scarf: red, look: -10}
-  - {type: envelope, at: [470, 200], scale: 0.6}
-  - {type: dashes, pts: [[300, 230], [430, 210]], w: 3, col: red, head: 14}
-  - {type: motion, at: [520, 200], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[420, 140], [540, 140], [540, 152], [420, 152]], fill: gold}
+  - {type: line, pts: [[530, 152], [530, 470]]}
+  - {type: trophy, at: [480, 110], scale: 0.6}
+  - {type: ladder, at: [400, 310], scale: 1.0, h: 320}
+  - {type: person, name: k, hip: [330, 405], face: right, mood: surprise, look: -30, scale: 0.6, hands: {r: [355, 400], l: [310, 405]}, feet: {l: [315, 466], r: [345, 466]}, scarf: red}
+  - {type: person, name: a, hip: [150, 360], face: right, mood: happy, hands: {r: [240, 220], l: [130, 370]}, feet: {l: [120, 466], r: [180, 466]}}
+  - {type: person, name: b, hip: [230, 360], face: right, mood: happy, hair: long, dress: sky, hands: {r: [300, 230], l: [210, 370]}, feet: {l: [210, 466], r: [250, 466]}}
+  - {type: dashes, pts: [[300, 220], [440, 130]], w: 3, head: 12, col: red}

@@ -1,13 +1,16 @@
 id: bile
 kind: word
-chain: 肝流出的苦绿汁把油打散 → 胆汁；坏脾气
-idea: 大块红棕色的肝，下面绿色汁液滴下，把大油滴打碎成小油珠
+chain: 肝脏挤出绿色汁液，把大油滴打散 → 胆汁
+idea: 一个肝脏下挂着绿色胆囊，绿色液滴落到一大团黄色油滴上，油滴碎成许多小滴
 items:
-  - {type: poly, pts: [[140, 150], [460, 130], [430, 230], [300, 280], [180, 250]], fill: red}
-  - {type: drops, pts: [[300, 320], [300, 370]], scale: 0.35, col: sage}
-  - {type: ball, at: [200, 450], r: 40, col: gold}
-  - {type: bold_arrow, pts: [[270, 450], [330, 450]], width: 14, col: red}
-  - {type: ball, at: [380, 430], r: 14, col: gold}
-  - {type: ball, at: [420, 470], r: 12, col: gold}
-  - {type: ball, at: [460, 425], r: 14, col: gold}
-  - {type: ball, at: [500, 470], r: 10, col: gold}
+  - {type: b101_liver, at: [250, 170], scale: 2.4}
+  - {type: drop, at: [290, 280], scale: 0.5, col: sage}
+  - {type: drop, at: [300, 330], scale: 0.4, col: sage}
+  - {type: ball, at: [190, 430], r: 50, col: gold}
+  - {type: bold_arrow, pts: [[260, 430], [340, 430]], width: 14, col: red}
+  - {type: ball, at: [380, 400], r: 14, col: gold}
+  - {type: ball, at: [420, 440], r: 12, col: gold}
+  - {type: ball, at: [460, 400], r: 13, col: gold}
+  - {type: ball, at: [500, 450], r: 11, col: gold}
+  - {type: ball, at: [410, 480], r: 10, col: gold}
+  - {type: ball, at: [480, 500], r: 9, col: gold}

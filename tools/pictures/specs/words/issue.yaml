@@ -1,12 +1,16 @@
 id: issue
 kind: word
-chain: 大家围着要解决的事 → 问题；议题
-idea: 城市里人们围着一个只滴出几滴水的水龙头发愁
+chain: 城里水龙头滴不出水 → 大家都要解决 → 问题；议题
+idea: 干裂地上的城市，水龙头只滴一滴，人们提着空桶排队发愁
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
-  - {type: city, at: [300, 180], scale: 0.8}
-  - {type: line, pts: [[300, 470], [300, 330], [340, 330]], w: 6}
-  - {type: drops, pts: [[340, 360]], scale: 0.3}
-  - {type: person, name: a, hip: [170, 356], face: right, mood: think, feet: {l: [148, 466], r: [192, 466]}}
-  - {type: person, name: b, hip: [440, 356], face: left, mood: think, feet: {l: [418, 466], r: [462, 466]}, scarf: red}
-  - {type: bowl, at: [340, 450], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: city, at: [430, 200], scale: 0.7}
+  - {type: sun, at: [100, 100], scale: 0.6}
+  - {type: line, pts: [[120, 470], [120, 300]], w: 6}
+  - {type: b105_tap, at: [150, 300], scale: 0.9}
+  - {type: drops, pts: [[182, 330]], scale: 0.35}
+  - {type: b97_bucket, at: [184, 440], scale: 0.6}
+  - {type: person, hip: [270, 380], face: left, mood: sad, scale: 0.8, hands: {l: [240, 420]}, feet: {l: [256, 466], r: [284, 466]}, scarf: red}
+  - {type: person, hip: [360, 380], face: left, mood: sad, scale: 0.8, hands: {l: [330, 420]}, feet: {l: [346, 466], r: [374, 466]}}
+  - {type: person, hip: [450, 380], face: left, mood: think, scale: 0.8, feet: {l: [436, 466], r: [464, 466]}}
+  - {type: b96_crack, at: [300, 476], scale: 0.6}

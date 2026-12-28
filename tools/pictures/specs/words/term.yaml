@@ -1,12 +1,9 @@
 id: term
 kind: word
 root: termin
-chain: 划定的界限 → 期限；给事物定界的名字 → 术语
-idea: 一段时间线两头各插一根界桩，中间涂成红色的一段
+chain: 划定一段日子 → 期限；条件 → 给事物定的名字 → 术语
+idea: 一张大日历，红线把开头一天和最后一天圈住连起来，旁边一只沙漏
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: line, pts: [[60, 380], [540, 380]], w: 4}
-  - {type: poly, pts: [[160, 370], [440, 370], [440, 390], [160, 390]], fill: red, opacity: 0.5}
-  - {type: stake, at: [160, 360]}
-  - {type: stake, at: [440, 360]}
-  - {type: clock, at: [300, 220], scale: 0.8}
+  - {type: b97_calendar, at: [270, 310], scale: 2.2, mark: [1, 17]}
+  - {type: hourglass, at: [500, 330], scale: 1.0, top: 0.5}
+  - {type: bold_arrow, pts: [[160, 100], [290, 90], [400, 110]], width: 16, col: red}

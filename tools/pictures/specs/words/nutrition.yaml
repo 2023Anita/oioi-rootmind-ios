@@ -1,11 +1,17 @@
 id: nutrition
 kind: word
 root: nutr
-chain: 滋养 → 吃得好身体壮 → 营养
-idea: 一碗热饭、面包和果子，旁边的人举着胳膊显出力气
+chain: 吃得样样有 → 身体长得壮 → 营养
+idea: 一个分格餐盘里有鱼、青菜、水果和米饭，旁边一杯牛奶，孩子举起手臂秀肌肉
 items:
-  - {type: bowl, at: [200, 380], scale: 1.2, steam: true}
-  - {type: bread, at: [200, 460], scale: 0.6}
-  - {type: ball, at: [320, 440], r: 20, col: red}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[440, 40]]}
-  - {type: person, name: p, hip: [440, 364], face: left, mood: happy, hands: {l: [400, 250], r: [480, 250]}, feet: {l: [418, 466], r: [462, 466]}, scarf: red, bend: {l_arm: 1, r_arm: -1}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ringshape, at: [380, 330], r: 120, fill: paper}
+  - {type: line, pts: [[260, 330], [500, 330]], w: 3}
+  - {type: line, pts: [[380, 210], [380, 450]], w: 3}
+  - {type: fish, at: [320, 280], scale: 0.5}
+  - {type: b98_leaf, at: [440, 280], scale: 0.5}
+  - {type: b98_fruit, at: [320, 390], scale: 0.4}
+  - {type: bowl, at: [440, 400], scale: 0.5, food: true}
+  - {type: b97_glass, at: [540, 400], scale: 0.5, level: 0.8}
+  - {type: person, name: p, hip: [130, 390], face: right, mood: happy, scale: 0.8, hands: {r: [190, 280], l: [80, 280]}, feet: {l: [114, 466], r: [146, 466]}, scarf: red}
+  - {type: effort, at: [190, 270], r: 26, angles: [-120, -60, 0], len: 10}

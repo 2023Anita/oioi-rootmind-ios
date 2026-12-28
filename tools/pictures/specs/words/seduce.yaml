@@ -1,13 +1,14 @@
 id: seduce
 kind: word
 root: duc
-chain: 领到一旁 → 用好处勾引走偏 → 引诱；吸引
-idea: 一个人举着闪亮的宝石，把路上的人往岔路小道引
+chain: 亮晶晶的诱饵 → 把鱼引到一边上钩 → 引诱；吸引
+idea: 水里一只鱼被鱼钩上闪光的宝石吸引，沿着虚线游过去
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: line, pts: [[40, 500], [560, 500]], w: 3}
-  - {type: dashes, pts: [[230, 500], [300, 540], [420, 560]], col: red, head: 10}
-  - {type: person, hip: [420, 380], face: left, mood: happy, hands: {r: [360, 300], l: [450, 420]}, feet: {l: [400, 466], r: [440, 466]}, hat: red}
-  - {type: gem, at: [340, 280], scale: 0.6, col: gold}
-  - {type: person, hip: [230, 390], scale: 0.8, face: right, mood: happy, feet: {l: [216, 466], r: [244, 466]}}
-  - {type: dashes, pts: [[260, 330], [330, 290]], col: red, head: 10}
+  - {type: water, y: 120, x: [40, 560], rows: 1, col: sky}
+  - {type: line, pts: [[380, 40], [380, 300]], w: 2}
+  - {type: b97_hook, at: [380, 340], scale: 0.9}
+  - {type: gem, at: [360, 380], scale: 0.6, col: red}
+  - {type: star, at: [400, 360], r: 10, col: gold, sparkle: true}
+  - {type: fish, at: [150, 420], scale: 1.0}
+  - {type: dashes, pts: [[200, 410], [260, 380], [320, 385]], w: 3, head: 12, col: red}
+  - {type: heart, at: [150, 340], r: 14, col: red}

@@ -1,11 +1,11 @@
 id: discard
 kind: word
-chain: 打牌扔掉一张 → 不要了 → 丢弃
-idea: 一只手把一张牌甩进垃圾筐
+chain: 水喝完一次 → 随手扔进垃圾桶 → 丢弃
+idea: 人把一个空塑料瓶抛向打开盖的垃圾桶，桶里已有几只瓶子
 items:
-  - {type: ground, y: 480, x: [80, 520]}
-  - {type: hand, at: [160, 200], scale: 1.2, ang: 60}
-  - {type: domino, at: [300, 230], scale: 0.7, ang: 40}
-  - {type: dashes, pts: [[240, 200], [360, 260], [410, 340]], col: red, head: 12}
-  - {type: box, at: [340, 360], size: [140, 120], depth: 30, faces: {front: sky}}
-  - {type: paper, at: [390, 350], scale: 0.6, ang: -20}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: calm, hands: {r: [240, 260], l: [130, 340]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: b98_liqbottle, at: [330, 180], scale: 0.6, ang: 60}
+  - {type: dashes, pts: [[250, 250], [330, 170], [420, 290]], w: 3, head: 14}
+  - {type: b97_bin, at: [450, 400], scale: 1.4, open: true}
+  - {type: b98_liqbottle, at: [430, 330], scale: 0.4, ang: -20}

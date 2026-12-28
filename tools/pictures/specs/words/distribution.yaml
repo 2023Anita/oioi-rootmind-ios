@@ -1,13 +1,14 @@
 id: distribution
 kind: word
 root: tribut
-chain: 分开给出去 → 分配 → 分布
-idea: 一片地图上，雨点一边密一边稀，分布不均
+chain: 雨点大多落在海边 → 内陆稀稀落落 → 分布；分配
+idea: 一块陆地轮廓，左边靠海处雨点密密麻麻，越往右越稀，右边干裂
 items:
-  - {type: cloud, at: [160, 120], scale: 1.3, dark: true, rain: true}
-  - {type: cloud, at: [430, 110], scale: 0.7, rain: true}
-  - {type: drops, pts: [[110, 260], [150, 300], [190, 250], [130, 340], [200, 330], [170, 380]], scale: 0.3}
-  - {type: drops, pts: [[440, 280]], scale: 0.3}
-  - {type: line, pts: [[300, 200], [300, 460]], w: 3}
-  - {type: wash, pts: [[66, 430], [300, 430], [300, 500], [66, 500]], col: sage, opacity: 0.5}
-  - {type: wash, pts: [[300, 430], [534, 430], [534, 500], [300, 500]], col: gold, opacity: 0.5}
+  - {type: water, y: 200, x: [40, 140], rows: 8, gap: 30, col: sky}
+  - {type: poly, pts: [[140, 140], [540, 120], [560, 470], [140, 470]], fill: gold, opacity: 0.35}
+  - {type: cloud, at: [210, 90], scale: 0.9, dark: true}
+  - {type: drops, pts: [[170, 180], [200, 220], [230, 180], [180, 260], [220, 300], [250, 240], [190, 340], [240, 360], [270, 300], [160, 400], [210, 420], [260, 410]], scale: 0.25, col: sky}
+  - {type: drops, pts: [[330, 250], [370, 360], [320, 420]], scale: 0.25, col: sky}
+  - {type: drops, pts: [[450, 300]], scale: 0.25, col: sky}
+  - {type: sun, at: [480, 180], scale: 0.4}
+  - {type: b96_crack, at: [480, 420], scale: 0.5}

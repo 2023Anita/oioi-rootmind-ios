@@ -1,12 +1,18 @@
 id: invisible
 kind: word
 root: vis
-chain: 不能被看见的 → 看不见的
-idea: 紫外光从灯里照出来，人眼看不见，蜜蜂却看得见
+chain: 不能被看见 → 只见帽子和脚印不见人 → 看不见的
+idea: 一顶帽子和一副手套悬在空中，地上一串脚印，人的身体只有一圈虚线
 items:
-  - {type: bulb, at: [120, 200], 'on': true}
-  - {type: dashes, pts: [[180, 220], [500, 220]], w: 3, head: 12, col: sky}
-  - {type: eye_small, at: [300, 360], scale: 1.4}
-  - {type: bird, at: [470, 360], scale: 0.8}
-  - {type: line, pts: [[272, 332], [328, 388]], w: 8, col: red, smooth: false}
-  - {type: line, pts: [[328, 332], [272, 388]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[300, 200], [270, 230], [270, 340], [240, 460]], w: 3}
+  - {type: dashes, pts: [[300, 200], [330, 230], [330, 340], [360, 460]], w: 3}
+  - {type: dashes, pts: [[270, 250], [210, 320]], w: 3}
+  - {type: dashes, pts: [[330, 250], [390, 320]], w: 3}
+  - {type: poly, pts: [[260, 180], [340, 180], [330, 130], [270, 130]], fill: ink}
+  - {type: line, pts: [[240, 182], [360, 182]], w: 7}
+  - {type: hand, at: [206, 326], scale: 0.5, ang: -20, sleeve: false}
+  - {type: hand, at: [394, 326], scale: 0.5, ang: 20, flip: true, sleeve: false}
+  - {type: footprints, pts: [[60, 460], [200, 462]], n: 4, scale: 0.6}
+  - {type: eye, at: [480, 110], size: 40, look: [-6, 4]}
+  - {type: b96_cross_x, at: [480, 110], scale: 0.7}

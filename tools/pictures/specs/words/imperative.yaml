@@ -1,11 +1,13 @@
 id: imperative
 kind: word
-chain: 下命令 → 非做不可、刻不容缓 → 必要的；紧急的
-idea: 警铃大作，一只手指坚决地指向前方的门
+chain: 火已烧起来，必须马上救 → 刻不容缓 → 紧急的；必要的
+idea: 房子着火，一个人提着水桶飞奔去救火，头顶闹钟急响
 items:
-  - {type: bell, at: [140, 140], scale: 1.2}
-  - {type: sound, at: [140, 150], ang: 0, n: 3, r0: 50, step: 18, col: red}
-  - {type: hand, at: [250, 380], scale: 1.4, ang: 90, curl: 0.8}
-  - {type: bold_arrow, pts: [[340, 380], [440, 380]], width: 16, col: red}
-  - {type: door, at: [450, 280], size: [100, 200], open: 0.4}
-  - {type: ground, y: 480, x: [300, 560]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [430, 470], scale: 1.2}
+  - {type: fire, at: [430, 230], scale: 1.2}
+  - {type: person, hip: [200, 350], lean: 25, face: right, mood: strain, hands: {r: [280, 390], l: [130, 300]}, feet: {l: [130, 466], r: [260, 440]}, scarf: red}
+  - {type: b97_bucket, at: [290, 410], scale: 0.6, level: 0.8}
+  - {type: motion, at: [100, 340], ang: 180, n: 3, len: 40, gap: 14}
+  - {type: clock, at: [190, 110], scale: 0.6}
+  - {type: effort, at: [190, 110], r: 46, angles: [200, 250, 290, 340], len: 14}

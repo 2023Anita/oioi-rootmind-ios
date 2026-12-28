@@ -1,11 +1,11 @@
 id: fare
 kind: word
-chain: 上车先交的那份钱 → 车费
-idea: 乘客把一枚钱币递给车门口的司机，后面是一辆大巴
+chain: 上车先往钱箱投币 → 车费
+idea: 公交车门口，乘客把硬币投进司机旁的投币箱
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: b97_car, at: [400, 390], scale: 2.4, kind: van, col: gold}
-  - {type: person, name: p, hip: [160, 360], face: right, mood: happy, hands: {r: [230, 300], l: [130, 380]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
-  - {type: coin_face, at: [245, 290], scale: 0.4}
-  - {type: hand, at: [290, 290], scale: 0.6, ang: -90, flip: true}
-  - {type: tag, at: [250, 180], scale: 0.7}
+  - {type: b97_car, at: [400, 380], scale: 2.4, kind: van}
+  - {type: box, at: [270, 330], size: [40, 50], depth: 10, faces: {front: gold}}
+  - {type: person, hip: [170, 358], face: right, mood: calm, hands: {r: [272, 312], l: [140, 410]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: coin, at: [282, 296], scale: 0.25}
+  - {type: arrow, pts: [[282, 270], [286, 318]], col: red}

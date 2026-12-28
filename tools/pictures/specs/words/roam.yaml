@@ -1,10 +1,11 @@
 id: roam
 kind: word
-chain: 马群在大草原上到处跑 → 漫游；闲逛
-idea: 草原上几匹马自由奔跑，弯弯曲曲的虚线到处延伸
+chain: 东走走西看看 → 在大草原上随意游荡 → 漫游；闲逛
+idea: 一匹马在开阔草原上，身后一条绕来绕去的长虚线足迹，远处有山
 items:
-  - {type: mountain, at: [450, 200]}
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: b98_horse, at: [180, 400], gallop: true}
-  - {type: b98_horse, at: [380, 350], scale: 0.8, gallop: true, flip: true}
-  - {type: dashes, pts: [[60, 300], [200, 260], [300, 300], [420, 250], [540, 300]], w: 3, head: 12}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: mountain, at: [470, 240], scale: 0.9}
+  - {type: mountain, at: [120, 260], scale: 0.6}
+  - {type: grass, at: [60, 470], n: 10, gap: 52, h: 20}
+  - {type: dashes, pts: [[80, 420], [160, 360], [240, 420], [180, 460], [280, 470], [360, 400], [300, 350], [380, 330]], w: 3, col: red}
+  - {type: b98_horse, at: [440, 380], scale: 1.0}

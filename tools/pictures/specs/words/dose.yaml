@@ -1,10 +1,13 @@
 id: dose
 kind: word
-chain: 小孩用小一号的量 → 剂量
-idea: 两个量杯，大人的药水满一点，孩子的只到一小格
+chain: 大人一大量杯，小孩一小格 → 每次吃多少 → 剂量
+idea: 中间一瓶药，左边大人旁的量杯倒到高刻度，右边小孩旁的量杯只到低刻度
 items:
-  - {type: jug, at: [200, 340], scale: 1.4, level: 0.7}
-  - {type: jug, at: [420, 370], scale: 1.0, level: 0.3}
-  - {type: person, name: c, hip: [530, 420], face: left, scale: 0.45, feet: {l: [520, 466], r: [540, 466]}}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: b96_pill, at: [300, 150], scale: 1.0}
+  - {type: bottle, at: [300, 400], scale: 1.0}
+  - {type: person, name: a, hip: [100, 360], face: right, mood: calm, hands: {r: [160, 330], l: [80, 370]}, feet: {l: [80, 466], r: [120, 466]}}
+  - {type: jug, at: [190, 330], scale: 0.7, level: 0.8}
+  - {type: person, name: k, hip: [500, 400], face: left, mood: happy, scale: 0.6, hands: {l: [460, 380], r: [520, 400]}, feet: {l: [490, 466], r: [512, 466]}, scarf: red}
+  - {type: jug, at: [420, 370], scale: 0.5, level: 0.25}
+  - {type: line, pts: [[395, 382], [445, 382]], col: red, w: 3}
+  - {type: line, pts: [[155, 302], [225, 302]], col: red, w: 3}

@@ -1,10 +1,16 @@
 id: donor
 kind: word
 root: don
-chain: 给出东西的人 → 捐赠者
-idea: 红围巾的人捧出一颗心送给需要的人
+chain: 从自己胳膊里抽出血 → 输给病床上的人 → 捐赠者
+idea: 红围巾的人坐着伸出手臂，一根红管连到血袋，再连到病床上的病人
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [170, 358], face: right, mood: happy, hands: {r: [280, 300], l: [270, 310]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
-  - {type: heart, at: [300, 290], r: 30}
-  - {type: person, name: p, hip: [440, 375], face: left, mood: sad, scale: 0.85, hands: {l: [360, 320]}, feet: {l: [418, 466], r: [462, 466]}}
+  - {type: chair, at: [110, 410], scale: 1.1}
+  - {type: person, name: p, hip: [116, 380], face: right, mood: happy, hands: {r: [210, 350], l: [160, 360]}, feet: {l: [170, 466], r: [186, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: poly, pts: [[270, 150], [320, 150], [325, 230], [265, 230]], fill: red}
+  - {type: line, pts: [[295, 150], [295, 110]]}
+  - {type: line, pts: [[210, 350], [260, 300], [285, 232]], w: 3, col: red}
+  - {type: line, pts: [[305, 232], [380, 300], [420, 370]], w: 3, col: red}
+  - {type: bed, at: [450, 420], scale: 1.0}
+  - {type: person, name: q, hip: [390, 385], lean: 90, face: left, mood: sleep, hands: {l: [420, 372], r: [440, 380]}, feet: {l: [290, 392], r: [295, 386]}}
+  - {type: heart, at: [290, 190], r: 14, col: paper}

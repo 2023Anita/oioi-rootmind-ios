@@ -1,11 +1,13 @@
 id: warden
 kind: word
 root: ward
-chain: 看守的人 → 管理员
-idea: 公园管理员戴着帽子，指着地上狐狸的脚印给学生看
+chain: 公园里看护林子和动物的人 → 管理员；看守
+idea: 戴宽檐帽、别徽章的公园管理员蹲下指着地上的鹿脚印，学生们围看，背后树林和小鹿
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 50]]}
-  - {type: person, name: w, hip: [180, 356], lean: 20, face: right, mood: happy, hands: {r: [270, 400]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red, hat: sage}
-  - {type: footprints, pts: [[300, 460], [520, 460]], n: 4, scale: 0.4, gap: 8}
-  - {type: person, name: s, hip: [450, 396], face: left, mood: surprise, scale: 0.65, feet: {l: [436, 466], r: [464, 466]}}
-  - {type: tree, at: [80, 380], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 60]]}
+  - {type: tree, at: [480, 260], scale: 1.2}
+  - {type: b98_deer, at: [500, 400], scale: 0.7}
+  - {type: person, name: w, hip: [230, 410], lean: 20, face: right, mood: happy, hands: {r: [320, 450], l: [200, 420]}, feet: {l: [200, 466], r: [260, 466]}, bend: {l_leg: 1, r_leg: 1}, hat: sage, scarf: red}
+  - {type: star, at: [218, 360], r: 10, col: gold}
+  - {type: footprints, pts: [[300, 462], [420, 462]], n: 4, scale: 0.7}
+  - {type: crowd, at: [110, 430], n: 3, rows: 1, gap: 40, scale: 0.7}

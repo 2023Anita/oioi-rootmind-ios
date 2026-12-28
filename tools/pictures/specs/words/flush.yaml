@@ -1,14 +1,14 @@
 id: flush
 kind: word
-chain: 一股水猛冲，把脏东西冲走 → 冲洗；脸红
-idea: 粗管道里一股水流带着小脏块冲出管口
+chain: 水管猛冲，把泥巴冲掉 → 冲洗；（脸）红
+idea: 一个人握着水管对准沾满泥巴的台阶猛冲，泥块被冲走，冲过的地方干干净净
 items:
-  - {type: poly, pts: [[40, 250], [460, 250], [460, 330], [40, 330]], fill: sky, opacity: 0.4}
-  - {type: line, pts: [[40, 250], [460, 250]], w: 6}
-  - {type: line, pts: [[40, 330], [460, 330]], w: 6}
-  - {type: bold_arrow, pts: [[80, 290], [380, 290]], width: 24, col: sky}
-  - {type: ball, at: [300, 280], r: 8, col: ink}
-  - {type: ball, at: [340, 300], r: 6, col: ink}
-  - {type: ball, at: [500, 320], r: 9, col: ink}
-  - {type: ball, at: [530, 360], r: 7, col: ink}
-  - {type: drops, pts: [[490, 270], [520, 300], [500, 380]], scale: 0.3}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stairs, at: [460, 430], n: 3, step: [60, 26]}
+  - {type: person, name: p, hip: [130, 358], face: right, mood: calm, hands: {l: [190, 330], r: [200, 340]}, feet: {l: [100, 466], r: [164, 466]}, scarf: red}
+  - {type: b98_hose, pts: ['@p.hand_r', [230, 330]]}
+  - {type: drops, pts: [[260, 340], [300, 360], [340, 380], [380, 400]], scale: 0.3}
+  - {type: wash, pts: [[420, 380], [520, 380], [520, 420], [420, 420]], col: ink, opacity: 0.35}
+  - {type: stone, at: [520, 450], r: 10}
+  - {type: stone, at: [550, 460], r: 8}
+  - {type: motion, at: [470, 440], ang: 0, n: 3, len: 30, gap: 10}

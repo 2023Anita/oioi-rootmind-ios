@@ -1,11 +1,11 @@
 id: style
 kind: word
-chain: 做东西的一种样子 → 风格；方式
-idea: 一座教堂式建筑有高高的尖窗和尖顶，旁边是方顶的房子对比
+chain: 同样是房子，样子各不同 → 风格；方式
+idea: 一排三座房子：尖顶小屋、圆草屋、柱廊大殿，红围巾的人指着比较
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: poly, pts: [[150, 470], [150, 240], [220, 110], [290, 240], [290, 470]], fill: gold, opacity: 0.5}
-  - {type: line, pts: [[150, 470], [150, 240], [220, 110], [290, 240], [290, 470]], w: 5, smooth: false}
-  - {type: poly, pts: [[195, 400], [195, 290], [220, 250], [245, 290], [245, 400]], fill: sky, opacity: 0.6}
-  - {type: house, at: [440, 470]}
-  - {type: brush, at: [520, 200], scale: 0.6, ang: 40}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40], [300, 50], [480, 60]]}
+  - {type: house, at: [110, 466], scale: 1.0}
+  - {type: b97_hut, at: [290, 466], scale: 1.1}
+  - {type: temple, at: [470, 400], scale: 0.9}
+  - {type: person, name: p, hip: [200, 380], face: right, mood: think, scale: 0.8, hands: {r: [250, 330], l: [180, 400]}, feet: {l: [180, 466], r: [220, 466]}, scarf: red}
+  - {type: arrow, pts: [[110, 160], [290, 140], [470, 160]], col: red, w: 4}

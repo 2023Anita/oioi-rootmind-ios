@@ -1,9 +1,12 @@
 id: dual
 kind: word
-chain: 一人手里同时拿两面旗 → 双重的
-idea: 人两手各举一面不同颜色的旗，身上一半红一半金
+chain: 两国各给一本护照 → 一人两个身份 → 双重的
+idea: 人站在边界线上一脚踩一边，两边各插不同颜色的旗，他双手各举一本护照
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [210, 220], r: [390, 220]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
-  - {type: flag, at: [230, 150]}
-  - {type: flag, at: [410, 150], col: gold}
+  - {type: dashes, pts: [[300, 120], [300, 480]], w: 4, col: red}
+  - {type: flag, at: [100, 360], scale: 1.0, col: sky}
+  - {type: flag, at: [520, 360], scale: 1.0, col: gold}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [200, 250], r: [400, 250]}, feet: {l: [250, 466], r: [350, 466]}, scarf: red}
+  - {type: poly, pts: [[175, 210], [215, 210], [215, 260], [175, 260]], fill: sky}
+  - {type: poly, pts: [[385, 210], [425, 210], [425, 260], [385, 260]], fill: gold}

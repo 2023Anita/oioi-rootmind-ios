@@ -1,10 +1,13 @@
 id: microphone
 kind: word
 root: phon
-chain: 把小声音放大 → 麦克风
-idea: 小鸟一声轻叫，经过喇叭变成一圈圈大声波
+chain: 把小声音放大 → 对着话筒唱响全场 → 麦克风
+idea: 歌手握着话筒小声唱，旁边音箱传出大大的声波
 items:
-  - {type: bird, at: [120, 300], scale: 0.8}
-  - {type: sound, at: [150, 300], ang: 0, span: 20, n: 1, r0: 10, step: 8}
-  - {type: megaphone, at: [300, 300], scale: 1.5}
-  - {type: sound, at: [380, 300], ang: 0, span: 60, n: 4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 370], face: right, mood: happy, hands: {r: [250, 250]}, feet: {l: [160, 466], r: [200, 466]}, scarf: red}
+  - {type: b97_mic, at: [256, 236], scale: 0.9}
+  - {type: sound, at: [210, 220], ang: 0, span: 30, n: 1, r0: 10}
+  - {type: b98_speaker, at: [440, 380], scale: 1.2}
+  - {type: sound, at: [470, 300], ang: -30, span: 80, n: 4, r0: 30, step: 22}
+  - {type: line, pts: [[256, 270], [300, 460], [400, 460]], w: 3}

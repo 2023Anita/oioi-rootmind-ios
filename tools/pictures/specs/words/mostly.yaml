@@ -1,11 +1,11 @@
 id: mostly
 kind: word
-chain: 多半时间都这样 → 大多；主要地
-idea: 一只小动物抱着树枝呼呼大睡，钟表大半圈被涂成红色
+chain: 一天大半时间都在睡 → 大多；主要地
+idea: 树杈上的熊睡得呼呼的，旁边饼图大半块涂成睡觉的深色，只有一小块是吃叶子
 items:
-  - {type: line, pts: [[60, 380], [320, 300]], w: 7}
-  - {type: mouse, at: [200, 320], scale: 1.6, col: ink}
-  - {type: bubble, at: [260, 230], rx: 30, ry: 20, kind: thought, tail: [220, 290], fill: paper}
-  - {type: ball, at: [450, 230], r: 90, col: red}
-  - {type: poly, pts: [[450, 230], [450, 140], [520, 175]], fill: paper}
-  - {type: clock, at: [450, 230], scale: 0.2}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [170, 300], scale: 1.3}
+  - {type: b98_bear, at: [170, 250], scale: 0.7, sleep: true}
+  - {type: b96_pie, at: [430, 250], scale: 1.6, frac: 0.83}
+  - {type: moon, at: [400, 250], scale: 0.3}
+  - {type: b98_leaf, at: [490, 190], scale: 0.3}

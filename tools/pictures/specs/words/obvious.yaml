@@ -1,10 +1,12 @@
 id: obvious
 kind: word
 root: vi
-chain: 正挡在路上的 → 一眼就看到 → 明显的
-idea: 一块大石头正挡在路中间，谁都看得见
+chain: 正挡在路上 → 谁走过都一眼看到 → 明显的
+idea: 大路正中间横着一块巨石，开车的人老远就看见了，惊讶停下
 items:
-  - {type: path, near: [140, 460, 555], far: [320, 190]}
-  - {type: stone, at: [310, 380], r: 70, col: red}
-  - {type: eye_small, at: [120, 160], scale: 1.4}
-  - {type: dashes, pts: [[170, 180], [260, 320]], w: 3, head: 12}
+  - {type: path, near: [80, 520, 520], far: [300, 200]}
+  - {type: stone, at: [300, 330], r: 70}
+  - {type: b97_car, at: [300, 470], scale: 1.0, kind: car}
+  - {type: eye, at: [120, 120], size: 50, look: [8, 6]}
+  - {type: sight, from: [140, 140], to: [300, 320], spread: 20, opacity: 0.25}
+  - {type: star, at: [380, 260], r: 12, sparkle: true}

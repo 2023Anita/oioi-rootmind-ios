@@ -1,13 +1,15 @@
 id: during
 kind: word
 root: dur
-chain: 持续着的那段 → 在…期间
-idea: 一条时间带上标出一段，那段里人在月下睡觉
+chain: 下雨的那一段时间里一直撑着伞 → 在…期间
+idea: 一条时间箭头，中间一段上方下雨、用红括号框出，人在这一段里撑着伞走，两头是太阳
 items:
-  - {type: line, pts: [[60, 420], [540, 420]], w: 5}
-  - {type: line, pts: [[200, 400], [200, 440]], w: 6, col: red}
-  - {type: line, pts: [[420, 400], [420, 440]], w: 6, col: red}
-  - {type: bold_arrow, pts: [[210, 470], [410, 470]], width: 10, col: red}
-  - {type: moon, at: [310, 120], scale: 0.6}
-  - {type: bed, at: [310, 360], scale: 1.2}
-  - {type: person, name: p, hip: [320, 345], lean: 90, face: right, mood: sleep, scale: 0.5, feet: {l: [250, 350], r: [250, 356]}}
+  - {type: arrow, pts: [[40, 470], [560, 470]], col: ink, w: 4}
+  - {type: line, pts: [[180, 450], [180, 490]], col: red, w: 5}
+  - {type: line, pts: [[420, 450], [420, 490]], col: red, w: 5}
+  - {type: line, pts: [[180, 490], [420, 490]], col: red, w: 5}
+  - {type: cloud, at: [300, 100], scale: 1.2, rain: true}
+  - {type: person, name: p, hip: [300, 360], face: right, mood: calm, hands: {r: [320, 260], l: [270, 370]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: umbrella, at: [320, 230], scale: 0.9}
+  - {type: sun, at: [90, 150], scale: 0.5}
+  - {type: sun, at: [510, 150], scale: 0.5}

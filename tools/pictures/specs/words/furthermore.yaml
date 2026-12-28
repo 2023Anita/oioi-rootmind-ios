@@ -1,10 +1,13 @@
 id: furthermore
 kind: word
-chain: 一条理由不够，再补上一条 → 此外；而且
-idea: 一张清单已有一行，再用加号补上第二行
+chain: 一条理由不够，再加一条 → 更有分量 → 此外；而且
+idea: 天平一边已有一块砝码，一只手再放上一块，天平更往下沉，红色加号箭头
 items:
-  - {type: paper, at: [260, 300], scale: 2.6, lines: 0}
-  - {type: line, pts: [[180, 220], [340, 220]], w: 5}
-  - {type: line, pts: [[180, 320], [340, 320]], w: 5, col: red}
-  - {type: line, pts: [[440, 320], [520, 320]], w: 10, col: red}
-  - {type: line, pts: [[480, 280], [480, 360]], w: 10, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: scale, at: [300, 220], arm: 180, tilt: -14, height: 240}
+  - {type: box, at: [92, 290], size: [56, 40], depth: 10, faces: {front: gold}}
+  - {type: box, at: [96, 240], size: [50, 40], depth: 10, faces: {front: red}}
+  - {type: hand, at: [140, 140], scale: 0.8, ang: 180}
+  - {type: bold_arrow, pts: [[120, 180], [120, 225]], width: 12, col: red}
+  - {type: line, pts: [[200, 110], [240, 110]], w: 6, col: red}
+  - {type: line, pts: [[220, 90], [220, 130]], w: 6, col: red}

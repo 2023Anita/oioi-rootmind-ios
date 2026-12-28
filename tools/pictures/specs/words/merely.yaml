@@ -1,11 +1,11 @@
 id: merely
 kind: word
-chain: 只是这么一点 → 仅仅；只不过
-idea: 思想气泡里只是几个乱跳的小点，没有别的
+chain: 墙上的大怪影 → 其实只不过是只猫 → 仅仅；只不过
+idea: 墙上投出一个巨大的猫影，灯前其实只是一只小猫，旁边的人刚才被吓了一跳
 items:
-  - {type: person, name: p, hip: [150, 356], face: right, mood: sleep, hands: {r: [180, 240]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: bubble, at: [380, 200], rx: 140, ry: 100, kind: thought, tail: [240, 260], fill: paper}
-  - {type: ball, at: [330, 180], r: 8, col: ink}
-  - {type: ball, at: [400, 220], r: 8, col: ink}
-  - {type: ball, at: [440, 170], r: 8, col: ink}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_cat, at: [400, 300], scale: 3.6, col: ink}
+  - {type: candle, at: [70, 420], scale: 0.9, glow: true}
+  - {type: b98_cat, at: [170, 420], scale: 0.9}
+  - {type: dashes, pts: [[90, 380], [300, 160]], w: 2}
+  - {type: bold_arrow, pts: [[300, 440], [220, 440]], width: 14, col: red}

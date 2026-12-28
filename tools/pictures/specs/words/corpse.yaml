@@ -1,10 +1,12 @@
 id: corpse
 kind: word
 root: corp
-chain: 只剩身体 → 尸体
-idea: 一个人盖着布静静躺着，旁边一块墓碑
+chain: 只剩下身体 → 冰雪里保存千年的遗体 → 尸体
+idea: 雪山脚下的冰块里，静静躺着一具千年前的遗骸，考古者举着放大镜端详
 items:
+  - {type: mountain, at: [400, 220], scale: 1.6}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: wash, pts: [[100, 440], [400, 430], [420, 466], [90, 466]], col: sky, opacity: 0.6}
-  - {type: line, pts: [[100, 440], [400, 430]], w: 4}
-  - {type: tombstone, at: [480, 400]}
+  - {type: poly, pts: [[130, 360], [470, 340], [490, 460], [120, 466]], fill: sky}
+  - {type: b98_skeleton, at: [300, 410], scale: 1.0}
+  - {type: person, name: p, hip: [80, 370], face: right, mood: surprise, scale: 0.7, hands: {r: [130, 320]}, feet: {l: [65, 466], r: [95, 466]}, scarf: red}
+  - {type: magnifier, at: [150, 300], scale: 0.5}

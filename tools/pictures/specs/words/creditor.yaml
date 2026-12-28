@@ -1,12 +1,14 @@
 id: creditor
 kind: word
 root: cred
-chain: 相信你而借钱给你的人 → 债权人
-idea: 红围巾的人拿着借条和钱袋，对面的人伸手借钱
+chain: 相信你会还 → 借出钱、手握欠条的人 → 债权人
+idea: 坐在钱箱后的人一手捏着欠条，一手指着对面欠钱的人，箭头表示钱是他借出的
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [240, 280], l: [240, 330]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
-  - {type: paper, at: [250, 270], scale: 0.5}
-  - {type: moneybag, at: [260, 340], scale: 0.6}
-  - {type: person, name: p, hip: [430, 358], face: left, mood: calm, hands: {l: [330, 330]}, feet: {l: [404, 466], r: [456, 466]}}
-  - {type: bold_arrow, pts: [[300, 400], [370, 400]], width: 12, col: red}
+  - {type: person, name: c, hip: [130, 356], face: right, mood: calm, hat: ink, hands: {r: [230, 230], l: [100, 300]}, feet: {l: [110, 466], r: [150, 466]}, scarf: red}
+  - {type: box, at: [120, 370], size: [140, 96], depth: 14}
+  - {type: coin, at: [190, 350], scale: 0.6, stack: true}
+  - {type: paper, at: [240, 220], scale: 0.5, lines: 2, seal: true}
+  - {type: person, name: d, hip: [460, 380], lean: 12, face: left, mood: sad, scale: 0.85, feet: {l: [445, 466], r: [475, 466]}}
+  - {type: dashes, pts: [[200, 300], [320, 270], [420, 320]], w: 3, head: 12, col: red}
+  - {type: coin, at: [320, 270], scale: 0.4}

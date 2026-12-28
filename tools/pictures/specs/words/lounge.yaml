@@ -1,13 +1,11 @@
 id: lounge
 kind: word
-chain: 坐着歇一歇的舒服大厅 → 休息室；闲逛
-idea: 机场休息室里人斜靠在软沙发上，窗外停着飞机
+chain: 机场里沙发软软地坐着等 → 休息室；闲逛
+idea: 大窗外停着飞机，屋里软沙发上的人跷腿喝着热饮慢慢等
 items:
-  - {type: poly, pts: [[60, 100], [540, 100], [540, 260], [60, 260]], fill: sky}
-  - {type: line, pts: [[60, 100], [540, 100], [540, 260], [60, 260], [60, 100]], w: 5, smooth: false}
-  - {type: paper_plane, at: [380, 180], scale: 1.4}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[160, 380], [440, 380], [440, 440], [160, 440]], fill: red}
-  - {type: poly, pts: [[140, 330], [180, 330], [180, 460], [140, 460]], fill: red}
-  - {type: person, name: p, hip: [250, 375], lean: -60, face: right, mood: sleep, hands: {r: [280, 360], l: [230, 380]}, feet: {l: [380, 380], r: [390, 370]}, scarf: red}
-  - {type: cup, at: [500, 440], scale: 0.4, steam: true}
+  - {type: b96_window, at: [400, 200], scale: 1.6}
+  - {type: b96_plane, at: [400, 200], scale: 0.6}
+  - {type: b96_sofa, at: [220, 410], scale: 1.4}
+  - {type: person, name: p, hip: [210, 370], face: right, mood: happy, scale: 0.85, hands: {r: [270, 320], l: [160, 360]}, feet: {l: [290, 420], r: [300, 380]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: cup, at: [280, 312], scale: 0.5, steam: true}

@@ -1,11 +1,13 @@
 id: disadvantage
 kind: word
-chain: 一个轻装，一个背石头 → 起点就吃亏 → 不利条件；缺点
-idea: 两人赛跑，前面的人空手轻快，后面的人背着大石头吃力追赶
+chain: 别人轻装在前 → 他背着重袋落在后 → 不利条件；缺点
+idea: 跑道起跑线上一人轻松领先，另一人背着大石袋满头汗落在后面
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[390, 40], [150, 50]]}
-  - {type: flag, at: [520, 330], scale: 0.9}
-  - {type: person, name: a, hip: [390, 360], lean: 18, face: right, mood: happy, hands: {r: [450, 300], l: [340, 330]}, feet: {l: [350, 466], r: [440, 450]}}
-  - {type: person, name: b, hip: [150, 380], lean: 35, face: right, mood: strain, hands: {r: [170, 250], l: [150, 255]}, feet: {l: [100, 466], r: [190, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
-  - {type: stone, at: [130, 240], r: 46, col: ink}
-  - {type: drops, pts: [[220, 270]], scale: 0.2}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[40, 420], [560, 420]], w: 2}
+  - {type: person, name: a, hip: [420, 350], lean: 25, face: right, mood: happy, hands: {r: [480, 300], l: [370, 330]}, feet: {l: [370, 466], r: [470, 466]}}
+  - {type: person, name: b, hip: [160, 370], lean: 30, face: right, mood: strain, hands: {r: [200, 290], l: [140, 290]}, feet: {l: [110, 466], r: [200, 466]}, scarf: red}
+  - {type: sack, at: [120, 260], scale: 1.0}
+  - {type: stone, at: [120, 230], r: 26}
+  - {type: drops, pts: [[200, 220], [220, 240]], scale: 0.3}
+  - {type: motion, at: [350, 330], ang: 180, n: 3, len: 30, gap: 14}

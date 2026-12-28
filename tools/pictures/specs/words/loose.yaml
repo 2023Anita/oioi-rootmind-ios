@@ -1,13 +1,16 @@
 id: loose
 kind: word
 root: loose
-chain: 绳子没扎紧 → 松垮垮 → 松的；散的
-idea: 麻袋口的绳子松开了，几个球从袋口滚出去
+chain: 绳子没扎紧 → 柴捆一松就散开 → 松的；散的
+idea: 一捆木柴的绳子松垮垮地滑下来，木柴向两边散开
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 80]]}
-  - {type: sack, at: [220, 390], scale: 1.5}
-  - {type: rope, pts: [[200, 330], [240, 330], [270, 350], [260, 400], [290, 440]], thick: 4}
-  - {type: ball, at: [330, 450], r: 16, col: gold}
-  - {type: ball, at: [390, 452], r: 14, col: gold}
-  - {type: ball, at: [450, 454], r: 12, col: gold}
-  - {type: motion, at: [480, 440], ang: 0, n: 3, len: 24, gap: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: log, at: [250, 400], scale: 1.0, ang: -70}
+  - {type: log, at: [300, 390], scale: 1.0, ang: -90}
+  - {type: log, at: [350, 400], scale: 1.0, ang: -110}
+  - {type: log, at: [190, 440], scale: 0.9, ang: -30}
+  - {type: log, at: [420, 446], scale: 0.9, ang: -150}
+  - {type: rope, pts: [[220, 440], [300, 470], [380, 440], [330, 430], [260, 430]], thick: 5}
+  - {type: motion, at: [140, 380], ang: 200, n: 3, len: 28, gap: 12}
+  - {type: motion, at: [460, 380], ang: -20, n: 3, len: 28, gap: 12}
+  - {type: bold_arrow, pts: [[300, 230], [300, 320]], width: 16, col: red}

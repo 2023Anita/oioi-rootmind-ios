@@ -1,11 +1,15 @@
 id: contingent
 kind: word
 root: tact
-chain: 碰到一起才有关联 → 要看那边怎么样 → 取决于…的
-idea: 一排多米诺骨牌，第二块倒不倒全看第一块
+chain: 碰到一起才成 → 要两边都点头才生效 → 取决于…的
+idea: 中间一份协议挂着两把锁，左边议会楼已打红勾开了一把，右边议会楼还在犹豫，虚线连向另一把锁
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: domino, at: [180, 370], scale: 1.2, ang: 25}
-  - {type: domino, at: [320, 360], scale: 1.2}
-  - {type: dashes, pts: [[230, 260], [300, 270]], col: red, head: 10}
-  - {type: bubble, at: [460, 150], rx: 50, ry: 36, kind: thought, tail: [380, 230], fill: gold, dots: [[450, 150], [470, 150]]}
+  - {type: paper, at: [300, 250], scale: 1.2, lines: 4}
+  - {type: lock, at: [260, 340], scale: 0.5, open: true}
+  - {type: lock, at: [340, 340], scale: 0.5}
+  - {type: temple, at: [90, 380], scale: 0.6}
+  - {type: temple, at: [510, 380], scale: 0.6}
+  - {type: b96_check, at: [90, 240], scale: 0.6}
+  - {type: bubble, at: [510, 230], rx: 30, ry: 24, kind: thought, dots: [[500, 230], [510, 230], [520, 230]]}
+  - {type: dashes, pts: [[140, 330], [240, 340]], w: 3, head: 10, col: red}
+  - {type: dashes, pts: [[460, 330], [360, 340]], w: 3, head: 10}

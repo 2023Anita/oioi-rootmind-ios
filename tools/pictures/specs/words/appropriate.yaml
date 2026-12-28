@@ -1,10 +1,11 @@
 id: appropriate
 kind: word
 root: propri
-chain: 变成自己的 → 正好合适 → 适当的；挪用
-idea: 一把钥匙正好插进锁孔，旁边冒出星星
+chain: 两把钥匙，只有这把正好对锁 → 合适的
+idea: 一把锁前两把钥匙，大钥匙打红叉，大小正合适的那把插进锁里打对勾
 items:
-  - {type: lock, at: [360, 320], scale: 2.2}
-  - {type: key, at: [190, 330], scale: 1.4}
-  - {type: bold_arrow, pts: [[120, 220], [300, 270]], width: 16, col: red}
-  - {type: star, at: [470, 160], r: 18, col: gold}
+  - {type: lock, at: [400, 300], scale: 2.2}
+  - {type: key, at: [270, 320], scale: 1.0}
+  - {type: b96_check, at: [400, 140], scale: 1.4}
+  - {type: key, at: [150, 460], scale: 2.0, ang: 0}
+  - {type: b96_cross_x, at: [150, 460], scale: 1.0}

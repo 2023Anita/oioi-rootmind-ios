@@ -1,13 +1,14 @@
 id: inevitable
 kind: word
 root: evit
-chain: 躲不开的 → 怎么绕都撞上 → 不可避免的
-idea: 人想绕开一块大石头，可左右两边都是墙，虚线路线只能撞上
+chain: 想避开却避不开 → 条条路都撞进暴风雨 → 不可避免的
+idea: 一个人站在三岔路口，三条路都通向前方同一片电闪雷鸣的乌云
 items:
-  - {type: poly, pts: [[40, 300], [560, 300], [560, 320], [40, 320]], fill: ink}
-  - {type: poly, pts: [[40, 460], [560, 460], [560, 480], [40, 480]], fill: ink}
-  - {type: stone, at: [420, 400], scale: 1.0, r: 56}
-  - {type: person, hip: [150, 410], face: right, mood: surprise, hands: {l: [130, 420], r: [170, 420]}, feet: {l: [140, 456], r: [160, 456]}, scarf: red, scale: 0.4}
-  - {type: dashes, pts: [[180, 400], [280, 340], [340, 370]], w: 3, head: 12, col: red}
-  - {type: line, pts: [[348, 228], [392, 272]], w: 9, col: red, smooth: false}
-  - {type: line, pts: [[392, 228], [348, 272]], w: 9, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [300, 110], scale: 2.2, dark: true, rain: true}
+  - {type: bolt, at: [300, 200], scale: 0.7}
+  - {type: line, pts: [[300, 460], [200, 300], [240, 200]], w: 4, col: red}
+  - {type: line, pts: [[300, 460], [300, 210]], w: 4, col: red}
+  - {type: line, pts: [[300, 460], [400, 300], [360, 200]], w: 4, col: red}
+  - {type: person, hip: [300, 400], scale: 0.6, face: back, mood: sad, hands: {l: [280, 430], r: [320, 430]}, feet: {l: [288, 466], r: [312, 466]}, scarf: red}
+  - {type: hole, at: [150, 450], scale: 0.4}

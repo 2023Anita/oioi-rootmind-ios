@@ -1,12 +1,11 @@
 id: counselor
 kind: word
-chain: 坐下来听学生倾诉的辅导老师 → 顾问；辅导员
-idea: 两把椅子相对，老师微笑倾听，学生在说烦恼，头上乌云正散开
+chain: 帮学生出主意的老师 → 顾问；辅导员
+idea: 岔路口的路标指向两条路，辅导老师站在学生身边，指着其中一条帮他选
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: chair, at: [160, 410], scale: 1.0}
-  - {type: person, name: a, hip: [166, 380], face: right, mood: happy, hands: {r: [210, 380]}, feet: {l: [230, 466], r: [240, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
-  - {type: chair, at: [440, 410], scale: 1.0, flip: true}
-  - {type: person, name: b, hip: [434, 390], face: left, mood: sad, scale: 0.85, feet: {l: [380, 466], r: [370, 466]}, bend: {l_leg: -1, r_leg: -1}}
-  - {type: cloud, at: [440, 160], scale: 0.7, dark: true}
-  - {type: heart, at: [300, 220], r: 20}
+  - {type: path, near: [280, 470, 470], far: [400, 250]}
+  - {type: signpost, at: [440, 300], scale: 1.0}
+  - {type: person, name: c, hip: [140, 356], face: right, mood: happy, hands: {r: [240, 230]}, feet: {l: [115, 466], r: [165, 466]}}
+  - {type: person, name: s, hip: [240, 400], face: right, mood: think, scale: 0.65, feet: {l: [225, 466], r: [255, 466]}, scarf: red}
+  - {type: bubble, at: [130, 130], rx: 46, ry: 30, kind: speech, tail: [140, 180], dots: [[115, 130], [130, 130], [145, 130]]}

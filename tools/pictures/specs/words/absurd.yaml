@@ -1,10 +1,14 @@
 id: absurd
 kind: word
-chain: 在沙漠里修滑雪场 → 荒唐的
-idea: 大太阳下的沙丘上，有人踩着滑雪板往下滑
+chain: 大太阳下的沙丘上滑雪 → 荒唐的
+idea: 烈日下的沙丘上，有人穿着滑雪板、拄着雪杖往下滑，满头大汗
 items:
-  - {type: sun, at: [460, 110]}
-  - {type: b98_dune, at: [300, 430], scale: 2.4}
-  - {type: person, name: p, hip: [260, 254], face: right, mood: happy, lean: 15, hands: {l: [200, 330], r: [330, 300]}, feet: {l: [238.0, 360], r: [282.0, 360]}, scarf: red}
-  - {type: line, pts: [[180, 370], [320, 350]], w: 5, col: red}
-  - {type: drops, pts: [[300, 210]], scale: 0.25}
+  - {type: sun, at: [470, 110], scale: 1.6}
+  - {type: b98_dune, at: [300, 470], scale: 2.6}
+  - {type: b97_palm, at: [500, 330], scale: 0.9}
+  - {type: person, name: p, hip: [250, 250], face: right, mood: surprise, lean: 18, hands: {l: [190, 300], r: [330, 290]}, feet: {l: [225, 360], r: [275, 356]}, scarf: red}
+  - {type: b101_ski, at: [255, 366], scale: 1.4, ang: 10}
+  - {type: line, pts: ['@p.hand_l', [150, 380]], w: 4}
+  - {type: line, pts: ['@p.hand_r', [300, 395]], w: 4}
+  - {type: drops, pts: [[300, 160], [210, 170]], scale: 0.3}
+  - {type: motion, at: [150, 300], ang: 180, n: 3, len: 30}

@@ -1,12 +1,14 @@
 id: freshly
 kind: word
-chain: 刚从树上摘下来 → 新近地
-idea: 人刚从果树上摘下桃子放进篮子，桃子边闪着星
+chain: 刚出炉还冒着热气 → 新近地；刚刚
+idea: 一双戴手套的手从烤炉里刚拉出一盘面包，面包冒着大团热气，旁边钟表指针刚走一点
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: tree, at: [380, 290], scale: 2.2, fruit: [[-20, -30], [20, -20], [0, -50]]}
-  - {type: person, name: p, hip: [200, 360], face: right, mood: happy, hands: {r: [290, 210], l: [180, 340]}, feet: {l: [178.0, 466], r: [222.0, 466]}, scarf: red}
-  - {type: b98_fruit, at: [300, 200], scale: 0.5, kind: peach}
-  - {type: bowl, at: [170, 420], food: false}
-  - {type: b98_fruit, at: [170, 400], scale: 0.4}
-  - {type: star, at: [340, 170], r: 12, col: gold}
+  - {type: b96_oven, at: [160, 380], scale: 1.4}
+  - {type: line, pts: [[230, 340], [420, 340]], w: 6}
+  - {type: bread, at: [300, 316], scale: 0.6}
+  - {type: bread, at: [380, 318], scale: 0.5}
+  - {type: b96_steam, at: [300, 240], scale: 0.9}
+  - {type: b96_steam, at: [380, 250], scale: 0.7}
+  - {type: hand, at: [460, 350], scale: 0.9, ang: -90, flip: true}
+  - {type: clock, at: [480, 130], scale: 0.6}

@@ -1,9 +1,13 @@
 id: implicit
 kind: word
 root: plic
-chain: 意思折在里面 → 没说出口 → 含蓄的；隐含的
-idea: 一张折起来的纸，里头隐约露出一颗心
+chain: 意思折在里面 → 露出一角，大半藏在水下 → 隐含的
+idea: 海面上只露出冰山的小尖，水下藏着巨大的冰山主体，一个小人只看见水上那一角
 items:
-  - {type: envelope, at: [300, 330], scale: 2.6}
-  - {type: heart, at: [300, 250], r: 34, col: red}
-  - {type: dashes, pts: [[300, 300], [300, 380]], col: red}
+  - {type: wash, pts: [[40, 230], [560, 230], [560, 560], [40, 560]], col: sky, opacity: 0.35}
+  - {type: water, y: 230, x: [40, 560], rows: 1, gap: 12}
+  - {type: poly, pts: [[260, 230], [300, 150], [340, 230]], fill: paper}
+  - {type: poly, pts: [[260, 230], [340, 230], [430, 340], [400, 480], [260, 520], [170, 420], [190, 300]], fill: paper, opacity: 0.6}
+  - {type: dashes, pts: [[260, 230], [190, 300], [170, 420], [260, 520], [400, 480], [430, 340], [340, 230]], col: ink}
+  - {type: boat, at: [110, 215], scale: 0.6}
+  - {type: eye_small, at: [500, 160], scale: 0.5, flip: true}

@@ -1,11 +1,11 @@
 id: divine
 kind: word
-chain: 天上来的力量 → 不是凡人能有 → 神的；极好的
-idea: 厚云缝里射下金色光柱照在地上，小人仰头惊叹
+chain: 雷电从天而降 → 凡人跪地敬畏 → 神的；极好的
+idea: 天上翻滚的乌云劈下巨大的闪电和金光，下面几个小人跪地仰望
 items:
-  - {type: cloud, at: [300, 110], scale: 2.4}
-  - {type: wash, pts: [[260, 160], [340, 160], [430, 470], [170, 470]], col: gold, opacity: 0.4}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 400], scale: 0.65, face: front, look: -10, mood: surprise, hands: {l: [250, 330], r: [350, 330]}, feet: {l: [285, 468], r: [315, 468]}, scarf: red}
-  - {type: star, at: [160, 260], r: 14, col: gold}
-  - {type: star, at: [450, 250], r: 16, col: gold}
+  - {type: cloud, at: [300, 100], scale: 2.0, dark: true}
+  - {type: bolt, at: [300, 250], scale: 1.4}
+  - {type: wash, pts: [[260, 140], [340, 140], [470, 470], [130, 470]], col: gold, opacity: 0.25}
+  - {type: person, name: a, hip: [130, 414], lean: 30, face: right, mood: surprise, scale: 0.7, hands: {r: [170, 340], l: [160, 350]}, feet: {l: [140, 466], r: [90, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: person, name: b, hip: [470, 414], lean: -30, face: left, mood: surprise, scale: 0.7, hands: {l: [430, 340], r: [440, 350]}, feet: {l: [460, 466], r: [510, 466]}, bend: {l_leg: 1, r_leg: 1}}

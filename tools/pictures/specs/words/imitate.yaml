@@ -1,10 +1,15 @@
 id: imitate
 kind: word
 root: imit
-chain: 像 → 照着样子学 → 模仿
-idea: 孩子学着大人的样子，一起举起一只手，红虚线一一对应
+chain: 像 → 人说一句，鹦鹉学一句 → 模仿
+idea: 一个人张口说话发出声波，对面架子上的鹦鹉张嘴发出一模一样的声波，两人挥手姿势相同
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [420, 45]]}
-  - {type: person, hip: [180, 360], face: right, mood: happy, hands: {r: [250, 170], l: [150, 400]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
-  - {type: person, hip: [420, 394], face: left, mood: happy, hands: {l: [370, 250], r: [440, 420]}, feet: {l: [390, 500], r: [450, 500]}, scale: 0.7}
-  - {type: dashes, pts: [[260, 170], [360, 250]], w: 3, col: red, head: 12}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [160, 358], face: right, mood: shout, hands: {r: [230, 230], l: [130, 410]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: sound, at: [220, 200], ang: 0, n: 3}
+  - {type: line, pts: [[440, 300], [440, 468]], w: 5}
+  - {type: line, pts: [[400, 300], [500, 300]], w: 5}
+  - {type: b98_pigeon, at: [450, 255], scale: 0.9, flip: true, col: red}
+  - {type: sound, at: [400, 240], ang: 180, n: 3}
+  - {type: arrow, pts: [[260, 140], [380, 140]], col: red}
+  - {type: arrow, pts: [[380, 160], [260, 160]], col: red}

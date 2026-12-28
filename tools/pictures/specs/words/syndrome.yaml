@@ -1,12 +1,14 @@
 id: syndrome
 kind: word
-chain: 几种症状总是一起出现 → 综合征
-idea: 疲惫的人被虚线圈着，圈上挂着几种症状：沙漏、体温计、床和乌云
+chain: 几种症状被捆在一起出现 → 综合征
+idea: 一个疲惫的人坐在床边打哈欠，头上一根红绳把体温计、汗滴、月亮捆成一束
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 380], lean: 15, face: right, look: 25, mood: sad, hands: {r: [320, 420], l: [280, 420]}, feet: {l: [270, 466], r: [320, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
-  - {type: orbit, at: [300, 300], rx: 220, ry: 200, a0: 0, a1: 360, col: red}
-  - {type: hourglass, at: [110, 200], scale: 0.5}
-  - {type: thermometer, at: [490, 200], scale: 0.6, level: 0.8}
-  - {type: cloud, at: [300, 90], scale: 0.6, dark: true}
-  - {type: bed, at: [120, 430], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 90]]}
+  - {type: bed, at: [330, 440], scale: 1.2}
+  - {type: person, name: p, hip: [300, 400], lean: 20, face: right, mood: sleep, hands: {r: [350, 420], l: [270, 300]}, feet: {l: [340, 466], r: [360, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: thermometer, at: [230, 160], scale: 0.8, level: 0.85}
+  - {type: drop, at: [310, 150], scale: 0.6}
+  - {type: moon, at: [380, 160], scale: 0.6}
+  - {type: ringshape, at: [305, 160], r: 120, k: 1.0, scale: 1.0}
+  - {type: knot, at: [305, 280], scale: 0.6}
+  - {type: sun, at: [520, 80], scale: 0.5}

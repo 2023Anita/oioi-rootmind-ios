@@ -1,12 +1,14 @@
 id: intend
 kind: word
 root: tend
-chain: 把心思伸向一件事 → 打算
-idea: 人坐着想，思想气泡里是他举杠铃的样子，红箭头从头伸向气泡
+chain: 把心思伸向一件事 → 先定好要去做 → 打算
+idea: 人心里想着明天去跑步，手指着日历上圈出的那一天，跑鞋已摆在脚边
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 60]]}
-  - {type: chair, at: [200, 400], scale: 1.2}
-  - {type: person, name: p, hip: [206, 372], face: right, mood: think, hands: {r: [240, 250], l: [260, 330]}, feet: {l: [270, 466], r: [286, 466]}, bend: {r_arm: 1, l_leg: 1, r_leg: 1}, scarf: red}
-  - {type: bubble, at: [410, 160], rx: 110, ry: 80, kind: thought, tail: [260, 230], fill: gold}
-  - {type: barbell, at: [410, 160], scale: 0.8}
-  - {type: arrow, pts: [[240, 220], [320, 180]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
+  - {type: person, name: p, hip: [180, 358], face: right, mood: think, hands: {r: [300, 300], l: [150, 400]}, feet: {l: [160, 466], r: [200, 466]}, scarf: red}
+  - {type: bubble, at: [150, 140], rx: 90, ry: 66, kind: thought, tail: [175, 230], fill: paper}
+  - {type: person, hip: [150, 150], lean: 15, face: right, mood: happy, scale: 0.42, hands: {r: [180, 120], l: [120, 150]}, feet: {l: [122, 192], r: [176, 186]}}
+  - {type: motion, at: [110, 140], ang: 180, n: 3, len: 22, gap: 10}
+  - {type: b97_calendar, at: [400, 270], scale: 1.4, mark: [7]}
+  - {type: b98_shoe, at: [260, 450], scale: 0.6}
+  - {type: dashes, pts: [[230, 170], [330, 190], [380, 230]], w: 3, head: 14, col: red}

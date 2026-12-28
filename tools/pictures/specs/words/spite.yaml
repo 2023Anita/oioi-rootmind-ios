@@ -1,13 +1,12 @@
 id: spite
 kind: word
 root: spect
-chain: 轻蔑地看 → 存心使坏 → 恶意
-idea: 一人斜眼冷笑，故意推倒别人搭好的积木塔
+chain: 存心把别人的城堡踢倒 → 恶意
+idea: 一个人斜眼坏笑，一脚把小孩刚堆好的沙堡踢散，小孩在旁边哭
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [460, 40]]}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: angry, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [300, 340]}, scarf: red}
-  - {type: blocks, at: [310, 470], size: [50, 40], cells: [[0, 0], [0, 1]], cols: [gold]}
-  - {type: blocks, at: [330, 400], size: [50, 40], cells: [[0, 0]], cols: [gold]}
-  - {type: box, at: [380, 360], size: [50, 40], depth: 10, dang: 30, faces: {front: gold}}
-  - {type: person, name: b, hip: [470, 396], face: left, mood: sad, scale: 0.7, feet: {l: [457.4, 466], r: [482.6, 466]}}
-  - {type: motion, at: [420, 350], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [190, 350], lean: -10, face: right, mood: angry, hands: {r: [230, 320], l: [140, 330]}, feet: {l: [170, 466], r: [290, 420]}, bend: {r_leg: 1}}
+  - {type: b107_sandcastle, at: [330, 430], scale: 0.9, broken: true}
+  - {type: effort, at: [300, 420], r: 30, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: person, name: k, hip: [470, 400], face: left, mood: sad, scale: 0.6, hands: {l: [445, 360], r: [490, 380]}, feet: {l: [460, 466], r: [485, 466]}, scarf: red}
+  - {type: drops, pts: [[440, 330], [445, 345]], col: sky, scale: 0.25}

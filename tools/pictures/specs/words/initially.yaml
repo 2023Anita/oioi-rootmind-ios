@@ -1,12 +1,12 @@
 id: initially
 kind: word
 root: it
-chain: 开头时 → 一开始 → 起初
-idea: 一开始是一颗种子（红圈标出），后来长成大树
+chain: 刚开始走的时候 → 第一级台阶 → 起初
+idea: 一个人刚抬脚踏上一段长台阶的第一级，第一级涂成红色，上面的台阶都还是虚线
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: sprout, at: [130, 440], scale: 0.8, stage: 0, seed: true}
-  - {type: ringshape, at: [130, 430], r: 50, opacity: 0.1}
-  - {type: dashes, pts: [[80, 400], [180, 400], [180, 470], [80, 470], [80, 400]], w: 3, col: red}
-  - {type: bold_arrow, pts: [[210, 400], [320, 400]], width: 14, col: red}
-  - {type: tree, at: [440, 330], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [200, 420], size: [80, 50], depth: 0, faces: {front: red}}
+  - {type: dashes, pts: [[280, 420], [280, 370], [360, 370], [360, 320], [440, 320], [440, 270], [520, 270], [520, 470]], col: ink}
+  - {type: person, hip: [150, 358], face: right, mood: happy, hands: {l: [120, 410], r: [190, 400]}, feet: {l: [120, 466], r: [230, 418]}, scarf: red}
+  - {type: flag, at: [90, 380], scale: 0.4}
+  - {type: bold_arrow, pts: [[240, 220], [240, 380]], width: 10, col: red}

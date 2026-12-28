@@ -1,11 +1,12 @@
 id: negative
 kind: word
 root: neg
-chain: 说“不”的 → 否定的；消极的
-idea: 人耷拉着脑袋，头上乌云，面前一个大红叉
+chain: 说“不”的 → 检测出减号，松口气 → 否定的；阴性
+idea: 检测试纸上只显示一道减号，旁边一只大拇指朝下的手，人松了口气
 items:
-  - {type: cloud, at: [260, 120], scale: 1.1, dark: true}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40]]}
-  - {type: person, name: p, hip: [260, 364], face: right, mood: sad, feet: {l: [238, 466], r: [282, 466]}, scarf: red, look: 25}
-  - {type: line, pts: [[390, 250], [490, 350]], w: 10, col: red}
-  - {type: line, pts: [[490, 250], [390, 350]], w: 10, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[220, 100], [300, 100], [300, 400], [220, 400]], fill: paper}
+  - {type: line, pts: [[220, 100], [300, 100], [300, 400], [220, 400], [220, 100]], w: 4}
+  - {type: line, pts: [[235, 220], [285, 220]], w: 10, col: sky}
+  - {type: b97_thumbsup, at: [440, 260], scale: 1.4, ang: 180}
+  - {type: person, hip: [110, 380], face: right, mood: happy, scale: 0.8, feet: {l: [94, 466], r: [126, 466]}, scarf: red}

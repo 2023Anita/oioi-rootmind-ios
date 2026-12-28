@@ -1,12 +1,13 @@
 id: induce
 kind: word
 root: duc
-chain: 往里引 → 引起；诱导
-idea: 人举着一把青草，把羊引进围栏
+chain: 往里引 → 一粒药把人引入梦乡 → 引起；诱导
+idea: 床头一粒药片，红色虚线箭头引向床上安然睡着的人，窗外月亮
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: fence, at: [420, 420], scale: 1.2}
-  - {type: sheep, at: [180, 420]}
-  - {type: person, name: p, hip: [330, 358], lean: -10, face: left, mood: calm, hands: {l: [250, 330]}, feet: {l: [304, 466], r: [356, 466]}, scarf: red}
-  - {type: grass, at: [245, 330], scale: 0.5}
-  - {type: bold_arrow, pts: [[180, 300], [300, 300]], width: 12, col: red}
+  - {type: moon, at: [480, 100], scale: 0.6}
+  - {type: bed, at: [330, 420], scale: 1.5}
+  - {type: person, hip: [330, 380], lean: 90, face: right, mood: sleep, hands: {l: [380, 370], r: [390, 376]}, feet: {l: [210, 380], r: [210, 386]}}
+  - {type: b98_pill, at: [100, 300], scale: 0.8}
+  - {type: dashes, pts: [[130, 290], [250, 240], [370, 290]], col: red, head: true}
+  - {type: moon_phase, at: [430, 250], scale: 0.3}

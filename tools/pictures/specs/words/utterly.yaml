@@ -1,14 +1,16 @@
 id: utterly
 kind: word
 root: utter
-chain: 一直到最外头 → 彻底地 → 完全地
-idea: 大水把整片庄稼冲得一棵不剩，只剩水面
+chain: 庄稼全被淹没，一棵不剩 → 彻底地；完全地
+idea: 左边小框里是一片麦田；红箭头后，右边整片田泡在大水里，只剩倒伏的麦秆，大红叉
 items:
-  - {type: wash, pts: [[66, 300], [534, 300], [534, 500], [66, 500]], col: sky, opacity: 0.45}
-  - {type: water, y: 330, x: [85, 515], rows: 5, col: sky}
-  - {type: grass, at: [100, 300], n: 2, gap: 20, h: 16}
-  - {type: grass, at: [460, 300], n: 2, gap: 20, h: 16}
-  - {type: cloud, at: [300, 110], scale: 1.4, dark: true, rain: true}
-  - {type: dashes, pts: [[60, 250], [540, 250]], w: 3, head: 0}
-  - {type: line, pts: [[270, 390], [330, 450]], w: 8, col: red, smooth: false}
-  - {type: line, pts: [[330, 390], [270, 450]], w: 8, col: red, smooth: false}
+  - {type: poly, pts: [[50, 120], [230, 120], [230, 260], [50, 260]], fill: paper}
+  - {type: grass, at: [70, 250], n: 6, gap: 30, h: 70, ear: true, col: gold}
+  - {type: bold_arrow, pts: [[240, 190], [300, 190]], width: 18, col: red}
+  - {type: water, y: 330, x: [40, 560], rows: 6, gap: 26, col: sky}
+  - {type: line, pts: [[100, 400], [160, 420]], col: gold, w: 5}
+  - {type: line, pts: [[220, 430], [280, 440]], col: gold, w: 5}
+  - {type: line, pts: [[340, 410], [400, 430]], col: gold, w: 5}
+  - {type: line, pts: [[450, 440], [510, 450]], col: gold, w: 5}
+  - {type: line, pts: [[360, 120], [480, 240]], col: red, w: 9}
+  - {type: line, pts: [[480, 120], [360, 240]], col: red, w: 9}

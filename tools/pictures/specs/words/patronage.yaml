@@ -1,12 +1,13 @@
 id: patronage
 kind: word
 root: patr
-chain: 父辈般的扶持 → 赞助；光顾
-idea: 老顾客又一次走进小店，把钱币放在柜台上，店主笑着
+chain: 父辈般的扶持 → 客人常来捧场 → 赞助；光顾
+idea: 一个小店铺前顾客排队，一个个把硬币放进店主手里
 items:
-  - {type: tent, at: [400, 320], scale: 2.0}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
-  - {type: person, name: f, hip: [160, 364], face: right, mood: happy, hands: {r: [290, 390]}, feet: {l: [138, 466], r: [182, 466]}, beard: true}
-  - {type: poly, pts: [[280, 400], [520, 400], [520, 412], [280, 412]], fill: gold}
-  - {type: coin, at: [300, 390], scale: 0.5, stack: 2}
-  - {type: person, name: p, hip: [430, 336], face: left, mood: happy, scale: 0.7, feet: {l: [415, 406], r: [445, 406]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_hut, at: [450, 330], scale: 2.4}
+  - {type: person, name: s, hip: [430, 370], face: left, mood: happy, scale: 0.8, hands: {l: [370, 340], r: [460, 360]}, feet: {l: [420, 466], r: [450, 466]}, scarf: red}
+  - {type: person, name: a, hip: [310, 370], face: right, mood: happy, hands: {r: [365, 345], l: [280, 380]}, feet: {l: [290, 466], r: [340, 466]}}
+  - {type: coin, at: [368, 330], scale: 0.3}
+  - {type: crowd, at: [150, 450], scale: 1.0, n: 3, rows: 1}
+  - {type: bold_arrow, pts: [[90, 300], [180, 280], [270, 290]], width: 16, col: red}

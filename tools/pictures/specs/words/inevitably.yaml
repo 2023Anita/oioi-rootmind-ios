@@ -1,8 +1,15 @@
 id: inevitably
 kind: word
 root: evit
-chain: 躲不开地 → 迟早都会 → 不可避免地
-idea: 沙漏里的沙一直往下漏，下面的沙堆越来越高
+chain: 躲不开地 → 推倒第一块，后面必然一块接一块倒 → 不可避免地
+idea: 一只手指推倒第一块多米诺骨牌，后面一长排骨牌依次倒下，箭头一路到最后一块
 items:
-  - {type: hourglass, at: [300, 300], scale: 3.0, top: 0.3}
-  - {type: bold_arrow, pts: [[470, 180], [470, 420]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hand, at: [70, 330], scale: 0.7, ang: 90}
+  - {type: domino, at: [130, 420], scale: 0.7, ang: 40}
+  - {type: domino, at: [200, 420], scale: 0.7, ang: 30}
+  - {type: domino, at: [270, 420], scale: 0.7, ang: 20}
+  - {type: domino, at: [340, 420], scale: 0.7, ang: 10}
+  - {type: domino, at: [410, 420], scale: 0.7}
+  - {type: domino, at: [480, 420], scale: 0.7}
+  - {type: bold_arrow, pts: [[130, 300], [520, 300]], width: 12, col: red}

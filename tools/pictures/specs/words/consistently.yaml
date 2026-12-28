@@ -1,10 +1,22 @@
 id: consistently
 kind: word
 root: sist
-chain: 始终一致地 → 一贯地
-idea: 靶子上好几支箭都稳稳扎在正中心
+chain: 始终站在一起 → 每一次都一样好 → 一贯地
+idea: 一排五张试卷，每张上方都有一个月亮（睡得好），每张都打着同样的红勾
 items:
-  - {type: target, at: [300, 300], scale: 2.4}
-  - {type: dashes, pts: [[60, 140], [300, 290]], w: 3, col: red, head: 14}
-  - {type: dashes, pts: [[60, 300], [290, 300]], w: 3, col: red, head: 14}
-  - {type: dashes, pts: [[60, 460], [300, 310]], w: 3, col: red, head: 14}
+  - {type: paper, at: [80, 320], scale: 0.7, lines: 3}
+  - {type: paper, at: [190, 320], scale: 0.7, lines: 3}
+  - {type: paper, at: [300, 320], scale: 0.7, lines: 3}
+  - {type: paper, at: [410, 320], scale: 0.7, lines: 3}
+  - {type: paper, at: [520, 320], scale: 0.7, lines: 3}
+  - {type: b96_check, at: [80, 330], scale: 0.5}
+  - {type: b96_check, at: [190, 330], scale: 0.5}
+  - {type: b96_check, at: [300, 330], scale: 0.5}
+  - {type: b96_check, at: [410, 330], scale: 0.5}
+  - {type: b96_check, at: [520, 330], scale: 0.5}
+  - {type: moon, at: [80, 170], scale: 0.3}
+  - {type: moon, at: [190, 170], scale: 0.3}
+  - {type: moon, at: [300, 170], scale: 0.3}
+  - {type: moon, at: [410, 170], scale: 0.3}
+  - {type: moon, at: [520, 170], scale: 0.3}
+  - {type: dashes, pts: [[60, 460], [540, 460]], w: 3, head: 12, col: red}

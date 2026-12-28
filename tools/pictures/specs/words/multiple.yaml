@@ -1,10 +1,13 @@
 id: multiple
 kind: word
 root: plic
-chain: 多重折叠 → 很多份 → 多个的；倍数
-idea: 一张纸被折成好几层，像手风琴一样叠起来
+chain: 多重折叠 → 身上好几处都缠着绷带 → 多个的
+idea: 一个人头上、手臂、腿上好几处缠着绷带，拄着拐杖
 items:
-  - {type: line, pts: [[100, 200], [170, 400], [240, 200], [310, 400], [380, 200], [450, 400], [520, 200]], w: 5, smooth: false}
-  - {type: poly, pts: [[100, 200], [170, 400], [240, 200]], fill: gold, opacity: 0.3}
-  - {type: poly, pts: [[240, 200], [310, 400], [380, 200]], fill: red, opacity: 0.3}
-  - {type: poly, pts: [[380, 200], [450, 400], [520, 200]], fill: gold, opacity: 0.3}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: sad, scale: 1.2, hands: {l: [220, 330], r: [380, 400]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: bandage, at: [300, 175], scale: 0.6}
+  - {type: bandage, at: [240, 300], scale: 0.5, ang: 60}
+  - {type: bandage, at: [285, 420], scale: 0.5, ang: 80}
+  - {type: bandage, at: [345, 380], scale: 0.5, ang: -30}
+  - {type: cane, at: [380, 400], to: [400, 466]}

@@ -1,12 +1,16 @@
 id: militia
 kind: word
 root: milit
-chain: 老百姓当兵 → 民兵
-idea: 村舍前，拿着锄头和铲子的村民排成一排守卫
+chain: 老百姓拿起锄头当兵 → 守卫自己村子 → 民兵
+idea: 戴草帽的农民们扛着锄头和长矛，站在村口篱笆前守卫
 items:
-  - {type: house, at: [470, 470], scale: 1.2}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: a, hip: [130, 364], face: right, mood: calm, hands: {r: [170, 320]}, feet: {l: [108, 466], r: [152, 466]}}
-  - {type: hoe, at: [170, 376], scale: 1.4}
-  - {type: person, name: p, hip: [260, 364], face: right, mood: calm, hands: {r: [300, 320]}, feet: {l: [238, 466], r: [282, 466]}, scarf: red}
-  - {type: shovel, at: [300, 398], scale: 1.3}
+  - {type: house, at: [480, 400], scale: 0.6}
+  - {type: house, at: [540, 420], scale: 0.45}
+  - {type: fence, at: [300, 450], scale: 1.0, n: 10, gap: 28}
+  - {type: person, name: a, hip: [130, 370], face: right, mood: angry, hands: {r: [170, 300]}, feet: {l: [110, 466], r: [150, 466]}, hat: gold, scarf: red}
+  - {type: hoe, at: [180, 260], scale: 1.0}
+  - {type: person, name: b, hip: [250, 370], face: right, mood: angry, hands: {r: [290, 300]}, feet: {l: [230, 466], r: [270, 466]}, hat: gold}
+  - {type: spear, at: [300, 250], scale: 1.0}
+  - {type: person, name: c, hip: [370, 370], face: right, mood: angry, hands: {r: [410, 300]}, feet: {l: [350, 466], r: [390, 466]}, hat: gold}
+  - {type: pickaxe, at: [420, 280], scale: 0.8}

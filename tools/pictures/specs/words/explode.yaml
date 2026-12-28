@@ -1,13 +1,11 @@
 id: explode
 kind: word
 root: plaud
-chain: 拍手把人轰下台 → 轰地炸开 → 爆炸；激增
-idea: 两只手猛地一拍，中间迸出一团火花，四面红箭头炸开
+chain: 面粉厂里一点火星 → 轰地炸开 → 爆炸；激增
+idea: 一座磨坊屋顶被炸开，巨大的红金色爆炸团冲起，碎片四散
 items:
-  - {type: hand, at: [200, 300], scale: 1.0, ang: 80}
-  - {type: hand, at: [400, 300], scale: 1.0, ang: -80, flip: true}
-  - {type: star, at: [300, 300], r: 40, col: red}
-  - {type: arrow, pts: [[300, 220], [300, 110]], col: red, w: 5}
-  - {type: arrow, pts: [[300, 380], [300, 490]], col: red, w: 5}
-  - {type: arrow, pts: [[360, 240], [460, 150]], col: red, w: 5}
-  - {type: arrow, pts: [[240, 240], [140, 150]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 470], scale: 1.4}
+  - {type: b103_burst, at: [300, 220], scale: 2.6}
+  - {type: sack, at: [120, 440], scale: 0.6}
+  - {type: motion, at: [300, 110], ang: 90, n: 3, len: 30, gap: 20}

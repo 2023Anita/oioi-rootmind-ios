@@ -1,10 +1,15 @@
 id: innocence
 kind: word
-chain: 新证据打开了牢门 → 无辜；天真
-idea: 牢门敞开，人举手走出来，手里拿着盖章的文件
+chain: 新证据打开牢门 → 清白无辜 → 无辜；天真
+idea: 一只手举着放大镜对准一张证据纸，牢门敞开，一个人走出来迎着阳光
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: cell_room, at: [170, 330], scale: 1.6}
-  - {type: person, name: p, hip: [400, 360], face: right, mood: happy, hands: {l: [340, 220], r: [460, 220]}, feet: {l: [378.0, 466], r: [422.0, 466]}, scarf: red}
-  - {type: paper, at: [470, 190], scale: 0.5, seal: true}
-  - {type: arrow, pts: [[280, 470], [480, 470]], col: red, w: 5}
+  - {type: sun, at: [500, 100], scale: 0.7}
+  - {type: line, pts: [[60, 150], [220, 150], [220, 470], [60, 470], [60, 150]], w: 6, smooth: false}
+  - {type: line, pts: [[100, 150], [100, 470]], w: 4}
+  - {type: line, pts: [[140, 150], [140, 470]], w: 4}
+  - {type: line, pts: [[220, 150], [300, 110]], w: 4}
+  - {type: line, pts: [[220, 470], [300, 450]], w: 4}
+  - {type: person, hip: [360, 358], face: right, mood: happy, hands: {l: [310, 250], r: [420, 250]}, feet: {l: [330, 466], r: [400, 466]}, scarf: red}
+  - {type: paper, at: [480, 260], scale: 0.7, lines: 3, seal: true}
+  - {type: magnifier, at: [500, 330], scale: 0.5}

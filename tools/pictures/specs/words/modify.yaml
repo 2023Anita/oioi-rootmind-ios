@@ -1,10 +1,13 @@
 id: modify
 kind: word
 root: mod
-chain: 调整尺度 → 改一改 → 修改；改良
-idea: 罐子的旧轮廓是虚线，红笔把它改成新形状
+chain: 调整尺度 → 动手改一改变更好 → 修改；改良
+idea: 左边一根瘦小的玉米，人拿扳手和剪刀改一改，右边变成又粗又大的玉米
 items:
-  - {type: ringshape, at: [260, 300], r: 110, fill: false}
-  - {type: pot, at: [260, 320], scale: 1.6}
-  - {type: pen, at: [432, 219], scale: 1.2, ang: 30}
-  - {type: arrow, pts: [[400, 400], [340, 370]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_corn, at: [110, 400], scale: 0.6}
+  - {type: bold_arrow, pts: [[170, 360], [380, 360]], width: 16, col: red}
+  - {type: scissors, at: [240, 300], scale: 0.5}
+  - {type: hammer, at: [310, 300], scale: 0.4}
+  - {type: b96_corn, at: [470, 340], scale: 1.3}
+  - {type: star, at: [530, 230], r: 12, sparkle: true}

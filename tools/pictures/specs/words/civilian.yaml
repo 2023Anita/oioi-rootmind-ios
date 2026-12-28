@@ -1,12 +1,14 @@
 id: civilian
 kind: word
 root: civ
-chain: 城里的普通人 → 平民
-idea: 戴头盔的士兵旁站着一个不带武器的普通人
+chain: 城里的普通人 → 不当兵的老百姓 → 平民
+idea: 一位母亲牵着孩子提着菜篮走过，后面远处的士兵戴着头盔，被淡化缩小
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [210, 300]}, feet: {l: [134, 466], r: [186, 466]}}
-  - {type: helmet, at: [160, 200], scale: 0.6}
-  - {type: spear, at: [230, 300], scale: 0.8, ang: -80}
-  - {type: person, name: p, hip: [400, 358], face: left, mood: happy, hands: {l: [350, 360]}, feet: {l: [374, 466], r: [426, 466]}, scarf: red}
-  - {type: house, at: [520, 470], scale: 0.6}
+  - {type: person, name: s, hip: [480, 400], face: left, mood: calm, scale: 0.55, head_wash: sky, feet: {l: [470, 466], r: [490, 466]}}
+  - {type: helmet, at: [480, 316], scale: 0.3}
+  - {type: spear, at: [510, 380], scale: 0.5}
+  - {type: person, name: m, hip: [220, 356], face: right, mood: happy, dress: red, hair: long, hands: {r: [290, 380], l: [180, 380]}, feet: {l: [195, 466], r: [245, 466]}}
+  - {type: sack, at: [170, 400], scale: 0.45}
+  - {type: person, name: c, hip: [320, 400], face: left, mood: happy, scale: 0.6, hands: {l: [292, 380]}, feet: {l: [310, 466], r: [330, 466]}, scarf: red}
+  - {type: house, at: [100, 468], scale: 0.8}

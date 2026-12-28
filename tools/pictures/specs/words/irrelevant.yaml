@@ -1,10 +1,13 @@
 id: irrelevant
 kind: word
 root: lev
-chain: 不 + 对得上 → 风马牛不相及 → 无关的
-idea: 钥匙对着锁孔却对不上，红叉
+chain: 拼图缺一块，递来的却是条鱼 → 对不上 → 无关的
+idea: 一幅拼图缺了一块，人递来的却是一条鱼，红叉
 items:
-  - {type: lock, at: [380, 300], scale: 1.8}
-  - {type: key, at: [170, 300], scale: 1.3, ang: 0}
-  - {type: line, pts: [[240, 270], [300, 330]], w: 9, col: red, smooth: false}
-  - {type: line, pts: [[300, 270], [240, 330]], w: 9, col: red, smooth: false}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: board, at: [200, 270], scale: 1.6}
+  - {type: b97_puzzle, at: [170, 250], scale: 1.0}
+  - {type: poly, pts: [[230, 280], [280, 280], [280, 330], [230, 330]], fill: paper}
+  - {type: person, name: p, hip: [460, 380], face: left, mood: happy, hands: {l: [370, 300]}, feet: {l: [440, 476], r: [480, 476]}, scarf: red}
+  - {type: fish, at: [350, 300], scale: 0.8}
+  - {type: b96_cross_x, at: [350, 200], scale: 0.8}

@@ -1,10 +1,12 @@
 id: encounter
 kind: word
-chain: 潜水时迎面碰上一条鲨鱼 → 遭遇；邂逅
-idea: 水下潜水员和一条大鱼迎面相遇，两人（鱼）都吃了一惊
+chain: 潜水时一转身 → 和鲨鱼迎面撞上 → 遭遇；邂逅
+idea: 水下潜水员和一条大鲨鱼脸对脸，潜水员吃惊，两者之间冒出惊讶闪线
 items:
-  - {type: water, y: 80, x: [40, 560], rows: 1, col: sky}
-  - {type: wash, pts: [[40, 90], [560, 90], [560, 560], [40, 560]], col: sky, opacity: 0.25}
-  - {type: person, name: p, hip: [180, 320], lean: 70, face: right, mood: surprise, hands: {r: [270, 260], l: [250, 300]}, feet: {l: [80, 340], r: [90, 300]}, scarf: red}
-  - {type: fish, at: [430, 300], scale: 2.4, flip: true, col: ink}
-  - {type: effort, at: [330, 280], r: 30, angles: [-90, -60, -120], len: 14, col: red}
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: sky, opacity: 0.25}
+  - {type: person, name: p, hip: [170, 320], lean: 70, face: right, mood: surprise, hands: {r: [240, 260], l: [230, 230]}, feet: {l: [60, 380], r: [70, 340]}, scarf: red}
+  - {type: ringshape, at: [200, 230], r: 26, k: 0.8, fill: sky, opacity: 0.3}
+  - {type: fish, at: [420, 260], scale: 2.4, col: ink}
+  - {type: poly, pts: [[410, 205], [440, 150], [450, 210]], fill: ink}
+  - {type: effort, at: [300, 250], r: 30, angles: [-90, -45, 0, 45, 90], len: 16, col: red}
+  - {type: drops, pts: [[250, 180], [260, 150], [245, 120]], scale: 0.15, col: paper}

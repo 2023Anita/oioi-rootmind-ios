@@ -1,14 +1,10 @@
 id: grammatical
 kind: word
 root: graph
-chain: 关于文字规则的 → 合乎规矩的 → 语法的
-idea: 纸上的句子排列整齐，每行后面一个红勾，一行歪的被改正
+chain: 合不合书写规矩 → 句子下画红线挑错 → 语法的
+idea: 一页作文纸，其中一行下面画着红色波浪线，放大镜对准它，红笔在改
 items:
-  - {type: paper, at: [280, 300], scale: 3.6, lines: 0}
-  - {type: line, pts: [[180, 190], [340, 190]], w: 4}
-  - {type: line, pts: [[180, 270], [340, 270]], w: 4}
-  - {type: line, pts: [[180, 350], [340, 350]], w: 4}
-  - {type: line, pts: [[365.0, 190], [376.0, 203.0], [398.0, 173.0]], w: 8, col: red, smooth: false}
-  - {type: line, pts: [[365.0, 270], [376.0, 283.0], [398.0, 253.0]], w: 8, col: red, smooth: false}
-  - {type: line, pts: [[365.0, 350], [376.0, 363.0], [398.0, 333.0]], w: 8, col: red, smooth: false}
-  - {type: pen, at: [470, 380], scale: 1.4, ang: 30}
+  - {type: paper, at: [260, 290], scale: 2.4, lines: 6}
+  - {type: line, pts: [[170, 300], [190, 312], [210, 300], [230, 312], [250, 300], [270, 312], [290, 300], [310, 312], [330, 300]], w: 4, col: red}
+  - {type: magnifier, at: [400, 250], scale: 1.0, ang: 135}
+  - {type: pen, at: [440, 400], scale: 0.7, ang: 40, col: red}

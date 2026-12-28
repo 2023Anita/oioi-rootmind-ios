@@ -1,12 +1,11 @@
 id: holder
 kind: word
 root: hold
-chain: 拿着东西的 → 持有者；支架
-idea: 一只手握着一面旗，旁边一个笔筒插着几支笔
+chain: 手里握着票的人 → 持有者；支架
+idea: 剧院入口，一个人高高举起手里的票，工作人员递来饮料，旁边一个支架托着手机
 items:
-  - {type: hand, at: [180, 380], scale: 1.4, curl: 0.7}
-  - {type: line, pts: [[180, 420], [180, 120]], w: 5}
-  - {type: flag, at: [220, 150], scale: 1.0}
-  - {type: cup, at: [420, 400], scale: 1.2}
-  - {type: pen, at: [400, 320], scale: 1.0, ang: -10}
-  - {type: pen, at: [440, 320], scale: 1.0, ang: 15}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: curtain, at: [450, 200], scale: 1.3, open: 0.6}
+  - {type: person, name: p, hip: [230, 358], face: right, mood: happy, hands: {r: [300, 200], l: [200, 410]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
+  - {type: tag, at: [320, 180], scale: 0.9}
+  - {type: ringshape, at: [310, 190], r: 50, fill: false, col: red}

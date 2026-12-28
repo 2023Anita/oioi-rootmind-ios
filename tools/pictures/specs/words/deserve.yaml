@@ -1,14 +1,13 @@
 id: deserve
 kind: word
 root: serv
-chain: 认真服务到底 → 应得
-idea: 端着托盘服务的人收到一只奖杯，周围星星
+chain: 苦熬多年做研究 → 奖杯理所当然归他 → 应得
+idea: 左边的人满头汗守着烧瓶做实验，右边同一人举起奖杯，红箭头从左到右
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [430, 40]]}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [280, 300], l: [150, 300]}, scarf: red}
-  - {type: line, pts: [[110, 300], [180, 300]], w: 6, col: ink}
-  - {type: bowl, at: [140, 286], scale: 0.4}
-  - {type: person, name: b, hip: [430, 364], face: left, mood: happy, feet: {l: [412.0, 466], r: [448.0, 466]}, hands: {l: [300, 290]}}
-  - {type: trophy, at: [296, 270], scale: 0.6}
-  - {type: star, at: [260, 160], r: 14, col: gold}
-  - {type: star, at: [360, 140], r: 12, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [130, 360], lean: 15, face: right, mood: strain, hands: {r: [190, 340], l: [180, 350]}, feet: {l: [100, 466], r: [160, 466]}}
+  - {type: b98_flask, at: [210, 330], scale: 0.6}
+  - {type: drops, pts: [[100, 220], [160, 210]], scale: 0.3}
+  - {type: person, name: b, hip: [440, 360], face: right, mood: happy, hands: {r: [480, 220], l: [420, 230]}, feet: {l: [410, 466], r: [470, 466]}, scarf: red}
+  - {type: trophy, at: [452, 190], scale: 0.7}
+  - {type: bold_arrow, pts: [[250, 300], [310, 260], [370, 300]], width: 16, col: red}

@@ -1,10 +1,12 @@
 id: compensation
 kind: word
 root: pend
-chain: 一起称平 → 抵消损失 → 补偿；赔偿
-idea: 打翻的杯子旁，一只手往秤盘里补上钱币，秤平了
+chain: 一起称平 → 工伤后领到赔偿金 → 补偿；赔偿
+idea: 胳膊吊着绷带的工人，从老板手里接过一袋钱，旁边倒下的梯子
 items:
-  - {type: scale, at: [340, 160], arm: 150, tilt: 0, height: 300, left: {type: cup, scale: 0.5}, right: {type: coin, scale: 0.5, stack: 3}}
-  - {type: cup, at: [100, 450], scale: 0.6, ang: 90}
-  - {type: hand, at: [520, 120], scale: 0.7, ang: 200}
-  - {type: arrow, pts: [[520, 200], [490, 260]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ladder, at: [500, 440], scale: 0.9, ang: 70}
+  - {type: person, name: w, hip: [180, 356], face: right, mood: sad, hands: {r: [270, 300], l: [190, 270]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: bandage, at: [190, 280], scale: 0.6}
+  - {type: person, name: b, hip: [400, 356], face: left, mood: calm, hat: ink, hands: {l: [300, 296]}, feet: {l: [375, 466], r: [425, 466]}}
+  - {type: moneybag, at: [290, 290], scale: 0.8}

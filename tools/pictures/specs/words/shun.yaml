@@ -1,9 +1,13 @@
 id: shun
 kind: word
-chain: 躲着 → 绕道走开 → 避开；回避
-idea: 一个人见到对面来的人，扭头绕了一大圈走开
+chain: 他伸手想靠近 → 大家扭头走开 → 避开；回避
+idea: 左边孤零零的人伸出手想打招呼，右边一群人都扭过头去、朝远处走开，中间一道红虚线
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [420, 380], face: left, mood: calm, feet: {l: [400, 466], r: [440, 466]}}
-  - {type: person, hip: [180, 380], face: right, look: 30, mood: sad, feet: {l: [160, 466], r: [200, 466]}}
-  - {type: dashes, pts: [[220, 440], [260, 300], [380, 180], [520, 260], [540, 440]], col: red, head: 12}
+  - {type: person, name: a, hip: [110, 360], face: right, mood: sad, hands: {r: [190, 300], l: [80, 390]}, feet: {l: [95, 466], r: [130, 466]}, scarf: red}
+  - {type: person, name: b, hip: [340, 360], lean: 10, face: right, mood: angry, hands: {l: [310, 400], r: [370, 400]}, feet: {l: [315, 466], r: [370, 466]}}
+  - {type: person, name: c, hip: [430, 350], lean: 10, face: right, mood: angry, hands: {l: [400, 390], r: [460, 390]}, feet: {l: [405, 466], r: [460, 466]}}
+  - {type: person, name: d, hip: [515, 360], lean: 10, face: right, mood: angry, hands: {l: [485, 400], r: [545, 400]}, feet: {l: [490, 466], r: [545, 466]}}
+  - {type: motion, at: [300, 330], ang: 180, n: 3, len: 24, gap: 14}
+  - {type: dashes, pts: [[240, 200], [240, 460]], w: 3, col: red}
+  - {type: bold_arrow, pts: [[380, 170], [440, 150], [520, 170]], width: 16, col: red}

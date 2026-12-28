@@ -1,11 +1,15 @@
 id: inquiry
 kind: word
 root: quest
-chain: 往里寻问 → 查个究竟 → 调查；询问
-idea: 人弯腰拿放大镜往一个打开的箱子里看，红箭头向里
+chain: 往里追问 → 断桥前一查到底 → 调查；询问
+idea: 一座从中间断开的桥，一个人拿放大镜查看断口，另一个人拿着记录板问话
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[360, 70]]}
-  - {type: box, at: [300, 330], size: [140, 140], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: think, lean: 30, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [300, 300]}, scarf: red}
-  - {type: magnifier, at: [320, 290], scale: 0.6, ang: -20}
-  - {type: bold_arrow, pts: [[370, 160], [370, 290]], width: 16, col: red}
+  - {type: water, y: 470, x: [40, 560], rows: 3, gap: 14}
+  - {type: poly, pts: [[40, 300], [260, 300], [280, 330], [240, 340], [40, 330]], fill: gold}
+  - {type: poly, pts: [[340, 340], [320, 310], [560, 300], [560, 330]], fill: gold}
+  - {type: line, pts: [[100, 330], [100, 470]], w: 6}
+  - {type: line, pts: [[500, 330], [500, 470]], w: 6}
+  - {type: person, hip: [200, 260], scale: 0.9, lean: 25, face: right, mood: think, hands: {r: [260, 260], l: [180, 280]}, feet: {l: [150, 298], r: [220, 298]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: magnifier, at: [275, 250], scale: 0.6, ang: 45}
+  - {type: person, hip: [100, 196], scale: 0.8, face: right, mood: calm, hands: {r: [140, 150], l: [80, 240]}, feet: {l: [80, 298], r: [120, 298]}}
+  - {type: tablet, at: [150, 140], scale: 0.4}

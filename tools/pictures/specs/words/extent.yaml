@@ -1,11 +1,12 @@
 id: extent
 kind: word
 root: tend
-chain: 向外伸到哪里 → 范围 → 程度
-idea: 人张开双臂，一圈虚线把一大片冰面圈住，四个箭头向外
+chain: 拉着卷尺量冰盖铺到了哪里 → 范围；程度
+idea: 俯看一片白色海冰，外圈红虚线是去年更大的边界，人拉着卷尺沿今年的边缘测量
 items:
-  - {type: wash, pts: [[66, 300], [534, 300], [520, 500], [80, 500]], col: sky, opacity: 0.3}
-  - {type: person, name: p, hip: [300, 346], face: front, mood: strain, hands: {l: [210, 290], r: [390, 290]}, feet: {l: [278, 456], r: [322, 456]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
-  - {type: dashes, pts: [[80, 260], [300, 160], [520, 260], [500, 500], [100, 500], [80, 260]], w: 3, head: 0}
-  - {type: arrow, pts: [[200, 230], [90, 200]], col: red, w: 5}
-  - {type: arrow, pts: [[400, 230], [510, 200]], col: red, w: 5}
+  - {type: water, y: 80, x: [40, 560], rows: 12, gap: 38, col: sky}
+  - {type: dashes, pts: [[110, 150], [300, 90], [500, 150], [520, 380], [300, 470], [90, 380], [110, 150]], w: 3, col: red}
+  - {type: wash, pts: [[160, 190], [300, 150], [440, 190], [450, 350], [300, 410], [160, 350]], col: paper, opacity: 0.95}
+  - {type: line, pts: [[160, 190], [300, 150], [440, 190], [450, 350], [300, 410], [160, 350], [160, 190]]}
+  - {type: person, name: p, hip: [300, 300], face: right, mood: think, scale: 0.6, hands: {r: [340, 280], l: [270, 290]}, feet: {l: [285, 360], r: [315, 360]}, scarf: red}
+  - {type: ruler, at: [400, 260], scale: 0.7, ang: -20}

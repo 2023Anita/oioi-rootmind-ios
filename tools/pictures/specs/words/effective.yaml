@@ -1,12 +1,16 @@
 id: effective
 kind: word
 root: fac
-chain: 做出结果的 → 一下就见效 → 有效的
-idea: 锤子一敲，钉子整根钉进木头，打勾
+chain: 打了疫苗 → 病菌撞上来全被弹开 → 有效的
+idea: 人胳膊上刚打过针，身体外一圈护罩，几只病菌撞在护罩上被弹开打叉
 items:
-  - {type: box, at: [140, 380], size: [320, 70], depth: 26, faces: {front: gold, top: gold}}
-  - {type: hammer, at: [330, 240], scale: 1.6, ang: 30}
-  - {type: line, pts: [[300, 362], [300, 380]], w: 6}
-  - {type: line, pts: [[285, 360], [315, 360]], w: 6}
-  - {type: effort, at: [300, 350], r: 40, angles: [-160, -120, -60, -20], len: 16}
-  - {type: line, pts: [[444.0, 160], [470.4, 191.2], [523.2, 119.2]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [240, 400], r: [360, 400]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: ringshape, at: [300, 320], r: 160, k: 1.0, fill: sky, opacity: 0.2}
+  - {type: b97_syringe, at: [150, 120], scale: 0.7, ang: 30}
+  - {type: b98_germ, at: [90, 300], scale: 0.6}
+  - {type: b98_germ, at: [510, 250], scale: 0.6}
+  - {type: b98_germ, at: [490, 440], scale: 0.5}
+  - {type: b96_cross_x, at: [135, 300], scale: 0.3}
+  - {type: b96_cross_x, at: [465, 255], scale: 0.3}
+  - {type: effort, at: [300, 320], r: 170, angles: [180, -20, 30], len: 16, col: red}

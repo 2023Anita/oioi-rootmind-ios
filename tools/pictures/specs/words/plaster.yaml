@@ -1,10 +1,17 @@
 id: plaster
 kind: word
 chain: 断了的胳膊打上白石膏 → 石膏；灰泥
-idea: 孩子的手臂裹着厚厚白石膏，用吊带挂在胸前
+idea: 特写一条前臂裹着厚厚的白石膏，露出手指；旁边一桶白灰泥和刷子
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 360], face: front, mood: sad, hands: {r: [340, 320], l: [240, 360]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red, bend: {r_arm: -1}}
-  - {type: poly, pts: [[300, 300], [360, 290], [368, 330], [306, 340]], fill: paper, opacity: 0.95}
-  - {type: line, pts: [[300, 300], [360, 290], [368, 330], [306, 340], [300, 300]], w: 3}
-  - {type: line, pts: [[296, 240], [330, 340]], w: 3, col: sky}
+  - {type: poly, pts: [[60, 250], [140, 240], [140, 360], [60, 350]], fill: red, opacity: 0.5}
+  - {type: poly, pts: [[130, 235], [400, 255], [400, 345], [130, 365]], fill: paper, opacity: 1}
+  - {type: line, pts: [[130, 235], [400, 255], [400, 345], [130, 365], [130, 235]], w: 5}
+  - {type: line, pts: [[190, 240], [190, 360]], w: 2}
+  - {type: line, pts: [[250, 244], [250, 356]], w: 2}
+  - {type: line, pts: [[310, 248], [310, 352]], w: 2}
+  - {type: line, pts: [[360, 252], [360, 348]], w: 2}
+  - {type: hand, at: [450, 300], scale: 1.1, ang: 90}
+  - {type: effort, at: [270, 300], r: 110, angles: [-120, -90, -60], len: 16, col: red}
+  - {type: b97_bucket, at: [180, 480], scale: 0.9}
+  - {type: poly, pts: [[140, 445], [220, 445], [215, 455], [145, 455]], fill: paper, opacity: 1}
+  - {type: brush, at: [280, 470], scale: 0.8, ang: 60}

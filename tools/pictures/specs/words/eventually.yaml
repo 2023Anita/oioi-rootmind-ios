@@ -1,11 +1,16 @@
 id: eventually
 kind: word
 root: ven
-chain: 结果最后才出来 → 终于 → 最终
-idea: 细小的溪水日复一日流淌，最终在岩石里冲出一道深谷
+chain: 小溪一流几千年 → 终于在石头上切出深谷 → 最终
+idea: 三格并排：平石上细细的小溪 → 刻出浅沟 → 深深的峡谷，上方沙漏
 items:
-  - {type: poly, pts: [[60, 160], [250, 160], [270, 480], [60, 480]], fill: gold, opacity: 0.6}
-  - {type: poly, pts: [[350, 160], [540, 160], [540, 480], [330, 480]], fill: gold, opacity: 0.6}
-  - {type: river, at: [0, 0], from: [300, 140], to: [300, 490], w0: 14, w1: 30, bend: 10}
-  - {type: hourglass, at: [450, 100], scale: 0.6, top: 0.05}
-  - {type: arrow, pts: [[200, 120], [270, 150]], col: red, w: 5}
+  - {type: poly, pts: [[40, 300], [180, 300], [180, 470], [40, 470]], fill: gold}
+  - {type: line, pts: [[100, 300], [120, 300]], w: 6, col: sky}
+  - {type: poly, pts: [[220, 300], [360, 300], [360, 470], [220, 470]], fill: gold}
+  - {type: poly, pts: [[275, 300], [290, 360], [305, 300]], fill: sky}
+  - {type: poly, pts: [[400, 300], [560, 300], [560, 470], [400, 470]], fill: gold}
+  - {type: poly, pts: [[450, 300], [470, 380], [478, 460], [488, 380], [510, 300]], fill: paper, opacity: 0.95}
+  - {type: line, pts: [[478, 450], [480, 465]], w: 6, col: sky}
+  - {type: arrow, pts: [[185, 380], [215, 380]], col: red, w: 4}
+  - {type: arrow, pts: [[365, 380], [395, 380]], col: red, w: 4}
+  - {type: hourglass, at: [300, 150], scale: 0.8}

@@ -1,11 +1,14 @@
 id: drag
 kind: word
 root: draw
-chain: 拉 → 拖；拉
-idea: 人弓着背，在地上拖着一个沉重的大麻袋
+chain: 拽着重袋子在地上一路拖 → 拖；拉
+idea: 人身子前倾、双手反拽绳子，拖着一个大重麻袋在地上走，袋后留下长长拖痕
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
-  - {type: person, name: p, hip: [200, 358], lean: -30, face: left, mood: strain, hands: {r: [300, 380], l: [290, 390]}, feet: {l: [140, 466], r: [220, 466]}, scarf: red}
-  - {type: sack, at: [380, 410], scale: 1.2, ang: -60}
-  - {type: motion, at: [470, 420], ang: 0, n: 3, len: 30, gap: 14}
-  - {type: line, pts: [[300, 385], [340, 390]], w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 50]]}
+  - {type: person, name: p, hip: [430, 350], lean: 35, face: right, mood: strain, hands: {l: [370, 380], r: [380, 386]}, feet: {l: [380, 466], r: [480, 466]}, scarf: red}
+  - {type: sack, at: [190, 430], scale: 1.4}
+  - {type: rope, pts: ['@p.hand_l', [300, 410], [240, 420]], thick: 6}
+  - {type: line, pts: [[50, 468], [130, 468]], w: 3}
+  - {type: line, pts: [[60, 460], [125, 460]], w: 2}
+  - {type: motion, at: [120, 430], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: effort, at: [380, 380], r: 30, angles: [-90, -50], len: 12, col: red}

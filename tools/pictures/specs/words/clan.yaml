@@ -1,12 +1,26 @@
 id: clan
 kind: word
-chain: 同一面旗下的一大家族 → 宗族；家族
-idea: 旗下站着一家老少，都围着同色的格子围巾，族长在前
+chain: 同一位老祖宗 → 一代代开枝散叶 → 宗族；家族
+idea: 族谱树：最上面是长胡子老祖宗，线连下来三个孩子，再连到五个孙辈，都围同色围巾
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: flag, at: [300, 120], col: sage}
-  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: sage, beard: true}
-  - {type: person, name: a, hip: [180, 381], face: front, mood: happy, scale: 0.8, feet: {l: [162.4, 466], r: [197.6, 466]}, scarf: sage}
-  - {type: person, name: b, hip: [420, 381], face: front, mood: happy, scale: 0.8, feet: {l: [402.4, 466], r: [437.6, 466]}, scarf: sage}
-  - {type: person, name: c, hip: [100, 402], face: front, mood: calm, scale: 0.6, feet: {l: [86.8, 466], r: [113.2, 466]}, scarf: sage}
-  - {type: person, name: d, hip: [500, 402], face: front, mood: calm, scale: 0.6, feet: {l: [486.8, 466], r: [513.2, 466]}, scarf: sage}
+  - {type: crowd, at: [300, 150], n: 1, rows: 1, cols: [sage]}
+  - {type: line, pts: [[300, 180], [300, 220]], w: 4}
+  - {type: line, pts: [[160, 220], [440, 220]], w: 4}
+  - {type: line, pts: [[160, 220], [160, 260]], w: 4}
+  - {type: line, pts: [[300, 220], [300, 260]], w: 4}
+  - {type: line, pts: [[440, 220], [440, 260]], w: 4}
+  - {type: crowd, at: [160, 290], n: 1, rows: 1, cols: [sage]}
+  - {type: crowd, at: [300, 290], n: 1, rows: 1, cols: [sage]}
+  - {type: crowd, at: [440, 290], n: 1, rows: 1, cols: [sage]}
+  - {type: line, pts: [[160, 320], [160, 360]], w: 3}
+  - {type: line, pts: [[440, 320], [440, 360]], w: 3}
+  - {type: line, pts: [[100, 360], [220, 360]], w: 3}
+  - {type: line, pts: [[380, 360], [500, 360]], w: 3}
+  - {type: line, pts: [[300, 320], [300, 390]], w: 3}
+  - {type: crowd, at: [100, 410], n: 1, rows: 1, cols: [sage]}
+  - {type: crowd, at: [220, 410], n: 1, rows: 1, cols: [sage]}
+  - {type: crowd, at: [300, 420], n: 1, rows: 1, cols: [sage]}
+  - {type: crowd, at: [380, 410], n: 1, rows: 1, cols: [sage]}
+  - {type: crowd, at: [500, 410], n: 1, rows: 1, cols: [sage]}
+  - {type: line, pts: [[285, 168], [300, 190], [315, 168]], w: 4}
+  - {type: flag, at: [520, 110], scale: 0.6, col: sage}

@@ -1,8 +1,10 @@
 id: absolutely
 kind: word
 root: solv
-chain: 完全不受限 → 毫无保留 → 绝对地；完全
-idea: 一只手高高举起表示完全赞同，旁边一个大大的红勾
+chain: 满到一滴不差 + 竖大拇指 → 绝对地；完全
+idea: 一只量杯装得满满到顶，旁边一只大手竖起大拇指，配一个大对勾
 items:
-  - {type: hand, at: [220, 330], scale: 1.8, ang: 0, curl: 0.6}
-  - {type: line, pts: [[330, 300], [380, 360], [500, 200]], w: 14, col: red}
+  - {type: jug, at: [200, 330], scale: 2.4, level: 1.0}
+  - {type: line, pts: [[110, 210], [290, 210]], w: 5, col: red}
+  - {type: b97_thumbsup, at: [430, 340], scale: 2.0}
+  - {type: b96_check, at: [440, 140], scale: 1.8}

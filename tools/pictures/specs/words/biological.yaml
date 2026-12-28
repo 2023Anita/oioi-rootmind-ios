@@ -1,10 +1,12 @@
 id: biological
 kind: word
 root: log
-chain: 生命之学的 → 跟生物有关的 → 生物的
-idea: 放大镜下一片叶子、一条鱼和一只小鸟
+chain: 身体里的钟：天黑就困、天亮就醒 → 生物的
+idea: 一个人身体中间画着一面钟，左边月亮时他打哈欠犯困，右边太阳时他伸懒腰醒来
 items:
-  - {type: sprout, at: [150, 300], scale: 1.2, stage: 2}
-  - {type: fish, at: [330, 400], scale: 1.2}
-  - {type: bird, at: [430, 170], scale: 1.2}
-  - {type: magnifier, at: [310, 250], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moon, at: [110, 120], scale: 0.8}
+  - {type: sun, at: [490, 120], scale: 0.8}
+  - {type: person, hip: [300, 370], face: front, scale: 1.1, mood: sleep, hands: {l: [220, 230], r: [380, 230]}, feet: {l: [270, 466], r: [330, 466]}, scarf: false}
+  - {type: clock, at: [300, 310], scale: 0.7}
+  - {type: dashes, pts: [[160, 140], [300, 90], [440, 140]], col: red, w: 4, head: true}

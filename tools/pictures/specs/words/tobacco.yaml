@@ -1,14 +1,9 @@
 id: tobacco
 kind: word
-chain: 晒干的大叶子卷成烟 → 烟草
-idea: 一排宽大的烟叶挂在杆上晾晒，下面是种着烟草的田
+chain: 宽大的烟叶晒干卷起来点着 → 烟草
+idea: 一株高大的烟草长着宽叶，旁边一片烟叶卷成雪茄冒着烟
 items:
-  - {type: line, pts: [[80, 130], [520, 130]], w: 6}
-  - {type: poly, pts: [[120, 130], [150, 260], [130, 300], [100, 250]], fill: gold}
-  - {type: poly, pts: [[220, 130], [250, 260], [230, 300], [200, 250]], fill: gold}
-  - {type: poly, pts: [[320, 130], [350, 260], [330, 300], [300, 250]], fill: sage}
-  - {type: poly, pts: [[420, 130], [450, 260], [430, 300], [400, 250]], fill: gold}
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: sprout, at: [150, 440], scale: 0.8, stage: 2}
-  - {type: sprout, at: [300, 440], scale: 0.8, stage: 2}
-  - {type: sprout, at: [450, 440], scale: 0.8, stage: 2}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 60]]}
+  - {type: b108_tobacco, at: [200, 330], scale: 1.2}
+  - {type: bold_arrow, pts: [[330, 280], [400, 280]], width: 18, col: red}
+  - {type: b108_cigar, at: [470, 330], scale: 1.3}

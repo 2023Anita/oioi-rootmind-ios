@@ -1,11 +1,13 @@
 id: benefit
 kind: word
 root: fac
-chain: 做好事 → 别人得到好处 → 益处；受益
-idea: 红围巾的人把一块面包递给饿着的人，对方开心，冒出一颗心
+chain: 天天散步，骨头更结实、心脏更健康 → 好处；受益
+idea: 人轻快地散步，身旁浮出一根结实的骨头和一颗心脏，各带一个上升箭头
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [420, 45]]}
-  - {type: person, hip: [180, 360], face: right, mood: happy, hands: {l: [255, 320], r: [262, 330]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
-  - {type: bread, at: [290, 320], scale: 0.7}
-  - {type: person, hip: [420, 360], face: left, mood: happy, hands: {l: [320, 330], r: [450, 400]}, feet: {l: [390, 466], r: [450, 466]}}
-  - {type: heart, at: [420, 160], r: 22}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: footprints, pts: [[60, 460], [180, 460]], n: 4, scale: 0.5}
+  - {type: person, hip: [240, 360], face: right, mood: happy, hands: {l: [200, 400], r: [290, 330]}, feet: {l: [200, 466], r: [285, 466]}, scarf: red}
+  - {type: bone, at: [420, 170], scale: 1.0}
+  - {type: heart_organ, at: [420, 330], scale: 0.8}
+  - {type: bold_arrow, pts: [[520, 200], [520, 120]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[520, 360], [520, 280]], width: 12, col: red}

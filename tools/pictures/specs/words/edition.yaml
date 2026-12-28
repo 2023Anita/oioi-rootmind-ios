@@ -1,9 +1,16 @@
 id: edition
 kind: word
 root: don
-chain: 印出来给出去的一版 → 版本；版次
-idea: 几本一样的书一摞，旁边一本新封面的
+chain: 同一本书印了一版又一版 → 版本；版次
+idea: 三本封面相同、越来越新越厚的同一本书从左到右排开，红箭头一路递进，最右一本带着新标签
 items:
-  - {type: blocks, at: [120, 450], size: [160, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [gold]}
-  - {type: blocks, at: [360, 450], size: [160, 40], cells: [[0, 0]], cols: [red]}
-  - {type: star, at: [440, 360], r: 20, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [70, 330], size: [90, 140], depth: 16, faces: {front: gold, side: paper}}
+  - {type: box, at: [230, 310], size: [100, 160], depth: 26, faces: {front: gold, side: paper}}
+  - {type: box, at: [400, 290], size: [110, 180], depth: 36, faces: {front: red, side: paper}}
+  - {type: tree, at: [115, 390], scale: 0.3}
+  - {type: tree, at: [280, 380], scale: 0.35}
+  - {type: tree, at: [455, 370], scale: 0.4}
+  - {type: tag, at: [490, 250], scale: 0.6, col: gold}
+  - {type: arrow, pts: [[170, 200], [220, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[340, 200], [390, 200]], col: red, w: 5}

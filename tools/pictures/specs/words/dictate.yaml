@@ -1,13 +1,12 @@
 id: dictate
 kind: word
 root: dict
-chain: 说给别人写 → 口述；规定
-idea: 一个人说话，另一个人低头飞快地记下来
+chain: 他说一句 → 她照着写一句 → 口述；规定
+idea: 大侧脸张嘴说话，一串话语点顺着虚线流到右边纸上，一只手拿笔在记
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [220, 270]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
-  - {type: sound, at: [210, 230], ang: 0, span: 60, n: 3, r0: 20, step: 18}
-  - {type: box, at: [310, 380], size: [180, 90], depth: 20}
-  - {type: person, name: p, hip: [450, 358], lean: -15, face: left, mood: calm, hands: {l: [380, 370]}, feet: {l: [424, 466], r: [476, 466]}}
-  - {type: pen, at: [370, 355], scale: 0.5}
-  - {type: paper, at: [360, 370], scale: 0.5}
+  - {type: profile_head, at: [150, 280], scale: 1.4}
+  - {type: sound, at: [240, 300], n: 3}
+  - {type: dashes, pts: [[260, 300], [340, 280], [400, 330]], w: 3, head: 14, col: red}
+  - {type: paper, at: [440, 400], scale: 1.2, lines: 4}
+  - {type: hand, at: [510, 420], scale: 0.8, ang: -30, curl: 0.6}
+  - {type: pen, at: [480, 380], scale: 0.7, ang: 30}

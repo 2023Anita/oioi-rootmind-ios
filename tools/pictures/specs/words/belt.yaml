@@ -1,14 +1,18 @@
 id: belt
 kind: word
-chain: 绕腰一圈的带子；一圈环带 → 腰带；地带
-idea: 一个人腰上系着红腰带，旁边一颗行星外围绕着一圈石块带
+chain: 腰间一圈带子；太空里一圈小行星带 → 腰带；地带
+idea: 大大的人腰间系着显眼的红腰带和金扣；旁边太阳外一圈小石块组成的环带
 items:
-  - {type: ground, y: 470, x: [40, 300]}
-  - {type: person, name: p, hip: [160, 356], face: front, mood: happy, hands: {l: [120, 440], r: [200, 440]}, feet: {l: [140, 466], r: [180, 466]}}
-  - {type: line, pts: [[140, 340], [180, 340]], w: 12, col: red}
-  - {type: sun, at: [430, 280], scale: 0.8}
-  - {type: orbit, at: [430, 280], rx: 110, ry: 40, a0: 0, a1: 360, col: ink}
-  - {type: stone, at: [330, 290], r: 10, col: ink}
-  - {type: stone, at: [520, 270], r: 10, col: ink}
-  - {type: stone, at: [430, 320], r: 10, col: ink}
-  - {type: stone, at: [470, 245], r: 8, col: ink}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 360], face: front, mood: happy, scale: 1.1, hands: {l: [120, 430], r: [220, 430]}, feet: {l: [140, 466], r: [200, 466]}, scarf: false}
+  - {type: line, pts: [[140, 352], [200, 352]], w: 16, col: red}
+  - {type: ringshape, at: [170, 352], r: 10, fill: gold}
+  - {type: sun, at: [430, 250], scale: 0.7}
+  - {type: orbit, at: [430, 250], rx: 120, ry: 50, a0: 0, a1: 360}
+  - {type: stone, at: [320, 260], r: 8}
+  - {type: stone, at: [360, 290], r: 7}
+  - {type: stone, at: [430, 300], r: 9}
+  - {type: stone, at: [500, 288], r: 7}
+  - {type: stone, at: [545, 255], r: 8}
+  - {type: stone, at: [500, 210], r: 6}
+  - {type: stone, at: [360, 212], r: 6}

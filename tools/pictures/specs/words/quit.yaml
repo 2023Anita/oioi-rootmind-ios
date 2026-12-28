@@ -1,11 +1,15 @@
 id: quit
 kind: word
-chain: 把烟掰断扔掉，不再抽 → 辞职；停止
-idea: 两手把一根香烟样的小棍折断，旁边一个红色禁止圈
+chain: 抱起纸箱走出公司 → 辞职；停止
+idea: 人抱着装了杂物的纸箱走出办公室门，挥手告别，背后空着的办公桌
 items:
-  - {type: line, pts: [[150, 300], [280, 290]], w: 14, col: gold}
-  - {type: line, pts: [[320, 290], [450, 310]], w: 14, col: gold}
-  - {type: hand, at: [140, 300], scale: 0.9, ang: 80}
-  - {type: hand, at: [460, 310], scale: 0.9, ang: -80, flip: true}
-  - {type: effort, at: [300, 290], r: 26, angles: [-120, -90, -60], len: 14, col: red}
-  - {type: b96_noentry, at: [300, 470], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 380], [200, 380]], w: 6}
+  - {type: line, pts: [[80, 380], [80, 466]], w: 4}
+  - {type: line, pts: [[180, 380], [180, 466]], w: 4}
+  - {type: chair, at: [140, 420], scale: 0.8}
+  - {type: door, at: [250, 180], size: [120, 290], open: 0.8}
+  - {type: person, name: p, hip: [430, 360], face: right, mood: happy, hands: {r: [480, 330], l: [450, 340]}, feet: {l: [400, 466], r: [460, 466]}, scarf: red}
+  - {type: box, at: [430, 300], size: [80, 60], depth: 20, faces: {front: gold}}
+  - {type: pen, at: [450, 290], scale: 0.5, ang: -20}
+  - {type: bold_arrow, pts: [[330, 220], [420, 200], [520, 220]], width: 16, col: red}

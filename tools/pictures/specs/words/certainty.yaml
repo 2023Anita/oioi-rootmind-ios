@@ -1,10 +1,15 @@
 id: certainty
 kind: word
 root: cern
-chain: 筛到只剩确定的 → 确定；必然的事
-idea: 筛子里沙子漏光，只剩一颗宝石，旁边一个红勾
+chain: 筛清楚了 → 太阳明天一定升起 → 确定；必然的事
+idea: 左边骰子打红叉（靠运气），右边太阳照常从地平线升起，红勾，旁边的人笃定地点头
 items:
-  - {type: sieve, at: [280, 300], scale: 2.0}
-  - {type: gem, at: [280, 270], scale: 0.7}
-  - {type: motion, at: [280, 360], ang: 90, n: 3, len: 20, gap: 14}
-  - {type: line, pts: [[430, 300], [460, 340], [520, 250]], w: 10, col: red}
+  - {type: ground, y: 430, x: [40, 560]}
+  - {type: die, at: [90, 110], scale: 0.7}
+  - {type: line, pts: [[56, 76], [124, 144]], w: 6, col: red}
+  - {type: line, pts: [[124, 76], [56, 144]], w: 6, col: red}
+  - {type: sun, at: [380, 400], scale: 1.4, half: true}
+  - {type: bold_arrow, pts: [[380, 320], [380, 230], [380, 150]], width: 20, col: red}
+  - {type: b96_check, at: [500, 150], scale: 1.0}
+  - {type: person, name: p, hip: [200, 320], face: right, mood: happy, hands: {r: [270, 270], l: [180, 380]}, feet: {l: [180, 426], r: [220, 426]}, scarf: red}
+  - {type: dashes, pts: [[280, 260], [330, 300]], w: 3, head: 12}

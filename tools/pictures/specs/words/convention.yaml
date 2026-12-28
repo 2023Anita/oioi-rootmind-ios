@@ -1,14 +1,14 @@
 id: convention
 kind: word
 root: ven
-chain: 大家一起来定下的 → 惯例；一起来开 → 大会
-idea: 许多人从四面八方走进同一座会场
+chain: 大家一起来 → 聚到大厅开大会 → 大会；惯例
+idea: 大厅里一排排坐满来自各地的人，台上讲台前有人演讲，两侧挂横幅
 items:
-  - {type: temple, at: [300, 260], scale: 1.5}
-  - {type: person, name: a, hip: [80, 402], face: right, mood: happy, scale: 0.6, feet: {l: [67, 466], r: [93, 466]}}
-  - {type: person, name: b, hip: [520, 402], face: left, mood: happy, scale: 0.6, feet: {l: [507, 466], r: [533, 466]}}
-  - {type: person, name: c, hip: [180, 402], face: right, mood: happy, scale: 0.6, feet: {l: [167, 466], r: [193, 466]}, scarf: red}
-  - {type: person, name: d, hip: [420, 402], face: left, mood: happy, scale: 0.6, feet: {l: [407, 466], r: [433, 466]}}
-  - {type: arrow, pts: [[110, 380], [230, 360]], col: red, w: 5}
-  - {type: arrow, pts: [[490, 380], [370, 360]], col: red, w: 5}
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: box, at: [180, 200], size: [240, 30], depth: 10}
+  - {type: person, name: s, hip: [300, 150], face: front, mood: happy, scale: 0.6, hands: {r: [340, 120]}, feet: {l: [290, 200], r: [310, 200]}, scarf: red}
+  - {type: b97_mic, at: [270, 170], scale: 0.4}
+  - {type: b98_banner, at: [100, 130], scale: 0.6}
+  - {type: b98_banner, at: [500, 130], scale: 0.6}
+  - {type: crowd, at: [300, 330], n: 7, rows: 1, gap: 66}
+  - {type: crowd, at: [300, 400], n: 8, rows: 1, gap: 62}
+  - {type: crowd, at: [300, 470], n: 8, rows: 1, gap: 62}

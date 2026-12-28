@@ -1,11 +1,15 @@
 id: wicked
 kind: word
-chain: 坏心的人把孩子赶进黑森林 → 邪恶的
-idea: 皱眉的人指着黑森林，小孩低头往里走
+chain: 坏心人把孩子赶进黑森林 → 邪恶的
+idea: 一个怒目叉腰的女人狠狠指着黑森林，小女孩哭着走进黑压压的树林，林中露出狼眼
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: tree, at: [430, 300], scale: 1.8, col: ink}
-  - {type: tree, at: [520, 330], scale: 1.4, col: ink}
-  - {type: person, name: a, hip: [140, 360], face: right, mood: angry, hands: {r: [230, 270]}, feet: {l: [118.0, 466], r: [162.0, 466]}, hat: ink}
-  - {type: person, name: p, hip: [330, 397], face: right, mood: sad, scale: 0.65, feet: {l: [315.7, 466], r: [344.3, 466]}, scarf: red}
-  - {type: arrow, pts: [[260, 230], [380, 280]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40], [330, 30]]}
+  - {type: wash, pts: [[330, 100], [560, 90], [560, 466], [330, 466]], col: ink}
+  - {type: tree, at: [400, 280], scale: 1.1}
+  - {type: tree, at: [510, 250], scale: 1.3}
+  - {type: eye_small, at: [470, 360], scale: 0.4}
+  - {type: eye_small, at: [495, 360], scale: 0.4}
+  - {type: person, name: w, hip: [130, 360], face: right, mood: angry, hands: {r: [230, 280], l: [100, 370]}, feet: {l: [110, 466], r: [150, 466]}, dress: ink, hair: bun}
+  - {type: person, name: g, hip: [320, 400], face: right, mood: sad, scale: 0.65, hands: {r: [340, 420], l: [300, 420]}, feet: {l: [305, 466], r: [335, 466]}, hair: long, dress: red}
+  - {type: drops, pts: [[345, 330], [350, 350]], scale: 0.2}
+  - {type: dashes, pts: [[240, 270], [330, 280]], w: 3, col: red, head: 14}

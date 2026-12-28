@@ -1,11 +1,14 @@
 id: denounce
 kind: word
 root: nunc
-chain: 公开宣告别人的坏 → 当众指责 → 谴责
-idea: 台上的人指着一个低头的人，下面人群也在怒视
+chain: 站上台指着这件事 → 当众痛骂 → 谴责
+idea: 红围巾的人站在台上拿喇叭、怒指一座门上被打红叉封掉的医院楼，人群跟着喊
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [150, 370], face: right, mood: angry, hands: {r: [260, 300], l: [110, 420]}, feet: {l: [130, 466], r: [170, 466]}}
-  - {type: hand, at: [280, 300], scale: 0.7, ang: 90, curl: 0.8}
-  - {type: person, hip: [440, 390], scale: 0.85, face: left, mood: sad, feet: {l: [426, 466], r: [454, 466]}}
-  - {type: bubble, at: [210, 150], rx: 70, ry: 46, kind: speech, tail: [170, 220], fill: red, dots: [[190, 150], [210, 150], [230, 150]]}
+  - {type: box, at: [60, 380], size: [150, 90], depth: 20, faces: {front: gold}}
+  - {type: person, name: p, hip: [130, 290], face: right, mood: shout, hands: {l: [170, 220], r: [240, 240]}, feet: {l: [110, 378], r: [150, 378]}, scarf: red}
+  - {type: megaphone, at: [190, 215], scale: 0.6}
+  - {type: sound, at: [240, 200], n: 3}
+  - {type: house, at: [440, 380], scale: 1.1}
+  - {type: b96_cross_x, at: [440, 310], scale: 0.7}
+  - {type: crowd, at: [400, 450], n: 4, gap: 45}

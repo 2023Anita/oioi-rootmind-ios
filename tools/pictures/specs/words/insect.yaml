@@ -1,21 +1,10 @@
 id: insect
 kind: word
 root: sect
-chain: 身体切成一节一节 → 昆虫
-idea: 一只大蚂蚁，头、胸、肚三节分明，六条腿
+chain: 身体切成一节一节 → 六条腿、三段身 → 昆虫
+idea: 一只放大的甲虫，头、胸、腹三节分明，六条腿，三节之间画红色虚线切口
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
-  - {type: line, pts: [[220, 330], [180, 420]], w: 4, col: ink}
-  - {type: line, pts: [[250, 330], [250, 440]], w: 4, col: ink}
-  - {type: line, pts: [[280, 330], [320, 420]], w: 4, col: ink}
-  - {type: line, pts: [[230, 330], [150, 360]], w: 4, col: ink}
-  - {type: line, pts: [[270, 330], [350, 360]], w: 4, col: ink}
-  - {type: line, pts: [[255, 330], [210, 380]], w: 4, col: ink}
-  - {type: ball, at: [150, 300], r: 40, col: ink}
-  - {type: ball, at: [250, 320], r: 30, col: ink}
-  - {type: ball, at: [370, 300], r: 55, col: ink}
-  - {type: line, pts: [[120, 280], [80, 200]], w: 4, col: ink}
-  - {type: line, pts: [[140, 270], [130, 190]], w: 4, col: ink}
-  - {type: arrow, pts: [[150, 200], [150, 240]], col: red, w: 5}
-  - {type: arrow, pts: [[250, 220], [250, 270]], col: red, w: 5}
-  - {type: arrow, pts: [[370, 180], [370, 230]], col: red, w: 5}
+  - {type: b97_bug, at: [300, 300], scale: 3.0}
+  - {type: dashes, pts: [[180, 210], [420, 210]], col: red}
+  - {type: dashes, pts: [[180, 290], [420, 290]], col: red}
+  - {type: knife, at: [480, 130], scale: 0.5, ang: 30}

@@ -1,11 +1,13 @@
 id: solvent
 kind: word
 root: solv
-chain: 能把东西化开的 → 溶剂
-idea: 瓶子里倒出液体，浇在一块污渍上，污渍化开消失了
+chain: 方糖掉进水里 → 被水一点点化开散去 → 溶剂
+idea: 左边一块完整方糖，红箭头到右边水杯，杯里方糖只剩一小块，四周化成许多散开的小点
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: bottle, at: [220, 230], scale: 1.2, ang: 60}
-  - {type: drops, at: [0, 0], pts: [[300, 300], [320, 340]], scale: 0.3}
-  - {type: poly, pts: [[280, 450], [380, 440], [420, 460], [300, 470]], fill: ink, opacity: 0.3}
-  - {type: dashes, pts: [[290, 450], [430, 450]], w: 3, col: red}
+  - {type: box, at: [70, 180], size: [70, 60], depth: 16}
+  - {type: bold_arrow, pts: [[160, 200], [210, 220], [240, 260]], width: 16, col: red}
+  - {type: b97_glass, at: [380, 360], scale: 2.4, level: 0.75}
+  - {type: box, at: [365, 440], size: [26, 22], depth: 6}
+  - {type: drops, pts: [[330, 430], [420, 420], [350, 390], [410, 380], [380, 350], [320, 360], [440, 350], [340, 320], [420, 315], [380, 410]], col: paper, scale: 0.22}
+  - {type: dashes, pts: [[320, 460], [300, 400], [330, 330]], w: 2, col: red, head: 10}
+  - {type: dashes, pts: [[440, 460], [460, 400], [430, 330]], w: 2, col: red, head: 10}

@@ -1,13 +1,15 @@
 id: technology
 kind: word
 root: techn
-chain: 手艺的学问 → 机器与工具 → 技术；科技
-idea: 齿轮带动亮着的灯泡，农人看着手里的平板，上面有一滴水
+chain: 用手机测出土里的水分 → 技术；科技
+idea: 农夫站在田里看手机，手机发出信号连到插在土里的传感器，传感器旁有水滴
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
-  - {type: gear, at: [330, 300], scale: 1.4}
-  - {type: gear, at: [430, 380], scale: 0.9, col: red, teeth: 8}
-  - {type: bulb, at: [450, 160], scale: 0.9, 'on': true}
-  - {type: person, name: p, hip: [150, 356], face: right, mood: happy, hands: {r: [210, 300], l: [200, 310]}, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
-  - {type: tablet, at: [220, 290], scale: 0.5}
-  - {type: drop, at: [220, 290], scale: 0.25}
+  - {type: ground, y: 450, x: [40, 560], shadows: [[170, 50]]}
+  - {type: person, name: p, hip: [170, 342], face: right, mood: happy, hands: {r: [230, 290], l: [215, 300]}, feet: {l: [150, 446], r: [190, 446]}, hat: gold, scarf: red}
+  - {type: b98_phone, at: [232, 285], scale: 0.7}
+  - {type: line, pts: [[420, 520], [420, 330]], w: 6}
+  - {type: ringshape, at: [420, 320], r: 18, fill: red, scale: 1.0}
+  - {type: sound, at: [400, 310], ang: 180, span: 60, n: 3, r0: 30, step: 20}
+  - {type: drops, pts: [[450, 500], [470, 480], [390, 500]], scale: 0.3}
+  - {type: sprout, at: [520, 420], scale: 0.7}
+  - {type: sprout, at: [320, 420], scale: 0.7}

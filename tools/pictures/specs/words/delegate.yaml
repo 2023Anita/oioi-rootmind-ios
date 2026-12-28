@@ -1,12 +1,16 @@
 id: delegate
 kind: word
 root: leg
-chain: 委派下去 → 派人代自己去 → 代表；委派
-idea: 坐着的人把一卷文书交给另一个人，指向远处，红箭头
+chain: 大家推出一个人 → 替他们去开会 → 代表；委派
+idea: 左边一群人伸手把一个举小旗的人往前推，他走向右边的会议桌
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: chair, at: [130, 410], scale: 1.0}
-  - {type: person, hip: [136, 380], face: right, mood: calm, hands: {r: [220, 320], l: [180, 340]}, feet: {l: [200, 466], r: [216, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: scroll, at: [240, 316], scale: 0.5}
-  - {type: person, hip: [330, 360], face: right, mood: happy, hands: {l: [260, 320], r: [380, 400]}, feet: {l: [300, 466], r: [360, 466]}, scarf: red}
-  - {type: bold_arrow, pts: [[380, 250], [540, 250]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[270, 45]]}
+  - {type: crowd, at: [110, 430], n: 3, rows: 2, gap: 40}
+  - {type: hand, at: [190, 330], scale: 0.7, ang: 90}
+  - {type: person, name: p, hip: [280, 360], lean: 10, face: right, mood: happy, hands: {r: [340, 270], l: [240, 330]}, feet: {l: [250, 466], r: [310, 466]}, scarf: red}
+  - {type: flag, at: [345, 240], scale: 0.6}
+  - {type: poly, pts: [[400, 380], [560, 380], [545, 400], [415, 400]], fill: gold}
+  - {type: line, pts: [[420, 400], [420, 470]]}
+  - {type: line, pts: [[540, 400], [540, 470]]}
+  - {type: crowd, at: [480, 360], n: 2, gap: 50}
+  - {type: bold_arrow, pts: [[200, 200], [300, 180], [400, 220]], width: 16, col: red}

@@ -1,10 +1,14 @@
 id: methodology
 kind: word
 root: log
-chain: 讲做事方法的学问 → 一步步的路数 → 方法论
-idea: 书上冒出的大气泡里是一段台阶，红箭头一级一级往上
+chain: 讲做事方法的学问 → 一步步怎么研究 → 方法论
+idea: 白板上画着流程：放大镜→烧瓶→图表，三步用箭头连起，研究员指着第一步
 items:
-  - {type: book, at: [300, 450], scale: 1.4}
-  - {type: bubble, at: [300, 210], rx: 180, ry: 120, kind: speech, tail: [300, 390], fill: gold}
-  - {type: stairs, at: [300, 240], scale: 0.8, n: 4}
-  - {type: arrow, pts: [[200, 280], [260, 240], [320, 210], [390, 160]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [340, 240], scale: 2.0}
+  - {type: magnifier, at: [230, 230], scale: 0.5}
+  - {type: b98_flask, at: [340, 230], scale: 0.5}
+  - {type: b96_graph, at: [450, 230], scale: 0.5}
+  - {type: arrow, pts: [[265, 230], [305, 230]], col: red, w: 4}
+  - {type: arrow, pts: [[375, 230], [415, 230]], col: red, w: 4}
+  - {type: person, name: p, hip: [100, 380], face: right, mood: calm, scale: 0.8, hands: {r: [200, 250]}, feet: {l: [84, 466], r: [116, 466]}, scarf: red}

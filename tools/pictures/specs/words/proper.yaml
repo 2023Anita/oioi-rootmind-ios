@@ -1,11 +1,17 @@
 id: proper
 kind: word
 root: propri
-chain: 属于自己的 → 合身的位置 → 适当的；正确的
-idea: 一个圆球不偏不倚落进正好大小的圆洞
+chain: 属于自己的 → 照规矩用肥皂洗 → 适当的；正确的
+idea: 两只手在水龙头下打满肥皂泡认真搓洗，旁边大对勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
-  - {type: hole, at: [300, 470]}
-  - {type: ball, at: [300, 330], r: 34, col: gold}
-  - {type: dashes, pts: [[300, 200], [300, 280]], w: 3, col: red, head: 14}
-  - {type: star, at: [420, 330], r: 16, col: gold}
+  - {type: line, pts: [[200, 80], [300, 80], [300, 130]], w: 10}
+  - {type: drops, pts: [[300, 160], [295, 190], [305, 215]], scale: 0.3}
+  - {type: hand, at: [250, 300], scale: 1.3, ang: 60}
+  - {type: hand, at: [350, 300], scale: 1.3, ang: -60, flip: true}
+  - {type: ringshape, at: [230, 230], r: 16, k: 0.6}
+  - {type: ringshape, at: [380, 240], r: 12, k: 0.6}
+  - {type: ringshape, at: [300, 360], r: 20, k: 0.6}
+  - {type: ringshape, at: [210, 380], r: 10, k: 0.6}
+  - {type: b96_check, at: [480, 160], scale: 1.8}
+  - {type: poly, pts: [[180, 470], [420, 470], [400, 520], [200, 520]], fill: paper, opacity: 0.9}
+  - {type: line, pts: [[180, 470], [200, 520], [400, 520], [420, 470]], w: 4}

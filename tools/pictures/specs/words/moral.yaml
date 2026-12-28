@@ -1,11 +1,12 @@
 id: moral
 kind: word
 root: mor
-chain: 合乎风俗的 → 做对的事 → 道德的；寓意
-idea: 红围巾的人扶着拄拐杖的老人过路，头上一颗红心
+chain: 合乎风俗的 → 捡到钱包还给失主 → 道德的；寓意
+idea: 孩子捡起地上的钱包，跑着把它还给转身寻找的失主，绿勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40], [320, 40]]}
-  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, hands: {r: [290, 300]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
-  - {type: person, name: o, hip: [330, 364], face: right, mood: calm, lean: 20, hands: {l: [300, 300], r: [380, 360]}, feet: {l: [308, 466], r: [352, 466]}, beard: true}
-  - {type: line, pts: [[385, 360], [395, 466]], w: 4}
-  - {type: heart, at: [250, 150], r: 22, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: c, hip: [180, 400], lean: 10, face: right, mood: happy, scale: 0.75, hands: {r: [270, 340]}, feet: {l: [150, 466], r: [200, 466]}, scarf: red}
+  - {type: moneybag, at: [290, 330], scale: 0.6}
+  - {type: person, name: o, hip: [420, 370], face: left, mood: surprise, hands: {l: [330, 330]}, feet: {l: [400, 466], r: [440, 466]}}
+  - {type: b96_check, at: [300, 170], scale: 0.8}
+  - {type: footprints, pts: [[60, 460], [130, 462]], n: 3, scale: 0.5}

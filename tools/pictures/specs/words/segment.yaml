@@ -1,12 +1,11 @@
 id: segment
 kind: word
 root: sect
-chain: 切下的一段 → 部分；段
-idea: 一根长木头被锯成几节，其中一节滚到旁边
+chain: 身子一节一节 → 切下其中一段 → 部分；段
+idea: 一条放大的蚯蚓由一圈圈环节组成，其中一节涂红，两侧红虚线和小刀表示把这一段切出来
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 160]]}
-  - {type: log, at: [160, 440], scale: 0.8}
-  - {type: log, at: [280, 440], scale: 0.8}
-  - {type: log, at: [400, 440], scale: 0.8}
-  - {type: log, at: [500, 300], scale: 0.7}
-  - {type: dashes, pts: [[400, 400], [490, 330]], w: 3, col: red, head: 14}
+  - {type: b107_worm, at: [300, 300], scale: 2.4, n: 11, hi: 5}
+  - {type: dashes, pts: [[278, 200], [278, 400]], w: 3, col: red}
+  - {type: dashes, pts: [[322, 200], [322, 400]], w: 3, col: red}
+  - {type: knife, at: [300, 140], scale: 0.8, ang: 90}
+  - {type: bold_arrow, pts: [[300, 420], [300, 470], [300, 510]], width: 16, col: red}

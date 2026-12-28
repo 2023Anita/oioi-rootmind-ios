@@ -1,9 +1,10 @@
 id: tract
 kind: word
 root: tract
-chain: 拉出来的一长片 → 一片土地；（器官）道
-idea: 一条长长的管道弯弯曲曲拉开，像一段消化道
+chain: 从嘴一路通到下面的长管子 → 消化道；一片（土地）
+idea: 人的上半身轮廓里画出红色的消化道：食道、胃、盘绕的肠子，一块面包从嘴进去
 items:
-  - {type: rope, pts: [[80, 120], [300, 140], [480, 180], [300, 260], [120, 300], [300, 380], [500, 420]], thick: 30, col: red}
-  - {type: ball, at: [90, 120], r: 14, col: gold}
-  - {type: arrow, pts: [[440, 470], [540, 470]], col: red, w: 5}
+  - {type: b108_gut, at: [300, 330], scale: 1.6}
+  - {type: bread, at: [140, 90], scale: 0.6}
+  - {type: dashes, pts: [[180, 100], [250, 100], [290, 100]], w: 3, col: red, head: 14}
+  - {type: bold_arrow, pts: [[470, 250], [480, 340], [460, 460]], width: 16, col: red}

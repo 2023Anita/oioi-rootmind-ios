@@ -1,11 +1,15 @@
 id: discretion
 kind: word
 root: cern
-chain: 自己分辨着办 → 谨慎；自行决定权
-idea: 人手指放在嘴边，掂量着两个杯子，自己拿主意
+chain: 书架上读哪本 → 由老师自己挑 → 自行决定权；谨慎
+idea: 一排书架前，老师自由地伸手抽出其中一本，想法泡里是对勾
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 358], face: front, mood: think, hands: {l: [220, 330], r: [300, 215]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
-  - {type: cup, at: [200, 320], scale: 0.6}
-  - {type: cup, at: [420, 320], scale: 0.6}
-  - {type: bubble, at: [450, 160], rx: 60, ry: 40, kind: thought, fill: sky, tail: [370, 210]}
+  - {type: poly, pts: [[260, 140], [540, 140], [540, 460], [260, 460]], fill: gold, opacity: 0.3}
+  - {type: line, pts: [[260, 300], [540, 300]]}
+  - {type: blocks, at: [270, 300], size: [26, 120], cells: [[0, 0], [1, 0], [2, 0], [4, 0], [5, 0], [6, 0], [7, 0], [8, 0], [9, 0]], cols: [sky, red, gold, sage]}
+  - {type: blocks, at: [270, 460], size: [26, 120], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [7, 0], [8, 0], [9, 0]], cols: [gold, sage, sky, red]}
+  - {type: poly, pts: [[360, 170], [386, 170], [366, 290], [340, 290]], fill: red}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: think, hands: {r: [350, 230], l: [120, 340]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: bubble, at: [130, 120], rx: 60, ry: 40, kind: thought, tail: [150, 200], fill: paper}
+  - {type: b96_check, at: [130, 120], scale: 0.5}

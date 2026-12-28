@@ -1,10 +1,11 @@
 id: stab
 kind: word
-chain: 尖针猛地扎进去 → 刺；捅
-idea: 一只手握着长针用力扎进针垫，周围冒出用力线
+chain: 尖齿猛地一下扎进去 → 刺；捅
+idea: 一只手握着叉子从上往下猛扎进一个土豆，速度线和冲击线
 items:
-  - {type: b98_cushion, at: [300, 420], scale: 2.4}
-  - {type: line, pts: [[300, 410], [300, 200]], w: 4}
-  - {type: fist, at: [300, 200], scale: 0.9, ang: -90}
-  - {type: arrow, pts: [[380, 180], [380, 320]], col: red, w: 5}
-  - {type: effort, at: [300, 400], r: 40, angles: [-160, -130, -50, -20], len: 14}
+  - {type: poly, pts: [[100, 470], [500, 470], [470, 500], [130, 500]], fill: paper}
+  - {type: stone, at: [300, 430], r: 60, col: gold}
+  - {type: b107_fork, at: [300, 300], scale: 1.6}
+  - {type: fist, at: [300, 170], scale: 1.0, ang: -90}
+  - {type: motion, at: [370, 210], ang: -90, n: 3, len: 40, gap: 16}
+  - {type: effort, at: [300, 380], r: 40, angles: [-160, -120, -60, -20], len: 16, col: red}

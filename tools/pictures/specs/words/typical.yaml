@@ -1,13 +1,17 @@
 id: typical
 kind: word
 root: typ
-chain: 按同一个模子印出来的 → 典型的
-idea: 印章盖出一排一模一样的红印，其中一个被圈起来
+chain: 一群里挑出最有代表性的一个 → 典型的
+idea: 一群差不多的鱼，其中一条被放进右上方的框里当作样本，放大镜对着它
 items:
-  - {type: stamp, at: [140, 260], scale: 1.4}
-  - {type: paper, at: [360, 380], scale: 2.6, lines: 0}
-  - {type: ringshape, at: [270, 380], r: 24, fill: red, opacity: 0.8}
-  - {type: ringshape, at: [340, 380], r: 24, fill: red, opacity: 0.8}
-  - {type: ringshape, at: [410, 380], r: 24, fill: red, opacity: 0.8}
-  - {type: dashes, pts: [[300, 340], [380, 340], [380, 420], [300, 420], [300, 340]], w: 3, head: 0}
-  - {type: dashes, pts: [[180, 300], [250, 360]], w: 3, head: 10}
+  - {type: fish, at: [100, 380], scale: 0.9}
+  - {type: fish, at: [200, 440], scale: 0.9}
+  - {type: fish, at: [120, 500], scale: 0.9}
+  - {type: fish, at: [260, 360], scale: 0.9}
+  - {type: fish, at: [300, 490], scale: 0.9}
+  - {type: fish, at: [210, 300], scale: 0.9}
+  - {type: poly, pts: [[340, 130], [540, 130], [540, 300], [340, 300]], fill: paper}
+  - {type: line, pts: [[330, 120], [550, 120], [550, 310], [330, 310], [330, 120]], col: gold, w: 7}
+  - {type: fish, at: [440, 215], scale: 1.8}
+  - {type: dashes, pts: [[260, 320], [330, 270]], w: 3, col: red, head: 14}
+  - {type: magnifier, at: [500, 400], scale: 0.8, ang: -20}

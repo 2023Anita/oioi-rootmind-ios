@@ -1,11 +1,13 @@
 id: lawsuit
 kind: word
-chain: 把对方告上法庭讨说法 → 诉讼
-idea: 农民拿着一瓶污水站在法官槌前，对面是冒烟的工厂
+chain: 工厂把河弄脏 → 农民把它告到法官面前 → 诉讼
+idea: 工厂排出黑水污染河，农民举着状纸指着工厂，对面法官举起木槌
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: factory, at: [460, 380], scale: 1.2}
-  - {type: person, name: p, hip: [170, 356], face: right, mood: angry, hands: {r: [240, 290], l: [140, 400]}, feet: {l: [145, 466], r: [195, 466]}, scarf: red}
-  - {type: bottle, at: [255, 270], scale: 0.6}
-  - {type: gavel, at: [320, 140], scale: 1.0}
-  - {type: scale, at: [320, 260], arm: 60, tilt: 10, height: 200}
+  - {type: factory, at: [130, 250], scale: 1.0}
+  - {type: river, from: [110, 320], to: [200, 470], w0: 20, w1: 50}
+  - {type: wash, pts: [[100, 330], [200, 460], [160, 470], [90, 340]], col: ink, opacity: 0.6}
+  - {type: person, name: p, hip: [300, 370], face: left, mood: angry, hands: {l: [240, 300], r: [340, 300]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: paper, at: [360, 280], scale: 0.6, seal: true}
+  - {type: poly, pts: [[420, 470], [420, 380], [560, 380], [560, 470]], fill: gold}
+  - {type: gavel, at: [490, 330], scale: 0.9}

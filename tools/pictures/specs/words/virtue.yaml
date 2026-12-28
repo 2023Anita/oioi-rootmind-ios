@@ -1,11 +1,16 @@
 id: virtue
 kind: word
 root: virt
-chain: 人身上的好力量 → 美德；优点
-idea: 人耐心地给一株小苗浇水，头上一颗金星
+chain: 耐心等苗慢慢长大 → 人身上的好品质 → 美德；优点
+idea: 左边人耐心地坐着守着幼苗、旁边沙漏和长成的果树；右边人急着拔苗，苗被拔断打叉
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, hands: {r: [280, 300]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
-  - {type: jug, at: [300, 300], scale: 0.5, ang: 60}
-  - {type: sprout, at: [360, 430], scale: 1.0, stage: 2}
-  - {type: star, at: [200, 110], r: 28}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 60], [440, 40]]}
+  - {type: person, name: a, hip: [120, 410], face: right, mood: happy, hands: {r: [170, 400], l: [150, 410]}, feet: {l: [190, 466], r: [200, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: tree, at: [250, 330], scale: 1.0, fruit: [[-24, -10], [20, -20], [6, 14], [-30, 20]]}
+  - {type: hourglass, at: [130, 200], scale: 0.7, top: 0.3}
+  - {type: heart, at: [200, 150], r: 20}
+  - {type: line, pts: [[340, 110], [340, 466]], w: 3}
+  - {type: person, name: b, hip: [450, 370], lean: -20, face: left, mood: angry, scale: 0.85, hands: {l: [410, 400], r: [420, 404]}, feet: {l: [430, 466], r: [480, 466]}}
+  - {type: sprout, at: [400, 430], scale: 0.6}
+  - {type: line, pts: [[380, 120], [460, 200]], col: red, w: 6}
+  - {type: line, pts: [[460, 120], [380, 200]], col: red, w: 6}

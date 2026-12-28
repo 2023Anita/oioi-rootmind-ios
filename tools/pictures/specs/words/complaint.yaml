@@ -1,14 +1,14 @@
 id: complaint
 kind: word
 root: plain
-chain: 诉苦的话 → 抱怨；投诉
-idea: 人在柜台前把一封投诉信拍到桌上，头上冒火
+chain: 诉苦的话 → 递上投诉信 → 抱怨；投诉
+idea: 航班被红叉取消，生气的乘客把一封信拍在柜台上，柜台后的职员一脸为难
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: angry, hands: {r: [300, 370]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
-  - {type: poly, pts: [[280, 380], [520, 380], [520, 392], [280, 392]], fill: gold}
-  - {type: poly, pts: [[280, 392], [520, 392], [520, 466], [280, 466]], fill: gold, opacity: 0.4}
-  - {type: envelope, at: [330, 360], scale: 0.6}
-  - {type: fire, at: [180, 140], scale: 0.3}
-  - {type: person, name: q, hip: [440, 295], face: left, mood: surprise, scale: 0.8, feet: {l: [422, 376], r: [458, 376]}}
-  - {type: effort, at: [330, 350], r: 40, angles: [-150, -90, -30], len: 12}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: s, hip: [410, 356], face: left, mood: sad, hat: sky, hands: {l: [380, 330]}, feet: {l: [395, 466], r: [425, 466]}}
+  - {type: box, at: [250, 340], size: [230, 126], depth: 16}
+  - {type: person, name: c, hip: [130, 356], lean: 10, face: right, mood: angry, hands: {r: [260, 330], l: [110, 250]}, feet: {l: [105, 466], r: [155, 466]}, scarf: red}
+  - {type: envelope, at: [270, 324], scale: 0.5}
+  - {type: effort, at: [270, 320], r: 30, angles: [-150, -90, -30], len: 10}
+  - {type: b96_plane, at: [470, 110], scale: 0.8}
+  - {type: b96_cross_x, at: [470, 110], scale: 0.6}

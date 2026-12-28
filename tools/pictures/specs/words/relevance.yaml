@@ -1,10 +1,18 @@
 id: relevance
 kind: word
 root: lev
-chain: 对得上的程度 → 相关性
-idea: 放大镜把问题泡和一本书用红线连起来
+chain: 和问题对得上的程度 → 相关性
+idea: 左上是带星的问题卡，三张答案卡里只有星形那张用虚线连上并打勾，圆形、三角形两张打红叉
 items:
-  - {type: bubble, at: [160, 170], rx: 80, ry: 56, kind: speech, fill: gold, tail: [140, 240], dots: [[138, 170], [160, 170], [182, 170]]}
-  - {type: book, at: [430, 380], scale: 1.4}
-  - {type: line, pts: [[210, 220], [300, 300], [390, 340]], w: 5, col: red}
-  - {type: magnifier, at: [300, 300], scale: 1.0}
+  - {type: bubble, at: [140, 140], rx: 80, ry: 60, kind: thought, tail: [160, 220], fill: gold}
+  - {type: star, at: [140, 140], r: 30, col: red}
+  - {type: paper, at: [150, 420], scale: 0.9, lines: 0}
+  - {type: star, at: [150, 420], r: 30, col: red}
+  - {type: paper, at: [300, 420], scale: 0.9, lines: 0}
+  - {type: ringshape, at: [300, 420], r: 26, fill: sky}
+  - {type: paper, at: [450, 420], scale: 0.9, lines: 0}
+  - {type: poly, pts: [[450, 392], [478, 444], [422, 444]], fill: sage}
+  - {type: dashes, pts: [[150, 220], [150, 350]], w: 3, head: 14, col: red}
+  - {type: b96_check, at: [210, 340], scale: 0.7}
+  - {type: b96_cross_x, at: [340, 340], scale: 0.5}
+  - {type: b96_cross_x, at: [490, 340], scale: 0.5}

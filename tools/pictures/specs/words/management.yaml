@@ -1,10 +1,15 @@
 id: management
 kind: word
 root: manu
-chain: 用手驾驭 → 掌控大局 → 管理
-idea: 红围巾的人双手握着船舵，掌握方向
+chain: 用手掌控 → 调好水闸分给每块田 → 管理
+idea: 人用手转动水闸转盘，水沿着三条渠均匀地流进三块田
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
-  - {type: helm, at: [350, 280], scale: 1.4}
-  - {type: person, name: p, hip: [220, 364], face: right, mood: calm, hands: {l: [300, 250], r: [310, 300]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
-  - {type: arrow, pts: [[350, 130], [420, 150], [460, 200]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_valve, at: [150, 300], scale: 1.2}
+  - {type: person, name: p, hip: [90, 380], face: right, mood: calm, scale: 0.8, hands: {r: [140, 280], l: [150, 300]}, feet: {l: [70, 466], r: [110, 466]}, scarf: red}
+  - {type: line, pts: [[190, 320], [540, 220]], w: 10, col: sky}
+  - {type: line, pts: [[190, 330], [540, 330]], w: 10, col: sky}
+  - {type: line, pts: [[190, 340], [540, 440]], w: 10, col: sky}
+  - {type: grass, at: [500, 200], scale: 0.6, n: 4, gap: 14, h: 30}
+  - {type: grass, at: [500, 312], scale: 0.6, n: 4, gap: 14, h: 30}
+  - {type: grass, at: [500, 424], scale: 0.6, n: 4, gap: 14, h: 30}

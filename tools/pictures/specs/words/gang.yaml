@@ -1,10 +1,15 @@
 id: gang
 kind: word
-chain: 一伙人聚在一起打碎橱窗 → 一伙；帮派
-idea: 几个戴帽子的人凑成一团，旁边一扇窗户玻璃裂了
+chain: 一伙戴同样帽子的人砸橱窗 → 一伙；帮派
+idea: 三个戴同款红帽的人挤在一起，一人扔石头，商店橱窗被砸出裂纹
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: b96_window, at: [460, 280], scale: 1.4}
-  - {type: b96_crack, at: [460, 260], scale: 0.6, ang: 50}
-  - {type: crowd, at: [220, 420], scale: 1.8, n: 4}
-  - {type: orbit, at: [220, 360], rx: 170, ry: 120, a0: 0, a1: 360, col: red}
+  - {type: line, pts: [[380, 120], [560, 120], [560, 400], [380, 400], [380, 120]], w: 6, smooth: false}
+  - {type: wash, pts: [[384, 124], [556, 124], [556, 396], [384, 396]], col: sky, opacity: 0.3}
+  - {type: b96_crack, at: [470, 230], scale: 0.9, ang: 60}
+  - {type: b96_crack, at: [470, 260], scale: 0.7, ang: -30}
+  - {type: stone, at: [450, 240], r: 14}
+  - {type: motion, at: [400, 260], ang: 180, n: 3, len: 30, gap: 12}
+  - {type: person, hip: [100, 362], face: right, mood: angry, hat: red, hands: {l: [80, 410], r: [130, 410]}, feet: {l: [76, 466], r: [126, 466]}}
+  - {type: person, hip: [190, 362], face: right, mood: angry, hat: red, hands: {l: [170, 410], r: [220, 410]}, feet: {l: [166, 466], r: [216, 466]}}
+  - {type: person, hip: [280, 358], lean: 10, face: right, mood: shout, hat: red, hands: {r: [360, 230], l: [250, 410]}, feet: {l: [250, 466], r: [320, 466]}}

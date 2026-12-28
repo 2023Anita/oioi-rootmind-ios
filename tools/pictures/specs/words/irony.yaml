@@ -1,11 +1,11 @@
 id: irony
 kind: word
 chain: 救火的消防站自己着了火 → 结果正好相反 → 反讽；讽刺
-idea: 屋顶挂着水桶标志的消防站正在冒火，旁人哭笑不得
+idea: 门口停着消防车的消防站，屋顶却冒出大火，消防员呆住
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [260, 470], scale: 2.0}
-  - {type: b97_bucket, at: [260, 330], scale: 0.6, level: 0.7}
-  - {type: fire, at: [300, 190], scale: 1.0}
-  - {type: fire, at: [200, 220], scale: 0.7}
-  - {type: person, name: p, hip: [480, 360], face: left, mood: surprise, hands: {l: [440, 240], r: [510, 250]}, feet: {l: [450, 466], r: [510, 466]}, scarf: red}
+  - {type: house, at: [220, 470], scale: 1.4}
+  - {type: fire, at: [220, 300], scale: 1.1}
+  - {type: bell, at: [220, 380], scale: 0.4}
+  - {type: b97_car, at: [430, 420], scale: 1.3, col: red, kind: van}
+  - {type: person, hip: [530, 380], face: left, mood: surprise, scale: 0.7, hands: {l: [500, 320], r: [550, 330]}, feet: {l: [518, 466], r: [542, 466]}, hat: red}

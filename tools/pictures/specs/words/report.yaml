@@ -1,12 +1,14 @@
 id: report
 kind: word
 root: port
-chain: 把消息带回来 → 报告；报道
-idea: 人拿着一张纸跑回来交给坐着的人，红色掉头箭头
+chain: 把消息带回来 → 拿着话筒对镜头报道 → 报告；报道
+idea: 记者拿着话筒对着摄像机讲话，身后河水很低露出河床，手里还有一张写满的稿纸
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
-  - {type: chair, at: [460, 410], flip: true}
-  - {type: person, name: b, hip: [454, 380], face: left, mood: calm, hands: {l: [400, 330]}, feet: {l: [396, 466], r: [380, 466]}, bend: {l_leg: -1, r_leg: -1}}
-  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, lean: 15, hands: {r: [380, 300]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
-  - {type: paper, at: [395, 300], scale: 0.5, lines: 3}
-  - {type: bold_arrow, pts: [[180, 200], [120, 140], [200, 100], [300, 130]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 360], face: right, mood: happy, hands: {r: [360, 290], l: [250, 330]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: b97_mic, at: [372, 290], scale: 0.9, ang: 60}
+  - {type: paper, at: [235, 340], scale: 0.5, lines: 4}
+  - {type: b97_camera, at: [480, 300], scale: 1.4, flip: true}
+  - {type: line, pts: [[480, 330], [450, 466]], w: 4}
+  - {type: line, pts: [[480, 330], [510, 466]], w: 4}
+  - {type: sound, at: [390, 270], ang: 0, span: 40, n: 3, r0: 16, step: 12}

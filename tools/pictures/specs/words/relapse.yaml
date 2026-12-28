@@ -1,11 +1,12 @@
 id: relapse
 kind: word
 root: laps
-chain: 又滑回去 → 好了又犯 → 复发；重犯
-idea: 人爬上坡又顺着滑梯滑回了原点
+chain: 病好下了床 → 又滑回病床 → 复发；重犯
+idea: 中间的人刚病好站起来，一个红色掉头大箭头又把他送回左边的病床，床边体温计升高
 items:
-  - {type: ground, y: 480, x: [40, 560]}
-  - {type: stairs, at: [180, 380], n: 5, step: [40, 40]}
-  - {type: line, pts: [[280, 280], [360, 380], [460, 470]], w: 6, col: red}
-  - {type: person, hip: [420, 420], lean: -50, face: right, mood: sad, hands: {r: [380, 380], l: [370, 390]}, feet: {l: [470, 470], r: [490, 466]}}
-  - {type: bold_arrow, pts: [[520, 400], [540, 300], [400, 220]], width: 10, col: ink}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bed, at: [170, 420], scale: 1.3}
+  - {type: person, name: s, hip: [215, 380], lean: -90, face: right, mood: sad, scale: 0.8, hands: {l: [180, 372], r: [170, 380]}, feet: {l: [100, 384], r: [104, 378]}}
+  - {type: thermometer, at: [80, 300], scale: 0.7, level: 0.9}
+  - {type: person, name: p, hip: [450, 360], face: left, mood: happy, hands: {l: [400, 320], r: [500, 320]}, feet: {l: [430, 466], r: [470, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[440, 220], [380, 140], [260, 150], [220, 280]], width: 22, col: red}

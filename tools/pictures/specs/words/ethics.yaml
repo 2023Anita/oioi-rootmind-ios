@@ -1,11 +1,16 @@
 id: ethics
 kind: word
 root: ethic
-chain: 风俗品性 → 讲做人该怎样的学问 → 伦理；道德规范
-idea: 一本打开的书，上面浮出年轻人扶老人过路的小画
+chain: 做人做事的是非规矩 → 对的走、错的不走 → 伦理；道德规范
+idea: 一块大石板上刻着两栏：左栏帮扶老人画打钩，右栏偷拿钱袋画打叉，医生站在石板前指着
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: person, hip: [200, 360], face: right, mood: happy, hands: {l: [260, 330], r: [270, 320]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, lean: 5}
-  - {type: person, hip: [330, 360], face: right, mood: calm, hands: {l: [380, 400], r: [290, 330]}, feet: {l: [310, 466], r: [350, 466]}, scale: 0.85, lean: 20}
-  - {type: cane, at: [380, 395], to: [395, 466]}
-  - {type: heart, at: [240, 180], r: 20}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[180, 80], [540, 80], [540, 420], [180, 420]], fill: ink, opacity: 0.2}
+  - {type: line, pts: [[360, 100], [360, 400]], w: 3}
+  - {type: person, name: a, hip: [250, 300], face: right, scale: 0.5, mood: happy, hands: {r: [290, 290], l: [240, 300]}, feet: {l: [240, 360], r: [260, 360]}}
+  - {type: person, name: b, hip: [310, 305], face: left, scale: 0.45, beard: true, hands: {l: [290, 290], r: [320, 300]}, feet: {l: [300, 360], r: [320, 360]}}
+  - {type: b96_check, at: [270, 150], scale: 0.6}
+  - {type: hand, at: [420, 280], scale: 0.6, ang: 40, curl: 0.6}
+  - {type: moneybag, at: [480, 300], scale: 0.5}
+  - {type: b96_cross_x, at: [450, 150], scale: 0.6}
+  - {type: person, name: d, hip: [100, 360], face: right, mood: calm, hands: {r: [190, 240], l: [80, 370]}, feet: {l: [70, 466], r: [130, 466]}, scarf: red}

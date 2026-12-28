@@ -1,11 +1,13 @@
 id: behavior
 kind: word
-chain: 动物平时怎么做 → 行为；举止
-idea: 研究者躲在树后用望远镜观察一群动物怎么互相梳毛
+chain: 躲在树丛后观察狼群怎么互动 → 行为
+idea: 科学家躲在灌木后举着望远镜，看远处两只狼在嬉戏、一只在嚎叫
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40], [420, 120]]}
-  - {type: telescope, at: [200, 390]}
-  - {type: person, name: p, hip: [110, 356], face: right, mood: think, hands: {r: [170, 350]}, feet: {l: [88, 466], r: [132, 466]}, scarf: red}
-  - {type: ox, at: [380, 410], scale: 0.8}
-  - {type: ox, at: [480, 410], scale: 0.7, flip: true}
-  - {type: heart, at: [430, 330], r: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: s, hip: [130, 370], face: right, mood: think, hands: {r: [200, 290], l: [185, 300]}, feet: {l: [110, 466], r: [155, 466]}, scarf: red}
+  - {type: telescope, at: [215, 285], scale: 0.6, ang: -10}
+  - {type: b96_bush, at: [200, 430], scale: 1.0}
+  - {type: wolf, at: [400, 420], scale: 1.0}
+  - {type: wolf, at: [500, 440], scale: 0.8, flip: true}
+  - {type: sound, at: [470, 360], ang: -60, n: 2}
+  - {type: sight, from: [240, 280], to: [450, 420], spread: 30, opacity: 0.16}

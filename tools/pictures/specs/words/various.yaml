@@ -1,12 +1,17 @@
 id: various
 kind: word
 root: var
-chain: 变化出很多样子 → 各种各样的
-idea: 鸟窝用草、泥、树枝和羽毛各种材料搭成
+chain: 草、泥、羽毛都拿来用 → 各种各样的
+idea: 大鸟窝居中，四周的干草、泥团、羽毛、小树枝都用虚线箭头飞进窝里，小鸟站在窝边
 items:
-  - {type: bowl, at: [300, 330], scale: 2.0}
-  - {type: grass, at: [180, 300], n: 3, gap: 20, h: 30}
-  - {type: log, at: [300, 300], scale: 0.4}
-  - {type: stone, at: [380, 300], r: 14}
-  - {type: pen, at: [420, 280], scale: 0.6, ang: 60}
-  - {type: egg, at: [280, 280], scale: 0.4}
+  - {type: bowl, at: [300, 360], scale: 2.4, food: false, col: gold}
+  - {type: grass, at: [210, 350], n: 6, gap: 30, h: 30, col: gold}
+  - {type: b97_feather, at: [100, 160], scale: 0.9}
+  - {type: grass, at: [440, 140], n: 3, gap: 14, h: 50, col: gold}
+  - {type: stone, at: [100, 440], r: 26, col: gold}
+  - {type: log, at: [490, 450], scale: 0.6}
+  - {type: dashes, pts: [[140, 190], [220, 260]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[450, 190], [380, 260]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[140, 420], [200, 380]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[440, 430], [400, 390]], w: 3, col: red, head: 14}
+  - {type: bird, at: [300, 200], scale: 1.4}

@@ -1,10 +1,13 @@
 id: participate
 kind: word
 root: cept
-chain: 去拿一份 → 加入其中 → 参加
-idea: 一圈人手拉手，红围巾的人从外面走进圈子
+chain: 去拿一份 → 走进圈子里 → 参加
+idea: 一圈人手拉手，红围巾的人迈步走进圈子的缺口，红箭头向里
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: crowd, at: [330, 440], scale: 1.12, n: 4, rows: 1}
-  - {type: person, name: p, hip: [110, 358], lean: 10, face: right, mood: calm, hands: {r: [180, 330]}, feet: {l: [84, 466], r: [136, 466]}, scarf: red}
-  - {type: bold_arrow, pts: [[150, 220], [280, 300]], width: 14, col: red}
+  - {type: orbit, at: [360, 400], rx: 160, ry: 50, col: red}
+  - {type: person, name: a, hip: [260, 360], face: front, mood: happy, scale: 0.85, hands: {l: [220, 360], r: [300, 360]}, feet: {l: [250, 450], r: [270, 450]}}
+  - {type: person, name: b, hip: [360, 340], face: front, mood: happy, scale: 0.85, hands: {l: [320, 350], r: [400, 350]}, feet: {l: [350, 430], r: [370, 430]}}
+  - {type: person, name: c, hip: [460, 360], face: front, mood: happy, scale: 0.85, hands: {l: [420, 360], r: [500, 360]}, feet: {l: [450, 450], r: [470, 450]}}
+  - {type: person, name: p, hip: [110, 360], lean: 15, face: right, mood: happy, hands: {r: [200, 350], l: [80, 330]}, feet: {l: [80, 466], r: [150, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[80, 200], [170, 190], [250, 240]], width: 18, col: red}

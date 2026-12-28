@@ -1,14 +1,15 @@
 id: physicist
 kind: word
 root: phys
-chain: 研究自然的人 → 物理学家
-idea: 人看着苹果下落和一颗球绕圈的轨道，思考泡里是齿轮
+chain: 研究自然的人 → 看苹果落下想引力 → 物理学家
+idea: 人坐在苹果树下，一个苹果正落下，他的想法泡里画着行星绕转的轨道
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
-  - {type: person, name: p, hip: [160, 364], face: right, mood: think, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
-  - {type: ball, at: [330, 180], r: 14, col: red}
-  - {type: arrow, pts: [[330, 200], [330, 300]], col: red, w: 5}
-  - {type: orbit, at: [450, 300], rx: 80, ry: 50, a0: 0, a1: 320, col: ink}
-  - {type: ball, at: [450, 300], r: 20, col: gold}
-  - {type: ball, at: [530, 300], r: 8, col: red}
-  - {type: gear, at: [160, 100], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [190, 300], scale: 1.8, fruit: [[-24, -40], [20, -26], [-6, -56]]}
+  - {type: person, name: p, hip: [250, 420], face: right, mood: think, hands: {r: [300, 380], l: [230, 430]}, feet: {l: [330, 466], r: [340, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: ball, at: [270, 300], r: 12, col: red}
+  - {type: dashes, pts: [[270, 316], [270, 360]], w: 3, head: 10, col: red}
+  - {type: bubble, at: [450, 160], rx: 100, ry: 70, kind: thought, tail: [330, 300]}
+  - {type: orbit, at: [450, 160], rx: 70, ry: 30, col: ink}
+  - {type: ball, at: [450, 160], r: 16, col: gold}
+  - {type: ball, at: [517, 165], r: 8, col: sky}

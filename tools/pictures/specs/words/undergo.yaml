@@ -1,11 +1,14 @@
 id: undergo
 kind: word
 root: go
-chain: 从下面走过 → 硬着头皮挺过 → 经历；接受
-idea: 人顶着大雨从乌云底下走过，前面雨停出了太阳
+chain: 躺上手术台挺过一次次手术 → 经历；接受治疗
+idea: 左边病人躺在手术灯下的手术台上，医生站旁边；红箭头指向右边同一个人拄拐重新走路
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 45]]}
-  - {type: cloud, at: [230, 110], scale: 1.6, dark: true, rain: true}
-  - {type: person, hip: [250, 360], face: right, mood: strain, hands: {l: [216, 400], r: [284, 400]}, feet: {l: [220, 466], r: [280, 466]}, scarf: red, lean: 10}
-  - {type: sun, at: [490, 130], scale: 0.9}
-  - {type: bold_arrow, pts: [[150, 400], [300, 380], [450, 400]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 110], [470, 40]]}
+  - {type: bed, at: [170, 440], scale: 1.1}
+  - {type: person, name: p, hip: [170, 400], lean: 90, face: right, mood: sleep, scale: 0.9, hands: {r: [130, 400], l: [120, 404]}, feet: {l: [260, 400], r: [266, 404]}, scarf: red}
+  - {type: b98_spotlight, at: [170, 120], to: [170, 390], spread: 90}
+  - {type: person, name: d, hip: [100, 300], face: right, mood: calm, scale: 0.8, hands: {r: [140, 340], l: [80, 330]}, feet: {l: [90, 380], r: [110, 380]}, hat: sky}
+  - {type: bold_arrow, pts: [[300, 280], [370, 280]], width: 20, col: red}
+  - {type: person, name: q, hip: [470, 360], face: right, mood: happy, hands: {r: [520, 380], l: [450, 400]}, feet: {l: [440, 466], r: [500, 466]}, scarf: red}
+  - {type: cane, at: [520, 380], to: [530, 466]}

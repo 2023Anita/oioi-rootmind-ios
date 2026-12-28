@@ -1,11 +1,17 @@
 id: indictment
 kind: word
 root: dict
-chain: 宣说进去的罪状 → 起诉书；控告
-idea: 一张盖印的状纸，一根手指指着被告
+chain: 当众说出罪状 → 一长卷控告 → 起诉书；控告
+idea: 一人展开一条拖到地上的长卷宣读并指着对面低头的人，背景法槌
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: paper, at: [170, 280], scale: 1.6, seal: true, lines: 5}
-  - {type: hand, at: [330, 220], scale: 0.9, ang: 90}
-  - {type: bold_arrow, pts: [[380, 220], [440, 260]], width: 12, col: red}
-  - {type: person, name: p, hip: [480, 375], face: left, mood: sad, scale: 0.85, feet: {l: [458, 466], r: [502, 466]}}
+  - {type: person, hip: [160, 358], face: right, mood: shout, hands: {r: [240, 250], l: [210, 270]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: poly, pts: [[210, 250], [260, 250], [280, 460], [230, 466]], fill: paper}
+  - {type: line, pts: [[225, 290], [255, 290]], w: 2}
+  - {type: line, pts: [[228, 330], [262, 330]], w: 2}
+  - {type: line, pts: [[230, 370], [266, 370]], w: 2}
+  - {type: line, pts: [[232, 410], [270, 410]], w: 2}
+  - {type: sound, at: [200, 200], ang: -20, n: 3}
+  - {type: person, hip: [450, 364], look: 25, face: left, mood: sad, hands: {l: [430, 420], r: [470, 420]}, feet: {l: [426, 466], r: [474, 466]}}
+  - {type: bold_arrow, pts: [[300, 230], [400, 250]], width: 10, col: red}
+  - {type: gavel, at: [500, 120], scale: 0.6}

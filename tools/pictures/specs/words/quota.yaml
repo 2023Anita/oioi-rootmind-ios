@@ -1,13 +1,17 @@
 id: quota
 kind: word
 root: quot
-chain: 份额 → 每人一份定量 → 配额；限额
-idea: 三只碗里各放着一样多的石子，一只手正往里分
+chain: 每条船一份定量 → 满线就停 → 配额；限额
+idea: 三只鱼筐都装到同一条红虚线就停，多出来的鱼被红叉挡住
 items:
-  - {type: ground, y: 430, x: [40, 560], shadows: []}
-  - {type: bowl, at: [150, 400], scale: 0.9, food: true}
-  - {type: bowl, at: [300, 400], scale: 0.9, food: true}
-  - {type: bowl, at: [450, 400], scale: 0.9}
-  - {type: hand, at: [450, 230], ang: 180}
-  - {type: ball, at: [450, 320], r: 12, col: gold}
-  - {type: dashes, pts: [[450, 300], [450, 370]], w: 3, col: red, head: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_bucket, at: [140, 400], scale: 1.6}
+  - {type: b97_bucket, at: [300, 400], scale: 1.6}
+  - {type: b97_bucket, at: [460, 400], scale: 1.6}
+  - {type: fish, at: [140, 355], scale: 0.4}
+  - {type: fish, at: [300, 355], scale: 0.4}
+  - {type: fish, at: [460, 355], scale: 0.4}
+  - {type: dashes, pts: [[60, 345], [540, 345]], w: 4, col: red}
+  - {type: fish, at: [460, 220], scale: 0.5}
+  - {type: b96_cross_x, at: [460, 220], scale: 1.4}
+  - {type: hand, at: [140, 200], scale: 1.0, ang: 0}

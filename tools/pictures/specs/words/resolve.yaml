@@ -1,11 +1,13 @@
 id: resolve
 kind: word
 root: solv
-chain: 彻底解开 → 下定决心 → 解决；决心
-idea: 人握紧拳头，把一面旗稳稳插在脚下，缠着的绳结已散开在地上
+chain: 一团死结 → 彻底解开拉直 → 解决；决心
+idea: 左边一团乱麻似的死结，两只手把它解开，右边变成一根拉直的绳子，红箭头从左到右
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
-  - {type: person, name: p, hip: [220, 364], face: right, mood: angry, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [300, 300], l: [180, 250]}, scarf: red}
-  - {type: flag, at: [320, 300]}
-  - {type: line, pts: [[380, 460], [430, 440], [470, 462], [520, 440]], w: 5, col: gold}
-  - {type: effort, at: [320, 400], r: 30, angles: [-160, -20], len: 12, col: ink}
+  - {type: thread, pts: [[60, 260], [120, 200], [160, 280], [100, 320], [80, 240], [160, 220], [190, 300], [120, 330], [70, 290], [140, 250], [210, 260]], col: red}
+  - {type: knot, at: [130, 270], scale: 1.2, col: red}
+  - {type: bold_arrow, pts: [[230, 270], [290, 270], [340, 270]], width: 20, col: red}
+  - {type: rope, pts: [[360, 380], [560, 380]], thick: 7, col: red}
+  - {type: hand, at: [360, 420], scale: 0.8, ang: -20, curl: 0.6}
+  - {type: hand, at: [540, 420], scale: 0.8, ang: 20, flip: true, curl: 0.6}
+  - {type: b96_check, at: [460, 290], scale: 0.7}

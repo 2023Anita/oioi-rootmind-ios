@@ -1,10 +1,10 @@
 id: brow
 kind: word
-chain: 站上山坡的顶 → 坡顶；额头；眉
-idea: 人站在山坡最高处，下望山谷
+chain: 眼睛上方的额头和眉毛；山的顶端也叫 brow → 额头；眉；坡顶
+idea: 一张大侧脸，眉毛和额头被红色圈出加粗；右下角小人站在山坡顶上
 items:
-  - {type: poly, pts: [[40, 300], [200, 280], [320, 330], [400, 460], [560, 540], [40, 540]], fill: sage, opacity: 0.35}
-  - {type: person, name: p, hip: [220, 199], face: right, mood: surprise, scale: 0.8, feet: {l: [202.4, 284], r: [237.6, 284]}, scarf: red, look: 30}
-  - {type: house, at: [480, 520], scale: 0.5}
-  - {type: tree, at: [400, 500], scale: 0.4}
-  - {type: dashes, pts: [[260, 260], [440, 440]], w: 3, head: 12}
+  - {type: profile_head, at: [250, 300], scale: 2.0}
+  - {type: line, pts: [[300, 230], [330, 222], [355, 228]], w: 12}
+  - {type: dashes, pts: [[280, 160], [360, 150], [390, 220], [330, 250], [280, 240], [270, 190], [280, 160]], col: red, w: 5}
+  - {type: poly, pts: [[400, 540], [480, 440], [560, 540]], fill: sage}
+  - {type: person, hip: [480, 410], face: right, scale: 0.3, mood: happy, feet: {l: [475, 442], r: [485, 442]}, scarf: red}

@@ -1,11 +1,12 @@
 id: heir
 kind: word
 root: hered
-chain: 继承人 → 接位的人
-idea: 一只手把王冠戴到年轻人头上
+chain: 老国王把王冠交下去 → 接位的人 → 继承人
+idea: 拄拐的老国王双手把王冠递给年轻人，年轻人伸手接住
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [266, 400], r: [334, 400]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
-  - {type: crown, at: '@p.head+[0,-60]', scale: 0.8}
-  - {type: hand, at: [300, 120], scale: 0.9, ang: 180}
-  - {type: dashes, pts: ['@p.head+[0,-40]', '@p.head+[0,-24]'], w: 3, head: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [180, 364], lean: 10, face: right, mood: happy, beard: true, hands: {r: [290, 250], l: [130, 400]}, feet: {l: [150, 466], r: [210, 466]}}
+  - {type: cane, at: [130, 400], to: [120, 466]}
+  - {type: crown, at: [310, 230], scale: 0.7}
+  - {type: person, hip: [430, 358], face: left, mood: happy, hands: {l: [330, 240], r: [460, 410]}, feet: {l: [400, 466], r: [460, 466]}, scarf: red}
+  - {type: arrow, pts: [[260, 180], [360, 180]], col: red}

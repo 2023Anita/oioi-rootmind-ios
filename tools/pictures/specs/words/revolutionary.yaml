@@ -1,12 +1,11 @@
 id: revolutionary
 kind: word
 root: volv
-chain: 掀起天翻地覆的 → 革命的
-idea: 一台冒着蒸汽的火车头把旧马车甩在后面
+chain: 手推车一下变成蒸汽火车 → 革命性的
+idea: 左边一辆小手推车，红色大箭头指向右边冒着蒸汽的大火车头，周围放光芒
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: cart_wagon, at: [380, 400], scale: 1.6}
-  - {type: cloud, at: [300, 230], scale: 0.8}
-  - {type: gear, at: [460, 230], scale: 0.6}
-  - {type: cart_wagon, at: [100, 420], scale: 0.6}
-  - {type: bold_arrow, pts: [[250, 150], [500, 150]], width: 20, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart, at: [80, 410], size: [80, 50], col: gold}
+  - {type: bold_arrow, pts: [[200, 400], [250, 390], [290, 400]], width: 20, col: red}
+  - {type: b107_train, at: [420, 420], scale: 1.4}
+  - {type: effort, at: [420, 340], r: 150, angles: [-160, -120, -60, -20], len: 22, col: gold}

@@ -1,9 +1,12 @@
 id: enhance
 kind: word
-chain: 往上加一格，变得更强 → 提高；增强
-idea: 人在跑步后，头顶大脑旁边的电池格子多亮了几格
+chain: 天天锻炼 → 小小的脑子变得又大又亮 → 提高；增强
+idea: 人举着哑铃锻炼，头上方一个小脑子经红色上升箭头变成大一圈、发光的脑子
 items:
-  - {type: brain, at: [300, 300], scale: 2.0}
-  - {type: bold_arrow, pts: [[460, 420], [460, 160]], width: 20, col: red}
-  - {type: bold_arrow, pts: [[140, 420], [140, 160]], width: 20, col: red}
-  - {type: star, at: [300, 140], r: 20, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: strain, hands: {r: [190, 260], l: [110, 260]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: barbell, at: [150, 250], scale: 0.7}
+  - {type: brain, at: [320, 320], scale: 0.5}
+  - {type: bold_arrow, pts: [[350, 280], [400, 230], [420, 200]], width: 14, col: red}
+  - {type: brain, at: [460, 150], scale: 1.0}
+  - {type: effort, at: [460, 150], r: 70, angles: [-150, -90, -30, 0, 180], len: 16, col: gold}

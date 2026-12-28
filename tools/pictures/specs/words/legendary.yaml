@@ -1,13 +1,16 @@
 id: legendary
 kind: word
 root: lect
-chain: 传说里的 → 了不起 → 传奇的
-idea: 高台上一座戴王冠的英雄雕像，台下人仰头看，四周星星
+chain: 人人都要读的故事 → 围着火讲他的事迹 → 传奇的
+idea: 一群人围着篝火听讲，故事泡里是一位戴王冠持剑站在岛上的国王
 items:
-  - {type: ground, y: 480, x: [40, 560], shadows: []}
-  - {type: box, at: [220, 340], size: [160, 140], depth: 16, faces: {front: gold, top: gold}}
-  - {type: person, hip: [300, 234], face: front, mood: happy, hands: {l: [250, 280], r: [360, 160]}, feet: {l: [285, 340], r: [315, 340]}, head_wash: gold}
-  - {type: crown, at: [300, 90], scale: 0.6}
-  - {type: crowd, at: [110, 460], scale: 1.2, n: 2, rows: 1}
-  - {type: star, at: [450, 120], r: 18, col: gold}
-  - {type: star, at: [150, 160], r: 14, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fire, at: [300, 430], scale: 0.7, logs: true}
+  - {type: person, hip: [160, 420], face: right, mood: shout, scale: 0.7, hands: {r: [200, 360]}, feet: {l: [180, 466], r: [196, 466]}, bend: {l_leg: 1, r_leg: 1}, beard: true}
+  - {type: person, hip: [430, 420], face: left, mood: surprise, scale: 0.6, feet: {l: [400, 466], r: [416, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: person, hip: [500, 420], face: left, mood: surprise, scale: 0.6, feet: {l: [470, 466], r: [486, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bubble, at: [300, 170], rx: 140, ry: 110, kind: thought, tail: [200, 330], fill: paper}
+  - {type: island, at: [300, 230], scale: 0.9}
+  - {type: crown, at: [300, 100], scale: 0.4}
+  - {type: person, hip: [300, 180], face: front, mood: happy, scale: 0.45, hands: {r: [340, 140]}, feet: {l: [290, 216], r: [310, 216]}}
+  - {type: sword, at: [346, 140], scale: 0.5, ang: -45}

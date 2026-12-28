@@ -1,12 +1,14 @@
 id: interactive
 kind: word
 root: act
-chain: 你做一下它回一下 → 互动的
-idea: 人用手指点平板，平板立刻亮出星星回应
+chain: 你按一下，它回一下 → 相互作用的 → 互动的
+idea: 孩子用手按展品屏幕，屏幕立刻亮起星星回应，一来一回两个大箭头
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [300, 300]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
-  - {type: tablet, at: [360, 300], scale: 1.4}
-  - {type: star, at: [360, 300], r: 22, col: gold}
-  - {type: arrow, pts: [[250, 220], [330, 220]], col: red, w: 5}
-  - {type: arrow, pts: [[400, 200], [320, 160]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 380], face: right, mood: happy, scale: 0.9, hands: {r: [300, 300], l: [120, 420]}, feet: {l: [130, 466], r: [170, 466]}, scarf: red}
+  - {type: b96_screen, at: [420, 300], scale: 1.8, content: none}
+  - {type: line, pts: [[420, 380], [420, 470]], w: 6}
+  - {type: star, at: [420, 290], r: 40, col: gold, sparkle: true}
+  - {type: hand, at: [312, 296], scale: 0.6, ang: 80, sleeve: false}
+  - {type: bold_arrow, pts: [[220, 170], [300, 140], [380, 160]], width: 18, col: red}
+  - {type: bold_arrow, pts: [[380, 210], [300, 230], [230, 220]], width: 18, col: red}

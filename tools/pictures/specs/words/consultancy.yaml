@@ -1,10 +1,13 @@
 id: consultancy
 kind: word
-chain: 专门给别人出主意的公司 → 咨询公司；顾问工作
-idea: 顾问指着图表给小店老板讲，头上亮着灯泡
+chain: 专门卖主意的公司 → 咨询公司；顾问工作
+idea: 一间小办公室楼顶挂着一个大灯泡招牌，提着公文包的老板们排队进门请教
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: board, at: [300, 230]}
-  - {type: person, name: p, hip: [160, 360], face: right, mood: happy, hands: {r: [240, 220]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red}
-  - {type: person, name: a, hip: [450, 360], face: left, mood: think, feet: {l: [472.0, 466], r: [428.0, 466]}, scarf: gold, hat: red}
-  - {type: bulb, at: [160, 90], scale: 0.5}
+  - {type: house, at: [400, 468], scale: 1.6}
+  - {type: bulb, at: [400, 120], scale: 1.0, true: true}
+  - {type: person, name: a, hip: [240, 370], face: right, mood: think, scale: 0.8, hat: ink, hands: {r: [270, 410]}, feet: {l: [225, 466], r: [255, 466]}}
+  - {type: b98_suitcase, at: [275, 430], scale: 0.3}
+  - {type: person, name: b, hip: [140, 370], face: right, mood: think, scale: 0.8, hat: ink, hands: {r: [170, 410]}, feet: {l: [125, 466], r: [155, 466]}}
+  - {type: b98_suitcase, at: [175, 430], scale: 0.3}
+  - {type: person, name: c, hip: [60, 380], face: right, mood: calm, scale: 0.7, hat: ink, feet: {l: [50, 466], r: [70, 466]}}

@@ -1,14 +1,14 @@
 id: hormone
 kind: word
-chain: 身体里传信的化学小信使 → 激素
-idea: 头部的腺体放出小信封，顺着血管送到身体各处
+chain: 体内的化学小信使随血液去传令 → 激素
+idea: 人体轮廓里，脑下一个小腺体发出带封口的小信封，沿红色血管跑向手臂和肚子
 items:
-  - {type: ground, y: 480, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 380], scale: 1.0, face: front, mood: calm, hands: {l: [230, 400], r: [370, 400]}, feet: {l: [270, 476], r: [330, 476]}}
-  - {type: ball, at: [300, 250], r: 8, col: red}
-  - {type: dashes, pts: [[300, 260], [200, 200], [120, 300]], w: 3, col: red, head: 10}
-  - {type: dashes, pts: [[300, 260], [420, 200], [480, 320]], w: 3, col: red, head: 10}
-  - {type: envelope, at: [150, 180], scale: 0.35}
-  - {type: envelope, at: [450, 180], scale: 0.35}
-  - {type: heart_organ, at: [110, 360], scale: 0.4}
-  - {type: bone, at: [490, 380], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [300, 300], scale: 1.45, face: front, mood: calm, hands: {l: [430, 330], r: [170, 330]}, feet: {l: [250, 466], r: [350, 466]}}
+  - {type: ball, at: [300, 100], r: 12, col: red}
+  - {type: dashes, pts: [[300, 110], [300, 200], [380, 260], [420, 320]], col: red, head: true}
+  - {type: dashes, pts: [[300, 200], [300, 260]], col: red, head: true}
+  - {type: envelope, at: [360, 230], scale: 0.3}
+  - {type: envelope, at: [300, 250], scale: 0.3}
+  - {type: envelope, at: [410, 300], scale: 0.3}
+  - {type: sound, at: [300, 80], ang: -90, n: 2}

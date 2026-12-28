@@ -1,9 +1,18 @@
 id: mingle
 kind: word
-chain: 混到一起 → 你中有我、我中有你 → 混合；交往
-idea: 红、蓝两群人走到一块，穿插着站成一团聊天
+chain: 端着杯子混在一起聊 → 混合；交往
+idea: 红围巾和蓝围巾的两拨客人端着杯子互相穿插、两两聊天
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: crowd, at: [300, 450], scale: 1.5, n: 7, rows: 2, gap: 56, cols: [red, sky, red, sky, red, sky, red]}
-  - {type: bubble, at: [200, 150], rx: 46, ry: 32, kind: speech, tail: [240, 220], fill: gold, dots: [[190, 150], [210, 150]]}
-  - {type: bubble, at: [410, 140], rx: 46, ry: 32, kind: speech, tail: [370, 210], fill: sky, dots: [[400, 140], [420, 140]]}
+  - {type: person, hip: [90, 380], face: right, mood: happy, scale: 0.8, hands: {r: [130, 320]}, feet: {l: [76, 466], r: [104, 466]}, scarf: red}
+  - {type: person, hip: [190, 380], face: left, mood: happy, scale: 0.8, hands: {l: [150, 320]}, feet: {l: [176, 466], r: [204, 466]}, scarf: sky}
+  - {type: person, hip: [300, 380], face: right, mood: happy, scale: 0.8, hands: {r: [340, 320]}, feet: {l: [286, 466], r: [314, 466]}, scarf: sky}
+  - {type: person, hip: [400, 380], face: left, mood: happy, scale: 0.8, hands: {l: [360, 320]}, feet: {l: [386, 466], r: [414, 466]}, scarf: red}
+  - {type: person, hip: [510, 380], face: left, mood: happy, scale: 0.8, hands: {l: [470, 320]}, feet: {l: [496, 466], r: [524, 466]}, scarf: red}
+  - {type: b98_drink_glass, at: [132, 310], scale: 0.35, level: 0.6}
+  - {type: b98_drink_glass, at: [148, 310], scale: 0.35, level: 0.6}
+  - {type: b98_drink_glass, at: [342, 310], scale: 0.35, level: 0.6}
+  - {type: b98_drink_glass, at: [358, 310], scale: 0.35, level: 0.6}
+  - {type: bubble, at: [140, 200], rx: 40, ry: 26, kind: speech, tail: [130, 230], fill: paper, dots: [[125, 200], [140, 200], [155, 200]]}
+  - {type: bubble, at: [350, 200], rx: 40, ry: 26, kind: speech, tail: [360, 230], fill: paper, dots: [[335, 200], [350, 200], [365, 200]]}
+  - {type: dashes, pts: [[80, 130], [200, 100], [320, 130], [440, 100], [540, 130]], w: 3, col: red}

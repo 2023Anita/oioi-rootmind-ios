@@ -1,13 +1,15 @@
 id: interest
 kind: word
 root: ess
-chain: 处在其间 → 事情和我有关 → 兴趣；利息
-idea: 中间的人捧着闪亮的书，两边的人都探身凑过来看
+chain: 钱存在中间生出一份 → 和我有关 → 利息；兴趣
+idea: 人把一摞硬币存进银行，取出时多了一枚红色硬币，眼睛发亮
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: person, hip: [130, 360], face: right, mood: happy, hands: {l: [200, 330], r: [210, 320]}, feet: {l: [100, 466], r: [160, 466]}, lean: 25}
-  - {type: person, hip: [470, 360], face: left, mood: happy, hands: {l: [390, 320], r: [400, 330]}, feet: {l: [440, 466], r: [500, 466]}, lean: 25}
-  - {type: person, hip: [300, 360], face: front, mood: happy, hands: {l: [270, 330], r: [330, 330]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
-  - {type: book, at: [300, 330], scale: 0.8}
-  - {type: star, at: [260, 250], r: 12, col: gold}
-  - {type: star, at: [340, 250], r: 12, col: gold}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40]]}
+  - {type: temple, at: [300, 300], scale: 1.3}
+  - {type: coin, at: [120, 430], scale: 0.7, stack: 3}
+  - {type: bold_arrow, pts: [[160, 400], [220, 380]], width: 16, col: ink}
+  - {type: coin, at: [470, 430], scale: 0.7, stack: 3}
+  - {type: coin, at: [470, 362], scale: 0.7, col: red}
+  - {type: bold_arrow, pts: [[380, 380], [430, 400]], width: 16, col: ink}
+  - {type: star, at: [520, 330], r: 14, sparkle: true}
+  - {type: bold_arrow, pts: [[470, 330], [470, 250]], width: 16, col: red}

@@ -1,12 +1,14 @@
 id: transport
 kind: word
 root: port
-chain: 拿着越过去 → 运输
-idea: 人推着装满箱子的小车走过一座桥
+chain: 卡车把货从这边拉到那边 → 运输
+idea: 一辆满载箱子的货车从左边工厂开往右边城市，红色长箭头
 items:
-  - {type: bridge, at: [300, 400], scale: 2.4}
-  - {type: cart, at: [320, 320], size: [130, 70], col: gold}
-  - {type: box, at: [280, 270], size: [50, 40], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
-  - {type: box, at: [340, 270], size: [50, 40], depth: 12, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
-  - {type: person, name: p, hip: [190, 287], face: right, mood: strain, scale: 0.8, lean: 20, hands: {r: [255, 320]}, feet: {l: [172, 368], r: [208, 368]}, scarf: red}
-  - {type: arrow, pts: [[180, 150], [440, 150]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [90, 380], scale: 0.8}
+  - {type: city, at: [510, 380], scale: 0.8}
+  - {type: b97_car, at: [300, 430], scale: 1.4, kind: pickup, col: red}
+  - {type: box, at: [212, 360], size: [40, 34], depth: 12, dang: -30}
+  - {type: box, at: [250, 360], size: [40, 34], depth: 12, dang: -30}
+  - {type: motion, at: [180, 420], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: bold_arrow, pts: [[160, 220], [300, 200], [440, 220]], width: 20, col: red}

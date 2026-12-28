@@ -1,11 +1,14 @@
 id: legacy
 kind: word
 root: leg
-chain: 委托留下来的 → 前人留给后人的 → 遗产
-idea: 爷爷当年种的大树枝繁叶茂，孩子坐在树下乘凉，旁边靠着爷爷的拐杖
+chain: 托付留下来 → 老人把家传宝箱交给孙子 → 遗产
+idea: 拄拐杖的白胡子老人把一个宝箱交到孩子手里，沙漏在旁
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: tree, at: [300, 260], scale: 2.6}
-  - {type: person, hip: [200, 420], face: right, mood: happy, hands: {r: [240, 400], l: [180, 420]}, feet: {l: [250, 466], r: [262, 466]}, scarf: red, scale: 0.7, bend: {l_leg: 1, r_leg: 1}}
-  - {type: cane, at: [400, 360], to: [430, 466]}
-  - {type: scroll, at: [440, 450], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: o, hip: [180, 370], lean: 10, face: right, mood: happy, hands: {r: [270, 340], l: [140, 380]}, feet: {l: [160, 466], r: [200, 466]}, beard: true}
+  - {type: cane, at: [140, 380], to: [130, 466]}
+  - {type: box, at: [250, 310], size: [70, 50], depth: 20, faces: {front: gold, top: gold, side: gold}}
+  - {type: coin, at: [285, 300], scale: 0.3}
+  - {type: person, name: c, hip: [390, 400], face: left, mood: happy, scale: 0.7, hands: {l: [330, 350], r: [340, 360]}, feet: {l: [376, 466], r: [404, 466]}, scarf: red}
+  - {type: hourglass, at: [480, 170], scale: 0.7}
+  - {type: dashes, pts: [[180, 200], [300, 160], [390, 230]], w: 3, head: 14, col: red}

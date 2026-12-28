@@ -1,13 +1,16 @@
 id: environmental
 kind: word
-chain: 关于周围自然的 → 环境的
-idea: 一条新路要把森林劈成两半，环保人士举起牌子护着小树
+chain: 新路把森林劈成两半 → 动物被隔开 → 环境的
+idea: 一片森林被一条灰色公路从中间切开，路一边的鹿望着对面，前面的人举着画了树叶的牌子
 items:
-  - {type: tree, at: [120, 380], scale: 0.8}
-  - {type: tree, at: [470, 380], scale: 0.8}
-  - {type: tree, at: [540, 400], scale: 0.5}
-  - {type: path, near: [220, 380, 470], far: [300, 220]}
-  - {type: person, name: p, hip: [390, 356], face: right, mood: shout, hands: {r: [430, 200]}, feet: {l: [368, 466], r: [412, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: line, pts: [[430, 200], [430, 300]], w: 4}
-  - {type: poly, pts: [[400, 150], [470, 150], [470, 210], [400, 210]], fill: sage, opacity: 0.7}
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: poly, pts: [[260, 120], [340, 120], [400, 470], [200, 470]], fill: ink, opacity: 0.35}
+  - {type: dashes, pts: [[300, 130], [300, 460]], w: 4, col: paper}
+  - {type: b96_pine, at: [90, 230], scale: 0.9}
+  - {type: b96_pine, at: [170, 240], scale: 0.8}
+  - {type: b96_pine, at: [430, 230], scale: 0.9}
+  - {type: b96_pine, at: [510, 240], scale: 0.8}
+  - {type: b98_deer, at: [130, 360], scale: 0.7}
+  - {type: b98_deer, at: [470, 360], scale: 0.7, flip: true}
+  - {type: line, pts: [[540, 470], [540, 380]], w: 5}
+  - {type: b98_leaf, at: [540, 360], scale: 0.6, col: sage}
+  - {type: b96_cross_x, at: [300, 300], scale: 0.4}

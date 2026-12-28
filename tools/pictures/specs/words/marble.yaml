@@ -1,13 +1,15 @@
 id: marble
 kind: word
-chain: 带灰色花纹的白石头 → 大理石；弹珠
-idea: 一大块带灰色纹路的白石块，凿子刚凿下一角，旁边滚着几颗玻璃弹珠
+chain: 带灰纹的白石头 → 雕成雕像；滚的玻璃球 → 大理石；弹珠
+idea: 一块带灰色花纹的白石，雕刻家拿锤凿着，旁边地上三颗弹珠
 items:
-  - {type: poly, pts: [[120, 200], [380, 180], [420, 420], [140, 440]], fill: paper}
-  - {type: line, pts: [[120, 200], [380, 180], [420, 420], [140, 440], [120, 200]], w: 5, smooth: false}
-  - {type: line, pts: [[160, 260], [240, 300], [300, 280], [380, 330]], w: 3, col: sky}
-  - {type: line, pts: [[150, 360], [220, 350], [280, 390]], w: 3, col: sky}
-  - {type: nail, at: [400, 160], scale: 0.9, ang: -40}
-  - {type: ball, at: [460, 450], r: 16, col: red}
-  - {type: ball, at: [500, 430], r: 14, col: sky}
-  - {type: ball, at: [530, 460], r: 12, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [250, 220], size: [160, 250], depth: 40, faces: {front: paper, top: paper, side: paper}}
+  - {type: line, pts: [[260, 260], [310, 300], [300, 360], [360, 420]], w: 2}
+  - {type: line, pts: [[330, 230], [370, 290], [400, 300]], w: 2}
+  - {type: profile_head, at: [330, 280], scale: 0.6}
+  - {type: person, name: p, hip: [140, 370], face: right, mood: think, hands: {r: [240, 300], l: [230, 320]}, feet: {l: [120, 466], r: [160, 466]}, scarf: red}
+  - {type: hammer, at: [230, 280], scale: 0.5}
+  - {type: ball, at: [470, 455], r: 12, col: sky}
+  - {type: ball, at: [505, 455], r: 12, col: red}
+  - {type: ball, at: [540, 455], r: 12, col: gold}

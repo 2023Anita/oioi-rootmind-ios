@@ -1,11 +1,16 @@
 id: employment
 kind: word
 root: plic
-chain: 卷入工作 → 就业；雇用
-idea: 人顺着红箭头走进工厂大门，身后的“待业”长椅空了
+chain: 原来闲坐的人 → 新厂开张都有了活干 → 就业；雇用
+idea: 左边长椅空了，红箭头指向右边新工厂里一排正在机器前干活的工人
 items:
-  - {type: factory, at: [420, 371], scale: 1.8}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {r: [220, 380]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
-  - {type: box, at: [215, 380], size: [40, 32], depth: 10, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
-  - {type: bold_arrow, pts: [[220, 250], [330, 290]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[50, 420], [170, 420], [170, 432], [50, 432]], fill: gold}
+  - {type: line, pts: [[60, 432], [60, 466]]}
+  - {type: line, pts: [[160, 432], [160, 466]]}
+  - {type: dashes, pts: [[80, 410], [110, 300]], w: 2}
+  - {type: factory, at: [400, 220], scale: 1.0}
+  - {type: person, name: a, hip: [290, 370], face: right, scale: 0.8, hat: gold, mood: happy, hands: {r: [330, 340], l: [320, 350]}, feet: {l: [270, 466], r: [310, 466]}, scarf: red}
+  - {type: person, name: b, hip: [390, 370], face: right, scale: 0.8, hat: gold, mood: happy, hands: {r: [430, 340], l: [420, 350]}, feet: {l: [370, 466], r: [410, 466]}}
+  - {type: person, name: c, hip: [490, 370], face: right, scale: 0.8, hat: gold, mood: happy, hands: {r: [530, 340], l: [520, 350]}, feet: {l: [470, 466], r: [510, 466]}}
+  - {type: bold_arrow, pts: [[110, 260], [180, 230], [250, 260]], width: 14, col: red}

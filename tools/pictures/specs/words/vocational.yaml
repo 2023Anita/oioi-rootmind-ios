@@ -1,12 +1,18 @@
 id: vocational
 kind: word
 root: voc
-chain: 被召唤去做的职业 → 职业的
-idea: 一排职业帽子：护士帽、厨师帽、木匠锤，人戴着护士帽
+chain: 学一门干活的手艺 → 好去找工作 → 职业的
+idea: 木工车间里师傅握着学生的手教他锯木板，工作台上有锤子和钉子，墙上挂着工具
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, hands: {r: [270, 330]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red, hat: red}
-  - {type: bandage, at: [280, 330], scale: 0.5}
-  - {type: hammer, at: [400, 400], scale: 0.8}
-  - {type: pot, at: [480, 410], scale: 0.7}
-  - {type: sound, at: [120, 150], ang: 20, span: 50, n: 3, r0: 20, step: 20}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 110]]}
+  - {type: line, pts: [[180, 380], [440, 380]], w: 6}
+  - {type: line, pts: [[200, 380], [200, 466]], w: 5}
+  - {type: line, pts: [[420, 380], [420, 466]], w: 5}
+  - {type: log, at: [310, 362], scale: 1.2}
+  - {type: b108_saw, at: [300, 330], scale: 0.9, ang: 20}
+  - {type: person, name: s, hip: [200, 370], face: right, mood: think, scale: 0.85, hands: {r: [260, 320], l: [250, 330]}, feet: {l: [180, 466], r: [220, 466]}, scarf: red}
+  - {type: person, name: t, hip: [480, 360], face: left, mood: happy, hands: {l: [300, 300], r: [500, 400]}, feet: {l: [460, 466], r: [500, 466]}, beard: true}
+  - {type: hammer, at: [400, 360], scale: 0.5, ang: 90}
+  - {type: b108_saw, at: [120, 150], scale: 0.6, ang: -10}
+  - {type: hammer, at: [230, 140], scale: 0.5}
+  - {type: square_tool, at: [330, 150], scale: 0.5}

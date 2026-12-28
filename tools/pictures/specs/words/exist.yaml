@@ -1,12 +1,14 @@
 id: exist
 kind: word
 root: sist
-chain: 站出来 → 存在
-idea: 地上的虚线人影里，一个实实在在的人站了出来
+chain: 远方星球上真的有一棵小苗 → 存在
+idea: 望远镜对着一颗遥远的星球，放大圈里那颗星球表面长着一株小嫩苗，旁边打钩
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[340, 40]]}
-  - {type: dashes, pts: [[160, 466], [180, 360], [200, 466]], w: 3, col: ink}
-  - {type: dashes, pts: [[180, 360], [180, 270]], w: 3, col: ink}
-  - {type: line, pts: [[202, 245], [201, 253], [197, 259], [191, 264], [184, 267], [176, 267], [169, 264], [163, 259], [159, 253], [158, 245], [159, 237], [163, 231], [169, 226], [176, 223], [184, 223], [191, 226], [197, 231], [201, 237], [202, 245]], w: 2, col: ink}
-  - {type: person, name: p, hip: [340, 364], face: right, mood: happy, feet: {l: [322.0, 466], r: [358.0, 466]}, hands: {l: [300, 300], r: [380, 300]}, scarf: red}
-  - {type: bold_arrow, pts: [[220, 300], [280, 300]], width: 14, col: red}
+  - {type: ground, y: 500, x: [40, 260]}
+  - {type: telescope, at: [140, 420], scale: 1.0, ang: -35}
+  - {type: ringshape, at: [420, 220], r: 130, k: 1.0, fill: paper, opacity: 0.9}
+  - {type: poly, pts: [[300, 260], [540, 260], [520, 330], [320, 330]], fill: red, opacity: 0.4}
+  - {type: sprout, at: [420, 260], scale: 1.2, stage: 1}
+  - {type: dashes, pts: [[190, 380], [300, 300]], w: 3}
+  - {type: b96_check, at: [520, 90], scale: 0.6}
+  - {type: star_sky, pts: [[80, 100], [240, 60], [200, 200]]}

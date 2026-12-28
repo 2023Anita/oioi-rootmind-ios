@@ -1,13 +1,14 @@
 id: liaison
 kind: word
-chain: 站在两方中间来回传话 → 联络；联络人
-idea: 中间的人两手各连一根线，一头通向学校，一头通向市府
+chain: 在市政厅和学校之间来回送信 → 联络；联络人
+idea: 中间的人一手拿信一手拿电话，左边市政厅、右边学校，两条箭头来回
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [90, 468], scale: 0.9}
-  - {type: temple, at: [510, 420], scale: 0.9}
-  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [220, 300], r: [380, 300]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
-  - {type: dashes, pts: [[220, 300], [140, 360]], w: 3, head: 10}
-  - {type: dashes, pts: [[380, 300], [460, 360]], w: 3, head: 10}
-  - {type: bold_arrow, pts: [[240, 200], [300, 170], [360, 200]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[360, 220], [300, 250], [240, 220]], width: 12, col: ink}
+  - {type: temple, at: [110, 360], scale: 0.9}
+  - {type: house, at: [490, 470], scale: 0.9}
+  - {type: bell, at: [490, 330], scale: 0.3}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: happy, hands: {l: [250, 300], r: [350, 300]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: envelope, at: [240, 290], scale: 0.5}
+  - {type: b98_phone, at: [360, 290], scale: 0.5}
+  - {type: bold_arrow, pts: [[180, 200], [300, 180], [420, 200]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[420, 240], [300, 250], [180, 240]], width: 14, col: red}

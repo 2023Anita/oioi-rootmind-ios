@@ -1,11 +1,13 @@
 id: lack
 kind: word
-chain: 该有的没有 → 缺乏
-idea: 一排骨头里缺了一块，旁边的太阳被乌云挡着
+chain: 花盆里该有的水没有 → 花蔫了 → 缺乏
+idea: 一盆干裂的花垂头蔫着，旁边水壶倒过来，一滴水也倒不出
 items:
-  - {type: spine, at: [200, 300], scale: 1.4}
-  - {type: dashes, pts: [[170, 300], [230, 300], [230, 330], [170, 330], [170, 300]], w: 3, head: 0, col: red}
-  - {type: cloud, at: [420, 200], scale: 1.4, dark: true}
-  - {type: sun, at: [460, 150], scale: 0.6}
-  - {type: line, pts: [[376, 356], [424, 404]], w: 8, col: red, smooth: false}
-  - {type: line, pts: [[424, 356], [376, 404]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pot, at: [220, 420], scale: 1.2}
+  - {type: line, pts: [[220, 380], [220, 270], [250, 250], [270, 280]], w: 5, col: sage}
+  - {type: flower, at: [272, 300], scale: 0.6, ang: 160}
+  - {type: b96_crack, at: [220, 384], scale: 0.5}
+  - {type: jug, at: [420, 300], scale: 1.0, ang: 140, level: 0}
+  - {type: b96_cross_x, at: [440, 400], scale: 0.6}
+  - {type: sun, at: [500, 100], scale: 0.6}

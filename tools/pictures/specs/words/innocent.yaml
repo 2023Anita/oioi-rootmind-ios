@@ -1,10 +1,13 @@
 id: innocent
 kind: word
-chain: 法官判他无罪，打开牢门 → 无辜的；天真的
-idea: 法槌落下，人从打开的笼门走出，头顶一个绿勾
+chain: 花瓶是猫打碎的，孩子是无辜的 → 无辜的
+idea: 地上碎着花瓶，猫躲在柜后舔爪，孩子摊开干净的双手耸肩，头顶一个对勾
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: cage, at: [170, 340], scale: 2.0, open: true}
-  - {type: person, name: p, hip: [390, 356], face: right, mood: happy, hands: {l: [330, 230], r: [450, 230]}, feet: {l: [370, 466], r: [410, 466]}, scarf: red}
-  - {type: b96_check, at: [390, 140], scale: 1.0}
-  - {type: gavel, at: [500, 120], scale: 0.7}
+  - {type: poly, pts: [[240, 466], [260, 430], [280, 466]], fill: sky}
+  - {type: poly, pts: [[290, 466], [310, 420], [336, 444], [330, 466]], fill: sky}
+  - {type: box, at: [400, 330], size: [130, 140], depth: 20, faces: {front: gold}}
+  - {type: b98_cat, at: [440, 300], scale: 0.7, pose: sit}
+  - {type: dashes, pts: [[420, 310], [320, 400]], col: red, head: true}
+  - {type: person, hip: [130, 380], scale: 0.85, face: front, mood: surprise, hands: {l: [200, 320], r: [60, 320]}, feet: {l: [106, 466], r: [154, 466]}, scarf: red}
+  - {type: b96_check, at: [130, 160], scale: 0.6}

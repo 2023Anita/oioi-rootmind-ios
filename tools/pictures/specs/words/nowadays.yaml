@@ -1,12 +1,14 @@
 id: nowadays
 kind: word
-chain: 以前看报纸 → 现在都看手机 → 如今
-idea: 左边一叠旧报纸被打上红叉，右边一只手拿着发亮的平板
+chain: 以前看报纸 → 如今人人刷手机 → 如今
+idea: 左边淡淡的老人读报纸，箭头指向右边几个年轻人低头看手机
 items:
-  - {type: paper, at: [170, 300], scale: 1.4}
-  - {type: line, pts: [[100, 220], [240, 380]], w: 7, col: red}
-  - {type: line, pts: [[240, 220], [100, 380]], w: 7, col: red}
-  - {type: bold_arrow, pts: [[260, 300], [330, 300]], width: 16, col: red}
-  - {type: tablet, at: [440, 290], scale: 1.2}
-  - {type: hand, at: [440, 400], scale: 0.9, ang: 0}
-  - {type: effort, at: [440, 280], r: 80, angles: [-150, -90, -30], len: 14, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [110, 380], face: right, mood: calm, scale: 0.85, hands: {r: [160, 300], l: [150, 310]}, feet: {l: [94, 466], r: [126, 466]}, beard: true}
+  - {type: paper, at: [170, 290], scale: 0.7, lines: 4}
+  - {type: bold_arrow, pts: [[220, 250], [290, 250]], width: 16, col: red}
+  - {type: person, name: a, hip: [350, 380], lean: 8, face: right, mood: happy, scale: 0.85, hands: {r: [390, 320], l: [384, 326]}, feet: {l: [336, 466], r: [366, 466]}, scarf: red}
+  - {type: b98_phone, at: [396, 312], scale: 0.4}
+  - {type: person, name: b, hip: [480, 380], lean: 8, face: right, mood: happy, scale: 0.85, hands: {r: [520, 320], l: [514, 326]}, feet: {l: [466, 466], r: [496, 466]}}
+  - {type: b98_phone, at: [526, 312], scale: 0.4}
+  - {type: sun, at: [450, 100], scale: 0.5}

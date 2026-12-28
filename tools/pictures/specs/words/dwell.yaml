@@ -1,12 +1,12 @@
 id: dwell
 kind: word
-chain: 耽搁停留 → 住下，心思也老停在那 → 居住；老是想着
-idea: 屋里坐着的人呆望着一个念头，那念头绕着他转圈
+chain: 一件错事在脑子里转个不停 → 老是想着；居住
+idea: 人坐在屋里双手抱头，想法泡里是一只打碎的杯子，外面绕着一圈不停转的红箭头
 items:
-  - {type: poly, pts: [[100, 470], [100, 250], [300, 130], [500, 250], [500, 470]], fill: gold, opacity: 0.2}
-  - {type: ground, y: 470, x: [80, 520]}
-  - {type: chair, at: [260, 410], scale: 1.0}
-  - {type: person, hip: [266, 380], face: right, mood: think, hands: {r: [300, 290], l: [300, 370]}, feet: {l: [330, 466], r: [346, 466]}, bend: {l_leg: 1, r_leg: 1, r_arm: 1}}
-  - {type: bubble, at: [400, 220], rx: 50, ry: 40, kind: thought, tail: [320, 270], fill: sky}
-  - {type: stone, at: [400, 220], r: 18}
-  - {type: orbit, at: [400, 220], rx: 70, ry: 56, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [170, 410], scale: 1.1}
+  - {type: person, name: p, hip: [176, 380], lean: 20, face: right, mood: sad, hands: {r: [210, 250], l: [200, 240]}, feet: {l: [230, 466], r: [246, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bubble, at: [400, 190], rx: 120, ry: 100, kind: thought, tail: [240, 260], fill: paper}
+  - {type: cup, at: [400, 200], scale: 0.7, ang: 90}
+  - {type: b96_crack, at: [400, 200], scale: 0.3, ang: 70}
+  - {type: orbit, at: [400, 195], rx: 80, ry: 60, a0: 0, a1: 330, col: red}

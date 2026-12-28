@@ -1,13 +1,18 @@
 id: enroll
 kind: word
-chain: 把名字写进名单 → 成为学校一员 → 注册；入学
-idea: 学生俯身在桌上的名单上写名字，后面是学校大门
+chain: 在新生名单上写下名字 → 成为学校的一员 → 注册；入学
+idea: 校门口的桌上摊着一张长长的名单，新生俯身写下自己的名字，后面是挂旗的校舍
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: temple, at: [440, 300], scale: 1.4}
-  - {type: line, pts: [[120, 380], [300, 380]], w: 5}
-  - {type: line, pts: [[140, 380], [140, 470]], w: 4}
-  - {type: line, pts: [[280, 380], [280, 470]], w: 4}
-  - {type: paper, at: [210, 360], scale: 0.6, ang: -80}
-  - {type: person, name: p, hip: [300, 360], lean: -15, face: left, mood: happy, hands: {l: [220, 360], r: [330, 380]}, feet: {l: [280, 466], r: [330, 466]}, scarf: red}
-  - {type: pen, at: '@p.hand_l+[-6,-16]', scale: 0.5, ang: -20}
+  - {type: box, at: [330, 160], size: [220, 200], depth: 16, faces: {front: paper}}
+  - {type: b96_window, at: [380, 230], scale: 0.4}
+  - {type: b96_window, at: [500, 230], scale: 0.4}
+  - {type: door, at: [415, 270], size: [60, 90], open: 0}
+  - {type: line, pts: [[440, 160], [440, 90]], w: 4}
+  - {type: flag, at: [480, 100], scale: 0.5}
+  - {type: poly, pts: [[150, 380], [330, 380], [330, 394], [150, 394]], fill: gold}
+  - {type: line, pts: [[165, 394], [165, 466]]}
+  - {type: line, pts: [[315, 394], [315, 466]]}
+  - {type: paper, at: [240, 360], scale: 0.6, lines: 5}
+  - {type: person, name: p, hip: [90, 360], lean: 25, face: right, mood: happy, hands: {r: [230, 360], l: [80, 370]}, feet: {l: [60, 466], r: [120, 466]}, scarf: red}
+  - {type: pen, at: [240, 330], scale: 0.4, ang: 20}

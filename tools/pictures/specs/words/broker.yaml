@@ -1,12 +1,14 @@
 id: broker
 kind: word
-chain: 站在买卖双方中间牵线 → 经纪人；促成
-idea: 中间的人一手牵着卖房的人，一手牵着拿钱袋的买家
+chain: 中间人牵线，房子钥匙换成钱袋 → 经纪人
+idea: 卖房人在房子旁递出钥匙，买家递出钱袋，戴领结的经纪人站在中间把双方的手拉到一起
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [80, 470], scale: 0.6}
-  - {type: person, name: a, hip: [160, 380], scale: 0.85, face: right, mood: happy, hands: {r: [230, 320], l: [130, 400]}, feet: {l: [140, 468], r: [180, 468]}}
-  - {type: person, name: m, hip: [300, 360], face: front, mood: happy, hands: {l: [235, 320], r: [365, 320]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
-  - {type: person, name: b, hip: [440, 380], scale: 0.85, face: left, mood: happy, hands: {l: [370, 320], r: [470, 380]}, feet: {l: [420, 468], r: [460, 468]}}
-  - {type: moneybag, at: [500, 380], scale: 0.5}
-  - {type: dashes, pts: [[110, 200], [300, 150], [490, 200]], w: 3, col: red}
+  - {type: house, at: [80, 466], scale: 0.6}
+  - {type: person, hip: [160, 360], face: right, mood: happy, hands: {r: [230, 300], l: [130, 410]}, feet: {l: [140, 466], r: [180, 466]}, scarf: false}
+  - {type: key, at: [245, 296], scale: 0.6}
+  - {type: person, hip: [300, 340], face: front, mood: happy, hat: ink, hands: {l: [240, 280], r: [360, 280]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: person, hip: [440, 360], face: left, mood: happy, hands: {l: [370, 300], r: [470, 410]}, feet: {l: [420, 466], r: [460, 466]}, scarf: false}
+  - {type: moneybag, at: [355, 300], scale: 0.5}
+  - {type: bold_arrow, pts: [[250, 220], [350, 220]], width: 10, col: red}
+  - {type: bold_arrow, pts: [[350, 245], [250, 245]], width: 10, col: red}

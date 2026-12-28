@@ -1,10 +1,17 @@
 id: casual
 kind: word
 root: cad
-chain: 随它落在哪 → 不讲究 → 随便的
-idea: 人懒懒地靠在椅子上，外套随手扔在地上
+chain: 随它落在哪 → 不讲究、怎么舒服怎么来 → 随便的
+idea: 办公室里一个人穿短袖拖鞋，往椅背一靠、双手抱头、脚翘在桌上；墙上挂着没穿的西装
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: chair, at: [230, 410]}
-  - {type: person, name: p, hip: [240, 382], lean: -20, face: right, mood: happy, hands: {r: [300, 380], l: [180, 300]}, feet: {l: [330, 466], r: [350, 460]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: coat, at: [450, 440], scale: 0.6, ang: 80}
+  - {type: chair, at: [200, 410], scale: 1.1}
+  - {type: person, name: p, hip: [206, 384], lean: -24, face: right, mood: happy, hands: {l: [170, 236], r: [190, 228]}, feet: {l: [390, 330], r: [400, 316]}, scarf: red}
+  - {type: box, at: [340, 340], size: [170, 24], depth: 12}
+  - {type: line, pts: [[350, 364], [350, 466]], w: 4}
+  - {type: line, pts: [[500, 364], [500, 466]], w: 4}
+  - {type: b98_laptop, at: [460, 316], scale: 0.6}
+  - {type: cup, at: [372, 318], scale: 0.4, steam: true}
+  - {type: coat, at: [470, 150], scale: 0.9}
+  - {type: line, pts: [[420, 100], [520, 200]], w: 5, col: red}
+  - {type: line, pts: [[520, 100], [420, 200]], w: 5, col: red}

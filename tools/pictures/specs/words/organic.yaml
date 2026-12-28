@@ -1,12 +1,15 @@
 id: organic
 kind: word
 root: organ
-chain: 有器官的 → 有生命的 → 有机的
-idea: 一个篮子里装着沾着泥土的蔬菜和果子，旁边的嫩芽在长
+chain: 有生命的 → 种菜不用化学药 → 有机的
+idea: 农夫给一排菜苗浇水，旁边的化学药瓶被红叉划掉
 items:
-  - {type: ground, y: 460, x: [40, 560]}
-  - {type: pile, at: [250, 440], scale: 1.0, rows: 3}
-  - {type: ball, at: [200, 370], r: 24, col: red}
-  - {type: ball, at: [290, 360], r: 24, col: sage}
-  - {type: sprout, at: [440, 440], scale: 1.2, stage: 2}
-  - {type: sun, at: [470, 140], scale: 0.5}
+  - {type: ground, y: 450, x: [40, 560], shadows: [[130, 50]]}
+  - {type: sprout, at: [260, 420], scale: 1.0, stage: 2}
+  - {type: sprout, at: [350, 420], scale: 1.0, stage: 2}
+  - {type: sprout, at: [440, 420], scale: 1.0, stage: 2}
+  - {type: person, name: p, hip: [130, 340], face: right, mood: happy, hat: gold, hands: {r: [200, 300], l: [190, 310]}, feet: {l: [100, 446], r: [170, 446]}, scarf: red}
+  - {type: jug, at: [215, 300], scale: 0.6, ang: 30}
+  - {type: drops, pts: [[255, 340], [265, 370], [250, 390]], scale: 0.25}
+  - {type: bottle, at: [480, 170], scale: 0.9}
+  - {type: b96_cross_x, at: [480, 170], scale: 1.6}

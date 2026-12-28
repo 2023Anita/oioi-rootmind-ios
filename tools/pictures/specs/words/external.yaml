@@ -1,11 +1,15 @@
 id: external
 kind: word
-chain: 皮肤外面挡住细菌和阳光 → 外部的
-idea: 一把伞挡在人头上，伞外面的雨点和阳光都被挡开
+chain: 城墙里面安安稳稳 → 墙外是风雨和野兽 → 外部的
+idea: 一圈城墙围着安静的小房子，墙外有乌云闪电和狼，红箭头都从外面指向墙
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 356], face: front, mood: calm, hands: {r: [320, 240], l: [260, 400]}, feet: {l: [275, 466], r: [325, 466]}, scarf: red}
-  - {type: umbrella, at: [320, 190], scale: 2.0}
-  - {type: drops, pts: [[150, 100], [200, 160], [420, 90], [480, 140], [130, 220], [500, 230]], scale: 0.3}
-  - {type: arrow, pts: [[100, 300], [160, 300]], col: red, w: 5}
-  - {type: arrow, pts: [[520, 300], [460, 300]], col: red, w: 5}
+  - {type: ringshape, at: [300, 340], r: 130, k: 2.0, fill: gold, opacity: 0.2}
+  - {type: house, at: [300, 400], scale: 0.8}
+  - {type: cloud, at: [500, 100], scale: 0.8, dark: true}
+  - {type: bolt, at: [510, 170], scale: 0.4}
+  - {type: wolf, at: [90, 430], scale: 0.7}
+  - {type: b98_germ, at: [100, 160], scale: 0.6}
+  - {type: bold_arrow, pts: [[470, 200], [400, 250]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[120, 380], [180, 360]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[140, 190], [200, 240]], width: 12, col: red}

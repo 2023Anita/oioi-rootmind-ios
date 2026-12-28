@@ -1,12 +1,14 @@
 id: liable
 kind: word
 root: lig
-chain: 被绑住的 → 跑不掉的责任 → 有义务的；易于…的
-idea: 打碎的罐子旁，一根绳把人的手腕和碎片绑在一起，一只手指着他
+chain: 被绑住跑不掉 → 牛吃了邻居庄稼主人要赔 → 有责任的
+idea: 主人用绳子牵着牛，牛啃掉了邻居的庄稼，主人只好掏钱赔给邻居
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
-  - {type: person, hip: [200, 360], face: right, mood: sad, hands: {r: [270, 400], l: [170, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
-  - {type: poly, pts: [[330, 460], [350, 420], [380, 440], [370, 466]], fill: gold}
-  - {type: poly, pts: [[390, 466], [410, 430], [440, 450], [430, 466]], fill: gold}
-  - {type: rope, pts: [[270, 400], [330, 440], [370, 450]], thick: 3}
-  - {type: hand, at: [450, 200], scale: 0.9, ang: -100, flip: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: grass, at: [470, 460], scale: 1.0, n: 6, gap: 16, h: 50, ear: true}
+  - {type: ox, at: [330, 400], scale: 0.8}
+  - {type: person, name: p, hip: [140, 370], face: right, mood: sad, hands: {r: [210, 330], l: [180, 340]}, feet: {l: [120, 466], r: [160, 466]}, scarf: red}
+  - {type: rope, pts: ['@p.hand_l', [250, 360], [290, 370]], thick: 5}
+  - {type: person, name: n, hip: [500, 370], face: left, mood: angry, scale: 0.8, hands: {l: [460, 320]}, feet: {l: [486, 466], r: [514, 466]}}
+  - {type: coin, at: [250, 200], scale: 0.5}
+  - {type: dashes, pts: [[220, 300], [300, 180], [440, 280]], w: 3, head: 14, col: red}

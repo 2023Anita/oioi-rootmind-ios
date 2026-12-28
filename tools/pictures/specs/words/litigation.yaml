@@ -1,13 +1,13 @@
 id: litigation
 kind: word
-chain: 两家闹到法官面前争个对错 → 诉讼
-idea: 高台后的法官举槌，两边的人各拿文件互相指着
+chain: 两家公司为一张专利争来争去 → 诉讼
+idea: 两个老板各扯着一张专利图纸的一边，法官的木槌悬在上方，沙漏流了很久
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[220, 300], [380, 300], [380, 466], [220, 466]], fill: gold}
-  - {type: person, name: j, hip: [300, 226], face: front, mood: think, scale: 0.7, hands: {r: [350, 260]}, feet: {l: [284.6, 300], r: [315.4, 300]}}
-  - {type: gavel, at: [360, 250], scale: 0.6}
-  - {type: person, name: a, hip: [110, 360], face: right, mood: angry, hands: {r: [190, 260], l: [90, 330]}, feet: {l: [88.0, 466], r: [132.0, 466]}}
-  - {type: person, name: p, hip: [490, 360], face: left, mood: angry, hands: {l: [410, 260], r: [510, 330]}, feet: {l: [512.0, 466], r: [468.0, 466]}, scarf: red}
-  - {type: paper, at: [70, 330], scale: 0.4}
-  - {type: paper, at: [530, 330], scale: 0.4}
+  - {type: factory, at: [80, 330], scale: 0.6}
+  - {type: factory, at: [520, 330], scale: 0.6, flip: true}
+  - {type: person, name: a, hip: [180, 380], lean: -20, face: right, mood: angry, hands: {r: [270, 330], l: [260, 340]}, feet: {l: [150, 466], r: [210, 466]}, hat: ink}
+  - {type: person, name: b, hip: [420, 380], lean: 20, face: left, mood: angry, hands: {l: [330, 330], r: [340, 340]}, feet: {l: [390, 466], r: [450, 466]}, scarf: red, hat: ink}
+  - {type: paper, at: [300, 320], scale: 0.8, seal: true}
+  - {type: gavel, at: [300, 150], scale: 1.0}
+  - {type: hourglass, at: [470, 130], scale: 0.6}

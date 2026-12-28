@@ -1,13 +1,12 @@
 id: event
 kind: word
 root: ven
-chain: 从时间里冒出来的事 → 事件
-idea: 一颗小行星拖着尾巴撞向地面，地上爆起一团尘土
+chain: 一颗小行星撞向地球 → 一件改变一切的大事 → 事件
+idea: 一颗拖着火尾的小行星撞向地面，撞击处炸开，恐龙抬头惊看
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: ball, at: [400, 160], r: 30, col: gold}
-  - {type: motion, at: [470, 110], ang: -35, n: 4, len: 50, gap: 16}
-  - {type: dashes, pts: [[380, 190], [320, 330]], w: 3, head: 14, col: red}
-  - {type: cloud, at: [300, 410], scale: 1.4}
-  - {type: effort, at: [300, 430], r: 80, angles: [-170, -140, -40, -10], len: 22, col: red}
-  - {type: clock, at: [120, 140], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_comet, at: [260, 160], scale: 1.6, ang: 40}
+  - {type: effort, at: [370, 430], r: 50, angles: [-170, -130, -90, -50, -10], len: 30, col: red}
+  - {type: fire, at: [370, 440], scale: 0.6}
+  - {type: b98_dino, at: [130, 380], scale: 0.9}
+  - {type: effort, at: [160, 250], r: 20, angles: [-120, -60], len: 12, col: ink}

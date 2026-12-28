@@ -1,10 +1,13 @@
 id: apparent
 kind: word
 root: par
-chain: 出现在面前的 → 明显的
-idea: 帘子大开，舞台中央一颗大红球，眼睛一看就看到
+chain: 看上去是太阳在动，其实是地球在转 → 表面上的；明显的
+idea: 太阳沿着虚线弧在天上“移动”，下方地球带着红色自转箭头
 items:
-  - {type: curtain, at: [300, 290], scale: 2.4, open: 0.9}
-  - {type: ball, at: [300, 330], r: 70, col: red}
-  - {type: eye_small, at: [110, 160], scale: 1.4}
-  - {type: dashes, pts: [[150, 180], [250, 280]], w: 3, head: 12}
+  - {type: sun, at: [140, 200], scale: 0.8}
+  - {type: sun, at: [460, 200], scale: 0.8, col: gold}
+  - {type: dashes, pts: [[150, 180], [300, 80], [450, 180]], col: gold, w: 4, head: true}
+  - {type: globe, at: [300, 400], scale: 1.6}
+  - {type: orbit, at: [300, 400], rx: 110, ry: 30, a0: 200, a1: 340}
+  - {type: bold_arrow, pts: [[200, 470], [300, 500], [400, 470]], width: 14, col: red}
+  - {type: person, hip: [300, 270], face: front, scale: 0.4, mood: surprise, scarf: red}

@@ -1,11 +1,13 @@
 id: owe
 kind: word
-chain: 借了钱还没还，欠着一笔 → 欠
-idea: 学生背上压着一个钱袋，手里一张写着欠条的纸，对面是银行
+chain: 借了钱还没还 → 口袋空空欠着 → 欠
+idea: 一人举着欠条伸手要钱，对面的人翻出空口袋，冒汗
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 366], lean: 20, face: right, mood: sad, hands: {r: [290, 320], l: [200, 260]}, feet: {l: [195, 466], r: [250, 466]}, scarf: red}
-  - {type: moneybag, at: [180, 220], scale: 1.0}
-  - {type: paper, at: [310, 320], scale: 0.5}
-  - {type: temple, at: [460, 370], scale: 1.0}
-  - {type: dashes, pts: [[330, 300], [400, 300]], w: 3, head: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40], [440, 40]]}
+  - {type: person, name: a, hip: [140, 360], face: right, mood: angry, hands: {r: [230, 290], l: [200, 330]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
+  - {type: paper, at: [245, 270], scale: 0.7, seal: true}
+  - {type: person, name: b, hip: [440, 360], face: left, mood: sad, hands: {l: [380, 380], r: [500, 380]}, feet: {l: [410, 466], r: [470, 466]}}
+  - {type: sack, at: [370, 400], scale: 0.8}
+  - {type: drops, pts: [[470, 210], [490, 230]], scale: 0.2}
+  - {type: dashes, pts: [[330, 140], [240, 120], [170, 160]], w: 3, head: 14, col: red}
+  - {type: coin, at: [260, 130], scale: 0.4}

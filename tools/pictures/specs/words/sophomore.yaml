@@ -1,13 +1,13 @@
 id: sophomore
 kind: word
-chain: 四级台阶站在第二级 → 二年级学生
-idea: 四级台阶，背书包的学生站在第二级上
+chain: 四级台阶走到第二级 → 二年级学生
+idea: 四级台阶，学生背着书包站在涂红的第二级上，最高一级放着奖杯
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[100, 420], [460, 420], [460, 470], [100, 470]], fill: gold}
-  - {type: poly, pts: [[190, 370], [460, 370], [460, 420], [190, 420]], fill: gold}
-  - {type: poly, pts: [[280, 320], [460, 320], [460, 370], [280, 370]], fill: gold}
-  - {type: poly, pts: [[370, 270], [460, 270], [460, 320], [370, 320]], fill: gold}
-  - {type: person, name: p, hip: [235, 285], face: right, mood: happy, scale: 0.8, feet: {l: [217.4, 370], r: [252.6, 370]}, scarf: red}
-  - {type: b98_backpack, at: [215, 290], scale: 0.4}
-  - {type: star, at: [300, 395], r: 12, col: red}
+  - {type: poly, pts: [[60, 466], [60, 420], [180, 420], [180, 466]], fill: gold}
+  - {type: poly, pts: [[180, 466], [180, 370], [300, 370], [300, 466]], fill: red}
+  - {type: poly, pts: [[300, 466], [300, 320], [420, 320], [420, 466]], fill: gold}
+  - {type: poly, pts: [[420, 466], [420, 270], [540, 270], [540, 466]], fill: gold}
+  - {type: person, name: p, hip: [240, 270], face: right, mood: happy, hands: {r: [280, 240], l: [200, 290]}, feet: {l: [222, 366], r: [258, 366]}, scarf: red}
+  - {type: b98_backpack, at: [215, 225], scale: 0.6}
+  - {type: trophy, at: [480, 225], scale: 0.8}

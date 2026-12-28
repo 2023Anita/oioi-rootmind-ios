@@ -1,9 +1,13 @@
 id: general
 kind: word
 root: gen
-chain: 属于整个种类的 → 大家都包括 → 一般的；总的；将军
-idea: 一个大红圈把一群各式各样的人全圈在里面
+chain: 统领全军的人 → 管全体的 → 将军；总的
+idea: 一位戴帽挂勋章的将军站在高台上举手指挥，下面整整齐齐几排士兵
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: crowd, at: [300, 400], scale: 2.2, n: 6, rows: 2}
-  - {type: dashes, pts: [[110, 470], [90, 330], [200, 230], [400, 230], [510, 330], [490, 470]], w: 4, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 330], size: [150, 140], depth: 0, faces: {front: gold}}
+  - {type: person, hip: [135, 216], face: right, mood: calm, hat: ink, hands: {r: [230, 120], l: [110, 270]}, feet: {l: [110, 328], r: [160, 328]}}
+  - {type: b97_medal, at: [140, 160], scale: 0.3}
+  - {type: crowd, at: [400, 350], n: 4, rows: 1, gap: 60}
+  - {type: crowd, at: [400, 420], n: 4, rows: 1, gap: 60}
+  - {type: crowd, at: [400, 490], n: 4, rows: 1, gap: 60}

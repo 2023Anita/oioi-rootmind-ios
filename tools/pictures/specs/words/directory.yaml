@@ -1,10 +1,19 @@
 id: directory
 kind: word
 root: reg
-chain: 指引方向的东西 → 一份名录 → 目录；名录
-idea: 路口一根指路牌伸出好几块牌子，旁边一张列着条目的单子
+chain: 一张表列出每家每户在哪 → 名录；目录
+idea: 楼门口一块大牌子，一行行小房子图标后跟着横线，手指点着其中一行
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 40]]}
-  - {type: signpost, at: [220, 330], scale: 1.6}
-  - {type: signpost, at: [220, 250], scale: 1.1, flip: true}
-  - {type: paper, at: [440, 300], scale: 1.4, lines: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[150, 90], [450, 90], [450, 400], [150, 400]], fill: paper}
+  - {type: line, pts: [[200, 400], [200, 470]]}
+  - {type: line, pts: [[400, 400], [400, 470]]}
+  - {type: house, at: [190, 150], scale: 0.25}
+  - {type: house, at: [190, 210], scale: 0.25}
+  - {type: house, at: [190, 270], scale: 0.25}
+  - {type: house, at: [190, 330], scale: 0.25}
+  - {type: line, pts: [[220, 135], [420, 135]], w: 3}
+  - {type: line, pts: [[220, 195], [400, 195]], w: 3}
+  - {type: line, pts: [[220, 255], [420, 255]], w: 3, col: red}
+  - {type: line, pts: [[220, 315], [390, 315]], w: 3}
+  - {type: hand, at: [500, 280], scale: 0.9, ang: -80, flip: true, curl: 0.5}

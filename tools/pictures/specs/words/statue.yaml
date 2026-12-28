@@ -1,10 +1,11 @@
 id: statue
 kind: word
 root: sist
-chain: 立着的东西 → 雕像
-idea: 高高的台座上立着一尊石像，一个小人在下面仰望
+chain: 铜马立在高高的基座上 → 雕像
+idea: 一座高基座上立着一匹深色铜马雕像，旁边一个小小的人仰头观看
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 100]]}
-  - {type: box, at: [230, 330], size: [140, 140], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
-  - {type: person, name: s, hip: [300, 230], face: front, mood: calm, head_wash: ink, w: 8, feet: {l: [280, 326], r: [320, 326]}, hands: {l: [250, 120], r: [340, 200]}}
-  - {type: person, name: p, hip: [110, 396], face: right, mood: surprise, scale: 0.7, feet: {l: [97.4, 466], r: [122.6, 466]}, scarf: red, look: -30}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [230, 300], size: [180, 166], depth: 30, faces: {front: gold}}
+  - {type: b98_horse, at: [320, 215], scale: 1.3, col: sky}
+  - {type: person, name: p, hip: [100, 400], face: right, look: -35, mood: surprise, scale: 0.7, hands: {r: [130, 380], l: [80, 410]}, feet: {l: [90, 466], r: [115, 466]}, scarf: red}
+  - {type: star, at: [470, 120], r: 16, col: gold, sparkle: true}

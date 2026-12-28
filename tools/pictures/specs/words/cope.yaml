@@ -1,11 +1,13 @@
 id: cope
 kind: word
-chain: 有人陪你说话，压力就扛得住 → 应付；对付
-idea: 头顶压着乌云的孩子，旁边有人陪他坐着说话，乌云变小
+chain: 风雨压过来 → 撑住伞稳稳扛住 → 应付；对付
+idea: 狂风暴雨里，人撑着伞弓步稳稳站住，还笑着，身边朋友陪着说话
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: cloud, at: [220, 140], scale: 0.9, dark: true}
-  - {type: person, name: c, hip: [220, 390], face: right, mood: sad, scale: 0.75, feet: {l: [200, 466], r: [240, 466]}}
-  - {type: person, name: a, hip: [380, 360], face: left, mood: happy, hands: {l: [280, 300], r: [400, 400]}, feet: {l: [360, 466], r: [400, 466]}, scarf: red}
-  - {type: sound, at: [350, 230], ang: 180, span: 50, n: 2, r0: 18, step: 14}
-  - {type: sun, at: [470, 110], scale: 0.6}
+  - {type: cloud, at: [300, 90], scale: 1.2, dark: true, rain: true}
+  - {type: bolt, at: [460, 120], scale: 0.5}
+  - {type: person, name: p, hip: [260, 360], lean: -8, face: right, mood: happy, hands: {r: [300, 240], l: [290, 250]}, feet: {l: [210, 466], r: [320, 466]}, scarf: red}
+  - {type: umbrella, at: [300, 200], scale: 1.1, ang: -15}
+  - {type: motion, at: [520, 300], ang: 180, n: 4, len: 40, gap: 16}
+  - {type: person, name: f, hip: [130, 390], face: right, mood: happy, scale: 0.7, hands: {r: [180, 360]}, feet: {l: [115, 466], r: [145, 466]}}
+  - {type: bubble, at: [100, 240], rx: 40, ry: 26, kind: speech, tail: [125, 290], dots: [[85, 240], [100, 240], [115, 240]]}

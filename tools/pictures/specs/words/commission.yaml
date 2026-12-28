@@ -1,12 +1,15 @@
 id: commission
 kind: word
 root: mit
-chain: 交托出去 → 委托办事并付钱 → 委托；佣金
-idea: 一只手把纸飞机和一摞钱币一起交给另一个人
+chain: 交托出去 → 出钱请人办事 → 委托；佣金
+idea: 主顾把一袋钱和一卷图纸交给画家，画家拿着画笔站在一面大墙前
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[440, 40]]}
-  - {type: hand, at: [140, 300], scale: 1.2, ang: 70}
-  - {type: paper_plane, at: [260, 250]}
-  - {type: coin, at: [260, 330], scale: 0.6, stack: 3}
-  - {type: person, name: p, hip: [440, 364], face: left, mood: happy, hands: {l: [350, 300], r: [360, 320]}, feet: {l: [418, 466], r: [462, 466]}, scarf: red}
-  - {type: arrow, pts: [[200, 180], [330, 200]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [380, 110], size: [170, 300], depth: 14, faces: {front: paper}}
+  - {type: sun, at: [460, 190], scale: 0.5}
+  - {type: cloud, at: [420, 260], scale: 0.5}
+  - {type: person, name: c, hip: [130, 356], face: right, mood: calm, hat: ink, hands: {r: [210, 300]}, feet: {l: [105, 466], r: [155, 466]}}
+  - {type: moneybag, at: [220, 320], scale: 0.6}
+  - {type: person, name: a, hip: [320, 356], face: left, mood: happy, hands: {l: [260, 310], r: [370, 250]}, feet: {l: [295, 466], r: [345, 466]}, scarf: red}
+  - {type: brush, at: [380, 230], scale: 0.6, ang: 30}
+  - {type: arrow, pts: [[170, 220], [260, 220]], col: red, w: 5}

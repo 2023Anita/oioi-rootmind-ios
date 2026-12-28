@@ -1,11 +1,14 @@
 id: allure
 kind: word
-chain: 用诱饵引过来 → 让人忍不住靠近 → 魅力；诱惑
-idea: 一盏灯在夜里发光，飞蛾和人都被吸引着慢慢靠近
+chain: 闪闪发光的城市把村里的年轻人吸引过去 → 诱惑；魅力
+idea: 年轻人背着包离开小村，朝着远处闪着金光的城市走去，城市放出光芒
 items:
-  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.2}
-  - {type: candle, at: [430, 360], scale: 1.4}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [160, 380], lean: 15, face: right, mood: happy, hands: {r: [240, 330], l: [130, 420]}, feet: {l: [140, 466], r: [180, 466]}}
-  - {type: dashes, pts: [[250, 300], [370, 280]], col: gold, head: 10}
-  - {type: heart, at: [300, 200], r: 18}
+  - {type: house, at: [90, 466], scale: 0.6}
+  - {type: city, at: [440, 380], scale: 1.0}
+  - {type: effort, at: [440, 300], r: 110, angles: [-170, -140, -110, -80, -50, -20], len: 30, col: gold}
+  - {type: star, at: [380, 160], r: 10, col: gold}
+  - {type: star, at: [520, 180], r: 8, col: gold}
+  - {type: person, name: y, hip: [230, 360], lean: 10, face: right, mood: happy, hands: {r: [290, 320], l: [200, 410]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
+  - {type: b98_backpack, at: [195, 300], scale: 0.4}
+  - {type: dashes, pts: [[150, 440], [330, 440]], col: red, w: 4, head: true}

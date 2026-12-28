@@ -1,12 +1,12 @@
 id: allude
 kind: word
 root: lud
-chain: 朝它打趣一下 → 不点破只暗示 → 暗指
-idea: 人一边说话一边朝旁边的蛋糕眨眼使眼色
+chain: 诗里没点名，只是隐约指向一场战役 → 暗指
+idea: 摊开的诗集伸出一条弯弯的虚线，绕着指向远处淡淡的交叉双剑和旗
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [160, 380], face: right, mood: happy, hands: {r: [230, 340], l: [120, 420]}, feet: {l: [140, 466], r: [180, 466]}}
-  - {type: bubble, at: [230, 160], rx: 70, ry: 46, kind: speech, tail: [180, 230], fill: gold, dots: [[210, 160], [230, 160], [250, 160]]}
-  - {type: dashes, pts: [[260, 240], [360, 280], [420, 340]], col: red, head: 12}
-  - {type: gift, at: [450, 420], scale: 0.9}
-  - {type: eye, at: [400, 140], size: 40, closed: true}
+  - {type: book, at: [170, 400], scale: 1.8}
+  - {type: dashes, pts: [[200, 330], [240, 220], [350, 260], [400, 200]], col: red, w: 4, head: true}
+  - {type: bubble, at: [440, 160], rx: 100, ry: 80, kind: thought, tail: [330, 300]}
+  - {type: sword, at: [440, 165], scale: 0.9, ang: 45, col: sky}
+  - {type: sword, at: [440, 165], scale: 0.9, ang: -45, col: sky}
+  - {type: flag, at: [500, 150], scale: 0.4}

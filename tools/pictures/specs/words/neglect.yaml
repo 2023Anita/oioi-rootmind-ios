@@ -1,13 +1,15 @@
 id: neglect
 kind: word
 root: lect
-chain: 不去挑 → 不管不顾 → 忽视
-idea: 人背过身看书，角落里一盆花枯萎低头
+chain: 不去挑不去管 → 宫殿荒了长草塌了 → 忽视
+idea: 一座旧宫殿爬满藤蔓、墙裂窗破、挂着蜘蛛网，人们从门前背身走开
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
-  - {type: person, hip: [220, 360], face: left, mood: calm, hands: {l: [160, 300], r: [170, 310]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
-  - {type: book, at: [150, 300], scale: 0.6}
-  - {type: pot, at: [440, 430], scale: 0.8, col: gold}
-  - {type: flower, at: [440, 360], scale: 0.9, ang: 60}
-  - {type: line, pts: [[426, 196], [474, 244]], w: 9, col: red, smooth: false}
-  - {type: line, pts: [[474, 196], [426, 244]], w: 9, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: castle, at: [280, 300], scale: 1.6}
+  - {type: b98_vine, at: [180, 300], scale: 1.0}
+  - {type: b98_vine, at: [380, 280], scale: 0.9}
+  - {type: b96_crack, at: [300, 250], scale: 0.8}
+  - {type: b98_spider, at: [200, 200], scale: 0.6, web: true}
+  - {type: grass, at: [280, 466], scale: 1.0, n: 12, gap: 20, h: 40}
+  - {type: person, hip: [510, 390], face: right, mood: calm, scale: 0.7, feet: {l: [496, 466], r: [524, 466]}}
+  - {type: bold_arrow, pts: [[460, 300], [540, 300]], width: 12, col: ink}

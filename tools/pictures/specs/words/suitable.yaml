@@ -1,9 +1,15 @@
 id: suitable
 kind: word
 root: sequ
-chain: 能配得上 → 合适的
-idea: 人戴上一顶帽子大小正好，旁边一个红勾
+chain: 三把钥匙只有一把配得上 → 合适的
+idea: 一把大锁，三把钥匙：两把打红叉，第三把插进锁里锁打开，打勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 40]]}
-  - {type: person, name: p, hip: [280, 364], face: right, mood: happy, feet: {l: [262.0, 466], r: [298.0, 466]}, hands: {l: [250, 360], r: [310, 360]}, scarf: red, hat: gold}
-  - {type: line, pts: [[390, 150], [420, 180], [480, 110]], w: 9, col: red}
+  - {type: lock, at: [400, 300], scale: 1.8, open: true}
+  - {type: key, at: [270, 330], scale: 1.1}
+  - {type: key, at: [130, 160], scale: 0.9, ang: 20}
+  - {type: key, at: [130, 440], scale: 0.9, ang: -20}
+  - {type: line, pts: [[100, 130], [170, 200]], col: red, w: 6}
+  - {type: line, pts: [[170, 130], [100, 200]], col: red, w: 6}
+  - {type: line, pts: [[100, 410], [170, 480]], col: red, w: 6}
+  - {type: line, pts: [[170, 410], [100, 480]], col: red, w: 6}
+  - {type: line, pts: [[470, 140], [500, 175], [550, 100]], col: red, w: 8}

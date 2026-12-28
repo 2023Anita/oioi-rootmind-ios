@@ -1,11 +1,12 @@
 id: defeat
 kind: word
-chain: 被打败只能掉头撤过河 → 击败；失败
-idea: 倒下的旗子，一队人低头往回撤，前面竖着胜利一方的旗
+chain: 一方插旗举手 → 一方跪地认输 → 击败；失败
+idea: 左边胜者高举双臂站在插旗的小丘上，右边败者跪地低头，旁边一面倒下的旗
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: flag, at: [140, 420], scale: 1.0, ang: 70}
-  - {type: person, name: a, hip: [260, 370], face: left, mood: sad, scale: 0.8, feet: {l: [240, 466], r: [280, 466]}}
-  - {type: person, name: b, hip: [360, 370], face: left, mood: sad, scale: 0.8, feet: {l: [340, 466], r: [380, 466]}}
-  - {type: flag, at: [500, 260], scale: 1.4, col: red}
-  - {type: bold_arrow, pts: [[400, 150], [200, 150]], width: 16, col: red}
+  - {type: poly, pts: [[60, 470], [140, 380], [260, 380], [320, 470]], fill: gold}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[450, 50]]}
+  - {type: person, name: a, hip: [190, 280], face: right, mood: happy, hands: {l: [140, 180], r: [240, 180]}, feet: {l: [170, 378], r: [215, 378]}, scarf: red}
+  - {type: flag, at: [90, 300], scale: 1.0}
+  - {type: person, name: b, hip: [450, 414], lean: 35, face: left, mood: sad, hands: {l: [400, 440], r: [420, 450]}, feet: {l: [440, 466], r: [520, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: flag, at: [520, 450], scale: 0.7, ang: 80}
+  - {type: bold_arrow, pts: [[320, 150], [400, 220], [430, 320]], width: 16, col: red}

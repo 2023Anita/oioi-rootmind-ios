@@ -1,12 +1,14 @@
 id: extort
 kind: word
 root: tort
-chain: 硬拧出来 → 逼着交出钱 → 敲诈；勒索
-idea: 一只大手攥住钱袋使劲拧，硬币被挤得往下掉
+chain: 举锤吓唬要砸店 → 店主只好交出钱袋 → 敲诈；勒索
+idea: 凶狠的人举着大锤对准小店橱窗，店主发抖地递出钱袋
 items:
-  - {type: moneybag, at: [300, 280], scale: 1.6}
-  - {type: hand, at: [300, 200], scale: 1.2, ang: 180, curl: 0.8}
-  - {type: bold_arrow, pts: [[160, 220], [200, 150], [260, 130]], width: 10, col: red}
-  - {type: coin_face, at: [270, 440], scale: 0.4}
-  - {type: coin_face, at: [330, 480], scale: 0.4}
-  - {type: motion, at: [300, 400], ang: 90, n: 2, len: 20, gap: 20}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [450, 470], scale: 1.3}
+  - {type: b96_window, at: [450, 380], scale: 0.6}
+  - {type: person, name: t, hip: [170, 360], face: right, mood: angry, hat: ink, hands: {r: [230, 200], l: [210, 210]}, feet: {l: [130, 466], r: [200, 466]}}
+  - {type: hammer, at: [240, 160], scale: 1.0, ang: 30}
+  - {type: person, name: s, hip: [330, 380], face: left, mood: surprise, scale: 0.85, hands: {l: [260, 320], r: [350, 390]}, feet: {l: [310, 466], r: [350, 466]}, scarf: red}
+  - {type: moneybag, at: [250, 310], scale: 0.5}
+  - {type: effort, at: [330, 250], r: 30, angles: [-160, -20], len: 10, col: ink}

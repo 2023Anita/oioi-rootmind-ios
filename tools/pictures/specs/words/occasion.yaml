@@ -1,13 +1,13 @@
 id: occasion
 kind: word
 root: cad
-chain: 正好落下的那一刻 → 事情发生的时候 → 场合；时机
-idea: 果子落下的一刻，人正好端着碗在树下接住，旁边一只钟
+chain: 事情落到这一刻 → 婚礼这种场合 → 场合；时机
+idea: 挂着彩旗的婚礼现场，一对新人站在三层蛋糕旁，宾客鼓掌
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 60]]}
-  - {type: tree, at: [180, 330], scale: 2.0, fruit: [[-24, -40], [20, -26]]}
-  - {type: dashes, pts: [[280, 270], [330, 320], [340, 370]], w: 3, head: 12}
-  - {type: ball, at: [340, 395], r: 16, col: gold}
-  - {type: person, name: p, hip: [400, 358], face: left, mood: happy, hands: {l: [350, 410], r: [360, 415]}, feet: {l: [374, 466], r: [426, 466]}, scarf: red}
-  - {type: bowl, at: [345, 420], scale: 0.6}
-  - {type: clock, at: [480, 140], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_banner, at: [300, 90], scale: 1.2}
+  - {type: b97_cake, at: [300, 400], scale: 1.0}
+  - {type: person, hip: [180, 370], face: right, mood: happy, hands: {r: [230, 330]}, feet: {l: [160, 466], r: [200, 466]}, hat: ink}
+  - {type: person, hip: [420, 370], face: left, mood: happy, hands: {l: [370, 330]}, feet: {l: [400, 466], r: [440, 466]}, dress: paper, hair: long}
+  - {type: rings, at: [300, 250], scale: 0.5}
+  - {type: crowd, at: [300, 470], scale: 0.5, n: 7, rows: 1, happy: true}

@@ -1,12 +1,15 @@
 id: anticipation
 kind: word
 root: cept
-chain: 提前抓着盼 → 预期；期待
-idea: 孩子趴在窗边看着钟，盼着礼物送到
+chain: 数着日子盯着门口等礼物到来 → 预期；期待
+idea: 孩子踮着脚趴在窗边张望，墙上日历一格格打满勾，桌上放着待拆的礼盒
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [180, 470], scale: 1.6}
-  - {type: person, name: p, hip: [400, 392], face: left, mood: happy, scale: 0.7, feet: {l: [382, 466], r: [418, 466]}, scarf: red}
-  - {type: clock, at: [480, 140], scale: 0.7}
-  - {type: gift, at: [300, 180], scale: 0.6}
-  - {type: heart, at: [360, 270], r: 16}
+  - {type: b96_window, at: [420, 230], scale: 1.4}
+  - {type: person, hip: [360, 370], lean: 10, face: right, scale: 0.8, mood: happy, hands: {r: [410, 280], l: [395, 300]}, feet: {l: [340, 466], r: [380, 460]}, scarf: red}
+  - {type: b97_calendar, at: [150, 200], scale: 1.2}
+  - {type: b96_check, at: [120, 200], scale: 0.4}
+  - {type: b96_check, at: [150, 200], scale: 0.4}
+  - {type: b96_check, at: [180, 200], scale: 0.4}
+  - {type: gift, at: [150, 420], scale: 1.0}
+  - {type: dashes, pts: [[440, 160], [520, 120]], col: red, w: 4, head: true}

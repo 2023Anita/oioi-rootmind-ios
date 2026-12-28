@@ -1,11 +1,11 @@
 id: attempt
 kind: word
 root: tempt
-chain: 朝着目标试一下 → 尝试；企图
-idea: 人纵身一跳去够高处的星星，虚线显示差一点
+chain: 第一次试着把飞船降落到火星 → 结果歪了 → 尝试
+idea: 火箭歪斜着冲向一颗红色星球，虚线落点偏到一旁，冒出小火花
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: person, name: p, hip: [240, 306], face: right, mood: strain, hands: {r: [300, 220], l: [210, 260]}, feet: {l: [210, 420], r: [250, 430]}, bend: {r_arm: 1}, scarf: red}
-  - {type: star, at: [400, 110], r: 30}
-  - {type: dashes, pts: [[310, 210], [360, 140]], w: 3, head: 12, col: red}
-  - {type: motion, at: [240, 460], ang: 90, n: 3, len: 20, gap: 14}
+  - {type: sphere, at: [420, 400], scale: 2.0, col: red}
+  - {type: b96_rocket, at: [220, 200], scale: 1.4, ang: 130}
+  - {type: dashes, pts: [[260, 250], [330, 330], [350, 420], [320, 500]], col: red, w: 4, head: true}
+  - {type: effort, at: [320, 505], r: 24, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: star_sky, pts: [[100, 400], [150, 100], [520, 120]]}

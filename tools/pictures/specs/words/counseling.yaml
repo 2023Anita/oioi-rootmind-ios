@@ -1,11 +1,13 @@
 id: counseling
 kind: word
-chain: 坐下来倾诉，有人帮你理清 → 咨询；辅导
-idea: 学生把一团乱线交给对面的人，对方帮他理成一根直线
+chain: 坐下来倾诉 → 有人帮你把乱麻理顺 → 咨询；辅导
+idea: 两把椅子相对，学生头顶一团乱线，对面辅导老师头顶那团线已理成一条整齐的直线
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: s, hip: [140, 356], face: right, mood: sad, hands: {r: [210, 300]}, feet: {l: [115, 466], r: [165, 466]}}
-  - {type: knot, at: [240, 290], scale: 0.9}
-  - {type: person, name: c, hip: [460, 356], face: left, mood: happy, hands: {l: [380, 300]}, feet: {l: [440, 466], r: [480, 466]}, scarf: red}
-  - {type: line, pts: [[300, 300], [380, 300]], w: 4, col: red}
-  - {type: heart, at: [300, 150], r: 20}
+  - {type: chair, at: [140, 410], scale: 1.0}
+  - {type: person, name: s, hip: [146, 384], face: right, mood: sad, hands: {r: [200, 340]}, feet: {l: [210, 466], r: [226, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: chair, at: [460, 410], scale: 1.0, flip: true}
+  - {type: person, name: c, hip: [454, 384], face: left, mood: happy, hands: {l: [400, 340]}, feet: {l: [374, 466], r: [390, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: b102_curl, at: [160, 130], scale: 0.7, k: 1.2}
+  - {type: bold_arrow, pts: [[230, 120], [300, 110], [360, 120]], width: 14, col: red}
+  - {type: line, pts: [[390, 120], [520, 120]], w: 5}

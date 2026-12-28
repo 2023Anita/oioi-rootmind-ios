@@ -1,13 +1,14 @@
 id: apology
 kind: word
 root: log
-chain: 为脱罪而说的话 → 低头认错 → 道歉
-idea: 红围巾的人深深弯腰，对面前的人说话，地上是打碎的杯子
+chain: 公司在被污染的河边公开鞠躬道歉 → 道歉
+idea: 发言人在讲台后深深鞠躬，身后河里漂着被污染的灰色泡沫和死鱼
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50], [440, 40]]}
-  - {type: person, name: p, hip: [210, 364], face: right, mood: sad, lean: 40, hands: {l: [260, 370], r: [270, 380]}, feet: {l: [188, 466], r: [232, 466]}, scarf: red}
-  - {type: bubble, at: [370, 160], rx: 70, ry: 44, kind: speech, tail: [310, 230], fill: gold, dots: [[345, 160], [370, 160], [395, 160]]}
-  - {type: person, name: q, hip: [450, 364], face: left, mood: calm, hands: {l: [420, 380], r: [480, 380]}, feet: {l: [428, 466], r: [472, 466]}}
-  - {type: cup, at: [330, 450], scale: 0.5, ang: 90}
-  - {type: line, pts: [[300, 462], [312, 452]], w: 3}
-  - {type: line, pts: [[350, 465], [362, 457]], w: 3}
+  - {type: river, from: [380, 120], to: [560, 300], w0: 40, w1: 80, bend: 20}
+  - {type: fish, at: [470, 220], scale: 0.5, ang: 180}
+  - {type: b96_steam, at: [430, 180], scale: 0.6}
+  - {type: factory, at: [500, 120], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: s, hip: [260, 380], lean: 60, face: left, mood: sad, hands: {l: [210, 380], r: [230, 380]}, feet: {l: [250, 466], r: [285, 466]}, scarf: red}
+  - {type: b101_podium, at: [160, 410], scale: 1.4}
+  - {type: crowd, at: [430, 450], n: 4, rows: 1, gap: 40, scale: 0.8}

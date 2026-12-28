@@ -1,11 +1,14 @@
 id: recently
 kind: word
-chain: 离现在很近的时候 → 最近
-idea: 日历的最后一格画着红圈，刚挖出的船还沾着泥
+chain: 刚刚种下 → 土还湿着 → 最近
+idea: 刚种下的小苗，铲子还插在新土里，水壶还在滴水，地上一串新鲜脚印
 items:
-  - {type: paper, at: [300, 200], scale: 2.4, lines: 0}
-  - {type: dashes, pts: [[200, 150], [400, 150]], w: 2, head: 0}
-  - {type: dashes, pts: [[200, 200], [400, 200]], w: 2, head: 0}
-  - {type: ringshape, at: [380, 240], r: 18, fill: red, opacity: 0.6}
-  - {type: boat, at: [300, 420], scale: 1.2}
-  - {type: wash, pts: [[120, 440], [480, 440], [480, 480], [120, 480]], col: gold, opacity: 0.5}
+  - {type: ground, y: 450, x: [40, 560]}
+  - {type: poly, pts: [[220, 450], [380, 450], [360, 430], [240, 430]], fill: ink, opacity: 0.3}
+  - {type: sprout, at: [300, 435], scale: 1.4, stage: 1}
+  - {type: shovel, at: [400, 380], scale: 1.0, ang: 20}
+  - {type: jug, at: [200, 330], scale: 0.7, ang: 30}
+  - {type: drops, pts: [[245, 365], [250, 395], [255, 420]], scale: 0.25}
+  - {type: footprints, pts: [[440, 500], [560, 520]], n: 3, scale: 0.6}
+  - {type: b97_calendar, at: [110, 150], scale: 1.2, mark: [12]}
+  - {type: sun, at: [480, 120], scale: 0.7, half: true}

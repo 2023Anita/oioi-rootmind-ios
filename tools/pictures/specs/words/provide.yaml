@@ -1,13 +1,13 @@
 id: provide
 kind: word
 root: vis
-chain: 预先看到并备好 → 提供
-idea: 红树林的根下面藏着小鱼，树枝伸出去给它们遮着
+chain: 预先看到并备好 → 把饭和水递过去 → 提供
+idea: 红围巾的人把一碗热饭和一壶水递给坐着的饿人，箭头指向他
 items:
-  - {type: wash, pts: [[66, 360], [534, 360], [534, 500], [66, 500]], col: sky, opacity: 0.35}
-  - {type: water, y: 380, x: [85, 515], rows: 3, col: sky}
-  - {type: tree, at: [300, 270], scale: 1.8, roots: true}
-  - {type: fish, at: [200, 450], scale: 0.5}
-  - {type: fish, at: [400, 440], scale: 0.5, flip: true}
-  - {type: fish, at: [300, 480], scale: 0.4}
-  - {type: eye_small, at: [480, 140]}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: happy, hands: {r: [280, 310], l: [250, 330]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: bowl, at: [290, 300], scale: 0.8, food: true, steam: true}
+  - {type: jug, at: [250, 360], scale: 0.5, level: 0.7}
+  - {type: chair, at: [440, 410]}
+  - {type: person, name: q, hip: [446, 380], face: left, mood: sad, hands: {l: [380, 330], r: [470, 400]}, feet: {l: [380, 466], r: [396, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bold_arrow, pts: [[200, 200], [300, 180], [390, 230]], width: 16, col: red}

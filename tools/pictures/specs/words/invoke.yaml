@@ -1,11 +1,14 @@
 id: invoke
 kind: word
 root: voc
-chain: 把声音唤进来 → 援引；祈求
-idea: 律师举着一本旧案卷，从里面喊出一个声音支持自己
+chain: 把声音唤进来 → 举出旧案卷来撑腰 → 援引
+idea: 法庭上律师高举一卷旧案卷大声说，法官的木槌在前，旧卷射出光
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: person, name: p, hip: [200, 356], face: right, mood: shout, hands: {r: [290, 240]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: book, at: [300, 230], scale: 0.7}
-  - {type: sound, at: [300, 190], ang: -60, span: 60, n: 3, r0: 30, step: 24}
-  - {type: bold_arrow, pts: [[480, 160], [360, 220]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 370], face: right, mood: shout, hands: {r: [210, 210], l: [200, 330]}, feet: {l: [140, 466], r: [180, 466]}, scarf: red}
+  - {type: scroll, at: [230, 180], scale: 0.9}
+  - {type: star, at: [290, 130], r: 14, sparkle: true}
+  - {type: sound, at: [230, 270], ang: 0, span: 50, n: 3}
+  - {type: poly, pts: [[360, 470], [360, 330], [540, 330], [540, 470]], fill: gold}
+  - {type: gavel, at: [450, 290], scale: 0.9}
+  - {type: dashes, pts: [[290, 200], [360, 240], [410, 270]], w: 3, head: 12, col: red}

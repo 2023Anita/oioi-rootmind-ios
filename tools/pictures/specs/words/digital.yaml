@@ -1,9 +1,13 @@
 id: digital
 kind: word
-chain: 照片变成屏幕上的一格格点 → 数字的
-idea: 一个相机，旁边屏幕上的画面由一个个小方格拼成
+chain: 相机一拍 → 景物变成一格格的小方点 → 数字的
+idea: 左边一棵真树，相机对着它拍，右边屏幕上是由小方格拼成的像素树
 items:
-  - {type: box, at: [80, 260], size: [140, 90], depth: 20}
-  - {type: ringshape, at: [150, 305], r: 30, fill: sky}
-  - {type: arrow, pts: [[250, 300], [310, 300]], col: red, w: 5}
-  - {type: blocks, at: [330, 420], size: [36, 36], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [0, 1], [2, 1], [4, 1], [1, 2], [3, 2], [0, 3], [2, 3], [4, 3]], cols: [sky, gold, red]}
+  - {type: ground, y: 470, x: [40, 260]}
+  - {type: tree, at: [130, 330], scale: 0.9}
+  - {type: b97_camera, at: [270, 200], scale: 0.8}
+  - {type: poly, pts: [[340, 190], [540, 190], [540, 370], [340, 370]], fill: ink, opacity: 0.15}
+  - {type: b103_pixels, at: [440, 280], scale: 1.2}
+  - {type: line, pts: [[440, 370], [440, 410]]}
+  - {type: line, pts: [[400, 410], [480, 410]]}
+  - {type: dashes, pts: [[290, 230], [340, 260]], w: 3, head: 12, col: red}

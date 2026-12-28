@@ -1,10 +1,15 @@
 id: guilty
 kind: word
-chain: 错过朋友生日，心里过意不去 → 内疚的；有罪的
-idea: 人低着头抓着后脑勺，面前日历上一个蛋糕日子被红叉划掉
+chain: 法槌落下，判他有罪 → 有罪的；内疚的
+idea: 法官的法槌重重砸下，旁边一个低着头的人被关在小屋般的围栏后面
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [200, 356], face: right, mood: sad, look: 25, hands: {r: [200, 230], l: [170, 400]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
-  - {type: gift, at: [420, 330], scale: 1.1}
-  - {type: b96_cross_x, at: [420, 330], scale: 1.0}
-  - {type: drops, pts: [[250, 200]], scale: 0.25}
+  - {type: gavel, at: [170, 230], scale: 1.6, ang: -20}
+  - {type: effort, at: [170, 330], r: 40, angles: [200, 250, 290, 340], len: 16}
+  - {type: line, pts: [[80, 350], [260, 350]], w: 8}
+  - {type: person, hip: [430, 364], face: left, look: 30, mood: sad, hands: {l: [410, 420], r: [450, 420]}, feet: {l: [406, 466], r: [454, 466]}}
+  - {type: line, pts: [[340, 180], [340, 470]], w: 5}
+  - {type: line, pts: [[390, 180], [390, 470]], w: 5}
+  - {type: line, pts: [[470, 180], [470, 470]], w: 5}
+  - {type: line, pts: [[520, 180], [520, 470]], w: 5}
+  - {type: line, pts: [[330, 180], [530, 180]], w: 6}

@@ -1,17 +1,15 @@
 id: seemingly
 kind: word
-chain: 白天看空无一物 → 夜里动物全出来 → 表面上；似乎
-idea: 左半边烈日下空荡沙丘，右半边月夜里沙洞中探出一双双眼睛
+chain: 地面上看空无一物 → 地下全是动物 → 表面上；似乎
+idea: 烈日下的沙地表面空荡荡，剖开的地下却有好几个洞，洞里藏着老鼠、蛇和虫
 items:
-  - {type: wash, pts: [[300, 40], [560, 40], [560, 560], [300, 560]], col: ink, opacity: 0.22}
-  - {type: poly, pts: [[40, 420], [160, 370], [300, 410], [440, 360], [560, 410], [560, 560], [40, 560]], fill: gold}
-  - {type: sun, at: [150, 150], scale: 0.8}
-  - {type: moon, at: [450, 140], scale: 0.7}
-  - {type: hole, at: [380, 440], scale: 0.5}
-  - {type: hole, at: [490, 470], scale: 0.5}
-  - {type: eye_small, at: [370, 430], scale: 0.5}
-  - {type: eye_small, at: [394, 430], scale: 0.5}
-  - {type: eye_small, at: [480, 460], scale: 0.5}
-  - {type: eye_small, at: [504, 460], scale: 0.5}
-  - {type: mouse, at: [430, 380], scale: 0.5}
-  - {type: dashes, pts: [[300, 60], [300, 540]], w: 3}
+  - {type: sun, at: [470, 90], scale: 0.8}
+  - {type: poly, pts: [[40, 230], [180, 210], [320, 236], [460, 214], [560, 230], [560, 560], [40, 560]], fill: gold}
+  - {type: hole, at: [140, 330], scale: 1.0}
+  - {type: mouse, at: [140, 325], scale: 0.6}
+  - {type: hole, at: [380, 310], scale: 1.0}
+  - {type: b98_snake, at: [380, 305], scale: 0.6}
+  - {type: hole, at: [260, 450], scale: 1.0}
+  - {type: b97_bug, at: [260, 448], scale: 0.5}
+  - {type: magnifier, at: [500, 420], scale: 0.9}
+  - {type: dashes, pts: [[40, 240], [560, 240]], w: 2, col: red}

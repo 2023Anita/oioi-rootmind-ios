@@ -1,10 +1,14 @@
 id: critical
 kind: word
 root: crit
-chain: 分出生死的关头 → 关键的；批评的
-idea: 球停在尖尖的山顶上，往哪边滚都可能
+chain: 到了判断关头 → 这一环断了就全完 → 关键的；批评的
+idea: 一条铁链吊着一块大石头，链子中间只有一环是红色、正在裂开，下面的人紧张地抬头
 items:
-  - {type: poly, pts: [[60, 470], [300, 220], [540, 470]], fill: gold}
-  - {type: ball, at: [300, 192], r: 28, col: red}
-  - {type: bold_arrow, pts: [[250, 160], [150, 220]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[350, 160], [450, 220]], width: 12, col: red}
+  - {type: line, pts: [[180, 50], [420, 50]], w: 7}
+  - {type: chain, a: [300, 50], b: [300, 170], n: 3}
+  - {type: ringshape, at: [300, 190], r: 18, k: 2.0, fill: red, opacity: 0.8}
+  - {type: chain, a: [300, 210], b: [300, 290], n: 2}
+  - {type: stone, at: [300, 340], r: 60}
+  - {type: effort, at: [300, 190], r: 34, angles: [0, 30, 150, 180], len: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [470, 380], face: left, mood: surprise, scale: 0.8, look: -30, hands: {l: [440, 300]}, feet: {l: [455, 466], r: [485, 466]}, scarf: red}

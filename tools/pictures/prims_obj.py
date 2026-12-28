@@ -2737,3 +2737,13 @@ def b96_carpet(cv, it):
         o.ink([(x, 24), (x, 32)], 0.4)
     for x in range(-78, 80, 12):
         o.ink([(x, -24), (x * 0.98, -32)], 0.4)
+import prims_b102  # noqa: E402,F401  (batch 102 objects, all b102_*)
+import prims_b101  # noqa: E402,F401  (batch 101 objects, all b101_*)
+
+
+import prims_b103  # noqa: E402,F401  (batch 103 objects, all b103_*)
+import prims_b107  # noqa: E402,F401  (batch 107 objects, all b107_*)
+import prims_b104  # noqa: E402,F401  (batch 104 objects, all b104_*)
+import prims_b108  # noqa: E402,F401  (batch 108 objects, all b108_*)
+import prims_b105  # noqa: E402,F401  (batch 105 objects, all b105_*)
+import prims_b106  # noqa: E402,F401  (batch 106 objects, all b106_*)

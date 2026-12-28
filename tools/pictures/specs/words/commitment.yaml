@@ -1,10 +1,18 @@
 id: commitment
 kind: word
 root: mit
-chain: 把自己交出去 → 全心投入 → 承诺；投入
-idea: 红围巾的人双手捧出一颗红心，郑重地交给对面的人
+chain: 把自己交出去 → 日晒雨淋年年来种 → 承诺；投入
+idea: 志愿者跪在湿地里一株株种苗，头顶日月交替的弧线和翻过的日历页
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [430, 40]]}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: calm, hands: {l: [270, 290], r: [280, 300]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
-  - {type: heart, at: [300, 280], r: 34, col: red}
-  - {type: person, name: q, hip: [430, 364], face: left, mood: happy, hands: {l: [340, 300], r: [350, 310]}, feet: {l: [408, 466], r: [452, 466]}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: water, y: 470, x: [300, 560], rows: 2, gap: 12}
+  - {type: person, name: p, hip: [200, 414], lean: 30, face: right, mood: strain, hands: {r: [280, 450], l: [260, 456]}, feet: {l: [140, 466], r: [220, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: sprout, at: [320, 450], scale: 0.4, stage: 1}
+  - {type: sprout, at: [380, 450], scale: 0.45, stage: 2}
+  - {type: sprout, at: [440, 450], scale: 0.5, stage: 2}
+  - {type: sprout, at: [500, 450], scale: 0.55, stage: 2}
+  - {type: sun, at: [130, 140], scale: 0.5}
+  - {type: moon, at: [470, 130], scale: 0.5}
+  - {type: dashes, pts: [[170, 130], [300, 70], [430, 120]], w: 3, head: 12, col: red}
+  - {type: b97_calendar, at: [300, 230], scale: 0.6}
+  - {type: drops, pts: [[250, 340]], scale: 0.25}

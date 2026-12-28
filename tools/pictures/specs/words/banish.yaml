@@ -1,11 +1,13 @@
 id: banish
 kind: word
-chain: 宣告放逐 → 赶出城外 → 驱逐；消除
-idea: 城堡大门口，一只手指着远方，背着包袱的人垂头离开
+chain: 被押上小船送到远方孤岛 → 驱逐；流放
+idea: 卫兵在岸边伸手指向远方，一个人孤零零坐在小船上被送往远处的小岛
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: castle, at: [140, 400], scale: 1.6}
-  - {type: hand, at: [270, 260], scale: 0.9, ang: 90, curl: 0.8}
-  - {type: person, name: p, hip: [450, 380], face: right, mood: sad, hands: {r: [470, 300], l: [420, 420]}, feet: {l: [430, 466], r: [470, 466]}}
-  - {type: sack, at: [490, 290], scale: 0.6}
-  - {type: dashes, pts: [[320, 450], [530, 450]], col: red, head: 12}
+  - {type: water, y: 400, x: [40, 560], rows: 4, gap: 20}
+  - {type: island, at: [480, 360], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 160]}
+  - {type: person, hip: [100, 360], face: right, mood: angry, hat: ink, hands: {r: [190, 290], l: [70, 410]}, feet: {l: [80, 466], r: [125, 466]}, scarf: false}
+  - {type: spear, at: [60, 330], scale: 1.0, ang: -90}
+  - {type: boat, at: [300, 420], scale: 0.9}
+  - {type: person, hip: [290, 380], face: left, scale: 0.6, mood: sad, feet: {l: [280, 410], r: [300, 410]}, scarf: red}
+  - {type: bold_arrow, pts: [[330, 300], [430, 280]], width: 14, col: red}

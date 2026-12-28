@@ -1,11 +1,15 @@
 id: argument
 kind: word
-chain: 有理有据地讲 → 论点；争论
-idea: 一个论点放在三根证据柱子上，稳稳立着
+chain: 结论搭在三根证据柱子上 → 论点
+idea: 发言者指着一块高台：顶上一颗大星（结论），下面三根柱子各托着放大镜、图表、书
 items:
-  - {type: poly, pts: [[150, 200], [450, 200], [450, 240], [150, 240]], fill: red, opacity: 0.6}
-  - {type: pillar, at: [180, 340], scale: 0.9}
-  - {type: pillar, at: [300, 340], scale: 0.9}
-  - {type: pillar, at: [420, 340], scale: 0.9}
-  - {type: book, at: [300, 170], scale: 0.5}
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[220, 210], [520, 210]], w: 10, col: red}
+  - {type: star, at: [370, 160], r: 34, col: gold}
+  - {type: pillar, at: [250, 340], scale: 0.9}
+  - {type: pillar, at: [370, 340], scale: 0.9}
+  - {type: pillar, at: [490, 340], scale: 0.9}
+  - {type: magnifier, at: [250, 430], scale: 0.5}
+  - {type: b96_graph, at: [370, 430], scale: 0.4}
+  - {type: book, at: [490, 435], scale: 0.4}
+  - {type: person, hip: [100, 360], face: right, mood: calm, hands: {r: [190, 220], l: [80, 420]}, feet: {l: [80, 466], r: [125, 466]}, scarf: red}

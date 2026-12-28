@@ -1,11 +1,15 @@
 id: costly
 kind: word
-chain: 一下花出去一大笔钱 → 昂贵的；代价高的
-idea: 一张巨大的价签，钱袋被掏空，钱币哗哗飞走
+chain: 一下花出去一大笔 → 昂贵的；代价高的
+idea: 一辆汽车打了红叉被召回，旁边钱袋里的金币哗哗往外飞，老板抱着头
 items:
-  - {type: tag, at: [200, 200], scale: 2.4, ang: -10}
-  - {type: moneybag, at: [400, 400], scale: 1.4}
-  - {type: coin, at: [470, 280], scale: 0.4}
-  - {type: coin, at: [520, 220], scale: 0.4}
-  - {type: coin, at: [430, 200], scale: 0.4}
-  - {type: bold_arrow, pts: [[440, 320], [500, 170]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_car, at: [140, 420], scale: 1.0}
+  - {type: b96_cross_x, at: [140, 330], scale: 0.5}
+  - {type: moneybag, at: [380, 380], scale: 1.6}
+  - {type: coin, at: [330, 220], scale: 0.4}
+  - {type: coin, at: [400, 180], scale: 0.4}
+  - {type: coin, at: [470, 210], scale: 0.4}
+  - {type: coin, at: [440, 140], scale: 0.4}
+  - {type: motion, at: [380, 260], ang: -90, n: 3, len: 30, gap: 14}
+  - {type: person, name: b, hip: [520, 380], face: left, mood: sad, scale: 0.7, hands: {l: [500, 290], r: [535, 290]}, feet: {l: [505, 466], r: [535, 466]}}

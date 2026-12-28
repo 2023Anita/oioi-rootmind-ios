@@ -1,12 +1,14 @@
 id: gratify
 kind: word
 root: grat
-chain: 让人愉快 → 心愿被满足 → 使满意
-idea: 人收到一直想要的礼物，笑着抱住，周围冒小心心
+chain: 心里想要冰淇淋，正好递到手上 → 使满意
+idea: 孩子的想法泡里是一个冰淇淋，一只手正把真的冰淇淋递给他，孩子乐开了花
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 380], face: front, mood: happy, hands: {r: [330, 310], l: [270, 310]}, feet: {l: [280, 466], r: [320, 466]}}
-  - {type: gift, at: [300, 300], scale: 0.8}
-  - {type: heart, at: [180, 170], r: 18}
-  - {type: heart, at: [420, 150], r: 22}
-  - {type: star, at: [300, 100], r: 14, col: gold}
+  - {type: person, hip: [180, 390], scale: 0.85, face: right, mood: happy, hands: {r: [300, 300], l: [150, 430]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: bubble, at: [190, 120], rx: 70, ry: 56, kind: thought, tail: [180, 250]}
+  - {type: b104_icecream, at: [190, 125], scale: 0.6}
+  - {type: hand, at: [400, 290], scale: 0.9, ang: -90, flip: true}
+  - {type: b104_icecream, at: [320, 280], scale: 0.9}
+  - {type: star, at: [100, 260], r: 12, col: gold}
+  - {type: heart, at: [260, 220], r: 14}

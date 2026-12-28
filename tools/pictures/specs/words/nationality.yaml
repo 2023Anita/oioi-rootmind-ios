@@ -1,11 +1,16 @@
 id: nationality
 kind: word
 root: nat
-chain: 出生所属 → 国籍
-idea: 人一手拿着护照本，一手举着小旗，站在一片国土地图上
+chain: 出生属于哪国 → 每人护照上一面旗 → 国籍
+idea: 三个学生各举着一本颜色不同的护照，护照上方各插一面不同颜色的旗
 items:
-  - {type: globe, at: [420, 250], scale: 1.6}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {l: [140, 330], r: [240, 240]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
-  - {type: flag, at: [240, 208], scale: 0.8}
-  - {type: book, at: [130, 330], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [120, 380], face: front, mood: happy, scale: 0.85, hands: {r: [160, 290]}, feet: {l: [104, 466], r: [136, 466]}, scarf: red}
+  - {type: b105_passport, at: [170, 270], scale: 0.7, col: red}
+  - {type: flag, at: [130, 130], scale: 0.5, col: red}
+  - {type: person, hip: [300, 380], face: front, mood: happy, scale: 0.85, hands: {r: [340, 290]}, feet: {l: [284, 466], r: [316, 466]}, scarf: sky}
+  - {type: b105_passport, at: [350, 270], scale: 0.7, col: sky}
+  - {type: flag, at: [310, 130], scale: 0.5, col: sky}
+  - {type: person, hip: [480, 380], face: front, mood: happy, scale: 0.85, hands: {r: [520, 290]}, feet: {l: [464, 466], r: [496, 466]}, scarf: sage}
+  - {type: b105_passport, at: [530, 270], scale: 0.7, col: sage}
+  - {type: flag, at: [490, 130], scale: 0.5, col: sage}

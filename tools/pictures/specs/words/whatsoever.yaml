@@ -1,11 +1,13 @@
 id: whatsoever
 kind: word
-chain: 翻遍了也一点都没有 → 丝毫；无论什么
-idea: 空箱子打开着，放大镜照进去，里面什么也没有，旁边红叉
+chain: 翻遍每个箱子，一点东西都没有 → 丝毫；无论什么
+idea: 侦探拿放大镜，面前三个箱子全打开，里面都是空的，上方一个大红叉
 items:
-  - {type: box, at: [160, 300], size: [220, 140], depth: 50}
-  - {type: line, pts: [[160, 300], [120, 190]], w: 4}
-  - {type: line, pts: [[380, 300], [420, 190]], w: 4}
-  - {type: magnifier, at: [280, 220], scale: 1.2, ang: -30}
-  - {type: line, pts: [[440, 370], [500, 430]], w: 6, col: red}
-  - {type: line, pts: [[500, 370], [440, 430]], w: 6, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40]]}
+  - {type: person, name: p, hip: [110, 360], face: right, mood: think, hands: {r: [180, 330], l: [90, 400]}, feet: {l: [90, 466], r: [130, 466]}, hat: ink, scarf: red}
+  - {type: magnifier, at: [200, 320], scale: 0.7}
+  - {type: box, at: [230, 390], size: [90, 70], depth: 24, dang: -30, faces: {top: paper}, opacity: {top: 0.2}}
+  - {type: box, at: [340, 390], size: [90, 70], depth: 24, dang: -30, faces: {top: paper}, opacity: {top: 0.2}}
+  - {type: box, at: [450, 390], size: [90, 70], depth: 24, dang: -30, faces: {top: paper}, opacity: {top: 0.2}}
+  - {type: line, pts: [[300, 120], [440, 260]], col: red, w: 9}
+  - {type: line, pts: [[440, 120], [300, 260]], col: red, w: 9}

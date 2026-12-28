@@ -1,12 +1,14 @@
 id: exile
 kind: word
-chain: 被赶出家乡远走他乡 → 流放；流亡者
-idea: 人背着包袱走出城门，回头看，箭头指向远方
+chain: 被赶出城门 → 背着包袱回望家乡 → 流放；流亡者
+idea: 城门口卫兵伸手指向外面，背着包袱的人走在城外荒路上，回头望着城，中间一道红虚线国界
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: castle, at: [120, 380], scale: 1.4}
-  - {type: person, name: p, hip: [340, 360], face: right, mood: sad, hands: {r: [380, 250], l: [300, 340]}, feet: {l: [318.0, 466], r: [362.0, 466]}, scarf: red, look: -15}
-  - {type: line, pts: [[380, 250], [330, 230]], w: 4}
-  - {type: sack, at: [320, 240], scale: 0.6}
-  - {type: bold_arrow, pts: [[400, 420], [540, 420]], width: 16, col: red}
-  - {type: dashes, pts: [[200, 470], [300, 470]], w: 3, head: 0}
+  - {type: castle, at: [110, 330], scale: 0.9}
+  - {type: person, name: g, hip: [200, 380], face: right, mood: angry, hat: ink, scale: 0.8, hands: {r: [270, 320], l: [180, 390]}, feet: {l: [185, 466], r: [220, 466]}}
+  - {type: dashes, pts: [[290, 140], [290, 470]], w: 4, col: red}
+  - {type: person, name: p, hip: [430, 360], face: right, mood: sad, look: -30, hands: {r: [460, 300], l: [400, 370]}, feet: {l: [400, 466], r: [460, 466]}, scarf: red}
+  - {type: line, pts: [[460, 300], [400, 250]], w: 4}
+  - {type: sack, at: [395, 240], scale: 0.5}
+  - {type: bold_arrow, pts: [[330, 160], [430, 150], [530, 170]], width: 14, col: red}
+  - {type: b98_dune, at: [520, 450], scale: 0.6}

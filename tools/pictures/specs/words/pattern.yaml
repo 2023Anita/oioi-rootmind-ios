@@ -1,12 +1,16 @@
 id: pattern
 kind: word
 root: patr
-chain: 父辈当样板 → 照着做 → 模式；图案
-idea: 爸爸在地上铺一块花砖，孩子照着铺同样的花纹
+chain: 照着样板一遍遍重复 → 模式；图案
+idea: 一块花布上星、心、星、心规律重复，最后一格用虚线预示下一个
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: f, hip: [140, 364], face: right, mood: calm, lean: 20, hands: {r: [220, 430]}, feet: {l: [118, 466], r: [162, 466]}, beard: true}
-  - {type: person, name: p, hip: [400, 406], face: right, mood: happy, scale: 0.6, lean: 20, hands: {r: [440, 450]}, feet: {l: [387, 466], r: [413, 466]}, scarf: red}
-  - {type: blocks, at: [230, 466], size: [50, 24], cells: [[0, 0], [1, 0]], cols: [gold, red]}
-  - {type: blocks, at: [470, 466], size: [40, 20], cells: [[0, 0], [1, 0]], cols: [gold, red]}
-  - {type: dashes, pts: [[300, 430], [460, 430]], w: 3, head: 12}
+  - {type: poly, pts: [[90, 120], [510, 120], [510, 480], [90, 480]], fill: gold, opacity: 0.25}
+  - {type: star, at: [160, 190], r: 30, col: red}
+  - {type: heart, at: [300, 190], r: 30, col: sky}
+  - {type: star, at: [440, 190], r: 30, col: red}
+  - {type: heart, at: [160, 300], r: 30, col: sky}
+  - {type: star, at: [300, 300], r: 30, col: red}
+  - {type: heart, at: [440, 300], r: 30, col: sky}
+  - {type: star, at: [160, 410], r: 30, col: red}
+  - {type: heart, at: [300, 410], r: 30, col: sky}
+  - {type: dashes, pts: [[410, 380], [470, 380], [470, 440], [410, 440], [410, 380]], w: 3}

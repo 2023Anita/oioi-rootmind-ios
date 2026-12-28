@@ -1,12 +1,13 @@
 id: follower
 kind: word
-chain: 一个人在前走，一串人跟在后 → 追随者；粉丝
-idea: 红围巾的人在前面走，后面一排小人沿着他的脚印跟上
+chain: 一人举旗在前，一串人跟着走 → 追随者；粉丝
+idea: 领头人举着红旗往前走，后面一串同样大小的人排队跟随，都看着他
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [470, 360], face: right, mood: happy, feet: {l: [448.0, 466], r: [492.0, 466]}, scarf: red}
-  - {type: person, name: a, hip: [360, 381], face: right, mood: happy, scale: 0.8, feet: {l: [342.4, 466], r: [377.6, 466]}, scarf: gold}
-  - {type: person, name: b, hip: [260, 392], face: right, mood: happy, scale: 0.7, feet: {l: [244.6, 466], r: [275.4, 466]}, scarf: sky}
-  - {type: person, name: c, hip: [175, 402], face: right, mood: happy, scale: 0.6, feet: {l: [161.8, 466], r: [188.2, 466]}, scarf: sage}
-  - {type: person, name: d, hip: [105, 413], face: right, mood: happy, scale: 0.5, feet: {l: [94.0, 466], r: [116.0, 466]}}
-  - {type: arrow, pts: [[110, 500], [440, 500]], col: red, w: 5}
+  - {type: person, name: l, hip: [470, 358], face: right, mood: happy, hands: {r: [520, 240], l: [440, 410]}, feet: {l: [440, 466], r: [500, 466]}, scarf: red}
+  - {type: flag, at: [530, 190], scale: 0.7}
+  - {type: person, hip: [360, 368], face: right, mood: happy, scale: 0.9, hands: {l: [340, 420], r: [384, 420]}, feet: {l: [336, 466], r: [386, 466]}}
+  - {type: person, hip: [260, 368], face: right, mood: happy, scale: 0.9, hands: {l: [240, 420], r: [284, 420]}, feet: {l: [236, 466], r: [286, 466]}}
+  - {type: person, hip: [160, 368], face: right, mood: happy, scale: 0.9, hands: {l: [140, 420], r: [184, 420]}, feet: {l: [136, 466], r: [186, 466]}}
+  - {type: person, hip: [70, 368], face: right, mood: happy, scale: 0.9, hands: {l: [50, 420], r: [94, 420]}, feet: {l: [46, 466], r: [96, 466]}}
+  - {type: bold_arrow, pts: [[120, 180], [420, 180]], width: 12, col: red}

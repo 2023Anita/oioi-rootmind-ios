@@ -1,11 +1,12 @@
 id: characterize
 kind: word
 root: charact
-chain: 刻画出特征 → 描述…的特征
-idea: 人在画板上一笔笔画出一张有特点的脸
+chain: 刻画记号 → 指出一条条特点 → 描述…的特征
+idea: 大侧脸画像，几支红箭头分别指向大胡子、大耳朵、高鼻子，旁边的人拿笔在纸上记
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: easel, at: [360, 340], scale: 2.0}
-  - {type: mask, at: [360, 300], scale: 0.8}
-  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [290, 300]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
-  - {type: brush, at: [295, 290], scale: 0.6, ang: -30}
+  - {type: profile_head, at: [260, 280], scale: 1.4}
+  - {type: arrow, pts: [[90, 120], [170, 200]], col: red, w: 5}
+  - {type: arrow, pts: [[420, 150], [370, 240]], col: red, w: 5}
+  - {type: arrow, pts: [[430, 420], [360, 360]], col: red, w: 5}
+  - {type: paper, at: [490, 300], scale: 0.9, lines: 4}
+  - {type: pen, at: [530, 250], scale: 0.7, ang: 30}

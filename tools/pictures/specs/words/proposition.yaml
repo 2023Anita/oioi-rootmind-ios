@@ -1,14 +1,16 @@
 id: proposition
 kind: word
 root: pos
-chain: 放到前面的话 → 摆上桌的提议 → 主张；提议
-idea: 人跨一步把一张纸放到众人面前的桌上，红箭头向前
+chain: 放到前面的话 → 摆上桌待证明 → 主张；命题
+idea: 人把一张画着三角形的纸放到桌子正中，对面两人凑过来看，一人点头
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40]]}
-  - {type: line, pts: [[270, 390], [420, 390]], w: 7, col: ink}
-  - {type: line, pts: [[286, 392], [286, 468]], w: 5, col: ink}
-  - {type: line, pts: [[404, 392], [404, 468]], w: 5, col: ink}
-  - {type: paper, at: [330, 362], scale: 0.45, ang: -80, lines: 3}
-  - {type: person, name: p, hip: [190, 364], face: right, mood: happy, lean: 12, feet: {l: [150, 466], r: [226, 466]}, hands: {r: [300, 370], l: [290, 360]}, scarf: red}
-  - {type: crowd, at: [480, 436], scale: 0.8, n: 4, rows: 2, gap: 40}
-  - {type: bold_arrow, pts: [[140, 140], [300, 140]], width: 20, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[160, 380], [440, 380]], w: 6}
+  - {type: line, pts: [[180, 380], [180, 466]], w: 4}
+  - {type: line, pts: [[420, 380], [420, 466]], w: 4}
+  - {type: person, name: p, hip: [110, 360], face: right, mood: calm, hands: {r: [280, 370], l: [80, 380]}, feet: {l: [80, 466], r: [140, 466]}, scarf: red}
+  - {type: paper, at: [300, 360], scale: 0.8, ang: 90}
+  - {type: poly, pts: [[280, 375], [320, 375], [300, 345]], fill: red, opacity: 0.6}
+  - {type: person, name: a, hip: [480, 360], lean: -10, face: left, mood: think, hands: {l: [430, 330], r: [510, 380]}, feet: {l: [460, 466], r: [510, 466]}}
+  - {type: bold_arrow, pts: [[140, 200], [240, 180], [300, 300]], width: 16, col: red}
+  - {type: b96_check, at: [450, 180], scale: 1.0}

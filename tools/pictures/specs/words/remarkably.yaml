@@ -1,12 +1,16 @@
 id: remarkably
 kind: word
-chain: 两只像得惊人 → 非常；显著地
-idea: 两只一模一样的鸟并排站着，放大镜对着它们，头顶冒出亮星
+chain: 一排小苗里一棵高得出奇 → 非常；显著地
+idea: 一排矮矮的小苗中间，一棵向日葵高高窜到画面顶上，旁边强调线
 items:
-  - {type: line, pts: [[80, 400], [520, 400]], w: 8}
-  - {type: owl, at: [200, 330], scale: 1.2}
-  - {type: owl, at: [400, 330], scale: 1.2}
-  - {type: note, at: [180, 190], scale: 0.5}
-  - {type: sound, at: [420, 200], ang: -90, span: 40, n: 3}
-  - {type: magnifier, at: [300, 160], scale: 0.9}
-  - {type: star, at: [300, 70], r: 20, col: gold}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: sprout, at: [90, 450], scale: 0.5, stage: 1}
+  - {type: sprout, at: [170, 450], scale: 0.5, stage: 1}
+  - {type: sprout, at: [430, 450], scale: 0.5, stage: 1}
+  - {type: sprout, at: [510, 450], scale: 0.5, stage: 1}
+  - {type: line, pts: [[300, 478], [302, 300], [298, 150]], w: 6, col: sage}
+  - {type: b98_leaf, at: [270, 330], scale: 0.6, ang: -30}
+  - {type: b98_leaf, at: [330, 250], scale: 0.6, ang: 30, flip: true}
+  - {type: flower, at: [300, 110], scale: 1.4}
+  - {type: effort, at: [300, 110], r: 80, angles: [-150, -110, -70, -30], len: 18, col: red}
+  - {type: dashes, pts: [[60, 420], [540, 420]], w: 2, col: red}

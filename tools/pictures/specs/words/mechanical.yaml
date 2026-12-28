@@ -1,11 +1,17 @@
 id: mechanical
 kind: word
 root: mechan
-chain: 机械的 → 像机器一样 → 机械的；呆板的
-idea: 背上插着发条齿轮的人，僵直地抬手抬脚，一步一顿
+chain: 靠齿轮发条转 → 像机器一样 → 机械的；呆板的
+idea: 一座大钟拆开了正面，里面齿轮咬合转动，下面挂着重锤
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: person, name: p, hip: [300, 364], face: right, mood: calm, hands: {l: [350, 300], r: [260, 300]}, feet: {l: [270, 466], r: [340, 440]}, scarf: red}
-  - {type: gear, at: [240, 240], scale: 0.5}
-  - {type: line, pts: [[255, 250], [280, 255]], w: 4}
-  - {type: orbit, at: [240, 240], rx: 40, ry: 40, a0: 200, a1: 320, col: red}
+  - {type: poly, pts: [[170, 60], [430, 60], [430, 520], [170, 520]], fill: gold}
+  - {type: line, pts: [[170, 60], [430, 60], [430, 520], [170, 520], [170, 60]], w: 5}
+  - {type: clock, at: [300, 150], scale: 0.8, time: [10, 10]}
+  - {type: gear, at: [250, 290], scale: 0.9, teeth: 10, col: red}
+  - {type: gear, at: [350, 300], scale: 0.6, teeth: 8}
+  - {type: gear, at: [310, 380], scale: 0.5, teeth: 8}
+  - {type: line, pts: [[230, 330], [230, 460]], w: 3}
+  - {type: ball, at: [230, 475], r: 18, col: ink}
+  - {type: line, pts: [[370, 330], [370, 430]], w: 3}
+  - {type: ball, at: [370, 445], r: 18, col: ink}
+  - {type: bold_arrow, pts: [[470, 240], [510, 300], [480, 360]], width: 14, col: red}

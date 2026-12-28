@@ -1,9 +1,14 @@
 id: connection
 kind: word
-chain: 一根线把月亮和大脑连起来 → 联系；连接
-idea: 左边月亮（睡眠），右边大脑，中间一根红线把两者连住
+chain: 两头接上 → 线一插就通了 → 联系；连接
+idea: 两台电脑之间一根长电线，插头插进插座的一刻冒出电火花，两边屏幕同时亮起
 items:
-  - {type: moon, at: [150, 280], scale: 1.4}
-  - {type: brain, at: [450, 280], scale: 1.6}
-  - {type: thread, pts: [[210, 290], [300, 340], [380, 290]], col: red}
-  - {type: knot, at: [300, 330], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_screen, at: [110, 330], scale: 0.9, content: code}
+  - {type: b96_screen, at: [490, 330], scale: 0.9, content: chart}
+  - {type: line, pts: [[150, 400], [220, 450], [270, 420]], w: 4}
+  - {type: b96_plug, at: [270, 420], scale: 0.6}
+  - {type: b97_socket, at: [330, 420], scale: 0.6}
+  - {type: line, pts: [[345, 420], [400, 450], [450, 400]], w: 4}
+  - {type: bolt, at: [305, 360], scale: 0.4}
+  - {type: chain, a: [230, 200], b: [370, 200], n: 4}

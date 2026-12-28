@@ -1,11 +1,13 @@
 id: prevention
 kind: word
 root: ven
-chain: 抢先来挡住 → 预防
-idea: 人在下雨前先撑开伞，雨还没落下就挡住了
+chain: 抢先来挡住 → 崖边先装好栏杆 → 预防
+idea: 悬崖边早早装好一道栏杆，人走在旁边很安全，不会掉下去
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
-  - {type: cloud, at: [300, 80], scale: 1.3, dark: true}
-  - {type: umbrella, at: [300, 250], scale: 1.4}
-  - {type: person, name: p, hip: [300, 356], face: front, mood: happy, hands: {r: [306, 330]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
-  - {type: clock, at: [470, 300], scale: 0.6}
+  - {type: poly, pts: [[40, 300], [360, 300], [380, 560], [40, 560]], fill: gold, opacity: 0.45}
+  - {type: line, pts: [[40, 300], [360, 300], [380, 560]], w: 5}
+  - {type: fence, at: [300, 270], scale: 1.0, n: 5}
+  - {type: person, name: p, hip: [160, 200], face: right, mood: happy, hands: {r: [200, 220], l: [130, 220]}, feet: {l: [130, 296], r: [190, 296]}, scarf: red}
+  - {type: dashes, pts: [[380, 290], [440, 360], [470, 460]], w: 3, head: 12}
+  - {type: b96_cross_x, at: [460, 380], scale: 1.4}
+  - {type: b96_check, at: [200, 90], scale: 1.2}

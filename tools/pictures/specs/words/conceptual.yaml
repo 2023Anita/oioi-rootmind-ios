@@ -1,8 +1,12 @@
 id: conceptual
 kind: word
 root: cept
-chain: 只在想法里的 → 概念上的
-idea: 一幢用虚线画的房子，只存在于想象里
+chain: 只在想法里的 → 房子还只是虚线 → 概念上的
+idea: 人指着空地上一座用虚线画出来、还没盖起的房子轮廓，头顶亮着一盏灯泡
 items:
-  - {type: dashes, pts: [[150, 470], [150, 260], [300, 140], [450, 260], [450, 470], [150, 470]], w: 3, head: 0}
-  - {type: bulb, at: [300, 300], scale: 0.8, 'on': true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[300, 466], [300, 280], [410, 190], [520, 280], [520, 466]], w: 4}
+  - {type: dashes, pts: [[300, 280], [520, 280]], w: 3}
+  - {type: dashes, pts: [[390, 466], [390, 380], [430, 380], [430, 466]], w: 3}
+  - {type: person, name: p, hip: [150, 356], face: right, mood: think, hands: {r: [260, 300]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: bulb, at: [150, 120], scale: 0.7, true: true}

@@ -1,14 +1,13 @@
 id: relate
 kind: word
 root: fer
-chain: 带回来 → 把往事讲给人听 → 讲述；联系
-idea: 老人坐着讲话，气泡里是一座小房子和太阳，孩子听着
+chain: 把往事带回来 → 一五一十讲给人听 → 讲述；联系
+idea: 红围巾的人张口讲故事，说话气泡里是一座小房子和一棵树的往事，旁边小孩前倾听得入神
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [420, 45]]}
-  - {type: chair, at: [160, 410], scale: 1.0}
-  - {type: person, hip: [166, 380], face: right, mood: happy, hands: {r: [240, 320], l: [220, 340]}, feet: {l: [230, 466], r: [246, 466]}, beard: true, bend: {l_leg: 1, r_leg: 1}}
-  - {type: bubble, at: [300, 150], rx: 100, ry: 70, kind: thought, fill: gold, tail: [210, 230]}
-  - {type: house, at: [300, 190], scale: 0.6}
-  - {type: sun, at: [360, 120], scale: 0.4}
-  - {type: person, hip: [440, 397], face: left, mood: happy, hands: {l: [406, 437], r: [474, 437]}, feet: {l: [410, 503], r: [470, 503]}, scarf: red, scale: 0.65}
-  - {type: bold_arrow, pts: [[420, 110], [460, 160], [430, 220]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 360], face: right, mood: happy, hands: {r: [240, 300], l: [120, 380]}, feet: {l: [150, 466], r: [190, 466]}, scarf: red}
+  - {type: bubble, at: [340, 170], rx: 140, ry: 90, kind: speech, tail: [230, 250], fill: gold}
+  - {type: house, at: [300, 225], scale: 0.6}
+  - {type: tree, at: [400, 190], scale: 0.4}
+  - {type: person, name: k, hip: [440, 400], lean: -10, face: left, mood: surprise, scale: 0.65, hands: {l: [400, 380], r: [470, 390]}, feet: {l: [425, 466], r: [460, 466]}}
+  - {type: sound, at: [250, 300], ang: 0, span: 40, n: 2, r0: 20, step: 12}

@@ -1,10 +1,10 @@
 id: strap
 kind: word
-chain: 背包上那根勒在肩上的带子 → 带子；捆扎
-idea: 人背着书包，手把肩带往下拉紧
+chain: 勒在肩上的那根带子 → 拉紧系好 → 带子；捆扎
+idea: 一个大背包，两根肩带涂成醒目的红色，一只手正把带扣往下拉紧，红箭头向下
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: b98_backpack, at: [250, 290], scale: 1.4}
-  - {type: person, name: p, hip: [300, 360], face: right, mood: strain, hands: {r: [330, 340], l: [310, 350]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
-  - {type: line, pts: [[300, 230], [330, 340]], w: 8, col: red}
-  - {type: arrow, pts: [[360, 280], [360, 360]], col: red, w: 5}
+  - {type: b98_backpack, at: [300, 320], scale: 3.2}
+  - {type: rope, pts: [[230, 170], [190, 260], [200, 400]], thick: 9, col: red}
+  - {type: rope, pts: [[370, 170], [410, 260], [400, 400]], thick: 9, col: red}
+  - {type: hand, at: [460, 420], scale: 0.9, ang: 160, curl: 0.7}
+  - {type: bold_arrow, pts: [[520, 260], [520, 340], [520, 420]], width: 16, col: red}

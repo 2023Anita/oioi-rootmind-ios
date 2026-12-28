@@ -1,12 +1,16 @@
 id: interface
 kind: word
 root: fac
-chain: 两面之间 → 人和机器相接的那面 → 界面；接口
-idea: 人用手指点一块屏幕，屏幕另一边连着齿轮
+chain: 两面之间 → 人和机器碰头的那一面 → 界面；接口
+idea: 人在左，机器齿轮在右，中间一块大屏幕，人的手点屏上的按钮，齿轮跟着转
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
-  - {type: person, hip: [170, 360], face: right, mood: calm, hands: {l: [140, 400], r: [262, 280]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
-  - {type: board, at: [330, 280], scale: 1.0}
-  - {type: gear, at: [480, 270], scale: 0.9}
-  - {type: line, pts: [[400, 270], [440, 270]], w: 4}
-  - {type: line, pts: [[270, 180], [270, 380]], w: 5, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40]]}
+  - {type: person, name: p, hip: [120, 370], face: right, mood: calm, hands: {r: [256, 300]}, feet: {l: [100, 466], r: [140, 466]}, scarf: red}
+  - {type: poly, pts: [[260, 180], [340, 160], [340, 440], [260, 460]], fill: sky}
+  - {type: ringshape, at: [298, 250], r: 16, fill: red}
+  - {type: ringshape, at: [298, 310], r: 16, fill: gold}
+  - {type: ringshape, at: [298, 370], r: 16, fill: gold}
+  - {type: gear, at: [450, 260], scale: 1.0, teeth: 10}
+  - {type: gear, at: [470, 390], scale: 0.7, teeth: 8}
+  - {type: dashes, pts: [[350, 250], [400, 255]], w: 4, head: 12, col: red}
+  - {type: dashes, pts: [[300, 120], [300, 500]], w: 2, col: red}

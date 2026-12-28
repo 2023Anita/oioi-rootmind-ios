@@ -1,13 +1,14 @@
 id: actual
 kind: word
 root: act
-chain: 真做出来的 → 不只是想的 → 实际的
-idea: 左边是想象中的虚线房子，右边人用锤子盖出了真房子
+chain: 预计一摞钱，实际花了三摞 → 实际的
+idea: 工程师想象里只要一小摞硬币，眼前实际却堆了高高三摞，他吃惊地看着
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 90]]}
-  - {type: bubble, at: [150, 200], rx: 100, ry: 80, kind: thought, fill: sky}
-  - {type: house, at: [150, 250], scale: 0.9}
-  - {type: house, at: [420, 470], scale: 1.6}
-  - {type: person, name: p, hip: [250, 358], face: right, mood: calm, hands: {r: [310, 330]}, feet: {l: [224, 466], r: [276, 466]}, scarf: red}
-  - {type: hammer, at: [320, 320], scale: 0.6, ang: 30}
-  - {type: bold_arrow, pts: [[230, 130], [330, 150]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: surprise, hands: {l: [120, 300], r: [200, 300]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}
+  - {type: bubble, at: [190, 130], rx: 70, ry: 48, kind: thought, tail: [170, 220]}
+  - {type: coin, at: [190, 140], scale: 0.7, stack: 2}
+  - {type: coin, at: [330, 440], scale: 1.0, stack: 8}
+  - {type: coin, at: [410, 440], scale: 1.0, stack: 8}
+  - {type: coin, at: [490, 440], scale: 1.0, stack: 8}
+  - {type: bold_arrow, pts: [[260, 160], [400, 200]], width: 16, col: red}

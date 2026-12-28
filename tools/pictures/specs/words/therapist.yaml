@@ -1,11 +1,12 @@
 id: therapist
 kind: word
 root: therap
-chain: 做治疗的人 → 治疗师
-idea: 治疗师指着自己的嘴示范发音，孩子跟着张嘴
+chain: 帮病人活动伤腿的人 → 治疗师
+idea: 病人坐在床沿伸着缠绷带的腿，治疗师蹲着双手托住那条腿往上抬
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 30]]}
-  - {type: person, name: t, hip: [200, 356], face: right, mood: happy, hands: {r: [230, 240]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red, hair: bun}
-  - {type: person, name: c, hip: [390, 390], face: left, mood: shout, scale: 0.7, feet: {l: [375, 466], r: [405, 466]}}
-  - {type: sound, at: [240, 236], ang: 0, span: 50, n: 3, r0: 20, step: 20}
-  - {type: sound, at: [365, 320], ang: 180, span: 50, n: 2, r0: 16, step: 16}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 100], [420, 60]]}
+  - {type: bed, at: [190, 440], scale: 1.2}
+  - {type: person, name: p, hip: [220, 380], lean: -10, face: right, mood: calm, hands: {r: [190, 390], l: [180, 396]}, feet: {l: [370, 330], r: [300, 466]}, bend: {r_leg: 1}, scarf: red}
+  - {type: bandage, at: [320, 350], scale: 0.45, ang: -15}
+  - {type: person, name: t, hip: [440, 420], lean: -10, face: left, mood: happy, hands: {l: [380, 340], r: [370, 328]}, feet: {l: [400, 466], r: [480, 466]}, bend: {l_leg: 1, r_leg: 1}, hat: sky}
+  - {type: bold_arrow, pts: [[420, 230], [380, 200], [340, 230]], width: 16, col: red}

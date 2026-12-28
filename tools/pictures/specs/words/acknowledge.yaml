@@ -1,10 +1,12 @@
 id: acknowledge
 kind: word
-chain: 站出来点头认下这事 → 承认；致谢
-idea: 人低着头举起一只手，面前纸上有一个大叉，他点头认了
+chain: 打碎了花瓶，举手认错 → 承认
+idea: 碎花瓶在脚边，人低着头一手举起、一手按胸口认错，另一人看着他
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 356], face: right, mood: sad, look: 20, hands: {r: [250, 200], l: [200, 400]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
-  - {type: paper, at: [420, 290], scale: 1.4}
-  - {type: b96_cross_x, at: [420, 290], scale: 0.9}
-  - {type: motion, at: [270, 190], ang: 90, n: 2, len: 20, gap: 12}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 50]]}
+  - {type: person, name: p, hip: [230, 360], face: right, mood: sad, look: 20, hands: {l: [200, 180], r: [250, 290]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: pot, at: [330, 445], scale: 0.7, ang: 70}
+  - {type: poly, pts: [[300, 465], [315, 452], [322, 466]], fill: red}
+  - {type: poly, pts: [[360, 466], [372, 454], [384, 466]], fill: red}
+  - {type: person, hip: [460, 360], face: left, mood: surprise, hands: {l: [430, 420], r: [480, 420]}, feet: {l: [440, 466], r: [485, 466]}, scarf: false}
+  - {type: effort, at: [200, 180], r: 24, angles: [-120, -60, -90], len: 14, col: red}

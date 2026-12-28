@@ -1,12 +1,12 @@
 id: ignore
 kind: word
 root: gno
-chain: 不去知道 → 装作没看见 → 忽视
-idea: 一个人挥手叫他，他扭过头不看，视线上打红叉
+chain: 不去知道 → 别人递来消息，扭头不看 → 忽视
+idea: 一个人扬手递上一张纸大声说话，另一个人背过身去、鼻子朝天、捂着耳朵不理
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45], [420, 45]]}
-  - {type: person, hip: [160, 360], face: right, mood: sad, hands: {r: [230, 200], l: [130, 400]}, feet: {l: [130, 466], r: [190, 466]}}
-  - {type: person, hip: [420, 360], face: right, mood: calm, hands: {l: [390, 400], r: [450, 400]}, feet: {l: [390, 466], r: [450, 466]}, scarf: red, look: -30}
-  - {type: dashes, pts: [[230, 220], [380, 230]], w: 3, head: 0, col: red}
-  - {type: line, pts: [[276, 201], [324, 249]], w: 9, col: red, smooth: false}
-  - {type: line, pts: [[324, 201], [276, 249]], w: 9, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [160, 358], face: right, mood: shout, hands: {r: [260, 280], l: [130, 410]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: paper, at: [280, 260], scale: 0.6, lines: 3}
+  - {type: sound, at: [230, 230], ang: 0, n: 3}
+  - {type: person, hip: [440, 358], look: -25, face: right, mood: calm, hands: {l: [452, 240], r: [470, 250]}, feet: {l: [410, 466], r: [470, 466]}}
+  - {type: b96_cross_x, at: [350, 180], scale: 0.5}

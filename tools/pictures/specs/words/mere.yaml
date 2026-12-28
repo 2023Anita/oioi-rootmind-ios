@@ -1,10 +1,11 @@
 id: mere
 kind: word
-chain: 才一眨眼，光就到了 → 仅仅的
-idea: 月亮到地球一条短短的光线，旁边一个几乎没漏的小沙漏
+chain: 一大盘里只有一颗豆 → 只有这么点 → 仅仅的
+idea: 一个大大的空盘子里只躺着一颗小豆子，旁边人瞪眼看
 items:
-  - {type: moon, at: [130, 150], scale: 1.0}
-  - {type: globe, at: [450, 420], scale: 1.2}
-  - {type: dashes, pts: [[170, 190], [390, 370]], w: 3, head: 14, col: gold}
-  - {type: hourglass, at: [150, 420], scale: 0.8, top: 0.9}
-  - {type: ringshape, at: [380, 140], r: 12, fill: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[80, 380], [520, 380], [480, 420], [120, 420]], fill: paper}
+  - {type: line, pts: [[80, 380], [520, 380], [480, 420], [120, 420], [80, 380]], w: 5}
+  - {type: ball, at: [300, 386], r: 8, col: sage}
+  - {type: magnifier, at: [360, 300], scale: 0.7}
+  - {type: person, hip: [460, 300], face: left, mood: surprise, scale: 0.6, feet: {l: [450, 360], r: [470, 360]}, scarf: red}

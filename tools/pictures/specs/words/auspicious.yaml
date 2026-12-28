@@ -1,14 +1,15 @@
 id: auspicious
 kind: word
 root: spect
-chain: 观鸟占吉凶 → 鸟儿成群飞来 → 吉利的
-idea: 晨光里一群鸟朝着太阳飞来，下面的人抬头微笑
+chain: 出发时彩虹当空、前五场连胜 → 吉利的
+idea: 彩虹高挂，起跑线上的队员举手欢呼，记分牌上五颗金星都亮着
 items:
-  - {type: sun, at: [460, 160], scale: 1.2}
-  - {type: bird, at: [200, 120], scale: 0.6}
-  - {type: bird, at: [280, 90], scale: 0.7}
-  - {type: bird, at: [330, 160], scale: 0.6}
-  - {type: bird, at: [240, 190], scale: 0.5}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [150, 390], face: right, look: -40, mood: happy, hands: {r: [220, 300], l: [110, 430]}, feet: {l: [130, 466], r: [170, 466]}}
-  - {type: rainbow, at: [430, 470], scale: 1.0}
+  - {type: rainbow, at: [300, 300], scale: 2.4}
+  - {type: person, hip: [200, 360], face: front, mood: happy, hands: {l: [150, 230], r: [250, 230]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: person, hip: [400, 360], face: front, mood: happy, hands: {l: [350, 230], r: [450, 230]}, feet: {l: [375, 466], r: [425, 466]}, scarf: red}
+  - {type: star, at: [180, 120], r: 16, col: gold}
+  - {type: star, at: [240, 100], r: 16, col: gold}
+  - {type: star, at: [300, 90], r: 16, col: gold}
+  - {type: star, at: [360, 100], r: 16, col: gold}
+  - {type: star, at: [420, 120], r: 16, col: gold}

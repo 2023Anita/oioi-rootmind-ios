@@ -1,11 +1,12 @@
 id: character
 kind: word
 root: charact
-chain: 刻下的印记 → 每人独有的样子 → 性格；角色
-idea: 人拿凿子在石板上刻出一张笑脸面具
+chain: 刻下的记号 → 一笔笔刻成的字 → 字符；角色
+idea: 人用锤子和凿子在石碑上一行行刻字符号，旁边小面具代表角色
 items:
-  - {type: tablet, at: [330, 300], scale: 2.2}
-  - {type: mask, at: [330, 290]}
-  - {type: person, name: p, hip: [130, 358], face: right, mood: calm, hands: {r: [220, 280], l: [210, 300]}, feet: {l: [104, 466], r: [156, 466]}, scarf: red}
-  - {type: hammer, at: [225, 260], scale: 0.5, ang: -40}
-  - {type: nail, at: [240, 300], scale: 0.5, ang: -90}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: tablet, at: [380, 290], scale: 2.0}
+  - {type: person, name: p, hip: [160, 356], face: right, mood: think, hands: {r: [270, 250], l: [260, 300]}, feet: {l: [135, 466], r: [185, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: hammer, at: [270, 230], scale: 0.6, ang: -30}
+  - {type: nail, at: [290, 300], scale: 0.5, ang: 90}
+  - {type: mask, at: [520, 110], scale: 0.5}

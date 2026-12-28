@@ -1,13 +1,13 @@
 id: worthy
 kind: word
-chain: 好到配得上特别对待 → 值得的；有价值的
-idea: 几封旧信被放进玻璃展柜，上方的灯光照着，旁边一颗星
+chain: 旧信好到配进展柜 → 值得的；有价值的
+idea: 一封旧信端放在玻璃展柜里，聚光灯照着，红丝绳围起来，几个参观者弯腰细看
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[160, 250], [440, 250], [440, 470], [160, 470]], fill: sky}
-  - {type: line, pts: [[160, 250], [440, 250], [440, 470], [160, 470], [160, 250]], w: 5, smooth: false}
-  - {type: envelope, at: [240, 380], scale: 0.7, ang: -10}
-  - {type: paper, at: [360, 370], scale: 0.6, ang: 8}
-  - {type: wash, pts: [[280, 60], [320, 60], [420, 250], [180, 250]], col: gold, opacity: 0.35}
-  - {type: bulb, at: [300, 60], scale: 0.4, true: true}
-  - {type: star, at: [500, 180], r: 22, col: gold}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
+  - {type: b98_spotlight, at: [300, 60], to: [300, 300], spread: 90}
+  - {type: envelope, at: [300, 280], scale: 1.2}
+  - {type: b98_gem_case, at: [300, 380], scale: 1.6}
+  - {type: rope, pts: [[150, 420], [300, 440], [450, 420]], thick: 4, col: red}
+  - {type: person, name: a, hip: [100, 370], lean: 15, face: right, mood: surprise, hands: {r: [150, 330], l: [80, 400]}, feet: {l: [80, 466], r: [120, 466]}}
+  - {type: person, name: b, hip: [500, 370], lean: -15, face: left, mood: happy, hands: {l: [450, 330], r: [520, 400]}, feet: {l: [480, 466], r: [520, 466]}, scarf: red}
+  - {type: star, at: [420, 160], r: 14, col: gold}

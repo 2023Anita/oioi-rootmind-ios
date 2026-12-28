@@ -1,12 +1,15 @@
 id: frustrate
 kind: word
 root: frustr
-chain: 徒劳 → 怎么做都落空 → 使沮丧；挫败
-idea: 人往筛子里倒水，水全漏下去，人垂头丧气
+chain: 白费力气 → 网卡住怎么点都没用 → 使沮丧；挫败
+idea: 学生对着屏幕上转个不停的加载圈抱头发愁，角落一个漏光水的筛子
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45]]}
-  - {type: person, hip: [180, 360], face: right, mood: sad, hands: {r: [250, 250], l: [240, 260]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red, lean: 10}
-  - {type: jug, at: [270, 230], scale: 0.8, ang: -60, level: 0.4}
-  - {type: sieve, at: [370, 320], scale: 1.4}
-  - {type: drops, pts: [[350, 380], [380, 410], [360, 440]], scale: 0.25}
-  - {type: bold_arrow, pts: [[500, 300], [500, 430]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [140, 420], scale: 1.0}
+  - {type: line, pts: [[230, 390], [520, 390]], w: 6}
+  - {type: line, pts: [[480, 390], [480, 468]], w: 5}
+  - {type: b98_laptop, at: [380, 340], scale: 1.4}
+  - {type: dashes, pts: [[360, 310], [380, 296], [400, 310], [400, 330], [380, 344]], col: red, head: true}
+  - {type: person, hip: [160, 384], lean: 15, face: right, mood: sad, hands: {l: [215, 240], r: [220, 250]}, feet: {l: [250, 466], r: [262, 460]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: effort, at: [200, 230], r: 40, angles: [220, 270, 320], len: 16}
+  - {type: sieve, at: [490, 130], scale: 0.5, grains: true}

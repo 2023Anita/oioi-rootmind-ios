@@ -1,11 +1,13 @@
 id: vocation
 kind: word
 root: voc
-chain: 内心的召唤 → 一生要做的事 → 职业；使命
-idea: 画架那边传来呼唤声，人被吸引着走向它
+chain: 一辈子甘愿照护病人 → 心里的使命 → 职业；使命
+idea: 护士弯腰给病床上的病人盖被、喂水，胸前一颗红心，墙上挂着多年的日历
 items:
-  - {type: ground, y: 480, x: [40, 560]}
-  - {type: easel, at: [440, 380], scale: 1.4}
-  - {type: sound, at: [380, 280], ang: 180, n: 3, r0: 24, step: 22, col: red}
-  - {type: person, hip: [170, 380], face: right, lean: 6, mood: happy, hands: {r: [240, 330], l: [140, 420]}, feet: {l: [140, 476], r: [200, 476]}}
-  - {type: heart, at: [180, 170], r: 22}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 120], [440, 40]]}
+  - {type: bed, at: [220, 440], scale: 1.3}
+  - {type: person, name: s, hip: [220, 400], lean: 80, face: right, mood: calm, hands: {r: [180, 400], l: [170, 404]}, feet: {l: [320, 400], r: [326, 404]}}
+  - {type: person, name: n, hip: [430, 360], lean: -15, face: left, mood: happy, hands: {l: [330, 360], r: [350, 340]}, feet: {l: [410, 466], r: [460, 466]}, dress: paper, hat: paper, scarf: red}
+  - {type: cup, at: [340, 330], scale: 0.4, col: sky}
+  - {type: heart, at: [430, 160], r: 34}
+  - {type: b97_calendar, at: [120, 150], scale: 0.6}

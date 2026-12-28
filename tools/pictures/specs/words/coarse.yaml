@@ -1,9 +1,27 @@
 id: coarse
 kind: word
-chain: 普通不精细 → 摸着扎手 → 粗糙的；粗俗的
-idea: 手摸过一块满是颗粒的粗麻袋，被扎得缩了一下
+chain: 颗粒又大又硬 → 光脚踩着硌得慌 → 粗糙的
+idea: 光脚踩在满地大颗粗砂石上，人龇牙咧嘴，脚底冒出痛的短线
 items:
-  - {type: sack, at: [300, 360], scale: 2.6}
-  - {type: drops, pts: [[250, 330], [290, 380], [330, 340], [270, 420], [350, 410]], scale: 0.15, col: ink}
-  - {type: hand, at: [420, 200], scale: 1.1, ang: -140, curl: 0.3}
-  - {type: effort, at: [380, 250], r: 20, angles: [-150, -100, 160], len: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [70, 462], r: 10}
+  - {type: stone, at: [96, 458], r: 11}
+  - {type: stone, at: [122, 462], r: 12}
+  - {type: stone, at: [148, 458], r: 13}
+  - {type: stone, at: [174, 462], r: 14}
+  - {type: stone, at: [200, 458], r: 15}
+  - {type: stone, at: [226, 462], r: 10}
+  - {type: stone, at: [252, 458], r: 11}
+  - {type: stone, at: [278, 462], r: 12}
+  - {type: stone, at: [304, 458], r: 13}
+  - {type: stone, at: [330, 462], r: 14}
+  - {type: stone, at: [356, 458], r: 15}
+  - {type: stone, at: [382, 462], r: 10}
+  - {type: stone, at: [408, 458], r: 11}
+  - {type: stone, at: [434, 462], r: 12}
+  - {type: stone, at: [460, 458], r: 13}
+  - {type: stone, at: [486, 462], r: 14}
+  - {type: stone, at: [512, 458], r: 15}
+  - {type: stone, at: [538, 462], r: 10}
+  - {type: person, name: p, hip: [300, 340], lean: -6, face: right, mood: strain, hands: {l: [220, 280], r: [380, 280]}, feet: {l: [270, 452], r: [350, 400]}, bend: {r_leg: 1}, scarf: red}
+  - {type: effort, at: [300, 450], r: 30, angles: [-160, -120, -60, -20], len: 16}

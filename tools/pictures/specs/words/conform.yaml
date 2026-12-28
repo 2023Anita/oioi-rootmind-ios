@@ -1,13 +1,14 @@
 id: conform
 kind: word
 root: form
-chain: 跟大家一个形状 → 改成同样子 → 遵守；顺从
-idea: 一排金色方块中，一个红球正在变成方块
+chain: 跟大家一个形状 → 走进队伍站成一样 → 遵守；顺从
+idea: 四个人排成整齐一列都朝右，队伍里空着一个位置，戴红围巾的人从队外沿红虚线走进空位、也转向右
 items:
-  - {type: ground, y: 440, x: [40, 560]}
-  - {type: box, at: [60, 360], size: [70, 70], depth: 0, faces: {front: gold}}
-  - {type: box, at: [150, 360], size: [70, 70], depth: 0, faces: {front: gold}}
-  - {type: box, at: [240, 360], size: [70, 70], depth: 0, faces: {front: gold}}
-  - {type: box, at: [470, 360], size: [70, 70], depth: 0, faces: {front: red}}
-  - {type: ball, at: [380, 200], r: 36, col: red}
-  - {type: bold_arrow, pts: [[400, 250], [460, 330]], width: 14, col: ink}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [80, 356], face: right, mood: calm, scale: 0.8, feet: {l: [65, 466], r: [95, 466]}}
+  - {type: person, name: b, hip: [180, 356], face: right, mood: calm, scale: 0.8, feet: {l: [165, 466], r: [195, 466]}}
+  - {type: person, name: d, hip: [400, 356], face: right, mood: calm, scale: 0.8, feet: {l: [385, 466], r: [415, 466]}}
+  - {type: person, name: e, hip: [500, 356], face: right, mood: calm, scale: 0.8, feet: {l: [485, 466], r: [515, 466]}}
+  - {type: dashes, pts: [[260, 466], [340, 466]], w: 3, col: red}
+  - {type: person, name: c, hip: [300, 160], face: left, mood: surprise, scale: 0.6, feet: {l: [290, 226], r: [310, 226]}, scarf: red}
+  - {type: bold_arrow, pts: [[350, 150], [380, 240], [320, 300]], width: 16, col: red}

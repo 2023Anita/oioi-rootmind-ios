@@ -1,11 +1,13 @@
 id: mention
 kind: word
 root: ment
-chain: 唤起心里的念头 → 顺口说起 → 提到
-idea: 红围巾的人说话的泡里冒出一个亮灯泡，旁边人回头听
+chain: 唤起心里的念头 → 古书里写到那颗星 → 提到
+idea: 人摊开一卷古书，书里画着一颗大星，他抬手指着夜空中同一颗亮星
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
-  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, hands: {r: [230, 330]}, feet: {l: [148, 466], r: [192, 466]}, scarf: red}
-  - {type: bubble, at: [290, 190], rx: 80, ry: 56, kind: speech, tail: [220, 240], fill: gold}
-  - {type: bulb, at: [290, 190], scale: 0.5, 'on': true}
-  - {type: person, name: q, hip: [430, 364], face: left, mood: surprise, feet: {l: [408, 466], r: [452, 466]}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moon, at: [500, 80], scale: 0.4}
+  - {type: star, at: [420, 130], r: 36, col: gold, sparkle: true}
+  - {type: person, name: p, hip: [180, 370], face: right, mood: surprise, hands: {r: [330, 200], l: [210, 330]}, feet: {l: [160, 466], r: [200, 466]}, scarf: red}
+  - {type: scroll, at: [240, 340], scale: 1.0}
+  - {type: star, at: [240, 340], r: 14, col: red}
+  - {type: dashes, pts: [[250, 310], [340, 200], [390, 150]], w: 3, head: 12, col: red}

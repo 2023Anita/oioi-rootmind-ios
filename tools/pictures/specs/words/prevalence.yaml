@@ -1,10 +1,13 @@
 id: prevalence
 kind: word
 root: val
-chain: 力量占先 → 很常见 → 流行；普遍
-idea: 一群人里大部分都拿着同一种东西，比例条红了一大截
+chain: 力量占先 → 人人都戴 → 流行；普遍
+idea: 一群人里几乎每个人都戴着同样的红帽子，只有一个没戴
 items:
-  - {type: crowd, at: [300, 330], scale: 2.0, n: 5, rows: 2}
-  - {type: poly, pts: [[100, 450], [500, 450], [500, 480], [100, 480]], fill: paper}
-  - {type: poly, pts: [[100, 450], [400, 450], [400, 480], [100, 480]], fill: red, opacity: 0.6}
-  - {type: line, pts: [[100, 450], [500, 450], [500, 480], [100, 480], [100, 450]], w: 3, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [90, 370], face: front, mood: happy, hat: red, scale: 0.8, hands: {l: [70, 400], r: [110, 400]}, feet: {l: [80, 466], r: [100, 466]}}
+  - {type: person, hip: [175, 360], face: front, mood: happy, hat: red, scale: 0.85, hands: {l: [155, 395], r: [195, 395]}, feet: {l: [165, 466], r: [185, 466]}}
+  - {type: person, hip: [260, 370], face: front, mood: happy, hat: red, scale: 0.8, hands: {l: [240, 400], r: [280, 400]}, feet: {l: [250, 466], r: [270, 466]}}
+  - {type: person, hip: [345, 360], face: front, mood: happy, hat: red, scale: 0.85, hands: {l: [325, 395], r: [365, 395]}, feet: {l: [335, 466], r: [355, 466]}}
+  - {type: person, hip: [430, 370], face: front, mood: calm, scale: 0.8, hands: {l: [410, 400], r: [450, 400]}, feet: {l: [420, 466], r: [440, 466]}}
+  - {type: person, hip: [515, 360], face: front, mood: happy, hat: red, scale: 0.85, hands: {l: [495, 395], r: [535, 395]}, feet: {l: [505, 466], r: [525, 466]}}

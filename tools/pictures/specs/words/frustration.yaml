@@ -1,13 +1,16 @@
 id: frustration
 kind: word
 root: frustr
-chain: 一次次落空 → 心里憋闷 → 挫败感；沮丧
-idea: 靶子周围插满偏掉的箭，人双手抱头
+chain: 积木一次次倒，怎么也搭不成 → 挫败感；沮丧
+idea: 孩子坐在地上哭，面前搭了一半的积木正哗啦倒下，散落一地
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
-  - {type: person, hip: [170, 360], face: right, mood: angry, hands: {r: [180, 220], l: [150, 220]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
-  - {type: target, at: [420, 290], scale: 1.6}
-  - {type: line, pts: [[330, 160], [360, 190]], w: 4}
-  - {type: line, pts: [[520, 380], [490, 350]], w: 4}
-  - {type: line, pts: [[530, 200], [500, 230]], w: 4}
-  - {type: effort, at: [170, 200], r: 40, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [180, 420], scale: 0.9, face: right, mood: sad, hands: {l: [150, 330], r: [210, 330]}, feet: {l: [250, 466], r: [260, 458]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: drops, pts: [[220, 300], [228, 320]], scale: 0.25}
+  - {type: box, at: [360, 420], size: [46, 46], depth: 10, faces: {front: red}}
+  - {type: box, at: [410, 420], size: [46, 46], depth: 10, faces: {front: sky}}
+  - {type: box, at: [390, 330], size: [46, 46], depth: 10, faces: {front: gold}, dang: 30}
+  - {type: box, at: [450, 270], size: [46, 46], depth: 10, faces: {front: sage}, dang: -40}
+  - {type: box, at: [480, 430], size: [40, 40], depth: 8, faces: {front: gold}, dang: 20}
+  - {type: motion, at: [440, 220], ang: 70, n: 3, len: 30, gap: 14}
+  - {type: sieve, at: [500, 120], scale: 0.4}

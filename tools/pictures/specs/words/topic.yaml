@@ -1,11 +1,17 @@
 id: topic
 kind: word
-chain: 从一堆主题里挑出要写的那个 → 话题；主题
-idea: 黑板上贴着几张卡片，一只手挑出中间一张（画着城堡）
+chain: 从几个题目里挑出一个 → 话题；主题
+idea: 学生面前摊开几张卡片（房子、树、船），他抽出画着城堡的一张高高举起，红圈
 items:
-  - {type: board, at: [300, 280], scale: 3.2}
-  - {type: paper, at: [190, 250], scale: 0.6}
-  - {type: paper, at: [410, 250], scale: 0.6}
-  - {type: paper, at: [300, 300], scale: 0.8, seal: true}
-  - {type: castle, at: [300, 300], scale: 0.35}
-  - {type: hand, at: [360, 360], scale: 0.8, ang: -30, flip: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40]]}
+  - {type: person, name: p, hip: [140, 360], face: right, mood: happy, hands: {r: [210, 200], l: [120, 400]}, feet: {l: [120, 466], r: [160, 466]}, scarf: red}
+  - {type: paper, at: [240, 170], scale: 0.8, lines: 0}
+  - {type: castle, at: [240, 185], scale: 0.35}
+  - {type: ringshape, at: [240, 170], r: 60, k: 1.2, scale: 1.0}
+  - {type: paper, at: [330, 400], scale: 0.6, lines: 0, ang: -10}
+  - {type: house, at: [330, 420], scale: 0.4}
+  - {type: paper, at: [420, 410], scale: 0.6, lines: 0}
+  - {type: tree, at: [420, 400], scale: 0.35}
+  - {type: paper, at: [510, 400], scale: 0.6, lines: 0, ang: 10}
+  - {type: boat, at: [510, 410], scale: 0.35}
+  - {type: dashes, pts: [[420, 340], [330, 240], [280, 200]], w: 3, col: red, head: 14}

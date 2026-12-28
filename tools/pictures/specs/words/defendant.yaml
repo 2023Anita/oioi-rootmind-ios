@@ -1,13 +1,14 @@
 id: defendant
 kind: word
 root: fend
-chain: 为自己挡开的人 → 被人告的那方 → 被告
-idea: 法官桌前，一个人举着小盾，几根指过来的手指被挡开
+chain: 站在被告栏里 → 举手为自己辩解 → 被告
+idea: 法官在高台上举锤，左边一人站在围栏里摊手辩解，胸前一面小盾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45]]}
-  - {type: box, at: [380, 330], size: [160, 140], depth: 20, faces: {front: gold, top: gold}}
-  - {type: gavel, at: [470, 290], scale: 1.0, ang: -30}
-  - {type: person, hip: [160, 360], face: right, mood: sad, hands: {r: [236, 300], l: [228, 322]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
-  - {type: shield, at: [262, 300], scale: 1.4}
-  - {type: hand, at: [360, 200], scale: 0.8, ang: -90, flip: true}
-  - {type: dashes, pts: [[330, 210], [290, 250]], w: 3, head: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [360, 300], size: [180, 170], depth: 30, faces: {front: gold}}
+  - {type: person, name: j, hip: [450, 300], face: left, mood: angry, scale: 0.8, hands: {l: [390, 230], r: [480, 260]}, feet: {l: [440, 300], r: [470, 300]}}
+  - {type: gavel, at: [380, 220], scale: 0.6, ang: -30}
+  - {type: fence, at: [150, 440], scale: 0.9, n: 5, gap: 40}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: surprise, hands: {l: [100, 270], r: [220, 270]}, feet: {l: [125, 466], r: [180, 466]}, scarf: red}
+  - {type: b98_shield, at: [150, 345], scale: 0.3}
+  - {type: sound, at: [230, 250], ang: -10, n: 3}

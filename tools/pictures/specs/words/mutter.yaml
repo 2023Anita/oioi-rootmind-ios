@@ -1,10 +1,14 @@
 id: mutter
 kind: word
-chain: 低头小声叨叨 → 别人听不清 → 嘀咕
-idea: 白胡子老人在车站牌下皱眉自言自语，嘴边一个小小的气泡
+chain: 车又晚点 → 他低着头小声叨叨 → 嘀咕
+idea: 公交站牌下，老人看着手表皱眉，嘴边冒出一团乱糟糟的小声气泡
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 40]]}
-  - {type: signpost, at: [450, 340], scale: 1.1}
-  - {type: clock, at: [450, 130], scale: 0.6}
-  - {type: person, name: p, hip: [250, 360], face: right, look: 15, mood: angry, beard: true, hands: {r: [300, 370], l: [215, 375]}, feet: {l: [220, 466], r: [280, 466]}}
-  - {type: bubble, at: [330, 190], rx: 40, ry: 24, kind: speech, tail: [285, 230], fill: ink, dots: [[316, 190], [330, 190], [344, 190]]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: signpost, at: [420, 250], scale: 1.0}
+  - {type: person, name: p, hip: [250, 370], lean: 8, face: right, mood: angry, hands: {r: [300, 300], l: [220, 420]}, feet: {l: [230, 466], r: [270, 466]}, beard: true, scarf: red}
+  - {type: cane, at: [220, 420], to: [210, 466]}
+  - {type: clock, at: [310, 290], scale: 0.25, time: [9, 30]}
+  - {type: bubble, at: [360, 170], rx: 60, ry: 38, kind: speech, tail: [300, 230], fill: paper}
+  - {type: line, pts: [[320, 170], [335, 155], [350, 185], [365, 155], [380, 185], [395, 165]], w: 3, smooth: false}
+  - {type: b97_car, at: [130, 160], scale: 0.6, kind: van}
+  - {type: dashes, pts: [[60, 220], [200, 220]], w: 3}

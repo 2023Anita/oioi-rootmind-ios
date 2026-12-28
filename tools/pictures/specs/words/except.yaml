@@ -1,15 +1,16 @@
 id: except
 kind: word
 root: cept
-chain: 拿到外面去 → 除…之外
-idea: 一排黄球中，手把唯一的红球拿出来放到外面
+chain: 篮子里的都算 → 只有被拿出来的这个不算 → 除…之外
+idea: 一篮红苹果被虚线圈住，一只手把唯一的青苹果拿到圈外，红箭头指出去
 items:
-  - {type: ball, at: [100, 400], r: 28, col: gold}
-  - {type: ball, at: [170, 400], r: 28, col: gold}
-  - {type: ball, at: [240, 400], r: 28, col: gold}
-  - {type: ball, at: [380, 400], r: 28, col: gold}
-  - {type: ball, at: [450, 400], r: 28, col: gold}
-  - {type: hand, at: [310, 200], ang: 180}
-  - {type: ball, at: [310, 270], r: 28, col: red}
-  - {type: dashes, pts: [[310, 380], [310, 320]], w: 3, head: 12}
-  - {type: bold_arrow, pts: [[380, 200], [480, 140]], width: 14, col: red}
+  - {type: bowl, at: [230, 380], scale: 2.0}
+  - {type: b98_fruit, at: [180, 320], scale: 0.6, kind: apple}
+  - {type: b98_fruit, at: [230, 310], scale: 0.6, kind: apple}
+  - {type: b98_fruit, at: [280, 320], scale: 0.6, kind: apple}
+  - {type: b98_fruit, at: [205, 280], scale: 0.6, kind: apple}
+  - {type: b98_fruit, at: [255, 280], scale: 0.6, kind: apple}
+  - {type: dashes, pts: [[110, 250], [230, 200], [350, 250], [360, 420], [230, 460], [100, 420], [110, 250]], w: 3}
+  - {type: ball, at: [480, 220], r: 30, col: sage}
+  - {type: hand, at: [490, 140], scale: 0.8, ang: 180, curl: 0.5}
+  - {type: bold_arrow, pts: [[320, 270], [390, 240], [440, 230]], width: 14, col: red}

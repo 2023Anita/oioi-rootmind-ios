@@ -1,15 +1,13 @@
 id: fixture
 kind: word
-chain: 天天坐在同一个位子上的人 → 常客；固定装置
-idea: 咖啡馆窗边的老位子上坐着老人，上方一排日出表示每一天
+chain: 天天同一时间坐同一个座位 → 常客；固定装置
+idea: 咖啡馆窗边同一张桌子，老人端着咖啡坐着，墙上日历每一天都被圈上
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: sun, at: [120, 100], scale: 0.4, half: true}
-  - {type: sun, at: [240, 100], scale: 0.4, half: true}
-  - {type: sun, at: [360, 100], scale: 0.4, half: true}
-  - {type: sun, at: [480, 100], scale: 0.4, half: true}
-  - {type: poly, pts: [[300, 360], [460, 360], [460, 376], [300, 376]], fill: gold}
-  - {type: line, pts: [[380, 376], [380, 466]], w: 5}
-  - {type: cup, at: [400, 340], scale: 0.4, steam: true}
-  - {type: chair, at: [230, 410]}
-  - {type: person, name: p, hip: [236, 380], face: right, mood: happy, hands: {r: [380, 340]}, feet: {l: [300, 466], r: [316, 466]}, scarf: red, beard: true, bend: {l_leg: 1, r_leg: 1}}
+  - {type: b97_calendar, at: [450, 150], scale: 1.1, mark: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]}
+  - {type: chair, at: [170, 420], scale: 1.0}
+  - {type: person, hip: [180, 378], face: right, mood: happy, beard: true, hands: {r: [290, 350], l: [270, 362]}, feet: {l: [260, 466], r: [270, 460]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: line, pts: [[250, 380], [420, 380]], w: 6}
+  - {type: line, pts: [[335, 380], [335, 468]], w: 5}
+  - {type: cup, at: [300, 358], scale: 0.4, steam: true}
+  - {type: clock, at: [120, 140], scale: 0.6}

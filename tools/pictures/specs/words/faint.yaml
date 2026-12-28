@@ -1,12 +1,14 @@
 id: faint
 kind: word
-chain: 光淡得几乎看不见 → 微弱的；晕倒
-idea: 人用望远镜对着夜空，远处一团若有若无的淡光
+chain: 满天星里那一颗淡得几乎看不见 → 微弱的；晕倒
+idea: 深色夜空中几颗亮星，一颗极淡、只剩虚线轮廓的星被红圈圈出，人眯眼用大望远镜看它
 items:
-  - {type: wash, pts: [[40, 40], [560, 40], [560, 420], [40, 420]], col: ink, opacity: 0.2}
-  - {type: orbit, at: [440, 140], rx: 50, ry: 22, a0: 0, a1: 340, col: gold}
-  - {type: star, at: [440, 140], r: 7, col: gold}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40]]}
-  - {type: telescope, at: [270, 360], scale: 1.2, ang: -25}
-  - {type: person, name: p, hip: [170, 370], face: right, mood: think, hands: {r: [225, 360], l: [215, 375]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
-  - {type: dashes, pts: [[330, 310], [420, 170]], w: 2, col: gold}
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 360], [40, 360]], col: ink, opacity: 0.35}
+  - {type: star, at: [120, 110], r: 18, col: gold}
+  - {type: star, at: [480, 90], r: 16, col: gold}
+  - {type: star, at: [260, 230], r: 14, col: gold}
+  - {type: ball, at: [410, 220], r: 10, col: paper, opacity: 0.3}
+  - {type: ringshape, at: [410, 220], r: 34, k: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: telescope, at: [260, 400], scale: 1.0, ang: -30}
+  - {type: person, name: p, hip: [140, 380], face: right, mood: strain, hands: {r: [210, 380], l: [200, 390]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}

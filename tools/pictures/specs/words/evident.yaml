@@ -1,13 +1,13 @@
 id: evident
 kind: word
 root: vis
-chain: 一眼就看出来的 → 明显的
-idea: 干裂的河床露出来，一看就知道旱了
+chain: 河床干裂、船搁在泥上 → 一眼就看出旱了 → 明显的
+idea: 干涸龟裂的河床上搁浅着一条小船和一副鱼骨，烈日当头，一只大眼睛在看
 items:
-  - {type: sun, at: [460, 120]}
-  - {type: poly, pts: [[60, 360], [540, 360], [540, 480], [60, 480]], fill: gold, opacity: 0.5}
-  - {type: line, pts: [[120, 380], [160, 420], [140, 460]], w: 3, smooth: false}
-  - {type: line, pts: [[260, 370], [300, 410], [280, 470]], w: 3, smooth: false}
-  - {type: line, pts: [[400, 380], [430, 430], [460, 450]], w: 3, smooth: false}
-  - {type: fish, at: [330, 440], scale: 0.4}
-  - {type: eye_small, at: [140, 150], scale: 1.4}
+  - {type: sun, at: [480, 100], scale: 0.8}
+  - {type: poly, pts: [[40, 330], [560, 330], [560, 520], [40, 520]], fill: gold}
+  - {type: b96_crack, at: [150, 420], scale: 0.7}
+  - {type: b96_crack, at: [420, 460], scale: 0.7}
+  - {type: boat, at: [300, 320], scale: 0.8, ang: 10}
+  - {type: bone, at: [450, 380], scale: 0.4}
+  - {type: eye, at: [140, 160], size: 60, look: [0.6, 0.6]}

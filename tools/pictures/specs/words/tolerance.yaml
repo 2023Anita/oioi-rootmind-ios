@@ -1,13 +1,13 @@
 id: tolerance
 kind: word
 root: toler
-chain: 能担得住多少 → 耐受力 → 宽容
-idea: 人肩上的担子一边轻一边重，他稳稳站着，一边量杯装着牛奶
+chain: 同样喝牛奶，有人没事有人肚子疼 → 耐受力
+idea: 两人各喝一杯奶：左边的人开心，右边的人捂着肚子弯腰，红色痛线
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
-  - {type: line, pts: [[150, 270], [300, 268], [450, 270]], w: 7}
-  - {type: rope, pts: [[160, 274], [160, 340]], thick: 4}
-  - {type: rope, pts: [[440, 274], [440, 340]], thick: 4}
-  - {type: jug, at: [160, 390], scale: 0.8, level: 0.4}
-  - {type: stone, at: [440, 380], r: 40}
-  - {type: person, name: p, hip: [300, 356], face: front, mood: calm, hands: {l: [250, 270], r: [350, 270]}, feet: {l: [278, 466], r: [322, 466]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: a, hip: [150, 360], face: right, mood: happy, hands: {r: [195, 290], l: [130, 400]}, feet: {l: [130, 466], r: [170, 466]}, scarf: red}
+  - {type: cup, at: [205, 280], scale: 0.6, col: paper}
+  - {type: person, name: b, hip: [450, 370], lean: 25, face: left, mood: sad, hands: {l: [420, 380], r: [440, 384]}, feet: {l: [420, 466], r: [470, 466]}}
+  - {type: cup, at: [520, 450], scale: 0.6, col: paper, ang: 80}
+  - {type: effort, at: [430, 380], r: 40, angles: [-170, 150, 120], len: 14, col: red}
+  - {type: line, pts: [[150, 160], [175, 185], [215, 140]], col: sage, w: 7}

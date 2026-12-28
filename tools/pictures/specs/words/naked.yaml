@@ -1,11 +1,13 @@
 id: naked
 kind: word
-chain: 不用望远镜，光靠眼睛也能看见 → 裸体的；肉眼的
-idea: 人仰头直接用眼睛看夜空星星，望远镜被放在一边打了红叉
+chain: 不用望远镜 → 光凭一双眼睛就看见行星 → 肉眼的；裸露的
+idea: 前景一只大眼睛望向夜空里几颗行星，望远镜被放在一边打叉
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 356], face: right, mood: happy, look: -40, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
-  - {type: star_sky, pts: [[380, 100], [460, 150], [420, 200], [520, 90], [330, 160]], r: 10}
-  - {type: dashes, pts: [[260, 220], [380, 140]], w: 2, col: red}
+  - {type: eye, at: [170, 380], size: 120, look: [12, -10]}
+  - {type: sight, from: [230, 360], to: [470, 140], spread: 30, opacity: 0.25}
+  - {type: sphere, at: [460, 120], scale: 0.4}
+  - {type: orbit, at: [460, 120], rx: 36, ry: 10, a0: 0, a1: 360}
+  - {type: ball, at: [380, 90], r: 12, col: red}
+  - {type: ball, at: [530, 200], r: 10, col: gold}
   - {type: telescope, at: [450, 420], scale: 0.7}
   - {type: b96_cross_x, at: [450, 420], scale: 0.6}

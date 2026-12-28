@@ -1,10 +1,14 @@
 id: allege
 kind: word
-chain: 举手说“我看见了” → 声称；指控
-idea: 一人举起右手作证，另一只手指向冒黑烟的工厂
+chain: 工人指着工厂大声说“这里不安全” → 声称
+idea: 工人指着冒烟的工厂大喊，气泡里是红色警示三角，工厂墙上有裂缝
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: factory, at: [430, 380], scale: 1.6}
-  - {type: cloud, at: [500, 150], scale: 0.7, dark: true}
-  - {type: person, name: p, hip: [180, 360], face: right, mood: angry, hands: {l: [150, 210], r: [270, 300]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
-  - {type: dashes, pts: [[290, 300], [340, 320]], w: 3, head: 12, col: red}
+  - {type: factory, at: [420, 400], scale: 1.6}
+  - {type: b96_crack, at: [400, 400], scale: 0.8, ang: 80}
+  - {type: cloud, at: [470, 140], scale: 0.6, dark: true}
+  - {type: person, name: w, hip: [150, 360], face: right, mood: shout, hat: gold, hands: {r: [250, 290], l: [120, 420]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: bubble, at: [230, 150], rx: 70, ry: 50, tail: [180, 230]}
+  - {type: poly, pts: [[230, 115], [265, 180], [195, 180]], fill: red}
+  - {type: line, pts: [[230, 135], [230, 160]], w: 5, col: paper}
+  - {type: sound, at: [265, 260], ang: -10, n: 3}

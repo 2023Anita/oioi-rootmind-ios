@@ -1,12 +1,12 @@
 id: transformation
 kind: word
 root: form
-chain: 改变形状 → 一步步变了样 → 转变；变革
-idea: 一颗种子 → 小苗 → 大树，三个阶段由红箭头连起
+chain: 毛毛虫 → 结茧 → 变成蝴蝶 → 转变；变革
+idea: 叶子上的毛毛虫，箭头到挂着的茧，再箭头到飞出的彩色蝴蝶
 items:
-  - {type: ground, y: 460, x: [40, 560], shadows: []}
-  - {type: sprout, at: [100, 430], scale: 0.7, stage: 0, seed: true}
-  - {type: arrow, pts: [[150, 400], [200, 400]], col: red, w: 5}
-  - {type: sprout, at: [260, 400], scale: 1.0, stage: 2}
-  - {type: arrow, pts: [[320, 380], [370, 380]], col: red, w: 5}
-  - {type: tree, at: [460, 330], scale: 1.6}
+  - {type: b98_leaf, at: [110, 420], scale: 1.0}
+  - {type: b108_caterpillar, at: [110, 380], scale: 0.9}
+  - {type: bold_arrow, pts: [[180, 330], [240, 300]], width: 16, col: red}
+  - {type: b108_cocoon, at: [300, 260], scale: 1.3}
+  - {type: bold_arrow, pts: [[360, 260], [420, 220]], width: 16, col: red}
+  - {type: b97_butterfly, at: [490, 160], scale: 1.4}

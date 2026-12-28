@@ -1,10 +1,10 @@
 id: bear
 kind: word
-chain: 扛得住 → 承受；生出 → 结果实；熊
-idea: 一棵苹果树压弯了枝，结满红果子
+chain: 肩上扛着沉重的大石头 → 承受；结（果）
+idea: 一个人弓着背扛起一块大石头，咬牙撑住；角落一棵树结满果子
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
-  - {type: tree, at: [300, 350], scale: 2.0, fruit: [[-30, -20], [-10, -40], [20, -50], [35, -20], [10, -10], [-35, -45]]}
-  - {type: ball, at: [450, 400], r: 12, col: red}
-  - {type: dashes, pts: [[400, 300], [445, 385]], w: 3, head: 0}
-  - {type: arrow, pts: [[500, 260], [500, 330]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [260, 370], lean: 10, face: right, mood: strain, hands: {l: [220, 230], r: [320, 230]}, feet: {l: [225, 466], r: [300, 466]}, scarf: red}
+  - {type: stone, at: [270, 190], r: 80}
+  - {type: effort, at: [270, 190], r: 100, angles: [-170, -10, 160, 20], len: 18, col: red}
+  - {type: tree, at: [480, 360], scale: 0.7, fruit: [[-20, -20], [15, -30], [0, 0], [25, 0], [-25, 10]]}

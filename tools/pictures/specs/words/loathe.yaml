@@ -1,11 +1,16 @@
 id: loathe
 kind: word
-chain: 恨到骨子里 → 看一眼都受不了 → 厌恶；憎恨
-idea: 人见到一盘虫子般的东西，皱眉伸手推开
+chain: 一看到蔬菜就皱眉推开 → 厌恶；憎恨
+idea: 孩子皱着脸、伸手把一碗西兰花推得远远的，头上冒出烦躁的线
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: box, at: [300, 380], size: [220, 30], depth: 0, faces: {front: gold}}
-  - {type: bowl, at: [420, 360], scale: 1.0}
-  - {type: line, pts: [[390, 340], [410, 330], [430, 345], [450, 330]], w: 4, col: sage}
-  - {type: person, hip: [200, 380], lean: -15, face: right, mood: angry, hands: {r: [320, 330], l: [150, 420]}, feet: {l: [170, 466], r: [230, 466]}}
-  - {type: hand, at: [330, 320], scale: 0.7, ang: 90}
+  - {type: poly, pts: [[200, 400], [520, 400], [520, 412], [200, 412]], fill: gold}
+  - {type: line, pts: [[230, 412], [230, 470]], w: 5}
+  - {type: line, pts: [[490, 412], [490, 470]], w: 5}
+  - {type: person, name: p, hip: [140, 370], lean: -18, face: right, mood: angry, hands: {r: [250, 360], l: [244, 372]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
+  - {type: hand, at: [262, 362], scale: 0.5, ang: 90, flip: true, sleeve: false}
+  - {type: bowl, at: [330, 380], scale: 0.9}
+  - {type: b98_shrub, at: [320, 350], scale: 0.4}
+  - {type: b98_shrub, at: [350, 352], scale: 0.35}
+  - {type: bold_arrow, pts: [[360, 300], [470, 300]], width: 16, col: red}
+  - {type: effort, at: [140, 230], r: 40, angles: [-130, -90, -50], len: 16}

@@ -1,10 +1,18 @@
 id: cartoon
 kind: word
 root: chart
-chain: 大张纸上的画 → 漫画；动画片
-idea: 画板上一张夸张的笑脸，旁边一个小人哈哈笑
+chain: 大张纸上的画 → 一格格搞笑小画 → 漫画；动画片
+idea: 一大张纸分成三格，小人在三格里依次跳起、摔倒、爬起，带对话泡；旁边小孩捧腹大笑
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: easel, at: [300, 330], scale: 2.2}
-  - {type: mask, at: [300, 290], scale: 1.1}
-  - {type: person, name: p, hip: [500, 392], face: left, mood: happy, scale: 0.7, feet: {l: [482, 466], r: [518, 466]}, scarf: red}
+  - {type: b102_frame, at: [250, 210], size: [400, 240], fill: paper, opacity: 0.9, k: 1.2}
+  - {type: line, pts: [[183, 92], [183, 328]], w: 4}
+  - {type: line, pts: [[317, 92], [317, 328]], w: 4}
+  - {type: person, name: a, hip: [116, 250], face: right, mood: happy, scale: 0.42, hands: {l: [96, 200], r: [136, 200]}, feet: {l: [106, 300], r: [126, 296]}}
+  - {type: motion, at: [116, 310], ang: 90, n: 2, len: 14, gap: 10}
+  - {type: person, name: b, hip: [250, 290], lean: 80, face: right, mood: surprise, scale: 0.42, hands: {l: [290, 300], r: [300, 290]}, feet: {l: [205, 300], r: [210, 286]}}
+  - {type: effort, at: [292, 270], r: 14, angles: [-60, -30, 0], len: 10}
+  - {type: person, name: c, hip: [384, 262], face: left, mood: happy, scale: 0.42, hands: {l: [356, 230], r: [410, 230]}, feet: {l: [374, 308], r: [394, 308]}}
+  - {type: bubble, at: [410, 140], rx: 34, ry: 22, kind: speech, tail: [394, 178], fill: gold, dots: [[398, 140], [410, 140], [422, 140]]}
+  - {type: person, name: k, hip: [500, 400], face: left, mood: happy, scale: 0.6, hands: {l: [478, 380], r: [514, 384]}, feet: {l: [486, 466], r: [514, 466]}, scarf: red}
+  - {type: effort, at: [500, 330], r: 26, angles: [-120, -90, -60], len: 12}

@@ -1,14 +1,14 @@
 id: survive
 kind: word
 root: viv
-chain: 活过了难关 → 幸存
-idea: 一只小水熊在冰、火、真空中都还活着，心还在跳
+chain: 风暴后抱住浮木 → 活了下来 → 幸存
+idea: 浪里漂着碎船板，一个人上半身趴在大浮木上挥手，乌云散去太阳出来
 items:
-  - {type: fire, at: [120, 420], scale: 0.8}
-  - {type: cloud, at: [480, 140], scale: 0.9}
-  - {type: star_sky, pts: [[120, 120], [180, 160]], r: 8, col: sky}
-  - {type: ball, at: [300, 300], r: 50, col: sage}
-  - {type: heart, at: [300, 300], r: 18}
-  - {type: line, pts: [[300, 300], [210, 300]], w: 2}
-  - {type: line, pts: [[300, 300], [390, 300]], w: 2}
-  - {type: effort, at: [300, 300], r: 70, angles: [-150, -30, 30, 150], len: 14}
+  - {type: water, y: 390, x: [40, 560], rows: 4, gap: 20, col: sky}
+  - {type: log, at: [300, 385], scale: 2.2}
+  - {type: person, name: p, hip: [300, 400], lean: -10, face: right, mood: happy, hands: {r: [380, 260], l: [250, 370]}, feet: {l: [280, 470], r: [320, 470]}, scarf: red}
+  - {type: b102_planks, at: [100, 410], scale: 0.5}
+  - {type: wave, at: [500, 360], scale: 0.8}
+  - {type: cloud, at: [160, 110], scale: 1.0, dark: true}
+  - {type: sun, at: [450, 110], scale: 0.9}
+  - {type: heart, at: [360, 200], r: 18}

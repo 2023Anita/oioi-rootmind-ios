@@ -1,11 +1,11 @@
 id: incredible
 kind: word
 root: cred
-chain: 不能相信的 → 难以置信的
-idea: 小个子单手举起一块大石头，旁边的人惊得张大嘴
+chain: 让人不敢相信 → 小鸟从一极飞到另一极 → 难以置信的
+idea: 地球上一条从北极绕到南极的超长虚线航路，一只小燕鸥在路上飞，旁边一个人惊得张大嘴
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 392], face: right, mood: happy, scale: 0.7, hands: {r: [240, 220]}, feet: {l: [202, 466], r: [238, 466]}, scarf: red}
-  - {type: stone, at: [250, 160], r: 70}
-  - {type: person, name: p, hip: [450, 358], face: left, mood: surprise, feet: {l: [424, 466], r: [476, 466]}}
-  - {type: effort, at: [450, 230], r: 50, angles: [-150, -90, -30], len: 14}
+  - {type: globe, at: [330, 290], scale: 2.2}
+  - {type: dashes, pts: [[330, 70], [480, 150], [500, 300], [460, 430], [330, 510]], col: red, head: true}
+  - {type: bird, at: [490, 230], scale: 0.7}
+  - {type: person, hip: [90, 400], scale: 0.7, face: right, mood: surprise, hands: {l: [70, 330], r: [110, 330]}, feet: {l: [76, 466], r: [106, 466]}, scarf: red}
+  - {type: effort, at: [90, 280], r: 30, angles: [220, 270, 320], len: 14}

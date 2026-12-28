@@ -1,10 +1,14 @@
 id: acquaintance
 kind: word
-chain: 街上碰到以前见过的人 → 熟人；了解
-idea: 商店门口两人认出对方，抬手打招呼
+chain: 逛街时碰见老同学，挥手打招呼 → 熟人
+idea: 街上两人相遇，一人提着购物袋惊喜挥手，另一人也笑着挥手
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [300, 468], scale: 1.2}
-  - {type: person, name: p, hip: [130, 360], face: right, mood: happy, hands: {r: [180, 200]}, feet: {l: [108.0, 466], r: [152.0, 466]}, scarf: red}
-  - {type: person, name: a, hip: [470, 360], face: left, mood: surprise, hands: {l: [420, 210]}, feet: {l: [492.0, 466], r: [448.0, 466]}, scarf: gold, hair: bun}
-  - {type: bubble, at: [300, 110], rx: 60, ry: 36, kind: thought, tail: [200, 180]}
+  - {type: house, at: [300, 300], scale: 0.7}
+  - {type: person, name: a, hip: [190, 360], face: right, mood: happy, hands: {l: [160, 200], r: [170, 410]}, feet: {l: [165, 466], r: [215, 466]}, scarf: red}
+  - {type: sack, at: '@a.hand_r+[0,30]', scale: 0.6}
+  - {type: person, hip: [410, 360], face: left, mood: surprise, hair: long, dress: gold, hands: {l: [440, 200], r: [390, 420]}, feet: {l: [390, 466], r: [435, 466]}, scarf: false}
+  - {type: motion, at: [140, 190], ang: 180, n: 2, len: 18}
+  - {type: motion, at: [465, 190], ang: 0, n: 2, len: 18}
+  - {type: bold_arrow, pts: [[250, 140], [350, 140]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[350, 170], [250, 170]], width: 12, col: red}

@@ -1,12 +1,13 @@
 id: eve
 kind: word
-chain: 大战前那一晚 → 前夕
-idea: 月夜里几座营帐和一堆篝火，将军站在火边跟士兵说话
+chain: 大战明天打响 → 今晚就是它的前一夜 → 前夕
+idea: 夜里营帐边将军和士兵说话，墙上日历里明天那一格被红圈圈住，今天这格有一个红箭头指过去
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: moon, at: [460, 100], scale: 0.7}
-  - {type: tent, at: [110, 410], scale: 0.9}
-  - {type: tent, at: [500, 410], scale: 0.8}
-  - {type: fire, at: [300, 430], scale: 0.8}
-  - {type: person, name: p, hip: [220, 360], face: right, mood: calm, hands: {r: [270, 280]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red, hat: red}
-  - {type: person, name: a, hip: [390, 381], face: left, mood: think, scale: 0.8, feet: {l: [407.6, 466], r: [372.4, 466]}}
+  - {type: moon, at: [90, 90], scale: 0.6}
+  - {type: tent, at: [470, 400], scale: 1.0}
+  - {type: fire, at: [330, 440], scale: 0.4}
+  - {type: person, name: g, hip: [180, 360], face: right, mood: calm, hat: red, hands: {r: [250, 320], l: [150, 370]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: person, name: s, hip: [390, 370], face: left, scale: 0.85, hat: sage, hands: {l: [360, 380], r: [420, 380]}, feet: {l: [370, 466], r: [410, 466]}}
+  - {type: b97_calendar, at: [300, 150], scale: 0.9, mark: [9]}
+  - {type: sword, at: [470, 230], scale: 0.5, ang: 45}

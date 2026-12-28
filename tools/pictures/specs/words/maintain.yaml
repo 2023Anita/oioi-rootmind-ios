@@ -1,11 +1,15 @@
 id: maintain
 kind: word
 root: tain
-chain: 用手一直握住 → 保持不变 → 维持
-idea: 人用手稳稳托着一颗球，旁边钟表走过一圈，球一直没掉
+chain: 用手一直托住 → 时间过去也不变 → 维持
+idea: 人一只手稳稳托着装满水的盘子，三个时钟走过不同时间，水面始终平平的
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
-  - {type: person, name: p, hip: [220, 356], face: right, mood: calm, hands: {r: [300, 250], l: [190, 400]}, feet: {l: [198, 466], r: [242, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: ball, at: [304, 220], r: 30, col: gold}
-  - {type: effort, at: [304, 220], r: 48, angles: [-150, -90, -30], len: 12}
-  - {type: clock, at: [450, 220], scale: 0.8, time: [3, 0]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 370], face: right, mood: calm, hands: {r: [280, 250]}, feet: {l: [180, 466], r: [220, 466]}, scarf: red}
+  - {type: poly, pts: [[230, 250], [330, 250], [320, 262], [240, 262]], fill: gold}
+  - {type: b97_glass, at: [280, 220], scale: 0.6, level: 0.8}
+  - {type: dashes, pts: [[180, 200], [540, 200]], w: 2, col: red}
+  - {type: clock, at: [400, 300], scale: 0.4, time: [3, 0]}
+  - {type: clock, at: [460, 300], scale: 0.4, time: [6, 0]}
+  - {type: clock, at: [520, 300], scale: 0.4, time: [9, 0]}
+  - {type: bold_arrow, pts: [[380, 380], [540, 380]], width: 14, col: red}

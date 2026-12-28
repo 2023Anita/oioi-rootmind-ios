@@ -1,11 +1,12 @@
 id: specify
 kind: word
 root: spect
-chain: 使看得清楚 → 具体说明
-idea: 左边一个模糊的虚线轮廓，放大镜一照，右边变成清清楚楚的钥匙
+chain: 说明书写清楚 → 就在这一格温度 → 明确规定；具体说明
+idea: 一张说明书上一行红线，用虚线连到温度计上精确的一格，手指正指着那格红刻度
 items:
-  - {type: dashes, pts: [[80, 300], [120, 270], [160, 300], [120, 330], [80, 300]], w: 3, col: ink}
-  - {type: dashes, pts: [[160, 300], [250, 300]], w: 3, col: ink}
-  - {type: magnifier, at: [300, 300], scale: 1.2}
-  - {type: key, at: [450, 300], scale: 1.4}
-  - {type: bold_arrow, pts: [[200, 420], [400, 420]], width: 14, col: red}
+  - {type: paper, at: [150, 260], scale: 1.6, lines: 5}
+  - {type: line, pts: [[100, 270], [200, 270]], w: 5, col: red}
+  - {type: thermometer, at: [400, 290], scale: 2.0, level: 0.55}
+  - {type: line, pts: [[420, 290], [470, 290]], w: 5, col: red}
+  - {type: dashes, pts: [[210, 270], [380, 290]], w: 3, head: 12, col: red}
+  - {type: hand, at: [520, 330], scale: 0.9, ang: -100, flip: true, curl: 0.7}

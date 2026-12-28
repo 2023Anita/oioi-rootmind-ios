@@ -1,10 +1,17 @@
 id: satisfactory
 kind: word
 root: sat
-chain: 够格的 → 刚好到线 → 令人满意的
-idea: 量杯里的水正好到红色刻度线，旁边一个红勾
+chain: 每科都够线 → 升上一级台阶 → 令人满意的
+idea: 学生拿着全是勾的成绩单走上更高一级台阶，旁边三根柱子都刚好超过红色及格线
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: jug, at: [280, 340], scale: 2.0, level: 0.6}
-  - {type: dashes, pts: [[160, 320], [400, 320]], w: 3, col: red}
-  - {type: line, pts: [[430, 200], [460, 230], [520, 150]], w: 10, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[300, 466], [300, 400], [420, 400], [420, 330], [560, 330], [560, 466]], fill: gold}
+  - {type: person, name: p, hip: [450, 225], face: right, mood: happy, hands: {r: [500, 190], l: [420, 250]}, feet: {l: [430, 326], r: [470, 326]}, scarf: red}
+  - {type: paper, at: [515, 175], scale: 0.6, lines: 0}
+  - {type: b96_check, at: [515, 160], scale: 0.3}
+  - {type: b96_check, at: [515, 190], scale: 0.3}
+  - {type: poly, pts: [[70, 466], [110, 466], [110, 330], [70, 330]], fill: sage}
+  - {type: poly, pts: [[130, 466], [170, 466], [170, 320], [130, 320]], fill: sage}
+  - {type: poly, pts: [[190, 466], [230, 466], [230, 335], [190, 335]], fill: sage}
+  - {type: dashes, pts: [[50, 350], [260, 350]], w: 3, col: red}
+  - {type: bold_arrow, pts: [[350, 360], [380, 300], [420, 270]], width: 16, col: red}

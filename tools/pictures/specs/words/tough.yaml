@@ -1,10 +1,12 @@
 id: tough
 kind: word
-chain: 压不垮、扯不断 → 坚韧的 → 艰难的；强硬的
-idea: 光秃秃的岩石上顶着风雪长出一小片地衣
+chain: 吊着大石头也扯不断 → 坚韧的 → 艰难的；强硬的
+idea: 一根粗绳从横梁吊着一块巨石，绳子绷直却没断，人在下面用力拉也拉不断
 items:
-  - {type: stone, at: [300, 400], r: 120}
-  - {type: grass, at: [260, 290], n: 3, gap: 20, h: 20}
-  - {type: star_sky, pts: [[120, 150], [200, 110], [400, 130], [480, 200]], r: 8, col: sky}
-  - {type: motion, at: [480, 280], ang: 180, n: 4, len: 50, gap: 14}
-  - {type: ground, y: 470, x: [60, 540], shadows: []}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 80]]}
+  - {type: line, pts: [[180, 60], [500, 60]], w: 9}
+  - {type: rope, pts: [[330, 60], [330, 250]], thick: 8}
+  - {type: stone, at: [330, 320], r: 80, col: ink}
+  - {type: person, name: p, hip: [150, 360], lean: -25, face: right, mood: strain, hands: {r: [230, 200], l: [220, 210]}, feet: {l: [110, 466], r: [190, 466]}, scarf: red}
+  - {type: rope, pts: ['@p.hand_r', [330, 160]], thick: 5}
+  - {type: effort, at: [330, 150], r: 30, angles: [-20, 20, 160, 200], len: 14, col: red}

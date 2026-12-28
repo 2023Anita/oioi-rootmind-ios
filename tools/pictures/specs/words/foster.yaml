@@ -1,11 +1,14 @@
 id: foster
 kind: word
-chain: 喂食物 → 一口口养大 → 促进；收养的
-idea: 人蹲下来用勺子喂一只雏鸟，雏鸟张大嘴
+chain: 天天浇水，小苗一点点长大 → 培养；促进
+idea: 大人蹲着用水壶给一排由小到大的苗浇水，最后一株已开花，旁边孩子捧着书
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [240, 370], face: right, mood: happy, hands: {r: [310, 300], l: [300, 320]}, feet: {l: [220, 466], r: [260, 466]}}
-  - {type: baby, at: [320, 300], scale: 0.9}
-  - {type: bowl, at: [420, 440], scale: 0.9, food: true, steam: true}
-  - {type: heart, at: [330, 220], r: 22}
-  - {type: sprout, at: [500, 460], scale: 0.7, stage: 2}
+  - {type: person, name: p, hip: [140, 404], lean: 20, face: right, mood: happy, hands: {l: [220, 340], r: [230, 330]}, feet: {l: [100, 466], r: [180, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: jug, at: [250, 320], scale: 0.4, ang: 40, level: 0.6}
+  - {type: drops, pts: [[290, 360], [300, 390], [285, 410]], scale: 0.25}
+  - {type: sprout, at: [300, 470], scale: 0.6, stage: 0}
+  - {type: sprout, at: [380, 470], scale: 0.9, stage: 1}
+  - {type: sprout, at: [470, 470], scale: 1.2, stage: 2}
+  - {type: flower, at: [470, 330], scale: 0.5}
+  - {type: bold_arrow, pts: [[300, 230], [480, 200]], width: 12, col: red}

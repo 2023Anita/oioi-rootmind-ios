@@ -1,12 +1,16 @@
 id: embassy
 kind: word
-chain: 一国派驻在别国的大楼 → 大使馆
-idea: 带旗杆的大楼，门口的人拿着护照走进去
+chain: 在外国丢了护照 → 去找挂着本国国旗的那座楼 → 大使馆
+idea: 一座挂着国旗的气派大楼，门口站着卫兵，提箱子的旅客翻着空口袋走过去
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: temple, at: [320, 330], scale: 2.0}
-  - {type: line, pts: [[500, 470], [500, 100]], w: 4}
-  - {type: flag, at: [535, 130], scale: 0.6}
-  - {type: person, name: p, hip: [120, 360], face: right, mood: happy, hands: {r: [180, 310], l: [100, 380]}, feet: {l: [90, 466], r: [150, 466]}, scarf: red}
-  - {type: book, at: [190, 300], scale: 0.4, col: red}
-  - {type: dashes, pts: [[180, 420], [260, 420]], w: 3, head: 12}
+  - {type: box, at: [260, 200], size: [260, 270], depth: 20, faces: {front: paper}}
+  - {type: pillar, at: [310, 360], scale: 0.7}
+  - {type: pillar, at: [470, 360], scale: 0.7}
+  - {type: door, at: [360, 340], size: [70, 130], open: 0}
+  - {type: line, pts: [[390, 200], [390, 90]], w: 4}
+  - {type: flag, at: [430, 100], scale: 0.7}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: surprise, hands: {r: [200, 330], l: [100, 380]}, feet: {l: [100, 466], r: [160, 466]}, scarf: red}
+  - {type: b98_suitcase, at: [80, 430], scale: 0.5}
+  - {type: poly, pts: [[190, 300], [220, 300], [220, 340], [190, 340]], fill: red}
+  - {type: bold_arrow, pts: [[180, 200], [240, 200]], width: 12, col: red}

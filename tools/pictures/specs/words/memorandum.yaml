@@ -1,8 +1,16 @@
 id: memorandum
 kind: word
 root: memor
-chain: 应当被记住的事 → 正式写下 → 备忘录
-idea: 一份盖了红印的正式文书，一只手正把它递过去
+chain: 应当被记住的约定 → 两国签字写下 → 备忘录
+idea: 桌子两边插着两面不同颜色的旗，两人握手，桌上一份盖了章的文件
 items:
-  - {type: paper, at: [320, 290], scale: 1.8, lines: 5, seal: true}
-  - {type: hand, at: [150, 380], scale: 1.1, ang: 60}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[150, 380], [450, 380], [450, 392], [150, 392]], fill: gold}
+  - {type: line, pts: [[180, 392], [180, 470]], w: 5}
+  - {type: line, pts: [[420, 392], [420, 470]], w: 5}
+  - {type: paper, at: [300, 350], scale: 0.8, seal: true, ang: 90}
+  - {type: pen, at: [350, 360], scale: 0.5, ang: -30}
+  - {type: person, name: a, hip: [110, 370], face: right, mood: happy, hands: {r: [290, 270]}, feet: {l: [90, 466], r: [130, 466]}, scarf: red}
+  - {type: person, name: b, hip: [490, 370], face: left, mood: happy, hands: {l: [310, 270]}, feet: {l: [470, 466], r: [510, 466]}}
+  - {type: flag, at: [200, 160], scale: 0.7, col: red}
+  - {type: flag, at: [400, 160], scale: 0.7, col: sky}

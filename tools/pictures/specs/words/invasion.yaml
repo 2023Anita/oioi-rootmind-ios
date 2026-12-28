@@ -1,13 +1,16 @@
 id: invasion
 kind: word
 root: vad
-chain: 走进别人家 → 闯入 → 入侵
-idea: 天刚亮，一队士兵举盾登上海岛，红箭头往岛里冲
+chain: 走进别人家 → 战船靠岸士兵冲上沙滩 → 入侵
+idea: 黎明时几艘战船靠岸，士兵举着盾牌涌上海岛沙滩
 items:
-  - {type: wash, pts: [[66, 400], [534, 400], [534, 500], [66, 500]], col: sky, opacity: 0.35}
-  - {type: island, at: [390, 395], scale: 1.3}
-  - {type: boat, at: [150, 390], scale: 0.9}
-  - {type: sun, at: [80, 150], scale: 0.6, half: true}
-  - {type: shield, at: [250, 330], scale: 0.5}
-  - {type: shield, at: [300, 320], scale: 0.5}
-  - {type: bold_arrow, pts: [[200, 230], [380, 260]], width: 22, col: red}
+  - {type: sun, at: [500, 110], scale: 0.6, half: true}
+  - {type: water, y: 420, x: [40, 330], rows: 3, gap: 16}
+  - {type: poly, pts: [[300, 470], [330, 420], [560, 400], [560, 470]], fill: gold}
+  - {type: boat, at: [110, 390], scale: 0.9, sail: true}
+  - {type: boat, at: [230, 400], scale: 0.7, sail: true}
+  - {type: person, name: a, hip: [380, 370], lean: 14, face: right, mood: angry, scale: 0.75, hands: {r: [420, 330]}, feet: {l: [354, 430], r: [404, 426]}, hat: ink}
+  - {type: shield, at: [424, 336], scale: 0.5}
+  - {type: person, name: b, hip: [480, 360], lean: 14, face: right, mood: angry, scale: 0.75, hands: {r: [520, 320]}, feet: {l: [456, 420], r: [506, 416]}, hat: ink}
+  - {type: shield, at: [524, 326], scale: 0.5}
+  - {type: bold_arrow, pts: [[260, 260], [360, 240], [460, 250]], width: 20, col: red}

@@ -1,13 +1,22 @@
 id: market
 kind: word
 root: merc
-chain: 交易的地方 → 集市 → 市场；营销
-idea: 两个小摊棚，一人递钱，一人递面包，篮里堆着货
+chain: 交易的地方 → 周六广场上的菜摊 → 市场；营销
+idea: 广场上两个遮阳棚菜摊，摆着蔬菜鸡蛋，顾客拿硬币买菜
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 60], [440, 60]]}
-  - {type: tent, at: [150, 470], scale: 1.4}
-  - {type: tent, at: [450, 470], scale: 1.4}
-  - {type: person, name: p, hip: [300, 385], face: left, mood: happy, scale: 0.8, hands: {l: [250, 370]}, feet: {l: [282, 466], r: [318, 466]}, scarf: red}
-  - {type: coin, at: [245, 365], scale: 0.4}
-  - {type: pile, at: [150, 450], scale: 0.7}
-  - {type: bread, at: [450, 450], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b105_awning, at: [160, 230], scale: 1.4, col: red}
+  - {type: line, pts: [[80, 250], [80, 470]], w: 4}
+  - {type: line, pts: [[240, 250], [240, 470]], w: 4}
+  - {type: poly, pts: [[80, 380], [240, 380], [240, 392], [80, 392]], fill: gold}
+  - {type: b96_corn, at: [120, 350], scale: 0.4}
+  - {type: egg, at: [170, 365], scale: 0.3}
+  - {type: egg, at: [200, 365], scale: 0.3}
+  - {type: b105_awning, at: [440, 230], scale: 1.4, col: sage}
+  - {type: line, pts: [[360, 250], [360, 470]], w: 4}
+  - {type: line, pts: [[520, 250], [520, 470]], w: 4}
+  - {type: poly, pts: [[360, 380], [520, 380], [520, 392], [360, 392]], fill: gold}
+  - {type: b98_fruit, at: [400, 362], scale: 0.4}
+  - {type: b98_pumpkin, at: [470, 360], scale: 0.4}
+  - {type: person, name: p, hip: [300, 390], face: left, mood: happy, scale: 0.75, hands: {l: [260, 360]}, feet: {l: [286, 466], r: [314, 466]}, scarf: red}
+  - {type: coin, at: [252, 352], scale: 0.3}

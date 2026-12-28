@@ -1,11 +1,12 @@
 id: crude
 kind: word
-chain: 随手敲出来，粗粗糙糙 → 粗糙的；天然的
-idea: 一把用石头和树枝绑成的粗糙石斧，石头边缘坑坑洼洼
+chain: 随手敲出来 → 粗粗糙糙的石器 → 粗糙的；天然的
+idea: 古人手握一块边缘坑坑洼洼的粗石斧在切肉，旁边地上碎石片
 items:
-  - {type: line, pts: [[200, 480], [360, 140]], w: 14, col: gold}
-  - {type: stone, at: [360, 170], r: 60, col: ink}
-  - {type: rope, pts: [[320, 180], [380, 220]], thick: 6}
-  - {type: rope, pts: [[330, 210], [370, 160]], thick: 6}
-  - {type: effort, at: [400, 160], r: 70, angles: [-60, -20, 20], len: 12}
-  - {type: poly, pts: [[440, 420], [470, 400], [480, 430], [455, 445]], fill: ink}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 380], face: right, mood: strain, hands: {r: [280, 300], l: [250, 380]}, feet: {l: [140, 466], r: [200, 466]}, bend: {l_leg: 1}, scarf: red}
+  - {type: stone, at: [310, 285], r: 30}
+  - {type: line, pts: [[290, 270], [300, 290], [320, 300]], w: 2}
+  - {type: log, at: [420, 440], scale: 0.9}
+  - {type: pile, at: [490, 460], scale: 0.4, rows: 1, r: 10}
+  - {type: effort, at: [320, 290], r: 50, angles: [-30, 0, 30], len: 12}

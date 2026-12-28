@@ -1,9 +1,17 @@
 id: context
 kind: word
 root: text
-chain: 前后编织在一起 → 上下文 → 背景
-idea: 一块织布中间一格是红色，周围的经纬线把它包住
+chain: 前后编织在一起 → 看前后猜中间 → 上下文；背景
+idea: 一行行波浪线文字，中间一个空红框，前后的字都伸出红箭头指向它，旁边放大镜
 items:
-  - {type: weave, at: [300, 300], scale: 2.6, n: 7}
-  - {type: poly, pts: [[270, 270], [330, 270], [330, 330], [270, 330]], fill: red, opacity: 0.7}
-  - {type: magnifier, at: [420, 410], scale: 1.2}
+  - {type: paper, at: [280, 300], scale: 2.6, lines: 0}
+  - {type: line, pts: [[150, 200], [410, 200]], w: 3}
+  - {type: line, pts: [[150, 250], [230, 250]], w: 3}
+  - {type: b102_frame, at: [280, 250], size: [70, 34], k: 1.4, line: red}
+  - {type: line, pts: [[330, 250], [410, 250]], w: 3}
+  - {type: line, pts: [[150, 300], [410, 300]], w: 3}
+  - {type: line, pts: [[150, 350], [360, 350]], w: 3}
+  - {type: arrow, pts: [[200, 280], [240, 262]], col: red, w: 4}
+  - {type: arrow, pts: [[370, 280], [322, 262]], col: red, w: 4}
+  - {type: arrow, pts: [[280, 210], [280, 230]], col: red, w: 4}
+  - {type: magnifier, at: [480, 150], scale: 0.8}

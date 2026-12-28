@@ -1,13 +1,15 @@
 id: commercial
 kind: word
 root: merc
-chain: 一起交易的 → 拿来卖钱的 → 商业的；广告
-idea: 广告牌上画着一块面包和一枚钱币，人们排队拿钱来买
+chain: 一起交易的 → 种来卖钱的 → 商业的；广告
+idea: 农田里的玉米装进一箱箱货，运到摊位上挂价签、换来金币
 items:
-  - {type: board, at: [300, 200], scale: 1.6}
-  - {type: bread, at: [260, 200], scale: 0.7}
-  - {type: coin_face, at: [360, 200], scale: 0.5}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 30], [300, 30], [400, 30]]}
-  - {type: person, name: a, hip: [200, 406], face: right, mood: happy, scale: 0.6, feet: {l: [187, 466], r: [213, 466]}}
-  - {type: person, name: p, hip: [300, 406], face: right, mood: happy, scale: 0.6, feet: {l: [287, 466], r: [313, 466]}, scarf: red}
-  - {type: person, name: b, hip: [400, 406], face: left, mood: happy, scale: 0.6, feet: {l: [387, 466], r: [413, 466]}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_corn, at: [80, 360], scale: 0.8}
+  - {type: b96_corn, at: [140, 370], scale: 0.7}
+  - {type: box, at: [200, 400], size: [70, 60], depth: 14}
+  - {type: box, at: [210, 346], size: [60, 50], depth: 12}
+  - {type: bold_arrow, pts: [[290, 400], [330, 400], [370, 400]], width: 18, col: red}
+  - {type: tag, at: [470, 260], scale: 1.0}
+  - {type: coin, at: [460, 420], scale: 0.8, stack: true}
+  - {type: coin, at: [530, 430], scale: 0.6}

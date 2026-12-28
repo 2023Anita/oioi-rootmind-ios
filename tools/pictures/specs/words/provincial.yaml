@@ -1,11 +1,14 @@
 id: provincial
 kind: word
-chain: 国家里划出的一大块地方 → 省的；外省的
-idea: 一张地图被线分成几块，其中一块涂红，中间一座小房子
+chain: 远离首都的大片地方 → 外省的；省的
+idea: 远处小小的首都城楼，近处乡村里的小屋、羊和田地，一条长路连着两边
 items:
-  - {type: poly, pts: [[80, 200], [200, 120], [380, 130], [520, 220], [500, 420], [320, 480], [140, 420]], fill: gold}
-  - {type: line, pts: [[200, 120], [260, 300], [140, 420]], w: 3}
-  - {type: line, pts: [[260, 300], [500, 300]], w: 3}
-  - {type: line, pts: [[380, 130], [360, 300]], w: 3}
-  - {type: poly, pts: [[260, 300], [500, 300], [500, 420], [320, 480]], fill: red}
-  - {type: house, at: [400, 400], scale: 0.5}
+  - {type: city, at: [470, 160], scale: 0.6}
+  - {type: crown, at: [470, 90], scale: 0.4}
+  - {type: path, near: [180, 300, 560], far: [460, 200]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [130, 440], scale: 1.0}
+  - {type: sheep, at: [420, 440], scale: 0.8}
+  - {type: tree, at: [520, 380], scale: 0.8}
+  - {type: grass, at: [380, 470], n: 8, gap: 22, h: 24}
+  - {type: person, name: p, hip: [300, 380], face: right, mood: happy, hat: gold, hands: {r: [330, 400], l: [270, 400]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}

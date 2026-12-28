@@ -1,11 +1,9 @@
 id: swell
 kind: word
-chain: 脚踝扭伤后鼓起大包 → 越来越肿 → 肿胀；增长
-idea: 坐在地上的人抱着脚，脚踝鼓起红肿的大包，箭头向外
+chain: 脚踝扭了 → 越鼓越大 → 肿胀；增长
+idea: 左边正常的脚踝，红箭头指向右边肿起红色大包的脚踝
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [200, 420], face: right, mood: strain, hands: {l: [300, 420], r: [310, 410]}, feet: {l: [340, 466], r: [330, 456]}, scarf: red}
-  - {type: ball, at: [330, 440], r: 26, col: red}
-  - {type: arrow, pts: [[370, 420], [410, 390]], col: red, w: 5}
-  - {type: arrow, pts: [[330, 400], [330, 360]], col: red, w: 5}
-  - {type: arrow, pts: [[370, 460], [420, 460]], col: red, w: 5}
+  - {type: b108_leg, at: [150, 416], scale: 1.4}
+  - {type: b108_leg, at: [420, 416], scale: 1.4, swollen: true}
+  - {type: bold_arrow, pts: [[240, 300], [320, 300]], width: 20, col: red}

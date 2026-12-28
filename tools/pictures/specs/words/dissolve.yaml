@@ -1,11 +1,13 @@
 id: dissolve
 kind: word
 root: solv
-chain: 松开分散 → 溶解；解散
-idea: 一块方糖放进水杯里，慢慢散成一颗颗小点
+chain: 方糖放进热水一搅 → 化开不见了 → 溶解；解散
+idea: 一杯冒热气的水，勺子在搅，方糖在水里一边变小一边散成小点，旁边红箭头从整块到碎点
 items:
-  - {type: cup, at: [300, 330], scale: 2.6}
-  - {type: box, at: [282, 300], size: [36, 36], depth: 6, faces: {front: paper, top: paper}, opacity: {top: 0.35}}
-  - {type: drops, at: [0, 0], pts: [[260, 330], [300, 360], [340, 320], [280, 390], [330, 400]], scale: 0.15, col: gold}
-  - {type: arrow, pts: [[230, 260], [180, 300]], col: red, w: 5}
-  - {type: arrow, pts: [[370, 260], [420, 300]], col: red, w: 5}
+  - {type: b97_glass, at: [300, 330], scale: 2.2, level: 0.75}
+  - {type: b96_steam, at: [300, 140], scale: 0.8}
+  - {type: line, pts: [[360, 130], [320, 400]], w: 5}
+  - {type: box, at: [270, 350], size: [30, 30], depth: 8, faces: {front: paper}}
+  - {type: drops, pts: [[250, 400], [270, 420], [300, 410], [320, 430], [340, 400]], scale: 0.12, col: paper}
+  - {type: box, at: [80, 140], size: [50, 50], depth: 12, faces: {front: paper}}
+  - {type: bold_arrow, pts: [[110, 220], [150, 300], [220, 340]], width: 14, col: red}

@@ -1,13 +1,13 @@
 id: interrupt
 kind: word
 root: rupt
-chain: 从中间断开 → 话被截断 → 打断
-idea: 两人中间的一根绳被从中间剪断，一人冲进来插话
+chain: 从中间断开 → 话说一半被截断 → 打断
+idea: 左边的人正说着，话泡被右边人突然插进来的大喊话泡从中间截断，裂成两半
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 40], [480, 40]]}
-  - {type: person, name: a, hip: [110, 364], face: right, mood: surprise, feet: {l: [92.0, 466], r: [128.0, 466]}, hands: {r: [180, 300]}}
-  - {type: person, name: b, hip: [490, 364], face: left, mood: surprise, feet: {l: [472.0, 466], r: [508.0, 466]}, hands: {l: [420, 300]}}
-  - {type: rope, pts: [[180, 300], [270, 300]], thick: 5}
-  - {type: rope, pts: [[330, 300], [420, 300]], thick: 5}
-  - {type: person, name: p, hip: [300, 390], face: right, mood: shout, scale: 0.75, feet: {l: [286.5, 466], r: [313.5, 466]}, hands: {l: [270, 340], r: [330, 340]}, scarf: red}
-  - {type: effort, at: [300, 300], r: 50, angles: [-150, -90, -30], len: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [120, 370], face: right, mood: surprise, hands: {r: [170, 300]}, feet: {l: [100, 466], r: [140, 466]}}
+  - {type: person, name: b, hip: [470, 370], lean: -8, face: left, mood: shout, hands: {l: [400, 290]}, feet: {l: [450, 466], r: [490, 466]}, scarf: red}
+  - {type: bubble, at: [210, 180], rx: 90, ry: 56, kind: speech, tail: [150, 240], fill: paper, dots: [[180, 180], [210, 180], [240, 180]]}
+  - {type: bubble, at: [380, 170], rx: 100, ry: 70, kind: speech, tail: [440, 250], fill: red}
+  - {type: b96_crack, at: [282, 180], scale: 0.8}
+  - {type: effort, at: [380, 170], r: 110, angles: [-150, -100, -40], len: 18}

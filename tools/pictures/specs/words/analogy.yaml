@@ -1,13 +1,15 @@
 id: analogy
 kind: word
 root: log
-chain: 按同样的道理说 → 拿相似的东西比 → 类比
-idea: 小鸟和纸飞机并排，双向虚线把翅膀和机翼对上，人在下面指着说
+chain: 水管里的水流 ≈ 电线里的电流 → 类比
+idea: 上面水管流水推动水车，下面电线让电流点亮灯泡，两组用红色虚线一一对照
 items:
-  - {type: bird, at: [170, 170], scale: 1.5}
-  - {type: paper_plane, at: [430, 170], scale: 1.4}
-  - {type: dashes, pts: [[230, 190], [370, 190]], w: 3, head: 12}
-  - {type: dashes, pts: [[370, 215], [230, 215]], w: 3, head: 12}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
-  - {type: person, name: p, hip: [300, 364], face: front, mood: think, hands: {l: [240, 300], r: [360, 300]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
-  - {type: bubble, at: [420, 330], rx: 60, ry: 40, kind: speech, tail: [350, 320], fill: gold, dots: [[400, 330], [420, 330], [440, 330]]}
+  - {type: b98_pipeline, pts: [[80, 170], [300, 170]]}
+  - {type: drops, pts: [[320, 180], [340, 200], [355, 225]], scale: 0.3, col: sky}
+  - {type: wheel, at: [430, 200], scale: 0.9, spokes: true, spin: true}
+  - {type: line, pts: [[80, 420], [300, 420]], w: 8}
+  - {type: bolt, at: [190, 390], scale: 0.5, col: gold}
+  - {type: bulb, at: [430, 410], scale: 1.0, true: true}
+  - {type: dashes, pts: [[190, 220], [190, 360]], col: red, w: 5}
+  - {type: dashes, pts: [[430, 270], [430, 340]], col: red, w: 5}
+  - {type: motion, at: [160, 170], ang: 180, n: 2, len: 30}

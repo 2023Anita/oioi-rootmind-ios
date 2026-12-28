@@ -1,9 +1,12 @@
 id: hence
 kind: word
-chain: 冰比水轻，所以浮在上面 → 因此
-idea: 左边一块冰，箭头指向右边水面上漂着的冰块
+chain: 冰比水轻 → 所以浮在上面 → 因此
+idea: 左边天平：冰块那边翘起比水杯轻；粗箭头指向右边：冰块浮在水面上
 items:
-  - {type: box, at: [90, 240], size: [90, 80], depth: 20, faces: {front: sky}}
-  - {type: bold_arrow, pts: [[220, 280], [320, 280]], width: 20, col: red}
-  - {type: water, y: 330, x: [340, 560], rows: 4, col: sky}
-  - {type: box, at: [400, 280], size: [90, 60], depth: 16, faces: {front: sky}}
+  - {type: scale, at: [150, 230], arm: 100, tilt: 14, height: 200}
+  - {type: box, at: [36, 150], size: [44, 40], depth: 10, faces: {front: sky}, opacity: {front: 0.3}}
+  - {type: b97_glass, at: [250, 210], scale: 0.5}
+  - {type: bold_arrow, pts: [[280, 300], [360, 300]], width: 16, col: red}
+  - {type: water, y: 380, x: [370, 560], rows: 4, gap: 18}
+  - {type: box, at: [430, 340], size: [70, 50], depth: 14, faces: {front: sky}}
+  - {type: arrow, pts: [[465, 320], [465, 280]], col: red}

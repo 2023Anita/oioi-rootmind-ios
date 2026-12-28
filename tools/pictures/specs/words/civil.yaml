@@ -1,10 +1,12 @@
 id: civil
 kind: word
 root: civ
-chain: 公民之间的 → 民用的；文明的
-idea: 城里两个市民客客气气地握手
+chain: 公民之间的 → 给老百姓用的 → 民用的；公民的
+idea: 一架民航客机载着一家人飞过城市，旁边的军用火箭被红叉打掉
 items:
-  - {type: city, at: [300, 300], scale: 1.6}
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 358], face: right, mood: happy, hands: {r: [300, 360]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
-  - {type: person, name: p, hip: [380, 358], face: left, mood: happy, hands: {l: [300, 360]}, feet: {l: [354, 466], r: [406, 466]}, hair: bun}
+  - {type: city, at: [300, 470], scale: 1.4}
+  - {type: b96_plane, at: [300, 170], scale: 1.6}
+  - {type: crowd, at: [300, 172], n: 3, rows: 1, gap: 24}
+  - {type: b96_rocket, at: [520, 330], scale: 0.6}
+  - {type: line, pts: [[480, 290], [560, 370]], w: 5, col: red}
+  - {type: line, pts: [[560, 290], [480, 370]], w: 5, col: red}

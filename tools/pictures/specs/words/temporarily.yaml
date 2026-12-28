@@ -1,11 +1,13 @@
 id: temporarily
 kind: word
 root: temp
-chain: 只在一小段时间里 → 暂时地
-idea: 人吃了药捂着头，头上的痛暂时消了，旁边沙漏只剩一点
+chain: 吃了药只舒服一小会儿 → 沙漏一完又疼 → 暂时地
+idea: 左边人吃药后微笑，头顶沙漏快漏完；虚线箭头指向右边同一个人又捂头喊疼
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
-  - {type: person, name: p, hip: [220, 356], face: right, mood: calm, hands: {r: [230, 200], l: [270, 310]}, feet: {l: [198, 466], r: [242, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: bottle, at: [290, 300], scale: 0.4}
-  - {type: hourglass, at: [430, 300], scale: 1.2, top: 0.15}
-  - {type: effort, at: [230, 180], r: 40, angles: [-150, -90, -30], len: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: person, name: a, hip: [150, 360], face: right, mood: happy, hands: {r: [200, 300], l: [130, 400]}, feet: {l: [130, 466], r: [170, 466]}, scarf: red}
+  - {type: b98_pill, at: [205, 290], scale: 0.5}
+  - {type: hourglass, at: [150, 120], scale: 0.9, top: 0.1}
+  - {type: dashes, pts: [[230, 250], [300, 220], [370, 250]], w: 3, col: red, head: 14}
+  - {type: person, name: b, hip: [450, 360], face: left, mood: sad, hands: {l: [420, 250], r: [480, 250]}, feet: {l: [430, 466], r: [470, 466]}, scarf: red}
+  - {type: effort, at: [450, 240], r: 46, angles: [-160, -120, -60, -20], len: 16, col: red}

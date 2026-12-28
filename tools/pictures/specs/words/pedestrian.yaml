@@ -1,12 +1,14 @@
 id: pedestrian
 kind: word
 root: ped
-chain: 用脚走路的人 → 行人
-idea: 斑马线上一个人步行过马路，脚下一串脚印
+chain: 用脚走路的人 → 走斑马线 → 行人
+idea: 人走在斑马线上，汽车在线外停下等着
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[100, 440], [160, 440], [160, 470], [100, 470]], fill: ink, opacity: 0.2}
-  - {type: poly, pts: [[200, 440], [260, 440], [260, 470], [200, 470]], fill: ink, opacity: 0.2}
-  - {type: poly, pts: [[300, 440], [360, 440], [360, 470], [300, 470]], fill: ink, opacity: 0.2}
-  - {type: poly, pts: [[400, 440], [460, 440], [460, 470], [400, 470]], fill: ink, opacity: 0.2}
-  - {type: person, name: p, hip: [280, 338], face: right, mood: calm, feet: {l: [250, 440], r: [310, 440]}, scarf: red}
+  - {type: poly, pts: [[40, 380], [560, 380], [560, 520], [40, 520]], fill: ink, opacity: 0.15}
+  - {type: poly, pts: [[180, 390], [420, 390], [420, 410], [180, 410]], fill: paper, opacity: 0.95}
+  - {type: poly, pts: [[180, 425], [420, 425], [420, 445], [180, 445]], fill: paper, opacity: 0.95}
+  - {type: poly, pts: [[180, 460], [420, 460], [420, 480], [180, 480]], fill: paper, opacity: 0.95}
+  - {type: poly, pts: [[180, 495], [420, 495], [420, 515], [180, 515]], fill: paper, opacity: 0.95}
+  - {type: person, name: p, hip: [300, 340], face: right, mood: happy, hands: {r: [340, 360], l: [260, 360]}, feet: {l: [260, 440], r: [340, 440]}, scarf: red}
+  - {type: footprints, pts: [[200, 470], [260, 455]], n: 2, scale: 0.6}
+  - {type: b97_car, at: [490, 440], scale: 1.1, flip: true}

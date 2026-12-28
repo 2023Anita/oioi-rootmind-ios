@@ -1,10 +1,12 @@
 id: doubtless
 kind: word
 root: dub
-chain: 没有犹豫 → 无疑
-idea: 人毫不犹豫指向一条路，旁边打个大红勾
+chain: 这一块严丝合缝地嵌进去 → 毫无疑问 → 无疑
+idea: 一块拼图缺口，手里那一块正好严丝合缝地按进去，上方大大的对勾
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 358], face: right, mood: happy, hands: {r: [330, 260]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
-  - {type: bold_arrow, pts: [[340, 260], [500, 260]], width: 16, col: red}
-  - {type: line, pts: [[380, 140], [410, 170], [470, 100]], w: 8, col: red}
+  - {type: b97_puzzle, at: [220, 330], scale: 1.6}
+  - {type: b97_puzzle, at: [380, 330], scale: 1.6}
+  - {type: b97_puzzle, at: [300, 420], scale: 1.6, col: red}
+  - {type: hand, at: [300, 520], scale: 0.8, ang: 0}
+  - {type: bold_arrow, pts: [[300, 480], [300, 440]], width: 14, col: red}
+  - {type: b96_check, at: [300, 150], scale: 1.4}

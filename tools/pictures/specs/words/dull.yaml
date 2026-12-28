@@ -1,11 +1,14 @@
 id: dull
 kind: word
-chain: 一页页翻不完，困得打哈欠 → 无聊的；暗淡的
-idea: 人捧着一本书打哈欠，头上冒出睡觉的气泡，书和四周都灰灰的
+chain: 讲得平平淡淡没完没了 → 听得直打哈欠 → 无聊的；暗淡的
+idea: 讲台上的人对着平平的直线声波念稿，台下的人托着腮打哈欠，墙上钟慢慢走
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: chair, at: [280, 410], scale: 1.0}
-  - {type: person, name: p, hip: [286, 380], face: right, look: 20, mood: sleep, hands: {r: [350, 330], l: [340, 340]}, feet: {l: [350, 466], r: [366, 466]}, bend: {l_leg: 1, r_leg: 1}}
-  - {type: book, at: [360, 330], scale: 0.8, col: ink}
-  - {type: bubble, at: [420, 160], rx: 60, ry: 40, kind: thought, tail: [340, 230], fill: ink}
-  - {type: moon, at: [420, 160], scale: 0.4}
+  - {type: person, name: t, hip: [130, 360], face: right, mood: calm, hands: {r: [180, 320], l: [100, 360]}, feet: {l: [110, 466], r: [150, 466]}}
+  - {type: paper, at: [190, 310], scale: 0.4, lines: 3}
+  - {type: line, pts: [[220, 250], [330, 250]], w: 3}
+  - {type: line, pts: [[230, 270], [320, 270]], w: 3}
+  - {type: chair, at: [420, 410], scale: 1.1}
+  - {type: person, name: s, hip: [426, 380], lean: 15, face: left, mood: sleep, hands: {l: [380, 260], r: [390, 270]}, feet: {l: [370, 466], r: [386, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bubble, at: [480, 170], rx: 40, ry: 26, kind: thought, tail: [450, 220], fill: paper, dots: [[465, 170], [480, 170], [495, 170]]}
+  - {type: clock, at: [300, 110], scale: 0.6}

@@ -1,10 +1,11 @@
 id: expire
 kind: word
 root: spir
-chain: 呼出最后一口气 → 到了尽头 → 过期；终止
-idea: 蜡烛燃到底，最后一缕烟飘散；沙漏也流空了
+chain: 日历翻过了瓶上标的日子 → 药不再管用 → 过期
+idea: 日历上一格被圈出，红箭头指到后面一格；旁边的药瓶贴着标签，被打上红叉
 items:
-  - {type: ground, y: 470, x: [60, 540]}
-  - {type: candle, at: [220, 420], scale: 1.3, glow: false}
-  - {type: hourglass, at: [420, 390], scale: 1.4, top: 0}
-  - {type: line, pts: [[220, 330], [240, 280], [200, 230], [230, 170]], w: 3, col: ink}
+  - {type: b97_calendar, at: [180, 220], scale: 1.4, mark: [6, 13]}
+  - {type: bottle, at: [440, 330], scale: 1.4}
+  - {type: tag, at: [440, 330], scale: 0.4, col: paper}
+  - {type: b96_cross_x, at: [440, 330], scale: 0.9}
+  - {type: bold_arrow, pts: [[280, 300], [340, 320]], width: 12, col: red}

@@ -1,11 +1,12 @@
 id: employer
 kind: word
 root: plic
-chain: 雇人的人 → 雇主
-idea: 戴帽子的老板把钱币付给干完活的人
+chain: 雇人干活、给人发工钱的那个人 → 雇主
+idea: 戴帽子的老板坐在办公桌后，把钱袋递给面前的工人，红箭头指向老板
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [420, 40]]}
-  - {type: person, name: b, hip: [150, 364], face: right, mood: happy, hands: {r: [260, 320]}, feet: {l: [128, 466], r: [172, 466]}, hat: ink}
-  - {type: coin, at: [275, 315], scale: 0.5, stack: 2}
-  - {type: person, name: p, hip: [420, 364], face: left, mood: happy, hands: {l: [300, 320]}, feet: {l: [398, 466], r: [442, 466]}, scarf: red}
-  - {type: box, at: [480, 420], size: [60, 50], depth: 16, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: b, hip: [380, 340], face: left, mood: happy, hat: ink, hands: {l: [280, 300], r: [420, 330]}, feet: {l: [360, 440], r: [400, 440]}, scarf: red}
+  - {type: poly, pts: [[260, 340], [460, 340], [460, 470], [260, 470]], fill: gold}
+  - {type: moneybag, at: [260, 280], scale: 0.5}
+  - {type: person, name: w, hip: [130, 360], face: right, mood: happy, hat: gold, hands: {r: [230, 300], l: [100, 370]}, feet: {l: [100, 466], r: [160, 466]}}
+  - {type: bold_arrow, pts: [[520, 120], [470, 160], [430, 200]], width: 14, col: red}

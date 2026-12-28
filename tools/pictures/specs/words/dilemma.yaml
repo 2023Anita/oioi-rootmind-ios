@@ -1,13 +1,14 @@
 id: dilemma
 kind: word
-chain: 两条路都不好走 → 选哪个都为难 → 进退两难
-idea: 人站在岔路口的路牌下，左边路上有狼，右边路通向悬崖
+chain: 左边是狼，右边是悬崖 → 往哪走都难 → 进退两难
+idea: 人站在岔路口抓头，左路尽头一只狼，右路尽头是断崖
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: line, pts: [[300, 470], [200, 330], [110, 250]], w: 4}
-  - {type: line, pts: [[300, 470], [400, 330], [490, 250]], w: 4}
-  - {type: signpost, at: [300, 330], scale: 1.1}
-  - {type: person, name: p, hip: [300, 410], face: front, mood: think, scale: 0.7, hands: {r: [330, 360], l: [270, 360]}, feet: {l: [285, 470], r: [315, 470]}, scarf: red}
-  - {type: wolf, at: [120, 190], scale: 1.0}
-  - {type: mountain, at: [490, 240], scale: 0.6}
-  - {type: dashes, pts: [[530, 240], [540, 320]], w: 3, head: 12}
+  - {type: dashes, pts: [[280, 466], [200, 380], [140, 290]], w: 4}
+  - {type: dashes, pts: [[320, 466], [400, 380], [450, 310]], w: 4}
+  - {type: wolf, at: [110, 250], scale: 0.9}
+  - {type: poly, pts: [[440, 280], [560, 280], [560, 300], [500, 300], [490, 340], [440, 340]], fill: gold}
+  - {type: dashes, pts: [[510, 300], [520, 380]], w: 3, head: 12}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: strain, hands: {r: [330, 220], l: [250, 330]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: b96_cross_x, at: [110, 150], scale: 0.4}
+  - {type: b96_cross_x, at: [500, 180], scale: 0.4}

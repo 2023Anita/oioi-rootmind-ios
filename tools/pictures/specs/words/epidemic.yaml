@@ -1,14 +1,19 @@
 id: epidemic
 kind: word
 root: dem
-chain: 落到众人头上的病 → 流行病
-idea: 一群人病恹恹，红点从一个人蔓延到另一个人
+chain: 一口脏井的水 → 让全镇的人接连病倒 → 流行病
+idea: 中间一口井，红色虚线从井扩散到四周房子里，每座房前都有一个捂着肚子的病人
 items:
-  - {type: crowd, at: [300, 440], scale: 1.28, n: 5, rows: 1}
-  - {type: ball, at: [140, 300], r: 10, col: red}
-  - {type: ball, at: [220, 260], r: 10, col: red}
-  - {type: ball, at: [300, 300], r: 10, col: red}
-  - {type: ball, at: [380, 260], r: 10, col: red}
-  - {type: ball, at: [460, 300], r: 10, col: red}
-  - {type: bold_arrow, pts: [[140, 200], [300, 160], [460, 200]], width: 12, col: red}
-  - {type: thermometer, at: [500, 120], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: well, at: [300, 380], scale: 1.0}
+  - {type: b98_germ, at: [300, 260], scale: 0.6}
+  - {type: house, at: [90, 300], scale: 0.6}
+  - {type: house, at: [510, 300], scale: 0.6}
+  - {type: house, at: [90, 470], scale: 0.6}
+  - {type: house, at: [510, 470], scale: 0.6}
+  - {type: dashes, pts: [[260, 340], [140, 260]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[340, 340], [460, 260]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[250, 410], [160, 420]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[350, 410], [440, 420]], w: 3, head: 12, col: red}
+  - {type: thermometer, at: [200, 160], scale: 0.5, level: 0.95}
+  - {type: thermometer, at: [400, 160], scale: 0.5, level: 0.95}

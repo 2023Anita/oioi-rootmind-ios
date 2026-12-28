@@ -1,11 +1,14 @@
 id: conceive
 kind: word
 root: cept
-chain: 在心里抓住一个想法 → 构想；怀孕
-idea: 人抱着手臂想，头上思考泡里亮起灯泡和房子
+chain: 把想法收拢在心里 → 想出一台飞行机器 → 构想
+idea: 人托着下巴思考，想象泡里是一台带翅膀的飞行机器，他正把它画在纸上
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [170, 358], face: right, mood: think, hands: {r: [210, 300], l: [200, 310]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
-  - {type: bubble, at: [380, 160], rx: 120, ry: 90, kind: thought, fill: sky, tail: [240, 230]}
-  - {type: house, at: [350, 220], scale: 0.6}
-  - {type: bulb, at: [450, 150], scale: 0.5, 'on': true}
+  - {type: person, name: p, hip: [160, 356], face: right, mood: think, hands: {l: [168, 216], r: [240, 330]}, feet: {l: [135, 466], r: [185, 466]}, bend: {l_arm: 1}, scarf: red}
+  - {type: bubble, at: [400, 160], rx: 140, ry: 100, kind: thought, tail: [230, 210]}
+  - {type: b96_wing, at: [360, 140], scale: 0.7}
+  - {type: b96_wing, at: [450, 140], scale: 0.7, flip: true}
+  - {type: wheel, at: [400, 200], scale: 0.4, spokes: true}
+  - {type: paper, at: [300, 370], scale: 0.9, lines: 2}
+  - {type: b96_wing, at: [300, 360], scale: 0.3}

@@ -1,13 +1,14 @@
 id: fascinating
 kind: word
 root: fascin
-chain: 像施了咒 → 让人看个不停 → 迷人的；极有趣的
-idea: 人凑近一颗闪光的宝石，视线锥照着它，周围星星
+chain: 蜜蜂跳舞传话太神奇 → 看得入迷 → 迷人的
+idea: 一个孩子趴着用放大镜看花上的蜜蜂绕圈跳舞，眼睛发亮，周围星星
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
-  - {type: person, name: p, hip: [170, 360], face: right, mood: happy, hands: {l: [230, 330], r: [240, 340]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, lean: 15}
-  - {type: sight, from: '@p.head', to: [420, 300], spread: 16}
-  - {type: gem, at: [430, 300], scale: 1.4}
-  - {type: star, at: [470, 220], r: 16, col: gold}
-  - {type: star, at: [380, 220], r: 10, col: gold}
-  - {type: star, at: [500, 360], r: 12, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flower, at: [400, 380], scale: 1.0}
+  - {type: b97_bug, at: [400, 300], scale: 0.5, ang: 90}
+  - {type: dashes, pts: [[350, 290], [380, 260], [430, 270], [440, 310], [400, 330], [360, 310]], col: red}
+  - {type: person, name: p, hip: [180, 410], lean: 60, face: right, mood: happy, hands: {r: [300, 330], l: [250, 440]}, feet: {l: [70, 466], r: [110, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: magnifier, at: [320, 310], scale: 0.6, ang: 135}
+  - {type: star, at: [250, 230], r: 12, col: gold}
+  - {type: star, at: [470, 220], r: 12, col: gold}

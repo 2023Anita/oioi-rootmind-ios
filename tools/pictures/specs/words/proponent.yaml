@@ -1,11 +1,14 @@
 id: proponent
 kind: word
 root: pos
-chain: 往前推的人 → 支持者；提倡者
-idea: 人弓身推着插旗的小车往前走，红箭头向前
+chain: 往前推的人 → 高举旗子力挺 → 支持者；提倡者
+idea: 红围巾的人高举一面画着灯泡的旗子，大步往前，为这个想法打气
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[190, 40], [360, 70]]}
-  - {type: cart, at: [300, 380], size: [120, 70], col: gold}
-  - {type: flag, at: [380, 300], scale: 0.8}
-  - {type: person, name: p, hip: [190, 364], face: right, mood: strain, lean: 30, feet: {l: [130, 466], r: [214, 466]}, hands: {l: [290, 380], r: [296, 390]}, scarf: red}
-  - {type: bold_arrow, pts: [[330, 140], [500, 140]], width: 20, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 50]]}
+  - {type: person, name: p, hip: [260, 360], lean: 12, face: right, mood: shout, hands: {r: [330, 180], l: [200, 300]}, feet: {l: [220, 466], r: [310, 466]}, scarf: red}
+  - {type: line, pts: [[330, 120], [330, 300]], w: 6}
+  - {type: poly, pts: [[330, 120], [480, 130], [470, 230], [330, 220]], fill: gold, opacity: 0.7}
+  - {type: line, pts: [[330, 120], [480, 130], [470, 230], [330, 220]], w: 4}
+  - {type: bulb, at: [405, 175], scale: 0.6, true: true}
+  - {type: bold_arrow, pts: [[100, 440], [200, 430], [300, 440]], width: 14, col: red}
+  - {type: sound, at: [300, 230], ang: -30, span: 40, n: 3, r0: 20, step: 14, col: red}

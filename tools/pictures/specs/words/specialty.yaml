@@ -1,12 +1,15 @@
 id: specialty
 kind: word
 root: spect
-chain: 特别的拿手样子 → 专长；特产
-idea: 厨师端出一盘拿手的面包，盘子上闪着金星
+chain: 这道拿手菜别处吃不到 → 专长；特产
+idea: 厨师骄傲地端出一大盘冒热气的整鱼，头顶三颗金星，后面排队的客人
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [320, 320], l: [312, 330]}, scarf: red, hat: paper}
-  - {type: bowl, at: [350, 320], scale: 0.8}
-  - {type: bread, at: [350, 290], scale: 0.6}
-  - {type: star, at: [360, 220], r: 22, col: gold}
-  - {type: star, at: [430, 260], r: 12, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: c, hip: [170, 360], face: right, mood: happy, hat: paper, hands: {r: [260, 300], l: [230, 305]}, feet: {l: [150, 466], r: [190, 466]}, scarf: red}
+  - {type: poly, pts: [[200, 300], [330, 300], [310, 316], [220, 316]], fill: paper}
+  - {type: fish, at: [265, 286], scale: 0.7}
+  - {type: b96_steam, at: [265, 230], scale: 0.5}
+  - {type: star, at: [200, 120], r: 18, col: gold, sparkle: true}
+  - {type: star, at: [260, 100], r: 24, col: gold, sparkle: true}
+  - {type: star, at: [320, 120], r: 18, col: gold, sparkle: true}
+  - {type: crowd, at: [460, 440], n: 3, rows: 1, gap: 44, happy: true}

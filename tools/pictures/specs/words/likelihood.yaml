@@ -1,15 +1,10 @@
 id: likelihood
 kind: word
-chain: 罐里大多是红球 → 摸到红的机会大 → 可能性
-idea: 一只透明罐里大多是红球、只有一两个蓝球，一只手伸进去摸
+chain: 乌云密布，下雨的指针指向大 → 可能性
+idea: 天上乌云，旁边一块仪表的指针几乎打到最右（很可能下雨），人已撑开伞
 items:
-  - {type: b97_glass, at: [300, 360], scale: 2.6, level: 0}
-  - {type: ball, at: [250, 450], r: 18, col: red}
-  - {type: ball, at: [295, 450], r: 18, col: red}
-  - {type: ball, at: [340, 450], r: 18, col: sky}
-  - {type: ball, at: [270, 410], r: 18, col: red}
-  - {type: ball, at: [315, 410], r: 18, col: red}
-  - {type: ball, at: [290, 370], r: 18, col: red}
-  - {type: ball, at: [335, 372], r: 18, col: red}
-  - {type: hand, at: [300, 200], scale: 0.9, ang: 180, curl: 0.5}
-  - {type: bold_arrow, pts: [[480, 450], [480, 280]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [180, 130], scale: 1.3, dark: true}
+  - {type: b98_dial, at: [430, 230], scale: 2.0, val: 0.9}
+  - {type: person, name: p, hip: [200, 380], face: right, mood: think, hands: {r: [240, 300]}, feet: {l: [180, 466], r: [220, 466]}, scarf: red}
+  - {type: umbrella, at: [250, 250], scale: 0.8}

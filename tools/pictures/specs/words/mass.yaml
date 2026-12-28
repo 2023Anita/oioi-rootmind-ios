@@ -1,14 +1,11 @@
 id: mass
 kind: word
 root: mass
-chain: 一团团聚在一起 → 一大团 → 质量；大量
-idea: 许多小团块被红箭头汇拢，揉成一个大团
+chain: 团块聚在一起 → 黑压压一大片 → 大量；大众的
+idea: 广场上黑压压挤满一大片人，从前排一直排到天边，一个小人站在前面看呆了
 items:
-  - {type: ball, at: [100, 180], r: 22, col: gold}
-  - {type: ball, at: [130, 300], r: 18, col: gold}
-  - {type: ball, at: [90, 420], r: 24, col: gold}
-  - {type: ball, at: [180, 240], r: 16, col: gold}
-  - {type: ball, at: [170, 380], r: 20, col: gold}
-  - {type: arrow, pts: [[210, 220], [310, 280]], col: red, w: 5}
-  - {type: arrow, pts: [[210, 380], [310, 320]], col: red, w: 5}
-  - {type: ball, at: [420, 300], r: 100, col: gold}
+  - {type: crowd, at: [320, 200], scale: 0.9, n: 22, rows: 2, gap: 44}
+  - {type: crowd, at: [320, 280], scale: 1.0, n: 20, rows: 2, gap: 46}
+  - {type: crowd, at: [320, 370], scale: 1.1, n: 18, rows: 2, gap: 48}
+  - {type: crowd, at: [330, 470], scale: 1.2, n: 16, rows: 2, gap: 50}
+  - {type: effort, at: [320, 300], r: 250, angles: [-160, -120, -60, -20], len: 20}

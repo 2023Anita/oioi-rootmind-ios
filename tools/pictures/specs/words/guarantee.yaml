@@ -1,10 +1,11 @@
 id: guarantee
 kind: word
 chain: 盖章担保，两年内坏了包换 → 保证
-idea: 一台洗衣机旁边一张盖了红印的保修卡，上面一个勾
+idea: 一台洗衣机上挂着一枚印章奖章和一张盖红章的保修单，两只手握手达成承诺
 items:
-  - {type: box, at: [90, 220], size: [180, 220], depth: 30}
-  - {type: ringshape, at: [180, 340], r: 60, fill: sky}
-  - {type: paper, at: [420, 320], scale: 1.6, seal: true, lines: 3}
-  - {type: b96_check, at: [420, 280], scale: 1.0}
-  - {type: stamp, at: [500, 150], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b104_washer, at: [170, 380], scale: 1.6}
+  - {type: b97_medal, at: [170, 230], scale: 0.6}
+  - {type: paper, at: [400, 160], scale: 1.0, lines: 3, seal: true}
+  - {type: hand, at: [350, 360], scale: 0.8, ang: 90}
+  - {type: hand, at: [460, 360], scale: 0.8, ang: -90, flip: true}

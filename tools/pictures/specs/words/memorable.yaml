@@ -1,11 +1,13 @@
 id: memorable
 kind: word
 root: memor
-chain: 值得记住的 → 怎么也忘不掉 → 难忘的
-idea: 夜空里烟花和星星绽开，人仰头看呆了，思考泡里也是这幅画
+chain: 值得记住的 → 多年后还挂在心上 → 难忘的
+idea: 长大的人看着墙上那张和恐龙骨架的合照，想起当年参观博物馆的那天，笑了
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45]]}
-  - {type: person, name: p, hip: [160, 364], face: right, mood: surprise, hands: {l: [120, 250], r: [220, 240]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red, look: -25}
-  - {type: star_sky, pts: [[380, 120], [460, 180], [330, 200], [500, 90]], r: 14}
-  - {type: effort, at: [420, 150], r: 70, angles: [-150, -110, -70, -30, 10, 50, 90, 130, 170], len: 18, col: red}
-  - {type: heart, at: [420, 150], r: 20, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper, at: [400, 220], scale: 1.6, lines: 0}
+  - {type: b98_dino, at: [420, 230], scale: 0.6}
+  - {type: person, hip: [340, 270], face: right, mood: happy, scale: 0.4, feet: {l: [334, 312], r: [346, 312]}}
+  - {type: person, name: p, hip: [160, 370], face: right, mood: happy, hands: {r: [250, 300]}, feet: {l: [140, 466], r: [180, 466]}, scarf: red}
+  - {type: heart, at: [200, 150], r: 22}
+  - {type: dashes, pts: [[230, 160], [300, 160], [330, 180]], w: 3, head: 12, col: red}

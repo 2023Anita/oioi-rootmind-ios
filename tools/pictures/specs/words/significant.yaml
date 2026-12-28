@@ -1,12 +1,15 @@
 id: significant
 kind: word
 root: sign
-chain: 做了记号的 → 很要紧 → 重要的；显著的
-idea: 一地小石子中，一块大石上插着红旗，格外显眼
+chain: 用药后血压一下降了一大截 → 显著的；重大的
+idea: 左边一根很高的红柱，大红箭头往下到右边很矮的绿柱，落差处有强调线，旁边一颗心脏
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[320, 80]]}
-  - {type: pile, at: [130, 466], scale: 0.6, rows: 2}
-  - {type: pile, at: [480, 466], scale: 0.6, rows: 2}
-  - {type: stone, at: [310, 420], r: 50, col: gold}
-  - {type: flag, at: [330, 286]}
-  - {type: bold_arrow, pts: [[200, 160], [280, 240]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[120, 466], [210, 466], [210, 130], [120, 130]], fill: red}
+  - {type: poly, pts: [[380, 466], [470, 466], [470, 380], [380, 380]], fill: sage}
+  - {type: bold_arrow, pts: [[230, 150], [330, 200], [360, 360]], width: 24, col: red}
+  - {type: dashes, pts: [[210, 130], [500, 130]], w: 2}
+  - {type: dashes, pts: [[470, 380], [500, 380]], w: 2}
+  - {type: line, pts: [[500, 130], [500, 380]], w: 4, col: red}
+  - {type: effort, at: [500, 255], r: 26, angles: [-30, 0, 30], len: 14, col: red}
+  - {type: heart_organ, at: [425, 270], scale: 0.7}

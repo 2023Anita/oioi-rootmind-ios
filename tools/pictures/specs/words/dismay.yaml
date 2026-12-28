@@ -1,12 +1,13 @@
 id: dismay
 kind: word
-chain: 力气一下被抽走 → 心沉下去 → 沮丧；使灰心
-idea: 积木塔倒了一地，人抱着头瘫坐在旁边
+chain: 河被封、鱼翻了白肚 → 渔民心一沉 → 沮丧；使灰心
+idea: 河边竖着禁止牌，水面漂着翻肚的鱼，渔夫丢下鱼竿抱着头
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: box, at: [330, 420], size: [50, 50], depth: 0, faces: {front: gold}, dang: 0}
-  - {type: box, at: [400, 430], size: [50, 40], depth: 0, faces: {front: red}}
-  - {type: box, at: [470, 420], size: [50, 50], depth: 0, faces: {front: sky}}
-  - {type: box, at: [360, 370], size: [50, 50], depth: 0, faces: {front: gold}}
-  - {type: person, hip: [180, 430], face: right, lean: 24, mood: sad, hands: {r: [250, 300], l: [230, 290]}, feet: {l: [250, 470], r: [270, 470]}, bend: {l_leg: 1, r_leg: 1}}
-  - {type: arrow, pts: [[110, 220], [110, 340]], col: ink, w: 4}
+  - {type: water, y: 400, x: [220, 560], rows: 4, col: sky}
+  - {type: ground, y: 470, x: [40, 220]}
+  - {type: fish, at: [360, 390], scale: 0.6, ang: 180}
+  - {type: fish, at: [470, 420], scale: 0.5, ang: 180}
+  - {type: line, pts: [[270, 470], [270, 300]], w: 5}
+  - {type: b96_noentry, at: [270, 260], scale: 0.6}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: sad, hands: {r: [160, 220], l: [110, 220]}, feet: {l: [100, 466], r: [160, 466]}, scarf: red}
+  - {type: line, pts: [[60, 466], [230, 380]], w: 3}

@@ -1,12 +1,14 @@
 id: require
 kind: word
 root: quest
-chain: 一再寻求 → 非要不可 → 需要；要求
-idea: 蔫了的小苗旁，人提着水壶浇下去，红色掉头箭头
+chain: 阳光、水、空气缺一不可 → 需要；要求
+idea: 一棵小苗在中间，太阳、雨云和风三处红箭头都指向它
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
-  - {type: sprout, at: [400, 440], scale: 1.2, stage: 1}
-  - {type: person, name: p, hip: [220, 364], face: right, mood: calm, feet: {l: [202.0, 466], r: [238.0, 466]}, hands: {r: [310, 300]}, scarf: red}
-  - {type: jug, at: [330, 300], scale: 0.6, ang: 40, level: 0.6}
-  - {type: drops, at: [0, 0], pts: [[370, 350], [380, 390]], scale: 0.25}
-  - {type: bold_arrow, pts: [[440, 260], [500, 200], [460, 140], [400, 170]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sprout, at: [300, 420], scale: 1.2, stage: 2}
+  - {type: sun, at: [110, 120], scale: 0.9}
+  - {type: cloud, at: [480, 120], scale: 1.0, rain: true}
+  - {type: nose_breath, at: [100, 380], scale: 0.8}
+  - {type: bold_arrow, pts: [[160, 180], [220, 250], [270, 320]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[450, 200], [390, 260], [340, 320]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[150, 380], [200, 380], [250, 380]], width: 16, col: red}

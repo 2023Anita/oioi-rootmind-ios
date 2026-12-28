@@ -1,11 +1,12 @@
 id: undergraduate
 kind: word
 root: grad
-chain: 学位之下的 → 还在台阶下面的学生 → 本科生
-idea: 台阶顶上一个戴方帽的人，台阶底下一个抱着书的学生往上看
+chain: 坐在大学教室里听课、还没拿学位的学生 → 本科生
+idea: 大学讲堂里教授在黑板前讲课，下面几排背着书包的年轻学生在听
 items:
-  - {type: stairs, at: [300, 380], scale: 2.4, n: 5, step: [34, 20]}
-  - {type: person, hip: [463, 184], face: right, mood: happy, hands: {l: [429, 224], r: [497, 224]}, feet: {l: [452, 260], r: [474, 260]}, scale: 0.7, hat: ink}
-  - {type: ground, y: 500, x: [40, 100], shadows: [[70, 45]]}
-  - {type: person, hip: [70, 420], face: right, mood: think, hands: {l: [90, 400], r: [100, 390]}, feet: {l: [58, 498], r: [82, 498]}, scarf: red, scale: 0.75, look: -30}
-  - {type: book, at: [100, 390], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: temple, at: [470, 120], scale: 0.5}
+  - {type: board, at: [180, 220], scale: 1.0}
+  - {type: person, name: t, hip: [320, 300], face: left, mood: happy, scale: 0.8, hands: {l: [250, 220], r: [340, 330]}, feet: {l: [305, 380], r: [335, 380]}, beard: true}
+  - {type: crowd, at: [330, 430], n: 8, rows: 2, gap: 50, cols: [red, sky, gold, sage]}
+  - {type: b98_backpack, at: [510, 420], scale: 0.6}

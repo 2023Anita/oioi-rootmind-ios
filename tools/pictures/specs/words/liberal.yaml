@@ -1,11 +1,17 @@
 id: liberal
 kind: word
 root: liber
-chain: 自由人的 → 心胸开阔 → 开明的；大方的
-idea: 人张开双臂站在敞开的大门口，门外的人都可以进来
+chain: 自由人的 → 敞开门接纳各种想法 → 开明的；自由的
+idea: 人敞开双臂站在大开的门口，各种形状的想法泡（三角、圆、星、心）自由飞进来
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: door, at: [180, 170], size: [240, 300], open: 1.0}
-  - {type: person, hip: [300, 360], face: front, mood: happy, hands: {l: [190, 250], r: [410, 250]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
-  - {type: bold_arrow, pts: [[80, 360], [160, 360]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[520, 360], [440, 360]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [100, 180], size: [160, 290], open: 1.0}
+  - {type: person, name: p, hip: [330, 360], face: front, mood: happy, hands: {l: [250, 270], r: [410, 270]}, feet: {l: [310, 466], r: [350, 466]}, scarf: red}
+  - {type: bubble, at: [480, 120], rx: 40, ry: 30, kind: thought, fill: gold}
+  - {type: star, at: [480, 120], r: 14}
+  - {type: bubble, at: [520, 230], rx: 36, ry: 28, kind: thought, fill: paper}
+  - {type: heart, at: [520, 230], r: 12}
+  - {type: bubble, at: [180, 110], rx: 36, ry: 28, kind: thought, fill: sky}
+  - {type: poly, pts: [[168, 122], [192, 122], [180, 100]], fill: red}
+  - {type: bold_arrow, pts: [[470, 330], [420, 320]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[460, 170], [410, 220]], width: 12, col: red}

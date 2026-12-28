@@ -1,11 +1,13 @@
 id: incidentally
 kind: word
 root: cad
-chain: 顺带落进来的事 → 顺便说一下
-idea: 人正说着大段话，旁边又顺带冒出一个小气泡
+chain: 顺带落进来的一句 → 边走边指着路边一提 → 顺便说一下
+idea: 两人朝前方大路走，其中一人顺手指向路边一栋小房子，说了一个小小的旁白泡泡，主路箭头仍朝前
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [210, 330]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
-  - {type: bubble, at: [330, 170], rx: 110, ry: 60, kind: speech, fill: gold, tail: [230, 240], dots: [[300, 170], [330, 170], [360, 170]]}
-  - {type: bubble, at: [480, 320], rx: 40, ry: 30, kind: speech, fill: sky, tail: [430, 290], dots: [[480, 320]]}
-  - {type: dashes, pts: [[440, 230], [480, 280]], w: 3, head: 12}
+  - {type: bold_arrow, pts: [[100, 180], [540, 180]], width: 14, col: ink}
+  - {type: person, hip: [200, 358], face: right, mood: calm, hands: {l: [180, 410], r: [230, 410]}, feet: {l: [170, 466], r: [230, 466]}}
+  - {type: person, hip: [300, 358], face: right, mood: happy, hands: {r: [400, 300], l: [280, 410]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: house, at: [480, 420], scale: 0.5}
+  - {type: bubble, at: [380, 250], rx: 40, ry: 26, tail: [330, 280]}
+  - {type: dashes, pts: [[410, 310], [460, 370]], col: red, head: true}

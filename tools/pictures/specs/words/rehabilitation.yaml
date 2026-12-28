@@ -1,12 +1,14 @@
 id: rehabilitation
 kind: word
 root: hab
-chain: 使再次有能力 → 慢慢恢复 → 康复；修复
-idea: 人缠着绷带拄着拐，一步步练走，前面画着跑步的自己，红色掉头箭头
+chain: 拄拐一步步练 → 又能跑了 → 康复；修复
+idea: 左边腿缠绷带的人拄着双拐练走，红箭头指向右边同一个人已经能大步奔跑
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [430, 45]]}
-  - {type: person, hip: [170, 360], face: right, mood: strain, hands: {r: [230, 360], l: [140, 400]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
-  - {type: cane, at: [230, 360], to: [240, 466]}
-  - {type: bandage, at: [160, 420], scale: 0.5}
-  - {type: person, hip: [430, 360], face: right, mood: happy, hands: {l: [380, 320], r: [500, 300]}, feet: {l: [380, 466], r: [480, 440]}, scarf: red, lean: 20, bend: {r_leg: 1}}
-  - {type: bold_arrow, pts: [[230, 200], [300, 140], [370, 200]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50], [450, 50]]}
+  - {type: person, name: a, hip: [150, 362], face: right, mood: strain, hands: {l: [100, 372], r: [200, 372]}, feet: {l: [135, 466], r: [168, 466]}, scarf: red}
+  - {type: cane, at: '@a.hand_l', to: [92, 466]}
+  - {type: cane, at: '@a.hand_r', to: [210, 466]}
+  - {type: bandage, at: [160, 430], scale: 0.45, ang: 80}
+  - {type: bold_arrow, pts: [[245, 300], [300, 290], [350, 300]], width: 20, col: red}
+  - {type: person, name: b, hip: [455, 345], lean: 18, face: right, mood: happy, hands: {r: [520, 290], l: [400, 300]}, feet: {l: [395, 455], r: [515, 445]}, bend: {r_leg: 1}, scarf: red}
+  - {type: motion, at: [370, 350], ang: 180, n: 3, len: 34, gap: 16}

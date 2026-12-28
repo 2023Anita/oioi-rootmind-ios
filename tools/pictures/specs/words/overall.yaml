@@ -1,9 +1,11 @@
 id: overall
 kind: word
-chain: 退后一步看整幅画 → 总体的；总的来说
-idea: 人站远一点看墙上一大幅拼图，视线罩住整张
+chain: 退后一步看全貌 → 小块拼成一整幅 → 总体的
+idea: 人退后一步，视线锥罩住整面马赛克墙；凑近的放大镜只看一小块被红叉掉
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: easel, at: [400, 300], scale: 2.0}
-  - {type: person, name: p, hip: [140, 356], face: right, mood: think, hands: {r: [170, 300], l: [120, 300]}, feet: {l: [115, 466], r: [165, 466]}, scarf: red}
-  - {type: sight, from: [160, 236], to: [400, 290], spread: 140, opacity: 0.25}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40]]}
+  - {type: b98_mosaic, at: [390, 270], scale: 1.9}
+  - {type: sight, from: [130, 260], to: [400, 270], spread: 130, opacity: 0.18}
+  - {type: person, name: p, hip: [110, 360], face: right, mood: think, hands: {r: [140, 320], l: [80, 370]}, feet: {l: [80, 466], r: [140, 466]}, scarf: red}
+  - {type: magnifier, at: [480, 430], scale: 0.6}
+  - {type: b96_cross_x, at: [480, 430], scale: 0.9}

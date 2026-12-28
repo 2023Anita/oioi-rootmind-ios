@@ -1,11 +1,13 @@
 id: libel
 kind: word
-chain: 写成小册子告状 → 白纸黑字抹黑人 → 诽谤
-idea: 一支笔往纸上画的人像甩墨点，把他抹得黑乎乎
+chain: 报纸登假话把人画黑 → 白纸黑字抹黑人 → 诽谤
+idea: 一张大报纸上市长的头像被泼了黑墨，旁边市长本人气得发抖
 items:
-  - {type: paper, at: [260, 320], scale: 2.6, lines: 0}
-  - {type: person, hip: [260, 340], scale: 0.6, face: front, mood: sad, feet: {l: [248, 400], r: [272, 400]}}
-  - {type: drops, pts: [[230, 260], [290, 300], [250, 360], [300, 380]], scale: 0.35, col: ink}
-  - {type: wash, pts: [[220, 240], [300, 230], [310, 300], [230, 310]], col: ink, opacity: 0.35}
-  - {type: pen, at: [440, 200], scale: 1.2, ang: -50}
-  - {type: crowd, at: [470, 450], scale: 0.6, n: 3, rows: 1, gap: 36}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper, at: [220, 260], scale: 2.2, lines: 0}
+  - {type: profile_head, at: [220, 230], scale: 0.9}
+  - {type: wash, pts: [[170, 190], [260, 170], [280, 250], [200, 290], [160, 250]], col: ink, opacity: 0.7}
+  - {type: line, pts: [[150, 330], [290, 330]], w: 3}
+  - {type: line, pts: [[150, 360], [270, 360]], w: 3}
+  - {type: person, name: p, hip: [450, 370], face: left, mood: angry, hands: {l: [380, 300], r: [500, 320]}, feet: {l: [430, 466], r: [470, 466]}, scarf: red}
+  - {type: b96_cross_x, at: [380, 180], scale: 0.7}

@@ -1,13 +1,13 @@
 id: aftermath
 kind: word
-chain: 地震过后一片狼藉，人住帐篷 → 后果；余波
-idea: 裂开的地面和倒塌的房子旁边，搭起一排帐篷
+chain: 地震过后房屋倒塌、人住帐篷 → 后果；余波
+idea: 裂开的地面上一座倒塌歪斜的房子，旁边一家人搭着帐篷暂住
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[60, 466], [100, 390], [160, 420], [200, 466]], fill: ink, opacity: 0.3}
-  - {type: line, pts: [[90, 400], [190, 466]], w: 3}
-  - {type: line, pts: [[120, 380], [130, 340]], w: 3}
-  - {type: line, pts: [[220, 470], [250, 500], [240, 540]], w: 3}
-  - {type: tent, at: [320, 420], scale: 0.8}
-  - {type: tent, at: [450, 420], scale: 0.8}
-  - {type: person, name: p, hip: [390, 402], face: right, mood: sad, scale: 0.6, feet: {l: [376.8, 466], r: [403.2, 466]}, scarf: red}
+  - {type: house, at: [180, 470], scale: 1.1, ang: 12}
+  - {type: b96_crack, at: [180, 330], scale: 1.0, ang: 70}
+  - {type: b96_crack, at: [260, 478], scale: 1.2}
+  - {type: stone, at: [280, 455], r: 18}
+  - {type: tent, at: [430, 400], scale: 1.0}
+  - {type: person, hip: [520, 395], face: left, scale: 0.65, mood: sad, feet: {l: [508, 466], r: [532, 466]}, scarf: red}
+  - {type: person, hip: [355, 415], face: right, scale: 0.45, mood: sad, feet: {l: [348, 466], r: [362, 466]}, scarf: false}

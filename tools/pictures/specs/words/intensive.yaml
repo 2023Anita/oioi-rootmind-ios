@@ -1,12 +1,15 @@
 id: intensive
 kind: word
 root: tend
-chain: 力量集中绷紧在一处 → 密集的；集约的
-idea: 一小块田里密密麻麻种满了庄稼，农人还在加肥
+chain: 力气绷紧在一小块 → 地里种得密密麻麻 → 集约的；密集的
+idea: 一小块田里庄稼挤得密密麻麻，旁边堆着化肥袋，农民还在不停浇水
 items:
-  - {type: poly, pts: [[150, 380], [450, 380], [480, 470], [120, 470]], fill: gold, opacity: 0.5}
-  - {type: grass, at: [160, 410], n: 10, gap: 28, h: 30, ear: true}
-  - {type: grass, at: [140, 450], n: 11, gap: 28, h: 30, ear: true}
-  - {type: person, name: p, hip: [530, 379], face: left, mood: strain, scale: 0.8, hands: {l: [470, 350]}, feet: {l: [512, 466], r: [548, 466]}, scarf: red}
-  - {type: drops, pts: [[440, 370], [420, 360]], scale: 0.2}
-  - {type: line, pts: [[40, 470], [560, 470]], w: 4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[180, 470], [520, 470], [500, 420], [200, 420]], fill: gold}
+  - {type: grass, at: [350, 420], scale: 1.0, n: 22, gap: 14, h: 70, ear: true}
+  - {type: grass, at: [354, 448], scale: 0.9, n: 22, gap: 14, h: 60, ear: true}
+  - {type: sack, at: [110, 420], scale: 0.9}
+  - {type: sack, at: [130, 440], scale: 0.7}
+  - {type: effort, at: [350, 360], r: 160, angles: [-160, -120, -60, -20], len: 18}
+  - {type: bold_arrow, pts: [[230, 250], [300, 300], [350, 330]], width: 18, col: red}
+  - {type: bold_arrow, pts: [[470, 250], [400, 300], [355, 330]], width: 18, col: red}

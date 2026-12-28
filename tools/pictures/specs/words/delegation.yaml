@@ -1,13 +1,15 @@
 id: delegation
 kind: word
 root: leg
-chain: 派出去的一群人 → 代表团
-idea: 三个人举着旗子一起走向远方的城堡
+chain: 一队人一起被派来 → 代表团
+idea: 三个系同样红围巾、提着公文箱的人排成一队走来，对面主人伸手迎接
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[120, 45], [220, 45], [320, 45]]}
-  - {type: castle, at: [480, 380], scale: 1.0}
-  - {type: person, hip: [110, 376], face: right, mood: calm, hands: {l: [76, 416], r: [144, 416]}, feet: {l: [80, 482], r: [140, 482]}, scale: 0.85}
-  - {type: person, hip: [220, 376], face: right, mood: happy, hands: {r: [270, 200], l: [190, 400]}, feet: {l: [190, 482], r: [250, 482]}, scarf: red, scale: 0.85}
-  - {type: flag, at: [290, 180], scale: 0.8}
-  - {type: person, hip: [320, 376], face: right, mood: calm, hands: {l: [286, 416], r: [354, 416]}, feet: {l: [290, 482], r: [350, 482]}, scale: 0.85}
-  - {type: bold_arrow, pts: [[140, 520], [380, 520]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [110, 365], face: right, scale: 0.85, mood: calm, hands: {r: [150, 400], l: [90, 380]}, feet: {l: [90, 466], r: [130, 466]}, scarf: red}
+  - {type: person, name: b, hip: [210, 365], face: right, scale: 0.85, mood: calm, hands: {r: [250, 400], l: [190, 380]}, feet: {l: [190, 466], r: [230, 466]}, scarf: red}
+  - {type: person, name: c, hip: [310, 365], face: right, scale: 0.85, mood: happy, hands: {r: [370, 300], l: [290, 380]}, feet: {l: [290, 466], r: [330, 466]}, scarf: red}
+  - {type: b98_suitcase, at: [155, 420], scale: 0.4}
+  - {type: b98_suitcase, at: [255, 420], scale: 0.4}
+  - {type: flag, at: [375, 270], scale: 0.5}
+  - {type: person, name: h, hip: [480, 360], face: left, mood: happy, hat: ink, hands: {l: [410, 320], r: [510, 330]}, feet: {l: [460, 466], r: [500, 466]}}
+  - {type: factory, at: [480, 160], scale: 0.8}

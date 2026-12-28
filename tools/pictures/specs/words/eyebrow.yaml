@@ -1,9 +1,13 @@
 id: eyebrow
 kind: word
-chain: 眼睛上方那道毛 → 眉毛
-idea: 一只大眼睛上方一道挑起的弯眉，用红圈标出
+chain: 眼睛上方那道毛一挑 → 表示怀疑 → 眉毛
+idea: 一张大脸，一只眼睛上方的眉毛高高挑起被红色描出，另一边眉毛平平
 items:
-  - {type: eye, at: [300, 340], size: 140, look: [0, 0]}
-  - {type: line, pts: [[170, 220], [260, 160], [360, 150], [440, 190]], w: 14}
-  - {type: ringshape, at: [300, 180], r: 60, col: red}
-  - {type: arrow, pts: [[480, 260], [480, 170]], col: red, w: 5}
+  - {type: ringshape, at: [300, 300], r: 210, k: 1.4, fill: gold, opacity: 0.25}
+  - {type: eye, at: [220, 300], size: 50, look: [0.4, 0]}
+  - {type: eye, at: [380, 300], size: 50, look: [0.4, 0]}
+  - {type: line, pts: [[170, 240], [220, 232], [270, 240]], w: 10}
+  - {type: line, pts: [[330, 220], [380, 170], [430, 200]], w: 10}
+  - {type: line, pts: [[322, 206], [380, 150], [440, 186]], w: 4, col: red}
+  - {type: line, pts: [[260, 430], [340, 420]], w: 5}
+  - {type: bold_arrow, pts: [[480, 200], [480, 120]], width: 14, col: red}

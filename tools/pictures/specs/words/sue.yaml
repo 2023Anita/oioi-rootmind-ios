@@ -1,11 +1,13 @@
 id: sue
 kind: word
-chain: 把医院告上法庭 → 起诉
-idea: 一家人递交一份文书给法官，法官举起槌子
+chain: 拿着状纸告到法官面前 → 起诉
+idea: 法官坐高台抡起大法槌，原告举着盖章的状纸气愤地指向低头的被告
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: a, hip: [150, 356], face: right, mood: angry, hands: {r: [250, 300]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
-  - {type: paper, at: [280, 290], scale: 0.6}
-  - {type: poly, pts: [[340, 330], [540, 330], [540, 470], [340, 470]], fill: gold}
-  - {type: gavel, at: [440, 250], scale: 1.0}
-  - {type: bold_arrow, pts: [[200, 180], [380, 180]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 70]]}
+  - {type: box, at: [230, 300], size: [150, 166], depth: 24, dang: -30, faces: {front: gold}}
+  - {type: person, name: j, hip: [305, 230], face: front, mood: calm, scale: 0.8, hands: {r: [350, 200], l: [270, 280]}, feet: {l: [290, 300], r: [320, 300]}, beard: true}
+  - {type: gavel, at: [360, 160], scale: 1.4, ang: 30}
+  - {type: person, name: a, hip: [120, 370], face: right, mood: angry, hands: {r: [200, 330], l: [100, 260]}, feet: {l: [100, 466], r: [140, 466]}, scarf: red}
+  - {type: paper, at: [90, 230], scale: 0.5, lines: 4, seal: true}
+  - {type: person, name: b, hip: [490, 380], face: left, mood: sad, scale: 0.9, hands: {l: [470, 420], r: [510, 420]}, feet: {l: [470, 466], r: [510, 466]}}
+  - {type: dashes, pts: [[210, 330], [330, 360], [440, 340]], w: 3, col: red, head: 14}

@@ -1,11 +1,14 @@
 id: agency
 kind: word
 root: act
-chain: 替人做事 → 专门办事的地方 → 机构；代理处
-idea: 人们拿着信件走进一座办事的房子，里面的人接手处理
+chain: 航天机构的大楼发射火箭探月 → 办事的机构
+idea: 顶上装着雷达天线的大楼旁，一枚火箭腾空飞向月亮
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 90]]}
-  - {type: house, at: [390, 470], scale: 1.8}
-  - {type: crowd, at: [120, 440], scale: 0.96, n: 2, rows: 1}
-  - {type: envelope, at: [230, 330], scale: 0.5}
-  - {type: arrow, pts: [[200, 380], [290, 380]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [80, 300], size: [200, 166], depth: 30, faces: {front: sky}}
+  - {type: b96_window, at: [130, 360], scale: 0.5}
+  - {type: b96_window, at: [220, 360], scale: 0.5}
+  - {type: b97_radar, at: [180, 240], scale: 1.0}
+  - {type: b96_rocket, at: [420, 300], scale: 1.4, ang: 20}
+  - {type: moon, at: [500, 110], scale: 1.0}
+  - {type: dashes, pts: [[400, 430], [420, 380]], col: red, w: 4}

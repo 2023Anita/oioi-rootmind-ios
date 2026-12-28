@@ -1,11 +1,15 @@
 id: mystery
 kind: word
 root: myst
-chain: 秘密的仪式 → 不让外人知道 → 谜；神秘的事
-idea: 夜里一扇紧锁的门，旁边点着蜡烛，门缝透出光
+chain: 秘密的事 → 宇宙为何越胀越快没人知道 → 谜；神秘的事
+idea: 天文学家站在望远镜旁挠头，夜空里星系向四面散开，旁边一个上锁的盒子
 items:
-  - {type: moon, at: [470, 110], scale: 0.6}
-  - {type: door, at: [220, 170], size: [160, 300], open: 0.0}
-  - {type: lock, at: [300, 330], scale: 0.6}
-  - {type: candle, at: [450, 400], glow: true}
   - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_galaxy, at: [380, 170], scale: 1.3}
+  - {type: bold_arrow, pts: [[460, 170], [540, 150]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[300, 170], [220, 150]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[380, 240], [400, 300]], width: 12, col: red}
+  - {type: telescope, at: [250, 380], scale: 1.0}
+  - {type: person, name: p, hip: [130, 380], face: right, mood: think, hands: {r: [140, 250], l: [180, 360]}, feet: {l: [110, 466], r: [150, 466]}, scarf: red}
+  - {type: box, at: [430, 400], size: [70, 50], depth: 20}
+  - {type: lock, at: [465, 430], scale: 0.4}

@@ -1,11 +1,15 @@
 id: concession
 kind: word
 root: cede
-chain: 一起后退一步 → 给人让路 → 让步
-idea: 窄桥上两人相遇，红围巾的人侧身让对方先过
+chain: 一起退一步 → 老板让出几个小时 → 让步
+idea: 谈判桌一边，老板后退一步，把一个时钟推给对面欢呼的工人，红色掉头箭头
 items:
-  - {type: water, at: [0, 0], y: 470, x: [40, 560], rows: 2, col: sky}
-  - {type: box, at: [60, 400], size: [480, 20], depth: 10}
-  - {type: person, name: p, hip: [250, 288], lean: -15, face: right, mood: happy, hands: {l: [200, 330]}, feet: {l: [224, 396], r: [276, 396]}, scarf: red}
-  - {type: person, name: p, hip: [400, 288], face: left, mood: calm, feet: {l: [374, 396], r: [426, 396]}}
-  - {type: bold_arrow, pts: [[230, 200], [150, 240]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [200, 360], size: [200, 26], depth: 12}
+  - {type: line, pts: [[210, 386], [210, 466]], w: 4}
+  - {type: line, pts: [[390, 386], [390, 466]], w: 4}
+  - {type: clock, at: [290, 320], scale: 0.5, time: [5, 0]}
+  - {type: person, name: b, hip: [470, 356], lean: -10, face: left, mood: calm, hat: ink, hands: {l: [380, 340]}, feet: {l: [470, 466], r: [520, 466]}}
+  - {type: bold_arrow, pts: [[430, 200], [480, 170], [530, 200]], width: 16, col: red}
+  - {type: person, name: w, hip: [110, 356], face: right, mood: happy, hands: {l: [90, 220], r: [130, 220]}, feet: {l: [85, 466], r: [135, 466]}, scarf: red}
+  - {type: arrow, pts: [[360, 290], [320, 300]], col: red, w: 4}

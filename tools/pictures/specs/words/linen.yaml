@@ -1,15 +1,14 @@
 id: linen
 kind: word
-chain: 亚麻纤维织成的布 → 亚麻布；床单
-idea: 一株开蓝花的亚麻，旁边一摞叠好的白布
+chain: 亚麻秆抽出纤维 → 织成布做床单 → 亚麻布；床单
+idea: 左边一束亚麻植物，箭头到一卷布，再到铺着白床单的床
 items:
-  - {type: line, pts: [[140, 470], [140, 200]], w: 4, col: sage}
-  - {type: line, pts: [[170, 470], [180, 220]], w: 4, col: sage}
-  - {type: flower, at: [140, 190], scale: 0.5, col: sky}
-  - {type: flower, at: [180, 210], scale: 0.5, col: sky}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[280, 466], [500, 466], [500, 436], [280, 436]], fill: paper}
-  - {type: poly, pts: [[280, 430], [500, 430], [500, 400], [280, 400]], fill: paper}
-  - {type: poly, pts: [[280, 394], [500, 394], [500, 364], [280, 364]], fill: paper}
-  - {type: poly, pts: [[280, 358], [500, 358], [500, 328], [280, 328]], fill: paper}
-  - {type: line, pts: [[280, 330], [500, 330]], w: 2}
+  - {type: grass, at: [100, 466], scale: 1.0, n: 5, gap: 12, h: 140}
+  - {type: flower, at: [90, 310], scale: 0.3, col: sky}
+  - {type: flower, at: [118, 300], scale: 0.3, col: sky}
+  - {type: bold_arrow, pts: [[160, 380], [210, 380]], width: 14, col: red}
+  - {type: b98_cylinder, at: [270, 400], scale: 0.7, h: 60}
+  - {type: bold_arrow, pts: [[320, 380], [360, 380]], width: 14, col: red}
+  - {type: bed, at: [460, 420], scale: 1.1}
+  - {type: wash, pts: [[390, 380], [540, 380], [550, 420], [380, 420]], col: paper, opacity: 0.9}

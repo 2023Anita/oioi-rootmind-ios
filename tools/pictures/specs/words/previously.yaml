@@ -1,12 +1,13 @@
 id: previously
 kind: word
 root: vi
-chain: 走过的前一段路上 → 以前；先前
-idea: 山洞里的石器摆在地上，路标指着来时的方向
+chain: 走过的前一段路 → 想起年轻时 → 以前；先前
+idea: 拄拐的白胡子老人回头，想法泡里是自己年轻时奔跑的样子，回头箭头
 items:
-  - {type: poly, pts: [[60, 120], [540, 120], [540, 480], [60, 480]], fill: ink, opacity: 0.15}
-  - {type: axe, at: [200, 400], scale: 0.8, ang: 90}
-  - {type: bowl, at: [330, 430], scale: 0.6}
-  - {type: bone, at: [430, 430], scale: 0.6}
-  - {type: signpost, at: [450, 280], scale: 0.9}
-  - {type: bold_arrow, pts: [[200, 220], [90, 220]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 40]]}
+  - {type: person, name: p, hip: [400, 360], lean: 12, face: left, mood: happy, beard: true, hands: {l: [350, 400], r: [430, 380]}, feet: {l: [380, 466], r: [430, 466]}, scarf: red}
+  - {type: cane, at: [350, 400], to: [345, 466]}
+  - {type: bubble, at: [180, 200], rx: 130, ry: 100, kind: thought, tail: [370, 280]}
+  - {type: person, name: y, hip: [180, 210], lean: 20, face: left, mood: happy, scale: 0.6, hands: {l: [130, 180], r: [230, 200]}, feet: {l: [140, 260], r: [210, 250]}, scarf: red}
+  - {type: motion, at: [240, 210], ang: 0, n: 3, len: 20, gap: 10}
+  - {type: bold_arrow, pts: [[500, 260], [520, 180], [450, 120], [330, 120]], width: 16, col: red}

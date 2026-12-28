@@ -1,11 +1,11 @@
 id: elegant
 kind: word
 root: lect
-chain: 精挑细选出来 → 一举一动讲究 → 优雅的；简洁的
-idea: 盘发女子穿长裙，手托茶杯，身姿笔直优美
+chain: 舞者踮起脚尖、舒展手臂 → 一举一动讲究 → 优雅的
+idea: 穿长裙的舞者单脚踮立，双臂优美地弧形上扬，裙摆轻扬
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: person, hip: [300, 360], face: right, mood: happy, hands: {r: [380, 280], l: [270, 330]}, feet: {l: [270, 466], r: [330, 466]}, hair: bun, dress: red}
-  - {type: cup, at: [395, 268], scale: 0.5}
-  - {type: star, at: [470, 180], r: 14, col: gold}
-  - {type: star, at: [180, 190], r: 10, col: gold}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
+  - {type: person, name: p, hip: [300, 330], face: right, mood: happy, dress: red, hair: bun, hands: {l: [210, 170], r: [390, 190]}, feet: {l: [300, 466], r: [380, 400]}, bend: {r_leg: 1}}
+  - {type: dashes, pts: [[180, 220], [210, 160], [260, 130]], w: 2}
+  - {type: dashes, pts: [[420, 230], [400, 170], [350, 130]], w: 2}
+  - {type: star_sky, pts: [[150, 120], [460, 110], [480, 330]]}

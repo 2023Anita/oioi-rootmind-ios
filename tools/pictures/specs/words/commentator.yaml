@@ -1,12 +1,12 @@
 id: commentator
 kind: word
 root: ment
-chain: 把心里想的说出来的人 → 解说员 → 评论员
-idea: 红围巾的人拿着喇叭，对着场上的比赛讲解，场上一人在踢球
+chain: 把想法说出来的人 → 边看比赛边讲 → 评论员
+idea: 解说台前的人戴耳机对着话筒滔滔不绝，面前是球场里正在踢球的小人
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40], [420, 40]]}
-  - {type: person, name: p, hip: [130, 364], face: right, mood: shout, hands: {l: [190, 290], r: [200, 270]}, feet: {l: [108, 466], r: [152, 466]}, scarf: red}
-  - {type: megaphone, at: [218, 270], scale: 0.6}
-  - {type: sound, at: [250, 260], ang: 0, span: 40, n: 3}
-  - {type: person, name: q, hip: [420, 364], face: right, mood: happy, feet: {l: [398, 466], r: [470, 440]}}
-  - {type: ball, at: [500, 440], r: 16, col: gold}
+  - {type: b97_arena, at: [400, 180], scale: 1.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [150, 350], size: [260, 30], depth: 14}
+  - {type: person, name: p, hip: [210, 330], face: right, mood: shout, hands: {r: [290, 300], l: [250, 330]}, feet: {l: [190, 466], r: [230, 466]}, scarf: red}
+  - {type: b97_mic, at: [300, 320], scale: 0.6}
+  - {type: sound, at: [330, 260], ang: -20, span: 50, n: 3, r0: 16, step: 14}

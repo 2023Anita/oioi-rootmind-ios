@@ -1,11 +1,13 @@
 id: constitution
 kind: word
 root: sist
-chain: 大家一起立下的根本 → 宪法；体质；构成
-idea: 一卷大卷轴立在台座上，周围的人都举起手
+chain: 大家一起立下的 → 国家的根本大法 → 宪法
+idea: 众人举手，台上一卷大法典，下面写着言论自由（喇叭）和公平审判（天平）的图示
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
-  - {type: box, at: [230, 380], size: [140, 90], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
-  - {type: scroll, at: [300, 300], scale: 1.4, ang: 90}
-  - {type: person, name: a, hip: [120, 385], face: right, mood: happy, scale: 0.8, feet: {l: [105.6, 466], r: [134.4, 466]}, hands: {r: [150, 230]}}
-  - {type: person, name: b, hip: [480, 385], face: left, mood: happy, scale: 0.8, feet: {l: [465.6, 466], r: [494.4, 466]}, hands: {l: [450, 230]}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: scroll, at: [300, 150], scale: 1.6, lines: 5}
+  - {type: megaphone, at: [200, 300], scale: 0.7}
+  - {type: scale, at: [400, 270], arm: 70, height: 60}
+  - {type: crowd, at: [300, 430], n: 6, rows: 1, gap: 60}
+  - {type: hand, at: [140, 370], scale: 0.4, ang: 0, spread: 0.5}
+  - {type: hand, at: [460, 370], scale: 0.4, ang: 0, spread: 0.5}

@@ -1,13 +1,11 @@
 id: bald
 kind: word
-chain: 头顶光光没有头发 → 秃头的
-idea: 正面的大头像头顶光亮，只两侧一点头发，头上闪着光
+chain: 头发一根根掉光，头顶亮得反光 → 秃头的
+idea: 左边一个有头发的头像，红箭头指向右边头顶光溜溜、闪着光的光头
 items:
-  - {type: ringshape, at: [300, 300], r: 140, fill: gold, opacity: 0.25}
-  - {type: line, pts: [[170, 280], [160, 330]], w: 8}
-  - {type: line, pts: [[430, 280], [440, 330]], w: 8}
-  - {type: eye, at: [250, 300], size: 16}
-  - {type: eye, at: [350, 300], size: 16}
-  - {type: line, pts: [[270, 380], [300, 392], [330, 380]], w: 4}
-  - {type: star, at: [250, 190], r: 16, col: gold}
-  - {type: line, pts: [[200, 230], [230, 200]], w: 4, col: paper}
+  - {type: profile_head, at: [150, 300], scale: 1.0}
+  - {type: bold_arrow, pts: [[240, 300], [320, 300]], width: 16, col: red}
+  - {type: b101_bald_head, at: [450, 300], scale: 2.2}
+  - {type: effort, at: [450, 175], r: 30, angles: [-150, -120, -90, -60, -30], len: 18, col: gold}
+  - {type: line, pts: [[400, 470], [415, 458], [430, 472]], w: 2}
+  - {type: line, pts: [[470, 480], [482, 466]], w: 2}

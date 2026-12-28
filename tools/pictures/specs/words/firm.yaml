@@ -1,11 +1,15 @@
 id: firm
 kind: word
 root: firm
-chain: 坚固 → 站得稳 → 坚定的；公司
-idea: 人双脚扎稳站着，强风吹来纹丝不动，背后一根石柱
+chain: 坚固 → 狂风吹也站得稳 → 坚定的；公司
+idea: 狂风把树吹弯、帽子吹飞，一个人双脚扎地、双臂抱胸纹丝不动，背后一根粗石柱
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: pillar, at: [430, 330], scale: 2.2}
-  - {type: person, hip: [280, 360], face: left, mood: strain, hands: {l: [220, 300], r: [330, 380]}, feet: {l: [230, 466], r: [330, 466]}, scarf: red}
-  - {type: motion, at: [150, 250], ang: 0, n: 4, len: 50, gap: 18}
-  - {type: motion, at: [140, 360], ang: 0, n: 3, len: 50, gap: 18}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: pillar, at: [420, 330], scale: 1.2}
+  - {type: person, hip: [300, 356], face: front, mood: calm, hands: {l: [318, 300], r: [282, 302]}, feet: {l: [250, 466], r: [350, 466]}, scarf: red}
+  - {type: tree, at: [110, 340], scale: 1.0, ang: 30}
+  - {type: helmet, at: [200, 120], scale: 0.4, ang: 40}
+  - {type: wash, pts: [[230, 470], [370, 470], [370, 480], [230, 480]], col: red, opacity: 0.8}
+  - {type: motion, at: [160, 220], ang: 0, n: 4, len: 70, gap: 18}
+  - {type: motion, at: [160, 380], ang: 0, n: 3, len: 60, gap: 18}
+  - {type: effort, at: [300, 466], r: 20, angles: [200, 340], len: 14}

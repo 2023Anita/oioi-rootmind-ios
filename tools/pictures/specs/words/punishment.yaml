@@ -2,9 +2,12 @@ id: punishment
 kind: word
 root: pun
 chain: 受罚 → 面壁站着 → 惩罚
-idea: 孩子面对墙角低头站着，大人在后面叉着腰
+idea: 小孩鼻子贴着墙角面壁站着，大人抱着胳膊在后面看，墙上挂沙漏
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: poly, pts: [[450, 150], [540, 150], [540, 470], [450, 470]], fill: gold}
-  - {type: person, name: c, hip: [400, 401], face: right, mood: sad, scale: 0.65, feet: {l: [388.3, 466], r: [411.7, 466]}}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: angry, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {l: [180, 330], r: [222, 330]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[420, 80], [540, 120], [540, 470], [420, 470]], fill: gold, opacity: 0.4}
+  - {type: line, pts: [[420, 80], [420, 470]], w: 5}
+  - {type: person, name: c, hip: [390, 400], face: right, mood: sad, scale: 0.65, hands: {l: [370, 420], r: [405, 425]}, feet: {l: [380, 466], r: [400, 466]}}
+  - {type: person, name: a, hip: [160, 340], face: right, mood: angry, hands: {r: [230, 300], l: [110, 360]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: hourglass, at: [480, 200], scale: 0.7}
+  - {type: dashes, pts: [[240, 300], [350, 360]], w: 3, head: 12, col: red}

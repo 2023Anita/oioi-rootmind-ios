@@ -1,7 +1,6 @@
 id: lace
 kind: word
-chain: 镂空的花边和系鞋的细带 → 蕾丝；鞋带
-idea: 一片圆形镂空蕾丝，下面一只系着红鞋带的鞋
+chain: 镂空的花边 → 蕾丝；鞋带
+idea: 一片大大的镂空蕾丝花边，边缘一圈小孔和波浪
 items:
-  - {type: b98_lace, at: [300, 210], scale: 2.2}
-  - {type: b98_shoe, at: [300, 450], scale: 2.0}
+  - {type: b98_lace, at: [300, 300], scale: 3.6}

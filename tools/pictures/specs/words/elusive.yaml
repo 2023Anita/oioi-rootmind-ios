@@ -1,11 +1,14 @@
 id: elusive
 kind: word
 root: lud
-chain: 戏弄着溜出手心 → 怎么抓也抓不住 → 难以捉摸的
-idea: 一条鱼从伸出的手中滑走，只留下一串水花
+chain: 刚瞥见一截尾巴 → 一闪就没影了 → 难以捉摸的
+idea: 摄影者举着相机对着岩石，岩石后只露出一截豹子的长尾巴，一串脚印通向远处
 items:
-  - {type: hand, at: [200, 340], scale: 1.4, ang: 60, curl: 0.6}
-  - {type: fish, at: [420, 220], scale: 1.4, ang: -20}
-  - {type: dashes, pts: [[250, 300], [340, 230]], col: red, head: 10}
-  - {type: drops, pts: [[300, 240], [320, 280], [360, 300]], scale: 0.25}
-  - {type: motion, at: [500, 200], ang: -20, n: 3, len: 24, gap: 12}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [110, 360], face: right, mood: surprise, hands: {r: [170, 300], l: [160, 310]}, feet: {l: [80, 466], r: [140, 466]}, scarf: red}
+  - {type: b97_camera, at: [185, 295], scale: 0.5}
+  - {type: line, pts: [[330, 380], [300, 340], [320, 300], [300, 270]], w: 9, col: gold}
+  - {type: stone, at: [420, 400], r: 100}
+  - {type: footprints, pts: [[470, 465], [540, 440]], n: 3, scale: 0.4}
+  - {type: motion, at: [290, 320], ang: 180, n: 2, len: 20, gap: 12}
+  - {type: dashes, pts: [[200, 290], [300, 300]], w: 2}

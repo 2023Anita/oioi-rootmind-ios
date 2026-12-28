@@ -1,13 +1,14 @@
 id: membrane
 kind: word
-chain: 细胞外包一层薄膜 → 挑着放东西进出 → 膜
-idea: 大细胞外圈是一层膜，蓝点被放进来，红叉挡住另一个
+chain: 细胞外薄薄一层 → 挑着放东西进出 → 膜
+idea: 一个细胞外包着双线薄膜，小球穿过膜进去打勾，大球被挡在外面打叉
 items:
-  - {type: b98_cell, at: [300, 310], scale: 3.4}
-  - {type: arrow, pts: [[60, 220], [150, 260]], col: red, w: 5}
-  - {type: ball, at: [60, 210], r: 12, col: sky}
-  - {type: ball, at: [520, 450], r: 14, col: ink}
-  - {type: line, pts: [[464, 404], [496, 436]], w: 6, col: red}
-  - {type: line, pts: [[496, 404], [464, 436]], w: 6, col: red}
-  - {type: arrow, pts: [[530, 180], [460, 210]], col: red, w: 5}
-  - {type: ball, at: [540, 170], r: 10, col: sky}
+  - {type: ringshape, at: [300, 300], r: 190, fill: sky, opacity: 0.25}
+  - {type: ringshape, at: [300, 300], r: 172}
+  - {type: ringshape, at: [300, 300], r: 60, fill: red}
+  - {type: ball, at: [500, 120], r: 12, col: gold}
+  - {type: dashes, pts: [[490, 130], [430, 190], [380, 230]], w: 3, head: 12, col: red}
+  - {type: b96_check, at: [430, 250], scale: 0.4}
+  - {type: ball, at: [90, 470], r: 36, col: ink}
+  - {type: b96_cross_x, at: [90, 380], scale: 0.5}
+  - {type: bold_arrow, pts: [[60, 540], [140, 470]], width: 12, col: ink}

@@ -1,9 +1,16 @@
 id: corporation
 kind: word
 root: corp
-chain: 许多人组成一个身体 → 公司；法人
-idea: 一群小人站在一个大人形的虚线轮廓里
+chain: 许多人结成一个身体 → 卖股份的大公司 → 公司；法人
+idea: 一座顶着齿轮标志的大公司大楼，楼前一群股东把钱交进去、各领一张股票
 items:
-  - {type: dashes, pts: [[300, 70], [360, 130], [330, 190], [440, 220], [420, 300], [380, 300], [390, 480], [210, 480], [220, 300], [180, 300], [160, 220], [270, 190], [240, 130], [300, 70]], w: 3, head: 0}
-  - {type: crowd, at: [300, 300], scale: 0.8, n: 3, rows: 1}
-  - {type: crowd, at: [300, 420], scale: 0.8, n: 3, rows: 1}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [320, 120], size: [200, 346], depth: 20}
+  - {type: blocks, at: [340, 440], size: [36, 36], cells: [[0, 0], [2, 0], [4, 0], [0, 2], [2, 2], [4, 2], [0, 4], [2, 4], [4, 4], [0, 6], [2, 6], [4, 6]], cols: [gold]}
+  - {type: gear, at: [420, 80], scale: 0.6}
+  - {type: crowd, at: [150, 430], n: 4, rows: 1, gap: 50}
+  - {type: coin, at: [250, 330], scale: 0.4}
+  - {type: arrow, pts: [[230, 360], [310, 330]], col: red, w: 4}
+  - {type: paper, at: [120, 300], scale: 0.4, lines: 2, seal: true}
+  - {type: paper, at: [190, 300], scale: 0.4, lines: 2, seal: true}
+  - {type: arrow, pts: [[310, 270], [230, 290]], col: red, w: 4}

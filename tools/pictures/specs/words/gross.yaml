@@ -1,11 +1,12 @@
 id: gross
 kind: word
-chain: 把所有数加起来的总额 → 总的；恶心的
-idea: 几小堆硬币被大括号收拢成一大袋
+chain: 一笔笔全加在一起 → 总的（毛总额）
+idea: 四小堆硬币各带一个红加号，汇进一个大括号，箭头指向一大堆硬币
 items:
-  - {type: coin, at: [100, 440], scale: 0.8, stack: 2}
-  - {type: coin, at: [180, 440], scale: 0.8, stack: 3}
-  - {type: coin, at: [260, 440], scale: 0.8, stack: 2}
-  - {type: line, pts: [[80, 360], [170, 330], [280, 360]], w: 5, col: red}
-  - {type: bold_arrow, pts: [[290, 330], [380, 280]], width: 16, col: red}
-  - {type: moneybag, at: [460, 260], scale: 1.6}
+  - {type: coin, at: [100, 140], scale: 0.6, stack: 2}
+  - {type: coin, at: [100, 240], scale: 0.6, stack: 3}
+  - {type: coin, at: [100, 340], scale: 0.6, stack: 2}
+  - {type: coin, at: [100, 440], scale: 0.6, stack: 4}
+  - {type: line, pts: [[170, 110], [200, 130], [200, 270], [230, 290], [200, 310], [200, 450], [170, 470]], w: 5}
+  - {type: bold_arrow, pts: [[250, 290], [340, 290]], width: 16, col: red}
+  - {type: coin, at: [450, 330], scale: 1.4, stack: 6}

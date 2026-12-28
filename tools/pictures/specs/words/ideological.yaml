@@ -1,13 +1,15 @@
 id: ideological
 kind: word
-chain: 脑子里装的观念不同 → 意识形态的
-idea: 两人面对面，一人脑袋里是圆，一人脑袋里是方，中间一道裂缝
+chain: 两派各举各的观念大旗，中间裂开 → 意识形态的
+idea: 地面裂成两半，左边一群人举着红旗想着圆形，右边一群人举着蓝旗想着方形，彼此对望
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: a, hip: [150, 360], face: right, mood: angry, hands: {r: [200, 360], l: [120, 380]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
-  - {type: person, name: b, hip: [450, 360], face: left, mood: angry, hands: {l: [400, 360], r: [480, 380]}, feet: {l: [420, 466], r: [480, 466]}}
-  - {type: bubble, at: [180, 120], rx: 70, ry: 50, kind: thought, tail: [160, 210], fill: gold}
-  - {type: ringshape, at: [180, 120], r: 26, col: red}
-  - {type: bubble, at: [420, 120], rx: 70, ry: 50, kind: thought, tail: [440, 210], fill: sky}
-  - {type: poly, pts: [[396, 96], [444, 96], [444, 144], [396, 144]], fill: ink}
-  - {type: line, pts: [[300, 140], [290, 220], [310, 300], [295, 380], [305, 470]], w: 4, col: red}
+  - {type: b96_crack, at: [300, 420], scale: 0.9, ang: 90}
+  - {type: crowd, at: [150, 440], n: 3, rows: 1, gap: 60}
+  - {type: crowd, at: [450, 440], n: 3, rows: 1, gap: 60}
+  - {type: flag, at: [90, 300], scale: 0.7}
+  - {type: flag, at: [400, 300], scale: 0.7, col: sky}
+  - {type: bubble, at: [160, 170], rx: 70, ry: 50, kind: thought, tail: [150, 300]}
+  - {type: ringshape, at: [160, 170], r: 26, fill: red, opacity: 0.6}
+  - {type: bubble, at: [440, 170], rx: 70, ry: 50, kind: thought, tail: [450, 300]}
+  - {type: box, at: [418, 148], size: [44, 44], depth: 0, faces: {front: sky}}

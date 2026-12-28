@@ -1,12 +1,15 @@
 id: lobby
 kind: word
-chain: 在大厅里拉住官员说情 → 大厅；游说
-idea: 柱子撑起的大厅里，一人凑到穿长袍的官员耳边说话，手里捧着麦苗
+chain: 在大厅里拉住官员说好话 → 大厅；游说
+idea: 柱子撑起的大厅里，几个农民围住一位官员，递上请愿书，不停说着
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: pillar, at: [80, 300], scale: 1.8}
-  - {type: pillar, at: [520, 300], scale: 1.8}
-  - {type: person, name: a, hip: [240, 360], lean: 18, face: right, mood: happy, hands: {r: [310, 240], l: [270, 320]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
-  - {type: sprout, at: [275, 300], scale: 0.4, stage: 2}
-  - {type: person, name: b, hip: [370, 360], face: left, mood: think, dress: ink, hands: {l: [340, 380], r: [400, 380]}, feet: {l: [350, 466], r: [390, 466]}}
-  - {type: sound, at: [320, 235], ang: 0, span: 40, n: 2}
+  - {type: pillar, at: [70, 300], scale: 1.6}
+  - {type: pillar, at: [530, 300], scale: 1.6}
+  - {type: line, pts: [[40, 120], [560, 120]], w: 6}
+  - {type: person, name: o, hip: [400, 370], face: left, mood: think, hands: {l: [350, 320]}, feet: {l: [380, 466], r: [420, 466]}, hat: ink}
+  - {type: person, name: a, hip: [260, 380], lean: 10, face: right, mood: happy, scale: 0.85, hands: {r: [330, 320]}, feet: {l: [240, 466], r: [280, 466]}, scarf: red}
+  - {type: paper, at: [340, 310], scale: 0.4}
+  - {type: person, hip: [160, 380], face: right, mood: happy, scale: 0.8, feet: {l: [146, 466], r: [176, 466]}}
+  - {type: bubble, at: [250, 190], rx: 60, ry: 40, kind: speech, tail: [270, 240], fill: paper, dots: [[230, 190], [250, 190], [270, 190]]}
+  - {type: sound, at: [340, 240], ang: -20, span: 40, n: 2}

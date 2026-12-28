@@ -1,12 +1,15 @@
 id: magical
 kind: word
-chain: 夜空里飘着彩色光带 → 神奇的；有魔力的
-idea: 雪山上空的夜空中，绿色和蓝色的极光像丝带一样飘
+chain: 魔杖一点 → 石头变成鲜花 → 神奇的；有魔力的
+idea: 人挥动顶端带星的魔杖，火花洒下，地上的石头变成一朵大花
 items:
-  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.2}
-  - {type: wash, pts: [[40, 220], [200, 120], [360, 200], [560, 100], [560, 160], [360, 260], [200, 180], [40, 280]], col: sage, opacity: 0.6}
-  - {type: wash, pts: [[80, 160], [260, 80], [420, 140], [560, 60], [560, 90], [420, 170], [260, 110], [80, 190]], col: sky, opacity: 0.5}
-  - {type: mountain, at: [200, 460], scale: 1.4}
-  - {type: mountain, at: [430, 450], scale: 1.6}
-  - {type: person, name: p, hip: [300, 476], face: right, mood: surprise, scale: 0.6, hands: {l: [270, 440], r: [330, 440]}, feet: {l: [286.8, 540], r: [313.2, 540]}, scarf: red}
-  - {type: star_sky, pts: [[120, 330], [480, 300]]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 370], face: right, mood: happy, hands: {r: [260, 240]}, feet: {l: [140, 466], r: [180, 466]}, scarf: red}
+  - {type: line, pts: ['@p.hand_r', [320, 180]], w: 6}
+  - {type: star, at: [330, 170], r: 22, col: gold, sparkle: true}
+  - {type: dashes, pts: [[340, 190], [400, 260], [420, 340]], w: 3, head: 12, col: red}
+  - {type: stone, at: [330, 440], r: 26}
+  - {type: bold_arrow, pts: [[370, 440], [410, 440]], width: 12, col: red}
+  - {type: flower, at: [480, 400], scale: 1.0}
+  - {type: star, at: [440, 300], r: 10, sparkle: true}
+  - {type: star, at: [520, 320], r: 8, sparkle: true}

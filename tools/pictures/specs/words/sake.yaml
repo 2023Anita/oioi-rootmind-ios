@@ -1,11 +1,14 @@
 id: sake
 kind: word
-chain: 为了孩子能上学才留在城里 → 缘故；利益
-idea: 父母站在城市楼房前，一手牵孩子，孩子背书包望向学校
+chain: 为了孩子能上学 → 再累也扛着 → 缘故；利益
+idea: 大人扛着重重的麻袋、满头大汗，红色虚线连着一颗心指向在学校门口看书的孩子
 items:
-  - {type: city, at: [300, 300], scale: 2.4}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: a, hip: [220, 356], face: right, mood: happy, hands: {r: [290, 380]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
-  - {type: person, name: c, hip: [330, 400], face: right, mood: happy, scale: 0.6, hands: {l: [295, 385]}, feet: {l: [320, 466], r: [345, 466]}}
-  - {type: book, at: [400, 380], scale: 0.5}
-  - {type: heart, at: [270, 160], r: 22}
+  - {type: person, name: p, hip: [150, 360], lean: 20, face: right, mood: strain, hands: {l: [140, 250], r: [170, 250]}, feet: {l: [110, 466], r: [180, 466]}, scarf: red}
+  - {type: sack, at: [150, 220], scale: 1.2}
+  - {type: drops, pts: [[200, 270], [210, 300]], col: sky, scale: 0.3}
+  - {type: temple, at: [450, 330], scale: 1.1}
+  - {type: person, name: k, hip: [450, 420], face: left, mood: happy, scale: 0.55, hands: {l: [420, 400], r: [430, 405]}, feet: {l: [440, 466], r: [460, 466]}}
+  - {type: book, at: [420, 400], scale: 0.4}
+  - {type: heart, at: [310, 260], r: 22, col: red}
+  - {type: dashes, pts: [[220, 300], [300, 280], [400, 380]], w: 3, head: 12, col: red}

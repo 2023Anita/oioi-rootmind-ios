@@ -1,12 +1,13 @@
 id: fashion
 kind: word
 root: fac
-chain: 做出来的样子 → 大家跟着穿 → 时尚；方式
-idea: 一件新潮外套挂在衣架上闪闪发光，红围巾的人戴礼帽指着它
+chain: 做出新款挂进橱窗 → 人人照着穿 → 时尚
+idea: 橱窗里挂着一件红色新款外衣，三个人都穿着同款红衣排队走过
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45]]}
-  - {type: person, hip: [170, 360], face: right, mood: happy, hands: {l: [140, 400], r: [270, 250]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, hat: red}
-  - {type: coat, at: [400, 280], scale: 1.6}
-  - {type: star, at: [520, 160], r: 18, col: gold}
-  - {type: star, at: [300, 140], r: 14, col: gold}
-  - {type: star, at: [520, 400], r: 10, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 80], [250, 80], [250, 300], [60, 300], [60, 80]], w: 5, smooth: false}
+  - {type: coat, at: [155, 190], scale: 0.9, col: red}
+  - {type: person, hip: [330, 358], face: left, mood: happy, dress: red, hands: {l: [300, 410], r: [362, 410]}, feet: {l: [300, 466], r: [360, 466]}}
+  - {type: person, hip: [430, 358], face: left, mood: happy, dress: red, hands: {l: [400, 410], r: [462, 410]}, feet: {l: [400, 466], r: [460, 466]}}
+  - {type: person, hip: [520, 358], face: left, mood: happy, dress: red, hands: {l: [490, 410], r: [548, 410]}, feet: {l: [492, 466], r: [548, 466]}}
+  - {type: hammer, at: [100, 380], scale: 0.4, ang: -30}

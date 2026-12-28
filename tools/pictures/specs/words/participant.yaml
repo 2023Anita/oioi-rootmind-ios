@@ -1,11 +1,17 @@
 id: participant
 kind: word
 root: cept
-chain: 拿到一份的人 → 参与者
-idea: 一块大面包掰开，几个人各拿一块
+chain: 拿到一份的人 → 研究中的一员 → 参与者
+idea: 一排人坐着各拿一张问卷在填，红围巾的人举手：我也是其中一个
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: bread, at: [300, 300], scale: 1.2, broken: true}
-  - {type: person, name: p, hip: [140, 358], face: right, mood: calm, hands: {r: [240, 300]}, feet: {l: [114, 466], r: [166, 466]}, scarf: red}
-  - {type: person, name: p, hip: [460, 358], face: left, mood: calm, hands: {l: [370, 300]}, feet: {l: [434, 466], r: [486, 466]}}
-  - {type: person, name: p, hip: [300, 392], face: front, mood: calm, scale: 0.7, hands: {r: [320, 330]}, feet: {l: [282, 466], r: [318, 466]}}
+  - {type: chair, at: [140, 410]}
+  - {type: chair, at: [300, 410]}
+  - {type: chair, at: [460, 410]}
+  - {type: person, name: a, hip: [146, 380], face: right, mood: calm, hands: {r: [200, 340], l: [190, 350]}, feet: {l: [200, 466], r: [216, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: paper, at: [205, 330], scale: 0.5, ang: 10}
+  - {type: person, name: b, hip: [306, 380], face: right, mood: happy, hands: {r: [360, 340], l: [330, 180]}, feet: {l: [360, 466], r: [376, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: paper, at: [365, 330], scale: 0.5, ang: 10}
+  - {type: person, name: c, hip: [466, 380], face: right, mood: calm, hands: {r: [520, 340], l: [510, 350]}, feet: {l: [520, 466], r: [536, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: paper, at: [525, 330], scale: 0.5, ang: 10}
+  - {type: star, at: [340, 140], r: 16, col: gold}

@@ -1,9 +1,11 @@
 id: dignity
 kind: word
-chain: 挺直腰杆，被人尊重 → 尊严
-idea: 病床上的病人坐直，护士弯腰平视他、轻扶他的手
+chain: 护士蹲下与他平视、恭敬相待 → 尊严
+idea: 坐轮椅的老人挺直腰抬着头，护士单膝蹲下平视他、双手托着他的手，老人头上一圈淡金光
 items:
-  - {type: bed, at: [300, 430], scale: 2.2}
-  - {type: person, name: p, hip: [230, 390], face: right, mood: calm, hands: {r: [300, 340], l: [210, 390]}, feet: {l: [360, 400], r: [370, 395]}, bend: {l_leg: 1, r_leg: 1}}
-  - {type: person, name: n, hip: [460, 360], lean: -20, face: left, mood: happy, hat: paper, hands: {l: [305, 340], r: [480, 380]}, feet: {l: [440, 466], r: [490, 466]}, scarf: red}
-  - {type: star, at: [300, 150], r: 22, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_wheelchair, at: [380, 400], scale: 1.4}
+  - {type: person, name: o, hip: [380, 370], face: left, mood: calm, beard: true, look: -10, hands: {l: [320, 330], r: [400, 350]}, feet: {l: [320, 450], r: [330, 450]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: ringshape, at: [372, 212], r: 36, k: 0.5}
+  - {type: person, name: n, hip: [190, 410], face: right, mood: happy, hair: bun, dress: sky, hands: {r: [310, 330], l: [300, 340]}, feet: {l: [230, 466], r: [130, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: dashes, pts: [[220, 240], [360, 230]], w: 2}

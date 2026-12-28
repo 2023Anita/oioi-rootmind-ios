@@ -1,12 +1,14 @@
 id: adventure
 kind: word
 root: ven
-chain: 朝着将要来的未知走去 → 冒险
-idea: 背着包的人沿着小路走向远方的高山和太阳
+chain: 背着行囊驾船驶向未知的远方 → 冒险
+idea: 小帆船在大浪里驶向远处的火山岛，船上的人举着望远镜眺望
 items:
-  - {type: path, near: [180, 420, 555], far: [320, 330]}
-  - {type: mountain, at: [330, 300], scale: 1.4}
-  - {type: sun, at: [470, 130], scale: 0.7}
-  - {type: person, name: p, hip: [300, 454], face: back, mood: happy, scale: 0.75, feet: {l: [284, 536], r: [316, 536]}, scarf: red}
-  - {type: sack, at: [285, 430], scale: 0.5}
-  - {type: arrow, pts: [[180, 380], [270, 340]], col: red, w: 5}
+  - {type: water, y: 420, x: [40, 560], rows: 4, gap: 18}
+  - {type: volcano, at: [470, 330], scale: 1.0}
+  - {type: boat, at: [220, 420], scale: 1.3}
+  - {type: person, name: p, hip: [180, 340], face: right, scale: 0.7, mood: happy, hands: {r: [240, 270], l: [225, 275]}, feet: {l: [168, 410], r: [195, 410]}, scarf: red}
+  - {type: telescope, at: [260, 262], scale: 0.6, ang: -15}
+  - {type: wave, at: [100, 440], scale: 0.8}
+  - {type: dashes, pts: [[300, 400], [400, 380]], col: red, w: 4, head: true}
+  - {type: bird, at: [380, 160], scale: 0.6}

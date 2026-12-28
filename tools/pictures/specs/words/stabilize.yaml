@@ -1,14 +1,16 @@
 id: stabilize
 kind: word
 root: sist
-chain: 让它站稳 → 使稳定
-idea: 桌子一条腿短了在晃，人蹲下往腿底垫了一块木头
+chain: 桌腿短一截乱晃 → 塞块木楔垫稳 → 使稳定
+idea: 一张桌子一条腿短、杯子晃得洒水，人把红色木楔塞进短腿下面，红箭头推入
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: line, pts: [[260, 340], [520, 330]], w: 8, col: ink}
-  - {type: line, pts: [[280, 344], [280, 440]], w: 6, col: ink}
-  - {type: line, pts: [[500, 334], [500, 470]], w: 6, col: ink}
-  - {type: blocks, at: [256, 470], size: [48, 30], cells: [[0, 0]], cols: [red]}
-  - {type: cup, at: [380, 310], scale: 0.5}
-  - {type: person, name: p, hip: [160, 410], face: right, mood: calm, lean: 55, feet: {l: [100, 466], r: [200, 466]}, hands: {r: [252, 452], l: [246, 446]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: effort, at: [280, 400], r: 30, angles: [-20, 20], len: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[200, 290], [520, 290], [520, 306], [200, 306]], fill: gold}
+  - {type: line, pts: [[220, 306], [220, 466]], w: 8}
+  - {type: line, pts: [[500, 306], [500, 440]], w: 8}
+  - {type: poly, pts: [[470, 466], [530, 466], [530, 440], [470, 456]], fill: red}
+  - {type: cup, at: [360, 262], scale: 0.7}
+  - {type: drops, pts: [[400, 270], [410, 285]], col: sky, scale: 0.25}
+  - {type: motion, at: [320, 250], ang: 180, n: 2, len: 20, gap: 10}
+  - {type: person, name: p, hip: [100, 410], lean: 40, face: right, mood: strain, hands: {r: [200, 450], l: [180, 455]}, feet: {l: [60, 466], r: [120, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bold_arrow, pts: [[400, 520], [450, 500], [480, 470]], width: 14, col: red}

@@ -1,16 +1,15 @@
 id: enzyme
 kind: word
-chain: 像小剪刀把长链剪成小段 → 酶
-idea: 一长串珠子被一把剪刀剪开，碎成几小段
+chain: 胃里的小剪刀 → 把长长的食物链剪成小段 → 酶
+idea: 一个胃的轮廓里，一串长长的珠链被几个张着小嘴的红色小东西咬断成一小段一小段
 items:
-  - {type: line, pts: [[60, 240], [300, 240]], w: 3}
-  - {type: ball, at: [80, 240], r: 16, col: gold}
-  - {type: ball, at: [130, 240], r: 16, col: red}
-  - {type: ball, at: [180, 240], r: 16, col: gold}
-  - {type: ball, at: [230, 240], r: 16, col: red}
-  - {type: ball, at: [280, 240], r: 16, col: gold}
-  - {type: scissors, at: [320, 240], ang: 180}
-  - {type: ball, at: [420, 330], r: 16, col: red}
-  - {type: ball, at: [480, 380], r: 16, col: gold}
-  - {type: ball, at: [430, 430], r: 16, col: red}
-  - {type: arrow, pts: [[360, 280], [400, 320]], col: red, w: 5}
+  - {type: wash, pts: [[100, 180], [380, 140], [520, 230], [500, 440], [300, 480], [120, 400]], col: red, opacity: 0.18}
+  - {type: line, pts: [[100, 180], [380, 140], [520, 230], [500, 440], [300, 480], [120, 400], [100, 180]]}
+  - {type: chain, a: [130, 260], b: [300, 260], n: 7}
+  - {type: b97_jaws, at: [330, 260], scale: 0.4, col: red}
+  - {type: chain, a: [360, 300], b: [420, 300], n: 2}
+  - {type: chain, a: [300, 380], b: [350, 380], n: 2}
+  - {type: chain, a: [400, 390], b: [440, 390], n: 2}
+  - {type: b97_jaws, at: [260, 380], scale: 0.3, col: red}
+  - {type: ball, at: [460, 340], r: 8, col: gold}
+  - {type: ball, at: [200, 330], r: 8, col: gold}
