@@ -1,11 +1,13 @@
 id: habit
 kind: word
 root: hab
-chain: 所拥有的状态 → 天天都这样 → 习惯
-idea: 每天早上太阳升起，人都端着一杯热茶，红色循环箭头
+chain: 天天都这样做 → 成了自己的一部分 → 习惯
+idea: 每天早上同一时间对着镜子刷牙，墙上日历每天都打了勾，钟指着同一个点
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
-  - {type: sun, at: [440, 150], scale: 0.9}
-  - {type: person, hip: [220, 360], face: right, mood: happy, hands: {r: [280, 300], l: [260, 310]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
-  - {type: cup, at: [295, 290], scale: 0.6, steam: true}
-  - {type: bold_arrow, pts: [[440, 260], [520, 330], [440, 400], [360, 330]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: mirror, at: [400, 250], scale: 1.0}
+  - {type: person, hip: [240, 358], face: right, mood: happy, hands: {r: [252, 254], l: [210, 410]}, feet: {l: [210, 466], r: [270, 466]}, scarf: red}
+  - {type: b104_toothbrush, at: [300, 252], scale: 0.9, ang: 0}
+  - {type: b97_calendar, at: [110, 130], scale: 0.8, mark: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+  - {type: clock, at: [520, 90], scale: 0.5}
+  - {type: bold_arrow, pts: [[500, 150], [540, 190], [500, 220]], width: 10, col: red}

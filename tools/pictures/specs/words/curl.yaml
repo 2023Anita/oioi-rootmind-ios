@@ -1,8 +1,15 @@
 id: curl
 kind: word
-chain: 刺猬一受惊就缩成一团 → 卷曲；蜷缩
-idea: 一只刺猬缩成满是尖刺的圆球，旁边红弧箭头
+chain: 直直的一条 → 一圈圈卷起来 → 卷曲；卷发
+idea: 左边一条直直的发带，弯红箭头指向右边同一条带子卷成一圈圈的螺旋；下面一个满头小卷发的人
 items:
+  - {type: line, pts: [[60, 130], [240, 130]], w: 8, col: red}
+  - {type: bold_arrow, pts: [[260, 160], [310, 110], [360, 160]], width: 16, col: red}
+  - {type: b102_curl, at: [470, 160], scale: 0.9, k: 1.6, col: red}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: b98_hedgehog, at: [300, 380], scale: 1.8}
-  - {type: orbit, at: [300, 370], rx: 140, ry: 140, a0: 200, a1: 340, col: red}
+  - {type: person, name: p, hip: [300, 390], face: front, mood: happy, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: b102_curl, at: [276, 250], scale: 0.22, k: 0.8}
+  - {type: b102_curl, at: [300, 236], scale: 0.22, k: 0.8}
+  - {type: b102_curl, at: [324, 250], scale: 0.22, k: 0.8}
+  - {type: b102_curl, at: [264, 274], scale: 0.2, k: 0.8}
+  - {type: b102_curl, at: [336, 274], scale: 0.2, k: 0.8}

@@ -1,12 +1,17 @@
 id: autonomous
 kind: word
 root: nomy
-chain: 自己管理的 → 自治的；自主的
-idea: 一辆没人推的小车靠自己的齿轮转起来往前走
+chain: 没人遥控，小机器人自己在深海探路 → 自主的
+idea: 深海里一个带探照灯的小机器潜艇独自前进，海面上没有任何遥控线和人
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: cart, at: [300, 380], size: [180, 90], col: gold}
-  - {type: gear, at: [300, 330], scale: 0.8}
-  - {type: orbit, at: [300, 330], rx: 60, ry: 60, a0: 200, a1: 330, col: red}
-  - {type: motion, at: [180, 380], ang: 180, n: 3, len: 30, gap: 14}
-  - {type: arrow, pts: [[420, 250], [520, 250]], col: red, w: 5}
+  - {type: wash, pts: [[40, 80], [560, 80], [560, 520], [40, 520]], col: sky, opacity: 0.35}
+  - {type: water, y: 90, x: [40, 560], rows: 2, gap: 14}
+  - {type: box, at: [220, 260], size: [140, 70], depth: 20, faces: {front: gold}}
+  - {type: ringshape, at: [250, 295], r: 14, fill: sky}
+  - {type: cone, from: [380, 290], to: [540, 290], spread: 40, opacity: 0.25}
+  - {type: gear, at: [300, 230], scale: 0.4}
+  - {type: fish, at: [470, 420], scale: 0.6}
+  - {type: b98_coral, at: [150, 480], scale: 0.8, col: red}
+  - {type: motion, at: [190, 300], ang: 180, n: 3, len: 30}
+  - {type: b96_noentry, at: [300, 150], scale: 0.5}
+  - {type: hand, at: [300, 150], scale: 0.4, ang: 0}

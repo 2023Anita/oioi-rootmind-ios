@@ -1,9 +1,10 @@
 id: handy
 kind: word
-chain: 随手掏出小本记下点子 → 方便的；手巧的
-idea: 人从口袋里掏出小本子记，头上灯泡亮着
+chain: 一把小刀样样都能顺手用 → 方便的；手巧的
+idea: 一只手掌心托着一把展开的多功能小刀，旁边被它修好的东西亮起星星
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [250, 360], face: right, mood: happy, hands: {r: [320, 300], l: [300, 310]}, feet: {l: [228.0, 466], r: [272.0, 466]}, scarf: red}
-  - {type: book, at: [330, 300], scale: 0.4}
-  - {type: bulb, at: [260, 110], scale: 0.6}
+  - {type: hand, at: [280, 400], scale: 1.6, ang: 0, curl: 0.3}
+  - {type: b104_multitool, at: [280, 280], scale: 2.0}
+  - {type: star, at: [140, 180], r: 16, col: gold}
+  - {type: star, at: [450, 160], r: 16, col: gold}
+  - {type: b96_check, at: [480, 330], scale: 0.6}

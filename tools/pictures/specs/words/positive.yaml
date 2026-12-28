@@ -1,11 +1,9 @@
 id: positive
 kind: word
 root: pos
-chain: 被放定的 → 肯定的 → 积极的；正面的
-idea: 人把一颗红星稳稳放到台上，笑着竖起手臂，太阳高照
+chain: 被放定的 → 肯定的 → 竖大拇指 → 积极的
+idea: 一只大大的竖起大拇指的手，旁边太阳和对勾，笑脸
 items:
-  - {type: sun, at: [460, 120], scale: 0.7}
-  - {type: poly, pts: [[300, 380], [440, 380], [440, 470], [300, 470]], fill: gold, opacity: 0.4}
-  - {type: star, at: [370, 330], r: 40, col: red}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, hands: {l: [150, 220], r: [300, 330]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
+  - {type: b97_thumbsup, at: [260, 320], scale: 3.0}
+  - {type: sun, at: [450, 150], scale: 1.0}
+  - {type: b96_check, at: [450, 380], scale: 2.0}

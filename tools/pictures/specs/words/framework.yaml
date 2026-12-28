@@ -1,13 +1,17 @@
 id: framework
 kind: word
-chain: 先搭好骨架，再往里填 → 框架；体系
-idea: 由横竖杆搭成的方格骨架，里面只填了一两块砖
+chain: 先搭好钢骨架，再一块块往里填 → 框架；体系
+idea: 一栋楼只搭好了方格钢架，工人正把一块墙板塞进其中一格，其余格子空着
 items:
-  - {type: line, pts: [[120, 120], [120, 480]], w: 6}
-  - {type: line, pts: [[300, 120], [300, 480]], w: 6}
-  - {type: line, pts: [[480, 120], [480, 480]], w: 6}
-  - {type: line, pts: [[100, 120], [500, 120]], w: 6}
-  - {type: line, pts: [[100, 300], [500, 300]], w: 6}
-  - {type: line, pts: [[100, 480], [500, 480]], w: 6}
-  - {type: poly, pts: [[125, 305], [295, 305], [295, 475], [125, 475]], fill: gold}
-  - {type: poly, pts: [[305, 125], [475, 125], [475, 295], [305, 295]], fill: red, opacity: 0.4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[240, 470], [240, 120]], w: 7}
+  - {type: line, pts: [[360, 470], [360, 120]], w: 7}
+  - {type: line, pts: [[480, 470], [480, 120]], w: 7}
+  - {type: line, pts: [[240, 120], [480, 120]], w: 7}
+  - {type: line, pts: [[240, 237], [480, 237]], w: 6}
+  - {type: line, pts: [[240, 354], [480, 354]], w: 6}
+  - {type: box, at: [244, 358], size: [112, 108], depth: 0, faces: {front: gold}}
+  - {type: box, at: [364, 358], size: [112, 108], depth: 0, faces: {front: gold}}
+  - {type: box, at: [380, 250], size: [90, 80], depth: 0, faces: {front: sky}}
+  - {type: person, hip: [130, 358], face: right, mood: strain, hands: {l: [370, 270], r: [372, 300]}, feet: {l: [100, 466], r: [170, 466]}, scarf: red}
+  - {type: arrow, pts: [[300, 200], [360, 250]], col: red}

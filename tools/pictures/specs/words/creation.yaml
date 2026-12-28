@@ -1,12 +1,16 @@
 id: creation
 kind: word
 root: cre
-chain: 创造出来的东西 → 创造；创作
-idea: 画架上刚画完一幅画，旁边闪着星光
+chain: 造出来 → 师生搭梯子画出巨幅壁画 → 创造；创作
+idea: 一面巨大的墙上画着太阳、山和树，老师站在梯子上画，学生在下面涂颜色
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: easel, at: [330, 330], scale: 2.2}
-  - {type: person, name: p, hip: [130, 358], face: right, mood: calm, hands: {r: [240, 280]}, feet: {l: [104, 466], r: [156, 466]}, scarf: red}
-  - {type: brush, at: [245, 270], scale: 0.6}
-  - {type: star, at: [480, 140], r: 20, col: gold}
-  - {type: star, at: [180, 130], r: 14, col: gold}
+  - {type: box, at: [60, 70], size: [480, 330], depth: 10, faces: {front: paper}}
+  - {type: sun, at: [140, 140], scale: 0.6}
+  - {type: mountain, at: [330, 280], scale: 1.0}
+  - {type: tree, at: [470, 260], scale: 0.6}
+  - {type: ladder, at: [250, 470], scale: 1.0}
+  - {type: person, name: t, hip: [260, 260], face: left, mood: happy, scale: 0.7, hands: {l: [200, 180]}, feet: {l: [250, 330], r: [266, 320]}, scarf: red}
+  - {type: brush, at: [195, 175], scale: 0.4}
+  - {type: person, name: s, hip: [430, 410], face: left, mood: happy, scale: 0.55, hands: {l: [400, 360]}, feet: {l: [420, 466], r: [440, 466]}}
+  - {type: brush, at: [396, 356], scale: 0.3}

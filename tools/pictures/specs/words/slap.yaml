@@ -1,10 +1,10 @@
 id: slap
 kind: word
-chain: 张开手掌啪地一拍 → 掌掴；拍
-idea: 一只张开的手掌拍在水面上，水花四溅
+chain: 张开手掌啪地拍下 → 水花四溅 → 拍；掌掴
+idea: 一只张开的手从上往下猛拍水面，速度线向下，水花四面溅起
 items:
-  - {type: water, y: 400, x: [40, 560], rows: 4, col: sky}
-  - {type: hand, at: [300, 300], scale: 1.6, ang: 180, spread: 1}
-  - {type: drops, pts: [[180, 340], [420, 340], [220, 290], [390, 280], [300, 220]], scale: 0.25}
-  - {type: effort, at: [300, 380], r: 80, angles: [-170, -140, -40, -10], len: 22, col: red}
-  - {type: motion, at: [300, 150], ang: -90, n: 3, len: 30, gap: 14}
+  - {type: water, y: 420, x: [40, 560], rows: 3, col: sky}
+  - {type: hand, at: [300, 280], scale: 1.4, ang: 180, spread: 0.3}
+  - {type: motion, at: [300, 150], ang: -90, n: 3, len: 40, gap: 30}
+  - {type: drops, pts: [[200, 380], [240, 350], [360, 350], [400, 380], [170, 410], [430, 410]], col: sky, scale: 0.4}
+  - {type: effort, at: [300, 400], r: 80, angles: [-170, -140, -40, -10], len: 22, col: red}

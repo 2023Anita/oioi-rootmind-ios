@@ -1,12 +1,22 @@
 id: common
 kind: word
 root: mun
-chain: 大家共有的 → 人人都有 → 普通的；共同的
-idea: 三个人同时握着一根绳子，绳子中间一颗球
+chain: 大家共有的 → 到处都能见到 → 普通的；共同的
+idea: 电线上、屋顶上、地上到处站满一模一样的小麻雀，路人见怪不怪地走过
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: a, hip: [120, 364], face: right, mood: happy, hands: {r: [200, 330]}, feet: {l: [98, 466], r: [142, 466]}}
-  - {type: person, name: b, hip: [480, 364], face: left, mood: happy, hands: {l: [400, 330]}, feet: {l: [458, 466], r: [502, 466]}}
-  - {type: rope, pts: [[200, 330], [300, 345], [400, 330]], thick: 5}
-  - {type: ball, at: [300, 300], r: 30, col: gold}
-  - {type: person, name: p, hip: [300, 406], face: front, mood: happy, scale: 0.6, hands: {l: [280, 420], r: [320, 420]}, feet: {l: [287, 466], r: [313, 466]}, scarf: red}
+  - {type: line, pts: [[40, 150], [300, 175], [560, 150]], w: 3}
+  - {type: b98_pigeon, at: [90, 128], scale: 0.35}
+  - {type: b98_pigeon, at: [150, 138], scale: 0.35}
+  - {type: b98_pigeon, at: [220, 148], scale: 0.35}
+  - {type: b98_pigeon, at: [300, 150], scale: 0.35}
+  - {type: b98_pigeon, at: [380, 146], scale: 0.35}
+  - {type: b98_pigeon, at: [450, 138], scale: 0.35}
+  - {type: b98_pigeon, at: [520, 128], scale: 0.35}
+  - {type: house, at: [440, 468], scale: 1.0}
+  - {type: b98_pigeon, at: [410, 278], scale: 0.35}
+  - {type: b98_pigeon, at: [470, 278], scale: 0.35}
+  - {type: b98_pigeon, at: [130, 433], scale: 0.35}
+  - {type: b98_pigeon, at: [190, 438], scale: 0.35}
+  - {type: b98_pigeon, at: [540, 433], scale: 0.35}
+  - {type: person, name: p, hip: [290, 360], face: right, mood: calm, scale: 0.9, feet: {l: [270, 466], r: [310, 466]}, scarf: red}

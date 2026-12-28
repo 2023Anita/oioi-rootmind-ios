@@ -1,9 +1,10 @@
 id: transit
 kind: word
 root: it
-chain: 走过去 → 从这里运到那里 → 运输；中转
-idea: 一辆载货的马车驶过桥，红箭头向前
+chain: 小黑点从太阳面上走过去 → 凌日；运输；中转
+idea: 一个大太阳，金星小黑点沿虚线从左到右穿过日面，下面一架望远镜对着
 items:
-  - {type: bridge, at: [300, 410], scale: 2.4}
-  - {type: cart_wagon, at: [300, 290], scale: 1.4}
-  - {type: bold_arrow, pts: [[120, 160], [300, 130], [480, 160]], width: 16, col: red}
+  - {type: sun, at: [300, 230], scale: 2.6, rays: true}
+  - {type: dashes, pts: [[150, 260], [300, 220], [450, 200]], w: 3, col: red, head: 14}
+  - {type: ball, at: [230, 240], r: 16, col: ink}
+  - {type: telescope, at: [140, 460], scale: 1.0, ang: -40}

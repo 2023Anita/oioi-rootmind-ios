@@ -1,10 +1,14 @@
 id: title
 kind: word
 root: titl
-chain: 贴上的标签 → 名称；标题 → 头衔
-idea: 画框上挂着一张标签，旁边奖杯上也系着标签
+chain: 画下方的小名牌 → 作品的名称 → 标题；头衔
+idea: 墙上挂着一幅大画，画框下方钉着一块红边名牌，人伸手指着名牌
 items:
-  - {type: easel, at: [230, 330], scale: 1.4}
-  - {type: tag, at: [330, 200], ang: 20}
-  - {type: trophy, at: [450, 400]}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 160]]}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40]]}
+  - {type: poly, pts: [[230, 80], [520, 80], [520, 290], [230, 290]], fill: paper}
+  - {type: mountain, at: [375, 230], scale: 1.3}
+  - {type: sun, at: [460, 130], scale: 0.4}
+  - {type: poly, pts: [[300, 320], [450, 320], [450, 370], [300, 370]], fill: gold}
+  - {type: line, pts: [[300, 316], [450, 316], [450, 374], [300, 374], [300, 316]], col: red, w: 5}
+  - {type: line, pts: [[325, 345], [425, 345]], w: 3}
+  - {type: person, name: p, hip: [140, 370], face: right, mood: think, hands: {r: [290, 345], l: [120, 400]}, feet: {l: [120, 466], r: [160, 466]}, scarf: red}

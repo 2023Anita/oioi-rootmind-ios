@@ -1,12 +1,20 @@
 id: superintendent
 kind: word
 root: tend
-chain: 站在上面伸手照管的人 → 主管；督学
-idea: 主管站在高台上张开双臂，看着下面一排排学生
+chain: 一间间教室巡查的人 → 主管；督学
+idea: 一栋学校楼剖面有三间教室，督学拿记录板从门口走过，虚线箭头从一间巡到下一间
 items:
-  - {type: poly, pts: [[60, 300], [200, 300], [200, 470], [60, 470]], fill: gold, opacity: 0.5}
-  - {type: person, name: p, hip: [130, 203], face: right, mood: calm, scale: 0.85, hands: {l: [80, 170], r: [190, 170]}, feet: {l: [111, 296], r: [149, 296]}, scarf: red}
-  - {type: eye_small, at: [260, 140]}
-  - {type: crowd, at: [410, 400], scale: 1.6, n: 3, rows: 2}
-  - {type: line, pts: [[40, 470], [560, 470]], w: 4}
-  - {type: arrow, pts: [[220, 170], [330, 300]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[470, 40]]}
+  - {type: poly, pts: [[60, 466], [60, 200], [400, 200], [400, 466]], fill: paper}
+  - {type: line, pts: [[60, 200], [230, 110], [400, 200]], w: 5}
+  - {type: line, pts: [[173, 200], [173, 466]], w: 4}
+  - {type: line, pts: [[286, 200], [286, 466]], w: 4}
+  - {type: board, at: [116, 300], scale: 0.4}
+  - {type: board, at: [230, 300], scale: 0.4}
+  - {type: board, at: [343, 300], scale: 0.4}
+  - {type: crowd, at: [116, 430], n: 3, rows: 1, gap: 26, scale: 0.6}
+  - {type: crowd, at: [230, 430], n: 3, rows: 1, gap: 26, scale: 0.6}
+  - {type: crowd, at: [343, 430], n: 3, rows: 1, gap: 26, scale: 0.6}
+  - {type: person, name: p, hip: [480, 360], face: left, mood: think, hands: {l: [430, 320], r: [500, 380]}, feet: {l: [450, 466], r: [510, 466]}, hat: ink, scarf: red}
+  - {type: paper, at: [420, 320], scale: 0.4, lines: 4}
+  - {type: dashes, pts: [[116, 180], [230, 160], [343, 180], [450, 240]], w: 3, col: red, head: 14}

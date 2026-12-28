@@ -1,11 +1,13 @@
 id: amnesty
 kind: word
-chain: 放下武器就既往不咎 → 大赦；特赦
-idea: 人把长矛放在地上，官员递来盖章的赦免文书，两人握手
+chain: 放下武器就免罪放人 → 大赦；特赦
+idea: 一人把长矛放在地上，官员递上盖印的赦免文书，牢笼的门大开
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: spear, at: [300, 455], scale: 1.8, ang: 0}
-  - {type: b98_shield, at: [200, 440], scale: 0.6}
-  - {type: person, name: a, hip: [180, 360], face: right, mood: happy, hands: {r: [290, 300]}, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: gold}
-  - {type: person, name: p, hip: [400, 360], face: left, mood: happy, hands: {l: [296, 300], r: [450, 260]}, feet: {l: [422.0, 466], r: [378.0, 466]}, scarf: red}
-  - {type: paper, at: [470, 240], scale: 0.5, seal: true}
+  - {type: cage, at: [480, 360], scale: 1.4, open: true}
+  - {type: person, name: r, hip: [200, 360], lean: 15, face: right, mood: happy, hands: {r: [270, 330], l: [180, 420]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: spear, at: [140, 460], scale: 1.3, ang: 0}
+  - {type: b96_cross_x, at: [140, 430], scale: 0.7}
+  - {type: person, hip: [360, 360], face: left, mood: calm, hat: ink, hands: {l: [290, 320], r: [390, 410]}, feet: {l: [340, 466], r: [385, 466]}, scarf: false}
+  - {type: scroll, at: [285, 310], scale: 0.7}
+  - {type: bold_arrow, pts: [[430, 450], [540, 450]], width: 12, col: red}

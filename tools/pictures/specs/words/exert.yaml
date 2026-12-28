@@ -1,10 +1,13 @@
 id: exert
 kind: word
 root: sert
-chain: 把力气伸出来 → 用尽全力 → 施加；尽力
-idea: 人咬牙拉开一张硬弓，青筋暴起
+chain: 车陷住了 → 把全身力气都使出来推 → 施加；尽力
+idea: 一辆陷在泥坑里的车，人弓身用肩膀和双手全力往前推，周围用力闪线和汗珠
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 370], face: right, mood: strain, hands: {r: [420, 270], l: [230, 270]}, feet: {l: [260, 466], r: [340, 466]}}
-  - {type: bow, at: [420, 270], scale: 1.4, arrow: true}
-  - {type: effort, at: [300, 200], r: 50, angles: [-150, -110, -70, -30], len: 16, col: red}
+  - {type: hole, at: [380, 470], scale: 1.4}
+  - {type: b97_car, at: [400, 410], scale: 1.6}
+  - {type: person, name: p, hip: [210, 370], lean: 50, face: right, mood: strain, hands: {l: [280, 360], r: [290, 370]}, feet: {l: [120, 466], r: [200, 466]}, scarf: red}
+  - {type: effort, at: [285, 360], r: 30, angles: [-150, -110, 150], len: 16, col: red}
+  - {type: drops, pts: [[230, 250], [250, 230]], scale: 0.3}
+  - {type: bold_arrow, pts: [[260, 200], [380, 200]], width: 16, col: red}

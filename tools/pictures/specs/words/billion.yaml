@@ -1,9 +1,24 @@
 id: billion
 kind: word
 root: llion
-chain: 二 + 百万 → 百万的二次方 → 十亿
-idea: 两座高高的硬币塔，每座都堆得很高
+chain: 一千个一百万堆成金币山 → 十亿
+idea: 一座比人高得多的金币塔，一摞摞叠成金字塔，旁边的人仰头看得目瞪口呆
 items:
-  - {type: line, pts: [[80, 470], [520, 470]], w: 4}
-  - {type: coin, at: [220, 440], scale: 1.4, stack: 12}
-  - {type: coin, at: [380, 440], scale: 1.4, stack: 12}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: coin, at: [260, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [320, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [380, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [440, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [500, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [290, 400], scale: 0.7, stack: 6}
+  - {type: coin, at: [350, 400], scale: 0.7, stack: 6}
+  - {type: coin, at: [410, 400], scale: 0.7, stack: 6}
+  - {type: coin, at: [470, 400], scale: 0.7, stack: 6}
+  - {type: coin, at: [320, 334], scale: 0.7, stack: 6}
+  - {type: coin, at: [380, 334], scale: 0.7, stack: 6}
+  - {type: coin, at: [440, 334], scale: 0.7, stack: 6}
+  - {type: coin, at: [350, 268], scale: 0.7, stack: 6}
+  - {type: coin, at: [410, 268], scale: 0.7, stack: 6}
+  - {type: coin, at: [380, 202], scale: 0.7, stack: 6}
+  - {type: person, hip: [110, 380], face: right, scale: 0.7, look: -30, mood: surprise, hands: {l: [80, 330], r: [140, 330]}, feet: {l: [95, 466], r: [125, 466]}, scarf: red}
+  - {type: effort, at: [380, 140], r: 30, angles: [-150, -90, -30], len: 20, col: gold}

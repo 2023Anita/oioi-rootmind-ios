@@ -1,11 +1,13 @@
 id: employ
 kind: word
 root: plic
-chain: 折进去 → 卷进事里 → 雇用；使用
-idea: 老板在门口招手，把人领进办公室
+chain: 工厂把村里的人招进门干活 → 雇用；使用
+idea: 工厂门口老板招手，一队村民从村子方向走进工厂大门
 items:
-  - {type: door, at: [330, 190], size: [140, 280], open: 0.7}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [440, 40]]}
-  - {type: person, name: b, hip: [440, 364], face: left, mood: happy, hands: {l: [360, 280]}, feet: {l: [418, 466], r: [462, 466]}, hat: ink}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
-  - {type: bold_arrow, pts: [[190, 140], [320, 170]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [430, 380], scale: 1.6}
+  - {type: person, name: b, hip: [330, 360], face: left, mood: happy, hat: ink, hands: {l: [270, 280], r: [360, 370]}, feet: {l: [310, 466], r: [350, 466]}}
+  - {type: person, name: a, hip: [220, 370], face: right, mood: happy, scale: 0.8, hands: {r: [250, 380], l: [200, 380]}, feet: {l: [200, 466], r: [240, 466]}, scarf: red}
+  - {type: person, name: c, hip: [140, 370], face: right, scale: 0.8, hands: {r: [170, 380], l: [120, 380]}, feet: {l: [120, 466], r: [160, 466]}}
+  - {type: house, at: [60, 470], scale: 0.5}
+  - {type: bold_arrow, pts: [[120, 220], [220, 200], [320, 220]], width: 14, col: red}

@@ -1,11 +1,13 @@
 id: convenient
 kind: word
 root: ven
-chain: 一起来得正好 → 方便的
-idea: 人刚走到站台，地铁就正好开到面前
+chain: 一起来得正合适 → 出门几步就到地铁站 → 方便的
+idea: 家门口紧挨着地铁站台，学生背着书包几步就跨上刚到的列车，红勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
-  - {type: cart_wagon, at: [410, 400], scale: 1.6}
-  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, hands: {r: [290, 300]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
-  - {type: clock, at: [300, 140], scale: 0.6}
-  - {type: line, pts: [[430, 170], [451.0, 191.0], [490, 146.0]], w: 9, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [110, 468], scale: 1.1}
+  - {type: b102_train, at: [430, 400], scale: 1.4}
+  - {type: person, name: p, hip: [230, 370], face: right, mood: happy, scale: 0.8, feet: {l: [215, 466], r: [255, 456]}, scarf: red}
+  - {type: b98_backpack, at: [210, 300], scale: 0.35}
+  - {type: footprints, pts: [[160, 462], [200, 462]], n: 2, scale: 0.5}
+  - {type: b96_check, at: [430, 200], scale: 1.0}

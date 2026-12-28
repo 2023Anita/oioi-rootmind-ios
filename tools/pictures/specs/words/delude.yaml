@@ -1,12 +1,13 @@
 id: delude
 kind: word
 root: lud
-chain: 往坏处戏弄人 → 让他信了假的 → 欺骗；迷惑
-idea: 人对着镜子里的假金币伸手，镜子外面其实什么也没有
+chain: 以为前面有桥 → 其实是断崖 → 欺骗；迷惑
+idea: 红围巾的人开心地朝断崖走去，想法泡里是一座完整的桥，现实里桥只是虚线
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: mirror, at: [400, 320], scale: 1.6}
-  - {type: coin_face, at: [400, 320], scale: 0.6}
-  - {type: person, hip: [180, 380], lean: 10, face: right, mood: happy, hands: {r: [300, 320], l: [150, 420]}, feet: {l: [160, 466], r: [200, 466]}}
-  - {type: orbit, at: [230, 150], rx: 40, ry: 16, col: gold}
-  - {type: dashes, pts: [[330, 440], [470, 440]], col: red}
+  - {type: poly, pts: [[40, 380], [300, 380], [300, 560], [40, 560]], fill: gold}
+  - {type: poly, pts: [[460, 380], [560, 380], [560, 560], [460, 560]], fill: gold}
+  - {type: dashes, pts: [[300, 380], [460, 380]], w: 3}
+  - {type: person, name: p, hip: [220, 276], face: right, mood: happy, hands: {l: [190, 300], r: [270, 250]}, feet: {l: [190, 376], r: [250, 376]}, scarf: red}
+  - {type: bubble, at: [390, 160], rx: 100, ry: 60, kind: thought, tail: [270, 220], fill: paper}
+  - {type: bridge, at: [390, 175], scale: 0.7}
+  - {type: b96_cross_x, at: [380, 470], scale: 0.5}

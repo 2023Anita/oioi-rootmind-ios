@@ -1,11 +1,15 @@
 id: aptitude
 kind: word
 root: apt
-chain: 适合做某事 → 一上手就会 → 天资；才能
-idea: 小孩第一次拿画笔，画架上已经画出漂亮的山和太阳
+chain: 一看就会解，别人还在挠头 → 天资；才能
+idea: 一个孩子飞快拨好算盘、头顶冒星星，旁边的孩子对着算盘挠头
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: easel, at: [380, 370], scale: 1.4, picture: true}
-  - {type: person, name: p, hip: [200, 400], scale: 0.75, face: right, mood: happy, hands: {r: [300, 330], l: [170, 430]}, feet: {l: [186, 466], r: [214, 466]}}
-  - {type: brush, at: '@p.hand_r+[10,-14]', scale: 0.6, ang: 40}
-  - {type: star, at: [200, 180], r: 18, col: gold}
+  - {type: abacus, at: [190, 380], scale: 1.0}
+  - {type: person, hip: [110, 380], face: right, scale: 0.75, mood: happy, hands: {r: [170, 370], l: [160, 380]}, feet: {l: [95, 466], r: [125, 466]}, scarf: red}
+  - {type: star, at: [110, 220], r: 14, col: gold}
+  - {type: star, at: [150, 200], r: 10, col: gold}
+  - {type: b96_check, at: [220, 260], scale: 0.8}
+  - {type: abacus, at: [430, 380], scale: 1.0}
+  - {type: person, hip: [520, 380], face: left, scale: 0.75, mood: think, hands: {l: [500, 250], r: [470, 380]}, feet: {l: [505, 466], r: [535, 466]}, scarf: false}
+  - {type: bubble, at: [460, 200], rx: 30, ry: 24, kind: thought, tail: [500, 250]}

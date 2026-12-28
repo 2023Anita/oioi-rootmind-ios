@@ -1,11 +1,15 @@
 id: probable
 kind: word
 root: prob
-chain: 可被证明的 → 八成会这样 → 很可能的
-idea: 天上乌云压得很低，人抬头一看就撑开了伞
+chain: 八成会这样 → 大雨陡坡要滑坡 → 很可能的
+idea: 大雨浇在陡坡上，坡顶的石头已经松动，虚线箭头显示马上要滚下来
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
-  - {type: cloud, at: [300, 120], scale: 1.6, dark: true}
-  - {type: umbrella, at: [330, 230]}
-  - {type: person, name: p, hip: [300, 364], face: right, mood: think, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {r: [330, 280], l: [270, 360]}, scarf: red}
-  - {type: arrow, pts: [[500, 180], [500, 260]], col: red, w: 5}
+  - {type: cloud, at: [200, 100], scale: 1.0, dark: true, rain: true}
+  - {type: poly, pts: [[40, 200], [80, 200], [540, 470], [40, 470]], fill: gold, opacity: 0.45}
+  - {type: line, pts: [[40, 200], [80, 200], [540, 470]], w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [130, 205], r: 26}
+  - {type: stone, at: [190, 245], r: 18}
+  - {type: dashes, pts: [[160, 220], [320, 320], [470, 420]], w: 3, head: 14, col: red}
+  - {type: house, at: [500, 470], scale: 0.6}
+  - {type: effort, at: [140, 200], r: 40, angles: [-150, -90, -30], len: 12, col: red}

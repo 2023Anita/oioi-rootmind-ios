@@ -1,15 +1,14 @@
 id: administration
 kind: word
 root: min
-chain: 去当仆人办事 → 处理公共事务 → 管理；行政；政府
-idea: 柱子大楼前，红围巾的人坐在桌边给一摞文件盖章
+chain: 政府大楼里拨钱、盖章办事 → 管理；行政；政府
+idea: 插着旗的政府大楼前，官员盖章批文，钱袋沿箭头送往学校
 items:
-  - {type: temple, at: [300, 240], scale: 1.6}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 90]]}
-  - {type: poly, pts: [[200, 400], [420, 400], [420, 410], [200, 410]], fill: gold}
-  - {type: line, pts: [[220, 410], [220, 466]], w: 4}
-  - {type: line, pts: [[400, 410], [400, 466]], w: 4}
-  - {type: chair, at: [130, 410], flip: false}
-  - {type: person, name: p, hip: [136, 380], face: right, mood: calm, hands: {r: [300, 370]}, feet: {l: [194, 466], r: [210, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: stamp, at: [310, 360], scale: 0.5}
-  - {type: pile, at: [380, 390], scale: 0.3}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [200, 300], scale: 1.6}
+  - {type: flag, at: [200, 120], scale: 0.8}
+  - {type: moneybag, at: [330, 420], scale: 0.8}
+  - {type: bold_arrow, pts: [[360, 400], [440, 400]], width: 14, col: red}
+  - {type: house, at: [500, 466], scale: 0.7}
+  - {type: book, at: [500, 330], scale: 0.6}
+  - {type: stamp, at: [330, 230], scale: 0.9}

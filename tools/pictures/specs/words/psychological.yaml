@@ -1,10 +1,10 @@
 id: psychological
 kind: word
 root: log
-chain: 研究心灵的 → 心里的 → 心理的
-idea: 一个人头上绕着一团乱线和一颗心，表情紧张
+chain: 研究心灵的 → 心里下着雨 → 心理的
+idea: 一个大侧脸，脑袋里有一朵正在下雨的乌云，人外表好好的
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: person, hip: [300, 360], face: front, mood: strain, hands: {l: [260, 230], r: [340, 230]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
-  - {type: line, pts: [[230, 120], [300, 80], [360, 130], [270, 140], [330, 60]], w: 3}
-  - {type: heart, at: [400, 110], r: 18}
+  - {type: profile_head, at: [280, 330], scale: 1.8}
+  - {type: cloud, at: [260, 230], scale: 0.7, dark: true, rain: true}
+  - {type: heart, at: [380, 470], r: 22, col: sky}
+  - {type: drops, pts: [[420, 360]], scale: 0.25}

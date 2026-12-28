@@ -1,15 +1,21 @@
 id: fancy
 kind: word
-chain: 花样多、装饰满 → 花哨的；精致的
-idea: 一座屋子挂满彩旗、宝石和鲜花，房顶上闪着星星
+chain: 堆满花饰的蛋糕 → 花样多、装饰满 → 花哨的
+idea: 一个层层叠叠、插满花朵、星星、樱桃和蝴蝶结的华丽蛋糕，旁边一块素蛋糕作对比
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [300, 470], scale: 2.2}
-  - {type: flower, at: [160, 440], scale: 0.5}
-  - {type: flower, at: [440, 440], scale: 0.5}
-  - {type: gem, at: [300, 180], scale: 0.6}
-  - {type: flag, at: [200, 220], scale: 0.4}
-  - {type: flag, at: [420, 220], scale: 0.4}
-  - {type: star, at: [140, 120], r: 16, col: gold}
-  - {type: star, at: [470, 110], r: 18, col: gold}
-  - {type: rainbow, at: [300, 120], scale: 0.9}
+  - {type: box, at: [100, 410], size: [70, 60], depth: 14, faces: {front: paper, top: paper, side: paper}}
+  - {type: box, at: [250, 380], size: [220, 86], depth: 18, faces: {front: red, top: paper}}
+  - {type: box, at: [285, 300], size: [150, 72], depth: 14, faces: {front: gold, top: paper}}
+  - {type: box, at: [315, 236], size: [90, 56], depth: 10, faces: {front: sky, top: paper}}
+  - {type: flower, at: [280, 360], scale: 0.35}
+  - {type: flower, at: [360, 360], scale: 0.35}
+  - {type: flower, at: [440, 360], scale: 0.35}
+  - {type: heart, at: [330, 320], r: 12}
+  - {type: heart, at: [390, 320], r: 12}
+  - {type: ball, at: [340, 222], r: 10, col: red}
+  - {type: ball, at: [380, 222], r: 10, col: red}
+  - {type: star, at: [362, 180], r: 20, col: gold}
+  - {type: dashes, pts: [[250, 420], [290, 440], [330, 420], [370, 440], [410, 420], [450, 440]], col: gold}
+  - {type: star, at: [470, 230], r: 10, col: gold}
+  - {type: star, at: [250, 240], r: 10, col: gold}

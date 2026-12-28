@@ -1,13 +1,14 @@
 id: unveil
 kind: word
 root: vel
-chain: 揭去面纱 → 揭幕；公布
-idea: 众人拉开雕像上的红布，雕像露出来
+chain: 拉下红布露出雕像 → 揭幕；公布
+idea: 一座雕像上的红布被人用绳子拉下一半，露出雕像，下面的人群鼓掌
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 80]]}
-  - {type: poly, pts: [[230, 470], [330, 470], [320, 420], [240, 420]], fill: gold, opacity: 0.6}
-  - {type: person, name: st, hip: [280, 329], face: front, mood: calm, scale: 0.8, hands: {r: [330, 240]}, feet: {l: [262, 416], r: [298, 416]}, bend: {r_arm: 1}, head_wash: sky}
-  - {type: poly, pts: [[340, 440], [440, 430], [460, 466], [330, 468]], fill: red, opacity: 0.6}
-  - {type: dashes, pts: [[350, 220], [400, 330], [410, 420]], w: 3, head: 12, col: red}
-  - {type: person, name: p, hip: [500, 356], lean: -15, face: left, mood: happy, hands: {l: [450, 430]}, feet: {l: [478, 466], r: [522, 466]}, scarf: red}
-  - {type: crowd, at: [110, 400], n: 2, happy: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 70]]}
+  - {type: b108_statue, at: [300, 466], scale: 1.4}
+  - {type: wash, pts: [[230, 280], [370, 260], [400, 400], [380, 396], [340, 330], [250, 330]], col: red}
+  - {type: rope, pts: [[390, 390], [470, 380]], thick: 4}
+  - {type: person, name: p, hip: [490, 360], lean: -15, face: left, mood: happy, hands: {l: [470, 380], r: [476, 384]}, feet: {l: [470, 466], r: [520, 466]}, scarf: red}
+  - {type: crowd, at: [120, 430], n: 5, rows: 2, gap: 40, happy: true}
+  - {type: star, at: [180, 200], r: 14, col: gold}
+  - {type: star, at: [430, 160], r: 14, col: gold}

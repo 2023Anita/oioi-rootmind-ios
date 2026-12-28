@@ -1,15 +1,18 @@
 id: respondent
 kind: word
 root: spond
-chain: 回答的人 → 答卷人；被告
-idea: 人坐在桌前拿着笔，一格一格填写问卷
+chain: 有人发问卷来问 → 一格格打勾回答的人 → 答卷人
+idea: 调查员举着问卷提问，坐着的人在一张大问卷上逐格打勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: chair, at: [180, 420], scale: 1.0}
-  - {type: person, name: p, hip: [186, 410], face: right, mood: think, feet: {l: [244, 466], r: [260, 466]}, hands: {r: [280, 360]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: line, pts: [[240, 380], [480, 380]], w: 7, col: ink}
-  - {type: line, pts: [[256, 382], [256, 468]], w: 5, col: ink}
-  - {type: line, pts: [[464, 382], [464, 468]], w: 5, col: ink}
-  - {type: paper, at: [360, 360], scale: 0.7, ang: -80, lines: 3}
-  - {type: pen, at: [300, 340], scale: 0.5, ang: 30}
-  - {type: line, pts: [[330, 350], [340, 360], [355, 340]], w: 4, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: q, hip: [110, 350], face: right, mood: happy, hands: {r: [170, 290], l: [80, 370]}, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: bubble, at: [160, 160], rx: 60, ry: 40, kind: speech, tail: [140, 210], fill: paper, dots: [[140, 160], [160, 160], [180, 160]]}
+  - {type: chair, at: [330, 410], scale: 1.0}
+  - {type: person, name: p, hip: [330, 380], face: right, mood: think, hands: {r: [410, 330], l: [400, 340]}, feet: {l: [390, 466], r: [405, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: paper, at: [470, 300], scale: 1.4, lines: 0}
+  - {type: b96_check, at: [450, 240], scale: 0.4}
+  - {type: b96_check, at: [450, 290], scale: 0.4}
+  - {type: b96_check, at: [450, 340], scale: 0.4}
+  - {type: line, pts: [[475, 240], [520, 240]], w: 3}
+  - {type: line, pts: [[475, 290], [520, 290]], w: 3}
+  - {type: line, pts: [[475, 340], [520, 340]], w: 3}

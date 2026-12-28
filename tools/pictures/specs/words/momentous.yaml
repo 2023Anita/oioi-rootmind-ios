@@ -1,14 +1,16 @@
 id: momentous
 kind: word
 root: mov
-chain: 有推动力、有分量 → 一推改变大局 → 重大的
-idea: 一只手轻推第一块骨牌，后面一大排连同巨石都要倒
+chain: 有推动力有分量 → 那堵墙倒下改写历史 → 重大的
+idea: 一堵高砖墙中间被推倒出大缺口，砖块飞落，人们欢呼着从缺口冲过去，天上放烟花
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: hand, at: [70, 330], scale: 0.7, ang: 90}
-  - {type: domino, at: [120, 400], scale: 0.6, ang: 15}
-  - {type: domino, at: [190, 390], scale: 0.8}
-  - {type: domino, at: [270, 370], scale: 1.0}
-  - {type: domino, at: [370, 340], scale: 1.3}
-  - {type: stone, at: [490, 380], r: 80}
-  - {type: arrow, pts: [[150, 200], [450, 200]], col: red, w: 6}
+  - {type: blocks, at: [120, 470], size: [60, 40], cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0, 2], [1, 2], [0, 3], [1, 3], [0, 4], [5, 0], [6, 0], [5, 1], [6, 1], [5, 2], [6, 2], [5, 3], [6, 3], [6, 4]], cols: [paper, ink]}
+  - {type: box, at: [260, 200], size: [50, 32], depth: 10, dang: 30}
+  - {type: box, at: [360, 180], size: [50, 32], depth: 10, dang: -25}
+  - {type: box, at: [300, 430], size: [50, 32], depth: 10, dang: 10}
+  - {type: person, hip: [300, 360], lean: 10, face: right, mood: happy, scale: 0.8, hands: {r: [350, 280], l: [250, 280]}, feet: {l: [276, 420], r: [330, 426]}, scarf: red}
+  - {type: bold_arrow, pts: [[200, 140], [300, 120], [400, 140]], width: 16, col: red}
+  - {type: star, at: [100, 80], r: 18, sparkle: true}
+  - {type: star, at: [300, 60], r: 22, col: red, sparkle: true}
+  - {type: star, at: [500, 80], r: 18, sparkle: true}

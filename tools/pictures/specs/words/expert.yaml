@@ -1,12 +1,16 @@
 id: expert
 kind: word
-chain: 这件事最懂的人 → 专家；熟练的
-idea: 戴眼镜的专家指着睡眠表，大家认真听
+chain: 墙上挂满证书、大家都来请教他 → 专家
+idea: 白胡子的人站在挂满证书的墙前，指着一张图表讲解，台下几个人举手提问
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: board, at: [400, 230], scale: 1.2}
-  - {type: moon, at: [360, 210], scale: 0.4}
-  - {type: clock, at: [440, 220], scale: 0.4}
-  - {type: person, name: e, hip: [200, 356], face: right, mood: happy, hands: {r: [320, 230]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red, hat: sky}
-  - {type: star, at: [200, 120], r: 22}
-  - {type: crowd, at: [430, 420], scale: 0.9, n: 2}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper, at: [110, 120], scale: 0.5, lines: 2, seal: true}
+  - {type: paper, at: [190, 120], scale: 0.5, lines: 2, seal: true}
+  - {type: paper, at: [270, 120], scale: 0.5, lines: 2, seal: true}
+  - {type: paper, at: [150, 200], scale: 0.5, lines: 2, seal: true}
+  - {type: paper, at: [230, 200], scale: 0.5, lines: 2, seal: true}
+  - {type: person, name: e, hip: [200, 370], face: right, mood: happy, beard: true, hands: {r: [300, 280], l: [180, 380]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: b96_graph, at: [370, 250], scale: 0.8, kind: up}
+  - {type: crowd, at: [450, 450], n: 3, gap: 50}
+  - {type: hand, at: [410, 360], scale: 0.4, ang: 0}
+  - {type: hand, at: [500, 350], scale: 0.4, ang: 0}

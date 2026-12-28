@@ -1,13 +1,15 @@
 id: homemade
 kind: word
-chain: 在自家厨房亲手做的 → 自制的
-idea: 人从家里的烤炉取出刚烤好的面包，桌上还有一罐自制果酱
+chain: 在自家厨房亲手做 → 自制的
+idea: 一个大房子轮廓里，人在厨房桌上揉面团，桌上摆着自家装的果酱罐和刚烤的面包
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: line, pts: [[60, 470], [60, 150], [540, 150], [540, 470]], w: 4, smooth: false}
-  - {type: poly, pts: [[380, 300], [520, 300], [520, 466], [380, 466]], fill: ink, opacity: 0.3}
-  - {type: fire, at: [450, 420], scale: 0.4, logs: false}
-  - {type: person, name: p, hip: [260, 360], face: right, mood: happy, hands: {r: [350, 330], l: [342, 338]}, feet: {l: [238.0, 466], r: [282.0, 466]}, scarf: red}
-  - {type: bread, at: [330, 320], scale: 0.6}
-  - {type: b98_jar, at: [130, 420], scale: 0.8}
-  - {type: line, pts: [[300, 280], [290, 250], [305, 220]], w: 3, col: sky}
+  - {type: line, pts: [[60, 220], [300, 70], [540, 220]], w: 7, smooth: false}
+  - {type: line, pts: [[90, 210], [90, 470], [510, 470], [510, 210]], w: 6, smooth: false}
+  - {type: line, pts: [[230, 360], [480, 360]], w: 6}
+  - {type: line, pts: [[250, 360], [250, 468]], w: 5}
+  - {type: line, pts: [[460, 360], [460, 468]], w: 5}
+  - {type: person, hip: [160, 358], face: right, mood: happy, hands: {r: [280, 340], l: [270, 346]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: ball, at: [285, 340], r: 22, col: gold}
+  - {type: b98_jar, at: [360, 326], scale: 0.4}
+  - {type: bread, at: [430, 340], scale: 0.4}
+  - {type: heart, at: [300, 170], r: 18}

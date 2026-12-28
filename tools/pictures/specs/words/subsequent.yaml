@@ -1,11 +1,16 @@
 id: subsequent
 kind: word
 root: sequ
-chain: 跟在后面来的 → 随后的
-idea: 闪电先劈下来，紧接着雷声的声波跟着传开
+chain: 先发洪水 → 随后闹饥荒 → 随后的
+idea: 左半：房子被洪水淹；右半：空碗前瘦弱的人发愁，中间粗箭头表示先后
 items:
-  - {type: cloud, at: [200, 130], scale: 1.2, dark: true}
-  - {type: bolt, at: [200, 270]}
-  - {type: sound, at: [330, 200], ang: 0, span: 60, n: 4}
-  - {type: bold_arrow, pts: [[240, 420], [420, 420]], width: 16, col: red}
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: water, y: 380, x: [40, 260], rows: 3, gap: 18, col: sky}
+  - {type: house, at: [140, 380], scale: 0.9}
+  - {type: cloud, at: [140, 110], scale: 1.0, dark: true, rain: true}
+  - {type: bold_arrow, pts: [[260, 250], [340, 250]], width: 22, col: red}
+  - {type: ground, y: 470, x: [330, 560], shadows: [[460, 50]]}
+  - {type: person, name: p, hip: [450, 370], face: front, mood: sad, scale: 0.9, hands: {l: [410, 420], r: [490, 420]}, feet: {l: [430, 466], r: [470, 466]}}
+  - {type: bowl, at: [460, 440], scale: 0.7, food: false}
+  - {type: bread, at: [520, 150], scale: 0.6, broken: true}
+  - {type: line, pts: [[490, 110], [550, 190]], col: red, w: 5}
+  - {type: line, pts: [[550, 110], [490, 190]], col: red, w: 5}

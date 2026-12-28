@@ -1,11 +1,15 @@
 id: effectively
 kind: word
 root: fac
-chain: 做出结果地 → 真管用 → 有效地；实际上
-idea: 大雨里，人撑着伞，伞下身上一点没湿，打勾
+chain: 一锤下去钉子就进到底 → 真管用 → 有效地
+idea: 锤子一挥，钉子一下钉到底，旁边几根歪掉的钉子对比，上方对勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: cloud, at: [300, 90], scale: 1.6, rain: true}
-  - {type: person, hip: [300, 360], face: right, mood: happy, hands: {r: [320, 290], l: [300, 330]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
-  - {type: umbrella, at: [320, 200], scale: 1.6}
-  - {type: line, pts: [[450.0, 330], [472.0, 356.0], [516.0, 296.0]], w: 8, col: red, smooth: false}
+  - {type: poly, pts: [[60, 400], [540, 400], [540, 480], [60, 480]], fill: gold}
+  - {type: nail, at: [150, 370], scale: 0.6, ang: 40}
+  - {type: nail, at: [210, 375], scale: 0.6, ang: -35}
+  - {type: b96_cross_x, at: [180, 300], scale: 0.4}
+  - {type: hammer, at: [400, 260], scale: 1.2, ang: -20}
+  - {type: ringshape, at: [400, 400], r: 12, k: 1.0, fill: ink, opacity: 0.7}
+  - {type: effort, at: [400, 395], r: 30, angles: [-160, -120, -60, -20], len: 14, col: red}
+  - {type: b96_check, at: [480, 150], scale: 0.8}
+  - {type: motion, at: [380, 200], ang: -110, n: 3, len: 30, gap: 14}

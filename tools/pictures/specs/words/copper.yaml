@@ -1,9 +1,15 @@
 id: copper
 kind: word
-chain: 红亮亮的金属 → 打成锅、铜线和钱币 → 铜
-idea: 一口红铜锅、一卷铜线和一摞铜钱摆在一起
+chain: 红亮亮的金属 → 打成锅、电线和钱币 → 铜
+idea: 镐头敲下一块红铜矿石，红箭头指向用它做成的一卷铜线、一口铜锅和几枚铜币
 items:
-  - {type: pot, at: [200, 320], scale: 1.6, col: red}
-  - {type: spool, at: [420, 300], scale: 1.1}
-  - {type: coin, at: [400, 450], scale: 0.9, stack: 3}
-  - {type: line, pts: [[60, 470], [540, 470]], w: 4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: stone, at: [120, 420], r: 50}
+  - {type: poly, pts: [[100, 400], [130, 390], [140, 420], [110, 430]], fill: red}
+  - {type: pickaxe, at: [150, 300], scale: 0.8, ang: -30}
+  - {type: bold_arrow, pts: [[200, 360], [250, 350], [290, 340]], width: 18, col: red}
+  - {type: spool, at: [360, 220], scale: 0.9, col: red}
+  - {type: b98_kettle, at: [480, 260], scale: 0.9, col: red}
+  - {type: coin, at: [380, 420], scale: 0.7, col: red}
+  - {type: coin, at: [460, 440], scale: 0.6, col: red}
+  - {type: coin, at: [520, 420], scale: 0.6, col: red}

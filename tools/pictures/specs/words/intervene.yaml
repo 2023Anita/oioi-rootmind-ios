@@ -1,12 +1,13 @@
 id: intervene
 kind: word
 root: ven
-chain: 来到中间 → 插手 → 干预；介入
-idea: 一只手从上面伸下来，压住正在上涨的价格箭头
+chain: 来到中间 → 物价往上冲被伸手按住 → 干预
+idea: 价格曲线箭头一路往上冲，一只大手从上方伸进来把它按住，曲线转平
 items:
-  - {type: poly, pts: [[100, 470], [180, 470], [180, 380], [100, 380]], fill: gold, opacity: 0.5}
-  - {type: poly, pts: [[220, 470], [300, 470], [300, 300], [220, 300]], fill: gold, opacity: 0.5}
-  - {type: poly, pts: [[340, 470], [420, 470], [420, 220], [340, 220]], fill: red, opacity: 0.5}
-  - {type: hand, at: [380, 140], ang: 180}
-  - {type: arrow, pts: [[380, 200], [380, 240]], col: ink, w: 5}
-  - {type: line, pts: [[60, 470], [540, 470]], w: 4}
+  - {type: line, pts: [[80, 500], [80, 120]], w: 5}
+  - {type: line, pts: [[80, 500], [540, 500]], w: 5}
+  - {type: line, pts: [[100, 470], [180, 440], [260, 380], [320, 300]], w: 7, col: red}
+  - {type: line, pts: [[320, 300], [400, 296], [500, 300]], w: 7, col: red}
+  - {type: dashes, pts: [[320, 300], [380, 200], [420, 130]], w: 4, col: red}
+  - {type: tag, at: [130, 160], scale: 0.9}
+  - {type: hand, at: [350, 230], scale: 1.4, ang: 180, sleeve: true}

@@ -1,11 +1,15 @@
 id: invade
 kind: word
 root: vad
-chain: 走进去 → 侵入；侵略
-idea: 外来的藤蔓爬进一片树林，把小树缠住
+chain: 走进去 → 越过篱笆闯进别人的地 → 侵入；侵略
+idea: 一队持矛士兵踩倒边界篱笆，大步闯进有房子的村子，红箭头向里
 items:
-  - {type: tree, at: [330, 400], scale: 1.1}
-  - {type: tree, at: [470, 400], scale: 0.9}
-  - {type: thread, pts: [[60, 460], [150, 420], [220, 440], [300, 380], [330, 300], [360, 340]], col: red}
-  - {type: bold_arrow, pts: [[80, 300], [220, 330]], width: 20, col: red}
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: fence, at: [300, 450], scale: 0.9, n: 4, gap: 26}
+  - {type: line, pts: [[300, 300], [300, 480]], w: 3, col: red}
+  - {type: house, at: [470, 470], scale: 0.8}
+  - {type: person, name: a, hip: [130, 380], lean: 12, face: right, mood: angry, scale: 0.8, hands: {r: [170, 330]}, feet: {l: [104, 466], r: [160, 466]}, hat: ink}
+  - {type: spear, at: [175, 320], scale: 0.9, ang: -20}
+  - {type: person, name: b, hip: [250, 380], lean: 12, face: right, mood: angry, scale: 0.8, hands: {r: [300, 330]}, feet: {l: [224, 466], r: [290, 466]}, hat: ink}
+  - {type: spear, at: [300, 320], scale: 0.9, ang: -20}
+  - {type: bold_arrow, pts: [[140, 200], [300, 190], [430, 230]], width: 22, col: red}

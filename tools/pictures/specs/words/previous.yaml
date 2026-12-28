@@ -1,10 +1,15 @@
 id: previous
 kind: word
 root: vi
-chain: 走在前面那段路上的 → 先前的
-idea: 人沿路往前走，身后那段走过的路涂成红色
+chain: 走在前面那段路上的 → 上一格 → 先前的
+idea: 墙上三格画：种子、小苗、大树；人站在大树那格前，回头指着上一格小苗，红色回头箭头
 items:
-  - {type: path, near: [140, 460, 555], far: [310, 190]}
-  - {type: line, pts: [[300, 545], [306, 400]], w: 10, col: red}
-  - {type: person, name: p, hip: [310, 312], face: back, mood: calm, scale: 0.6, feet: {l: [297, 376], r: [323, 376]}, scarf: red}
-  - {type: arrow, pts: [[200, 470], [170, 530]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 120], [200, 120], [200, 260], [60, 260], [60, 120]], w: 4}
+  - {type: line, pts: [[230, 120], [370, 120], [370, 260], [230, 260], [230, 120]], w: 5, col: red}
+  - {type: line, pts: [[400, 120], [540, 120], [540, 260], [400, 260], [400, 120]], w: 4}
+  - {type: sprout, at: [130, 240], scale: 0.6, stage: 0, seed: true}
+  - {type: sprout, at: [300, 245], scale: 0.9, stage: 2}
+  - {type: tree, at: [470, 200], scale: 0.6}
+  - {type: person, name: p, hip: [470, 380], face: left, mood: think, hands: {l: [330, 290], r: [500, 400]}, feet: {l: [440, 466], r: [500, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[470, 90], [400, 60], [320, 90]], width: 16, col: red}

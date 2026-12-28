@@ -1,11 +1,13 @@
 id: initiate
 kind: word
 root: it
-chain: 让它走进去 → 开个头 → 发起；开始
-idea: 手按下机器上的开关，齿轮开始转动，冒出第一股烟
+chain: 让它走起来 → 剪断彩带，事情开了头 → 发起；开始
+idea: 一个人拿大剪刀剪断门前的红彩带，彩带断开，门打开，身后人们准备跟着走进去
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: lever, at: [330, 360], scale: 1.6}
-  - {type: hand, at: [330, 190], scale: 0.9, ang: 180}
-  - {type: bold_arrow, pts: [[420, 200], [470, 260]], width: 12, col: red}
-  - {type: cloud, at: [470, 170], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [380, 170], size: [140, 300], open: 0.6}
+  - {type: b98_ribbon, at: [330, 330], scale: 2.0, cut: true}
+  - {type: person, hip: [200, 358], face: right, mood: happy, hands: {r: [310, 320], l: [300, 330]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: scissors, at: [320, 320], scale: 0.6}
+  - {type: crowd, at: [80, 440], n: 2, rows: 1, gap: 50}
+  - {type: bold_arrow, pts: [[160, 140], [380, 140]], width: 12, col: red}

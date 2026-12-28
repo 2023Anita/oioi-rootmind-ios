@@ -1,13 +1,18 @@
 id: hypothesis
 kind: word
 root: thes
-chain: 放在下面的设想 → 假说
-idea: 人头上的思想气泡里一个球被放在底座上，他正准备拿蜜蜂花朵做实验
+chain: 先放下一个设想 → 再做实验验证 → 假说
+idea: 科学家头上想法泡里画着蜜蜂和一张人脸、中间虚线相连，面前桌上摆着实验烧瓶和放大镜
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
-  - {type: person, name: p, hip: [170, 356], face: right, mood: think, hands: {r: [200, 250]}, feet: {l: [148, 466], r: [192, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: bubble, at: [380, 170], rx: 120, ry: 90, kind: thought, tail: [230, 230], fill: gold}
-  - {type: line, pts: [[320, 210], [440, 210]], w: 5}
-  - {type: ball, at: [380, 175], r: 30, col: gold}
-  - {type: arrow, pts: [[380, 300], [380, 225]], col: red, w: 5}
-  - {type: flower, at: [420, 420], scale: 0.9}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [150, 358], face: right, mood: think, hands: {r: [210, 300], l: [130, 410]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: bubble, at: [330, 150], rx: 130, ry: 80, kind: thought, tail: [180, 220]}
+  - {type: b97_bug, at: [260, 150], scale: 0.4, ang: 90}
+  - {type: ringshape, at: [400, 150], r: 34, fill: gold, opacity: 0.3}
+  - {type: ball, at: [390, 142], r: 4, col: ink}
+  - {type: ball, at: [410, 142], r: 4, col: ink}
+  - {type: dashes, pts: [[290, 150], [360, 150]], col: red}
+  - {type: line, pts: [[260, 380], [520, 380]], w: 6}
+  - {type: line, pts: [[390, 380], [390, 468]], w: 5}
+  - {type: b98_flask, at: [320, 340], scale: 0.6}
+  - {type: magnifier, at: [450, 350], scale: 0.5}

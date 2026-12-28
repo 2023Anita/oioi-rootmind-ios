@@ -1,9 +1,12 @@
 id: fitness
 kind: word
-chain: 游泳锻炼，身体更强健 → 健康；健身；适合
-idea: 一个人在泳池里自由泳，旁边有心形和向上的箭头
+chain: 跑步举哑铃，练出好身体 → 健康；健身
+idea: 一个人在跑步，同时双手举着哑铃，满头大汗，旁边一颗红心和向上箭头
 items:
-  - {type: water, y: 300, x: [40, 560], rows: 5, col: sky}
-  - {type: person, name: p, hip: [260, 310], lean: 90, face: right, mood: happy, hands: {r: [360, 250], l: [200, 330]}, feet: {l: [150, 320], r: [160, 300]}, scarf: red}
-  - {type: heart, at: [460, 140], r: 30}
-  - {type: bold_arrow, pts: [[540, 220], [540, 100]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [280, 340], lean: 12, face: right, mood: strain, hands: {l: [200, 220], r: [370, 210]}, feet: {l: [210, 466], r: [360, 420]}, scarf: red}
+  - {type: barbell, at: [285, 205], scale: 1.0}
+  - {type: motion, at: [160, 340], ang: 180, n: 3, len: 40, gap: 16}
+  - {type: drop, at: [340, 150], scale: 0.25, col: sky}
+  - {type: heart, at: [470, 280], r: 26}
+  - {type: bold_arrow, pts: [[520, 380], [520, 240]], width: 14, col: red}

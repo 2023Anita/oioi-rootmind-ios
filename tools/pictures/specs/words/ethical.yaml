@@ -1,11 +1,15 @@
 id: ethical
 kind: word
 root: ethic
-chain: 合乎风俗品性的 → 做得对得起良心 → 道德的
-idea: 人在地上捡到钱包，交还给失主，打勾
+chain: 捡到钱包 → 不揣兜里，交还失主 → 道德的
+idea: 红围巾的人把捡到的钱包双手递还给失主，脚边一个想揣兜的虚影被打叉，头上一圈金光
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: person, hip: [200, 360], face: right, mood: happy, hands: {l: [270, 320], r: [280, 330]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
-  - {type: moneybag, at: [300, 310], scale: 0.6}
-  - {type: person, hip: [400, 360], face: left, mood: happy, hands: {l: [330, 320], r: [430, 400]}, feet: {l: [370, 466], r: [430, 466]}}
-  - {type: line, pts: [[270.0, 150], [292.0, 176.0], [336.0, 116.0]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: happy, hands: {r: [290, 300], l: [280, 310]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: moneybag, at: [305, 290], scale: 0.5}
+  - {type: person, name: q, hip: [430, 360], face: left, mood: surprise, hands: {l: [330, 300], r: [460, 370]}, feet: {l: [410, 466], r: [450, 466]}}
+  - {type: ringshape, at: [200, 225], r: 38, k: 0.5, fill: gold, opacity: 0.3}
+  - {type: bubble, at: [90, 150], rx: 55, ry: 40, kind: thought, tail: [160, 220], fill: paper}
+  - {type: hand, at: [90, 155], scale: 0.4, ang: 180, curl: 0.6}
+  - {type: b96_cross_x, at: [90, 150], scale: 0.5}
+  - {type: b96_check, at: [330, 170], scale: 0.7}

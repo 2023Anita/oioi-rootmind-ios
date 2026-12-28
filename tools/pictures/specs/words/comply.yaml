@@ -1,11 +1,13 @@
 id: comply
 kind: word
 root: plic
-chain: 叠合一致 → 照着办 → 遵守；遵从
-idea: 一张纸对折后边对边严丝合缝，旁边一枚印章
+chain: 叠合一致 → 照规定把烟压到红线下 → 遵守
+idea: 工厂烟囱冒出的烟被压到一条红色限高虚线以下，墙上贴着规定条文，检查员打红勾
 items:
-  - {type: poly, pts: [[154, 146], [280, 146], [280, 454], [154, 454]], fill: gold, opacity: 0.25}
-  - {type: poly, pts: [[280, 146], [280, 454], [336, 426], [344, 118]], fill: gold, opacity: 0.45}
-  - {type: dashes, pts: [[280, 135], [280, 465]], w: 3, col: red}
-  - {type: arrow, pts: [[400, 200], [320, 180]], col: red, w: 5}
-  - {type: stamp, at: [460, 380], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [260, 380], scale: 1.4}
+  - {type: cloud, at: [330, 230], scale: 0.5}
+  - {type: dashes, pts: [[60, 180], [540, 180]], w: 4, col: red}
+  - {type: tablet, at: [80, 110], scale: 0.6}
+  - {type: person, name: p, hip: [480, 370], face: left, mood: happy, scale: 0.8, hat: sky, hands: {l: [430, 330]}, feet: {l: [465, 466], r: [495, 466]}, scarf: red}
+  - {type: b96_check, at: [480, 220], scale: 0.9}

@@ -1,13 +1,13 @@
 id: peculiar
 kind: word
-chain: 鸭嘴、海狸尾，还下蛋 → 怎么看都怪 → 奇怪的；特有的
-idea: 一只长着鸭嘴、扁尾巴的怪动物趴着，身旁放着一颗蛋，人歪头看
+chain: 一窝圆蛋里有颗方蛋 → 怎么看都怪 → 奇怪的
+idea: 草窝里一排圆鸡蛋中间有一颗方方的蛋，人惊讶地挠头
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[150, 420], [180, 370], [280, 360], [350, 380], [360, 430], [170, 440]], fill: gold}
-  - {type: poly, pts: [[350, 390], [420, 380], [430, 405], [355, 415]], fill: ink}
-  - {type: poly, pts: [[60, 420], [150, 410], [160, 440], [60, 450]], fill: ink}
-  - {type: ball, at: [330, 390], r: 4, col: ink}
-  - {type: egg, at: [470, 440], scale: 0.4}
-  - {type: person, name: p, hip: [250, 200], scale: 0.7, face: right, look: 25, mood: think, hands: {r: [280, 160], l: [230, 210]}, feet: {l: [235, 275], r: [265, 275]}, scarf: red}
-  - {type: bubble, at: [380, 100], rx: 40, ry: 28, kind: thought, tail: [300, 140]}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40]]}
+  - {type: grass, at: [370, 460], n: 12, gap: 20, h: 30}
+  - {type: poly, pts: [[296, 420], [293, 437], [283, 449], [270, 454], [257, 449], [247, 437], [244, 420], [247, 403], [257, 391], [270, 386], [283, 391], [293, 403]], fill: paper, opacity: 1}
+  - {type: poly, pts: [[486, 420], [483, 437], [473, 449], [460, 454], [447, 449], [437, 437], [434, 420], [437, 403], [447, 391], [460, 386], [473, 391], [483, 403]], fill: paper, opacity: 1}
+  - {type: poly, pts: [[544, 425], [541, 440], [532, 452], [520, 456], [508, 452], [499, 440], [496, 425], [499, 410], [508, 398], [520, 394], [532, 398], [541, 410]], fill: paper, opacity: 1}
+  - {type: box, at: [335, 360], size: [60, 60], depth: 14, faces: {front: paper}}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: surprise, hands: {r: [150, 220], l: [100, 370]}, feet: {l: [100, 466], r: [160, 466]}, scarf: red}
+  - {type: effort, at: [370, 380], r: 70, angles: [-150, -90, -30], len: 16, col: red}

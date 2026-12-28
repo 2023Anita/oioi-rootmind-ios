@@ -1,12 +1,14 @@
 id: apathetic
 kind: word
 root: path
-chain: 没有感情 → 什么都无所谓 → 冷漠的
-idea: 旁边有人摔倒喊救命，坐着的人面无表情盯着别处
+chain: 别人在投票，他背过身打哈欠 → 无感情 → 冷漠的
+idea: 投票箱前大家排队投票，一个年轻人背对着投票箱打哈欠走开
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: chair, at: [160, 410], scale: 1.0}
-  - {type: person, hip: [166, 380], face: left, mood: calm, hands: {r: [210, 380], l: [200, 390]}, feet: {l: [100, 466], r: [86, 466]}, bend: {l_leg: 1, r_leg: 1}}
-  - {type: person, hip: [430, 448], lean: 90, face: right, mood: shout, hands: {r: [480, 380], l: [400, 420]}, feet: {l: [330, 466], r: [340, 464]}}
-  - {type: sound, at: [490, 380], ang: -60, n: 3, r0: 14, step: 12, col: red}
-  - {type: thermometer, at: [300, 200], scale: 0.7, level: 0.05}
+  - {type: ballot, at: [170, 410], scale: 1.2}
+  - {type: person, hip: [270, 370], face: left, scale: 0.85, mood: calm, hands: {l: [200, 350]}, feet: {l: [255, 466], r: [290, 466]}, scarf: false}
+  - {type: paper, at: [195, 340], scale: 0.25, lines: 1}
+  - {type: person, name: y, hip: [450, 360], face: right, mood: sleep, hands: {l: [480, 240], r: [500, 400]}, feet: {l: [430, 466], r: [470, 466]}, scarf: red}
+  - {type: bubble, at: [520, 160], rx: 34, ry: 24, kind: thought, tail: [480, 220]}
+  - {type: b96_cross_x, at: [520, 160], scale: 0.5}
+  - {type: dashes, pts: [[400, 440], [540, 440]], col: ink, w: 3, head: true}

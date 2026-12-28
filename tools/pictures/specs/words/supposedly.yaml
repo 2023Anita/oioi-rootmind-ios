@@ -1,14 +1,17 @@
 id: supposedly
 kind: word
 root: pos
-chain: 放在下面当前提 → 先这么认定 → 据说；按理
-idea: 一人凑到另一人耳边悄悄说，地上一块垫石托着一块木板
+chain: 广告说手机防水 → 一泡水就坏了 → 据说；按理
+idea: 喇叭里吹嘘手机能泡水；旁边真把手机泡进水盆，冒火花，人吃惊
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [380, 40]]}
-  - {type: person, name: a, hip: [200, 364], face: right, mood: happy, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [262, 230], l: [170, 360]}}
-  - {type: person, name: b, hip: [370, 364], face: left, mood: think, feet: {l: [352.0, 466], r: [388.0, 466]}, hands: {l: [330, 350], r: [400, 350]}, scarf: red}
-  - {type: sound, at: [256, 226], ang: 0, span: 50, n: 2}
-  - {type: bubble, at: [450, 130], rx: 70, ry: 44, kind: thought, fill: paper, tail: [410, 190], dots: [[430, 130], [450, 130], [470, 130]]}
-  - {type: stone, at: [470, 448], r: 18, col: gold}
-  - {type: line, pts: [[420, 426], [530, 426]], w: 8, col: ink}
-  - {type: arrow, pts: [[470, 520], [470, 470]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[430, 70]]}
+  - {type: megaphone, at: [100, 150], scale: 1.2}
+  - {type: bubble, at: [260, 130], rx: 100, ry: 64, kind: speech, tail: [150, 150], fill: paper}
+  - {type: b98_phone, at: [240, 140], scale: 0.6}
+  - {type: drops, pts: [[290, 110], [310, 150]], scale: 0.25}
+  - {type: line, pts: [[320, 100], [335, 120], [360, 85]], col: red, w: 5}
+  - {type: bowl, at: [400, 430], scale: 1.4, food: false, col: sky}
+  - {type: b98_phone, at: [400, 400], scale: 0.6, ang: 20}
+  - {type: bolt, at: [440, 330], scale: 0.6}
+  - {type: bolt, at: [360, 330], scale: 0.5}
+  - {type: person, name: p, hip: [180, 370], face: right, mood: surprise, hands: {r: [240, 300], l: [150, 300]}, feet: {l: [160, 466], r: [200, 466]}, scarf: red}

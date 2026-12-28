@@ -1,11 +1,13 @@
 id: metaphor
 kind: word
-chain: 把时间说成一条河 → 拿一样比另一样 → 隐喻
-idea: 一条河弯弯流过，河面上漂着一只钟，岸边的人若有所思
+chain: 把时间写成一条河 → 拿一样比另一样 → 隐喻
+idea: 诗人提笔写字，旁边的想象里时钟漂在一条蜿蜒的河上流走
 items:
-  - {type: river, from: [80, 100], to: [520, 500], w0: 40, w1: 110, bend: 60}
-  - {type: clock, at: [320, 320], scale: 0.8}
-  - {type: ground, y: 480, x: [40, 300]}
-  - {type: person, name: p, hip: [120, 370], face: right, mood: think, hands: {r: [150, 250], l: [90, 380]}, feet: {l: [90, 476], r: [150, 476]}, scarf: red}
-  - {type: bubble, at: [180, 120], rx: 60, ry: 36, kind: thought, tail: [150, 200], fill: sky}
-  - {type: hourglass, at: [180, 120], scale: 0.35}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [140, 380], face: right, mood: think, scale: 0.9, hands: {r: [220, 340]}, feet: {l: [120, 466], r: [160, 466]}, scarf: red}
+  - {type: pen, at: [228, 330], scale: 0.5, ang: 30}
+  - {type: paper, at: [240, 400], scale: 0.6}
+  - {type: bubble, at: [390, 220], rx: 160, ry: 130, kind: thought, tail: [220, 310], fill: paper}
+  - {type: river, from: [270, 140], to: [520, 300], w0: 18, w1: 40, bend: 60}
+  - {type: clock, at: [380, 210], scale: 0.5, time: [2, 0]}
+  - {type: motion, at: [330, 190], ang: 200, n: 3, len: 20, gap: 10}

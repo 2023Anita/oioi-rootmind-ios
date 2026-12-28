@@ -1,11 +1,13 @@
 id: retort
 kind: word
 root: tort
-chain: 把话扭回去 → 立刻顶回来 → 反驳
-idea: 对方的话（箭头）刚到，就被拧个弯原路射回去
+chain: 一句话丢过来 → 立刻更大声顶回去 → 反驳
+idea: 左边的人说了一句小气泡，右边的人怒指回去，冒出一个更大的带闪电的气泡，红色掉头箭头
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [110, 380], face: right, mood: shout, feet: {l: [90, 466], r: [130, 466]}}
-  - {type: person, hip: [490, 380], face: left, mood: angry, hands: {r: [400, 300], l: [520, 420]}, feet: {l: [470, 466], r: [510, 466]}}
-  - {type: bubble, at: [230, 160], rx: 60, ry: 40, kind: speech, tail: [150, 230], fill: gold, dots: [[210, 160], [230, 160], [250, 160]]}
-  - {type: bold_arrow, pts: [[180, 260], [380, 260], [420, 320], [380, 360], [200, 360]], width: 14, col: red}
+  - {type: person, name: a, hip: [120, 360], face: right, mood: calm, hands: {r: [180, 330], l: [90, 380]}, feet: {l: [100, 466], r: [140, 466]}}
+  - {type: bubble, at: [190, 200], rx: 50, ry: 34, kind: speech, tail: [150, 240], fill: paper, dots: [[175, 200], [205, 200]]}
+  - {type: person, name: b, hip: [460, 360], face: left, mood: shout, hands: {l: [380, 290], r: [500, 380]}, feet: {l: [440, 466], r: [480, 466]}, scarf: red}
+  - {type: bubble, at: [380, 150], rx: 100, ry: 64, kind: speech, tail: [430, 230], fill: red}
+  - {type: bolt, at: [380, 150], scale: 0.6, col: gold}
+  - {type: bold_arrow, pts: [[260, 230], [300, 300], [260, 330], [210, 320]], width: 18, col: red}

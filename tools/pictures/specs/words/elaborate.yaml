@@ -1,12 +1,18 @@
 id: elaborate
 kind: word
 root: labor
-chain: 费力做出来 → 一笔一笔精心做 → 精心制作的；详述
-idea: 人用细笔在画布上一点点描出一座细节繁多的城堡
+chain: 一刀一刀刻满繁复花纹 → 精心制作的；详述
+idea: 一面墙上刻满了花朵、鸟和星形的精细花纹，工匠拿凿子还在细细雕刻一角
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 45]]}
-  - {type: easel, at: [380, 320], scale: 2.6}
-  - {type: castle, at: [380, 280], scale: 0.9}
-  - {type: person, hip: [160, 360], face: right, mood: think, hands: {r: [290, 280], l: [130, 400]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red, lean: 10}
-  - {type: brush, at: [300, 260], scale: 0.8, ang: 60}
-  - {type: star, at: [520, 140], r: 14, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[200, 80], [540, 80], [540, 470], [200, 470]], fill: gold}
+  - {type: poly, pts: [[220, 100], [520, 100], [520, 450], [220, 450]], w: 3}
+  - {type: flower, at: [280, 200], scale: 0.5}
+  - {type: flower, at: [460, 200], scale: 0.5}
+  - {type: bird, at: [370, 160], scale: 0.6}
+  - {type: star, at: [370, 280], r: 30, col: red}
+  - {type: flower, at: [280, 380], scale: 0.5}
+  - {type: orbit, at: [370, 280], rx: 110, ry: 70, a0: 0, a1: 0}
+  - {type: person, name: p, hip: [110, 360], face: right, mood: think, hands: {r: [440, 380], l: [180, 360]}, feet: {l: [80, 466], r: [140, 466]}, scarf: red}
+  - {type: nail, at: [200, 365], scale: 0.4, ang: 90}
+  - {type: hammer, at: [170, 330], scale: 0.4}

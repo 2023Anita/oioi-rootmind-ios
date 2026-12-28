@@ -1,17 +1,13 @@
 id: evolutionary
 kind: word
 root: volv
-chain: 一步步展开的 → 进化的
-idea: 生物学家看着一棵分出很多枝的进化树
+chain: 鱼 → 青蛙 → 恐龙，千万年一代代变 → 进化的
+idea: 一条长时间箭头上依次是鱼、青蛙、长颈恐龙，体型越来越大，上方沙漏
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50]]}
-  - {type: line, pts: [[380, 470], [380, 350]], w: 6}
-  - {type: line, pts: [[380, 350], [300, 250]], w: 4}
-  - {type: line, pts: [[380, 350], [460, 250]], w: 4}
-  - {type: line, pts: [[300, 250], [260, 170]], w: 3}
-  - {type: line, pts: [[300, 250], [340, 170]], w: 3}
-  - {type: line, pts: [[460, 250], [500, 170]], w: 3}
-  - {type: fish, at: [260, 150], scale: 0.4}
-  - {type: bird, at: [340, 150], scale: 0.4}
-  - {type: mouse, at: [500, 150], scale: 0.4}
-  - {type: person, name: p, hip: [150, 356], face: right, mood: think, hands: {r: [180, 230]}, feet: {l: [128, 466], r: [172, 466]}, bend: {r_arm: 1}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: water, y: 440, x: [40, 180], rows: 2, col: sky}
+  - {type: fish, at: [100, 410], scale: 0.6}
+  - {type: b98_frog, at: [240, 430], scale: 0.7}
+  - {type: b98_dino, at: [440, 360], scale: 1.1}
+  - {type: arrow, pts: [[60, 500], [560, 500]], col: red, w: 5}
+  - {type: hourglass, at: [300, 120], scale: 0.7}

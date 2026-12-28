@@ -1,11 +1,15 @@
 id: harassment
 kind: word
-chain: 一次又一次纠缠刁难 → 骚扰
-idea: 一个大块头弯腰逼近缩成一团的人，头上的怒气泡一个接一个，旁边立起一块盾牌
+chain: 消息一条接一条追着人不放 → 骚扰
+idea: 一个人缩着身子抱头想躲，一只手机不停响，许多对话泡和信封像一群苍蝇围着他打转
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: a, hip: [250, 340], scale: 1.15, lean: 20, face: right, mood: angry, hands: {r: [340, 260], l: [220, 360]}, feet: {l: [200, 466], r: [270, 466]}}
-  - {type: bubble, at: [180, 110], rx: 40, ry: 28, kind: speech, tail: [220, 170], fill: red}
-  - {type: bubble, at: [290, 80], rx: 34, ry: 24, kind: speech, tail: [270, 140], fill: red}
-  - {type: person, name: b, hip: [420, 410], scale: 0.8, lean: -15, face: left, mood: sad, hands: {l: [400, 330], r: [430, 330]}, feet: {l: [400, 468], r: [440, 468]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
-  - {type: shield, at: [510, 320], scale: 0.7}
+  - {type: person, hip: [380, 400], lean: -20, face: left, mood: surprise, hands: {l: [360, 250], r: [400, 250]}, feet: {l: [350, 466], r: [420, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: b98_phone, at: [110, 300], scale: 1.0}
+  - {type: sound, at: [140, 260], ang: -40, n: 3}
+  - {type: bubble, at: [230, 140], rx: 40, ry: 28, tail: [200, 180]}
+  - {type: bubble, at: [330, 100], rx: 36, ry: 26, tail: [320, 140]}
+  - {type: envelope, at: [470, 160], scale: 0.4}
+  - {type: envelope, at: [250, 250], scale: 0.35}
+  - {type: bubble, at: [480, 280], rx: 34, ry: 24, tail: [450, 300]}
+  - {type: dashes, pts: [[180, 300], [260, 330], [300, 280], [340, 320]], col: red, head: true}

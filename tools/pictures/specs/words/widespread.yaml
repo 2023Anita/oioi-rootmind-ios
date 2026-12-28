@@ -1,14 +1,23 @@
 id: widespread
 kind: word
-chain: 一点扩散到四面八方 → 广泛的；普遍的
-idea: 中间一个红点，一圈圈波纹往外扩散，到处都是小红点
+chain: 从一处蔓延到家家户户 → 广泛的；普遍的
+idea: 中间一户有病菌，红箭头向四面八方扩散，周围一大片房子都染上红点
 items:
-  - {type: ringshape, at: [300, 300], r: 30, fill: red}
-  - {type: ringshape, at: [300, 300], r: 100}
-  - {type: ringshape, at: [300, 300], r: 180}
-  - {type: ringshape, at: [300, 300], r: 250}
-  - {type: ball, at: [150, 180], r: 12, col: red}
-  - {type: ball, at: [460, 200], r: 12, col: red}
-  - {type: ball, at: [420, 440], r: 12, col: red}
-  - {type: ball, at: [170, 420], r: 12, col: red}
-  - {type: ball, at: [300, 100], r: 12, col: red}
+  - {type: house, at: [300, 330], scale: 0.9}
+  - {type: b98_germ, at: [300, 250], scale: 0.6}
+  - {type: house, at: [120, 200], scale: 0.6}
+  - {type: house, at: [480, 200], scale: 0.6}
+  - {type: house, at: [110, 470], scale: 0.6}
+  - {type: house, at: [490, 470], scale: 0.6}
+  - {type: house, at: [300, 520], scale: 0.6}
+  - {type: house, at: [300, 130], scale: 0.6}
+  - {type: ball, at: [120, 150], r: 10, col: red}
+  - {type: ball, at: [480, 150], r: 10, col: red}
+  - {type: ball, at: [110, 420], r: 10, col: red}
+  - {type: ball, at: [490, 420], r: 10, col: red}
+  - {type: ball, at: [300, 470], r: 10, col: red}
+  - {type: ball, at: [300, 80], r: 10, col: red}
+  - {type: arrow, pts: [[260, 260], [170, 190]], col: red, w: 4}
+  - {type: arrow, pts: [[340, 260], [430, 190]], col: red, w: 4}
+  - {type: arrow, pts: [[250, 330], [160, 420]], col: red, w: 4}
+  - {type: arrow, pts: [[350, 330], [440, 420]], col: red, w: 4}

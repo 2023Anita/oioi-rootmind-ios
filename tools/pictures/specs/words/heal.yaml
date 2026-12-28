@@ -1,12 +1,13 @@
 id: heal
 kind: word
-chain: 伤口慢慢长好 → 治愈；愈合
-idea: 手臂上的红伤口贴上创可贴，箭头之后伤口消失只剩一颗心
+chain: 伤口一天天合上 → 治愈；愈合
+idea: 三只手臂排一排：红色大伤口 → 贴着创可贴 → 皮肤光滑只剩淡痕，箭头连接，最后一个亮星
 items:
-  - {type: poly, pts: [[60, 200], [240, 200], [240, 280], [60, 280]], fill: gold}
-  - {type: line, pts: [[110, 240], [190, 240]], w: 6, col: red}
-  - {type: bandage, at: [150, 380], scale: 1.4}
-  - {type: bold_arrow, pts: [[260, 300], [340, 300]], width: 18, col: red}
-  - {type: poly, pts: [[360, 200], [540, 200], [540, 280], [360, 280]], fill: gold}
-  - {type: heart, at: [450, 380], r: 26}
-  - {type: star, at: [450, 160], r: 14, col: gold}
+  - {type: hand, at: [100, 330], scale: 1.0, ang: 0}
+  - {type: line, pts: [[80, 300], [120, 330]], w: 6, col: red}
+  - {type: hand, at: [300, 330], scale: 1.0, ang: 0}
+  - {type: bandage, at: [300, 320], scale: 0.5, ang: 30}
+  - {type: hand, at: [500, 330], scale: 1.0, ang: 0}
+  - {type: star, at: [500, 200], r: 16, col: gold}
+  - {type: bold_arrow, pts: [[160, 330], [230, 330]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[360, 330], [430, 330]], width: 12, col: red}

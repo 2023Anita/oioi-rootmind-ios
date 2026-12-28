@@ -1,12 +1,14 @@
 id: sacrifice
 kind: word
 root: fac
-chain: 使神圣 → 把心爱的东西献出去 → 牺牲；献祭
-idea: 大雨中，红围巾的人把自己的伞撑给孩子，自己淋湿
+chain: 把唯一的伞给孩子 → 自己淋透 → 牺牲；献祭
+idea: 大雨里大人把伞撑在孩子头上，自己全身淋湿、雨水从身上淌下，孩子干干的在笑
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45], [380, 45]]}
-  - {type: cloud, at: [300, 90], scale: 2.0, rain: true}
-  - {type: person, hip: [220, 360], face: right, mood: calm, hands: {l: [200, 400], r: [320, 270]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
-  - {type: umbrella, at: [360, 230], scale: 1.4}
-  - {type: person, hip: [380, 402], face: left, mood: happy, hands: {l: [346, 442], r: [414, 442]}, feet: {l: [370, 466], r: [390, 466]}, scale: 0.6}
-  - {type: drops, pts: [[200, 180], [250, 190], [170, 230]], scale: 0.25}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [210, 110], scale: 1.4, dark: true, rain: true}
+  - {type: person, name: a, hip: [220, 340], face: right, mood: sad, hands: {r: [320, 210], l: [180, 380]}, feet: {l: [200, 466], r: [240, 466]}, scarf: red}
+  - {type: umbrella, at: [370, 230], scale: 1.0}
+  - {type: person, name: k, hip: [380, 400], face: left, mood: happy, scale: 0.6, hands: {l: [350, 390], r: [410, 390]}, feet: {l: [370, 466], r: [395, 466]}}
+  - {type: drops, pts: [[170, 220], [250, 240], [190, 300], [260, 330], [160, 380], [240, 400]], col: sky, scale: 0.35}
+  - {type: dashes, pts: [[140, 170], [130, 230]], w: 2, col: sky}
+  - {type: dashes, pts: [[290, 170], [280, 230]], w: 2, col: sky}

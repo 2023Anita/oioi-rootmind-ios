@@ -1,10 +1,12 @@
 id: nonetheless
 kind: word
-chain: 虽然离得很远，照样看得见 → 尽管如此
-idea: 一颗遥远的小星星，人站在地上不用望远镜照样看见它
+chain: 下着大雨 → 孩子照样踢球 → 尽管如此
+idea: 乌云大雨中，孩子浑身湿透仍开心地踢着球
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [150, 356], face: right, mood: happy, look: -35, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
-  - {type: star, at: [500, 90], r: 16, col: gold}
-  - {type: dashes, pts: [[190, 220], [480, 100]], w: 3, col: red}
-  - {type: b96_check, at: [350, 300], scale: 1.0}
+  - {type: cloud, at: [300, 100], scale: 1.6, dark: true, rain: true}
+  - {type: drops, pts: [[150, 200], [220, 250], [400, 220], [480, 260], [300, 260]], scale: 0.3}
+  - {type: person, name: p, hip: [260, 370], face: right, mood: happy, hands: {l: [210, 300], r: [320, 310]}, feet: {l: [230, 466], r: [340, 430]}, scarf: red}
+  - {type: ball, at: [380, 440], r: 26, col: paper}
+  - {type: motion, at: [430, 440], ang: 0, n: 3, len: 24, gap: 10}
+  - {type: water, y: 470, x: [100, 500], rows: 1, gap: 10}

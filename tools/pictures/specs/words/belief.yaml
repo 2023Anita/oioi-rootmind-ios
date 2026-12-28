@@ -1,10 +1,13 @@
 id: belief
 kind: word
-chain: 心里认定是真的 → 信念；信仰
-idea: 古人站在平平的大地边缘，深信地是平的
+chain: 古人心里相信地是平的，船会掉下去 → 信念；观念
+idea: 古人信心满满地点头，思想泡泡里是一块扁平的大地，一艘船从边缘掉下去
 items:
-  - {type: poly, pts: [[60, 360], [440, 360], [440, 380], [60, 380]], fill: gold, opacity: 0.7}
-  - {type: person, name: p, hip: [380, 269], face: right, mood: happy, scale: 0.8, feet: {l: [362, 356], r: [398, 356]}, scarf: red}
-  - {type: bubble, at: [250, 160], rx: 110, ry: 70, kind: thought, tail: [360, 240], fill: gold}
-  - {type: poly, pts: [[170, 160], [330, 160], [330, 172], [170, 172]], fill: gold}
-  - {type: dashes, pts: [[440, 380], [450, 480]], w: 3, head: 12}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [130, 370], face: right, mood: happy, beard: true, hands: {r: [170, 300], l: [100, 420]}, feet: {l: [110, 466], r: [155, 466]}, scarf: red}
+  - {type: bubble, at: [380, 210], rx: 160, ry: 120, kind: thought, tail: [180, 280], fill: sky}
+  - {type: poly, pts: [[250, 210], [500, 210], [480, 230], [270, 230]], fill: sage}
+  - {type: tree, at: [330, 180], scale: 0.3}
+  - {type: house, at: [400, 208], scale: 0.3}
+  - {type: boat, at: [500, 250], scale: 0.4, ang: 60}
+  - {type: dashes, pts: [[500, 240], [510, 300]], col: red, w: 3, head: true}

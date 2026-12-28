@@ -1,11 +1,13 @@
 id: aggressive
 kind: word
 root: grad
-chain: 冲着别人走过去 → 来势汹汹 → 好斗的；激进的
-idea: 一个人握拳大步冲向另一个人，对方后退
+chain: 雄鸟张翅冲上去赶走入侵者 → 好斗的
+idea: 树枝上的鸟巢前，一只雄鸟张开翅膀、张嘴扑向另一只吓跑的鸟
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [420, 45]]}
-  - {type: person, hip: [180, 360], face: right, mood: angry, hands: {r: [270, 280], l: [130, 350]}, feet: {l: [110, 466], r: [240, 440]}, scarf: red, lean: 25, bend: {r_leg: 1}}
-  - {type: fist, at: [285, 280], scale: 0.6}
-  - {type: person, hip: [440, 360], face: left, mood: surprise, hands: {l: [406, 400], r: [474, 400]}, feet: {l: [410, 466], r: [470, 466]}, lean: -15}
-  - {type: bold_arrow, pts: [[60, 200], [200, 180], [320, 200]], width: 18, col: red}
+  - {type: line, pts: [[40, 400], [300, 380]], w: 8, col: ink}
+  - {type: bowl, at: [140, 380], scale: 0.8, food: true}
+  - {type: b98_pigeon, at: [280, 300], scale: 2.0, col: red}
+  - {type: effort, at: [330, 290], r: 30, angles: [-60, -20, 20], len: 16, col: red}
+  - {type: b98_pigeon, at: [480, 200], scale: 1.1, flip: true}
+  - {type: motion, at: [520, 210], ang: 0, n: 3, len: 24}
+  - {type: bold_arrow, pts: [[340, 260], [430, 210]], width: 14, col: red}

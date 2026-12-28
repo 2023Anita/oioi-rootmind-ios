@@ -1,10 +1,13 @@
 id: comparatively
 kind: word
 root: pari
-chain: 相比之下 → 相对地
-idea: 小树和一株矮草比，就显得高；和大树比，又显得矮
+chain: 放在一起比 → 小镇房子比大城便宜 → 相对地
+idea: 左边城市高楼挂着一大袋钱的价签，右边小镇小屋只挂一枚硬币，年轻一家朝小屋走去
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: grass, at: [100, 450], scale: 0.5}
-  - {type: tree, at: [290, 380], scale: 0.9}
-  - {type: tree, at: [470, 290], scale: 1.8}
+  - {type: city, at: [150, 470], scale: 1.0}
+  - {type: moneybag, at: [150, 180], scale: 1.1}
+  - {type: house, at: [430, 468], scale: 1.2}
+  - {type: coin, at: [430, 230], scale: 0.6}
+  - {type: person, name: p, hip: [320, 400], face: right, mood: happy, scale: 0.65, feet: {l: [305, 466], r: [335, 466]}, scarf: red}
+  - {type: person, name: c, hip: [270, 420], face: right, mood: happy, scale: 0.45, feet: {l: [262, 466], r: [278, 466]}}

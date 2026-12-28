@@ -1,11 +1,15 @@
 id: derive
 kind: word
 root: riv
-chain: 从溪流引水 → 由此得来 → 得到；源于
-idea: 一条小溪旁挖了一道水渠，把水引到田里的小苗那儿
+chain: 树叶里提出一滴 → 做成药片 → 得到；源于
+idea: 左边一片大叶子滴出汁液流进烧瓶，再流成右边的一瓶药片，红箭头一路连过去
 items:
-  - {type: river, at: [0, 0], from: [120, 60], to: [140, 540], w0: 30, w1: 60}
-  - {type: channel, at: [330, 300], scale: 1.4}
-  - {type: sprout, at: [500, 320], scale: 0.7, stage: 2}
-  - {type: sprout, at: [520, 380], scale: 0.6, stage: 2}
-  - {type: bold_arrow, pts: [[220, 200], [420, 200]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_leaf, at: [110, 200], scale: 1.3, col: sage}
+  - {type: drops, pts: [[140, 280], [150, 310]], scale: 0.3}
+  - {type: b98_flask, at: [260, 400], scale: 1.0}
+  - {type: bottle, at: [450, 400], scale: 1.0}
+  - {type: b96_pill, at: [470, 280], scale: 0.4}
+  - {type: b96_pill, at: [420, 290], scale: 0.4, ang: 30}
+  - {type: bold_arrow, pts: [[150, 340], [190, 380], [210, 400]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[320, 380], [390, 380]], width: 14, col: red}

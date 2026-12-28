@@ -1,10 +1,15 @@
 id: nominal
 kind: word
 root: nom
-chain: 只有名字的 → 有名无实 → 名义上的；很少的
-idea: 小个子戴着大王冠，手里却只有一枚小小的钱币
+chain: 只有个名头 → 皇帝坐着，线在将军手里 → 名义上的
+idea: 戴王冠的皇帝坐在宝座上，手脚被细线吊着，线头握在身后的将军手里
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
-  - {type: person, name: p, hip: [300, 396], face: front, mood: surprise, scale: 0.7, hands: {l: [250, 390], r: [350, 370]}, feet: {l: [285, 466], r: [315, 466]}, scarf: red}
-  - {type: crown, at: [300, 284], scale: 0.55}
-  - {type: coin, at: [356, 372], scale: 0.3}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [260, 420], scale: 1.2}
+  - {type: person, name: k, hip: [270, 380], face: right, mood: calm, hands: {l: [240, 330], r: [320, 330]}, feet: {l: [330, 466], r: [346, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: crown, at: [280, 230], scale: 0.5}
+  - {type: person, name: g, hip: [440, 260], face: left, mood: happy, hands: {l: [380, 120], r: [430, 130]}, feet: {l: [430, 360], r: [460, 360]}, hat: ink, scarf: red}
+  - {type: poly, pts: [[400, 470], [400, 360], [500, 360], [500, 470]], fill: gold}
+  - {type: line, pts: [[380, 120], [240, 330]], w: 2}
+  - {type: line, pts: [[390, 120], [320, 330]], w: 2}
+  - {type: line, pts: [[420, 130], [290, 240]], w: 2}

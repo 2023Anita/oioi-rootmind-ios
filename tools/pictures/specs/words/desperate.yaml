@@ -1,10 +1,15 @@
 id: desperate
 kind: word
 root: sper
-chain: 失去希望 → 豁出去了 → 绝望的；拼命的
-idea: 人困在小小的礁石上，周围是海，拼命挥手呼救
+chain: 几周不下雨 → 地裂牛渴 → 拼命挖水 → 绝望的；拼命的
+idea: 烈日下龟裂的地，农夫满头大汗拼命用铲子挖，旁边空桶倒着，牛垂着头
 items:
-  - {type: water, y: 400, x: [40, 560], rows: 4, col: sky}
-  - {type: stone, at: [300, 400], r: 70, col: gold}
-  - {type: person, name: p, hip: [300, 255], face: right, mood: shout, scale: 0.8, feet: {l: [285.6, 336], r: [314.4, 336]}, hands: {l: [230, 180], r: [370, 180]}, scarf: red}
-  - {type: cloud, at: [120, 120], dark: true}
+  - {type: sun, at: [480, 100], scale: 0.8}
+  - {type: poly, pts: [[40, 420], [560, 420], [560, 520], [40, 520]], fill: gold}
+  - {type: b96_crack, at: [200, 470], scale: 0.8}
+  - {type: b96_crack, at: [440, 490], scale: 0.6}
+  - {type: person, name: p, hip: [230, 320], lean: 30, face: right, mood: strain, hands: {r: [300, 330], l: [270, 300]}, feet: {l: [190, 416], r: [260, 416]}, scarf: red}
+  - {type: shovel, at: [310, 360], scale: 0.8, ang: 20}
+  - {type: drops, pts: [[200, 180], [250, 170], [280, 200]], scale: 0.3}
+  - {type: b97_bucket, at: [90, 390], scale: 0.6, ang: 100}
+  - {type: ox, at: [450, 370], scale: 0.8}

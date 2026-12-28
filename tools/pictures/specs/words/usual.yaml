@@ -1,13 +1,19 @@
 id: usual
 kind: word
 root: us
-chain: 天天用的 → 平常的 → 通常的
-idea: 日历一样的一排钟表，每天同一时间燕子都飞回屋檐
+chain: 天天都一样 → 平常的 → 通常的
+idea: 三格并排一模一样：太阳升起、人端着同一只杯子喝咖啡，每格都打勾
 items:
-  - {type: clock, at: [120, 140], scale: 0.55, time: [8, 0]}
-  - {type: clock, at: [240, 140], scale: 0.55, time: [8, 0]}
-  - {type: clock, at: [360, 140], scale: 0.55, time: [8, 0]}
-  - {type: clock, at: [480, 140], scale: 0.55, time: [8, 0]}
-  - {type: house, at: [300, 470], scale: 1.4}
-  - {type: bird, at: [450, 300], scale: 0.9}
-  - {type: dashes, pts: [[520, 280], [420, 340]], w: 3, head: 10}
+  - {type: line, pts: [[220, 120], [220, 480]], w: 3}
+  - {type: line, pts: [[390, 120], [390, 480]], w: 3}
+  - {type: sun, at: [130, 150], scale: 0.5}
+  - {type: sun, at: [305, 150], scale: 0.5}
+  - {type: sun, at: [475, 150], scale: 0.5}
+  - {type: person, name: a, hip: [130, 370], face: right, mood: calm, scale: 0.7, hands: {r: [160, 320], l: [110, 390]}, feet: {l: [115, 450], r: [145, 450]}, scarf: red}
+  - {type: cup, at: [168, 315], scale: 0.4, steam: true}
+  - {type: person, name: b, hip: [305, 370], face: right, mood: calm, scale: 0.7, hands: {r: [335, 320], l: [285, 390]}, feet: {l: [290, 450], r: [320, 450]}, scarf: red}
+  - {type: cup, at: [343, 315], scale: 0.4, steam: true}
+  - {type: person, name: c, hip: [475, 370], face: right, mood: calm, scale: 0.7, hands: {r: [505, 320], l: [455, 390]}, feet: {l: [460, 450], r: [490, 450]}, scarf: red}
+  - {type: cup, at: [513, 315], scale: 0.4, steam: true}
+  - {type: ground, y: 454, x: [40, 560]}
+  - {type: arrow, pts: [[60, 520], [540, 520]], col: red, w: 4}

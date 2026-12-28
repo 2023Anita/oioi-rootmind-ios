@@ -1,11 +1,15 @@
 id: innovative
 kind: word
 root: nov
-chain: 带来新东西的 → 创新的
-idea: 画架上画着一个前所未有的会飞的轮子，旁边亮着灯泡
+chain: 带来新东西 → 沙漠里用滴灌种菜 → 创新的
+idea: 烈日下的沙丘上，一根细水管沿着一排菜苗走过，每株苗旁滴下一滴水，菜苗绿油油
 items:
-  - {type: easel, at: [300, 330], scale: 1.8}
-  - {type: wheel, at: [300, 280], scale: 0.4}
-  - {type: paper_plane, at: [330, 250], scale: 0.4}
-  - {type: bulb, at: [470, 170], scale: 0.7, 'on': true}
-  - {type: star, at: [140, 170], r: 20, col: gold}
+  - {type: sun, at: [480, 100], scale: 0.9}
+  - {type: b98_dune, at: [300, 470], scale: 2.0}
+  - {type: line, pts: [[60, 400], [540, 400]], w: 8, col: sky}
+  - {type: sprout, at: [140, 440], scale: 0.8, stage: 2}
+  - {type: sprout, at: [260, 440], scale: 0.8, stage: 2}
+  - {type: sprout, at: [380, 440], scale: 0.8, stage: 2}
+  - {type: sprout, at: [500, 440], scale: 0.8, stage: 2}
+  - {type: drops, pts: [[150, 416], [270, 416], [390, 416], [510, 416]], scale: 0.25}
+  - {type: star, at: [300, 120], r: 18, col: gold}

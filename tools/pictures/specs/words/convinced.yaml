@@ -1,10 +1,13 @@
 id: convinced
 kind: word
 root: vinc
-chain: 被说服了的 → 确信的
-idea: 考古队员拍着古墙，满脸肯定地竖起大拇指
+chain: 被说服了 → 认定这堵墙属于更古老的城 → 确信的
+idea: 考古坑里露出一段古墙，挖掘的人握拳肯定地点头，头顶红勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 60]]}
-  - {type: blocks, at: [70, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0.5, 2], [1.5, 2]], cols: [gold, ink]}
-  - {type: person, name: p, hip: [380, 356], face: left, mood: happy, hands: {l: [270, 360], r: [420, 230]}, feet: {l: [358, 466], r: [402, 466]}, bend: {r_arm: 1}, scarf: red, hat: gold}
-  - {type: line, pts: [[450, 150], [471.0, 171.0], [510, 126.0]], w: 9, col: red, smooth: false}
+  - {type: ground, y: 380, x: [40, 560]}
+  - {type: poly, pts: [[260, 382], [540, 382], [520, 500], [280, 500]], fill: gold}
+  - {type: blocks, at: [320, 470], size: [50, 30], cells: [[0, 0], [1, 0], [2, 0], [0.5, 1], [1.5, 1], [0, 2], [1, 2], [2, 2]], cols: [ink, gold]}
+  - {type: person, name: p, hip: [150, 270], face: right, mood: happy, hands: {r: [210, 200], l: [120, 330]}, feet: {l: [130, 376], r: [170, 376]}, scarf: red}
+  - {type: shovel, at: [100, 330], scale: 0.7}
+  - {type: b96_check, at: [210, 110], scale: 1.0}
+  - {type: magnifier, at: [480, 200], scale: 0.7}

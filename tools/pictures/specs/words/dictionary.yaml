@@ -1,8 +1,15 @@
 id: dictionary
 kind: word
 root: dict
-chain: 说话用的词收在一起 → 词典
-idea: 一本厚厚的大书摊开，放大镜对着一页
+chain: 一页页收着词和它的解释 → 词典
+idea: 一本侧边贴着彩色索引签的厚书摊开，书页上一格格小图配解释线，放大镜在上面
 items:
-  - {type: book, at: [290, 350], scale: 2.3}
-  - {type: magnifier, at: [420, 220], ang: 30}
+  - {type: book, at: [300, 230], scale: 2.4}
+  - {type: b98_fruit, at: [215, 190], scale: 0.3, kind: apple}
+  - {type: house, at: [215, 260], scale: 0.3}
+  - {type: fish, at: [385, 200], scale: 0.3}
+  - {type: tree, at: [385, 255], scale: 0.25}
+  - {type: poly, pts: [[460, 320], [478, 320], [478, 345], [460, 345]], fill: red}
+  - {type: poly, pts: [[460, 355], [478, 355], [478, 380], [460, 380]], fill: gold}
+  - {type: poly, pts: [[460, 390], [478, 390], [478, 415], [460, 415]], fill: sky}
+  - {type: magnifier, at: [480, 140], scale: 0.7}

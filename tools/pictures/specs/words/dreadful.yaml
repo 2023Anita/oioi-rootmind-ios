@@ -1,12 +1,14 @@
 id: dreadful
 kind: word
-chain: 黑烟压着挤破的小屋 → 可怕的；糟糕的
-idea: 工厂大烟囱冒出浓黑烟雾，底下挤着矮破的小屋，人愁眉苦脸
+chain: 漏雨破屋里挤满人、老鼠乱窜 → 糟糕的；可怕的
+idea: 屋顶裂缝漏雨，一家人挤在狭小黑暗的屋子里，地上老鼠窜，窗外黑烟
 items:
-  - {type: cloud, at: [300, 100], scale: 2.2, dark: true}
-  - {type: factory, at: [430, 320], scale: 1.8}
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [100, 470], scale: 0.6, ang: -5}
-  - {type: house, at: [190, 470], scale: 0.6, ang: 4}
-  - {type: house, at: [280, 470], scale: 0.6}
-  - {type: person, name: p, hip: [500, 410], scale: 0.55, face: left, mood: sad, hands: {l: [480, 420], r: [520, 420]}, feet: {l: [490, 468], r: [510, 468]}}
+  - {type: poly, pts: [[80, 140], [520, 140], [520, 470], [80, 470]], fill: ink, opacity: 0.18}
+  - {type: poly, pts: [[60, 140], [300, 60], [540, 140]], fill: gold}
+  - {type: b96_crack, at: [300, 110], scale: 0.4, ang: 20}
+  - {type: drops, pts: [[300, 180], [305, 240], [298, 300]], scale: 0.3, col: sky}
+  - {type: crowd, at: [180, 440], n: 3, rows: 2, gap: 40}
+  - {type: crowd, at: [420, 440], n: 2, gap: 45}
+  - {type: mouse, at: [300, 450], scale: 0.6}
+  - {type: b97_bucket, at: [300, 420], scale: 0.4, level: 0.3}
+  - {type: cloud, at: [470, 70], scale: 0.7, dark: true}

@@ -1,8 +1,17 @@
 id: deficit
 kind: word
 root: fac
-chain: 做得不够 → 支出比收入多 → 赤字；不足
-idea: 天平左边一大堆硬币（支出）沉下去，右边硬币少，红向下箭头
+chain: 进来的钱少，流出去的多 → 亏空 → 赤字
+idea: 钱袋顶上只掉进一枚硬币，底下破洞哗哗漏出一串硬币，旁边下跌的折线
 items:
-  - {type: scale, at: [300, 170], arm: 150, tilt: -14, height: 290, left: {type: coin, scale: 0.8, stack: 4, 'off': [0, -10]}, right: {type: coin, scale: 0.8, stack: 1, 'off': [0, -10]}}
-  - {type: bold_arrow, pts: [[520, 180], [520, 330]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moneybag, at: [220, 270], scale: 1.6}
+  - {type: coin_face, at: [220, 110], scale: 0.3}
+  - {type: arrow, pts: [[220, 130], [220, 175]], col: ink, w: 3}
+  - {type: coin_face, at: [200, 400], scale: 0.3}
+  - {type: coin_face, at: [240, 420], scale: 0.3}
+  - {type: coin_face, at: [210, 445], scale: 0.3}
+  - {type: coin_face, at: [255, 455], scale: 0.3}
+  - {type: coin_face, at: [180, 455], scale: 0.3}
+  - {type: bold_arrow, pts: [[300, 360], [300, 450]], width: 16, col: red}
+  - {type: b96_graph, at: [440, 280], scale: 1.0, kind: down}

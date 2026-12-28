@@ -1,12 +1,12 @@
 id: grim
 kind: word
-chain: 乌云压顶，渔网空空 → 严峻的；冷酷的
-idea: 乌云下渔夫拉起空网，愁眉苦脸
+chain: 网网落空、前景暗淡 → 严峻的；冷酷的
+idea: 乌云下渔夫提着空空的渔网垂头丧气，身后一条向下的红色箭头曲线
 items:
-  - {type: cloud, at: [300, 110], scale: 1.8, dark: true}
-  - {type: water, y: 420, x: [40, 560], rows: 3, col: sky}
-  - {type: boat, at: [260, 400], scale: 1.6, sail: false}
-  - {type: person, name: p, hip: [230, 306], face: right, mood: sad, scale: 0.85, hands: {r: [330, 320], l: [320, 330]}, feet: {l: [211.3, 396], r: [248.7, 396]}, scarf: red}
-  - {type: line, pts: [[330, 320], [420, 300], [470, 380], [380, 400], [330, 320]], w: 2}
-  - {type: line, pts: [[350, 330], [440, 360]], w: 1.5}
-  - {type: line, pts: [[380, 310], [400, 390]], w: 1.5}
+  - {type: water, y: 470, x: [40, 560], rows: 2, gap: 14}
+  - {type: cloud, at: [200, 90], scale: 1.4, dark: true}
+  - {type: cloud, at: [420, 110], scale: 1.2, dark: true}
+  - {type: boat, at: [230, 440], scale: 1.2}
+  - {type: person, hip: [230, 320], lean: 10, look: 20, face: right, mood: sad, hands: {r: [330, 300], l: [210, 360]}, feet: {l: [210, 426], r: [256, 426]}, scarf: red}
+  - {type: weave, at: [360, 360], scale: 0.9}
+  - {type: bold_arrow, pts: [[420, 180], [480, 230], [530, 320]], width: 14, col: red}

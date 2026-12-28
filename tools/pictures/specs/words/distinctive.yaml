@@ -1,14 +1,16 @@
 id: distinctive
 kind: word
 root: stinct
-chain: 能一眼分辨的 → 有特色的
-idea: 一排金色小房子里，有一座红屋顶带旗子的房子特别显眼
+chain: 一群灰鸟里只有它红冠长尾 → 一眼认出 → 有特色的
+idea: 枝头站着一排普通的鸟，中间一只头顶红冠、拖着长尾巴，被红圈圈出
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: house, at: [100, 470], scale: 0.7}
-  - {type: house, at: [210, 470], scale: 0.7}
-  - {type: house, at: [430, 470], scale: 0.7}
-  - {type: house, at: [520, 470], scale: 0.6}
-  - {type: castle, at: [320, 400], scale: 0.6}
-  - {type: flag, at: [340, 260], scale: 0.5}
-  - {type: star, at: [320, 200], r: 16, col: gold}
+  - {type: line, pts: [[40, 360], [560, 360]], w: 6}
+  - {type: b98_pigeon, at: [100, 310], scale: 0.8}
+  - {type: b98_pigeon, at: [190, 310], scale: 0.8}
+  - {type: b98_pigeon, at: [300, 300], scale: 1.0}
+  - {type: poly, pts: [[322, 272], [328, 248], [336, 266], [344, 246], [348, 274]], fill: red}
+  - {type: line, pts: [[242, 302], [190, 380], [170, 440]], w: 4, col: red}
+  - {type: line, pts: [[245, 308], [210, 390], [205, 450]], w: 4, col: red}
+  - {type: b98_pigeon, at: [410, 310], scale: 0.8}
+  - {type: b98_pigeon, at: [500, 310], scale: 0.8}
+  - {type: ringshape, at: [300, 300], r: 70, k: 0.8}

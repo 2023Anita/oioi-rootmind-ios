@@ -1,13 +1,12 @@
 id: trivial
 kind: word
 root: vi
-chain: 三岔路口闲聊的话 → 无关紧要 → 琐碎的
-idea: 三岔路口两个人闲聊鸡毛蒜皮的小事，话泡里只有一颗小石子
+chain: 盯着地上的小渣，身后大事不看 → 琐碎的
+idea: 人趴着用放大镜看地上一粒小渣，身后一本巨大的书和靶心被冷落
 items:
-  - {type: line, pts: [[300, 380], [300, 540]], w: 4}
-  - {type: line, pts: [[300, 380], [110, 220]], w: 4}
-  - {type: line, pts: [[300, 380], [490, 220]], w: 4}
-  - {type: person, name: a, hip: [220, 420], face: right, mood: happy, scale: 0.7, feet: {l: [205, 496], r: [235, 496]}, scarf: red}
-  - {type: person, name: b, hip: [380, 420], face: left, mood: happy, scale: 0.7, feet: {l: [365, 496], r: [395, 496]}}
-  - {type: bubble, at: [300, 200], rx: 70, ry: 46, kind: speech, tail: [260, 300], fill: gold}
-  - {type: stone, at: [300, 200], r: 8}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[400, 70]]}
+  - {type: book, at: [170, 240], scale: 1.3}
+  - {type: target, at: [150, 420], scale: 0.7}
+  - {type: person, name: p, hip: [400, 410], lean: 60, face: right, mood: think, hands: {r: [480, 440], l: [460, 450]}, feet: {l: [310, 466], r: [340, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: magnifier, at: [500, 420], scale: 0.6, ang: 30}
+  - {type: ball, at: [520, 462], r: 4, col: ink}

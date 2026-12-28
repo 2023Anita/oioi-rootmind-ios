@@ -1,11 +1,14 @@
 id: absolute
 kind: word
 root: solv
-chain: 离开束缚 → 不受限的 → 绝对的
-idea: 人挣断身上的锁链，高高站着，碎链掉在两边
+chain: 国王说了算，人人跪拜 → 绝对的（权力）
+idea: 头戴王冠的国王站在高台上伸手下令，台下三个人都深深跪拜
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
-  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [190, 220], r: [410, 220]}, scarf: red}
-  - {type: chain, at: [0, 0], a: [160, 230], b: [80, 300], n: 3, broken: true}
-  - {type: chain, at: [0, 0], a: [440, 230], b: [520, 300], n: 3, broken: true}
-  - {type: bold_arrow, pts: [[300, 160], [300, 80]], width: 14, col: red}
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: blocks, at: [60, 480], size: [70, 60], cells: [[0, 0], [1, 0], [0, 1], [1, 1]], cols: [gold]}
+  - {type: person, name: k, hip: [130, 250], face: right, mood: calm, hands: {r: [220, 190], l: [90, 300]}, feet: {l: [110, 356], r: [155, 356]}, scarf: red}
+  - {type: crown, at: [136, 132], scale: 0.8}
+  - {type: person, hip: [300, 424], lean: 70, face: left, scale: 0.7, mood: calm, hands: {l: [240, 470], r: [252, 472]}, feet: {l: [330, 476], r: [350, 476]}, bend: {l_leg: 1, r_leg: 1}, scarf: false}
+  - {type: person, hip: [390, 424], lean: 70, face: left, scale: 0.7, mood: calm, hands: {l: [330, 470], r: [342, 472]}, feet: {l: [420, 476], r: [440, 476]}, bend: {l_leg: 1, r_leg: 1}, scarf: false}
+  - {type: person, hip: [480, 424], lean: 70, face: left, scale: 0.7, mood: calm, hands: {l: [420, 470], r: [432, 472]}, feet: {l: [510, 476], r: [528, 476]}, bend: {l_leg: 1, r_leg: 1}, scarf: false}
+  - {type: arrow, pts: [[235, 200], [300, 300]], col: red, w: 5}

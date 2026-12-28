@@ -1,11 +1,13 @@
 id: bowel
 kind: word
-chain: 肚子里盘着的长管子 → 肠
-idea: 正面人形的肚子里盘着一圈圈弯曲的肠子，旁边是蔬菜和谷物
+chain: 肚子里盘成一团的长管子 → 肠
+idea: 一个人正面站着，肚子位置画着盘绕的红色肠道，旁边是蔬菜和玉米，绿色对勾
 items:
-  - {type: ground, y: 480, x: [40, 560]}
-  - {type: person, name: p, hip: [260, 390], face: front, mood: happy, hands: {l: [200, 410], r: [320, 410]}, feet: {l: [230, 476], r: [290, 476]}}
-  - {type: line, pts: [[240, 330], [280, 330], [280, 345], [240, 345], [240, 360], [280, 360], [280, 375], [255, 380]], w: 6, col: red}
-  - {type: sprout, at: [440, 430], scale: 0.8, stage: 2}
-  - {type: bread, at: [470, 300], scale: 0.6}
-  - {type: heart, at: [260, 200], r: 16}
+  - {type: ground, y: 500, x: [40, 560]}
+  - {type: person, hip: [230, 360], face: front, scale: 1.25, mood: happy, hands: {l: [150, 420], r: [310, 420]}, feet: {l: [195, 496], r: [265, 496]}, scarf: false}
+  - {type: wash, pts: [[180, 300], [280, 300], [280, 370], [180, 370]], col: red, opacity: 0.25}
+  - {type: line, pts: [[195, 310], [265, 310], [265, 325], [195, 325], [195, 340], [265, 340], [265, 355], [200, 355]], w: 7, col: red}
+  - {type: b98_leaf, at: [450, 260], scale: 1.0, col: sage}
+  - {type: b96_corn, at: [470, 390], scale: 0.9}
+  - {type: b96_check, at: [460, 130], scale: 1.0}
+  - {type: dashes, pts: [[410, 320], [310, 330]], col: red, w: 4, head: true}

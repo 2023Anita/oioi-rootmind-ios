@@ -1,11 +1,10 @@
 id: explosion
 kind: word
 root: plaud
-chain: 轰地向外炸开 → 爆炸；激增
-idea: 一团爆炸的火光向四面迸出碎片和光芒
+chain: 大恒星走到尽头 → 轰然炸开四散 → 爆炸；激增
+idea: 黑色星空中一颗大恒星炸开，巨大的爆炸星芒向四周喷出碎片和光
 items:
-  - {type: fire, at: [300, 330], scale: 2.2}
-  - {type: effort, at: [300, 300], r: 150, angles: [-170, -130, -90, -50, -10, 30, 150, 190], len: 30, col: red}
-  - {type: blocks, at: [120, 420], size: [30, 24], cells: [[0, 0]], cols: [gold, ink]}
-  - {type: blocks, at: [470, 200], size: [30, 24], cells: [[0, 0]], cols: [gold, ink]}
-  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.35}
+  - {type: b103_burst, at: [300, 300], scale: 3.4}
+  - {type: star_sky, pts: [[80, 80], [500, 100], [90, 480], [520, 500]]}
+  - {type: effort, at: [300, 300], r: 220, angles: [-150, -90, -30, 30, 90, 150], len: 30, col: gold}

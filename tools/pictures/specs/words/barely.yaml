@@ -1,13 +1,9 @@
 id: barely
 kind: word
-chain: 小猫眼睛只睁开一条缝 → 勉强；几乎不
-idea: 两只大眼睛特写，眼皮压下来几乎合上，只露出一条缝
+chain: 小猫眼睛只睁开一条细缝 → 勉强；几乎不
+idea: 一只新生小猫趴着，旁边放大的眼睛只眯开细细一条缝
 items:
-  - {type: eye, at: [190, 300], size: 90}
-  - {type: eye, at: [410, 300], size: 90}
-  - {type: poly, pts: [[90, 230], [290, 230], [290, 305], [90, 305]], fill: gold, opacity: 0.95}
-  - {type: poly, pts: [[310, 230], [510, 230], [510, 305], [310, 305]], fill: gold, opacity: 0.95}
-  - {type: line, pts: [[100, 305], [190, 312], [280, 305]], w: 6}
-  - {type: line, pts: [[320, 305], [410, 312], [500, 305]], w: 6}
-  - {type: arrow, pts: [[190, 120], [190, 210]], col: red, w: 5}
-  - {type: arrow, pts: [[410, 120], [410, 210]], col: red, w: 5}
+  - {type: b98_cat, at: [300, 380], scale: 2.4}
+  - {type: b101_slit_eye, at: [190, 150], scale: 1.5}
+  - {type: ringshape, at: [190, 150], r: 95}
+  - {type: dashes, pts: [[250, 220], [300, 280]], col: red, w: 4, head: true}

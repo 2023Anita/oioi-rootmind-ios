@@ -1,14 +1,10 @@
 id: representative
 kind: word
 root: ess
-chain: 代人出面的 → 能代表一群的人 → 代表；有代表性的
-idea: 一筐苹果里挑出一个举在手上给人看，代表整筐
+chain: 一大群里挑出几个 → 各色都有 → 有代表性的；代表
+idea: 左边是金、红、蓝三色混在一起的一大群人，红箭头指向右边框里挑出的三人，正好一色一个
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: bowl, at: [420, 420], scale: 1.6}
-  - {type: ball, at: [390, 390], r: 18, col: red}
-  - {type: ball, at: [430, 385], r: 18, col: red}
-  - {type: ball, at: [460, 395], r: 18, col: red}
-  - {type: person, hip: [190, 360], face: right, mood: happy, hands: {l: [160, 400], r: [250, 220]}, feet: {l: [160, 466], r: [220, 466]}, scarf: red}
-  - {type: ball, at: [262, 200], r: 22, col: red}
-  - {type: dashes, pts: [[420, 360], [360, 260], [290, 210]], w: 3, head: 12, col: red}
+  - {type: crowd, at: [170, 330], n: 12, rows: 3, gap: 44, cols: [gold, red, sky]}
+  - {type: bold_arrow, pts: [[310, 320], [360, 320], [400, 320]], width: 20, col: red}
+  - {type: crowd, at: [480, 330], n: 3, rows: 1, gap: 48, cols: [gold, red, sky]}
+  - {type: dashes, pts: [[415, 270], [545, 270], [545, 380], [415, 380], [415, 270]], w: 3, col: red}

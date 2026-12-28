@@ -1,10 +1,11 @@
 id: resemble
 kind: word
 root: simil
-chain: 再次相似 → 长得像
-idea: 大人和小孩戴着一样的帽子、摆着一样的姿势
+chain: 帽子围巾姿势都一样 → 长得像；类似
+idea: 一大一小两个人同样戴红帽、围红围巾、摆同样的姿势，红虚线把帽子和帽子、围巾和围巾连起来
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 30]]}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: happy, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {l: [150, 300], r: [260, 240]}, scarf: red, hat: red}
-  - {type: person, name: c, hip: [400, 401], face: right, mood: happy, scale: 0.65, feet: {l: [388.3, 466], r: [411.7, 466]}, hands: {l: [370, 380], r: [440, 340]}, hat: red}
-  - {type: dashes, pts: [[260, 200], [380, 300]], w: 3, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [180, 340], face: right, mood: happy, hat: red, hands: {r: [240, 280], l: [120, 380]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: person, name: b, hip: [420, 390], face: right, mood: happy, hat: red, scale: 0.7, hands: {r: [462, 348], l: [378, 418]}, feet: {l: [402, 466], r: [438, 466]}, scarf: red}
+  - {type: dashes, pts: ['@a.head+[20,-30]', '@b.head+[14,-22]'], w: 3, col: red}
+  - {type: dashes, pts: ['@a.neck+[10,6]', '@b.neck+[8,4]'], w: 3, col: red}

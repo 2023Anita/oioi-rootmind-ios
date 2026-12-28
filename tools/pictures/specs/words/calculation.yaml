@@ -1,15 +1,15 @@
 id: calculation
 kind: word
 root: calc
-chain: 用石子算 → 算出结果 → 计算
-idea: 计数板上摆了几排小石子，下面合成一堆
+chain: 两摞加一摞，一算就知道总数 → 计算
+idea: 左边两摞硬币加上一摞，红箭头指向右边合起来的一大摞，人拿铅笔在纸上算
 items:
-  - {type: line, pts: [[100, 160], [500, 160]], w: 4}
-  - {type: line, pts: [[100, 260], [500, 260]], w: 4}
-  - {type: ball, at: [150, 140], r: 12, col: ink}
-  - {type: ball, at: [190, 140], r: 12, col: ink}
-  - {type: ball, at: [230, 140], r: 12, col: ink}
-  - {type: ball, at: [150, 240], r: 12, col: ink}
-  - {type: ball, at: [190, 240], r: 12, col: ink}
-  - {type: bold_arrow, pts: [[300, 290], [300, 360]], width: 14, col: red}
-  - {type: pile, at: [300, 450], rows: 3, r: 12, col: ink}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: coin, at: [100, 466], scale: 0.8, stack: 4}
+  - {type: coin, at: [160, 466], scale: 0.8, stack: 4}
+  - {type: coin, at: [230, 466], scale: 0.8, stack: 3}
+  - {type: bold_arrow, pts: [[280, 420], [360, 420]], width: 14, col: red}
+  - {type: coin, at: [420, 466], scale: 0.8, stack: 11}
+  - {type: paper, at: [300, 170], scale: 1.2, lines: 4}
+  - {type: pen, at: [350, 190], scale: 0.9, ang: 30}
+  - {type: line, pts: [[260, 215], [330, 215]], w: 5, col: red}

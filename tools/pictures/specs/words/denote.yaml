@@ -1,11 +1,13 @@
 id: denote
 kind: word
 root: gno
-chain: 标出来 → 用记号表示 → 表示
-idea: 一张地图上，一枚红定位针标出一个地点
+chain: 地图上一个小记号 → 代表那里的一顶帐篷 → 表示
+idea: 一张地图上画着小小的帐篷记号，红虚线箭头连到旁边真实的大帐篷
 items:
-  - {type: paper, at: [300, 320], scale: 3.6, lines: 0}
-  - {type: line, pts: [[180, 220], [260, 260], [330, 230], [420, 280]], w: 4, col: sky}
-  - {type: tree, at: [220, 380], scale: 0.5}
-  - {type: house, at: [400, 420], scale: 0.5}
-  - {type: pin, at: [330, 300], scale: 1.2}
+  - {type: ground, y: 470, x: [300, 560]}
+  - {type: paper, at: [160, 250], scale: 2.0, lines: 0}
+  - {type: river, from: [80, 330], to: [240, 180], w0: 10, w1: 6}
+  - {type: tent, at: [180, 280], scale: 0.3}
+  - {type: ringshape, at: [180, 275], r: 26, k: 0.8}
+  - {type: tent, at: [440, 420], scale: 1.3}
+  - {type: dashes, pts: [[205, 270], [320, 260], [400, 330]], w: 3, head: 16, col: red}

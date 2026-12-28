@@ -1,11 +1,16 @@
 id: notice
 kind: word
 root: gno
-chain: 知道了 → 一眼瞧见 → 注意到；通知
-idea: 走路的人突然看到地上一枚亮闪闪的硬币，头边冒出惊讶线
+chain: 两张图比一比 → 一眼看出不同 → 注意到
+idea: 两张几乎一样的房子图，右边那张多了一只鸟，放大镜正对着它圈出来
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
-  - {type: person, name: p, hip: [200, 360], face: right, mood: surprise, hands: {l: [170, 400], r: [230, 400]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red, look: 30}
-  - {type: sight, from: '@p.head', to: [380, 455], spread: 10}
-  - {type: coin_face, at: [380, 455], scale: 0.4}
-  - {type: effort, at: '@p.head', r: 40, angles: [-150, -110, -70, -30], len: 14, col: red}
+  - {type: paper, at: [160, 280], scale: 1.6, lines: 0}
+  - {type: house, at: [160, 340], scale: 0.6}
+  - {type: sun, at: [200, 200], scale: 0.3}
+  - {type: paper, at: [440, 280], scale: 1.6, lines: 0}
+  - {type: house, at: [440, 340], scale: 0.6}
+  - {type: sun, at: [480, 200], scale: 0.3}
+  - {type: ball, at: [405, 228], r: 14, col: red}
+  - {type: magnifier, at: [520, 440], scale: 0.8}
+  - {type: dashes, pts: [[510, 410], [430, 260]], w: 3, head: 12, col: red}
+  - {type: ringshape, at: [405, 228], r: 28}

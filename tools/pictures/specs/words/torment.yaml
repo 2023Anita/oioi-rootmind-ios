@@ -1,13 +1,14 @@
 id: torment
 kind: word
 root: tort
-chain: 被扭来扭去 → 痛得受不了 → 折磨
-idea: 一条毛巾被两只手死命拧绞，旁边的人跟着皱眉抱头
+chain: 失去家园，心里一直痛 → 折磨
+idea: 一个人坐在地上抱头痛哭，头顶想着被大火烧掉、打红叉的家
 items:
-  - {type: rope, pts: [[120, 260], [480, 260]], thick: 18, col: red, twist: 8}
-  - {type: hand, at: [100, 260], scale: 1.0, ang: 90, curl: 0.8}
-  - {type: hand, at: [500, 260], scale: 1.0, ang: -90, curl: 0.8}
-  - {type: bold_arrow, pts: [[160, 180], [240, 150]], width: 10, col: ink}
-  - {type: bold_arrow, pts: [[440, 340], [360, 370]], width: 10, col: ink}
-  - {type: ground, y: 520, x: [200, 400]}
-  - {type: person, hip: [300, 470], scale: 0.4, face: front, mood: sad, hands: {r: [310, 410], l: [290, 410]}, feet: {l: [294, 516], r: [306, 516]}}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 60]]}
+  - {type: person, name: p, hip: [260, 410], lean: 20, face: right, mood: sad, hands: {r: [300, 290], l: [270, 280]}, feet: {l: [330, 466], r: [350, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: drops, pts: [[320, 320], [330, 350]], scale: 0.25}
+  - {type: bubble, at: [420, 150], rx: 110, ry: 80, kind: thought, tail: [320, 270], fill: paper}
+  - {type: house, at: [420, 200], scale: 0.7}
+  - {type: fire, at: [420, 130], scale: 0.4}
+  - {type: line, pts: [[360, 90], [480, 210]], col: red, w: 6}
+  - {type: line, pts: [[480, 90], [360, 210]], col: red, w: 6}

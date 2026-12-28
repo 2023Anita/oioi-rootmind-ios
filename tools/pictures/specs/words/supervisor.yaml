@@ -1,15 +1,16 @@
 id: supervisor
 kind: word
 root: vis
-chain: 在上面看着的人 → 主管；导师
-idea: 导师站在学生身后上方，看着他做实验
+chain: 每周给学生指点研究的人 → 导师；主管
+idea: 留胡子的导师指着桌上的烧瓶和图表讲解，抱着书的学生认真听，墙上挂日历
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [340, 40]]}
-  - {type: line, pts: [[300, 380], [520, 380]], w: 6}
-  - {type: line, pts: [[320, 382], [320, 466]], w: 4}
-  - {type: line, pts: [[500, 382], [500, 466]], w: 4}
-  - {type: bottle, at: [420, 340], scale: 0.6}
-  - {type: person, name: s, hip: [320, 379], face: right, mood: think, scale: 0.8, hands: {r: [400, 350]}, feet: {l: [302, 466], r: [338, 466]}}
-  - {type: person, name: t, hip: [180, 356], face: right, mood: calm, hands: {r: [260, 300]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
-  - {type: sight, from: [200, 230], to: [420, 350], spread: 30, opacity: 0.2}
-  - {type: eye_small, at: [180, 120]}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 90]]}
+  - {type: line, pts: [[200, 380], [420, 380]], w: 6}
+  - {type: line, pts: [[220, 380], [220, 466]], w: 5}
+  - {type: line, pts: [[400, 380], [400, 466]], w: 5}
+  - {type: b98_flask, at: [260, 340], scale: 0.6}
+  - {type: paper, at: [350, 350], scale: 0.4, lines: 3}
+  - {type: person, name: t, hip: [130, 360], face: right, mood: calm, hands: {r: [250, 320], l: [110, 390]}, feet: {l: [110, 466], r: [150, 466]}, beard: true}
+  - {type: person, name: s, hip: [490, 380], face: left, mood: think, scale: 0.85, hands: {l: [450, 340], r: [470, 350]}, feet: {l: [470, 466], r: [510, 466]}, scarf: red}
+  - {type: book, at: [455, 340], scale: 0.5}
+  - {type: b97_calendar, at: [300, 150], scale: 0.8, mark: [3, 8, 13]}

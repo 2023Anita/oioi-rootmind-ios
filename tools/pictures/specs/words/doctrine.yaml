@@ -1,11 +1,16 @@
 id: doctrine
 kind: word
 root: doc
-chain: 教给人的道理 → 教义；学说
-idea: 学者捧着长卷宣讲，下面学生认真听
+chain: 刻在石板上的一条条准则 → 代代传授 → 教义；学说
+idea: 长者捧着刻满条纹的石板，前面一排人各自在纸卷上照抄，箭头从石板分到每人
 items:
-  - {type: box, at: [300, 340], size: [200, 60], depth: 20}
-  - {type: person, name: p, hip: [400, 228], face: left, mood: calm, hands: {l: [330, 230], r: [440, 240]}, feet: {l: [374, 336], r: [426, 336]}, beard: true}
-  - {type: scroll, at: [370, 230], scale: 0.8}
-  - {type: crowd, at: [160, 440], scale: 1.12, n: 3, rows: 1}
-  - {type: sound, at: [320, 200], ang: 200, span: 60, n: 3, r0: 20, step: 18}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: e, hip: [120, 360], face: right, mood: calm, beard: true, hands: {r: [190, 260], l: [150, 270]}, feet: {l: [90, 466], r: [150, 466]}, scarf: red}
+  - {type: tablet, at: [190, 230], scale: 1.0}
+  - {type: crowd, at: [420, 440], n: 3, gap: 80}
+  - {type: scroll, at: [340, 360], scale: 0.4}
+  - {type: scroll, at: [420, 360], scale: 0.4}
+  - {type: scroll, at: [500, 360], scale: 0.4}
+  - {type: arrow, pts: [[240, 220], [340, 330]], col: red, w: 3}
+  - {type: arrow, pts: [[240, 210], [420, 330]], col: red, w: 3}
+  - {type: arrow, pts: [[240, 200], [500, 330]], col: red, w: 3}

@@ -1,11 +1,13 @@
 id: demand
 kind: word
 root: mand
-chain: 把事完全交给你 → 一定要办到 → 要求；需求
-idea: 红围巾的人把卷轴重重压到对面人的手里，红箭头向下
+chain: 车子只有一辆 → 许多手伸过来要 → 要求；需求
+idea: 一辆电动车前，一群人高举着手往前挤，红色上升箭头
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [420, 45]]}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: angry, lean: 10, hands: {l: [150, 370], r: [290, 270]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
-  - {type: scroll, at: [310, 270], scale: 0.8}
-  - {type: person, name: q, hip: [420, 364], face: left, mood: surprise, hands: {l: [340, 300], r: [350, 310]}, feet: {l: [398, 466], r: [442, 466]}}
-  - {type: bold_arrow, pts: [[300, 120], [300, 210]], width: 20, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_car, at: [420, 400], scale: 1.5}
+  - {type: crowd, at: [160, 440], n: 4, rows: 2, gap: 45, happy: true}
+  - {type: hand, at: [110, 300], scale: 0.7, ang: 20}
+  - {type: hand, at: [170, 280], scale: 0.7, ang: 30}
+  - {type: hand, at: [230, 300], scale: 0.7, ang: 45}
+  - {type: bold_arrow, pts: [[420, 280], [420, 120]], width: 20, col: red}

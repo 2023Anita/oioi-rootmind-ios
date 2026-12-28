@@ -1,12 +1,13 @@
 id: affirm
 kind: word
 root: firm
-chain: 使坚定 → 斩钉截铁地说 → 断言；肯定
-idea: 人握拳往下一顿，大声说，说话泡里一个红勾
+chain: 法槌落下、文书盖章 → 坚定确认 → 肯定
+idea: 法官一锤敲下，面前的文书盖着红印并打上大对勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45]]}
-  - {type: person, hip: [220, 360], face: right, mood: shout, hands: {r: [300, 330], l: [190, 400]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
-  - {type: fist, at: [310, 330], scale: 0.8}
-  - {type: effort, at: [310, 340], r: 30, angles: [20, 60, 120], len: 14}
-  - {type: bubble, at: [400, 170], rx: 70, ry: 50, kind: speech, fill: gold, tail: [290, 230]}
-  - {type: line, pts: [[373.0, 170], [392.8, 193.4], [432.4, 139.4]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 380], [380, 380]], w: 6}
+  - {type: person, name: j, hip: [150, 330], face: right, mood: calm, hat: ink, hands: {r: [250, 300], l: [120, 370]}, feet: {l: [135, 436], r: [170, 436]}, scarf: false}
+  - {type: gavel, at: [260, 300], scale: 1.4, ang: 60}
+  - {type: effort, at: [300, 350], r: 26, angles: [-150, -90, -30], len: 16, col: red}
+  - {type: paper, at: [460, 300], scale: 1.6, seal: true}
+  - {type: b96_check, at: [470, 290], scale: 1.6}

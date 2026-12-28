@@ -1,11 +1,15 @@
 id: desperately
 kind: word
 root: sper
-chain: 没希望了还拼命 → 拼命地；极度地
-idea: 船已经开走，人在岸边拼尽全力往前跑，伸手去追
+chain: 车门要关了 → 他伸长手拼了命地追 → 拼命地；极度地
+idea: 火车车厢正要开走，红围巾的人满头大汗全力冲刺伸手去够车门
 items:
-  - {type: ground, y: 470, x: [40, 340], shadows: []}
-  - {type: water, y: 460, x: [340, 560], rows: 3, col: sky}
-  - {type: boat, at: [470, 420], scale: 0.7}
-  - {type: person, name: p, hip: [220, 364], face: right, mood: shout, lean: 30, feet: {l: [150, 466], r: [270, 440]}, hands: {r: [330, 280], l: [140, 320]}, scarf: red}
-  - {type: motion, at: [110, 320], ang: 180, n: 4, len: 30, gap: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [330, 250], size: [220, 180], depth: 20, faces: {front: sky}}
+  - {type: b96_window, at: [440, 310], scale: 0.6}
+  - {type: wheel, at: [370, 450], scale: 0.35}
+  - {type: wheel, at: [510, 450], scale: 0.35}
+  - {type: person, name: p, hip: [190, 340], lean: 40, face: right, mood: strain, hands: {r: [320, 300], l: [110, 330]}, feet: {l: [100, 440], r: [250, 466]}, scarf: red}
+  - {type: drops, pts: [[200, 200], [230, 190]], scale: 0.3}
+  - {type: motion, at: [90, 280], ang: 180, n: 4, len: 40, gap: 14}
+  - {type: bold_arrow, pts: [[350, 160], [480, 160]], width: 16, col: red}

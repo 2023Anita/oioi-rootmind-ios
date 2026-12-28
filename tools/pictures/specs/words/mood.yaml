@@ -1,10 +1,11 @@
 id: mood
 kind: word
-chain: 心里像晴天还是阴天 → 情绪；心境
-idea: 一个人头顶半边乌云半边太阳，光照到的那一侧在笑
+chain: 心里像阴天还是晴天 → 情绪；心境
+idea: 左边同一个人垂头丧气头顶乌云，箭头指向右边他抬头笑，头顶出了太阳
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 356], face: front, mood: happy, feet: {l: [275, 466], r: [325, 466]}, scarf: red}
-  - {type: cloud, at: [200, 130], scale: 1.0, dark: true}
-  - {type: sun, at: [410, 120], scale: 0.9}
-  - {type: bold_arrow, pts: [[260, 190], [360, 190]], width: 14, col: red}
+  - {type: cloud, at: [140, 120], scale: 0.8, dark: true, rain: true}
+  - {type: person, hip: [140, 370], lean: 10, face: right, mood: sad, hands: {l: [110, 420], r: [170, 420]}, feet: {l: [120, 466], r: [160, 466]}}
+  - {type: bold_arrow, pts: [[240, 300], [340, 300]], width: 18, col: red}
+  - {type: sun, at: [460, 110], scale: 0.7}
+  - {type: person, hip: [460, 370], face: front, mood: happy, hands: {l: [400, 270], r: [520, 270]}, feet: {l: [440, 466], r: [480, 466]}, scarf: red}

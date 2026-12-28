@@ -1,11 +1,14 @@
 id: estimate
 kind: word
 root: estim
-chain: 估价 → 不细数先看个大概 → 估计
-idea: 人眯眼盯着一堆金币，头上一个思考泡里画着一个约数的天平
+chain: 不一颗颗去数 → 看一眼估个大概 → 估计
+idea: 一个装满糖豆的大玻璃罐，人托腮眯眼打量，想法泡里是一堆大致的豆子和波浪线
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45]]}
-  - {type: person, name: p, hip: [170, 360], face: right, mood: think, hands: {l: [190, 250], r: [240, 310]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
-  - {type: pile, at: [420, 420], scale: 1.6}
-  - {type: bubble, at: [260, 110], rx: 60, ry: 40, kind: thought, fill: gold, tail: [200, 190], dots: [[238, 110], [260, 110], [282, 110]]}
-  - {type: magnifier, at: '@p.hand_r+[30,-10]', scale: 0.9}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_jar, at: [400, 340], scale: 2.0}
+  - {type: pile, at: [400, 440], rows: 6, r: 10, col: red}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: think, hands: {r: [190, 240], l: [120, 360]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: bubble, at: [190, 110], rx: 80, ry: 50, kind: thought, tail: [170, 200], fill: paper}
+  - {type: pile, at: [170, 130], rows: 2, r: 8, col: red}
+  - {type: line, pts: [[205, 112], [215, 104], [225, 112], [235, 104]], w: 3}
+  - {type: line, pts: [[205, 124], [215, 116], [225, 124], [235, 116]], w: 3}

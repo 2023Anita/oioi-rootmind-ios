@@ -1,12 +1,13 @@
 id: conclusion
 kind: word
 root: clud
-chain: 全部合上 → 最后得出的判断 → 结论；结束
-idea: 几条红箭头汇到一个箱子里，箱子合盖上锁，上面一颗星
+chain: 完全合上 → 测完一遍得出判断 → 结论
+idea: 卡车压过新桥做测试，工程师在纸板上打下大红勾，桥上方一个大红勾
 items:
-  - {type: box, at: [240, 330], size: [120, 100], depth: 30}
-  - {type: lock, at: [300, 380], scale: 0.5}
-  - {type: bold_arrow, pts: [[90, 150], [230, 320]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[300, 120], [300, 300]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[510, 150], [370, 320]], width: 12, col: red}
-  - {type: star, at: [300, 470], r: 20, col: gold}
+  - {type: water, y: 470, x: [40, 560], rows: 2, gap: 12}
+  - {type: bridge, at: [330, 380], scale: 1.6}
+  - {type: b97_car, at: [330, 320], scale: 0.9, kind: pickup}
+  - {type: box, at: [300, 300], size: [40, 24], depth: 8}
+  - {type: person, name: e, hip: [90, 356], face: right, mood: happy, hat: gold, hands: {r: [140, 300]}, feet: {l: [70, 466], r: [110, 466]}, scarf: red}
+  - {type: paper, at: [150, 300], scale: 0.4, lines: 2}
+  - {type: b96_check, at: [330, 160], scale: 1.4}

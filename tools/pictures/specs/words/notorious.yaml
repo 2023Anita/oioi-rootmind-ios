@@ -1,12 +1,15 @@
 id: notorious
 kind: word
 root: gno
-chain: 人人都知道 → 坏名声传开 → 臭名昭著的
-idea: 墙上贴着通缉画像，下面的人都指指点点
+chain: 人人都知道 → 这片海岸沉船多名声坏 → 臭名昭著的
+idea: 风暴下礁石海岸，一艘船撞礁倾斜下沉，岸上警告牌画着骷髅，人们指着摇头
 items:
-  - {type: ground, y: 480, x: [40, 560]}
-  - {type: paper, at: [300, 190], scale: 2.0, lines: 0}
-  - {type: person, hip: [300, 210], scale: 0.4, face: front, mood: angry, feet: {l: [294, 250], r: [306, 250]}, hat: ink}
-  - {type: crowd, at: [300, 460], scale: 1.1, n: 5, rows: 1, gap: 80}
-  - {type: hand, at: [140, 320], scale: 0.6, ang: 40, curl: 0.8}
-  - {type: hand, at: [460, 320], scale: 0.6, ang: -40, curl: 0.8}
+  - {type: cloud, at: [300, 90], scale: 1.4, dark: true}
+  - {type: bolt, at: [300, 160], scale: 0.5}
+  - {type: water, y: 380, x: [40, 420], rows: 4, gap: 18}
+  - {type: stone, at: [260, 400], r: 34}
+  - {type: boat, at: [210, 360], scale: 1.0, sail: true, ang: 30}
+  - {type: poly, pts: [[400, 470], [420, 380], [560, 360], [560, 470]], fill: gold}
+  - {type: signpost, at: [460, 300], scale: 0.7}
+  - {type: b97_skull, at: [470, 240], scale: 0.5}
+  - {type: person, hip: [530, 320], face: left, mood: sad, scale: 0.55, hands: {l: [490, 290]}, feet: {l: [522, 366], r: [538, 364]}}

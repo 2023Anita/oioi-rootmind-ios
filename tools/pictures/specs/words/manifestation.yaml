@@ -1,11 +1,13 @@
 id: manifestation
 kind: word
 root: manu
-chain: 摸得到的样子 → 表现出来 → 表现；体现
-idea: 人心里的高兴变成看得见的红心，从胸口冒出来，旁边的人伸手指着
+chain: 压力从里面冒出来 → 夜里瞪眼睡不着 → 表现；体现
+idea: 深夜人躺在床上瞪大眼睛睡不着，时钟指向半夜，头顶小乌云翻滚
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [440, 40]]}
-  - {type: person, name: p, hip: [220, 364], face: right, mood: happy, hands: {l: [160, 250], r: [280, 250]}, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
-  - {type: heart, at: [260, 180], r: 30, col: red}
-  - {type: effort, at: [260, 180], r: 46, angles: [-150, -90, -30, 0], len: 12, col: red}
-  - {type: person, name: q, hip: [440, 364], face: left, mood: surprise, hands: {l: [350, 220]}, feet: {l: [418, 466], r: [462, 466]}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moon, at: [500, 90], scale: 0.5}
+  - {type: bed, at: [300, 420], scale: 1.6}
+  - {type: person, name: p, hip: [330, 370], lean: 90, face: right, mood: surprise, scale: 0.9, feet: {l: [140, 380], r: [140, 360]}, scarf: red}
+  - {type: cloud, at: [420, 220], scale: 0.7, dark: true}
+  - {type: bolt, at: [420, 280], scale: 0.3}
+  - {type: clock, at: [140, 160], scale: 0.6, time: [3, 0]}

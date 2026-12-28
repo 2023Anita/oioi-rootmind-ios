@@ -1,9 +1,12 @@
 id: bulk
 kind: word
-chain: 大部分重量都集中在核心 → 大部分；大量；体积
-idea: 一颗行星剖面，中心的大红核心占了大半
+chain: 大部分的分量都集中在这一块 → 大部分；大量
+idea: 一张饼图，绝大部分被涂成红色的一大块，只剩一小角；旁边一个大麻袋压着一个小麻袋
 items:
-  - {type: ringshape, at: [300, 300], r: 200, fill: sky, opacity: 0.3}
-  - {type: ringshape, at: [300, 300], r: 140, fill: gold, opacity: 0.5}
-  - {type: ringshape, at: [300, 300], r: 90, fill: red, opacity: 0.8}
-  - {type: bold_arrow, pts: [[540, 80], [430, 180], [370, 240]], width: 14, col: red}
+  - {type: ringshape, at: [220, 280], r: 140, fill: red}
+  - {type: poly, pts: [[220, 280], [360, 280], [341, 210]], fill: paper}
+  - {type: line, pts: [[220, 280], [360, 280]], w: 5}
+  - {type: line, pts: [[220, 280], [341, 210]], w: 5}
+  - {type: sack, at: [460, 430], scale: 1.6}
+  - {type: sack, at: [540, 470], scale: 0.5}
+  - {type: ground, y: 500, x: [380, 570]}

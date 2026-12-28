@@ -1,9 +1,15 @@
 id: abolition
 kind: word
-chain: 锁链一下被砸断 → 废除
-idea: 长铁链从中间断开，人双手高举挣脱
+chain: 镣铐断开、人重获自由 → 废除（奴隶制）
+idea: 人高举双臂，手腕上的镣铐从中间断开，断链往两边飞，脚下散落碎链
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: chain, a: [80, 420], b: [520, 420], n: 8, broken: 4}
-  - {type: person, name: p, hip: [300, 294], face: front, mood: happy, hands: {l: [230, 190], r: [370, 190]}, feet: {l: [278.0, 400], r: [322.0, 400]}, scarf: red}
-  - {type: effort, at: [300, 420], r: 40, angles: [-150, -30, 30, 150], len: 14}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [190, 190], r: [410, 190]}, feet: {l: [255, 466], r: [345, 466]}, scarf: red}
+  - {type: ringshape, at: '@p.hand_l', r: 13}
+  - {type: ringshape, at: '@p.hand_r', r: 13}
+  - {type: chain, a: [200, 200], b: [262, 236], n: 3}
+  - {type: chain, a: [400, 200], b: [338, 236], n: 3}
+  - {type: effort, at: [300, 245], r: 26, angles: [-150, -90, -30, 30, 150], len: 22, col: red}
+  - {type: chain, a: [120, 462], b: [200, 456], n: 3}
+  - {type: bold_arrow, pts: [[262, 150], [180, 110]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[338, 150], [420, 110]], width: 16, col: red}

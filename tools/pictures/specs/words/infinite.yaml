@@ -1,12 +1,13 @@
 id: infinite
 kind: word
 root: fin
-chain: 没有边界 → 无边无际 → 无限的
-idea: 一条路一直伸向天边，满天星星，被打叉的栅栏扔在路边
+chain: 没有边界 → 路一直伸到天边没有尽头 → 无限的
+idea: 星空下一条笔直的路一直延伸到地平线之外，路尽头本该有的终点栅栏被打了叉
 items:
-  - {type: path, near: [140, 460, 590], far: [300, 240], center: false}
-  - {type: star_sky, at: [300, 120], pts: [[100, 80], [200, 140], [300, 60], [420, 130], [500, 70]], r: 6}
-  - {type: fence, at: [100, 320], scale: 0.6, n: 3, gap: 20}
-  - {type: line, pts: [[74, 284], [126, 336]], w: 9, col: red, smooth: false}
-  - {type: line, pts: [[126, 284], [74, 336]], w: 9, col: red, smooth: false}
-  - {type: bold_arrow, pts: [[300, 520], [300, 290]], width: 16, col: red}
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 260], [40, 260]], col: sky, opacity: 0.25}
+  - {type: star_sky, pts: [[100, 80], [200, 140], [320, 70], [420, 130], [520, 80], [260, 200], [480, 200]], r: 9}
+  - {type: path, near: [140, 460, 520], far: [300, 260]}
+  - {type: line, pts: [[40, 260], [560, 260]], w: 3}
+  - {type: fence, at: [470, 420], scale: 0.4}
+  - {type: b96_cross_x, at: [470, 400], scale: 0.5}
+  - {type: dashes, pts: [[300, 440], [300, 280]], col: red, head: true}

@@ -1,12 +1,12 @@
 id: favor
 kind: word
-chain: 举手投赞成的那一方 → 恩惠；偏爱
-idea: 一群人大多举起手赞成，旁边画着医院的小房子
+chain: 大块分给偏爱的那个 → 偏爱；恩惠
+idea: 大人切蛋糕，把一大块递给一个孩子（头上有心），另一个孩子只拿到小块
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: crowd, at: [230, 420], scale: 2.0, n: 4, happy: true}
-  - {type: hand, at: [140, 230], scale: 0.6}
-  - {type: hand, at: [230, 210], scale: 0.6}
-  - {type: hand, at: [320, 230], scale: 0.6}
-  - {type: house, at: [480, 460], scale: 0.9}
-  - {type: heart, at: [480, 240], r: 24}
+  - {type: person, hip: [300, 350], face: front, mood: happy, hands: {l: [210, 330], r: [390, 340]}, feet: {l: [276, 466], r: [326, 466]}, scarf: red}
+  - {type: b97_cake, at: [200, 320], scale: 0.9}
+  - {type: b97_cake, at: [400, 334], scale: 0.4}
+  - {type: person, hip: [130, 400], scale: 0.7, face: right, mood: happy, hands: {l: [160, 340], r: [175, 344]}, feet: {l: [112, 466], r: [150, 466]}}
+  - {type: person, hip: [480, 400], scale: 0.7, face: left, mood: sad, hands: {l: [440, 360], r: [430, 362]}, feet: {l: [462, 466], r: [500, 466]}}
+  - {type: heart, at: [130, 220], r: 22}

@@ -1,13 +1,13 @@
 id: result
 kind: word
 root: sal
-chain: 跳回来的东西 → 一下落定的 → 结果；导致
-idea: 人把球扔向墙，球弹回来正好落进篮子里
+chain: 种下种子天天浇 → 最后结出满树果子 → 结果；导致
+idea: 左边人给土里的种子浇水，红箭头指向右边一棵挂满红果的树
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
-  - {type: poly, pts: [[480, 120], [530, 120], [530, 470], [480, 470]], fill: gold}
-  - {type: person, name: p, hip: [150, 364], face: right, mood: happy, feet: {l: [132.0, 466], r: [168.0, 466]}, hands: {r: [230, 260]}, scarf: red}
-  - {type: dashes, pts: [[240, 250], [470, 200]], w: 3, col: red, head: 14}
-  - {type: bold_arrow, pts: [[470, 220], [380, 250], [330, 380]], width: 14, col: red}
-  - {type: bowl, at: [320, 440], scale: 0.8}
-  - {type: ball, at: [320, 420], r: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [100, 360], face: right, mood: happy, hands: {r: [170, 320], l: [160, 330]}, feet: {l: [80, 466], r: [120, 466]}, scarf: red}
+  - {type: jug, at: [190, 330], scale: 0.6, level: 0.5, ang: 40}
+  - {type: drops, pts: [[210, 380], [215, 410]], scale: 0.3}
+  - {type: sprout, at: [220, 455], scale: 0.4, stage: 0, seed: true}
+  - {type: bold_arrow, pts: [[270, 330], [320, 320], [360, 330]], width: 18, col: red}
+  - {type: tree, at: [460, 300], scale: 1.5, fruit: [[-24, -30], [10, -44], [28, -16], [-6, -12], [-30, -6]]}

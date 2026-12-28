@@ -1,15 +1,16 @@
 id: devote
 kind: word
 root: vot
-chain: 把自己完全许出去 → 献身；致力于
-idea: 科学家几十年如一日伏案看显微镜，沙漏一次次倒转
+chain: 三十年守在林子里看猩猩 → 把一生都投进去 → 献身；致力于
+idea: 白胡子的人蹲在树下拿本子观察猩猩，旁边一摞翻过的日历和沙漏
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: line, pts: [[240, 380], [480, 380]], w: 6}
-  - {type: line, pts: [[260, 382], [260, 466]], w: 4}
-  - {type: line, pts: [[460, 382], [460, 466]], w: 4}
-  - {type: magnifier, at: [330, 340], scale: 0.8}
-  - {type: person, name: p, hip: [200, 356], lean: 20, face: right, mood: think, hands: {r: [310, 350]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red, hair: bun}
-  - {type: hourglass, at: [430, 320], scale: 0.6}
-  - {type: hourglass, at: [480, 180], scale: 0.6, ang: 180}
-  - {type: heart, at: [150, 150], r: 18}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [470, 300], scale: 1.0}
+  - {type: b103_monkey, at: [430, 410], scale: 1.2}
+  - {type: person, name: p, hip: [200, 414], lean: 15, face: right, mood: happy, beard: true, hands: {r: [270, 370], l: [250, 380]}, feet: {l: [180, 466], r: [250, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: book, at: [280, 360], scale: 0.5}
+  - {type: b97_calendar, at: [110, 150], scale: 0.6}
+  - {type: b97_calendar, at: [125, 165], scale: 0.6}
+  - {type: b97_calendar, at: [140, 180], scale: 0.6}
+  - {type: hourglass, at: [260, 150], scale: 0.6}
+  - {type: dashes, pts: [[300, 340], [380, 380]], w: 3, head: 12}

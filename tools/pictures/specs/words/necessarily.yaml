@@ -1,11 +1,13 @@
 id: necessarily
 kind: word
 root: cede
-chain: 不让你走开 → 非这样不可 → 必然；一定
-idea: 两边高墙夹着，只有一条路，人只能顺着往前走
+chain: 不让你走开 → 一松手苹果必然往下掉 → 必然；一定
+idea: 手一松开，苹果笔直往下掉，三颗苹果都落在同一条向下的箭头上
 items:
-  - {type: poly, pts: [[40, 180], [190, 180], [190, 470], [40, 470]], fill: ink}
-  - {type: poly, pts: [[410, 180], [560, 180], [560, 470], [410, 470]], fill: ink}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 380], face: front, mood: think, scale: 0.8, feet: {l: [279, 466], r: [321, 466]}, scarf: red}
-  - {type: bold_arrow, pts: [[300, 270], [300, 140]], width: 18, col: red}
+  - {type: hand, at: [300, 90], scale: 1.0, ang: 180, spread: 0.8, sleeve: true}
+  - {type: b98_fruit, at: [300, 200], scale: 0.6}
+  - {type: dashes, pts: [[300, 240], [300, 400]], w: 4}
+  - {type: bold_arrow, pts: [[400, 160], [400, 420]], width: 20, col: red}
+  - {type: b98_fruit, at: [300, 440], scale: 0.6}
+  - {type: tree, at: [120, 300], scale: 0.9}

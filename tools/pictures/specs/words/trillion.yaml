@@ -1,11 +1,13 @@
 id: trillion
 kind: word
 root: llion
-chain: 三 + 百万 → 百万的三次方 → 万亿
-idea: 三座更高的硬币塔，高得快顶到天
+chain: 堆成山的钱，多到数不清 → 万亿
+idea: 一座比人高好几倍、由数不清的硬币堆成的大山，一个小人仰头看呆了
 items:
-  - {type: line, pts: [[60, 480], [540, 480]], w: 4}
-  - {type: coin, at: [160, 450], scale: 1.4, stack: 14}
-  - {type: coin, at: [300, 450], scale: 1.4, stack: 14}
-  - {type: coin, at: [440, 450], scale: 1.4, stack: 14}
-  - {type: bold_arrow, pts: [[540, 420], [540, 120]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[360, 160]]}
+  - {type: pile, at: [370, 466], rows: 9, r: 20}
+  - {type: coin, at: [370, 110], scale: 0.5}
+  - {type: coin, at: [300, 190], scale: 0.5}
+  - {type: coin, at: [440, 200], scale: 0.5}
+  - {type: person, name: p, hip: [100, 410], face: right, mood: surprise, scale: 0.6, look: -40, hands: {r: [130, 370], l: [80, 370]}, feet: {l: [90, 466], r: [115, 466]}, scarf: red}
+  - {type: effort, at: [100, 350], r: 30, angles: [-150, -90, -30], len: 10, col: red}

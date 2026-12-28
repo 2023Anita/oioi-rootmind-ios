@@ -1,12 +1,15 @@
 id: contemporary
 kind: word
 root: temp
-chain: 处在同一时间的 → 同时代的 → 当代的
-idea: 一只大钟下，两个人并肩站着，红箭头一起指向钟
+chain: 处在同一时间的 → 当今时代 → 当代的；同时代的
+idea: 一条时间箭头：左端是褪色的古石柱，右端“现在”的红点上站着一位活着的画家和他色彩鲜明的抽象画
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40], [400, 40]]}
-  - {type: clock, at: [300, 150], scale: 1.1, time: [10, 10]}
-  - {type: person, name: a, hip: [200, 356], face: right, mood: happy, hands: {r: [300, 330]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
-  - {type: person, name: b, hip: [400, 356], face: left, mood: happy, hands: {l: [300, 330]}, feet: {l: [378, 466], r: [422, 466]}}
-  - {type: arrow, pts: [[200, 220], [250, 180]], col: red, w: 5}
-  - {type: arrow, pts: [[400, 220], [350, 180]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bold_arrow, pts: [[50, 440], [300, 440], [550, 440]], width: 14, col: ink}
+  - {type: pillar, at: [100, 320], scale: 0.8}
+  - {type: ball, at: [430, 440], r: 16, col: red}
+  - {type: b102_frame, at: [470, 200], size: [130, 110], fill: paper, opacity: 0.9}
+  - {type: ball, at: [440, 190], r: 20, col: red}
+  - {type: poly, pts: [[460, 240], [500, 160], [520, 240]], fill: sky}
+  - {type: person, name: p, hip: [360, 330], face: right, mood: happy, scale: 0.8, hands: {r: [410, 230]}, feet: {l: [345, 426], r: [375, 426]}, scarf: red}
+  - {type: brush, at: [410, 230], scale: 0.5, ang: 30}

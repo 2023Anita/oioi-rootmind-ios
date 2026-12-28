@@ -1,11 +1,15 @@
 id: horrible
 kind: word
 chain: 吃一口差点吐出来 → 可怕的；糟糕的
-idea: 人对着一碗冒绿气的饭，捂嘴皱眉往后躲，苍蝇在碗上飞
+idea: 一个人吃了一口碗里冒臭气的饭，脸发绿、舌头吐出、捂着嘴后仰，碗上飞着苍蝇
 items:
-  - {type: line, pts: [[60, 420], [540, 420]], w: 5}
-  - {type: bowl, at: [380, 390], scale: 1.3, food: true}
-  - {type: wash, pts: [[340, 330], [370, 290], [400, 330], [420, 280], [440, 320], [400, 350]], col: sage, opacity: 0.7}
-  - {type: b97_bug, at: [450, 250], scale: 0.3, ang: 30}
-  - {type: b97_bug, at: [320, 260], scale: 0.25, ang: -20}
-  - {type: person, name: p, hip: [180, 330], lean: -15, face: right, mood: strain, hands: {r: [240, 220], l: [130, 320]}, feet: {l: [150, 416], r: [210, 416]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [230, 358], lean: -20, face: right, mood: angry, head_wash: sage, hands: {r: [250, 210], l: [170, 330]}, feet: {l: [210, 466], r: [270, 466]}, scarf: red}
+  - {type: line, pts: [[360, 380], [520, 380]], w: 6}
+  - {type: line, pts: [[440, 380], [440, 468]], w: 5}
+  - {type: bowl, at: [430, 360], scale: 0.7, food: true}
+  - {type: line, pts: [[410, 330], [400, 290], [420, 260]], w: 3, col: sage}
+  - {type: line, pts: [[450, 330], [460, 290], [440, 260]], w: 3, col: sage}
+  - {type: b97_bug, at: [470, 240], scale: 0.25}
+  - {type: b97_bug, at: [400, 220], scale: 0.25}
+  - {type: effort, at: [240, 200], r: 40, angles: [200, 250, 300], len: 16}

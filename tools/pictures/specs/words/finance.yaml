@@ -1,12 +1,18 @@
 id: finance
 kind: word
 root: fin
-chain: 了结债务 → 把钱的事管清 → 财政；资助
-idea: 人把最后一枚硬币交给对方，账本上打勾
+chain: 把钱的事管清楚 → 掏钱把工程建起来 → 财政；资助
+idea: 一大袋钱倒出硬币流向一座正在搭建的水塔与水管工程
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 45], [430, 45]]}
-  - {type: person, hip: [180, 360], face: right, mood: calm, hands: {r: [280, 320], l: [150, 400]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
-  - {type: coin_face, at: [300, 316], scale: 0.4}
-  - {type: person, hip: [430, 360], face: left, mood: happy, hands: {l: [320, 320], r: [460, 400]}, feet: {l: [400, 466], r: [460, 466]}}
-  - {type: paper, at: [300, 150], scale: 1.0, lines: 3}
-  - {type: line, pts: [[286.0, 140], [303.6, 160.8], [338.8, 112.8]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moneybag, at: [120, 300], scale: 1.1, ang: 30}
+  - {type: coin, at: [190, 340], scale: 0.25}
+  - {type: coin, at: [220, 370], scale: 0.25}
+  - {type: coin, at: [250, 395], scale: 0.25}
+  - {type: bold_arrow, pts: [[200, 270], [290, 250], [330, 260]], width: 14, col: red}
+  - {type: b98_pipeline, pts: [[300, 440], [560, 440]]}
+  - {type: b98_cylinder, at: [440, 200], scale: 1.2, col: sky}
+  - {type: line, pts: [[400, 250], [380, 440]], w: 5}
+  - {type: line, pts: [[480, 250], [500, 440]], w: 5}
+  - {type: line, pts: [[390, 340], [490, 340]], w: 4}
+  - {type: ladder, at: [520, 360], scale: 0.6}

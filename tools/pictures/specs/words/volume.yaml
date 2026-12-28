@@ -1,11 +1,15 @@
 id: volume
 kind: word
 root: volv
-chain: 一卷书 → 有大小的一卷 → 体积；音量；卷
-idea: 一卷卷书立在一起，旁边量杯装着水显示体积
+chain: 水冻成冰，鼓出瓶口 → 占的空间变大 → 体积
+idea: 左边一瓶水，红箭头指向右边同一个瓶子冻成冰，冰从瓶口鼓出来，瓶身裂开
 items:
-  - {type: scroll, at: [150, 300], scale: 1.4, ang: 90}
-  - {type: book, at: [290, 330], scale: 0.9}
-  - {type: jug, at: [450, 330], scale: 1.2, level: 0.6}
-  - {type: arrow, pts: [[520, 380], [520, 260]], col: red, w: 5}
-  - {type: ground, y: 470, x: [60, 540], shadows: []}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_liqbottle, at: [150, 340], scale: 2.0}
+  - {type: wash, pts: [[115, 300], [185, 300], [185, 460], [115, 460]], col: sky}
+  - {type: bold_arrow, pts: [[240, 300], [320, 300]], width: 18, col: red}
+  - {type: b98_liqbottle, at: [440, 340], scale: 2.0}
+  - {type: wash, pts: [[405, 230], [475, 230], [475, 460], [405, 460]], col: paper}
+  - {type: poly, pts: [[420, 230], [460, 230], [470, 160], [440, 130], [410, 160]], fill: sky}
+  - {type: line, pts: [[475, 330], [495, 350], [480, 380]], col: red, w: 4}
+  - {type: bold_arrow, pts: [[540, 230], [540, 140]], width: 14, col: red}

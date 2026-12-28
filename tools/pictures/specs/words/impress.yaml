@@ -1,13 +1,13 @@
 id: impress
 kind: word
 root: press
-chain: 压进去 → 印进别人心里 → 使印象深刻
-idea: 红围巾的人亮出一颗宝石，对面的人看呆了，红箭头指进他胸口
+chain: 压进去 → 印进心里 → 给…留下深刻印象
+idea: 一尊高大的雕像立在台座上，脚下的游客仰头张嘴，一只手把印章压进一颗心里留下印
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 40], [430, 40]]}
-  - {type: person, name: p, hip: [170, 364], face: right, mood: happy, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [250, 240], l: [140, 360]}, scarf: red}
-  - {type: gem, at: [262, 220], scale: 0.6}
-  - {type: person, name: b, hip: [430, 364], face: left, mood: surprise, feet: {l: [412.0, 466], r: [448.0, 466]}, hands: {l: [380, 330], r: [470, 330]}}
-  - {type: heart, at: [430, 300], r: 14}
-  - {type: bold_arrow, pts: [[320, 290], [400, 300]], width: 14, col: red}
-  - {type: star, at: [330, 160], r: 12, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [260, 380], size: [140, 90], depth: 14, faces: {front: gold}}
+  - {type: person, hip: [330, 230], scale: 1.3, face: left, mood: calm, hands: {l: [250, 140], r: [360, 300]}, feet: {l: [300, 378], r: [360, 378]}}
+  - {type: person, hip: [130, 400], scale: 0.6, look: -30, face: right, mood: surprise, hands: {l: [110, 440], r: [150, 440]}, feet: {l: [116, 466], r: [146, 466]}, scarf: red}
+  - {type: heart, at: [500, 400], r: 34}
+  - {type: stamp, at: [500, 320], scale: 0.5}
+  - {type: bold_arrow, pts: [[500, 250], [500, 290]], width: 10, col: red}

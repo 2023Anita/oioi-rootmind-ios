@@ -1,11 +1,16 @@
 id: gorgeous
 kind: word
-chain: 白沙碧水的海滩 → 极美的
-idea: 阳光下白沙海滩、棕榈树、清澈的海水闪着光
+chain: 美得让人捂脸惊叹 → 极美的
+idea: 一个人双手捧脸、眼冒星星，望着眼前开满鲜花、夕阳映照的白沙碧海
 items:
-  - {type: sun, at: [450, 120], scale: 0.9}
-  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
-  - {type: poly, pts: [[40, 360], [260, 330], [420, 380], [40, 400]], fill: gold}
-  - {type: tree, at: [130, 260], scale: 1.2}
-  - {type: star, at: [400, 300], r: 12, col: gold}
-  - {type: star, at: [480, 420], r: 10, col: gold}
+  - {type: sun, at: [420, 200], scale: 0.9, half: true}
+  - {type: water, y: 330, x: [240, 560], rows: 3, gap: 14}
+  - {type: wash, pts: [[40, 470], [560, 470], [560, 340], [240, 330], [40, 420]], col: gold, opacity: 0.35}
+  - {type: b97_palm, at: [500, 260], scale: 0.9}
+  - {type: flower, at: [300, 430], scale: 0.5}
+  - {type: flower, at: [380, 440], scale: 0.45}
+  - {type: flower, at: [460, 430], scale: 0.5}
+  - {type: person, hip: [140, 362], face: right, mood: surprise, hands: {l: [150, 236], r: [180, 236]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
+  - {type: star, at: [200, 180], r: 12, col: gold}
+  - {type: star, at: [90, 190], r: 10, col: gold}
+  - {type: heart, at: [240, 230], r: 14}

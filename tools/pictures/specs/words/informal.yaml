@@ -1,13 +1,15 @@
 id: informal
 kind: word
 root: form
-chain: 不按正式形式 → 随随便便 → 非正式的
-idea: 人盘腿坐在地上捧着杯子笑，一顶礼帽扔在旁边打红叉
+chain: 不按正式样子 → 朋友席地而坐随便聊 → 非正式的
+idea: 草地上铺着野餐布，几个人盘腿坐着说笑，有人光脚、有人躺着，饮料零食随意摆放
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: person, hip: [260, 420], face: right, mood: happy, hands: {r: [320, 380], l: [310, 390]}, feet: {l: [330, 466], r: [200, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: cup, at: [335, 370], scale: 0.6, steam: true}
-  - {type: line, pts: [[440, 450], [500, 450]], w: 6}
-  - {type: poly, pts: [[450, 450], [455, 410], [485, 410], [490, 450]], fill: ink}
-  - {type: line, pts: [[440, 400], [500, 460]], w: 9, col: red, smooth: false}
-  - {type: line, pts: [[500, 400], [440, 460]], w: 9, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [500, 250], scale: 1.0}
+  - {type: wash, pts: [[100, 450], [460, 450], [500, 475], [60, 475]], col: red, opacity: 0.5}
+  - {type: person, hip: [150, 430], scale: 0.85, face: right, mood: happy, hands: {l: [130, 400], r: [200, 380]}, feet: {l: [200, 460], r: [210, 456]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: person, hip: [330, 430], scale: 0.85, face: left, mood: happy, hands: {l: [290, 380], r: [360, 420]}, feet: {l: [280, 460], r: [270, 456]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: cup, at: [240, 440], scale: 0.4}
+  - {type: bread, at: [400, 450], scale: 0.4}
+  - {type: bubble, at: [240, 250], rx: 50, ry: 34, tail: [180, 320]}
+  - {type: heart, at: [240, 250], r: 12}

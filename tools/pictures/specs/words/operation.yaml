@@ -1,11 +1,12 @@
 id: operation
 kind: word
 root: oper
-chain: 工作起来 → 操作；手术；运作
-idea: 机器的操纵杆被拉下，齿轮转起来，灯亮了
+chain: 工作起来 → 医生在灯下动手术 → 手术；运作
+idea: 病人躺在手术台上，医生戴帽站旁边手持小刀，头顶一盏大灯照下来
 items:
-  - {type: lever, at: [300, 360], scale: 2.0}
-  - {type: gear, at: [150, 200], scale: 0.8}
-  - {type: orbit, at: [150, 200], rx: 60, ry: 60, a0: 200, a1: 320, col: red}
-  - {type: bulb, at: [460, 190], scale: 0.7, 'on': true}
   - {type: ground, y: 470, x: [40, 560]}
+  - {type: bed, at: [250, 420], scale: 1.6}
+  - {type: person, name: pt, hip: [250, 370], lean: 90, face: right, mood: sleep, hands: {l: [300, 372], r: [300, 380]}, feet: {l: [140, 374], r: [140, 380]}}
+  - {type: b98_spotlight, at: [300, 90], to: [270, 360], spread: 90}
+  - {type: person, name: d, hip: [460, 360], face: left, mood: calm, hat: sky, hands: {l: [370, 330], r: [500, 380]}, feet: {l: [430, 466], r: [490, 466]}, scarf: red}
+  - {type: knife, at: [360, 320], scale: 0.5, ang: -120}

@@ -1,11 +1,15 @@
 id: democratic
 kind: word
 root: cracy
-chain: 人民来统治的 → 民主的
-idea: 人们排队把选票投进票箱
+chain: 人人排队投下自己一票 → 民主的
+idea: 一排人依次往投票箱里投选票，第一个人正把票塞进去
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: ballot, at: [420, 380], scale: 1.4}
-  - {type: crowd, at: [170, 445], scale: 0.96, n: 3, rows: 1}
-  - {type: person, name: p, hip: [300, 358], face: right, mood: calm, hands: {r: [380, 300]}, feet: {l: [274, 466], r: [326, 466]}, scarf: red}
-  - {type: paper, at: [390, 290], scale: 0.4}
+  - {type: ballot, at: [460, 400], scale: 1.3}
+  - {type: person, name: a, hip: [350, 360], face: right, mood: happy, hands: {r: [440, 320], l: [320, 380]}, feet: {l: [330, 466], r: [370, 466]}, scarf: red}
+  - {type: paper, at: [445, 300], scale: 0.35, lines: 2}
+  - {type: person, name: b, hip: [240, 365], face: right, scale: 0.9, hands: {r: [280, 330], l: [220, 380]}, feet: {l: [220, 466], r: [260, 466]}}
+  - {type: person, name: c, hip: [150, 365], face: right, scale: 0.9, dress: sage, hair: long, hands: {r: [190, 330], l: [130, 380]}, feet: {l: [130, 466], r: [170, 466]}}
+  - {type: person, name: d, hip: [65, 370], face: right, scale: 0.8, hands: {r: [100, 340], l: [50, 380]}, feet: {l: [50, 466], r: [85, 466]}}
+  - {type: paper, at: [285, 320], scale: 0.25, lines: 1}
+  - {type: paper, at: [195, 320], scale: 0.25, lines: 1}

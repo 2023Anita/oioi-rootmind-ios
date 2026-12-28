@@ -1,12 +1,11 @@
 id: competent
 kind: word
 root: pet
-chain: 追得上要求 → 跳过了标杆 → 有能力的
-idea: 跳高的人轻松越过横杆
+chain: 追得上要求 → 重担也能轻松扛起 → 有能力的
+idea: 一个人面带微笑，单手轻松举起很重的杠铃，旁边红勾
 items:
-  - {type: ground, y: 480, x: [40, 560]}
-  - {type: line, pts: [[200, 480], [200, 300]], w: 5}
-  - {type: line, pts: [[420, 480], [420, 300]], w: 5}
-  - {type: line, pts: [[200, 300], [420, 300]], w: 4, col: red}
-  - {type: person, hip: [310, 230], lean: 70, face: right, mood: happy, hands: {r: [380, 200], l: [240, 190]}, feet: {l: [220, 240], r: [240, 220]}}
-  - {type: dashes, pts: [[100, 470], [200, 260], [310, 200], [440, 260], [520, 470]], col: gold}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
+  - {type: barbell, at: [300, 150], scale: 1.6}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: happy, hands: {l: [230, 160], r: [370, 160]}, feet: {l: [265, 466], r: [335, 466]}, scarf: red}
+  - {type: b96_check, at: [480, 300], scale: 1.0}
+  - {type: star, at: [120, 300], r: 14, col: gold}

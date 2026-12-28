@@ -1,9 +1,13 @@
 id: clarity
 kind: word
 root: clar
-chain: 清楚明亮 → 清晰
-idea: 眼睛透过放大镜，看到的花纹格外清楚
+chain: 清楚明亮 → 雾散了，一切看得真切 → 清晰
+idea: 左边的树罩在浓雾里看不清，红箭头指向右边，雾散后同一棵树轮廓清清楚楚、阳光闪亮
 items:
-  - {type: eye_small, at: [140, 300], scale: 1.6}
-  - {type: magnifier, at: [320, 300], scale: 1.6}
-  - {type: flower, at: [480, 320]}
+  - {type: ground, y: 450, x: [40, 560]}
+  - {type: tree, at: [140, 300], scale: 0.9}
+  - {type: b98_fog, x: [40, 250], y: 200, rows: 5}
+  - {type: bold_arrow, pts: [[250, 300], [310, 300], [350, 300]], width: 20, col: red}
+  - {type: tree, at: [460, 300], scale: 0.9}
+  - {type: sun, at: [530, 110], scale: 0.6}
+  - {type: star, at: [400, 180], r: 10, col: gold}

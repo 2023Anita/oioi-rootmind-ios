@@ -1,13 +1,14 @@
 id: continental
 kind: word
 root: tain
-chain: 大块陆地的 → 大陆的
-idea: 两块大陆板块挨在一起缓慢挪动，中间一道裂缝，箭头各指一边
+chain: 大块陆地的 → 大陆板块慢慢漂移 → 大陆的
+idea: 两大块陆地板块沿一条裂缝慢慢分开，红箭头指向两边，旁边一只蜗牛表示很慢
 items:
-  - {type: wash, pts: [[66, 380], [534, 380], [534, 500], [66, 500]], col: sky, opacity: 0.3}
-  - {type: poly, pts: [[60, 260], [290, 230], [280, 380], [70, 380]], fill: gold, opacity: 0.7}
-  - {type: poly, pts: [[310, 230], [540, 260], [530, 380], [300, 380]], fill: sage, opacity: 0.6}
-  - {type: mountain, at: [160, 300], scale: 0.6}
-  - {type: tree, at: [420, 300], scale: 0.4}
-  - {type: arrow, pts: [[240, 180], [120, 180]], col: red, w: 5}
-  - {type: arrow, pts: [[360, 180], [480, 180]], col: red, w: 5}
+  - {type: water, y: 460, x: [40, 560], rows: 3, gap: 14}
+  - {type: poly, pts: [[60, 180], [200, 140], [270, 200], [250, 330], [140, 380], [60, 320]], fill: sage}
+  - {type: poly, pts: [[320, 170], [470, 150], [540, 230], [500, 360], [350, 350], [330, 260]], fill: gold}
+  - {type: mountain, at: [150, 260], scale: 0.4}
+  - {type: tree, at: [430, 250], scale: 0.3}
+  - {type: arrow, pts: [[230, 110], [130, 110]], col: red, w: 5}
+  - {type: arrow, pts: [[370, 110], [470, 110]], col: red, w: 5}
+  - {type: b97_snail, at: [300, 420], scale: 0.5}

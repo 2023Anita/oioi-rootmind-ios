@@ -1,9 +1,18 @@
 id: efficiency
 kind: word
 root: fac
-chain: 做出成果的程度 → 用时少成果多 → 效率
-idea: 沙漏只漏了一点，旁边已经堆起一大摞做好的箱子
+chain: 同样一段时间 → 机器纺出一大堆 → 效率
+idea: 左边一人满头汗手纺出一卷线，右边一台机器同时吐出一大堆线卷，中间同一只钟
 items:
-  - {type: hourglass, at: [170, 320], scale: 2.0, top: 0.9}
-  - {type: blocks, at: [300, 470], size: [60, 44], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0.5, 2], [1.5, 2], [1, 3]], cols: [gold]}
-  - {type: bold_arrow, pts: [[300, 140], [440, 140]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [110, 360], lean: 15, face: right, mood: strain, hands: {r: [170, 340], l: [160, 350]}, feet: {l: [80, 466], r: [140, 466]}}
+  - {type: spool, at: [180, 420], scale: 0.4}
+  - {type: drops, pts: [[90, 220]], scale: 0.3}
+  - {type: clock, at: [300, 120], scale: 0.6}
+  - {type: lever, at: [400, 360], scale: 1.0}
+  - {type: spool, at: [470, 430], scale: 0.35}
+  - {type: spool, at: [510, 440], scale: 0.35}
+  - {type: spool, at: [490, 400], scale: 0.35}
+  - {type: spool, at: [530, 405], scale: 0.35}
+  - {type: spool, at: [450, 450], scale: 0.35}
+  - {type: bold_arrow, pts: [[240, 260], [360, 260]], width: 14, col: red}

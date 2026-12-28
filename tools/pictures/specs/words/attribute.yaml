@@ -1,11 +1,13 @@
 id: attribute
 kind: word
 root: tribut
-chain: 把原因给到某处 → 归因于 → 属性
-idea: 人指着自己的奖杯，红箭头把功劳送回自己努力挥汗的样子
+chain: 奖杯一路连回流汗苦练 → 把成功归于努力 → 归因于
+idea: 举着奖杯的人身后，一条红色虚线把奖杯连回他昨天满头大汗举杠铃的样子
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, hands: {r: [270, 330], l: [210, 240]}, feet: {l: [178, 466], r: [222, 466]}, bend: {l_arm: 1}, scarf: red}
-  - {type: trophy, at: [330, 420], scale: 0.9}
-  - {type: drops, pts: [[170, 210], [240, 200]], scale: 0.25}
-  - {type: bold_arrow, pts: [[360, 320], [380, 220], [280, 160], [240, 190]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: w, hip: [420, 360], face: front, mood: happy, hands: {l: [380, 210], r: [460, 300]}, feet: {l: [395, 466], r: [445, 466]}, scarf: red}
+  - {type: trophy, at: [380, 180], scale: 0.9}
+  - {type: person, name: t, hip: [150, 370], face: front, mood: strain, scale: 0.8, hands: {l: [100, 260], r: [200, 260]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: barbell, at: [150, 255], scale: 1.0}
+  - {type: drops, pts: [[110, 300], [190, 300]], scale: 0.22}
+  - {type: dashes, pts: [[350, 170], [250, 120], [180, 200]], col: red, w: 5, head: true}

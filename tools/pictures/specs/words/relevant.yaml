@@ -1,13 +1,13 @@
 id: relevant
 kind: word
 root: lev
-chain: 再举起来对一对 → 正好对得上 → 相关的
-idea: 手拿起一块拼图，正好嵌进缺口，红勾
+chain: 举起来对一对 → 正好嵌进缺口 → 相关的
+idea: 一只手把一块拼图正好放进缺口，红色箭头向下，旁边一块形状不对的打红叉
 items:
-  - {type: poly, pts: [[120, 200], [480, 200], [480, 420], [120, 420]], fill: sky, opacity: 0.5}
-  - {type: line, pts: [[120, 200], [480, 200], [480, 420], [120, 420], [120, 200]], w: 4, smooth: false}
-  - {type: poly, pts: [[260, 260], [340, 260], [340, 360], [260, 360]], fill: paper}
-  - {type: poly, pts: [[270, 120], [330, 120], [330, 200], [270, 200]], fill: red}
-  - {type: hand, at: [300, 110], scale: 0.8, ang: 180}
-  - {type: dashes, pts: [[300, 210], [300, 250]], w: 3, head: 12, col: red}
-  - {type: line, pts: [[446.0, 120], [463.6, 140.8], [498.8, 92.8]], w: 8, col: red, smooth: false}
+  - {type: blocks, at: [140, 500], size: [80, 80], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [3, 1]], cols: [gold, sky]}
+  - {type: b97_puzzle, at: [340, 250], scale: 0.8, col: red}
+  - {type: hand, at: [350, 160], scale: 0.9, ang: 180, curl: 0.4}
+  - {type: bold_arrow, pts: [[440, 200], [440, 280], [440, 360]], width: 16, col: red}
+  - {type: dashes, pts: [[340, 310], [340, 370]], w: 3, col: red, head: 12}
+  - {type: poly, pts: [[90, 200], [160, 190], [170, 250], [100, 260]], fill: sage}
+  - {type: b96_cross_x, at: [130, 160], scale: 0.4}

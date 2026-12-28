@@ -1,13 +1,18 @@
 id: budget
 kind: word
-chain: 事先分好的一笔钱 → 预算
-idea: 一摞硬币被分成几小堆，最小那堆旁边画着书
+chain: 一罐钱分进几个小罐，图书馆那罐被剪掉一截 → 预算
+idea: 大钱罐里的硬币沿箭头分到三个小罐（房子、面包、书），书那罐被剪刀剪掉一截
 items:
-  - {type: coin, at: [120, 420], scale: 0.9, stack: 6}
-  - {type: coin, at: [260, 420], scale: 0.9, stack: 4}
-  - {type: coin, at: [400, 420], scale: 0.9, stack: 2}
-  - {type: book, at: [400, 260], scale: 0.5}
-  - {type: house, at: [120, 230], scale: 0.4}
-  - {type: bread, at: [260, 260], scale: 0.4}
-  - {type: arrow, pts: [[400, 180], [400, 220]], col: red, w: 5}
-  - {type: line, pts: [[60, 470], [540, 470]], w: 3}
+  - {type: jug, at: [300, 140], scale: 1.2, level: 0.7}
+  - {type: coin, at: [300, 150], scale: 0.5, stack: 3}
+  - {type: arrow, pts: [[260, 210], [140, 320]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 220], [300, 320]], col: red, w: 5}
+  - {type: arrow, pts: [[340, 210], [460, 320]], col: red, w: 5}
+  - {type: b97_bucket, at: [140, 430], scale: 0.9, level: 0.6}
+  - {type: house, at: [140, 370], scale: 0.3}
+  - {type: b97_bucket, at: [300, 430], scale: 0.9, level: 0.6}
+  - {type: bread, at: [300, 360], scale: 0.4}
+  - {type: b97_bucket, at: [460, 450], scale: 0.7, level: 0.3}
+  - {type: book, at: [460, 380], scale: 0.4}
+  - {type: scissors, at: [540, 440], scale: 0.6, ang: 180}
+  - {type: dashes, pts: [[400, 420], [520, 420]], col: red, w: 4}

@@ -1,17 +1,18 @@
 id: forum
 kind: word
-chain: 大家把想法贴出来讨论 → 论坛
-idea: 一块大布告板上贴满纸条，几个人围着贴纸、讨论
+chain: 大家围着桌子各说各的想法 → 论坛
+idea: 四个人围坐在圆桌边，每人头上一个装着不同图案的对话泡，正在讨论
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[150, 100], [450, 100], [450, 300], [150, 300]], fill: gold}
-  - {type: line, pts: [[150, 100], [450, 100], [450, 300], [150, 300], [150, 100]], w: 5, smooth: false}
-  - {type: line, pts: [[200, 300], [200, 470]], w: 5}
-  - {type: line, pts: [[400, 300], [400, 470]], w: 5}
-  - {type: paper, at: [200, 160], scale: 0.4, ang: -8}
-  - {type: paper, at: [280, 200], scale: 0.4, ang: 5}
-  - {type: paper, at: [360, 150], scale: 0.4, ang: -4}
-  - {type: paper, at: [410, 240], scale: 0.35, ang: 10}
-  - {type: person, name: a, hip: [100, 390], scale: 0.75, face: right, mood: happy, hands: {r: [180, 260], l: [80, 400]}, feet: {l: [80, 468], r: [120, 468]}, scarf: red}
-  - {type: person, name: b, hip: [300, 395], scale: 0.7, face: left, mood: think, hands: {l: [270, 330], r: [320, 400]}, feet: {l: [285, 468], r: [315, 468]}}
-  - {type: person, name: c, hip: [500, 390], scale: 0.75, face: left, mood: happy, hands: {l: [460, 300], r: [520, 400]}, feet: {l: [480, 468], r: [520, 468]}}
+  - {type: wash, pts: [[170, 390], [430, 390], [470, 420], [130, 420]], col: gold, opacity: 0.5}
+  - {type: person, hip: [130, 380], scale: 0.85, face: right, mood: happy, hands: {l: [180, 390], r: [190, 380]}, feet: {l: [110, 466], r: [150, 466]}}
+  - {type: person, hip: [470, 380], scale: 0.85, face: left, mood: happy, hands: {l: [420, 380], r: [410, 390]}, feet: {l: [450, 466], r: [490, 466]}}
+  - {type: crowd, at: [300, 400], n: 2, rows: 1, gap: 110}
+  - {type: bubble, at: [110, 160], rx: 60, ry: 40, tail: [130, 250]}
+  - {type: bulb, at: [110, 160], scale: 0.3}
+  - {type: bubble, at: [250, 120], rx: 55, ry: 38, tail: [250, 300]}
+  - {type: heart, at: [250, 120], r: 14}
+  - {type: bubble, at: [380, 120], rx: 55, ry: 38, tail: [360, 300]}
+  - {type: star, at: [380, 120], r: 14, col: gold}
+  - {type: bubble, at: [500, 170], rx: 55, ry: 38, tail: [470, 250]}
+  - {type: b96_cross_x, at: [500, 170], scale: 0.3}

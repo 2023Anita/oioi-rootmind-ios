@@ -1,11 +1,12 @@
 id: constituent
 kind: word
 root: sist
-chain: 构成整体的一份 → 成分；选民
-idea: 一个人把选票投进票箱，他也是这群人里的一员
+chain: 构成整体的一份 → 氢和氧组成一滴水 → 成分；组成的
+idea: 一大滴水里面是一个大红球（氧）连着两个小蓝球（氢）
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: ballot, at: [400, 400], scale: 1.2}
-  - {type: person, name: p, hip: [270, 364], face: right, mood: calm, feet: {l: [252.0, 466], r: [288.0, 466]}, hands: {r: [380, 330]}, scarf: red}
-  - {type: crowd, at: [120, 436], scale: 0.8, n: 3, rows: 1, gap: 50}
-  - {type: dashes, pts: [[380, 320], [400, 350]], w: 3, col: red, head: 14}
+  - {type: drop, at: [300, 300], scale: 2.6}
+  - {type: ball, at: [300, 330], r: 46, col: red}
+  - {type: ball, at: [220, 270], r: 26, col: sky}
+  - {type: ball, at: [380, 270], r: 26, col: sky}
+  - {type: line, pts: [[265, 305], [240, 285]], w: 6}
+  - {type: line, pts: [[335, 305], [360, 285]], w: 6}

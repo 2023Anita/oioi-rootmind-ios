@@ -1,10 +1,16 @@
 id: embody
 kind: word
-chain: 把力量和自由铸进一座像 → 体现
-idea: 高台上一座举旗的金色人像，红心和箭头注入它
+chain: 看不见的“勇敢”二字 → 化成一个挺身挡狼的人 → 体现
+idea: 左边一个虚线画的空心人形（抽象的想法），红箭头指向右边，变成一个挺身张开双臂护住孩子、正面对狼的实心人
 items:
-  - {type: poly, pts: [[210, 380], [390, 380], [390, 520], [210, 520]], fill: gold}
-  - {type: person, name: p, hip: [300, 270], face: front, mood: calm, hands: {l: [240, 300], r: [360, 180]}, feet: {l: [278.0, 376], r: [322.0, 376]}, scarf: red, head_wash: gold}
-  - {type: flag, at: [380, 140], scale: 0.8}
-  - {type: heart, at: [100, 200], r: 30}
-  - {type: arrow, pts: [[140, 220], [260, 280]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[110, 160], [80, 200], [110, 240], [140, 200], [110, 160]], w: 3}
+  - {type: dashes, pts: [[110, 240], [110, 360], [80, 460]], w: 3}
+  - {type: dashes, pts: [[110, 360], [140, 460]], w: 3}
+  - {type: dashes, pts: [[60, 290], [110, 270], [160, 290]], w: 3}
+  - {type: star, at: [110, 110], r: 18, col: gold}
+  - {type: bold_arrow, pts: [[170, 300], [220, 280], [260, 300]], width: 14, col: red}
+  - {type: person, name: p, hip: [360, 360], face: right, mood: angry, hands: {l: [290, 280], r: [440, 280]}, feet: {l: [320, 466], r: [400, 466]}, scarf: red}
+  - {type: person, name: k, hip: [290, 410], face: right, mood: surprise, scale: 0.5, hands: {l: [275, 410], r: [305, 410]}, feet: {l: [280, 466], r: [300, 466]}}
+  - {type: wolf, at: [500, 430], scale: 0.7, flip: true}
+  - {type: star, at: [360, 140], r: 18, col: gold}

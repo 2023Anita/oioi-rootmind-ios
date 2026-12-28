@@ -1,10 +1,14 @@
 id: testament
 kind: word
 root: test
-chain: 留下的见证 → 证明；遗嘱
-idea: 一座古老的石桥稳稳立了几百年，桥上一位老人拄杖走过
+chain: 两百年老桥还稳稳站着 → 见证工匠手艺 → 证明
+idea: 一座老石桥顶住湍急的洪水纹丝不动，桥上挂一枚金奖章，旁边很多页日历飞过
 items:
-  - {type: bridge, at: [300, 360], scale: 2.0}
-  - {type: water, y: 470, x: [85, 515], rows: 3, col: sky}
-  - {type: person, name: p, hip: [300, 220], face: right, mood: calm, scale: 0.7, feet: {l: [285, 296], r: [315, 296]}, beard: true}
-  - {type: hourglass, at: [500, 130], scale: 0.8, top: 0.1}
+  - {type: water, y: 440, x: [40, 560], rows: 3, gap: 16, col: sky}
+  - {type: bridge, at: [300, 380], scale: 1.7}
+  - {type: b97_medal, at: [300, 300], scale: 1.0}
+  - {type: motion, at: [100, 450], ang: 0, n: 3, len: 40, gap: 14}
+  - {type: b97_calendar, at: [470, 120], scale: 0.5}
+  - {type: b97_calendar, at: [400, 100], scale: 0.5, ang: -15}
+  - {type: b97_calendar, at: [330, 90], scale: 0.5, ang: -30}
+  - {type: person, name: p, hip: [130, 310], face: right, mood: happy, scale: 0.7, hands: {r: [180, 260], l: [110, 330]}, feet: {l: [120, 380], r: [150, 380]}, scarf: red}

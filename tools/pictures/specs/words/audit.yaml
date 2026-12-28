@@ -1,14 +1,12 @@
 id: audit
 kind: word
 root: aud
-chain: 听人念账 → 一笔笔核查 → 审计
-idea: 一人念着账本，另一人拿放大镜核对钱币
+chain: 拿放大镜一笔笔核账，查出一处错 → 审计
+idea: 摊开的大账本上一行行数字线，放大镜照着其中一行，那一行被红圈圈出并打叉
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [120, 358], face: right, mood: calm, hands: {r: [190, 290]}, feet: {l: [94, 466], r: [146, 466]}, scarf: red}
-  - {type: book, at: [210, 290], scale: 0.7}
-  - {type: sound, at: [240, 270], ang: 0, span: 50, n: 3, r0: 18, step: 16}
-  - {type: box, at: [330, 380], size: [160, 30], depth: 16}
-  - {type: coin, at: [380, 370], scale: 0.6, stack: 3}
-  - {type: person, name: p, hip: [470, 358], face: left, mood: calm, hands: {l: [410, 330]}, feet: {l: [444, 466], r: [496, 466]}}
-  - {type: magnifier, at: [395, 320], scale: 0.6, ang: 200}
+  - {type: book, at: [280, 340], scale: 3.0}
+  - {type: magnifier, at: [360, 300], scale: 1.8}
+  - {type: ringshape, at: [345, 285], r: 30}
+  - {type: b96_cross_x, at: [345, 285], scale: 0.5}
+  - {type: coin, at: [120, 460], scale: 0.7, stack: 4}
+  - {type: coin, at: [180, 460], scale: 0.7, stack: 6}

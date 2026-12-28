@@ -1,11 +1,12 @@
 id: acceptance
 kind: word
 root: cept
-chain: 朝自己接过来 → 被认可 → 接受；认可
-idea: 人从对面手里接过盖章的证书，旁边一颗心
+chain: 圈子里的人张开手迎进新人 → 接受；认可
+idea: 三个人围成一圈，留出一个缺口，伸出双手把走来的新人迎进圈里
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [170, 358], face: right, mood: happy, hands: {r: [270, 300], l: [260, 310]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
-  - {type: paper, at: [290, 300], scale: 0.7, seal: true}
-  - {type: person, name: p, hip: [430, 358], face: left, mood: calm, hands: {l: [320, 300]}, feet: {l: [404, 466], r: [456, 466]}}
-  - {type: heart, at: [300, 150], r: 22}
+  - {type: dashes, pts: [[250, 300], [300, 230], [420, 220], [520, 290], [520, 420], [420, 480], [300, 470], [255, 420]], col: red, w: 4}
+  - {type: person, hip: [370, 360], face: left, mood: happy, hands: {l: [300, 290], r: [312, 310]}, feet: {l: [350, 466], r: [395, 466]}, scarf: false}
+  - {type: person, hip: [460, 360], face: left, mood: happy, hands: {l: [400, 300], r: [410, 280]}, feet: {l: [440, 466], r: [485, 466]}, scarf: false}
+  - {type: person, name: n, hip: [160, 360], face: right, mood: happy, hands: {l: [210, 310], r: [230, 300]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[120, 200], [240, 210]], width: 16, col: red}

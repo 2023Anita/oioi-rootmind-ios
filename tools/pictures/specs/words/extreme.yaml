@@ -1,11 +1,16 @@
 id: extreme
 kind: word
-chain: 白天烤死人，夜里冻死人 → 极端的
-idea: 画面左半烈日炎炎，右半月亮雪花，中间的温度计两头都爆表
+chain: 白天热到爆表，夜里冷到结冰 → 极端的
+idea: 画面左右分开：左边烈日下温度计红柱冲破顶端、人满头汗；右边月夜里温度计跌到底、人发抖结霜
 items:
-  - {type: poly, pts: [[40, 40], [300, 40], [300, 560], [40, 560]], fill: red, opacity: 0.25}
-  - {type: poly, pts: [[300, 40], [560, 40], [560, 560], [300, 560]], fill: sky, opacity: 0.3}
-  - {type: sun, at: [170, 160], scale: 1.2}
-  - {type: moon, at: [430, 160], scale: 1.0}
-  - {type: thermometer, at: [170, 400], scale: 1.4, level: 1.0}
-  - {type: thermometer, at: [430, 400], scale: 1.4, level: 0.05}
+  - {type: wash, pts: [[300, 40], [560, 40], [560, 560], [300, 560]], col: ink, opacity: 0.3}
+  - {type: wash, pts: [[40, 40], [300, 40], [300, 560], [40, 560]], col: red, opacity: 0.15}
+  - {type: sun, at: [150, 100], scale: 0.8}
+  - {type: moon, at: [450, 100], scale: 0.6}
+  - {type: thermometer, at: [230, 270], scale: 1.3, level: 1.0}
+  - {type: effort, at: [230, 160], r: 30, angles: [-150, -90, -30], len: 16, col: red}
+  - {type: thermometer, at: [520, 300], scale: 1.3, level: 0.02}
+  - {type: person, name: a, hip: [120, 380], face: right, mood: strain, scale: 0.8, hands: {l: [80, 300], r: [160, 300]}, feet: {l: [100, 466], r: [140, 466]}, scarf: red}
+  - {type: drops, pts: [[90, 260], [150, 250]], scale: 0.3}
+  - {type: person, name: b, hip: [400, 380], face: left, mood: sad, scale: 0.8, hands: {l: [380, 330], r: [420, 330]}, feet: {l: [385, 466], r: [415, 466]}, scarf: red}
+  - {type: star_sky, pts: [[350, 200], [440, 250], [380, 280]], col: sky}

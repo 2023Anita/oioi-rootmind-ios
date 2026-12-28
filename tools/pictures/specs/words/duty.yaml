@@ -1,11 +1,13 @@
 id: duty
 kind: word
 root: deb
-chain: 欠下该做的事 → 责任；义务；关税
-idea: 月亮下，守卫拿着长矛一直站在门口
+chain: 风雨夜里站岗不离开 → 该尽的事 → 责任；义务
+idea: 夜里下着雨，哨兵挺直站在岗亭边持枪不动，月亮和雨点
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: moon, at: [460, 110], scale: 0.7}
-  - {type: door, at: [300, 200], size: [130, 270], open: 0.0}
-  - {type: person, name: p, hip: [200, 358], face: right, mood: calm, hands: {r: [250, 300]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
-  - {type: spear, at: [255, 300], scale: 1.2, ang: -85}
+  - {type: poly, pts: [[340, 470], [340, 200], [480, 200], [480, 470]], fill: red, opacity: 0.4}
+  - {type: poly, pts: [[320, 200], [410, 140], [500, 200]], fill: red}
+  - {type: person, name: p, hip: [230, 360], face: right, mood: calm, hat: ink, hands: {r: [270, 300], l: [200, 370]}, feet: {l: [210, 466], r: [250, 466]}, scarf: red}
+  - {type: spear, at: [272, 300], scale: 1.0, ang: -90}
+  - {type: moon, at: [100, 100], scale: 0.6}
+  - {type: cloud, at: [230, 90], scale: 0.8, rain: true, dark: true}

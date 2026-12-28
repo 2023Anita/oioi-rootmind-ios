@@ -1,15 +1,15 @@
 id: prosecution
 kind: word
 root: sequ
-chain: 向前追究 → 起诉；控方
-idea: 控方的人站在法官桌前，伸手指着被告，法官举起法槌
+chain: 向前追究 → 控方摆出证据 → 起诉；控方
+idea: 审判席前，控方两人站在一叠证据和播放录像的屏幕旁，对面被告独自低头
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: person, name: j, hip: [310, 380], face: right, mood: calm, scale: 0.85, feet: {l: [294.7, 466], r: [325.3, 466]}}
-  - {type: line, pts: [[230, 360], [390, 360]], w: 7, col: ink}
-  - {type: line, pts: [[246, 362], [246, 468]], w: 5, col: ink}
-  - {type: line, pts: [[374, 362], [374, 468]], w: 5, col: ink}
-  - {type: gavel, at: [340, 330], scale: 0.6}
-  - {type: person, name: p, hip: [130, 364], face: right, mood: angry, feet: {l: [112.0, 466], r: [148.0, 466]}, hands: {r: [210, 280]}, scarf: red}
-  - {type: person, name: d, hip: [480, 385], face: left, mood: sad, scale: 0.8, feet: {l: [465.6, 466], r: [494.4, 466]}}
-  - {type: bold_arrow, pts: [[200, 180], [430, 220]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: j, hip: [300, 160], face: front, mood: angry, scale: 0.8, hands: {l: [270, 175], r: [330, 175]}, feet: {l: [290, 250], r: [310, 250]}}
+  - {type: b106_panel, pts: [220, 180, 380, 300], lines: [40]}
+  - {type: gavel, at: [250, 150], scale: 1.0, ang: -30}
+  - {type: person, name: a, hip: [80, 370], face: right, mood: angry, hands: {r: [150, 300], l: [60, 380]}, feet: {l: [55, 466], r: [110, 466]}, scarf: red}
+  - {type: person, name: b, hip: [160, 380], face: right, mood: angry, scale: 0.9, hands: {r: [200, 330], l: [140, 400]}, feet: {l: [140, 466], r: [185, 466]}, scarf: red}
+  - {type: b98_tv, at: [240, 400], scale: 0.9}
+  - {type: person, name: d, hip: [480, 380], face: left, mood: sad, hands: {l: [460, 400], r: [500, 400]}, feet: {l: [465, 466], r: [495, 466]}}
+  - {type: fence, at: [480, 420], scale: 0.6, n: 3}

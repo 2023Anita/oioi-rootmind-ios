@@ -1,13 +1,19 @@
 id: executive
 kind: word
 root: sequ
-chain: 让事情一路做到底的人 → 主管；执行的
-idea: 主管手拿计划指着前方，后面几个人跟着照做
+chain: 站在最顶上拍板的人 → 主管；执行的
+idea: 组织图最上面一格里坐着系领带、拿公文包的主管，线一层层连到下面许多小人
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
-  - {type: person, name: p, hip: [160, 364], face: right, mood: calm, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [240, 260], l: [130, 330]}, scarf: red}
-  - {type: paper, at: [120, 340], scale: 0.4, lines: 3}
-  - {type: person, name: a, hip: [300, 396], face: right, mood: calm, scale: 0.7, feet: {l: [287.4, 466], r: [312.6, 466]}}
-  - {type: person, name: b, hip: [390, 396], face: right, mood: calm, scale: 0.7, feet: {l: [377.4, 466], r: [402.6, 466]}}
-  - {type: person, name: c, hip: [480, 396], face: right, mood: calm, scale: 0.7, feet: {l: [467.4, 466], r: [492.6, 466]}}
-  - {type: bold_arrow, pts: [[280, 200], [500, 200]], width: 16, col: red}
+  - {type: poly, pts: [[220, 60], [380, 60], [380, 200], [220, 200]], fill: gold}
+  - {type: person, name: e, hip: [300, 170], face: front, mood: calm, hat: ink, scale: 0.6, hands: {l: [260, 180], r: [340, 150]}, feet: {l: [290, 196], r: [310, 196]}, scarf: red}
+  - {type: b98_suitcase, at: [350, 170], scale: 0.3}
+  - {type: line, pts: [[300, 200], [300, 260]]}
+  - {type: line, pts: [[130, 260], [470, 260]]}
+  - {type: line, pts: [[130, 260], [130, 300]]}
+  - {type: line, pts: [[300, 260], [300, 300]]}
+  - {type: line, pts: [[470, 260], [470, 300]]}
+  - {type: crowd, at: [130, 350], n: 2, gap: 40}
+  - {type: crowd, at: [300, 350], n: 2, gap: 40}
+  - {type: crowd, at: [470, 350], n: 2, gap: 40}
+  - {type: crowd, at: [300, 470], n: 7, gap: 60}
+  - {type: crown, at: [300, 40], scale: 0.3}

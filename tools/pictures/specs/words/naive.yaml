@@ -1,10 +1,12 @@
 id: naive
 kind: word
-chain: 以为一张创可贴就能补好大裂缝 → 天真的；幼稚的
-idea: 高墙上一道大裂缝，小人踮脚贴上一小块创可贴，开心地笑
+chain: 拿一张创可贴去补大坝裂缝 → 天真的；幼稚的
+idea: 大坝裂开一道大缝喷着水，人笑眯眯地往上贴一小张创可贴
 items:
-  - {type: poly, pts: [[200, 60], [540, 60], [540, 470], [200, 470]], fill: gold, opacity: 0.4}
-  - {type: line, pts: [[380, 60], [350, 160], [400, 260], [340, 360], [380, 470]], w: 6}
-  - {type: bandage, at: [360, 250], scale: 0.4, ang: 60}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [160, 386], face: right, mood: happy, scale: 0.75, hands: {r: [340, 260]}, feet: {l: [143.5, 466], r: [176.5, 466]}, scarf: red}
+  - {type: poly, pts: [[300, 470], [330, 80], [560, 80], [560, 470]], fill: ink}
+  - {type: b96_crack, at: [370, 280], scale: 1.6, ang: 80}
+  - {type: line, pts: [[340, 260], [280, 280], [230, 340]], w: 6, col: sky}
+  - {type: drops, pts: [[250, 300], [220, 330], [260, 360]], scale: 0.3}
+  - {type: person, name: p, hip: [170, 370], face: right, mood: happy, hands: {r: [330, 240]}, feet: {l: [150, 466], r: [190, 466]}, scarf: red}
+  - {type: bandage, at: [345, 236], scale: 0.4}

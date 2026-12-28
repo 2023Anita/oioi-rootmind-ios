@@ -1,12 +1,14 @@
 id: wit
 kind: word
 root: wit
-chain: 脑子里知道得多 → 机智 → 风趣
-idea: 猫头鹰站在书上眨眼说笑，旁边的人笑弯了腰
+chain: 一句俏皮话逗得满堂大笑 → 机智；风趣
+idea: 台上的人眨眼说了一句话，话泡里冒出金星，台下观众笑得前仰后合
 items:
-  - {type: book, at: [200, 430]}
-  - {type: owl, at: [200, 340], scale: 1.5}
-  - {type: bubble, at: [330, 170], rx: 70, ry: 46, kind: speech, tail: [250, 260], fill: gold, dots: [[310, 170], [350, 170]]}
-  - {type: person, name: p, hip: [450, 356], lean: -15, face: left, mood: happy, feet: {l: [428, 466], r: [472, 466]}, scarf: red}
-  - {type: sound, at: [440, 230], ang: -70, span: 40, n: 2, r0: 16, step: 14}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[450, 40]]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 330], size: [180, 140], depth: 20, dang: -30, faces: {front: gold}}
+  - {type: person, name: p, hip: [150, 250], face: right, mood: happy, scale: 0.9, hands: {r: [210, 200], l: [120, 290]}, feet: {l: [130, 330], r: [170, 330]}, scarf: red}
+  - {type: bubble, at: [330, 140], rx: 90, ry: 60, kind: speech, tail: [220, 200], fill: paper}
+  - {type: star, at: [300, 140], r: 18, col: gold}
+  - {type: star, at: [360, 130], r: 14, col: gold}
+  - {type: crowd, at: [410, 420], n: 8, rows: 2, gap: 44, happy: true}
+  - {type: effort, at: [410, 330], r: 90, angles: [-150, -110, -70, -30], len: 14, col: red}

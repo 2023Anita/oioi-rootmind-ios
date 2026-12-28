@@ -1,11 +1,13 @@
 id: credit
 kind: word
 root: cred
-chain: 被人信得过 → 信用；功劳；学分
-idea: 人握手借到一枚钱币，两人头上一颗心
+chain: 被人信得过 → 先刷卡拿走、以后再付 → 信用；功劳；学分
+idea: 收银台前顾客递出一张银行卡，店员笑着点头把一袋东西交给他，红勾
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [170, 358], face: right, mood: happy, hands: {r: [290, 340]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
-  - {type: person, name: p, hip: [430, 358], face: left, mood: calm, hands: {l: [310, 340]}, feet: {l: [404, 466], r: [456, 466]}}
-  - {type: coin_face, at: [300, 250], scale: 0.5}
-  - {type: heart, at: [300, 140], r: 20}
+  - {type: box, at: [250, 340], size: [200, 126], depth: 14}
+  - {type: person, name: c, hip: [140, 356], face: right, mood: happy, hands: {r: [240, 300]}, feet: {l: [115, 466], r: [165, 466]}, scarf: red}
+  - {type: b102_card, at: [260, 290], scale: 0.7, ang: -15}
+  - {type: person, name: s, hip: [480, 356], face: left, mood: happy, hands: {l: [400, 330]}, feet: {l: [455, 466], r: [505, 466]}}
+  - {type: sack, at: [380, 310], scale: 0.4}
+  - {type: b96_check, at: [330, 160], scale: 0.9}

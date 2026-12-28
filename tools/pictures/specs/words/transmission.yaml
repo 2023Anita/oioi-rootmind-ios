@@ -1,13 +1,14 @@
 id: transmission
 kind: word
 root: mit
-chain: 送过去 → 一站接一站 → 传播；传输
-idea: 两座塔之间，一道道信号波从一座传到另一座
+chain: 病菌从一个人传到下一个人 → 传播；传输
+idea: 三个人排成一排，第一个打喷嚏，病菌沿虚线跳到第二个，再跳到第三个，越来越多人生病
 items:
-  - {type: pillar, at: [110, 350], scale: 1.6}
-  - {type: pillar, at: [490, 350], scale: 1.6}
-  - {type: sound, at: [160, 190], ang: 0, span: 40, n: 4}
-  - {type: sound, at: [340, 190], ang: 0, span: 40, n: 4}
-  - {type: paper_plane, at: [300, 250], scale: 0.6}
-  - {type: dashes, pts: [[160, 230], [440, 230]], w: 3, head: 12}
-  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[110, 40], [300, 40], [490, 40]]}
+  - {type: person, name: a, hip: [110, 360], face: right, mood: shout, hands: {r: [150, 290], l: [90, 400]}, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: person, name: b, hip: [300, 360], face: right, mood: sad, hands: {r: [330, 300], l: [270, 400]}, feet: {l: [280, 466], r: [320, 466]}}
+  - {type: person, name: c, hip: [490, 360], face: left, mood: surprise, hands: {l: [460, 300], r: [510, 400]}, feet: {l: [470, 466], r: [510, 466]}}
+  - {type: b98_germ, at: [200, 200], scale: 0.6}
+  - {type: b98_germ, at: [390, 200], scale: 0.6}
+  - {type: dashes, pts: [[150, 260], [200, 170], [280, 240]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[340, 260], [390, 170], [470, 240]], w: 3, col: red, head: 14}

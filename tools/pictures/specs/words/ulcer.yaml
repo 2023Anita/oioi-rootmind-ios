@@ -1,11 +1,10 @@
 id: ulcer
 kind: word
-chain: 胃壁上烂开的一个小口子 → 溃疡
-idea: 一个胃的壁上烂出一个红色凹坑，旁边几个小细菌在作怪
+chain: 胃壁上烂开一个小口子 → 溃疡
+idea: 一个大大的胃，胃壁上一个红色烂口，人捂着肚子皱眉
 items:
-  - {type: wash, pts: [[200, 160], [300, 150], [380, 220], [400, 340], [320, 440], [200, 420], [230, 330], [180, 240]], col: red, opacity: 0.35}
-  - {type: line, pts: [[200, 160], [300, 150], [380, 220], [400, 340], [320, 440], [200, 420], [230, 330], [180, 240], [200, 160]], w: 5}
-  - {type: ball, at: [320, 320], r: 26, col: red}
-  - {type: ringshape, at: [320, 320], r: 40, col: red}
-  - {type: b97_bug, at: [420, 160], scale: 0.3, col: sage}
-  - {type: b97_bug, at: [460, 420], scale: 0.3, col: sage}
+  - {type: b108_stomach, at: [360, 260], scale: 2.2}
+  - {type: ground, y: 470, x: [40, 300], shadows: [[130, 40]]}
+  - {type: person, name: p, hip: [130, 370], lean: 15, face: right, mood: sad, scale: 0.9, hands: {r: [150, 370], l: [140, 378]}, feet: {l: [110, 466], r: [150, 466]}, scarf: red}
+  - {type: effort, at: [145, 370], r: 28, angles: [-30, 0, 30], len: 12, col: red}
+  - {type: dashes, pts: [[180, 360], [300, 300], [430, 262]], w: 3, col: red, head: 14}

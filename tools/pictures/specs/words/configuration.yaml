@@ -1,12 +1,9 @@
 id: configuration
 kind: word
 root: fig
-chain: 一起塑形 → 零件怎么摆在一起 → 构造；配置
-idea: 一只手把几个积木和齿轮拼进一个框架里，红箭头指向空位
+chain: 一起塑形 → 原子排成整齐的格子 → 构造；配置
+idea: 左边一堆乱放的小球，红箭头指向右边小球被杆连成整齐的立体晶格
 items:
-  - {type: dashes, pts: [[140, 200], [460, 200], [460, 460], [140, 460], [140, 200]], w: 3}
-  - {type: blocks, at: [150, 450], size: [70, 60], cells: [[0, 0], [1, 0], [3, 0], [0, 1]], cols: [gold]}
-  - {type: gear, at: [380, 260], scale: 0.9}
-  - {type: box, at: [330, 120], size: [70, 60], depth: 12, faces: {front: red, top: red}}
-  - {type: bold_arrow, pts: [[370, 190], [370, 330]], width: 14, col: red}
-  - {type: hand, at: [450, 120], scale: 0.8, ang: -90, flip: true}
+  - {type: pile, at: [120, 440], scale: 0.8, rows: 3, r: 14}
+  - {type: bold_arrow, pts: [[200, 340], [250, 330], [290, 320]], width: 18, col: red}
+  - {type: b102_lattice, at: [420, 300], scale: 1.6}

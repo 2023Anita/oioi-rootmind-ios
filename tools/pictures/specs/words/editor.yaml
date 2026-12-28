@@ -1,12 +1,15 @@
 id: editor
 kind: word
 root: don
-chain: 交出去前把关的人 → 编辑
-idea: 人用红笔在稿纸上圈改
+chain: 把又长又乱的稿子 → 红笔一删一改变短 → 编辑
+idea: 人拿红笔在一长串稿纸上划掉大段，剪刀把稿纸剪短，右边是变短整齐的一页
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: box, at: [260, 380], size: [220, 90], depth: 20}
-  - {type: paper, at: [370, 360], lines: 4}
-  - {type: person, name: p, hip: [170, 358], face: right, mood: calm, hands: {r: [340, 340]}, feet: {l: [144, 466], r: [196, 466]}, scarf: red}
-  - {type: pen, at: [350, 330], scale: 0.6, ang: 30, col: red}
-  - {type: line, pts: [[330, 360], [400, 360]], w: 4, col: red}
+  - {type: paper, at: [190, 300], scale: 1.8, lines: 7}
+  - {type: line, pts: [[140, 260], [250, 280]], col: red, w: 5}
+  - {type: line, pts: [[140, 320], [240, 310]], col: red, w: 5}
+  - {type: pen, at: [270, 240], scale: 0.8, ang: 30, col: red}
+  - {type: hand, at: [300, 220], scale: 0.8, ang: -60, curl: 0.6, flip: true}
+  - {type: bold_arrow, pts: [[310, 350], [380, 350]], width: 14, col: red}
+  - {type: paper, at: [460, 360], scale: 1.0, lines: 3}
+  - {type: b96_check, at: [460, 230], scale: 0.6}

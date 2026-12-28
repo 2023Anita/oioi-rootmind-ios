@@ -1,11 +1,15 @@
 id: factor
 kind: word
 root: fac
-chain: 起作用的东西 → 导致结果的一环 → 因素
-idea: 三个咬合的齿轮带动一个灯泡亮起，其中一个齿轮是红色
+chain: 雨水多少决定苗能长多高 → 起作用的那一环 → 因素
+idea: 三株苗并排，上方云下的雨点从少到多，苗从小到大，红箭头连着雨和苗
 items:
-  - {type: gear, at: [160, 340], scale: 1.6}
-  - {type: gear, at: [272, 288], scale: 1.2, col: red}
-  - {type: gear, at: [385, 340], scale: 1.6}
-  - {type: line, pts: [[440, 300], [470, 230]], w: 4}
-  - {type: bulb, at: [490, 170], scale: 0.8, 'on': true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [120, 110], scale: 0.6}
+  - {type: cloud, at: [300, 110], scale: 0.6, rain: true}
+  - {type: cloud, at: [480, 110], scale: 0.7, rain: true, dark: true}
+  - {type: sprout, at: [120, 460], scale: 0.6, stage: 0}
+  - {type: sprout, at: [300, 460], scale: 1.0, stage: 1}
+  - {type: sprout, at: [480, 460], scale: 1.6, stage: 2}
+  - {type: drops, pts: [[290, 200], [310, 220], [470, 190], [490, 210], [460, 230], [500, 240]], scale: 0.2, col: sky}
+  - {type: arrow, pts: [[60, 520], [540, 520]], col: red, w: 4}

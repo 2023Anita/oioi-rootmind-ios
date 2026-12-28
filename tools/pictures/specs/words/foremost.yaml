@@ -1,13 +1,14 @@
 id: foremost
 kind: word
-chain: 排在最前面、最出色的那位 → 最重要的
-idea: 一排画家里最前面那人头上有金星，后面的人跟着学
+chain: 站在最前最高处 → 排第一 → 最重要的
+idea: 领奖台最高一级上站着一个人，捧奖杯、头顶星星，两侧低台上的人朝他鼓掌
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [450, 360], face: right, mood: happy, hands: {r: [520, 300]}, feet: {l: [428.0, 466], r: [472.0, 466]}, scarf: red}
-  - {type: brush, at: [520, 290], scale: 0.5, ang: -30}
-  - {type: star, at: [450, 130], r: 20, col: gold}
-  - {type: person, name: a, hip: [320, 381], face: right, mood: think, scale: 0.8, feet: {l: [302.4, 466], r: [337.6, 466]}, scarf: gold}
-  - {type: person, name: b, hip: [210, 392], face: right, mood: think, scale: 0.7, feet: {l: [194.6, 466], r: [225.4, 466]}, scarf: sky}
-  - {type: person, name: c, hip: [110, 402], face: right, mood: think, scale: 0.6, feet: {l: [96.8, 466], r: [123.2, 466]}, scarf: sage}
-  - {type: arrow, pts: [[100, 500], [420, 500]], col: red, w: 5}
+  - {type: box, at: [230, 290], size: [140, 180], depth: 0, faces: {front: gold}}
+  - {type: box, at: [90, 380], size: [140, 90], depth: 0, faces: {front: sky}}
+  - {type: box, at: [370, 400], size: [140, 70], depth: 0, faces: {front: red}}
+  - {type: person, hip: [300, 176], face: front, mood: happy, hands: {l: [240, 70], r: [360, 70]}, feet: {l: [280, 288], r: [320, 288]}, scarf: red}
+  - {type: b97_medal, at: [300, 120], scale: 0.35}
+  - {type: person, hip: [160, 284], scale: 0.8, face: right, mood: happy, hands: {l: [190, 230], r: [196, 236]}, feet: {l: [140, 378], r: [180, 378]}}
+  - {type: person, hip: [440, 304], scale: 0.8, face: left, mood: happy, hands: {l: [410, 252], r: [404, 256]}, feet: {l: [420, 398], r: [460, 398]}}
+  - {type: star, at: [380, 70], r: 14, col: gold}

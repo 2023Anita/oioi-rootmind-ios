@@ -1,13 +1,14 @@
 id: eligible
 kind: word
 root: lect
-chain: 能被挑出来的 → 符合条件 → 有资格的
-idea: 一排人里，正好穿过量身门框的那位被手指点中
+chain: 个子够到那条线 → 可以进去 → 有资格的
+idea: 入口旁一根量身高的杆子画着红线，高的孩子头够过线、打钩走进门，矮的孩子在线下打叉
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: door, at: [250, 250], size: [110, 220], open: 1}
-  - {type: person, hip: [306, 380], scale: 0.9, face: front, mood: happy, feet: {l: [290, 466], r: [322, 466]}, scarf: red}
-  - {type: person, hip: [110, 390], scale: 0.8, face: front, mood: calm, feet: {l: [96, 466], r: [124, 466]}}
-  - {type: person, hip: [480, 390], scale: 0.8, face: front, mood: calm, feet: {l: [466, 466], r: [494, 466]}}
-  - {type: star, at: [306, 200], r: 22, col: gold}
-  - {type: hand, at: [440, 140], scale: 0.9, ang: -120}
+  - {type: line, pts: [[300, 470], [300, 150]], w: 6}
+  - {type: line, pts: [[260, 260], [340, 260]], col: red, w: 5}
+  - {type: person, name: a, hip: [400, 355], face: right, mood: happy, hands: {r: [460, 300], l: [380, 360]}, feet: {l: [380, 466], r: [430, 466]}, scarf: red}
+  - {type: b96_check, at: [420, 160], scale: 0.6}
+  - {type: door, at: [470, 220], size: [80, 250], open: 0.6}
+  - {type: person, name: b, hip: [190, 400], face: right, mood: sad, scale: 0.6, hands: {r: [210, 400], l: [170, 400]}, feet: {l: [175, 466], r: [205, 466]}}
+  - {type: b96_cross_x, at: [190, 250], scale: 0.4}

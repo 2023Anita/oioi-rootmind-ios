@@ -1,11 +1,15 @@
 id: destiny
 kind: word
 root: sist
-chain: 早已定好的去处 → 命运
-idea: 人沿着唯一一条小路走，小路尽头的天上亮着一颗星
+chain: 头上的线牵着他 → 走向早已定好的去处 → 命运
+idea: 天上云里垂下几根线牵着人的手和头，他沿虚线小路走向远处的旗
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: dashes, pts: [[180, 440], [300, 380], [400, 300], [450, 200]], w: 3, col: red, head: 14}
-  - {type: star, at: [460, 120], r: 30, col: gold}
-  - {type: person, name: p, hip: [140, 364], face: right, mood: calm, feet: {l: [122.0, 466], r: [158.0, 466]}, scarf: red}
-  - {type: star_sky, at: [0, 0], pts: [[300, 90], [540, 220], [380, 70]], r: 8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [220, 80], scale: 1.0}
+  - {type: person, name: p, hip: [220, 350], face: right, mood: calm, hands: {r: [280, 300], l: [160, 300]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
+  - {type: line, pts: [[180, 110], [160, 300]], w: 2}
+  - {type: line, pts: [[220, 115], [220, 225]], w: 2}
+  - {type: line, pts: [[260, 110], [280, 300]], w: 2}
+  - {type: dashes, pts: [[260, 466], [380, 460], [480, 440]], w: 3, head: 14, col: red}
+  - {type: flag, at: [500, 360], scale: 0.8}
+  - {type: star, at: [500, 200], r: 18, col: gold, sparkle: true}

@@ -1,9 +1,13 @@
 id: brand
 kind: word
-chain: 鞋上印的那个记号 → 品牌；打上烙印
-idea: 一只鞋侧面印着一颗红星，旁边印章正在盖
+chain: 鞋上一个星形标记，价钱立刻翻倍 → 品牌；名牌
+idea: 两只一样的鞋：普通鞋挂着小价签，印着金星标记的那只挂着大价签，人抢着要后者
 items:
-  - {type: poly, pts: [[100, 400], [140, 300], [240, 300], [300, 360], [470, 380], [500, 420], [100, 420]], fill: sky}
-  - {type: star, at: [330, 390], r: 22, col: red}
-  - {type: stamp, at: [330, 200], scale: 1.2}
-  - {type: tag, at: [480, 240], scale: 0.9}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_shoe, at: [160, 430], scale: 1.4}
+  - {type: tag, at: [160, 330], scale: 0.6}
+  - {type: b98_shoe, at: [420, 430], scale: 1.6}
+  - {type: star, at: [410, 420], r: 18, col: gold}
+  - {type: tag, at: [420, 300], scale: 1.2}
+  - {type: coin, at: [500, 300], scale: 0.5, stack: 3}
+  - {type: effort, at: [420, 420], r: 70, angles: [-150, -90, -30], len: 16, col: gold}

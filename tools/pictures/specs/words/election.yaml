@@ -1,12 +1,16 @@
 id: election
 kind: word
 root: lect
-chain: 选出来 → 大家投票选人 → 选举
-idea: 人们把选票投进票箱，旁边一个举手的候选人站在台上
+chain: 台上两人竞选 → 大家投票选出一个 → 选举
+idea: 台上两个候选人各举一面旗，台下人往投票箱投票，红箭头指向得票多的一位
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: ballot, at: [180, 380], scale: 1.4}
-  - {type: crowd, at: [180, 460], scale: 1.2, n: 3, rows: 1}
-  - {type: box, at: [360, 380], size: [140, 90], depth: 14, faces: {front: gold, top: gold}}
-  - {type: person, hip: [430, 274], face: front, mood: happy, hands: {l: [380, 320], r: [480, 180]}, feet: {l: [415, 380], r: [445, 380]}, scarf: red}
-  - {type: bold_arrow, pts: [[240, 270], [340, 230]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [60, 230], size: [480, 40], depth: 16, faces: {front: gold}}
+  - {type: person, name: a, hip: [150, 160], face: right, scale: 0.7, mood: happy, hands: {r: [190, 100], l: [120, 170]}, feet: {l: [135, 226], r: [165, 226]}, scarf: red}
+  - {type: flag, at: [195, 90], scale: 0.5, col: red}
+  - {type: person, name: b, hip: [450, 160], face: left, scale: 0.7, mood: calm, hands: {l: [410, 100], r: [480, 170]}, feet: {l: [435, 226], r: [465, 226]}}
+  - {type: flag, at: [405, 90], scale: 0.5, col: sky}
+  - {type: ballot, at: [300, 410], scale: 1.0}
+  - {type: crowd, at: [140, 440], n: 2, gap: 50}
+  - {type: crowd, at: [460, 440], n: 2, gap: 50}
+  - {type: bold_arrow, pts: [[260, 330], [200, 280], [170, 240]], width: 14, col: red}

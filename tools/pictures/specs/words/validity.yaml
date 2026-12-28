@@ -1,11 +1,16 @@
 id: validity
 kind: word
 root: val
-chain: 有没有力量站住 → 有效性
-idea: 一份调查只有零星几个人回答，天平那头轻得翘起来
+chain: 结论只靠两根细棍撑着 → 站得住吗 → 有效性
+idea: 一块写着大结论的大板子只架在两根细细的歪棍上摇摇欲坠，旁边人拿放大镜质疑
 items:
-  - {type: paper, at: [150, 300], scale: 1.2, lines: 5}
-  - {type: scale, at: [400, 210], arm: 110, tilt: -20, height: 250, left: {type: ball, r: 12, col: gold}, right: {type: stone, r: 30}}
-  - {type: arrow, pts: [[200, 150], [320, 180]], col: red, w: 5}
-  - {type: line, pts: [[130, 280], [170, 320]], w: 8, col: red, smooth: false}
-  - {type: line, pts: [[170, 280], [130, 320]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 80]]}
+  - {type: poly, pts: [[130, 200], [390, 180], [400, 290], [140, 310]], fill: gold}
+  - {type: line, pts: [[170, 270], [360, 255]], w: 4}
+  - {type: line, pts: [[170, 240], [330, 228]], w: 4}
+  - {type: line, pts: [[210, 300], [230, 466]], w: 3}
+  - {type: line, pts: [[320, 290], [300, 466]], w: 3}
+  - {type: motion, at: [420, 220], ang: 0, n: 3, len: 20, gap: 12}
+  - {type: crowd, at: [260, 440], n: 2, rows: 1, gap: 60, scale: 0.6}
+  - {type: person, name: p, hip: [490, 360], face: left, mood: think, hands: {l: [430, 300], r: [510, 390]}, feet: {l: [470, 466], r: [510, 466]}, scarf: red}
+  - {type: magnifier, at: [410, 290], scale: 0.7, ang: -20}

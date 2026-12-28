@@ -1,13 +1,13 @@
 id: convince
 kind: word
 root: vinc
-chain: 彻底征服对方的想法 → 说服 → 使信服
-idea: 人摆出一块块化石证据，对面的人终于点头，头上灯泡亮起
+chain: 彻底征服对方 → 拿出证据让人点头 → 使信服
+idea: 一个人举着一块化石骨头当证据，对面原本抱着胳膊的人头顶的红叉变成了红勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [440, 40]]}
-  - {type: person, name: a, hip: [160, 356], face: right, mood: happy, hands: {r: [250, 360]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
-  - {type: bone, at: [290, 440], scale: 0.6}
-  - {type: stone, at: [350, 450], r: 16}
-  - {type: person, name: b, hip: [440, 356], face: left, mood: happy, feet: {l: [418, 466], r: [462, 466]}}
-  - {type: bulb, at: [440, 120], scale: 0.7, 'on': true}
-  - {type: line, pts: [[496, 200], [512.8, 216.8], [544, 180.8]], w: 9, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [160, 356], face: right, mood: happy, hands: {r: [250, 270], l: [240, 290]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}
+  - {type: bone, at: [260, 260], scale: 0.9}
+  - {type: person, name: b, hip: [440, 356], face: left, mood: surprise, hands: {l: [430, 300], r: [460, 300]}, feet: {l: [415, 466], r: [465, 466]}}
+  - {type: b96_cross_x, at: [380, 120], scale: 0.4}
+  - {type: arrow, pts: [[420, 120], [470, 120]], col: red, w: 4}
+  - {type: b96_check, at: [520, 120], scale: 0.6}

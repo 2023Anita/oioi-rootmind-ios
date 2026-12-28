@@ -1,11 +1,16 @@
 id: confess
 kind: word
 root: fess
-chain: 全都说出来 → 把藏着的摊开 → 承认；坦白
-idea: 低着头的人双手摊开，箱子打开，里面藏的东西露了出来
+chain: 全部说出来 → 把藏着的赃款摊开 → 承认；坦白
+idea: 法官举着木槌，低头的商人把藏在袋里的钱币全倒出来摊在地上
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [180, 380], face: right, look: 20, mood: sad, hands: {r: [260, 360], l: [230, 370]}, feet: {l: [160, 466], r: [200, 466]}}
-  - {type: box, at: [330, 380], size: [120, 90], depth: 30, faces: {front: gold}}
-  - {type: coin, at: [390, 360], scale: 0.6, stack: 3}
-  - {type: bubble, at: [330, 180], rx: 80, ry: 50, kind: speech, tail: [230, 250], fill: gold, dots: [[300, 180], [320, 180], [340, 180], [360, 180]]}
+  - {type: person, name: j, hip: [450, 290], face: left, mood: calm, hands: {l: [400, 210]}, feet: {l: [440, 400], r: [460, 400]}}
+  - {type: box, at: [380, 300], size: [160, 166], depth: 14}
+  - {type: gavel, at: [400, 190], scale: 0.6}
+  - {type: person, name: m, hip: [180, 370], lean: 20, face: right, mood: sad, hands: {r: [260, 360], l: [250, 370]}, feet: {l: [150, 466], r: [200, 466]}, scarf: red}
+  - {type: sack, at: [270, 370], scale: 0.5, ang: 120}
+  - {type: coin, at: [280, 440], scale: 0.4}
+  - {type: coin, at: [320, 455], scale: 0.4}
+  - {type: coin, at: [250, 455], scale: 0.4}
+  - {type: coin, at: [300, 420], scale: 0.35}

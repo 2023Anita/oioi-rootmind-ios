@@ -1,13 +1,11 @@
 id: disposition
 kind: word
 root: pos
-chain: 分别摆放 → 各人天生的样子 → 性情；倾向
-idea: 两个人分站两边：一个头顶太阳笑着，一个头顶乌云皱眉
+chain: 头上下着雨也照样笑 → 天生的开朗 → 性情；倾向
+idea: 乌云下着雨，红围巾的人却张开双手笑着，胸口画着一个小太阳
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40], [440, 40]]}
-  - {type: person, name: a, hip: [160, 364], face: right, mood: happy, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {l: [110, 300], r: [210, 300]}, scarf: red}
-  - {type: person, name: b, hip: [440, 364], face: left, mood: sad, feet: {l: [422.0, 466], r: [458.0, 466]}}
-  - {type: sun, at: [160, 120], scale: 0.6}
-  - {type: cloud, at: [440, 120], scale: 0.8, dark: true, rain: true}
-  - {type: bold_arrow, pts: [[260, 330], [220, 330]], width: 14, col: red}
-  - {type: bold_arrow, pts: [[340, 330], [380, 330]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [300, 90], scale: 1.4, rain: true}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: happy, hands: {l: [200, 280], r: [400, 280]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: sun, at: [300, 300], scale: 0.35}
+  - {type: note, at: [420, 220], scale: 0.5}

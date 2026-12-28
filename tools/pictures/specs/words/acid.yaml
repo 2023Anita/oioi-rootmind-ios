@@ -1,10 +1,13 @@
 id: acid
 kind: word
-chain: 酸雨落下，石头和树被蚀坏 → 酸；酸的
-idea: 乌云下着雨，下面的树叶枯黄、石柱表面被腐蚀出坑
+chain: 一滴下去，石头冒烟起坑 → 酸
+idea: 烧瓶倾倒，绿色液滴落在石板上，石板滋滋冒烟、蚀出小坑
 items:
-  - {type: cloud, at: [300, 120], scale: 2.2, dark: true, rain: true}
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: tree, at: [170, 380], scale: 0.9, col: gold}
-  - {type: pillar, at: [420, 380], scale: 1.0}
-  - {type: effort, at: [420, 380], r: 50, angles: [-30, 0, 30, 150, 180, 210], len: 12, col: red}
+  - {type: b98_flask, at: [220, 180], scale: 1.8, ang: 120}
+  - {type: drop, at: [300, 270], scale: 0.6, col: sage}
+  - {type: drop, at: [310, 330], scale: 0.5, col: sage}
+  - {type: b98_slab, at: [330, 430], scale: 2.2}
+  - {type: hole, at: [310, 410], scale: 0.5}
+  - {type: hole, at: [380, 420], scale: 0.35}
+  - {type: b96_steam, at: [310, 360], scale: 1.0}
+  - {type: effort, at: [310, 400], r: 30, angles: [-160, -120, -60, -20], len: 16, col: red}

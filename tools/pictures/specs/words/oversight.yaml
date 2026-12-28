@@ -2,13 +2,16 @@ id: oversight
 kind: word
 root: see
 chain: 看过了头 → 漏看一处 → 疏忽；监督
-idea: 人拿放大镜细看清单上面几行，最下面一行红圈里的错漏没看到
+idea: 检查员拿放大镜盯着一排箱子，背后一个裂开的坏箱子偷偷溜过去
 items:
-  - {type: paper, at: [360, 300], scale: 2.4, lines: 0}
-  - {type: line, pts: [[290, 200], [430, 200]], w: 4, col: ink}
-  - {type: line, pts: [[290, 250], [430, 250]], w: 4, col: ink}
-  - {type: line, pts: [[290, 300], [430, 300]], w: 4, col: ink}
-  - {type: line, pts: [[290, 400], [430, 400]], w: 4, col: red}
-  - {type: line, pts: [[430, 400], [426, 424], [414, 445], [395, 461], [372, 469], [348, 469], [325, 461], [306, 445], [294, 424], [290, 400], [294, 376], [306, 355], [325, 339], [348, 331], [372, 331], [395, 339], [414, 355], [426, 376], [430, 400]], w: 4, col: red}
-  - {type: magnifier, at: [200, 200], scale: 1.2, ang: -20}
-  - {type: eye, at: [100, 130], size: 50, look: [0.6, 0.3]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [270, 410], size: [60, 56], depth: 16}
+  - {type: box, at: [350, 410], size: [60, 56], depth: 16}
+  - {type: box, at: [430, 410], size: [60, 56], depth: 16}
+  - {type: person, name: p, hip: [200, 360], face: right, mood: think, hands: {r: [270, 340], l: [170, 370]}, feet: {l: [170, 466], r: [230, 466]}, scarf: red}
+  - {type: magnifier, at: [290, 330], scale: 0.7}
+  - {type: box, at: [70, 410], size: [60, 56], depth: 16, faces: {front: red}}
+  - {type: b96_crack, at: [100, 438], scale: 0.6}
+  - {type: motion, at: [150, 440], ang: 0, n: 3, len: 20, gap: 12}
+  - {type: bold_arrow, pts: [[60, 330], [80, 300]], width: 12, col: red}
+  - {type: effort, at: [100, 400], r: 50, angles: [-150, -90, -30], len: 14, col: red}

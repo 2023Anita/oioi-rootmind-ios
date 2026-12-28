@@ -1,10 +1,13 @@
 id: makeup
 kind: word
-chain: 拆开看，里面由哪些成分构成 → 化妆品；构成
-idea: 一株植物旁边画出它的组成：叶、茎、根、细胞小方格，用线连着
+chain: 对着镜子涂口红扑腮红 → 化妆品；构成
+idea: 人对着镜子涂口红，桌上摆着粉盒和刷子
 items:
-  - {type: sprout, at: [180, 330], scale: 1.6, stage: 2}
-  - {type: blocks, at: [360, 280], size: [40, 40], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1]], cols: [sage]}
-  - {type: dashes, pts: [[230, 300], [350, 250]], w: 2, head: 10}
-  - {type: thread, pts: [[380, 380], [420, 420], [460, 380], [500, 420]], col: red}
-  - {type: dashes, pts: [[230, 380], [370, 400]], w: 2, head: 10}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: mirror, at: [420, 260], scale: 1.4}
+  - {type: person, name: p, hip: [200, 370], face: right, mood: happy, hands: {r: [270, 220]}, feet: {l: [180, 466], r: [220, 466]}, hair: long, dress: red}
+  - {type: b105_lipstick, at: [280, 210], scale: 0.6, ang: -30}
+  - {type: poly, pts: [[330, 420], [530, 420], [530, 432], [330, 432]], fill: gold}
+  - {type: b105_lipstick, at: [370, 400], scale: 0.5}
+  - {type: ringshape, at: [440, 405], r: 18, fill: red}
+  - {type: brush, at: [500, 395], scale: 0.4, ang: 60}

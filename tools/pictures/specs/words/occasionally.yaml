@@ -1,10 +1,16 @@
 id: occasionally
 kind: word
 root: cad
-chain: 隔很久才落下一个 → 时有时无 → 偶尔
-idea: 五个空格只有一格落进一个红果子，其余都空着
+chain: 一排日子里 → 隔很久才落下一颗流星 → 偶尔
+idea: 七张日历一字排开，只有其中一张上划过一颗流星，其他都是空的
 items:
-  - {type: blocks, at: [50, 430], size: [100, 70], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0]], cols: [gold]}
-  - {type: ball, at: [300, 390], r: 22, col: red}
-  - {type: dashes, pts: [[300, 150], [300, 350]], w: 3, head: 12}
-  - {type: ball, at: [300, 130], r: 16, col: red}
+  - {type: b97_calendar, at: [90, 300], scale: 0.65}
+  - {type: b97_calendar, at: [160, 300], scale: 0.65}
+  - {type: b97_calendar, at: [230, 300], scale: 0.65}
+  - {type: b97_calendar, at: [300, 300], scale: 0.65}
+  - {type: b97_calendar, at: [370, 300], scale: 0.65}
+  - {type: b97_calendar, at: [440, 300], scale: 0.65}
+  - {type: b97_calendar, at: [510, 300], scale: 0.65}
+  - {type: b98_comet, at: [370, 160], scale: 0.8}
+  - {type: dashes, pts: [[370, 200], [370, 260]], w: 3, head: 12, col: red}
+  - {type: bold_arrow, pts: [[60, 420], [300, 410], [540, 420]], width: 14, col: ink}

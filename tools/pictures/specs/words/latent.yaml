@@ -1,11 +1,12 @@
 id: latent
 kind: word
-chain: 藏在里面 → 还没冒出来 → 潜在的
-idea: 地下埋着一颗种子，地面上用虚线画出它将来长成的大树
+chain: 种子埋在土里还没冒头 → 藏着没显出来 → 潜在的
+idea: 地下埋着一颗种子，地面上只有一棵虚线画的大树轮廓，日历一页页翻过
 items:
-  - {type: wash, pts: [[40, 380], [560, 380], [560, 540], [40, 540]], col: gold, opacity: 0.35}
-  - {type: ground, y: 380, x: [40, 560]}
-  - {type: sprout, at: [300, 470], scale: 1.0, stage: 0, seed: true}
-  - {type: dashes, pts: [[300, 380], [300, 220]], col: sage}
-  - {type: orbit, at: [300, 170], rx: 110, ry: 90, a0: 0, a1: 360, col: sage}
-  - {type: dashes, pts: [[300, 460], [300, 390]], col: red, head: 10}
+  - {type: poly, pts: [[40, 360], [560, 360], [560, 540], [40, 540]], fill: gold}
+  - {type: line, pts: [[40, 360], [560, 360]], w: 4}
+  - {type: sprout, at: [300, 450], scale: 1.0, stage: 0, seed: true}
+  - {type: dashes, pts: [[300, 350], [300, 230]], w: 3}
+  - {type: dashes, pts: [[230, 230], [210, 160], [260, 100], [340, 100], [390, 160], [370, 230], [230, 230]], w: 3}
+  - {type: b97_calendar, at: [480, 200], scale: 0.7}
+  - {type: hourglass, at: [110, 210], scale: 0.6}

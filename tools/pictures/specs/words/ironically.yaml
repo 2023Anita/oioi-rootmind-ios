@@ -1,12 +1,11 @@
 id: ironically
 kind: word
-chain: 消防站自己着了火 → 防火的反被火烧 → 具有讽刺意味地
-idea: 消防站屋顶冒火，门口的警铃上打着红叉，人吃惊地抱头
+chain: 天气预报员说今天晴 → 自己却被淋湿 → 讽刺地
+idea: 预报员指着身后的大太阳图说今天晴，头顶却下起大雨
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40]]}
-  - {type: house, at: [340, 468], scale: 2.0}
-  - {type: fire, at: [340, 190], scale: 1.1, logs: false}
-  - {type: bell, at: [480, 300], scale: 0.7}
-  - {type: line, pts: [[454, 274], [506, 326]], w: 6, col: red}
-  - {type: line, pts: [[506, 274], [454, 326]], w: 6, col: red}
-  - {type: person, name: p, hip: [130, 360], face: right, mood: surprise, hands: {l: [112, 226], r: [150, 226]}, feet: {l: [108.0, 466], r: [152.0, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [180, 270], scale: 1.6}
+  - {type: sun, at: [180, 260], scale: 0.9}
+  - {type: person, name: p, hip: [400, 370], face: left, mood: surprise, hands: {l: [290, 290], r: [440, 320]}, feet: {l: [380, 466], r: [420, 466]}, scarf: red}
+  - {type: cloud, at: [420, 110], scale: 1.0, dark: true, rain: true}
+  - {type: drops, pts: [[380, 210], [430, 220], [460, 200]], scale: 0.3}

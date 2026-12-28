@@ -1,0 +1,1444 @@
+id: abolish
+chain: 旧法令被一锤撕成两半 → 废除
+idea: 法槌砸下，一张盖印的旧法令被撕成两半，上面打着大红叉
+items:
+  - {type: ground, y: 480, x: [60, 540]}
+  - {type: paper, at: [235, 330], scale: 2.0, ang: -12, seal: true}
+  - {type: paper, at: [365, 330], scale: 2.0, ang: 12, lines: 4}
+  - {type: b96_crack, at: [300, 330], scale: 1.6, ang: 90}
+  - {type: gavel, at: [400, 150], scale: 1.8, ang: -40}
+  - {type: motion, at: [330, 190], ang: 135, n: 3, len: 30}
+  - {type: b96_cross_x, at: [300, 330], scale: 2.4}
+---
+id: abolition
+chain: 镣铐断开、人重获自由 → 废除（奴隶制）
+idea: 人高举双臂，手腕上的镣铐从中间断开，断链往两边飞，脚下散落碎链
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 60]]}
+  - {type: person, name: p, hip: [300, 360], face: front, mood: happy, hands: {l: [190, 190], r: [410, 190]}, feet: {l: [255, 466], r: [345, 466]}, scarf: red}
+  - {type: ringshape, at: "@p.hand_l", r: 13}
+  - {type: ringshape, at: "@p.hand_r", r: 13}
+  - {type: chain, a: [200, 200], b: [262, 236], n: 3}
+  - {type: chain, a: [400, 200], b: [338, 236], n: 3}
+  - {type: effort, at: [300, 245], r: 26, angles: [-150, -90, -30, 30, 150], len: 22, col: red}
+  - {type: chain, a: [120, 462], b: [200, 456], n: 3}
+  - {type: bold_arrow, pts: [[262, 150], [180, 110]], width: 16, col: red}
+  - {type: bold_arrow, pts: [[338, 150], [420, 110]], width: 16, col: red}
+---
+id: absolute
+root: solv
+chain: 国王说了算，人人跪拜 → 绝对的（权力）
+idea: 头戴王冠的国王站在高台上伸手下令，台下三个人都深深跪拜
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: blocks, at: [60, 480], size: [70, 60], cells: [[0, 0], [1, 0], [0, 1], [1, 1]], cols: [gold]}
+  - {type: person, name: k, hip: [130, 250], face: right, mood: calm, hands: {r: [220, 190], l: [90, 300]}, feet: {l: [110, 356], r: [155, 356]}, scarf: red}
+  - {type: crown, at: [136, 132], scale: 0.8}
+  - {type: person, hip: [300, 424], lean: 70, face: left, scale: 0.7, mood: calm, hands: {l: [240, 470], r: [252, 472]}, feet: {l: [330, 476], r: [350, 476]}, bend: {l_leg: 1, r_leg: 1}, scarf: false}
+  - {type: person, hip: [390, 424], lean: 70, face: left, scale: 0.7, mood: calm, hands: {l: [330, 470], r: [342, 472]}, feet: {l: [420, 476], r: [440, 476]}, bend: {l_leg: 1, r_leg: 1}, scarf: false}
+  - {type: person, hip: [480, 424], lean: 70, face: left, scale: 0.7, mood: calm, hands: {l: [420, 470], r: [432, 472]}, feet: {l: [510, 476], r: [528, 476]}, bend: {l_leg: 1, r_leg: 1}, scarf: false}
+  - {type: arrow, pts: [[235, 200], [300, 300]], col: red, w: 5}
+---
+id: absolutely
+root: solv
+chain: 满到一滴不差 + 竖大拇指 → 绝对地；完全
+idea: 一只量杯装得满满到顶，旁边一只大手竖起大拇指，配一个大对勾
+items:
+  - {type: jug, at: [200, 330], scale: 2.4, level: 1.0}
+  - {type: line, pts: [[110, 210], [290, 210]], w: 5, col: red}
+  - {type: b97_thumbsup, at: [430, 340], scale: 2.0}
+  - {type: b96_check, at: [440, 140], scale: 1.8}
+---
+id: absurd
+chain: 大太阳下的沙丘上滑雪 → 荒唐的
+idea: 烈日下的沙丘上，有人穿着滑雪板、拄着雪杖往下滑，满头大汗
+items:
+  - {type: sun, at: [470, 110], scale: 1.6}
+  - {type: b98_dune, at: [300, 470], scale: 2.6}
+  - {type: b97_palm, at: [500, 330], scale: 0.9}
+  - {type: person, name: p, hip: [250, 250], face: right, mood: surprise, lean: 18, hands: {l: [190, 300], r: [330, 290]}, feet: {l: [225, 360], r: [275, 356]}, scarf: red}
+  - {type: b101_ski, at: [255, 366], scale: 1.4, ang: 10}
+  - {type: line, pts: ["@p.hand_l", [150, 380]], w: 4}
+  - {type: line, pts: ["@p.hand_r", [300, 395]], w: 4}
+  - {type: drops, pts: [[300, 160], [210, 170]], scale: 0.3}
+  - {type: motion, at: [150, 300], ang: 180, n: 3, len: 30}
+---
+id: abuse
+root: us
+chain: 药一把一把乱吃 → 用过了头 → 滥用
+idea: 药瓶倾倒，一大把药片堆满手心，旁边大脑裂开，打一个红叉
+items:
+  - {type: bottle, at: [200, 190], scale: 1.6, ang: 130}
+  - {type: b96_pill, at: [250, 270], scale: 0.7, ang: 30}
+  - {type: b96_pill, at: [275, 300], scale: 0.7, ang: -20}
+  - {type: hand, at: [270, 410], scale: 1.6, ang: 0, curl: 0.2, sleeve: true}
+  - {type: b96_pill, at: [240, 360], scale: 0.7, ang: 10}
+  - {type: b96_pill, at: [280, 352], scale: 0.7, ang: -40}
+  - {type: b96_pill, at: [310, 362], scale: 0.7, ang: 70}
+  - {type: brain, at: [450, 300], scale: 1.4}
+  - {type: b96_crack, at: [450, 300], scale: 0.9, ang: 80}
+  - {type: b96_cross_x, at: [450, 140], scale: 1.4}
+---
+id: acceptance
+root: cept
+chain: 圈子里的人张开手迎进新人 → 接受；认可
+idea: 三个人围成一圈，留出一个缺口，伸出双手把走来的新人迎进圈里
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[250, 300], [300, 230], [420, 220], [520, 290], [520, 420], [420, 480], [300, 470], [255, 420]], col: red, w: 4}
+  - {type: person, hip: [370, 360], face: left, mood: happy, hands: {l: [300, 290], r: [312, 310]}, feet: {l: [350, 466], r: [395, 466]}, scarf: false}
+  - {type: person, hip: [460, 360], face: left, mood: happy, hands: {l: [400, 300], r: [410, 280]}, feet: {l: [440, 466], r: [485, 466]}, scarf: false}
+  - {type: person, name: n, hip: [160, 360], face: right, mood: happy, hands: {l: [210, 310], r: [230, 300]}, feet: {l: [130, 466], r: [190, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[120, 200], [240, 210]], width: 16, col: red}
+---
+id: accordingly
+root: cord
+chain: 路标一改，脚步跟着转弯 → 相应地
+idea: 路标的红箭头改成往右，人的脚印也跟着拐向右边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: signpost, at: [300, 300], scale: 1.6}
+  - {type: bold_arrow, pts: [[320, 200], [440, 200]], width: 18, col: red}
+  - {type: footprints, pts: [[110, 460], [230, 460], [300, 450], [430, 430]], n: 7, scale: 0.6}
+  - {type: person, hip: [480, 355], face: right, mood: happy, feet: {l: [455, 466], r: [505, 466]}, scarf: red}
+  - {type: dashes, pts: [[90, 440], [240, 440], [330, 400], [430, 380]], col: red, w: 4, head: true}
+---
+id: accountability
+root: count
+chain: 花了公款要当众交账 → 问责；责任
+idea: 官员站在讲台后摊开账本，台下的人指着他和钱袋要他说清楚
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: person, name: o, hip: [400, 300], face: left, mood: sad, hat: ink, hands: {l: [340, 250], r: [360, 244]}, feet: {l: [385, 410], r: [420, 410]}, scarf: false}
+  - {type: wash, pts: [[340, 353], [460, 353], [442, 480], [358, 480]], col: paper, opacity: 1.0}
+  - {type: b101_podium, at: [400, 410], scale: 1.5, col: gold}
+  - {type: book, at: [330, 236], scale: 1.0}
+  - {type: moneybag, at: [510, 430], scale: 0.9}
+  - {type: person, hip: [110, 380], face: right, mood: angry, scale: 0.85, hands: {r: [200, 300], l: [80, 420]}, feet: {l: [90, 476], r: [135, 476]}, scarf: false}
+  - {type: person, hip: [200, 390], face: right, mood: shout, scale: 0.8, hands: {r: [280, 320], l: [180, 430]}, feet: {l: [180, 476], r: [222, 476]}, scarf: false}
+  - {type: arrow, pts: [[210, 280], [290, 250]], col: red, w: 5}
+  - {type: magnifier, at: [320, 130], scale: 1.1}
+---
+id: accurate
+root: cura
+chain: 刻度对得分毫不差 → 准确的
+idea: 尺子量木块，木块边缘正好对准刻度线，放大镜里看得清清楚楚，打对勾
+items:
+  - {type: ruler, at: [300, 420], scale: 2.6}
+  - {type: box, at: [160, 300], size: [160, 90], depth: 20, faces: {front: gold}}
+  - {type: dashes, pts: [[320, 260], [320, 440]], col: red, w: 4}
+  - {type: magnifier, at: [380, 230], scale: 1.6}
+  - {type: b96_check, at: [480, 130], scale: 1.6}
+---
+id: acid
+chain: 一滴下去，石头冒烟起坑 → 酸
+idea: 烧瓶倾倒，绿色液滴落在石板上，石板滋滋冒烟、蚀出小坑
+items:
+  - {type: b98_flask, at: [220, 180], scale: 1.8, ang: 120}
+  - {type: drop, at: [300, 270], scale: 0.6, col: sage}
+  - {type: drop, at: [310, 330], scale: 0.5, col: sage}
+  - {type: b98_slab, at: [330, 430], scale: 2.2}
+  - {type: hole, at: [310, 410], scale: 0.5}
+  - {type: hole, at: [380, 420], scale: 0.35}
+  - {type: b96_steam, at: [310, 360], scale: 1.0}
+  - {type: effort, at: [310, 400], r: 30, angles: [-160, -120, -60, -20], len: 16, col: red}
+---
+id: acknowledge
+chain: 打碎了花瓶，举手认错 → 承认
+idea: 碎花瓶在脚边，人低着头一手举起、一手按胸口认错，另一人看着他
+items:
+  - {type: ground, y: 470, x: [40, 560], shadows: [[230, 50]]}
+  - {type: person, name: p, hip: [230, 360], face: right, mood: sad, look: 20, hands: {l: [200, 180], r: [250, 290]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: pot, at: [330, 445], scale: 0.7, ang: 70}
+  - {type: poly, pts: [[300, 465], [315, 452], [322, 466]], fill: red}
+  - {type: poly, pts: [[360, 466], [372, 454], [384, 466]], fill: red}
+  - {type: person, hip: [460, 360], face: left, mood: surprise, hands: {l: [430, 420], r: [480, 420]}, feet: {l: [440, 466], r: [485, 466]}, scarf: false}
+  - {type: effort, at: [200, 180], r: 24, angles: [-120, -60, -90], len: 14, col: red}
+---
+id: acquaintance
+chain: 逛街时碰见老同学，挥手打招呼 → 熟人
+idea: 街上两人相遇，一人提着购物袋惊喜挥手，另一人也笑着挥手
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 300], scale: 0.7}
+  - {type: person, name: a, hip: [190, 360], face: right, mood: happy, hands: {l: [160, 200], r: [170, 410]}, feet: {l: [165, 466], r: [215, 466]}, scarf: red}
+  - {type: sack, at: "@a.hand_r+[0,30]", scale: 0.6}
+  - {type: person, hip: [410, 360], face: left, mood: surprise, hair: long, dress: gold, hands: {l: [440, 200], r: [390, 420]}, feet: {l: [390, 466], r: [435, 466]}, scarf: false}
+  - {type: motion, at: [140, 190], ang: 180, n: 2, len: 18}
+  - {type: motion, at: [465, 190], ang: 0, n: 2, len: 18}
+  - {type: bold_arrow, pts: [[250, 140], [350, 140]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[350, 170], [250, 170]], width: 12, col: red}
+---
+id: acquire
+root: quest
+chain: 大人说话，孩子听着就学会了 → 习得；获得
+idea: 大人对小孩说话，气泡里的声音沿红色虚线流进小孩的耳朵，小孩也开口说出自己的小气泡
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: m, hip: [160, 360], face: right, mood: happy, hands: {l: [140, 420], r: [220, 300]}, feet: {l: [135, 466], r: [185, 466]}, scarf: false}
+  - {type: bubble, at: [210, 150], rx: 70, ry: 44, tail: [180, 225], dots: [[190, 150], [210, 150], [230, 150]]}
+  - {type: person, name: c, hip: [420, 410], face: left, scale: 0.55, mood: happy, feet: {l: [405, 466], r: [435, 466]}, scarf: red}
+  - {type: dashes, pts: [[280, 160], [380, 210], [420, 330]], col: red, w: 4, head: true}
+  - {type: bubble, at: [500, 250], rx: 40, ry: 28, tail: [440, 320], dots: [[490, 250], [510, 250]]}
+---
+id: acquisition
+root: quest
+chain: 把宝石收进自己的包里 → 获得
+idea: 人手里捧着一颗大宝石，正往打开的背包里放，红箭头指向背包
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_backpack, at: [400, 410], scale: 1.0}
+  - {type: person, name: p, hip: [230, 360], lean: 10, face: right, mood: happy, hands: {r: [340, 280], l: [325, 290]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: gem, at: [340, 255], scale: 1.1}
+  - {type: bold_arrow, pts: [[380, 210], [420, 260], [410, 330]], width: 16, col: red}
+  - {type: star, at: [300, 190], r: 10, col: gold}
+---
+id: actively
+root: act
+chain: 抢着举手、站起来发言 → 积极地
+idea: 课堂上两个学生高高举手、一人站起来大声发言，老师指着他们
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [480, 260], scale: 1.0}
+  - {type: person, hip: [120, 370], face: right, scale: 0.85, mood: happy, hands: {r: [150, 190], l: [100, 420]}, feet: {l: [100, 466], r: [140, 466]}, scarf: false}
+  - {type: person, name: s, hip: [240, 360], face: right, mood: shout, hands: {r: [330, 260], l: [220, 400]}, feet: {l: [215, 466], r: [265, 466]}, scarf: red}
+  - {type: person, hip: [360, 380], face: right, scale: 0.8, mood: happy, hands: {r: [380, 210], l: [340, 420]}, feet: {l: [340, 466], r: [380, 466]}, scarf: false}
+  - {type: effort, at: [150, 190], r: 20, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: effort, at: [380, 210], r: 20, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: sound, at: [345, 240], ang: -20, n: 3}
+---
+id: actual
+root: act
+chain: 预计一摞钱，实际花了三摞 → 实际的
+idea: 工程师想象里只要一小摞硬币，眼前实际却堆了高高三摞，他吃惊地看着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 360], face: right, mood: surprise, hands: {l: [120, 300], r: [200, 300]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}
+  - {type: bubble, at: [190, 130], rx: 70, ry: 48, kind: thought, tail: [170, 220]}
+  - {type: coin, at: [190, 140], scale: 0.7, stack: 2}
+  - {type: coin, at: [330, 440], scale: 1.0, stack: 8}
+  - {type: coin, at: [410, 440], scale: 1.0, stack: 8}
+  - {type: coin, at: [490, 440], scale: 1.0, stack: 8}
+  - {type: bold_arrow, pts: [[260, 160], [400, 200]], width: 16, col: red}
+---
+id: actually
+root: act
+chain: 以为蝙蝠是瞎的 → 其实夜里看得很清 → 实际上
+idea: 左边想象气泡里蝙蝠蒙着眼打叉；右边月夜里真实的蝙蝠睁大眼睛飞，打对勾
+items:
+  - {type: wash, pts: [[300, 60], [560, 60], [560, 540], [300, 540]], col: ink, opacity: 0.18}
+  - {type: moon, at: [490, 120], scale: 0.9}
+  - {type: bubble, at: [160, 200], rx: 110, ry: 80, kind: thought, tail: [120, 360]}
+  - {type: b101_bat, at: [160, 200], scale: 1.1, eyes: false}
+  - {type: line, pts: [[130, 192], [190, 192]], w: 10}
+  - {type: b96_cross_x, at: [160, 330], scale: 0.9}
+  - {type: b101_bat, at: [430, 300], scale: 2.0}
+  - {type: b96_check, at: [430, 450], scale: 1.4}
+---
+id: adapt
+root: apt
+chain: 天冷了换上厚外套就不怕 → 适应
+idea: 雪花飘落，左边穿单衣的人冻得发抖打叉，右边换上厚外套的人笑着打对勾
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: drops, pts: [[100, 100], [200, 80], [320, 120], [440, 90], [520, 150], [260, 180]], scale: 0.22, col: sky}
+  - {type: person, hip: [160, 360], face: right, mood: sad, hands: {l: [180, 270], r: [140, 270]}, feet: {l: [140, 466], r: [180, 466]}, scarf: false}
+  - {type: effort, at: [160, 260], r: 44, angles: [-170, -10, 180, 0], len: 14}
+  - {type: b96_cross_x, at: [160, 120], scale: 0.9}
+  - {type: person, name: q, hip: [420, 360], face: left, mood: happy, hands: {l: [380, 360], r: [460, 360]}, feet: {l: [400, 466], r: [440, 466]}, scarf: red}
+  - {type: coat, at: [420, 330], scale: 1.2}
+  - {type: b96_check, at: [420, 120], scale: 1.0}
+  - {type: bold_arrow, pts: [[240, 300], [330, 300]], width: 16, col: red}
+---
+id: addict
+root: dict
+chain: 脚被锁链拴在香烟上 → 离不开 → 上瘾
+idea: 一根巨大的香烟冒着烟，人的脚踝被铁链拴在烟上，想走也走不开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b101_cigarette, at: [400, 440], scale: 2.2}
+  - {type: person, name: p, hip: [160, 360], lean: -15, face: left, mood: sad, hands: {l: [100, 320], r: [130, 330]}, feet: {l: [120, 466], r: [195, 466]}, scarf: red}
+  - {type: chain, a: "@p.foot_r", b: [300, 445], n: 5}
+  - {type: effort, at: [100, 300], r: 20, angles: [-160, 160, 180], len: 14, col: red}
+---
+id: adjective
+chain: 普通的车 → 刷上红色成了“红色的车” → 形容词
+idea: 左边一辆没上色的车，箭头指向右边，画笔把同一辆车刷成红色
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_car, at: [150, 420], scale: 1.0, col: paper}
+  - {type: bold_arrow, pts: [[240, 380], [320, 380]], width: 16, col: red}
+  - {type: b97_car, at: [440, 420], scale: 1.1, col: red}
+  - {type: brush, at: [470, 280], scale: 1.4, ang: 30}
+  - {type: drops, pts: [[450, 340]], scale: 0.25, col: red}
+---
+id: administration
+root: min
+chain: 政府大楼里拨钱、盖章办事 → 管理；行政；政府
+idea: 插着旗的政府大楼前，官员盖章批文，钱袋沿箭头送往学校
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: temple, at: [200, 300], scale: 1.6}
+  - {type: flag, at: [200, 120], scale: 0.8}
+  - {type: moneybag, at: [330, 420], scale: 0.8}
+  - {type: bold_arrow, pts: [[360, 400], [440, 400]], width: 14, col: red}
+  - {type: house, at: [500, 466], scale: 0.7}
+  - {type: book, at: [500, 330], scale: 0.6}
+  - {type: stamp, at: [330, 230], scale: 0.9}
+---
+id: administrative
+root: min
+chain: 表格文件堆成山，备课被挤一边 → 行政的
+idea: 老师趴在桌前，桌上表格高高堆成两摞，还有印章，课本被挤到桌边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[200, 360], [520, 360]], w: 6}
+  - {type: line, pts: [[220, 360], [220, 466]], w: 5}
+  - {type: line, pts: [[500, 360], [500, 466]], w: 5}
+  - {type: chair, at: [130, 420], scale: 0.9}
+  - {type: person, hip: [140, 370], lean: 25, face: right, mood: sad, hands: {l: [230, 350], r: [240, 345]}, feet: {l: [190, 466], r: [200, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: paper, at: [320, 330], scale: 0.6, lines: 3}
+  - {type: paper, at: [324, 300], scale: 0.6, lines: 3}
+  - {type: paper, at: [318, 270], scale: 0.6, lines: 3}
+  - {type: paper, at: [400, 330], scale: 0.6, lines: 3}
+  - {type: paper, at: [404, 300], scale: 0.6, lines: 3}
+  - {type: paper, at: [398, 270], scale: 0.6, lines: 3}
+  - {type: paper, at: [402, 240], scale: 0.6, lines: 3}
+  - {type: stamp, at: [460, 320], scale: 0.6}
+  - {type: book, at: [520, 345], scale: 0.5, ang: 20}
+  - {type: clock, at: [480, 120], scale: 0.8}
+---
+id: administrator
+root: min
+chain: 拿着记录板安排校车时刻 → 管事的人 → 管理者
+idea: 拿记录板的人指着校车给两位家长讲，旁边挂着钟
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_car, at: [440, 430], scale: 1.3, kind: van, col: gold}
+  - {type: clock, at: [440, 150], scale: 0.8}
+  - {type: person, name: a, hip: [260, 360], face: right, mood: calm, hands: {r: [340, 300], l: [230, 300]}, feet: {l: [240, 466], r: [285, 466]}, scarf: red}
+  - {type: paper, at: [225, 290], scale: 0.5, lines: 4}
+  - {type: person, hip: [100, 370], face: right, scale: 0.85, mood: calm, feet: {l: [80, 466], r: [120, 466]}, scarf: false}
+  - {type: person, hip: [160, 390], face: right, scale: 0.7, hair: long, dress: sky, feet: {l: [145, 466], r: [175, 466]}, scarf: false}
+---
+id: admire
+root: mir
+chain: 仰头对着彩绘天花板惊叹 → 欣赏；钦佩
+idea: 宫殿大厅里，两名游客仰着头张嘴惊叹，头顶是画满图案的拱形天花板
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: line, pts: [[60, 480], [60, 220], [180, 110], [420, 110], [540, 220], [540, 480]], w: 6}
+  - {type: wash, pts: [[70, 220], [180, 120], [420, 120], [530, 220]], col: gold, opacity: 0.35}
+  - {type: star, at: [220, 160], r: 14, col: red}
+  - {type: star, at: [380, 160], r: 14, col: red}
+  - {type: sun, at: [300, 150], scale: 0.7}
+  - {type: cloud, at: [140, 210], scale: 0.5}
+  - {type: cloud, at: [460, 210], scale: 0.5}
+  - {type: person, hip: [230, 370], lean: -14, look: -30, face: right, mood: surprise, hands: {l: [190, 420], r: [270, 300]}, feet: {l: [205, 476], r: [255, 476]}, scarf: red}
+  - {type: person, hip: [370, 380], lean: 12, look: 30, face: left, scale: 0.9, mood: surprise, hair: long, dress: sky, feet: {l: [350, 476], r: [390, 476]}, scarf: false}
+  - {type: sight, from: [240, 250], to: [260, 150], spread: 20, opacity: 0.2}
+---
+id: adopt
+root: opt
+chain: 扔下旧锄头，拿起新犁 → 选来用 → 采用
+idea: 农民丢下打红叉的破旧锄头，双手握住一把崭新闪亮的犁
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: hoe, at: [120, 440], scale: 1.2, ang: 75}
+  - {type: b96_crack, at: [130, 430], scale: 0.5}
+  - {type: b96_cross_x, at: [120, 360], scale: 0.8}
+  - {type: person, name: f, hip: [330, 360], lean: 15, face: right, mood: happy, hat: gold, hands: {l: [400, 330], r: [415, 340]}, feet: {l: [300, 466], r: [360, 466]}, scarf: red}
+  - {type: line, pts: [[400, 330], [500, 450]], w: 8, col: gold}
+  - {type: poly, pts: [[490, 440], [540, 452], [500, 466]], fill: sky}
+  - {type: star, at: [520, 380], r: 10, col: gold}
+  - {type: bold_arrow, pts: [[180, 380], [270, 380]], width: 14, col: red}
+---
+id: adventure
+root: ven
+chain: 背着行囊驾船驶向未知的远方 → 冒险
+idea: 小帆船在大浪里驶向远处的火山岛，船上的人举着望远镜眺望
+items:
+  - {type: water, y: 420, x: [40, 560], rows: 4, gap: 18}
+  - {type: volcano, at: [470, 330], scale: 1.0}
+  - {type: boat, at: [220, 420], scale: 1.3}
+  - {type: person, name: p, hip: [180, 340], face: right, scale: 0.7, mood: happy, hands: {r: [240, 270], l: [225, 275]}, feet: {l: [168, 410], r: [195, 410]}, scarf: red}
+  - {type: telescope, at: [260, 262], scale: 0.6, ang: -15}
+  - {type: wave, at: [100, 440], scale: 0.8}
+  - {type: dashes, pts: [[300, 400], [400, 380]], col: red, w: 4, head: true}
+  - {type: bird, at: [380, 160], scale: 0.6}
+---
+id: advocacy
+root: voc
+chain: 举牌呼吁修自行车道 → 车道真的修好 → 倡导
+idea: 一群人举着画有自行车的牌子呼喊，下方新铺的车道上有人骑车驶过
+items:
+  - {type: ground, y: 300, x: [40, 560]}
+  - {type: person, hip: [120, 200], face: right, scale: 0.8, mood: shout, hands: {r: [180, 100], l: [80, 240]}, feet: {l: [100, 296], r: [140, 296]}, scarf: red}
+  - {type: person, hip: [210, 205], face: right, scale: 0.75, mood: shout, hands: {r: [240, 110], l: [190, 240]}, feet: {l: [195, 296], r: [230, 296]}, scarf: false}
+  - {type: line, pts: [[190, 140], [190, 70]], w: 4}
+  - {type: board, at: [250, 70], scale: 0.6}
+  - {type: b101_bike, at: [250, 64], scale: 0.6}
+  - {type: sound, at: [330, 90], ang: 0, n: 3}
+  - {type: bold_arrow, pts: [[420, 120], [440, 250]], width: 14, col: red}
+  - {type: line, pts: [[40, 420], [560, 420]], w: 4}
+  - {type: line, pts: [[40, 500], [560, 500]], w: 4}
+  - {type: dashes, pts: [[60, 460], [540, 460]], col: gold, w: 4}
+  - {type: b101_bike, at: [380, 440], scale: 1.0}
+  - {type: motion, at: [300, 430], ang: 180, n: 3, len: 30}
+---
+id: affair
+root: fac
+chain: 几国领导围桌商量用水问题 → 要办的事 → 事务
+idea: 两位领导隔着长桌商量，桌子正中浮着一颗大水滴，各自插着小旗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: wash, pts: [[150, 380], [450, 380], [470, 410], [130, 410]], col: gold, opacity: 0.5}
+  - {type: line, pts: [[130, 410], [470, 410]], w: 5}
+  - {type: line, pts: [[300, 410], [300, 466]], w: 6}
+  - {type: drop, at: [300, 250], scale: 1.6, col: sky}
+  - {type: person, hip: [110, 380], face: right, mood: think, hands: {r: [180, 330], l: [80, 420]}, feet: {l: [150, 466], r: [165, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: person, hip: [490, 380], face: left, mood: think, hands: {l: [420, 330], r: [520, 420]}, feet: {l: [450, 466], r: [440, 466]}, bend: {l_leg: -1, r_leg: -1}, scarf: false}
+  - {type: flag, at: [200, 340], scale: 0.4}
+  - {type: flag, at: [400, 340], scale: 0.4}
+  - {type: bubble, at: [150, 140], rx: 50, ry: 32, tail: [130, 220], dots: [[140, 140], [160, 140]]}
+  - {type: bubble, at: [450, 140], rx: 50, ry: 32, tail: [470, 220], dots: [[440, 140], [460, 140]]}
+---
+id: affinity
+root: fin
+chain: 植物都爱往河边长 → 亲近；喜好
+idea: 河流一侧的植物茂盛并朝河弯去，远离河的那侧只有一株小小的枯苗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: river, from: [120, 120], to: [140, 470], w0: 30, w1: 60, bend: 20}
+  - {type: tree, at: [250, 330], scale: 0.9, ang: -12}
+  - {type: b98_shrub, at: [230, 440], scale: 1.0}
+  - {type: flower, at: [310, 430], scale: 0.8, ang: -15}
+  - {type: sprout, at: [500, 450], scale: 0.6, stage: 0}
+  - {type: bold_arrow, pts: [[340, 250], [230, 250]], width: 14, col: red}
+---
+id: affirm
+root: firm
+chain: 法槌落下、文书盖章 → 坚定确认 → 肯定
+idea: 法官一锤敲下，面前的文书盖着红印并打上大对勾
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 380], [380, 380]], w: 6}
+  - {type: person, name: j, hip: [150, 330], face: right, mood: calm, hat: ink, hands: {r: [250, 300], l: [120, 370]}, feet: {l: [135, 436], r: [170, 436]}, scarf: false}
+  - {type: gavel, at: [260, 300], scale: 1.4, ang: 60}
+  - {type: effort, at: [300, 350], r: 26, angles: [-150, -90, -30], len: 16, col: red}
+  - {type: paper, at: [460, 300], scale: 1.6, seal: true}
+  - {type: b96_check, at: [470, 290], scale: 1.6}
+---
+id: aftermath
+root: ""
+chain: 地震过后房屋倒塌、人住帐篷 → 后果；余波
+idea: 裂开的地面上一座倒塌歪斜的房子，旁边一家人搭着帐篷暂住
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [180, 470], scale: 1.1, ang: 12}
+  - {type: b96_crack, at: [180, 330], scale: 1.0, ang: 70}
+  - {type: b96_crack, at: [260, 478], scale: 1.2}
+  - {type: stone, at: [280, 455], r: 18}
+  - {type: tent, at: [430, 400], scale: 1.0}
+  - {type: person, hip: [520, 395], face: left, scale: 0.65, mood: sad, feet: {l: [508, 466], r: [532, 466]}, scarf: red}
+  - {type: person, hip: [355, 415], face: right, scale: 0.45, mood: sad, feet: {l: [348, 466], r: [362, 466]}, scarf: false}
+---
+id: agency
+root: act
+chain: 航天机构的大楼发射火箭探月 → 办事的机构
+idea: 顶上装着雷达天线的大楼旁，一枚火箭腾空飞向月亮
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [80, 300], size: [200, 166], depth: 30, faces: {front: sky}}
+  - {type: b96_window, at: [130, 360], scale: 0.5}
+  - {type: b96_window, at: [220, 360], scale: 0.5}
+  - {type: b97_radar, at: [180, 240], scale: 1.0}
+  - {type: b96_rocket, at: [420, 300], scale: 1.4, ang: 20}
+  - {type: moon, at: [500, 110], scale: 1.0}
+  - {type: dashes, pts: [[400, 430], [420, 380]], col: red, w: 4}
+---
+id: aggressive
+root: grad
+chain: 雄鸟张翅冲上去赶走入侵者 → 好斗的
+idea: 树枝上的鸟巢前，一只雄鸟张开翅膀、张嘴扑向另一只吓跑的鸟
+items:
+  - {type: line, pts: [[40, 400], [300, 380]], w: 8, col: ink}
+  - {type: bowl, at: [140, 380], scale: 0.8, food: true}
+  - {type: b98_pigeon, at: [280, 300], scale: 2.0, col: red}
+  - {type: effort, at: [330, 290], r: 30, angles: [-60, -20, 20], len: 16, col: red}
+  - {type: b98_pigeon, at: [480, 200], scale: 1.1, flip: true}
+  - {type: motion, at: [520, 210], ang: 0, n: 3, len: 24}
+  - {type: bold_arrow, pts: [[340, 260], [430, 210]], width: 14, col: red}
+---
+id: alien
+root: alien
+chain: 外来的红色怪草挤走本地小草 → 外来的；陌生的
+idea: 货船靠岸，卸下的红色带刺怪草迅速蔓延，把绿色本地小草挤到一边
+items:
+  - {type: water, y: 420, x: [40, 200], rows: 3, gap: 16}
+  - {type: boat, at: [110, 400], scale: 0.9}
+  - {type: ground, y: 470, x: [200, 560]}
+  - {type: b98_coral, at: [290, 420], scale: 1.0, col: red}
+  - {type: b98_coral, at: [390, 410], scale: 1.3, col: red}
+  - {type: effort, at: [340, 400], r: 80, angles: [-160, -120, -60, -20], len: 18, col: red}
+  - {type: sprout, at: [490, 455], scale: 0.45, stage: 1}
+  - {type: sprout, at: [535, 455], scale: 0.4, stage: 1}
+  - {type: bold_arrow, pts: [[210, 280], [460, 280]], width: 16, col: red}
+---
+id: allegation
+chain: 报纸登出“市长收礼”的指证 → 指控
+idea: 一份大报纸上画着戴帽官员接过礼盒，一只红色手指指着那幅画
+items:
+  - {type: b101_newspaper, at: [300, 300], scale: 3.6}
+  - {type: person, hip: [210, 330], face: right, scale: 0.5, hat: ink, mood: happy, hands: {r: [240, 300]}, feet: {l: [200, 385], r: [220, 385]}, scarf: false}
+  - {type: gift, at: [250, 295], scale: 0.4}
+  - {type: hand, at: [470, 470], scale: 1.4, ang: -50, curl: 0.6, sleeve: true}
+  - {type: bold_arrow, pts: [[440, 430], [300, 340]], width: 14, col: red}
+---
+id: allege
+chain: 工人指着工厂大声说“这里不安全” → 声称
+idea: 工人指着冒烟的工厂大喊，气泡里是红色警示三角，工厂墙上有裂缝
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [420, 400], scale: 1.6}
+  - {type: b96_crack, at: [400, 400], scale: 0.8, ang: 80}
+  - {type: cloud, at: [470, 140], scale: 0.6, dark: true}
+  - {type: person, name: w, hip: [150, 360], face: right, mood: shout, hat: gold, hands: {r: [250, 290], l: [120, 420]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: bubble, at: [230, 150], rx: 70, ry: 50, tail: [180, 230]}
+  - {type: poly, pts: [[230, 115], [265, 180], [195, 180]], fill: red}
+  - {type: line, pts: [[230, 135], [230, 160]], w: 5, col: paper}
+  - {type: sound, at: [265, 260], ang: -10, n: 3}
+---
+id: allude
+root: lud
+chain: 诗里没点名，只是隐约指向一场战役 → 暗指
+idea: 摊开的诗集伸出一条弯弯的虚线，绕着指向远处淡淡的交叉双剑和旗
+items:
+  - {type: book, at: [170, 400], scale: 1.8}
+  - {type: dashes, pts: [[200, 330], [240, 220], [350, 260], [400, 200]], col: red, w: 4, head: true}
+  - {type: bubble, at: [440, 160], rx: 100, ry: 80, kind: thought, tail: [330, 300]}
+  - {type: sword, at: [440, 165], scale: 0.9, ang: 45, col: sky}
+  - {type: sword, at: [440, 165], scale: 0.9, ang: -45, col: sky}
+  - {type: flag, at: [500, 150], scale: 0.4}
+---
+id: allure
+chain: 闪闪发光的城市把村里的年轻人吸引过去 → 诱惑；魅力
+idea: 年轻人背着包离开小村，朝着远处闪着金光的城市走去，城市放出光芒
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [90, 466], scale: 0.6}
+  - {type: city, at: [440, 380], scale: 1.0}
+  - {type: effort, at: [440, 300], r: 110, angles: [-170, -140, -110, -80, -50, -20], len: 30, col: gold}
+  - {type: star, at: [380, 160], r: 10, col: gold}
+  - {type: star, at: [520, 180], r: 8, col: gold}
+  - {type: person, name: y, hip: [230, 360], lean: 10, face: right, mood: happy, hands: {r: [290, 320], l: [200, 410]}, feet: {l: [200, 466], r: [260, 466]}, scarf: red}
+  - {type: b98_backpack, at: [195, 300], scale: 0.4}
+  - {type: dashes, pts: [[150, 440], [330, 440]], col: red, w: 4, head: true}
+---
+id: amazing
+chain: 小鸟一口气飞越半个地球 → 惊人的
+idea: 一只小鸟沿着跨越整个地球的长弧线飞，地上的人张大嘴惊叹
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: globe, at: [380, 330], scale: 1.6}
+  - {type: dashes, pts: [[260, 300], [280, 150], [430, 120], [520, 220], [500, 320]], col: red, w: 4, head: true}
+  - {type: b98_pigeon, at: [300, 160], scale: 0.7, ang: -20}
+  - {type: person, hip: [110, 370], face: right, mood: surprise, hands: {l: [70, 280], r: [150, 280]}, feet: {l: [90, 476], r: [135, 476]}, scarf: red}
+  - {type: effort, at: [115, 250], r: 34, angles: [-150, -90, -30], len: 14, col: red}
+---
+id: ambiguous
+root: act
+chain: 一个词既像钱袋又像河岸 → 两种意思都说得通 → 模棱两可的
+idea: 人一手托腮思考，头上一个想法分成两条虚线，一边是钱袋，一边是河岸
+items:
+  - {type: ground, y: 480, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 370], face: front, mood: think, hands: {r: [330, 250], l: [260, 420]}, feet: {l: [275, 476], r: [325, 476]}, scarf: red}
+  - {type: bubble, at: [300, 150], rx: 40, ry: 30, kind: thought, tail: [300, 230]}
+  - {type: dashes, pts: [[260, 150], [150, 150], [130, 220]], col: red, w: 4, head: true}
+  - {type: dashes, pts: [[340, 150], [450, 150], [470, 220]], col: red, w: 4, head: true}
+  - {type: moneybag, at: [120, 290], scale: 1.0}
+  - {type: river, from: [420, 240], to: [520, 380], w0: 30, w1: 40}
+  - {type: grass, at: [470, 390], scale: 0.7}
+---
+id: amiable
+chain: 经理笑着端咖啡跟员工聊天 → 和蔼可亲的
+idea: 经理满脸笑容、递一杯热咖啡给员工，两人有说有笑
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: m, hip: [220, 360], face: right, mood: happy, look: 10, hands: {r: [290, 300], l: [190, 410]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
+  - {type: cup, at: "@m.hand_r+[14,-12]", scale: 0.5, steam: true}
+  - {type: person, hip: [400, 360], face: left, mood: happy, hands: {l: [330, 300], r: [430, 410]}, feet: {l: [380, 466], r: [425, 466]}, scarf: false}
+  - {type: bubble, at: [180, 150], rx: 50, ry: 34, tail: [210, 220], dots: [[170, 150], [190, 150]]}
+  - {type: bubble, at: [440, 150], rx: 50, ry: 34, tail: [410, 220], dots: [[430, 150], [450, 150]]}
+  - {type: sun, at: [310, 90], scale: 0.6}
+---
+id: amnesty
+chain: 放下武器就免罪放人 → 大赦；特赦
+idea: 一人把长矛放在地上，官员递上盖印的赦免文书，牢笼的门大开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cage, at: [480, 360], scale: 1.4, open: true}
+  - {type: person, name: r, hip: [200, 360], lean: 15, face: right, mood: happy, hands: {r: [270, 330], l: [180, 420]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: spear, at: [140, 460], scale: 1.3, ang: 0}
+  - {type: b96_cross_x, at: [140, 430], scale: 0.7}
+  - {type: person, hip: [360, 360], face: left, mood: calm, hat: ink, hands: {l: [290, 320], r: [390, 410]}, feet: {l: [340, 466], r: [385, 466]}, scarf: false}
+  - {type: scroll, at: [285, 310], scale: 0.7}
+  - {type: bold_arrow, pts: [[430, 450], [540, 450]], width: 12, col: red}
+---
+id: analogy
+root: log
+chain: 水管里的水流 ≈ 电线里的电流 → 类比
+idea: 上面水管流水推动水车，下面电线让电流点亮灯泡，两组用红色虚线一一对照
+items:
+  - {type: b98_pipeline, pts: [[80, 170], [300, 170]]}
+  - {type: drops, pts: [[320, 180], [340, 200], [355, 225]], scale: 0.3, col: sky}
+  - {type: wheel, at: [430, 200], scale: 0.9, spokes: true, spin: true}
+  - {type: line, pts: [[80, 420], [300, 420]], w: 8}
+  - {type: bolt, at: [190, 390], scale: 0.5, col: gold}
+  - {type: bulb, at: [430, 410], scale: 1.0, on: true}
+  - {type: dashes, pts: [[190, 220], [190, 360]], col: red, w: 5}
+  - {type: dashes, pts: [[430, 270], [430, 340]], col: red, w: 5}
+  - {type: motion, at: [160, 170], ang: 180, n: 2, len: 30}
+---
+id: angel
+chain: 背上长着翅膀，来扶起摔倒的人 → 天使；好人
+idea: 背后张开一对白色翅膀的人俯身把摔倒的人扶起来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_wing, at: [352, 300], scale: 1.4, flip: true, ang: 15}
+  - {type: b96_wing, at: [348, 296], scale: 1.4, flip: true, ang: -15}
+  - {type: person, name: a, hip: [370, 360], lean: -25, face: left, mood: happy, hands: {l: [260, 360], r: [275, 350]}, feet: {l: [360, 466], r: [400, 466]}, scarf: red}
+  - {type: person, name: f, hip: [190, 430], lean: -40, face: right, mood: sad, hands: {r: [272, 352], l: [150, 470]}, feet: {l: [250, 466], r: [270, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: false}
+  - {type: cloud, at: [130, 110], scale: 0.6}
+---
+id: anthropologist
+root: log
+chain: 住进岛上村落，观察大家怎么分食物 → 研究人的学者
+idea: 戴帽子的研究者坐在村落一旁拿本子记录，村民围着篮子分鱼
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_hut, at: [470, 380], scale: 1.0}
+  - {type: b96_palm, at: [560, 330], scale: 0.8}
+  - {type: bowl, at: [330, 440], scale: 1.0}
+  - {type: fish, at: [330, 410], scale: 0.5}
+  - {type: person, hip: [260, 380], face: right, scale: 0.75, mood: happy, hands: {r: [310, 420]}, feet: {l: [245, 466], r: [275, 466]}, scarf: false}
+  - {type: person, hip: [400, 380], face: left, scale: 0.75, mood: happy, hair: long, dress: sage, hands: {l: [350, 420]}, feet: {l: [385, 466], r: [415, 466]}, scarf: false}
+  - {type: person, name: r, hip: [110, 360], face: right, mood: think, hat: gold, hands: {r: [160, 300], l: [150, 310]}, feet: {l: [90, 466], r: [135, 466]}, scarf: red}
+  - {type: book, at: [160, 295], scale: 0.5}
+  - {type: sight, from: [130, 235], to: [330, 400], spread: 20, opacity: 0.18}
+---
+id: anticipation
+root: cept
+chain: 数着日子盯着门口等礼物到来 → 预期；期待
+idea: 孩子踮着脚趴在窗边张望，墙上日历一格格打满勾，桌上放着待拆的礼盒
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_window, at: [420, 230], scale: 1.4}
+  - {type: person, hip: [360, 370], lean: 10, face: right, scale: 0.8, mood: happy, hands: {r: [410, 280], l: [395, 300]}, feet: {l: [340, 466], r: [380, 460]}, scarf: red}
+  - {type: b97_calendar, at: [150, 200], scale: 1.2}
+  - {type: b96_check, at: [120, 200], scale: 0.4}
+  - {type: b96_check, at: [150, 200], scale: 0.4}
+  - {type: b96_check, at: [180, 200], scale: 0.4}
+  - {type: gift, at: [150, 420], scale: 1.0}
+  - {type: dashes, pts: [[440, 160], [520, 120]], col: red, w: 4, head: true}
+---
+id: antique
+root: antiqu
+chain: 几百年前的老桌子摆在博物馆里 → 古董
+idea: 博物馆展台上一张雕花老木桌，四周拉着围绳，旁边沙漏和回溯箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [180, 300], size: [240, 40], depth: 30, faces: {front: gold, top: gold}}
+  - {type: line, pts: [[200, 340], [200, 440]], w: 7}
+  - {type: line, pts: [[400, 340], [400, 440]], w: 7}
+  - {type: line, pts: [[230, 330], [230, 420]], w: 5}
+  - {type: line, pts: [[430, 320], [430, 410]], w: 5}
+  - {type: b96_crack, at: [300, 320], scale: 0.5}
+  - {type: pillar, at: [90, 380], scale: 0.6}
+  - {type: pillar, at: [510, 380], scale: 0.6}
+  - {type: rope, pts: [[90, 330], [300, 380], [510, 330]], thick: 4, col: red}
+  - {type: hourglass, at: [300, 150], scale: 0.9}
+  - {type: bold_arrow, pts: [[380, 150], [470, 120], [460, 200]], width: 12, col: red}
+---
+id: apathetic
+root: path
+chain: 别人在投票，他背过身打哈欠 → 无感情 → 冷漠的
+idea: 投票箱前大家排队投票，一个年轻人背对着投票箱打哈欠走开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: ballot, at: [170, 410], scale: 1.2}
+  - {type: person, hip: [270, 370], face: left, scale: 0.85, mood: calm, hands: {l: [200, 350]}, feet: {l: [255, 466], r: [290, 466]}, scarf: false}
+  - {type: paper, at: [195, 340], scale: 0.25, lines: 1}
+  - {type: person, name: y, hip: [450, 360], face: right, mood: sleep, hands: {l: [480, 240], r: [500, 400]}, feet: {l: [430, 466], r: [470, 466]}, scarf: red}
+  - {type: bubble, at: [520, 160], rx: 34, ry: 24, kind: thought, tail: [480, 220]}
+  - {type: b96_cross_x, at: [520, 160], scale: 0.5}
+  - {type: dashes, pts: [[400, 440], [540, 440]], col: ink, w: 3, head: true}
+---
+id: apology
+root: log
+chain: 公司在被污染的河边公开鞠躬道歉 → 道歉
+idea: 发言人在讲台后深深鞠躬，身后河里漂着被污染的灰色泡沫和死鱼
+items:
+  - {type: river, from: [380, 120], to: [560, 300], w0: 40, w1: 80, bend: 20}
+  - {type: fish, at: [470, 220], scale: 0.5, ang: 180}
+  - {type: b96_steam, at: [430, 180], scale: 0.6}
+  - {type: factory, at: [500, 120], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: s, hip: [260, 380], lean: 60, face: left, mood: sad, hands: {l: [210, 380], r: [230, 380]}, feet: {l: [250, 466], r: [285, 466]}, scarf: red}
+  - {type: b101_podium, at: [160, 410], scale: 1.4}
+  - {type: crowd, at: [430, 450], n: 4, rows: 1, gap: 40, scale: 0.8}
+---
+id: apparent
+root: par
+chain: 看上去是太阳在动，其实是地球在转 → 表面上的；明显的
+idea: 太阳沿着虚线弧在天上“移动”，下方地球带着红色自转箭头
+items:
+  - {type: sun, at: [140, 200], scale: 0.8}
+  - {type: sun, at: [460, 200], scale: 0.8, col: gold}
+  - {type: dashes, pts: [[150, 180], [300, 80], [450, 180]], col: gold, w: 4, head: true}
+  - {type: globe, at: [300, 400], scale: 1.6}
+  - {type: orbit, at: [300, 400], rx: 110, ry: 30, a0: 200, a1: 340}
+  - {type: bold_arrow, pts: [[200, 470], [300, 500], [400, 470]], width: 14, col: red}
+  - {type: person, hip: [300, 270], face: front, scale: 0.4, mood: surprise, scarf: red}
+---
+id: apparently
+root: par
+chain: 饭还在桌上冒热气、门大开、人不见了 → 显然（匆忙离开）
+idea: 屋里桌上饭菜还冒着热气，椅子翻倒，门敞开，一串脚印匆匆跑出门
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[100, 380], [320, 380]], w: 6}
+  - {type: line, pts: [[120, 380], [120, 466]], w: 5}
+  - {type: line, pts: [[300, 380], [300, 466]], w: 5}
+  - {type: bowl, at: [170, 360], scale: 0.8, food: true, steam: true}
+  - {type: cup, at: [250, 360], scale: 0.6, steam: true}
+  - {type: chair, at: [360, 440], scale: 0.8, ang: 80}
+  - {type: door, at: [470, 300], size: [90, 166], open: 0.8}
+  - {type: footprints, pts: [[330, 460], [520, 460]], n: 5, scale: 0.5}
+  - {type: motion, at: [560, 400], ang: 0, n: 3, len: 20}
+---
+id: appliance
+root: plic
+chain: 插上电就替人干活的机器 → 电器
+idea: 厨房里一台插着电的洗衣/洗碗机在转，旁边的人轻松地端着咖啡
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b101_washer, at: [210, 360], scale: 2.0}
+  - {type: orbit, at: [210, 380], rx: 50, ry: 50, a0: 200, a1: 330}
+  - {type: b98_microwave, at: [210, 180], scale: 0.9}
+  - {type: person, name: p, hip: [440, 360], face: left, mood: happy, hands: {l: [400, 300], r: [470, 410]}, feet: {l: [420, 466], r: [465, 466]}, scarf: red}
+  - {type: cup, at: "@p.hand_l+[-10,-10]", scale: 0.5, steam: true}
+---
+id: appraisal
+root: preci
+chain: 年底拿着评分表给员工打星 → 评估
+idea: 主管拿着记录板，在员工头顶的评分卡上打上三颗星，员工紧张地站着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: b, hip: [170, 360], face: right, mood: think, hat: ink, hands: {r: [230, 290], l: [210, 300]}, feet: {l: [145, 466], r: [195, 466]}, scarf: false}
+  - {type: paper, at: [225, 290], scale: 0.6, lines: 4}
+  - {type: person, hip: [420, 360], face: left, mood: surprise, hands: {l: [390, 420], r: [450, 420]}, feet: {l: [400, 466], r: [445, 466]}, scarf: red}
+  - {type: board, at: [420, 150], scale: 0.7}
+  - {type: star, at: [380, 125], r: 16, col: gold}
+  - {type: star, at: [420, 125], r: 16, col: gold}
+  - {type: star, at: [460, 125], r: 16, col: paper}
+  - {type: dashes, pts: [[250, 260], [340, 170]], col: red, w: 4, head: true}
+---
+id: appropriate
+root: propri
+chain: 两把钥匙，只有这把正好对锁 → 合适的
+idea: 一把锁前两把钥匙，大钥匙打红叉，大小正合适的那把插进锁里打对勾
+items:
+  - {type: lock, at: [400, 300], scale: 2.2}
+  - {type: key, at: [270, 320], scale: 1.0}
+  - {type: b96_check, at: [400, 140], scale: 1.4}
+  - {type: key, at: [150, 460], scale: 2.0, ang: 0}
+  - {type: b96_cross_x, at: [150, 460], scale: 1.0}
+---
+id: approximately
+root: prox
+chain: 箭都落在中心点附近，不偏不远 → 大约
+idea: 白色圆板中心一个小红点，五支箭都扎在红点周围一圈虚线里，没有一支正中
+items:
+  - {type: ringshape, at: [300, 300], r: 190, fill: paper}
+  - {type: ball, at: [300, 300], r: 12, col: red}
+  - {type: dashes, pts: [[220, 300], [235, 245], [300, 220], [365, 245], [380, 300], [365, 355], [300, 380], [235, 355], [220, 300]], col: red, w: 4}
+  - {type: arrow, pts: [[120, 140], [262, 262]], w: 5}
+  - {type: arrow, pts: [[480, 130], [338, 262]], w: 5}
+  - {type: arrow, pts: [[500, 470], [345, 330]], w: 5}
+  - {type: arrow, pts: [[100, 460], [255, 335]], w: 5}
+  - {type: arrow, pts: [[300, 90], [312, 245]], w: 5}
+---
+id: aptitude
+root: apt
+chain: 一看就会解，别人还在挠头 → 天资；才能
+idea: 一个孩子飞快拨好算盘、头顶冒星星，旁边的孩子对着算盘挠头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: abacus, at: [190, 380], scale: 1.0}
+  - {type: person, hip: [110, 380], face: right, scale: 0.75, mood: happy, hands: {r: [170, 370], l: [160, 380]}, feet: {l: [95, 466], r: [125, 466]}, scarf: red}
+  - {type: star, at: [110, 220], r: 14, col: gold}
+  - {type: star, at: [150, 200], r: 10, col: gold}
+  - {type: b96_check, at: [220, 260], scale: 0.8}
+  - {type: abacus, at: [430, 380], scale: 1.0}
+  - {type: person, hip: [520, 380], face: left, scale: 0.75, mood: think, hands: {l: [500, 250], r: [470, 380]}, feet: {l: [505, 466], r: [535, 466]}, scarf: false}
+  - {type: bubble, at: [460, 200], rx: 30, ry: 24, kind: thought, tail: [500, 250]}
+---
+id: argument
+chain: 结论搭在三根证据柱子上 → 论点
+idea: 发言者指着一块高台：顶上一颗大星（结论），下面三根柱子各托着放大镜、图表、书
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[220, 210], [520, 210]], w: 10, col: red}
+  - {type: star, at: [370, 160], r: 34, col: gold}
+  - {type: pillar, at: [250, 340], scale: 0.9}
+  - {type: pillar, at: [370, 340], scale: 0.9}
+  - {type: pillar, at: [490, 340], scale: 0.9}
+  - {type: magnifier, at: [250, 430], scale: 0.5}
+  - {type: b96_graph, at: [370, 430], scale: 0.4}
+  - {type: book, at: [490, 435], scale: 0.4}
+  - {type: person, hip: [100, 360], face: right, mood: calm, hands: {r: [190, 220], l: [80, 420]}, feet: {l: [80, 466], r: [125, 466]}, scarf: red}
+---
+id: arise
+chain: 两群人抢同一口井 → 冲突冒了出来 → 出现；产生
+idea: 一口井两边各站一群人伸手去抢，井口上方冒出一道大红闪电和向上的箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: well, at: [300, 390], scale: 1.1}
+  - {type: person, hip: [150, 370], face: right, mood: angry, hands: {r: [240, 320], l: [120, 420]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: crowd, at: [70, 450], n: 2, rows: 1, gap: 40, scale: 0.7}
+  - {type: person, hip: [450, 370], face: left, mood: angry, hands: {l: [360, 320], r: [480, 420]}, feet: {l: [430, 466], r: [475, 466]}, scarf: false}
+  - {type: crowd, at: [530, 450], n: 2, rows: 1, gap: 40, scale: 0.7}
+  - {type: bolt, at: [300, 180], scale: 1.4, col: red}
+  - {type: bold_arrow, pts: [[300, 290], [300, 240]], width: 14, col: red}
+---
+id: arrangement
+root: range
+chain: 一枝枝花高低错落插进花瓶 → 安排；布置
+idea: 一只手正把最后一枝花插进矮花瓶，花瓶里的花高低有序地排开
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[120, 470], [480, 470]], w: 4}
+  - {type: b101_vase_flowers, at: [300, 300], scale: 3.0}
+  - {type: hand, at: [470, 200], scale: 1.2, ang: -60, curl: 0.6, sleeve: true}
+  - {type: dashes, pts: [[440, 230], [400, 270]], col: red, w: 4, head: true}
+---
+id: arrest
+chain: 警察给偷画的人戴上手铐 → 逮捕
+idea: 戴帽子的警察抓住抱着画的小偷手腕，两人手腕间连着手铐
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: c, hip: [190, 360], face: right, mood: angry, hat: sky, hands: {r: [290, 320], l: [160, 410]}, feet: {l: [165, 466], r: [215, 466]}, scarf: false}
+  - {type: b98_shield, at: [175, 300], scale: 0.3}
+  - {type: person, name: t, hip: [380, 360], lean: 15, face: right, mood: sad, hands: {l: [320, 325], r: [450, 300]}, feet: {l: [350, 466], r: [420, 466]}, scarf: red}
+  - {type: chain, a: [292, 320], b: [320, 325], n: 2}
+  - {type: ringshape, at: [292, 320], r: 10}
+  - {type: ringshape, at: [320, 325], r: 10}
+  - {type: box, at: [440, 240], size: [80, 60], depth: 6, faces: {front: gold}}
+  - {type: mountain, at: [480, 285], scale: 0.3}
+  - {type: effort, at: [306, 322], r: 22, angles: [-120, -60, 60, 120], len: 12, col: red}
+---
+id: ashamed
+chain: 吼了朋友之后捂着脸、低下头 → 羞愧的
+idea: 红着脸的人低头用双手捂住脸，旁边被吼的朋友难过地背过身
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [230, 360], lean: 8, look: 30, face: right, mood: sad, hands: {l: [248, 250], r: [262, 255]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: wash, pts: [[238, 248], [272, 244], [276, 264], [240, 268]], col: red, opacity: 0.6}
+  - {type: drops, pts: [[200, 200], [290, 190]], scale: 0.22}
+  - {type: person, hip: [430, 360], face: right, mood: sad, hands: {l: [410, 410], r: [460, 410]}, feet: {l: [410, 466], r: [455, 466]}, scarf: false}
+  - {type: bubble, at: [380, 160], rx: 46, ry: 30, kind: thought, tail: [420, 230]}
+  - {type: bolt, at: [380, 160], scale: 0.4, col: red}
+---
+id: aspire
+root: spir
+chain: 孩子拿着烧瓶，梦想穿上白大褂做研究 → 渴望
+idea: 孩子举着烧瓶踮脚望向思想泡泡，泡泡里是自己长大后用显微镜做实验
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: k, hip: [170, 400], face: right, scale: 0.7, mood: happy, look: -20, hands: {r: [220, 330], l: [130, 430]}, feet: {l: [155, 462], r: [185, 466]}, scarf: red}
+  - {type: b98_flask, at: [228, 312], scale: 0.5}
+  - {type: bubble, at: [400, 190], rx: 140, ry: 110, kind: thought, tail: [230, 340], fill: gold}
+  - {type: person, hip: [360, 240], face: right, scale: 0.8, mood: happy, coat: true, hands: {r: [420, 200], l: [410, 210]}, feet: {l: [345, 290], r: [375, 290]}, scarf: false}
+  - {type: magnifier, at: [440, 190], scale: 0.6}
+  - {type: b98_flask, at: [480, 250], scale: 0.4}
+  - {type: star, at: [470, 110], r: 10, col: gold}
+---
+id: assemble
+root: simil
+chain: 一块块六角镜片拼到一起 → 聚到一起 → 组装；集合
+idea: 一只手把最后一块六角形镜片放进由许多六角块拼成的大圆镜里
+items:
+  - {type: poly, pts: [[300, 220], [335, 240], [335, 280], [300, 300], [265, 280], [265, 240]], fill: sky}
+  - {type: poly, pts: [[230, 260], [265, 280], [265, 320], [230, 340], [195, 320], [195, 280]], fill: sky}
+  - {type: poly, pts: [[370, 260], [405, 280], [405, 320], [370, 340], [335, 320], [335, 280]], fill: sky}
+  - {type: poly, pts: [[300, 300], [335, 320], [335, 360], [300, 380], [265, 360], [265, 320]], fill: sky}
+  - {type: poly, pts: [[230, 340], [265, 360], [265, 400], [230, 420], [195, 400], [195, 360]], fill: sky}
+  - {type: poly, pts: [[370, 340], [405, 360], [405, 400], [370, 420], [335, 400], [335, 360]], fill: sky}
+  - {type: poly, pts: [[300, 380], [335, 400], [335, 440], [300, 460], [265, 440], [265, 400]], fill: sky}
+  - {type: poly, pts: [[470, 140], [505, 160], [505, 200], [470, 220], [435, 200], [435, 160]], fill: gold}
+  - {type: hand, at: [510, 120], scale: 1.0, ang: -130, curl: 0.5, sleeve: true}
+  - {type: dashes, pts: [[450, 230], [395, 255]], col: red, w: 4, head: true}
+  - {type: dashes, pts: [[230, 260], [265, 240]], col: ink, w: 2}
+---
+id: assignment
+root: sign
+chain: 第一项作业：观察并画下校园里的植物 → 任务；作业
+idea: 学生蹲在校园草地上，对着一株植物在本子上画下来，旁边是老师给的任务单
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flower, at: [420, 420], scale: 1.2}
+  - {type: sprout, at: [500, 450], scale: 0.7, stage: 2}
+  - {type: person, name: s, hip: [260, 410], face: right, mood: think, hands: {r: [330, 380], l: [310, 390]}, feet: {l: [230, 466], r: [300, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: book, at: [330, 370], scale: 0.6}
+  - {type: paper, at: [120, 260], scale: 1.0, lines: 4}
+  - {type: b96_check, at: [110, 240], scale: 0.4}
+  - {type: flower, at: [130, 290], scale: 0.3}
+  - {type: sight, from: [285, 300], to: [420, 400], spread: 20, opacity: 0.18}
+---
+id: assure
+root: sure
+chain: 医生拍着家长的肩说“放心，很安全” → 向…保证
+idea: 医生竖起大拇指拍着担心的家长肩膀，病床上的孩子笑着，旁边一个绿对勾
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bed, at: [450, 430], scale: 1.0}
+  - {type: person, hip: [470, 410], lean: 70, face: left, scale: 0.6, mood: happy, feet: {l: [530, 410], r: [535, 410]}, scarf: false}
+  - {type: person, name: d, hip: [270, 360], face: left, mood: happy, hat: paper, hands: {l: [190, 290], r: [310, 260]}, feet: {l: [250, 466], r: [295, 466]}, scarf: false}
+  - {type: b97_thumbsup, at: [320, 240], scale: 0.6}
+  - {type: person, hip: [130, 360], face: right, mood: sad, hands: {r: [170, 300], l: [100, 410]}, feet: {l: [110, 466], r: [155, 466]}, scarf: red}
+  - {type: drops, pts: [[100, 220]], scale: 0.22}
+  - {type: b96_check, at: [440, 170], scale: 1.3}
+---
+id: atom
+root: tom
+chain: 小到切不开的粒子：中心核外绕电子 → 原子
+idea: 一个大大的原子：中间的原子核，三条椭圆轨道上转着电子，角落小刀切不开打叉
+items:
+  - {type: b101_atom, at: [300, 300], scale: 4.0}
+  - {type: knife, at: [480, 470], scale: 0.8, ang: -30}
+  - {type: b96_cross_x, at: [500, 470], scale: 0.7}
+---
+id: atomic
+root: tom
+chain: 靠原子振动来计时的钟 → 原子的
+idea: 一个大钟的表盘中心嵌着一个原子，周围是闪光
+items:
+  - {type: clock, at: [300, 300], scale: 3.4}
+  - {type: b101_atom, at: [300, 300], scale: 1.6}
+  - {type: effort, at: [300, 300], r: 190, angles: [-150, -90, -30, 30, 90, 150], len: 20, col: gold}
+---
+id: attachment
+root: tach
+chain: 孩子紧紧抱着每天照顾他的人的腿 → 依恋
+idea: 小孩双手紧紧抱住大人的腿不撒手，大人低头摸着孩子的头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [320, 360], lean: -8, face: left, mood: happy, look: 20, hands: {l: [260, 340], r: [350, 410]}, feet: {l: [300, 466], r: [345, 466]}, scarf: red}
+  - {type: person, name: c, hip: [240, 420], lean: 12, face: right, scale: 0.55, mood: happy, hands: {r: [302, 420], l: [298, 430]}, feet: {l: [228, 466], r: [252, 466]}, scarf: false}
+  - {type: rope, pts: [[270, 400], [300, 395], [320, 410]], thick: 4, col: red}
+  - {type: effort, at: [295, 425], r: 30, angles: [-160, 160, 200], len: 12, col: red}
+---
+id: attempt
+root: tempt
+chain: 第一次试着把飞船降落到火星 → 结果歪了 → 尝试
+idea: 火箭歪斜着冲向一颗红色星球，虚线落点偏到一旁，冒出小火花
+items:
+  - {type: sphere, at: [420, 400], scale: 2.0, col: red}
+  - {type: b96_rocket, at: [220, 200], scale: 1.4, ang: 130}
+  - {type: dashes, pts: [[260, 250], [330, 330], [350, 420], [320, 500]], col: red, w: 4, head: true}
+  - {type: effort, at: [320, 505], r: 24, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: star_sky, pts: [[100, 400], [150, 100], [520, 120]]}
+---
+id: attractive
+root: tract
+chain: 闪亮的小镇把四面八方的工厂都拉过来 → 有吸引力的
+idea: 中间一座闪闪发光的城镇，四周的小工厂和人都顺着红箭头朝它涌来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [300, 380], scale: 1.0}
+  - {type: effort, at: [300, 300], r: 100, angles: [-150, -120, -90, -60, -30], len: 26, col: gold}
+  - {type: tag, at: [300, 170], scale: 0.8}
+  - {type: factory, at: [90, 440], scale: 0.6}
+  - {type: factory, at: [510, 440], scale: 0.6}
+  - {type: person, hip: [160, 410], face: right, scale: 0.5, mood: happy, feet: {l: [150, 466], r: [172, 466]}, scarf: red}
+  - {type: bold_arrow, pts: [[110, 360], [200, 370]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[490, 360], [400, 370]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[100, 200], [200, 280]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[500, 200], [400, 280]], width: 12, col: red}
+---
+id: attribute
+root: tribut
+chain: 奖杯一路连回流汗苦练 → 把成功归于努力 → 归因于
+idea: 举着奖杯的人身后，一条红色虚线把奖杯连回他昨天满头大汗举杠铃的样子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: w, hip: [420, 360], face: front, mood: happy, hands: {l: [380, 210], r: [460, 300]}, feet: {l: [395, 466], r: [445, 466]}, scarf: red}
+  - {type: trophy, at: [380, 180], scale: 0.9}
+  - {type: person, name: t, hip: [150, 370], face: front, mood: strain, scale: 0.8, hands: {l: [100, 260], r: [200, 260]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: barbell, at: [150, 255], scale: 1.0}
+  - {type: drops, pts: [[110, 300], [190, 300]], scale: 0.22}
+  - {type: dashes, pts: [[350, 170], [250, 120], [180, 200]], col: red, w: 5, head: true}
+---
+id: audit
+root: aud
+chain: 拿放大镜一笔笔核账，查出一处错 → 审计
+idea: 摊开的大账本上一行行数字线，放大镜照着其中一行，那一行被红圈圈出并打叉
+items:
+  - {type: book, at: [280, 340], scale: 3.0}
+  - {type: magnifier, at: [360, 300], scale: 1.8}
+  - {type: ringshape, at: [345, 285], r: 30}
+  - {type: b96_cross_x, at: [345, 285], scale: 0.5}
+  - {type: coin, at: [120, 460], scale: 0.7, stack: 4}
+  - {type: coin, at: [180, 460], scale: 0.7, stack: 6}
+---
+id: auspicious
+root: spect
+chain: 出发时彩虹当空、前五场连胜 → 吉利的
+idea: 彩虹高挂，起跑线上的队员举手欢呼，记分牌上五颗金星都亮着
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: rainbow, at: [300, 300], scale: 2.4}
+  - {type: person, hip: [200, 360], face: front, mood: happy, hands: {l: [150, 230], r: [250, 230]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: person, hip: [400, 360], face: front, mood: happy, hands: {l: [350, 230], r: [450, 230]}, feet: {l: [375, 466], r: [425, 466]}, scarf: red}
+  - {type: star, at: [180, 120], r: 16, col: gold}
+  - {type: star, at: [240, 100], r: 16, col: gold}
+  - {type: star, at: [300, 90], r: 16, col: gold}
+  - {type: star, at: [360, 100], r: 16, col: gold}
+  - {type: star, at: [420, 120], r: 16, col: gold}
+---
+id: author
+root: aug
+chain: 在北极熊身边一笔笔写书 → 写出书的人 → 作者
+idea: 人坐在桌前握笔写书，身后窗外是冰山和北极熊，桌上已写好一本书
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_iceberg, at: [460, 200], scale: 0.7}
+  - {type: b98_bear, at: [470, 280], scale: 0.7, col: paper}
+  - {type: line, pts: [[150, 360], [400, 360]], w: 6}
+  - {type: line, pts: [[170, 360], [170, 466]], w: 5}
+  - {type: line, pts: [[380, 360], [380, 466]], w: 5}
+  - {type: chair, at: [90, 420], scale: 0.9}
+  - {type: person, name: a, hip: [100, 370], face: right, mood: think, hands: {r: [240, 340], l: [210, 350]}, feet: {l: [150, 466], r: [160, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: paper, at: [250, 340], scale: 0.5, ang: 80}
+  - {type: pen, at: [250, 320], scale: 0.6, ang: 30}
+  - {type: book, at: [340, 340], scale: 0.6}
+---
+id: autonomous
+root: nomy
+chain: 没人遥控，小机器人自己在深海探路 → 自主的
+idea: 深海里一个带探照灯的小机器潜艇独自前进，海面上没有任何遥控线和人
+items:
+  - {type: wash, pts: [[40, 80], [560, 80], [560, 520], [40, 520]], col: sky, opacity: 0.35}
+  - {type: water, y: 90, x: [40, 560], rows: 2, gap: 14}
+  - {type: box, at: [220, 260], size: [140, 70], depth: 20, faces: {front: gold}}
+  - {type: ringshape, at: [250, 295], r: 14, fill: sky}
+  - {type: cone, from: [380, 290], to: [540, 290], spread: 40, opacity: 0.25}
+  - {type: gear, at: [300, 230], scale: 0.4}
+  - {type: fish, at: [470, 420], scale: 0.6}
+  - {type: b98_coral, at: [150, 480], scale: 0.8, col: red}
+  - {type: motion, at: [190, 300], ang: 180, n: 3, len: 30}
+  - {type: b96_noentry, at: [300, 150], scale: 0.5}
+  - {type: hand, at: [300, 150], scale: 0.4, ang: 0}
+---
+id: aviation
+chain: 飞机腾空、驶离跑道 → 航空
+idea: 一架飞机从带虚线的跑道上抬头起飞，旁边有塔台和风向袋
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[40, 440], [400, 440]], w: 4}
+  - {type: dashes, pts: [[60, 455], [380, 455]], col: paper, w: 5}
+  - {type: wash, pts: [[40, 440], [400, 440], [400, 470], [40, 470]], col: ink, opacity: 0.3}
+  - {type: b96_plane, at: [380, 260], scale: 1.6, ang: -18}
+  - {type: dashes, pts: [[150, 430], [260, 360], [300, 320]], col: red, w: 4}
+  - {type: flag, at: [500, 360], scale: 0.7, col: red}
+  - {type: cloud, at: [150, 140], scale: 0.7}
+---
+id: bald
+chain: 头发一根根掉光，头顶亮得反光 → 秃头的
+idea: 左边一个有头发的头像，红箭头指向右边头顶光溜溜、闪着光的光头
+items:
+  - {type: profile_head, at: [150, 300], scale: 1.0}
+  - {type: bold_arrow, pts: [[240, 300], [320, 300]], width: 16, col: red}
+  - {type: b101_bald_head, at: [450, 300], scale: 2.2}
+  - {type: effort, at: [450, 175], r: 30, angles: [-150, -120, -90, -60, -30], len: 18, col: gold}
+  - {type: line, pts: [[400, 470], [415, 458], [430, 472]], w: 2}
+  - {type: line, pts: [[470, 480], [482, 466]], w: 2}
+---
+id: bang
+chain: 一声巨响炸开，人赶紧捂住耳朵 → 巨响；猛撞
+idea: 中间一团锯齿状的大爆炸冲出光线和声波，旁边的人吓得捂住耳朵
+items:
+  - {type: poly, pts: [[380, 160], [410, 230], [480, 210], [440, 270], [510, 320], [430, 330], [450, 410], [380, 350], [320, 410], [330, 330], [250, 320], [320, 270], [280, 210], [350, 230]], fill: red}
+  - {type: poly, pts: [[380, 230], [395, 265], [430, 260], [405, 290], [430, 315], [395, 310], [380, 340], [365, 310], [330, 315], [355, 290], [330, 260], [365, 265]], fill: gold}
+  - {type: sound, at: [520, 300], ang: 0, n: 3}
+  - {type: sound, at: [240, 300], ang: 180, n: 3}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [120, 370], lean: -10, face: right, mood: surprise, hands: {l: [100, 255], r: [140, 255]}, feet: {l: [100, 466], r: [145, 466]}, scarf: red}
+  - {type: effort, at: [120, 250], r: 40, angles: [-160, -130, -50, -20], len: 14}
+---
+id: banish
+chain: 被押上小船送到远方孤岛 → 驱逐；流放
+idea: 卫兵在岸边伸手指向远方，一个人孤零零坐在小船上被送往远处的小岛
+items:
+  - {type: water, y: 400, x: [40, 560], rows: 4, gap: 20}
+  - {type: island, at: [480, 360], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 160]}
+  - {type: person, hip: [100, 360], face: right, mood: angry, hat: ink, hands: {r: [190, 290], l: [70, 410]}, feet: {l: [80, 466], r: [125, 466]}, scarf: false}
+  - {type: spear, at: [60, 330], scale: 1.0, ang: -90}
+  - {type: boat, at: [300, 420], scale: 0.9}
+  - {type: person, hip: [290, 380], face: left, scale: 0.6, mood: sad, feet: {l: [280, 410], r: [300, 410]}, scarf: red}
+  - {type: bold_arrow, pts: [[330, 300], [430, 280]], width: 14, col: red}
+---
+id: bar
+chain: 餐厅门口横着一根栏杆，香烟被拦下 → 栏杆；禁止
+idea: 餐厅门前横着一根红白栏杆，一根冒烟的香烟被挡在栏外，打着大红叉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [420, 466], scale: 1.1}
+  - {type: line, pts: [[300, 466], [300, 300]], w: 8}
+  - {type: line, pts: [[300, 320], [560, 320]], w: 14, col: red}
+  - {type: dashes, pts: [[320, 320], [550, 320]], col: paper, w: 10, dash: 20, gap: 20}
+  - {type: b101_cigarette, at: [160, 360], scale: 1.4}
+  - {type: b96_cross_x, at: [160, 360], scale: 1.4}
+---
+id: bare
+chain: 山上的树全烧光了，只剩光秃秃的地 → 光秃的；赤裸的
+idea: 光秃秃的山坡上只剩几根烧焦的黑树桩，大雨把泥土冲下山
+items:
+  - {type: poly, pts: [[40, 470], [200, 240], [300, 200], [420, 260], [560, 470]], fill: gold}
+  - {type: line, pts: [[180, 270], [180, 220], [170, 205]], w: 10}
+  - {type: line, pts: [[300, 210], [300, 150], [315, 135]], w: 10}
+  - {type: line, pts: [[400, 260], [400, 210]], w: 10}
+  - {type: line, pts: [[250, 230], [250, 195]], w: 8}
+  - {type: cloud, at: [140, 110], scale: 1.0, rain: true, dark: true}
+  - {type: dashes, pts: [[260, 300], [300, 380], [320, 460]], col: ink, w: 4, head: true}
+  - {type: dashes, pts: [[420, 300], [460, 380], [480, 450]], col: ink, w: 4, head: true}
+---
+id: barely
+chain: 小猫眼睛只睁开一条细缝 → 勉强；几乎不
+idea: 一只新生小猫趴着，旁边放大的眼睛只眯开细细一条缝
+items:
+  - {type: b98_cat, at: [300, 380], scale: 2.4}
+  - {type: b101_slit_eye, at: [190, 150], scale: 1.5}
+  - {type: ringshape, at: [190, 150], r: 95}
+  - {type: dashes, pts: [[250, 220], [300, 280]], col: red, w: 4, head: true}
+---
+id: bargain
+chain: 买家压价、小贩加价，来回讨价 → 讨价还价；便宜货
+idea: 集市摊位前，买家指着价签往下压，小贩摆手，中间两个来回的红箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[330, 380], [540, 380]], w: 6}
+  - {type: line, pts: [[340, 380], [340, 466]], w: 5}
+  - {type: line, pts: [[530, 380], [530, 466]], w: 5}
+  - {type: pot, at: [400, 350], scale: 0.5}
+  - {type: tag, at: [300, 170], scale: 1.3}
+  - {type: person, hip: [150, 360], face: right, mood: think, hands: {r: [240, 230], l: [120, 410]}, feet: {l: [130, 466], r: [175, 466]}, scarf: red}
+  - {type: person, hip: [460, 300], face: left, mood: shout, hat: gold, hands: {l: [380, 230], r: [500, 340]}, feet: {l: [450, 376], r: [480, 376]}, scarf: false}
+  - {type: bold_arrow, pts: [[230, 280], [360, 280]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[360, 310], [230, 310]], width: 12, col: red}
+  - {type: coin, at: [190, 420], scale: 0.5}
+---
+id: bear
+chain: 肩上扛着沉重的大石头 → 承受；结（果）
+idea: 一个人弓着背扛起一块大石头，咬牙撑住；角落一棵树结满果子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [260, 370], lean: 10, face: right, mood: strain, hands: {l: [220, 230], r: [320, 230]}, feet: {l: [225, 466], r: [300, 466]}, scarf: red}
+  - {type: stone, at: [270, 190], r: 80}
+  - {type: effort, at: [270, 190], r: 100, angles: [-170, -10, 160, 20], len: 18, col: red}
+  - {type: tree, at: [480, 360], scale: 0.7, fruit: [[-20, -20], [15, -30], [0, 0], [25, 0], [-25, 10]]}
+---
+id: behalf
+chain: 律师站出来替受灾的一家人说话 → 代表；为了…的利益
+idea: 律师站在法官席前替身后的一家人发言，一家人身后是被水淹的房子
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: water, y: 430, x: [40, 200], rows: 2, gap: 14}
+  - {type: house, at: [110, 440], scale: 0.6, ang: 8}
+  - {type: crowd, at: [200, 450], n: 3, rows: 1, gap: 38, scale: 0.8}
+  - {type: person, name: l, hip: [330, 360], face: right, mood: shout, hands: {r: [410, 280], l: [300, 410]}, feet: {l: [310, 466], r: [355, 466]}, scarf: red}
+  - {type: sound, at: [420, 270], ang: -10, n: 3}
+  - {type: gavel, at: [500, 300], scale: 1.0, ang: 30}
+  - {type: dashes, pts: [[230, 390], [300, 330]], col: red, w: 4, head: true}
+---
+id: behave
+chain: 坐得端端正正，没有乱跳 → 守规矩；表现
+idea: 左边孩子双手放膝、端坐在椅子上打对勾；右边孩子在桌上乱跳打红叉
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: chair, at: [140, 420], scale: 0.9}
+  - {type: person, hip: [150, 390], face: right, scale: 0.8, mood: happy, hands: {r: [200, 400], l: [190, 405]}, feet: {l: [200, 466], r: [210, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: b96_check, at: [150, 180], scale: 1.0}
+  - {type: line, pts: [[340, 390], [520, 390]], w: 6}
+  - {type: line, pts: [[360, 390], [360, 466]], w: 5}
+  - {type: line, pts: [[500, 390], [500, 466]], w: 5}
+  - {type: person, hip: [430, 260], face: front, scale: 0.8, mood: shout, hands: {l: [370, 180], r: [490, 180]}, feet: {l: [400, 330], r: [460, 300]}, scarf: false}
+  - {type: motion, at: [430, 350], ang: 90, n: 3, len: 20}
+  - {type: b96_cross_x, at: [530, 140], scale: 1.0}
+---
+id: behavior
+chain: 躲在树丛后观察狼群怎么互动 → 行为
+idea: 科学家躲在灌木后举着望远镜，看远处两只狼在嬉戏、一只在嚎叫
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: s, hip: [130, 370], face: right, mood: think, hands: {r: [200, 290], l: [185, 300]}, feet: {l: [110, 466], r: [155, 466]}, scarf: red}
+  - {type: telescope, at: [215, 285], scale: 0.6, ang: -10}
+  - {type: b96_bush, at: [200, 430], scale: 1.0}
+  - {type: wolf, at: [400, 420], scale: 1.0}
+  - {type: wolf, at: [500, 440], scale: 0.8, flip: true}
+  - {type: sound, at: [470, 360], ang: -60, n: 2}
+  - {type: sight, from: [240, 280], to: [450, 420], spread: 30, opacity: 0.16}
+---
+id: belief
+chain: 古人心里相信地是平的，船会掉下去 → 信念；观念
+idea: 古人信心满满地点头，思想泡泡里是一块扁平的大地，一艘船从边缘掉下去
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [130, 370], face: right, mood: happy, beard: true, hands: {r: [170, 300], l: [100, 420]}, feet: {l: [110, 466], r: [155, 466]}, scarf: red}
+  - {type: bubble, at: [380, 210], rx: 160, ry: 120, kind: thought, tail: [180, 280], fill: sky}
+  - {type: poly, pts: [[250, 210], [500, 210], [480, 230], [270, 230]], fill: sage}
+  - {type: tree, at: [330, 180], scale: 0.3}
+  - {type: house, at: [400, 208], scale: 0.3}
+  - {type: boat, at: [500, 250], scale: 0.4, ang: 60}
+  - {type: dashes, pts: [[500, 240], [510, 300]], col: red, w: 3, head: true}
+---
+id: belt
+chain: 腰间一圈带子；太空里一圈小行星带 → 腰带；地带
+idea: 大大的人腰间系着显眼的红腰带和金扣；旁边太阳外一圈小石块组成的环带
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [170, 360], face: front, mood: happy, scale: 1.1, hands: {l: [120, 430], r: [220, 430]}, feet: {l: [140, 466], r: [200, 466]}, scarf: false}
+  - {type: line, pts: [[140, 352], [200, 352]], w: 16, col: red}
+  - {type: ringshape, at: [170, 352], r: 10, fill: gold}
+  - {type: sun, at: [430, 250], scale: 0.7}
+  - {type: orbit, at: [430, 250], rx: 120, ry: 50, a0: 0, a1: 360}
+  - {type: stone, at: [320, 260], r: 8}
+  - {type: stone, at: [360, 290], r: 7}
+  - {type: stone, at: [430, 300], r: 9}
+  - {type: stone, at: [500, 288], r: 7}
+  - {type: stone, at: [545, 255], r: 8}
+  - {type: stone, at: [500, 210], r: 6}
+  - {type: stone, at: [360, 212], r: 6}
+---
+id: benefit
+root: fac
+chain: 天天散步，骨头更结实、心脏更健康 → 好处；受益
+idea: 人轻快地散步，身旁浮出一根结实的骨头和一颗心脏，各带一个上升箭头
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: footprints, pts: [[60, 460], [180, 460]], n: 4, scale: 0.5}
+  - {type: person, hip: [240, 360], face: right, mood: happy, hands: {l: [200, 400], r: [290, 330]}, feet: {l: [200, 466], r: [285, 466]}, scarf: red}
+  - {type: bone, at: [420, 170], scale: 1.0}
+  - {type: heart_organ, at: [420, 330], scale: 0.8}
+  - {type: bold_arrow, pts: [[520, 200], [520, 120]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[520, 360], [520, 280]], width: 12, col: red}
+---
+id: bile
+chain: 肝脏挤出绿色汁液，把大油滴打散 → 胆汁
+idea: 一个肝脏下挂着绿色胆囊，绿色液滴落到一大团黄色油滴上，油滴碎成许多小滴
+items:
+  - {type: b101_liver, at: [250, 170], scale: 2.4}
+  - {type: drop, at: [290, 280], scale: 0.5, col: sage}
+  - {type: drop, at: [300, 330], scale: 0.4, col: sage}
+  - {type: ball, at: [190, 430], r: 50, col: gold}
+  - {type: bold_arrow, pts: [[260, 430], [340, 430]], width: 14, col: red}
+  - {type: ball, at: [380, 400], r: 14, col: gold}
+  - {type: ball, at: [420, 440], r: 12, col: gold}
+  - {type: ball, at: [460, 400], r: 13, col: gold}
+  - {type: ball, at: [500, 450], r: 11, col: gold}
+  - {type: ball, at: [410, 480], r: 10, col: gold}
+  - {type: ball, at: [480, 500], r: 9, col: gold}
+---
+id: billion
+chain: 一千个一百万堆成金币山 → 十亿
+idea: 一座比人高得多的金币塔，一摞摞叠成金字塔，旁边的人仰头看得目瞪口呆
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: coin, at: [260, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [320, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [380, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [440, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [500, 466], scale: 0.7, stack: 6}
+  - {type: coin, at: [290, 400], scale: 0.7, stack: 6}
+  - {type: coin, at: [350, 400], scale: 0.7, stack: 6}
+  - {type: coin, at: [410, 400], scale: 0.7, stack: 6}
+  - {type: coin, at: [470, 400], scale: 0.7, stack: 6}
+  - {type: coin, at: [320, 334], scale: 0.7, stack: 6}
+  - {type: coin, at: [380, 334], scale: 0.7, stack: 6}
+  - {type: coin, at: [440, 334], scale: 0.7, stack: 6}
+  - {type: coin, at: [350, 268], scale: 0.7, stack: 6}
+  - {type: coin, at: [410, 268], scale: 0.7, stack: 6}
+  - {type: coin, at: [380, 202], scale: 0.7, stack: 6}
+  - {type: person, hip: [110, 380], face: right, scale: 0.7, look: -30, mood: surprise, hands: {l: [80, 330], r: [140, 330]}, feet: {l: [95, 466], r: [125, 466]}, scarf: red}
+  - {type: effort, at: [380, 140], r: 30, angles: [-150, -90, -30], len: 20, col: gold}
+---
+id: biological
+root: log
+chain: 身体里的钟：天黑就困、天亮就醒 → 生物的
+idea: 一个人身体中间画着一面钟，左边月亮时他打哈欠犯困，右边太阳时他伸懒腰醒来
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: moon, at: [110, 120], scale: 0.8}
+  - {type: sun, at: [490, 120], scale: 0.8}
+  - {type: person, hip: [300, 370], face: front, scale: 1.1, mood: sleep, hands: {l: [220, 230], r: [380, 230]}, feet: {l: [270, 466], r: [330, 466]}, scarf: false}
+  - {type: clock, at: [300, 310], scale: 0.7}
+  - {type: dashes, pts: [[160, 140], [300, 90], [440, 140]], col: red, w: 4, head: true}
+---
+id: bizarre
+chain: 深海里长着灯笼、獠牙的怪鱼 → 怪异的
+idea: 漆黑深海里一条大嘴獠牙鱼头顶挂着发光小灯，潜水员吓得瞪大眼睛
+items:
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 560], [40, 560]], col: ink, opacity: 0.35}
+  - {type: fish, at: [330, 330], scale: 2.6}
+  - {type: poly, pts: [[420, 345], [430, 365], [440, 345], [450, 365], [460, 345]], fill: paper}
+  - {type: line, pts: [[380, 270], [420, 180], [470, 190]], w: 4}
+  - {type: bulb, at: [475, 200], scale: 0.5, on: true}
+  - {type: eye, at: [400, 300], size: 20}
+  - {type: person, hip: [110, 420], face: right, scale: 0.6, mood: surprise, hands: {l: [80, 380], r: [140, 380]}, feet: {l: [100, 480], r: [125, 480]}, scarf: red}
+  - {type: effort, at: [110, 330], r: 30, angles: [-150, -90, -30], len: 14, col: red}
+---
+id: blunder
+chain: 机密信寄错了人家，人捂嘴大惊 → 大错；犯大错
+idea: 一封盖着红印的信飞进了打红叉的错误房子，寄信人双手捂住嘴吓坏了，正确的房子在另一边
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [110, 360], face: right, mood: surprise, hands: {l: [125, 270], r: [140, 272]}, feet: {l: [90, 466], r: [135, 466]}, scarf: red}
+  - {type: effort, at: [120, 240], r: 40, angles: [-150, -90, -30], len: 16, col: red}
+  - {type: house, at: [300, 466], scale: 0.8}
+  - {type: b96_check, at: [300, 300], scale: 0.7}
+  - {type: house, at: [480, 466], scale: 0.8}
+  - {type: b96_cross_x, at: [480, 300], scale: 0.9}
+  - {type: envelope, at: [440, 180], scale: 0.8, ang: 20}
+  - {type: dashes, pts: [[180, 230], [300, 130], [420, 160]], col: red, w: 4, head: true}
+---
+id: bother
+chain: 凑太近去戳睡觉的动物，惹它烦躁 → 打扰；麻烦
+idea: 人凑过去用树枝戳一只正在睡觉的狗，狗被吵醒，头上冒出烦躁的锯齿线
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_dog, at: [400, 400], scale: 1.6}
+  - {type: effort, at: [430, 330], r: 34, angles: [-150, -90, -30], len: 16, col: red}
+  - {type: bolt, at: [480, 260], scale: 0.5, col: red}
+  - {type: person, name: p, hip: [150, 360], lean: 15, face: right, mood: happy, hands: {r: [240, 340], l: [120, 410]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: line, pts: ["@p.hand_r", [350, 380]], w: 5, col: gold}
+  - {type: b96_noentry, at: [280, 160], scale: 0.7}
+---
+id: bowel
+chain: 肚子里盘成一团的长管子 → 肠
+idea: 一个人正面站着，肚子位置画着盘绕的红色肠道，旁边是蔬菜和玉米，绿色对勾
+items:
+  - {type: ground, y: 500, x: [40, 560]}
+  - {type: person, hip: [230, 360], face: front, scale: 1.25, mood: happy, hands: {l: [150, 420], r: [310, 420]}, feet: {l: [195, 496], r: [265, 496]}, scarf: false}
+  - {type: wash, pts: [[180, 300], [280, 300], [280, 370], [180, 370]], col: red, opacity: 0.25}
+  - {type: line, pts: [[195, 310], [265, 310], [265, 325], [195, 325], [195, 340], [265, 340], [265, 355], [200, 355]], w: 7, col: red}
+  - {type: b98_leaf, at: [450, 260], scale: 1.0, col: sage}
+  - {type: b96_corn, at: [470, 390], scale: 0.9}
+  - {type: b96_check, at: [460, 130], scale: 1.0}
+  - {type: dashes, pts: [[410, 320], [310, 330]], col: red, w: 4, head: true}
+---
+id: brand
+chain: 鞋上一个星形标记，价钱立刻翻倍 → 品牌；名牌
+idea: 两只一样的鞋：普通鞋挂着小价签，印着金星标记的那只挂着大价签，人抢着要后者
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_shoe, at: [160, 430], scale: 1.4}
+  - {type: tag, at: [160, 330], scale: 0.6}
+  - {type: b98_shoe, at: [420, 430], scale: 1.6}
+  - {type: star, at: [410, 420], r: 18, col: gold}
+  - {type: tag, at: [420, 300], scale: 1.2}
+  - {type: coin, at: [500, 300], scale: 0.5, stack: 3}
+  - {type: effort, at: [420, 420], r: 70, angles: [-150, -90, -30], len: 16, col: gold}
+---
+id: broker
+chain: 中间人牵线，房子钥匙换成钱袋 → 经纪人
+idea: 卖房人在房子旁递出钥匙，买家递出钱袋，戴领结的经纪人站在中间把双方的手拉到一起
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [80, 466], scale: 0.6}
+  - {type: person, hip: [160, 360], face: right, mood: happy, hands: {r: [230, 300], l: [130, 410]}, feet: {l: [140, 466], r: [180, 466]}, scarf: false}
+  - {type: key, at: [245, 296], scale: 0.6}
+  - {type: person, hip: [300, 340], face: front, mood: happy, hat: ink, hands: {l: [240, 280], r: [360, 280]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: person, hip: [440, 360], face: left, mood: happy, hands: {l: [370, 300], r: [470, 410]}, feet: {l: [420, 466], r: [460, 466]}, scarf: false}
+  - {type: moneybag, at: [355, 300], scale: 0.5}
+  - {type: bold_arrow, pts: [[250, 220], [350, 220]], width: 10, col: red}
+  - {type: bold_arrow, pts: [[350, 245], [250, 245]], width: 10, col: red}
+---
+id: brow
+chain: 眼睛上方的额头和眉毛；山的顶端也叫 brow → 额头；眉；坡顶
+idea: 一张大侧脸，眉毛和额头被红色圈出加粗；右下角小人站在山坡顶上
+items:
+  - {type: profile_head, at: [250, 300], scale: 2.0}
+  - {type: line, pts: [[300, 230], [330, 222], [355, 228]], w: 12}
+  - {type: dashes, pts: [[280, 160], [360, 150], [390, 220], [330, 250], [280, 240], [270, 190], [280, 160]], col: red, w: 5}
+  - {type: poly, pts: [[400, 540], [480, 440], [560, 540]], fill: sage}
+  - {type: person, hip: [480, 410], face: right, scale: 0.3, mood: happy, feet: {l: [475, 442], r: [485, 442]}, scarf: red}
+---
+id: budget
+chain: 一罐钱分进几个小罐，图书馆那罐被剪掉一截 → 预算
+idea: 大钱罐里的硬币沿箭头分到三个小罐（房子、面包、书），书那罐被剪刀剪掉一截
+items:
+  - {type: jug, at: [300, 140], scale: 1.2, level: 0.7}
+  - {type: coin, at: [300, 150], scale: 0.5, stack: 3}
+  - {type: arrow, pts: [[260, 210], [140, 320]], col: red, w: 5}
+  - {type: arrow, pts: [[300, 220], [300, 320]], col: red, w: 5}
+  - {type: arrow, pts: [[340, 210], [460, 320]], col: red, w: 5}
+  - {type: b97_bucket, at: [140, 430], scale: 0.9, level: 0.6}
+  - {type: house, at: [140, 370], scale: 0.3}
+  - {type: b97_bucket, at: [300, 430], scale: 0.9, level: 0.6}
+  - {type: bread, at: [300, 360], scale: 0.4}
+  - {type: b97_bucket, at: [460, 450], scale: 0.7, level: 0.3}
+  - {type: book, at: [460, 380], scale: 0.4}
+  - {type: scissors, at: [540, 440], scale: 0.6, ang: 180}
+  - {type: dashes, pts: [[400, 420], [520, 420]], col: red, w: 4}
+---
+id: bulk
+chain: 大部分的分量都集中在这一块 → 大部分；大量
+idea: 一张饼图，绝大部分被涂成红色的一大块，只剩一小角；旁边一个大麻袋压着一个小麻袋
+items:
+  - {type: ringshape, at: [220, 280], r: 140, fill: red}
+  - {type: poly, pts: [[220, 280], [360, 280], [341, 210]], fill: paper}
+  - {type: line, pts: [[220, 280], [360, 280]], w: 5}
+  - {type: line, pts: [[220, 280], [341, 210]], w: 5}
+  - {type: sack, at: [460, 430], scale: 1.6}
+  - {type: sack, at: [540, 470], scale: 0.5}
+  - {type: ground, y: 500, x: [380, 570]}
+---
+id: calcium
+chain: 牛奶和绿叶菜里的钙，让骨头更结实 → 钙
+idea: 一头奶牛和一桶牛奶、一把绿叶菜，两条红箭头指向中间一根粗壮结实的骨头
+items:
+  - {type: ox, at: [120, 200], scale: 0.9}
+  - {type: b97_bucket, at: [120, 360], scale: 0.9, col: paper}
+  - {type: wash, pts: [[95, 340], [145, 340], [145, 352], [95, 352]], col: paper, opacity: 1.0}
+  - {type: b98_leaf, at: [480, 300], scale: 1.4, col: sage}
+  - {type: bone, at: [300, 300], scale: 1.6}
+  - {type: bold_arrow, pts: [[175, 330], [220, 310]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[430, 300], [380, 300]], width: 14, col: red}
+  - {type: effort, at: [300, 300], r: 90, angles: [-150, -90, -30, 30, 90, 150], len: 16, col: gold}
+  - {type: b96_check, at: [300, 470], scale: 1.0}
+---
+id: calculation
+chain: 两摞加一摞，一算就知道总数 → 计算
+idea: 左边两摞硬币加上一摞，红箭头指向右边合起来的一大摞，人拿铅笔在纸上算
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: coin, at: [100, 466], scale: 0.8, stack: 4}
+  - {type: coin, at: [160, 466], scale: 0.8, stack: 4}
+  - {type: coin, at: [230, 466], scale: 0.8, stack: 3}
+  - {type: bold_arrow, pts: [[280, 420], [360, 420]], width: 14, col: red}
+  - {type: coin, at: [420, 466], scale: 0.8, stack: 11}
+  - {type: paper, at: [300, 170], scale: 1.2, lines: 4}
+  - {type: pen, at: [350, 190], scale: 0.9, ang: 30}
+  - {type: line, pts: [[260, 215], [330, 215]], w: 5, col: red}
+---
+id: cane
+chain: 老人拄着手杖走路；甘蔗也是一根根的茎 → 手杖；（甘蔗）茎
+idea: 弯着腰的老人拄着一根弯头手杖慢慢走，身后是一排高高的甘蔗
+items:
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b101_cane_stalks, at: [480, 340], scale: 2.4}
+  - {type: person, name: o, hip: [200, 370], lean: 22, face: right, mood: calm, beard: true, hands: {r: [320, 340], l: [170, 410]}, feet: {l: [170, 466], r: [235, 466]}, scarf: red}
+  - {type: line, pts: [[300, 338], [312, 322], [326, 326], [330, 340], [345, 466]], w: 9, col: gold}
+  - {type: line, pts: [[300, 338], [312, 322], [326, 326], [330, 340], [345, 466]], w: 3}

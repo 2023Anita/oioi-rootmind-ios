@@ -1,11 +1,11 @@
 id: failure
 kind: word
-chain: 没做成 → 失败；故障
-idea: 人搭的积木塔倒了，旁边坐着垂头丧气
+chain: 火箭没飞上天就栽了下来 → 失败；故障
+idea: 刚离地的火箭歪斜着栽向地面，冒出黑烟和火花，旁边红叉
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: blocks, at: [330, 470], size: [50, 40], cells: [[0, 0], [1, 0]], cols: [gold, ink]}
-  - {type: box, at: [440, 420], size: [50, 40], depth: 12, dang: -60, faces: {front: gold}}
-  - {type: box, at: [400, 380], size: [50, 40], depth: 12, dang: -20, faces: {front: ink}}
-  - {type: person, name: p, hip: [170, 414], face: right, mood: sad, look: 20, hands: {r: [200, 300]}, feet: {l: [230, 466], r: [240, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
-  - {type: bold_arrow, pts: [[520, 150], [520, 300]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_rocket, at: [330, 330], scale: 1.4, ang: 130, flame: true}
+  - {type: cloud, at: [200, 400], scale: 0.9, dark: true}
+  - {type: dashes, pts: [[150, 470], [200, 300], [280, 220], [320, 280]], w: 3}
+  - {type: b96_cross_x, at: [460, 160], scale: 0.8}
+  - {type: effort, at: [400, 430], r: 30, angles: [-150, -90, -30], len: 16, col: red}

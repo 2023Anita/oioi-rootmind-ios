@@ -1,10 +1,14 @@
 id: farce
 kind: word
-chain: 硬塞进去的滑稽戏 → 荒唐可笑 → 闹剧；滑稽戏
-idea: 舞台上一个人踩到香蕉皮滑倒，帽子飞起，台下哄笑
+chain: 台上摔跤、讲稿乱飞、台下哄笑 → 闹剧
+idea: 舞台幕布拉开，演讲者踩空摔倒、讲稿满天飞，台下观众哈哈大笑
 items:
-  - {type: curtain, at: [300, 230], scale: 2.4, open: 1}
-  - {type: ground, y: 400, x: [100, 500]}
-  - {type: person, hip: [300, 330], lean: -60, face: right, mood: surprise, hands: {r: [380, 230], l: [220, 260]}, feet: {l: [360, 300], r: [300, 396]}, hat: red}
-  - {type: crowd, at: [300, 520], scale: 0.8, n: 5, rows: 1, gap: 60, happy: true}
-  - {type: motion, at: [260, 390], ang: 180, n: 2, len: 20, gap: 10}
+  - {type: curtain, at: [300, 200], scale: 2.2, open: 0.85}
+  - {type: line, pts: [[60, 380], [540, 380]], w: 6}
+  - {type: person, hip: [300, 300], lean: 40, face: right, mood: surprise, hands: {l: [220, 220], r: [380, 230]}, feet: {l: [250, 378], r: [360, 330]}, scarf: red}
+  - {type: paper, at: [190, 170], scale: 0.4, ang: -20}
+  - {type: paper, at: [420, 150], scale: 0.4, ang: 25}
+  - {type: paper, at: [470, 250], scale: 0.35, ang: 60}
+  - {type: crowd, at: [300, 470], n: 6, rows: 1, gap: 80, happy: true}
+  - {type: sound, at: [120, 420], ang: -100, n: 2}
+  - {type: sound, at: [480, 420], ang: -80, n: 2}

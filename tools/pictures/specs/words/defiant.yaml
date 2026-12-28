@@ -1,9 +1,13 @@
 id: defiant
 kind: word
-chain: 偏要对着干 → 昂头不服 → 挑衅的；违抗的
-idea: 一个人双手叉腰、昂着头，面对指着他的大手寸步不让
+chain: 爸爸喊着关掉 → 他扭头抱臂偏不关 → 违抗的
+idea: 右边父亲生气地指着响音乐的收音机，左边少年转身背对、昂着头
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [200, 380], lean: -8, face: right, look: -10, mood: angry, hands: {r: [240, 380], l: [160, 380]}, feet: {l: [160, 466], r: [240, 466]}, scarf: red}
-  - {type: hand, at: [430, 280], scale: 1.2, ang: -90, curl: 0.8}
-  - {type: bolt, at: [320, 200], scale: 0.4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40], [450, 45]]}
+  - {type: b98_radio, at: [290, 430], scale: 0.9}
+  - {type: note, at: [270, 330], scale: 0.6}
+  - {type: note, at: [320, 300], scale: 0.5}
+  - {type: person, name: t, hip: [150, 360], face: left, mood: angry, look: -20, hands: {l: [120, 360], r: [180, 362]}, feet: {l: [130, 466], r: [180, 466]}, scarf: red}
+  - {type: person, name: f, hip: [450, 360], face: left, mood: shout, hands: {l: [350, 290], r: [480, 330]}, feet: {l: [430, 466], r: [470, 466]}}
+  - {type: sound, at: [410, 230], ang: 200, n: 3}
+  - {type: b96_cross_x, at: [150, 150], scale: 0.5}

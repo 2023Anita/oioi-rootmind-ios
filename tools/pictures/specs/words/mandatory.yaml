@@ -1,13 +1,12 @@
 id: mandatory
 kind: word
 root: mand
-chain: 命令规定的 → 非做不可 → 强制的
-idea: 一张盖红印的告示钉在柱子上，一排人都只能顺着红箭头走过去
+chain: 命令规定的 → 不戴安全帽不准进 → 强制的
+idea: 实验室门上挂着禁止标志，门前人必须先戴上安全帽才能进
 items:
-  - {type: pillar, at: [120, 330], scale: 1.2}
-  - {type: paper, at: [120, 240], scale: 0.8, seal: true}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 30], [400, 30], [500, 30]]}
-  - {type: person, name: a, hip: [300, 390], face: right, mood: sad, scale: 0.75, feet: {l: [284, 466], r: [316, 466]}}
-  - {type: person, name: p, hip: [400, 390], face: right, mood: sad, scale: 0.75, feet: {l: [384, 466], r: [416, 466]}, scarf: red}
-  - {type: person, name: b, hip: [500, 390], face: right, mood: sad, scale: 0.75, feet: {l: [484, 466], r: [516, 466]}}
-  - {type: bold_arrow, pts: [[230, 250], [400, 230], [540, 250]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [340, 170], size: [160, 300], open: 0}
+  - {type: b96_noentry, at: [420, 150], scale: 0.6}
+  - {type: b98_flask, at: [520, 420], scale: 0.6}
+  - {type: person, name: p, hip: [200, 370], face: right, mood: calm, hands: {r: [230, 230], l: [170, 230]}, feet: {l: [180, 466], r: [220, 466]}, scarf: red}
+  - {type: helmet, at: [200, 220], scale: 0.7}

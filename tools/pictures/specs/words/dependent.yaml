@@ -1,10 +1,10 @@
 id: dependent
 kind: word
 root: pend
-chain: 挂在下面的 → 依赖的；受抚养者
-idea: 小孩吊在大人的胳膊上，双脚离地
+chain: 小袋鼠窝在妈妈袋里 → 吃住全靠妈妈 → 依赖的；受抚养者
+idea: 一只袋鼠妈妈站着，育儿袋里探出小袋鼠的头，红箭头从妈妈指向小袋鼠
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[250, 40]]}
-  - {type: person, name: p, hip: [250, 364], face: right, mood: happy, hands: {r: [330, 200]}, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
-  - {type: person, name: c, hip: [345, 290], face: front, mood: happy, scale: 0.55, hands: {l: [335, 205], r: [355, 205]}, feet: {l: [335, 350], r: [355, 350]}}
-  - {type: arrow, pts: [[440, 260], [440, 340]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 70]]}
+  - {type: b103_kangaroo, at: [300, 330], scale: 2.0}
+  - {type: heart, at: [420, 200], r: 18, col: red}
+  - {type: grass, at: [60, 470], n: 4, gap: 20, h: 20}

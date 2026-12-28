@@ -1,12 +1,15 @@
 id: adapt
 kind: word
 root: apt
-chain: 朝着合适去改 → 修得正好 → 适应；改编
-idea: 人削掉方块多出的角，让它正好放进方孔，红箭头指向孔
+chain: 天冷了换上厚外套就不怕 → 适应
+idea: 雪花飘落，左边穿单衣的人冻得发抖打叉，右边换上厚外套的人笑着打对勾
 items:
-  - {type: poly, pts: [[330, 380], [530, 380], [530, 470], [330, 470]], fill: ink}
-  - {type: wash, pts: [[390, 380], [470, 380], [470, 440], [390, 440]], col: paper, opacity: 1.0}
-  - {type: box, at: [150, 260], size: [80, 80], depth: 20}
-  - {type: knife, at: [230, 220], scale: 0.6, ang: 40}
-  - {type: bold_arrow, pts: [[260, 300], [400, 350]], width: 16, col: red}
-  - {type: person, name: p, hip: [80, 392], face: right, mood: calm, scale: 0.7, hands: {r: [150, 240]}, feet: {l: [62, 466], r: [98, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: drops, pts: [[100, 100], [200, 80], [320, 120], [440, 90], [520, 150], [260, 180]], scale: 0.22, col: sky}
+  - {type: person, hip: [160, 360], face: right, mood: sad, hands: {l: [180, 270], r: [140, 270]}, feet: {l: [140, 466], r: [180, 466]}, scarf: false}
+  - {type: effort, at: [160, 260], r: 44, angles: [-170, -10, 180, 0], len: 14}
+  - {type: b96_cross_x, at: [160, 120], scale: 0.9}
+  - {type: person, name: q, hip: [420, 360], face: left, mood: happy, hands: {l: [380, 360], r: [460, 360]}, feet: {l: [400, 466], r: [440, 466]}, scarf: red}
+  - {type: coat, at: [420, 330], scale: 1.2}
+  - {type: b96_check, at: [420, 120], scale: 1.0}
+  - {type: bold_arrow, pts: [[240, 300], [330, 300]], width: 16, col: red}

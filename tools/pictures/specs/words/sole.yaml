@@ -1,9 +1,16 @@
 id: sole
 kind: word
 root: sol
-chain: 只有一个 → 唯一的；鞋底
-idea: 小岛上只站着一个人，四周全是海
+chain: 全岛人家都只靠这一条船 → 唯一的
+idea: 小岛上三户人家，虚线全都指向海边唯一的一条渔船，红圈圈住这条船
 items:
-  - {type: water, y: 380, x: [40, 560], rows: 4, col: sky}
-  - {type: island, at: [300, 360], scale: 2.0}
-  - {type: person, name: p, hip: [220, 256], face: right, mood: calm, scale: 0.7, feet: {l: [207.4, 326], r: [232.6, 326]}, scarf: red}
+  - {type: water, y: 430, x: [40, 560], rows: 3, col: sky}
+  - {type: poly, pts: [[40, 430], [80, 330], [200, 300], [320, 330], [360, 430]], fill: gold}
+  - {type: house, at: [110, 360], scale: 0.7}
+  - {type: house, at: [200, 330], scale: 0.7}
+  - {type: house, at: [290, 360], scale: 0.7}
+  - {type: boat, at: [460, 400], scale: 0.8}
+  - {type: fish, at: [460, 470], scale: 0.4}
+  - {type: ringshape, at: [460, 380], r: 80, fill: paper, opacity: 0.0}
+  - {type: dashes, pts: [[130, 290], [300, 220], [420, 320]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[220, 260], [320, 240], [430, 320]], w: 3, head: 12, col: red}

@@ -1,13 +1,16 @@
 id: cultural
 kind: word
 root: cult
-chain: 培育出来的 → 和文化有关的 → 文化的
-idea: 两个人互相交换手里的面具和书
+chain: 一方人培育出的 → 节日里的歌舞和美食 → 文化的
+idea: 节日广场上挂着彩旗灯笼，有人敲鼓、有人跳舞、摊位上摆着各地美食
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [160, 358], face: right, mood: calm, hands: {r: [250, 300]}, feet: {l: [134, 466], r: [186, 466]}, scarf: red}
-  - {type: mask, at: [260, 290], scale: 0.5}
-  - {type: person, name: p, hip: [440, 358], face: left, mood: calm, hands: {l: [350, 300]}, feet: {l: [414, 466], r: [466, 466]}, hat: sky}
-  - {type: book, at: [340, 300], scale: 0.5}
-  - {type: bold_arrow, pts: [[230, 200], [370, 200]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[370, 240], [230, 240]], width: 12, col: ink}
+  - {type: line, pts: [[40, 90], [300, 130], [560, 90]], w: 3}
+  - {type: b98_banner, at: [300, 110], scale: 0.7}
+  - {type: drum, at: [100, 410], scale: 0.9}
+  - {type: person, name: d, hip: [100, 330], face: right, mood: happy, scale: 0.7, hands: {r: [130, 380], l: [80, 380]}, feet: {l: [85, 466], r: [115, 466]}}
+  - {type: person, name: x, hip: [290, 330], face: front, mood: happy, dress: red, hands: {l: [220, 230], r: [360, 230]}, feet: {l: [270, 466], r: [320, 446]}, bend: {r_leg: 1}, scarf: red}
+  - {type: box, at: [420, 380], size: [130, 86], depth: 12}
+  - {type: bowl, at: [450, 370], scale: 0.5, food: true}
+  - {type: b98_croissant, at: [510, 370], scale: 0.5}
+  - {type: note, at: [180, 180], scale: 0.5}

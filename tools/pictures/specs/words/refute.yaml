@@ -1,12 +1,12 @@
 id: refute
 kind: word
 chain: 把论点击退 → 拿证据驳倒 → 驳斥；反驳
-idea: 一个人拿出证据（书）挡住，对方的话（箭头）被打落在地
+idea: 左边的人说出一个气泡，右边的人举起书把气泡顶回去，气泡上一个大红叉
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [400, 380], face: left, mood: calm, hands: {r: [320, 300], l: [430, 420]}, feet: {l: [380, 466], r: [420, 466]}}
-  - {type: book, at: [300, 290], scale: 0.9, ang: 90}
-  - {type: dashes, pts: [[60, 280], [260, 290]], col: red, head: 12}
-  - {type: dashes, pts: [[260, 300], [230, 400], [220, 460]], col: red}
-  - {type: line, pts: [[200, 450], [250, 470]], w: 5, col: red}
-  - {type: effort, at: [270, 290], r: 20, angles: [150, 180, 210], len: 14, col: gold}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[100, 40], [460, 40]]}
+  - {type: person, name: a, hip: [100, 370], face: right, mood: surprise, scale: 0.9, hands: {r: [150, 330], l: [70, 380]}, feet: {l: [80, 466], r: [130, 466]}}
+  - {type: bubble, at: [270, 200], rx: 80, ry: 54, kind: speech, tail: [150, 290], fill: gold, dots: [[240, 200], [270, 200], [300, 200]]}
+  - {type: b96_cross_x, at: [270, 200], scale: 1.8}
+  - {type: person, name: p, hip: [460, 360], face: left, mood: angry, hands: {l: [380, 260], r: [400, 280]}, feet: {l: [430, 466], r: [490, 466]}, scarf: red}
+  - {type: book, at: [370, 260], scale: 0.8}
+  - {type: bold_arrow, pts: [[340, 340], [260, 360], [170, 330]], width: 18, col: red}

@@ -1,10 +1,12 @@
 id: survivor
 kind: word
 root: viv
-chain: 活下来的人 → 幸存者
-idea: 倒塌的房子旁，一个人从废墟里站起来，心还跳着
+chain: 从塌房废墟里救出来的人 → 幸存者
+idea: 左边房子塌成一堆碎砖，救援的人把一个人从碎砖堆上拉出来，那人挥手，头上一颗心
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
-  - {type: poly, pts: [[150, 470], [220, 390], [280, 430], [340, 380], [420, 470]], fill: gold, opacity: 0.6}
-  - {type: person, name: p, hip: [300, 306], face: right, mood: sad, hands: {r: [340, 290]}, feet: {l: [278, 416], r: [322, 416]}, scarf: red}
-  - {type: heart, at: [350, 210], r: 20}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 110], [430, 50]]}
+  - {type: blocks, at: [60, 466], size: [60, 40], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0.5, 1], [2.5, 1], [1.4, 1.5]], cols: [gold, ink]}
+  - {type: line, pts: [[80, 360], [150, 310], [210, 345]], w: 5}
+  - {type: person, name: v, hip: [290, 380], lean: 25, face: right, mood: happy, scale: 0.85, hands: {r: [360, 330], l: [270, 300]}, feet: {l: [230, 420], r: [250, 440]}, scarf: red}
+  - {type: person, name: r, hip: [460, 360], lean: -15, face: left, mood: strain, hands: {l: [370, 326], r: [380, 332]}, feet: {l: [430, 466], r: [500, 466]}, hat: gold}
+  - {type: heart, at: [290, 230], r: 22}

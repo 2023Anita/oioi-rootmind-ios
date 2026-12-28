@@ -1,13 +1,12 @@
 id: bar
 kind: word
-chain: 横着的一根杆 → 栏杆 → 禁止
-idea: 一根横杆拦在门口，一支烟被红叉挡在外面
+chain: 餐厅门口横着一根栏杆，香烟被拦下 → 栏杆；禁止
+idea: 餐厅门前横着一根红白栏杆，一根冒烟的香烟被挡在栏外，打着大红叉
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: line, pts: [[150, 470], [150, 260]], w: 8}
-  - {type: line, pts: [[150, 300], [480, 300]], w: 12, col: red}
-  - {type: door, at: [330, 210], size: [150, 260], open: 0}
-  - {type: line, pts: [[60, 380], [120, 380]], w: 8}
-  - {type: cloud, at: [80, 330], scale: 0.3}
-  - {type: line, pts: [[70, 360], [110, 400]], w: 8, col: red, smooth: false}
-  - {type: line, pts: [[110, 360], [70, 400]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [420, 466], scale: 1.1}
+  - {type: line, pts: [[300, 466], [300, 300]], w: 8}
+  - {type: line, pts: [[300, 320], [560, 320]], w: 14, col: red}
+  - {type: dashes, pts: [[320, 320], [550, 320]], col: paper, w: 10, dash: 20, gap: 20}
+  - {type: b101_cigarette, at: [160, 360], scale: 1.4}
+  - {type: b96_cross_x, at: [160, 360], scale: 1.4}

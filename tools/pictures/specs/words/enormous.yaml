@@ -1,12 +1,10 @@
 id: enormous
 kind: word
 root: norm
-chain: 超出标准 → 大得出格 → 巨大的
-idea: 直角尺只框得住一小块，旁边一块巨大的石头远远超出
+chain: 鲸鱼比旁边的小船大出好多倍 → 巨大的
+idea: 一头巨大的鲸鱼浮出水面占满画面，旁边一条小船和船上的小人只有它眼睛那么大
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: square_tool, at: [120, 400], scale: 0.8}
-  - {type: blocks, at: [90, 466], size: [50, 50], cells: [[0, 0]], cols: [gold, ink]}
-  - {type: stone, at: [380, 330], r: 170, col: gold}
-  - {type: arrow, pts: [[200, 200], [250, 140]], col: red, w: 5}
-  - {type: arrow, pts: [[200, 300], [240, 300]], col: red, w: 5}
+  - {type: water, y: 400, x: [40, 560], rows: 4, col: sky}
+  - {type: b98_whale, at: [300, 340], scale: 3.2, spout: true}
+  - {type: boat, at: [520, 380], scale: 0.3}
+  - {type: person, name: p, hip: [520, 355], face: left, mood: surprise, scale: 0.25, hands: {l: [510, 345], r: [530, 345]}, feet: {l: [515, 372], r: [525, 372]}, scarf: red}

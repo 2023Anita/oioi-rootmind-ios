@@ -1,11 +1,13 @@
 id: bare
 kind: word
-chain: 山火过后光秃秃一片 → 赤裸的；光秃的
-idea: 光秃秃的山坡上只剩几根焦黑的树干，雨水把泥土冲下
+chain: 山上的树全烧光了，只剩光秃秃的地 → 光秃的；赤裸的
+idea: 光秃秃的山坡上只剩几根烧焦的黑树桩，大雨把泥土冲下山
 items:
-  - {type: poly, pts: [[40, 480], [300, 200], [560, 480]], fill: gold}
-  - {type: line, pts: [[220, 300], [220, 230]], w: 5}
-  - {type: line, pts: [[300, 230], [300, 160]], w: 5}
-  - {type: line, pts: [[380, 300], [380, 240]], w: 5}
-  - {type: cloud, at: [460, 100], scale: 0.8, rain: true}
-  - {type: dashes, pts: [[420, 360], [500, 450]], w: 3, head: 12, col: red}
+  - {type: poly, pts: [[40, 470], [200, 240], [300, 200], [420, 260], [560, 470]], fill: gold}
+  - {type: line, pts: [[180, 270], [180, 220], [170, 205]], w: 10}
+  - {type: line, pts: [[300, 210], [300, 150], [315, 135]], w: 10}
+  - {type: line, pts: [[400, 260], [400, 210]], w: 10}
+  - {type: line, pts: [[250, 230], [250, 195]], w: 8}
+  - {type: cloud, at: [140, 110], scale: 1.0, rain: true, dark: true}
+  - {type: dashes, pts: [[260, 300], [300, 380], [320, 460]], col: ink, w: 4, head: true}
+  - {type: dashes, pts: [[420, 300], [460, 380], [480, 450]], col: ink, w: 4, head: true}

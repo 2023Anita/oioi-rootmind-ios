@@ -1,11 +1,12 @@
 id: elicit
 kind: word
-chain: 用饵引诱 → 把藏着的引出来 → 引出
-idea: 人在洞口摆一块奶酪，小老鼠探头钻了出来
+chain: 老师一问 → 把不吭声的学生的话勾了出来 → 引出
+idea: 老师伸手提问，一根钩子把害羞学生嘴边的话语泡拉出来，泡里有点点
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[380, 470], [400, 400], [460, 380], [520, 400], [540, 470]], fill: ink, opacity: 0.6}
-  - {type: mouse, at: [420, 440], scale: 0.8, flip: true}
-  - {type: poly, pts: [[260, 466], [320, 466], [300, 436]], fill: gold, opacity: 0.9}
-  - {type: dashes, pts: [[400, 420], [330, 430]], col: red, head: 10}
-  - {type: person, hip: [130, 380], face: right, mood: happy, hands: {r: [230, 440], l: [100, 420]}, feet: {l: [110, 466], r: [150, 466]}}
+  - {type: person, name: t, hip: [120, 360], face: right, mood: happy, hands: {r: [200, 260], l: [100, 370]}, feet: {l: [90, 466], r: [150, 466]}, scarf: red}
+  - {type: person, name: s, hip: [460, 390], face: left, mood: sad, scale: 0.75, hands: {l: [430, 400], r: [490, 400]}, feet: {l: [445, 466], r: [475, 466]}}
+  - {type: bubble, at: [330, 220], rx: 60, ry: 40, kind: speech, tail: [420, 280], fill: gold, dots: [[310, 220], [330, 220], [350, 220]]}
+  - {type: rope, pts: ['@t.hand_r', [230, 230], [270, 220]], thick: 4}
+  - {type: b97_hook, at: [275, 225], scale: 0.4}
+  - {type: bold_arrow, pts: [[420, 160], [300, 140], [220, 170]], width: 14, col: red}

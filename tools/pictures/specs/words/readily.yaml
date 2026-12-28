@@ -1,9 +1,13 @@
 id: readily
 kind: word
-chain: 糖一放进热水就化开 → 容易地；乐意地
-idea: 一块方糖掉进冒热气的杯子，立刻化成一圈圈
+chain: 朋友一招手 → 马上高兴地跑来帮忙 → 乐意地；容易地
+idea: 左边的人搬不动箱子招手，右边红围巾的人笑着一路小跑过来，心形和对勾
 items:
-  - {type: cup, at: [300, 380], scale: 2.0, steam: true}
-  - {type: box, at: [270, 150], size: [50, 50], depth: 12, faces: {front: paper}}
-  - {type: dashes, pts: [[300, 220], [300, 300]], w: 3, head: 12, col: red}
-  - {type: orbit, at: [300, 330], rx: 50, ry: 12, a0: 0, a1: 340, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40], [420, 40]]}
+  - {type: box, at: [170, 380], size: [90, 86], depth: 20}
+  - {type: person, name: a, hip: [110, 360], face: right, mood: strain, hands: {r: [160, 250], l: [170, 390]}, feet: {l: [80, 466], r: [140, 466]}}
+  - {type: person, name: p, hip: [430, 350], lean: -20, face: left, mood: happy, hands: {l: [370, 300], r: [480, 320]}, feet: {l: [380, 456], r: [470, 466]}, scarf: red}
+  - {type: motion, at: [500, 340], ang: 0, n: 3, len: 30, gap: 14}
+  - {type: heart, at: [430, 180], r: 22}
+  - {type: b96_check, at: [300, 170], scale: 1.2}
+  - {type: bold_arrow, pts: [[480, 240], [400, 230], [320, 250]], width: 14, col: red}

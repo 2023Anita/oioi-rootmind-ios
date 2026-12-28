@@ -1,11 +1,12 @@
 id: employee
 kind: word
 root: plic
-chain: 被卷进来干活的人 → 雇员
-idea: 工厂里戴工牌的人正在机器旁干活
+chain: 戴上安全帽和工牌、在厂里上岗 → 雇员
+idea: 一个戴安全帽、胸前挂着工牌的工人站在机器旁，红箭头指着他，身后是工厂
 items:
-  - {type: factory, at: [430, 382], scale: 1.6}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: strain, hands: {r: [270, 330]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red}
-  - {type: tag, at: [200, 280], scale: 0.25}
-  - {type: lever, at: [300, 410], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: factory, at: [440, 360], scale: 1.4}
+  - {type: lever, at: [330, 420], scale: 0.8}
+  - {type: person, name: p, hip: [190, 360], face: right, mood: happy, hat: gold, hands: {r: [280, 400], l: [160, 370]}, feet: {l: [160, 466], r: [220, 466]}, scarf: red}
+  - {type: tag, at: [200, 300], scale: 0.4, col: sky}
+  - {type: bold_arrow, pts: [[80, 140], [140, 180], [170, 220]], width: 14, col: red}

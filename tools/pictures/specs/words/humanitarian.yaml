@@ -1,11 +1,15 @@
 id: humanitarian
 kind: word
-chain: 把粮食帐篷送给受灾的人 → 人道主义的
-idea: 卡车卸下粮食箱和帐篷，受灾的人接过，上方一颗红心
+chain: 地震后运来粮食和帐篷 → 救助受难的人 → 人道主义的
+idea: 地面裂开、房子歪倒，一辆满载箱子的卡车开来，有人把粮食箱递给受灾的人，旁边搭着帐篷
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: cart, at: [110, 400], size: [150, 80]}
-  - {type: box, at: [260, 400], size: [60, 50], depth: 16}
-  - {type: tent, at: [470, 420], scale: 0.9}
-  - {type: person, name: p, hip: [340, 376], face: right, mood: happy, scale: 0.85, hands: {l: [300, 380], r: [310, 380]}, feet: {l: [321.3, 466], r: [358.7, 466]}, scarf: red}
-  - {type: heart, at: [300, 150], r: 34}
+  - {type: b96_crack, at: [460, 468], scale: 0.8}
+  - {type: house, at: [500, 470], scale: 0.7, ang: 12}
+  - {type: tent, at: [380, 420], scale: 0.8}
+  - {type: b97_car, at: [130, 390], scale: 1.6, kind: pickup}
+  - {type: box, at: [90, 330], size: [40, 30], depth: 8}
+  - {type: box, at: [130, 330], size: [40, 30], depth: 8}
+  - {type: person, hip: [270, 358], face: right, mood: happy, hands: {r: [300, 300], l: [290, 306]}, feet: {l: [240, 466], r: [300, 466]}, scarf: red}
+  - {type: box, at: [290, 280], size: [40, 30], depth: 8, faces: {front: red}}
+  - {type: heart, at: [300, 200], r: 16}

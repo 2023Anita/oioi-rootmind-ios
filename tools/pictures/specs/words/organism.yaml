@@ -1,10 +1,11 @@
 id: organism
 kind: word
 root: organ
-chain: 有器官的整体 → 生物；有机体
-idea: 一条大鱼体内画着心和脑等器官，组成一个活的整体
+chain: 有器官的整体 → 放大看是个活的小生命 → 生物
+idea: 一只大放大镜下，一个带触须的小微生物被放大，正在游动
 items:
-  - {type: fish, at: [300, 300], scale: 3.4, col: sky}
-  - {type: heart, at: [280, 310], r: 18, col: red}
-  - {type: brain, at: [200, 290], scale: 0.3}
-  - {type: orbit, at: [290, 300], rx: 200, ry: 110, a0: 0, a1: 360, col: red}
+  - {type: b98_germ, at: [270, 270], scale: 3.4}
+  - {type: magnifier, at: [300, 300], scale: 3.2}
+  - {type: motion, at: [170, 270], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: b98_germ, at: [490, 480], scale: 0.6}
+  - {type: b98_germ, at: [530, 450], scale: 0.5}

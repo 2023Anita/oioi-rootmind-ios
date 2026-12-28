@@ -1,11 +1,10 @@
 id: chew
 kind: word
 chain: 上下牙一磨一嚼 → 咀嚼
-idea: 一头牛嘴里嚼着青草，嘴边有上下动的小线条
+idea: 大侧脸嘴里含着食物，红色上下箭头在下巴处表示一下一下地嚼，旁边一个咬了一口的苹果
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: ox, at: [260, 380], scale: 2.4}
-  - {type: grass, at: [470, 400], n: 3, gap: 10, h: 30}
-  - {type: motion, at: [470, 330], ang: -90, n: 2, len: 20, gap: 12}
-  - {type: motion, at: [470, 370], ang: 90, n: 2, len: 20, gap: 12}
-  - {type: grass, at: [120, 465], n: 5}
+  - {type: profile_head, at: [250, 300], scale: 1.4}
+  - {type: ball, at: [345, 380], r: 16, col: gold}
+  - {type: arrow, pts: [[420, 330], [420, 400]], col: red, w: 5}
+  - {type: arrow, pts: [[450, 400], [450, 330]], col: red, w: 5}
+  - {type: b98_fruit, at: [500, 180], scale: 0.9, kind: apple}

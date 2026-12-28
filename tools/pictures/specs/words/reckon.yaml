@@ -1,11 +1,11 @@
 id: reckon
 kind: word
-chain: 看星星位置估算船在哪 → 认为；估计
-idea: 船上的人仰头看星星，一手拿着尺子比划，头上一个问号般的思考气泡
+chain: 掂量着估一估 → 心里有个数 → 认为；估计
+idea: 人手托下巴盯着一大罐豆子，想法泡里是一小堆在数，表情在估算
 items:
-  - {type: water, y: 470, x: [40, 560], rows: 2, col: sky}
-  - {type: boat, at: [250, 430], scale: 1.2, sail: false}
-  - {type: person, name: p, hip: [250, 330], face: right, mood: think, look: -35, hands: {r: [310, 240], l: [200, 400]}, feet: {l: [235, 426], r: [265, 426]}, scarf: red}
-  - {type: square_tool, at: [320, 220], scale: 0.6}
-  - {type: star_sky, pts: [[400, 100], [480, 140], [430, 180], [520, 90]], r: 10}
-  - {type: dashes, pts: [[330, 210], [430, 170]], w: 2, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: think, hands: {r: [175, 230], l: [120, 370]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: b98_jar, at: [400, 380], scale: 2.4}
+  - {type: b98_beans, at: [400, 390], scale: 1.2}
+  - {type: bubble, at: [330, 140], rx: 100, ry: 60, kind: thought, tail: [200, 220]}
+  - {type: pile, at: [330, 160], r: 8, rows: 3}

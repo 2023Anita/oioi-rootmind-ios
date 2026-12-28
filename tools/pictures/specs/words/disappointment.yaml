@@ -1,13 +1,13 @@
 id: disappointment
 kind: word
 root: punct
-chain: 没点中 → 期待落空 → 失望
-idea: 箭射偏飞出靶子，射箭的人垂下头
+chain: 满心期待拆开礼盒 → 里面空空 → 失望
+idea: 孩子打开礼物盒，盒里空空的，他低头垂肩，旁边一只瘪掉的气球
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
-  - {type: target, at: [440, 300], scale: 1.4}
-  - {type: person, name: p, hip: [160, 364], face: right, mood: sad, feet: {l: [142.0, 466], r: [178.0, 466]}, hands: {r: [240, 320]}, scarf: red}
-  - {type: bow, at: [230, 320], scale: 0.7}
-  - {type: dashes, pts: [[260, 300], [380, 200], [520, 140]], w: 3, col: red, head: 14}
-  - {type: line, pts: [[422, 132], [458, 168]], w: 7, col: red}
-  - {type: line, pts: [[458, 132], [422, 168]], w: 7, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 360], size: [130, 100], depth: 30, faces: {front: red}}
+  - {type: poly, pts: [[300, 360], [240, 290], [270, 280], [330, 350]], fill: red}
+  - {type: person, name: k, hip: [180, 390], lean: 15, face: right, mood: sad, scale: 0.8, hands: {r: [240, 420], l: [210, 430]}, feet: {l: [160, 466], r: [200, 466]}, scarf: red}
+  - {type: ball, at: [490, 440], r: 22, col: sky}
+  - {type: line, pts: [[490, 418], [500, 380], [480, 340]], w: 2}
+  - {type: bold_arrow, pts: [[380, 180], [380, 280]], width: 16, col: red}

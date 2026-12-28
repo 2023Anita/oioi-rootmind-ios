@@ -1,11 +1,10 @@
 id: handicap
 kind: word
-chain: 脚上拖着一块大石头跑 → 障碍；残疾
-idea: 赛跑的人脚上用绳子拴着一块大石头，吃力地往前挪
+chain: 轮椅前横着高台阶 → 障碍；残疾
+idea: 一个坐轮椅的人停在一段高台阶前过不去，台阶前一个红叉
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [330, 360], lean: 20, face: right, mood: strain, hands: {r: [390, 310], l: [280, 320]}, feet: {l: [280, 466], r: [380, 456]}, scarf: red}
-  - {type: rope, pts: ['@p.foot_l', [220, 460], [160, 450]], thick: 4}
-  - {type: stone, at: [130, 440], r: 34}
-  - {type: flag, at: [520, 330], scale: 0.7}
-  - {type: drops, pts: [[290, 220]], scale: 0.2}
+  - {type: b98_wheelchair, at: [200, 400], scale: 1.4}
+  - {type: person, hip: [196, 370], face: right, mood: sad, hands: {l: [240, 370], r: [250, 372]}, feet: {l: [270, 440], r: [280, 436]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: stairs, at: [460, 400], n: 4, step: [50, 36]}
+  - {type: b96_cross_x, at: [340, 300], scale: 0.6}

@@ -1,10 +1,10 @@
 id: keen
 kind: word
-chain: 鼻子灵，远处的食物都闻得到 → 热衷的；敏锐的
-idea: 熊仰起头嗅，长长的气味虚线一路连到远处一罐蜂蜜
+chain: 狗鼻子特别灵 → 远处的骨头都闻得到 → 敏锐的；热衷的
+idea: 狗仰着鼻子嗅，一条长长的气味虚线从远处的骨头一路飘到它鼻尖
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: profile_head, at: [160, 300], scale: 1.0}
-  - {type: nose_breath, at: [250, 300], scale: 1.0, col: red}
-  - {type: dashes, pts: [[260, 300], [360, 260], [440, 320], [480, 380]], w: 3, head: 14, col: red}
-  - {type: pot, at: [490, 420], scale: 0.7}
+  - {type: b98_dog, at: [150, 400], scale: 1.6}
+  - {type: bone, at: [500, 440], scale: 0.6}
+  - {type: dashes, pts: [[490, 420], [420, 330], [340, 370], [270, 320], [230, 340]], w: 4, head: 14, col: red}
+  - {type: effort, at: [215, 345], r: 30, angles: [-60, -20, 20], len: 12}

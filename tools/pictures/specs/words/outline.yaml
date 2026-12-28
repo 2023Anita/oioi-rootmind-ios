@@ -1,13 +1,15 @@
 id: outline
 kind: word
 chain: 只勾出轮廓和要点 → 轮廓；大纲
-idea: 一张纸上用虚线勾着一个房子的外框，旁边三条要点线
+idea: 左边纸上用虚线勾出一棵树的轮廓，笔尖还在画；右边纸上三条短要点
 items:
-  - {type: paper, at: [300, 300], scale: 3.2, lines: 0}
-  - {type: dashes, pts: [[150, 340], [150, 220], [230, 160], [310, 220], [310, 340], [150, 340]], w: 3, col: red}
-  - {type: ball, at: [370, 200], r: 8, col: ink}
-  - {type: line, pts: [[390, 200], [450, 200]], w: 4}
-  - {type: ball, at: [370, 260], r: 8, col: ink}
-  - {type: line, pts: [[390, 260], [440, 260]], w: 4}
-  - {type: ball, at: [370, 320], r: 8, col: ink}
-  - {type: line, pts: [[390, 320], [455, 320]], w: 4}
+  - {type: paper, at: [190, 300], scale: 2.4, lines: false}
+  - {type: dashes, pts: [[190, 400], [190, 330], [150, 320], [130, 270], [160, 220], [210, 210], [245, 250], [240, 300], [205, 325], [190, 330]], w: 3, gap: 9}
+  - {type: pen, at: [262, 290], scale: 1.0, ang: 30}
+  - {type: paper, at: [450, 300], scale: 1.6, lines: false}
+  - {type: ball, at: [415, 250], r: 7, col: red}
+  - {type: line, pts: [[430, 250], [490, 250]], w: 3}
+  - {type: ball, at: [415, 300], r: 7, col: red}
+  - {type: line, pts: [[430, 300], [480, 300]], w: 3}
+  - {type: ball, at: [415, 350], r: 7, col: red}
+  - {type: line, pts: [[430, 350], [490, 350]], w: 3}

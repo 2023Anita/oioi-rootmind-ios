@@ -1,14 +1,14 @@
 id: subsidy
 kind: word
 root: sed
-chain: 坐在下面撑着 → 补贴
-idea: 人吃力地挑着担子，下面一只手托着一摞钱币帮他往上撑
+chain: 公家出钱垫一部分 → 买得起太阳能板 → 补贴
+idea: 屋主买太阳能板，价钱袋太大；政府大楼伸来一只大手往价签上垫了一摞钱
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 40]]}
-  - {type: person, name: p, hip: [260, 364], face: right, mood: strain, feet: {l: [242.0, 466], r: [278.0, 466]}, hands: {l: [220, 250], r: [300, 250]}, scarf: red}
-  - {type: line, pts: [[150, 250], [370, 250]], w: 8, col: gold}
-  - {type: sack, at: [160, 280], scale: 0.7}
-  - {type: sack, at: [360, 280], scale: 0.7}
-  - {type: hand, at: [460, 410], ang: 0}
-  - {type: coin, at: [460, 330], scale: 0.5, stack: 3}
-  - {type: bold_arrow, pts: [[520, 300], [520, 180]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 50], [430, 60]]}
+  - {type: temple, at: [130, 150], scale: 0.7}
+  - {type: b108_solar, at: [430, 390], scale: 1.3}
+  - {type: person, name: p, hip: [250, 370], face: right, mood: happy, hands: {r: [330, 360], l: [230, 400]}, feet: {l: [230, 466], r: [270, 466]}, scarf: red}
+  - {type: coin, at: [320, 330], scale: 0.5, stack: 2}
+  - {type: hand, at: [300, 230], scale: 1.0, ang: 150, sleeve: true}
+  - {type: coin, at: [320, 270], scale: 0.6, stack: 3}
+  - {type: dashes, pts: [[180, 200], [240, 200], [290, 220]], w: 3, col: red, head: 14}

@@ -1,8 +1,8 @@
 id: needle
 kind: word
-chain: 很细很尖的针 → 针
-idea: 护士手里拿着一支细针头的注射器，旁边缝衣针带着红线
+chain: 细细尖尖、尾巴穿着线 → 针
+idea: 一根放大的缝衣针斜放，针眼穿着红线，旁边一个线轴
 items:
-  - {type: b96_syringe, at: [280, 260], scale: 2.4, ang: -20}
-  - {type: hand, at: [150, 330], scale: 0.9, ang: 70}
-  - {type: b96_needle, at: [350, 450], scale: 1.6}
+  - {type: b96_needle, at: [300, 280], scale: 3.0, ang: -30}
+  - {type: thread, pts: [[440, 200], [500, 260], [470, 330], [520, 420]], col: red}
+  - {type: spool, at: [150, 430], scale: 0.9}

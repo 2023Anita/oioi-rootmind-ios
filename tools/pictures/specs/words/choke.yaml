@@ -1,11 +1,11 @@
 id: choke
 kind: word
-chain: 小东西卡在喉咙里 → 噎住；窒息
-idea: 侧脸张嘴，喉咙里卡着一颗小球，手抓着脖子，旁边红叉
+chain: 小东西卡在喉咙里 → 喘不上气 → 噎住；窒息
+idea: 人双手掐住自己的喉咙，脖子里卡着一颗红糖果，满脸惊慌，汗珠
 items:
-  - {type: profile_head, at: [260, 270], scale: 1.4}
-  - {type: ball, at: [330, 360], r: 14, col: red}
-  - {type: hand, at: [300, 470], scale: 0.7, ang: 20}
-  - {type: effort, at: [330, 360], r: 30, angles: [-30, 0, 30], len: 14}
-  - {type: line, pts: [[456, 176], [504, 224]], w: 6, col: red}
-  - {type: line, pts: [[504, 176], [456, 224]], w: 6, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: surprise, hands: {l: [288, 286], r: [312, 286]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: ball, at: [300, 280], r: 10, col: red}
+  - {type: effort, at: [300, 160], r: 60, angles: [-160, -130, -50, -20], len: 18}
+  - {type: drops, pts: [[350, 120]], scale: 0.3}
+  - {type: b98_pill, at: [450, 450], scale: 0.6}

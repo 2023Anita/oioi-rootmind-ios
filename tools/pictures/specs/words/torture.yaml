@@ -1,12 +1,16 @@
 id: torture
 kind: word
 root: tort
-chain: 把身体拧来扭去 → 折磨
-idea: 一条毛巾被两只手死死拧成麻花，挤出一滴滴水
+chain: 绑在椅子上被灯照着逼问 → 折磨
+idea: 一个人被绳子绑在椅子上，刺眼台灯照脸，满头大汗；审问的人拍着认罪纸
 items:
-  - {type: rope, pts: [[150, 300], [220, 270], [300, 320], [380, 280], [450, 300]], thick: 34, twist: 8, col: sky}
-  - {type: fist, at: [120, 300], scale: 1.2}
-  - {type: fist, at: [480, 300], scale: 1.2, flip: true}
-  - {type: arrow, pts: [[110, 200], [80, 240], [90, 290]], col: red, w: 5}
-  - {type: arrow, pts: [[490, 400], [520, 360], [510, 310]], col: red, w: 5}
-  - {type: drops, pts: [[260, 370], [320, 390], [370, 360]], scale: 0.3}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 60], [450, 40]]}
+  - {type: chair, at: [190, 410], scale: 1.1}
+  - {type: person, name: p, hip: [196, 380], face: right, mood: sad, hands: {r: [200, 400], l: [190, 404]}, feet: {l: [260, 466], r: [276, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: rope, pts: [[160, 330], [240, 340]], thick: 6}
+  - {type: rope, pts: [[160, 380], [240, 380]], thick: 6}
+  - {type: drops, pts: [[170, 260], [240, 255], [250, 285]], scale: 0.25}
+  - {type: b98_spotlight, at: [380, 200], to: [210, 280], spread: 50}
+  - {type: line, pts: [[380, 200], [400, 400]], w: 5}
+  - {type: person, name: q, hip: [470, 360], face: left, mood: angry, hands: {l: [400, 330], r: [490, 400]}, feet: {l: [450, 466], r: [490, 466]}, hat: ink}
+  - {type: paper, at: [385, 320], scale: 0.4, lines: 4}

@@ -1,14 +1,16 @@
 id: community
 kind: word
 root: mun
-chain: 共同担责的人们 → 住在一起 → 社区；群落
-idea: 几座房子围在一起，三个人一起扛着一根木头
+chain: 共同担责的人们 → 住在一起、互帮互助 → 社区
+idea: 几户人家的房子围着一口公用水井和一棵大树，邻居们在中间一起浇花聊天
 items:
-  - {type: house, at: [100, 420], scale: 0.8}
-  - {type: house, at: [300, 330], scale: 0.8}
-  - {type: house, at: [500, 420], scale: 0.8}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: a, hip: [200, 385], face: right, mood: strain, scale: 0.8, hands: {r: [230, 330]}, feet: {l: [182, 466], r: [218, 466]}}
-  - {type: person, name: p, hip: [300, 385], face: right, mood: strain, scale: 0.8, hands: {r: [330, 330]}, feet: {l: [282, 466], r: [318, 466]}, scarf: red}
-  - {type: person, name: b, hip: [400, 385], face: right, mood: strain, scale: 0.8, hands: {r: [430, 330]}, feet: {l: [382, 466], r: [418, 466]}}
-  - {type: log, at: [320, 320], scale: 1.6}
+  - {type: house, at: [100, 380], scale: 0.9}
+  - {type: house, at: [500, 380], scale: 0.9}
+  - {type: house, at: [220, 300], scale: 0.7}
+  - {type: house, at: [390, 300], scale: 0.7}
+  - {type: tree, at: [300, 250], scale: 0.7}
+  - {type: well, at: [300, 420], scale: 0.7}
+  - {type: person, name: a, hip: [200, 380], face: right, mood: happy, scale: 0.75, hands: {r: [250, 350]}, feet: {l: [185, 466], r: [215, 466]}, scarf: red}
+  - {type: person, name: b, hip: [400, 380], face: left, mood: happy, scale: 0.75, hands: {l: [350, 350]}, feet: {l: [385, 466], r: [415, 466]}}
+  - {type: person, name: c, hip: [480, 410], face: left, mood: happy, scale: 0.55, feet: {l: [470, 466], r: [490, 466]}}

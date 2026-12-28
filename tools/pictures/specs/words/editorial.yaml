@@ -1,9 +1,11 @@
 id: editorial
 kind: word
 root: don
-chain: 编辑写的 → 社论；编辑的
-idea: 一张报纸上一栏文字被红框框出，旁边一支笔
+chain: 报纸上代表报社发声的那一篇 → 社论
+idea: 一张大报纸，其中一栏被染红，从这一栏伸出一个喇叭向外喊话，喊向一片公园
 items:
-  - {type: paper, at: [270, 300], scale: 3.4, lines: 8}
-  - {type: line, pts: [[180, 180], [360, 180], [360, 420], [180, 420], [180, 180]], w: 5, col: red}
-  - {type: pen, at: [470, 380], scale: 0.9, ang: -30}
+  - {type: b103_newspaper, at: [220, 300], scale: 2.0}
+  - {type: megaphone, at: [410, 240], scale: 0.8}
+  - {type: sound, at: [470, 220], n: 3}
+  - {type: tree, at: [500, 420], scale: 0.6}
+  - {type: line, pts: [[300, 260], [370, 245]], col: red, w: 4}

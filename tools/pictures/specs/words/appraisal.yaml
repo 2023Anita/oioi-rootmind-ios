@@ -1,14 +1,15 @@
 id: appraisal
 kind: word
 root: preci
-chain: 给它定个价 → 仔细估量 → 评估
-idea: 人拿放大镜细看桌上的罐子，罐上挂着价签
+chain: 年底拿着评分表给员工打星 → 评估
+idea: 主管拿着记录板，在员工头顶的评分卡上打上三颗星，员工紧张地站着
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: line, pts: [[260, 380], [500, 380]], w: 7, col: ink}
-  - {type: line, pts: [[276, 382], [276, 468]], w: 5, col: ink}
-  - {type: line, pts: [[484, 382], [484, 468]], w: 5, col: ink}
-  - {type: pot, at: [380, 330], scale: 0.8, col: gold}
-  - {type: tag, at: [450, 310], scale: 0.5}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: think, lean: 14, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [290, 300], l: [150, 360]}, scarf: red}
-  - {type: magnifier, at: [310, 300], scale: 0.6, ang: -30}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: b, hip: [170, 360], face: right, mood: think, hat: ink, hands: {r: [230, 290], l: [210, 300]}, feet: {l: [145, 466], r: [195, 466]}, scarf: false}
+  - {type: paper, at: [225, 290], scale: 0.6, lines: 4}
+  - {type: person, hip: [420, 360], face: left, mood: surprise, hands: {l: [390, 420], r: [450, 420]}, feet: {l: [400, 466], r: [445, 466]}, scarf: red}
+  - {type: board, at: [420, 150], scale: 0.7}
+  - {type: star, at: [380, 125], r: 16, col: gold}
+  - {type: star, at: [420, 125], r: 16, col: gold}
+  - {type: star, at: [460, 125], r: 16, col: paper}
+  - {type: dashes, pts: [[250, 260], [340, 170]], col: red, w: 4, head: true}

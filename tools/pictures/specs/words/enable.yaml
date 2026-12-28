@@ -1,11 +1,12 @@
 id: enable
 kind: word
-chain: 给你一样东西让你能做 → 使能够
-idea: 卫星在天上发信号，海上的船就知道了自己的位置
+chain: 门口修了一道坡 → 坐轮椅的人也能进门了 → 使能够
+idea: 台阶旁新修了一条坡道，坐轮椅的人顺着坡道往上进门，红箭头沿坡道向上
 items:
-  - {type: wash, pts: [[66, 400], [534, 400], [534, 500], [66, 500]], col: sky, opacity: 0.35}
-  - {type: poly, pts: [[120, 120], [180, 120], [180, 160], [120, 160]], fill: gold}
-  - {type: line, pts: [[80, 140], [220, 140]], w: 4}
-  - {type: sound, at: [150, 170], ang: 60, span: 40, n: 3, r0: 20, step: 24}
-  - {type: boat, at: [400, 380], scale: 1.2}
-  - {type: pin, at: [400, 250], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[380, 470], [380, 330], [560, 330], [560, 470]], fill: gold}
+  - {type: door, at: [440, 160], size: [90, 170], open: 0.6}
+  - {type: poly, pts: [[120, 470], [380, 330], [380, 470]], fill: sky, opacity: 0.4}
+  - {type: b98_wheelchair, at: [250, 380], scale: 1.0, ang: -28}
+  - {type: person, name: p, hip: [250, 345], lean: -10, face: right, mood: happy, scale: 0.75, hands: {r: [280, 350], l: [270, 355]}, feet: {l: [290, 400], r: [295, 395]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: bold_arrow, pts: [[160, 300], [260, 250], [360, 200]], width: 16, col: red}

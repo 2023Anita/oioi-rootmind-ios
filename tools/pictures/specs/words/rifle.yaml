@@ -1,11 +1,8 @@
 id: rifle
 kind: word
 chain: 端起长枪瞄准远处靶心 → 步枪；翻找
-idea: 人趴地端着一支长枪，瞄准远处的靶子
+idea: 一支长长的步枪横在画面中，虚线从枪口飞向右上角的靶心
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [160, 430], lean: 80, face: right, mood: calm, scale: 0.9, hands: {r: [250, 400], l: [230, 410]}, feet: {l: [60, 460], r: [70, 455]}, scarf: red}
-  - {type: line, pts: [[200, 410], [340, 395]], w: 9}
-  - {type: line, pts: [[180, 418], [210, 420]], w: 14, col: gold}
-  - {type: target, at: [480, 300], scale: 1.2}
-  - {type: dashes, pts: [[350, 390], [460, 310]], w: 2, col: red}
+  - {type: b107_rifle, at: [240, 360], scale: 1.6, ang: -8}
+  - {type: target, at: [480, 160], scale: 1.0}
+  - {type: dashes, pts: [[440, 330], [470, 230]], w: 3, head: 14, col: red}

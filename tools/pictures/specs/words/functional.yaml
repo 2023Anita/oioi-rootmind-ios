@@ -1,10 +1,11 @@
 id: functional
 kind: word
-chain: 齿轮一转灯就亮 → 东西真能用 → 功能的；实用的
-idea: 两个咬合的齿轮带着电线，另一头的灯泡亮了
+chain: 伞真能挡住雨 → 东西管用 → 功能的；实用的
+idea: 大雨中一个人撑着伞，伞下干干的，雨滴都被弹开，伞旁一个绿色对勾
 items:
-  - {type: gear, at: [200, 330], scale: 1.6}
-  - {type: gear, at: [315, 250], scale: 1.0}
-  - {type: orbit, at: [200, 330], rx: 110, ry: 110, a0: 200, a1: 300}
-  - {type: line, pts: [[330, 300], [400, 360], [460, 300], [460, 240]], w: 4}
-  - {type: bulb, at: [460, 170], scale: 1.0, true: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [300, 90], scale: 1.8, dark: true, rain: true}
+  - {type: drops, pts: [[100, 200], [160, 260], [480, 220], [520, 300], [80, 330], [530, 380]], scale: 0.3}
+  - {type: umbrella, at: [300, 230], scale: 1.4}
+  - {type: person, hip: [300, 358], face: right, mood: happy, hands: {r: [304, 290], l: [270, 410]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
+  - {type: b96_check, at: [470, 160], scale: 0.7}

@@ -1,14 +1,16 @@
 id: company
 kind: word
 root: pan
-chain: 一起吃面包的人 → 伙伴 → 公司；陪伴
-idea: 几个人围着桌子分一块面包
+chain: 一起吃面包的人 → 一起做事的人 → 公司；陪伴
+idea: 一栋有很多窗户的办公楼，门口员工们提着公文包走进去，楼顶一面小旗
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 150]]}
-  - {type: person, name: a, hip: [170, 364], face: right, mood: happy, hands: {r: [250, 370]}, feet: {l: [148, 466], r: [192, 466]}}
-  - {type: person, name: p, hip: [300, 364], face: front, mood: happy, hands: {l: [270, 370], r: [330, 370]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
-  - {type: person, name: b, hip: [430, 364], face: left, mood: happy, hands: {l: [350, 370]}, feet: {l: [408, 466], r: [452, 466]}}
-  - {type: poly, pts: [[200, 390], [400, 390], [400, 402], [200, 402]], fill: gold}
-  - {type: line, pts: [[220, 402], [220, 466]], w: 4}
-  - {type: line, pts: [[380, 402], [380, 466]], w: 4}
-  - {type: bread, at: [300, 370], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [300, 120], size: [200, 346], depth: 20}
+  - {type: blocks, at: [320, 440], size: [36, 36], cells: [[0, 0], [2, 0], [4, 0], [0, 2], [2, 2], [4, 2], [0, 4], [2, 4], [4, 4], [0, 6], [2, 6], [4, 6]], cols: [sky]}
+  - {type: door, at: [370, 400], size: [60, 66], open: 0.5}
+  - {type: flag, at: [400, 60], scale: 0.5}
+  - {type: person, name: a, hip: [160, 370], face: right, mood: happy, scale: 0.8, hands: {r: [200, 400]}, feet: {l: [145, 466], r: [175, 466]}, scarf: red}
+  - {type: b98_suitcase, at: [205, 420], scale: 0.3}
+  - {type: person, name: b, hip: [80, 380], face: right, mood: calm, scale: 0.75, hands: {r: [115, 410]}, feet: {l: [65, 466], r: [95, 466]}}
+  - {type: b98_suitcase, at: [120, 428], scale: 0.28}
+  - {type: bread, at: [520, 150], scale: 0.5}

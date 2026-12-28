@@ -1,11 +1,21 @@
 id: equip
 kind: word
 root: equip
-chain: 装备 → 给人配齐工具 → 装备
-idea: 一个人头戴头盔、手拿铁锹，另一只手正把背包挎上肩
+chain: 给每张课桌配上一台电脑 → 装备
+idea: 一排空课桌，一只大手正把笔记本电脑一台台放上去，已放好的桌前孩子很开心
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: person, name: p, hip: [300, 360], face: right, mood: happy, hands: {l: [250, 380], r: [370, 330]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
-  - {type: helmet, at: '@p.head+[2,-14]', scale: 0.55}
-  - {type: shovel, at: '@p.hand_r+[6,20]', scale: 1.2}
-  - {type: sack, at: [250, 300], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[60, 380], [200, 380], [200, 392], [60, 392]], fill: gold}
+  - {type: poly, pts: [[240, 380], [380, 380], [380, 392], [240, 392]], fill: gold}
+  - {type: poly, pts: [[420, 380], [560, 380], [560, 392], [420, 392]], fill: gold}
+  - {type: line, pts: [[70, 392], [70, 466]]}
+  - {type: line, pts: [[190, 392], [190, 466]]}
+  - {type: line, pts: [[250, 392], [250, 466]]}
+  - {type: line, pts: [[370, 392], [370, 466]]}
+  - {type: line, pts: [[430, 392], [430, 466]]}
+  - {type: line, pts: [[550, 392], [550, 466]]}
+  - {type: b98_laptop, at: [130, 360], scale: 0.6}
+  - {type: b98_laptop, at: [310, 360], scale: 0.6}
+  - {type: b98_laptop, at: [490, 230], scale: 0.6}
+  - {type: hand, at: [520, 170], scale: 0.8, ang: -150, curl: 0.5}
+  - {type: bold_arrow, pts: [[460, 260], [480, 320]], width: 12, col: red}

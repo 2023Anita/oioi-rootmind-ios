@@ -1,15 +1,16 @@
 id: theme
 kind: word
 root: thes
-chain: 放到中间来讲的东西 → 主题
-idea: 桌子正中放着一颗大球，周围小东西都围着它
+chain: 每一页都绕着同一样东西 → 主题
+idea: 一本书翻开的几页上都画着同一颗红心，一条红线把它们串起来指向中间的大红心
 items:
-  - {type: ground, y: 470, x: [80, 520], shadows: []}
-  - {type: line, pts: [[100, 400], [500, 400]], w: 7}
-  - {type: line, pts: [[120, 402], [120, 466]], w: 5}
-  - {type: line, pts: [[480, 402], [480, 466]], w: 5}
-  - {type: ball, at: [300, 340], r: 50, col: red}
-  - {type: ball, at: [180, 375], r: 18, col: gold}
-  - {type: ball, at: [420, 375], r: 18, col: gold}
-  - {type: hand, at: [300, 170], ang: 180}
-  - {type: dashes, pts: [[300, 220], [300, 280]], w: 3, head: 12, col: red}
+  - {type: paper, at: [120, 340], scale: 1.0, ang: -12}
+  - {type: paper, at: [300, 360], scale: 1.0}
+  - {type: paper, at: [480, 340], scale: 1.0, ang: 12}
+  - {type: heart, at: [120, 340], r: 22}
+  - {type: heart, at: [300, 360], r: 22}
+  - {type: heart, at: [480, 340], r: 22}
+  - {type: heart, at: [300, 140], r: 48}
+  - {type: dashes, pts: [[120, 300], [200, 200], [255, 160]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[300, 310], [300, 200]], w: 3, col: red, head: 14}
+  - {type: dashes, pts: [[480, 300], [400, 200], [345, 160]], w: 3, col: red, head: 14}

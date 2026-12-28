@@ -1,11 +1,16 @@
 id: intervention
 kind: word
 root: ven
-chain: 来到中间插一手 → 干预
-idea: 两个人要打起来，第三个人走到中间伸手把他们隔开
+chain: 来到中间插一手 → 挡住一路倒下的牌 → 干预
+idea: 一排多米诺骨牌一张张倒下，一只手插到中间挡住，后面的牌都还站着
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40], [300, 40], [460, 40]]}
-  - {type: person, name: a, hip: [140, 356], face: right, mood: angry, hands: {r: [210, 280]}, feet: {l: [118, 466], r: [162, 466]}}
-  - {type: person, name: b, hip: [460, 356], face: left, mood: angry, hands: {l: [390, 280]}, feet: {l: [438, 466], r: [482, 466]}}
-  - {type: person, name: c, hip: [300, 356], face: front, mood: calm, hands: {l: [230, 300], r: [370, 300]}, feet: {l: [278, 466], r: [322, 466]}, bend: {l_arm: 1, r_arm: -1}, scarf: red}
-  - {type: bold_arrow, pts: [[300, 110], [300, 170]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: domino, at: [80, 452], scale: 0.7, ang: 70}
+  - {type: domino, at: [140, 440], scale: 0.7, ang: 55}
+  - {type: domino, at: [200, 426], scale: 0.7, ang: 35}
+  - {type: domino, at: [370, 420], scale: 0.7}
+  - {type: domino, at: [440, 420], scale: 0.7}
+  - {type: domino, at: [510, 420], scale: 0.7}
+  - {type: hand, at: [290, 380], scale: 1.2, ang: 0, sleeve: true}
+  - {type: b96_check, at: [440, 280], scale: 0.7}
+  - {type: motion, at: [110, 380], ang: 160, n: 3, len: 30, gap: 14}

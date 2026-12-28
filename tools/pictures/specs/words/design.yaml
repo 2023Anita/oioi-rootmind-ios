@@ -1,11 +1,15 @@
 id: design
 kind: word
 root: sign
-chain: 画出标记 → 先画好样子 → 设计
-idea: 人拿尺子在板上画出房子的线条图
+chain: 先在纸上画出桥的样子 → 再照图去造 → 设计
+idea: 人俯身在大图纸上用尺子画一座桥的线稿，远处是照图建好的桥
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: easel, at: [380, 360], scale: 1.5, picture: false}
-  - {type: line, pts: [[330, 380], [330, 320], [380, 290], [430, 320], [430, 380], [330, 380]], w: 4, smooth: false}
-  - {type: person, name: p, hip: [170, 364], face: right, mood: think, feet: {l: [152.0, 466], r: [188.0, 466]}, hands: {r: [300, 250]}, scarf: red}
-  - {type: ruler, at: [300, 240], scale: 0.5, ang: -30}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[170, 380], [460, 380], [500, 420], [140, 420]], fill: paper}
+  - {type: line, pts: [[210, 405], [260, 390], [310, 385], [360, 390], [420, 405]], w: 3}
+  - {type: line, pts: [[200, 408], [440, 408]], w: 3}
+  - {type: ruler, at: [330, 398], scale: 0.6, ang: 5}
+  - {type: person, name: p, hip: [110, 350], lean: 30, face: right, mood: think, hands: {r: [230, 390], l: [190, 395]}, feet: {l: [80, 466], r: [140, 466]}, scarf: red}
+  - {type: pen, at: [232, 360], scale: 0.5, ang: 20}
+  - {type: bridge, at: [420, 200], scale: 0.9}
+  - {type: dashes, pts: [[330, 370], [380, 260]], w: 3, head: 12}

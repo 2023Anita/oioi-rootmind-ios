@@ -1,11 +1,13 @@
 id: saturated
 kind: word
 root: sat
-chain: 装够了 → 一点也吸不进 → 饱和的；浸透的
-idea: 海绵泡得鼓鼓的，水还在往下滴，再倒的水都流走了
+chain: 盐一勺勺加 → 再也化不开、沉在杯底 → 饱和的
+idea: 一只装水的玻璃杯，勺子还在往里撒盐，杯底已堆起一层化不开的白盐粒
 items:
-  - {type: ground, y: 430, x: [40, 560], shadows: []}
-  - {type: sponge, at: [300, 330], scale: 2.0}
-  - {type: drops, at: [0, 0], pts: [[230, 420], [300, 440], [370, 420], [260, 470], [340, 470]], scale: 0.3}
-  - {type: jug, at: [300, 130], scale: 0.8, ang: 120, level: 0.5}
-  - {type: dashes, pts: [[270, 190], [180, 290]], w: 3, col: sky, head: 14}
+  - {type: b97_glass, at: [300, 360], scale: 2.4, level: 0.8}
+  - {type: drops, pts: [[250, 470], [270, 465], [290, 472], [310, 466], [330, 471], [350, 467], [280, 455], [320, 456], [300, 446]], col: paper, scale: 0.3}
+  - {type: line, pts: [[330, 140], [430, 90]], w: 7}
+  - {type: ringshape, at: [320, 146], r: 16, fill: paper}
+  - {type: drops, pts: [[310, 180], [300, 210], [316, 240]], col: paper, scale: 0.25}
+  - {type: b96_cross_x, at: [460, 420], scale: 0.5}
+  - {type: dashes, pts: [[420, 440], [360, 460]], w: 3, col: red}

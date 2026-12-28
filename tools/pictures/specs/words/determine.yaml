@@ -1,12 +1,15 @@
 id: determine
 kind: word
 root: termin
-chain: 把界限完全划定 → 定下来 → 决定；确定
-idea: 人把界桩一锤钉进地里，红线从此分出两边
+chain: 两条路划掉一条 → 盖章定下另一条 → 决定；确定
+idea: 脚下分出两条路，左路打红叉，红围巾的人在右路的牌子上重重盖章打钩
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: dashes, pts: [[340, 200], [340, 520]], w: 3.4, col: red, head: 0}
-  - {type: stake, at: [340, 400], scale: 1.4}
-  - {type: person, name: p, hip: [220, 356], face: right, mood: strain, hands: {r: [320, 260], l: [310, 270]}, feet: {l: [198, 466], r: [242, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: hammer, at: [330, 250], scale: 0.8, ang: -30}
-  - {type: effort, at: [340, 340], r: 30, angles: [-160, -20], len: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: dashes, pts: [[300, 466], [220, 350], [120, 230]], w: 4}
+  - {type: dashes, pts: [[340, 466], [420, 350], [480, 260]], w: 4, col: red}
+  - {type: b96_cross_x, at: [120, 170], scale: 0.6}
+  - {type: signpost, at: [470, 330], scale: 0.9}
+  - {type: b96_check, at: [500, 160], scale: 0.7}
+  - {type: person, name: p, hip: [330, 370], face: right, mood: angry, hands: {r: [430, 280], l: [300, 390]}, feet: {l: [300, 466], r: [360, 466]}, scarf: red}
+  - {type: stamp, at: [440, 250], scale: 0.6}
+  - {type: effort, at: [450, 290], r: 30, angles: [0, 40, -40], len: 14, col: red}

@@ -1,12 +1,15 @@
 id: deter
 kind: word
 root: terror
-chain: 吓得离开 → 不敢靠近 → 阻止；威慑
-idea: 狼看见篱笆后的稻草人和大火把，掉头跑开
+chain: 田里立起吓人的稻草人 → 鸟吓得不敢落下 → 阻止；威慑
+idea: 麦田中央站着张开双臂、戴帽子的稻草人，几只鸟惊得掉头飞走，红色掉头箭头
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: fence, at: [170, 430], scale: 1.2, n: 5}
-  - {type: fire, at: [250, 380], scale: 0.8}
-  - {type: wolf, at: [450, 430], scale: 1.0, flip: true}
-  - {type: motion, at: [540, 420], ang: 0, n: 3, len: 24, gap: 12}
-  - {type: effort, at: [400, 380], r: 30, angles: [-150, -120, -90], len: 12, col: red}
+  - {type: grass, at: [50, 470], n: 13, gap: 40, h: 50, ear: true}
+  - {type: stake, at: [300, 420], scale: 1.0}
+  - {type: person, name: s, hip: [300, 330], face: front, mood: angry, hat: gold, hands: {l: [180, 230], r: [420, 230]}, feet: {l: [295, 430], r: [305, 430]}}
+  - {type: line, pts: [[170, 230], [430, 230]], w: 6, col: gold}
+  - {type: b98_pigeon, at: [470, 120], scale: 0.7}
+  - {type: b98_pigeon, at: [520, 190], scale: 0.6}
+  - {type: bold_arrow, pts: [[440, 280], [500, 260], [510, 220], [480, 180]], width: 14, col: red}
+  - {type: effort, at: [300, 170], r: 50, angles: [-150, -90, -30], len: 14, col: red}

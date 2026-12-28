@@ -1,13 +1,19 @@
 id: electorate
 kind: word
 root: lect
-chain: 挑选的人们 → 有权投票的全体 → 全体选民
-idea: 一大群人每人手里举着一张选票
+chain: 每个手握选票的人加在一起 → 全体选民
+idea: 五个人并排站着、各自高举一张选票，一个大红括号把他们全括进来，前方一个投票箱
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: crowd, at: [300, 420], scale: 2.4, n: 6, rows: 2}
-  - {type: paper, at: [130, 230], scale: 0.4, lines: 1}
-  - {type: paper, at: [230, 210], scale: 0.4, lines: 1}
-  - {type: paper, at: [330, 220], scale: 0.4, lines: 1}
-  - {type: paper, at: [430, 210], scale: 0.4, lines: 1}
-  - {type: ballot, at: [500, 160], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [90, 380], face: front, scale: 0.75, mood: happy, hands: {r: [120, 270], l: [70, 390]}, feet: {l: [75, 466], r: [105, 466]}}
+  - {type: person, name: b, hip: [180, 380], face: front, scale: 0.75, mood: happy, dress: sage, hair: long, hands: {r: [210, 270], l: [160, 390]}, feet: {l: [165, 466], r: [195, 466]}}
+  - {type: person, name: c, hip: [270, 380], face: front, scale: 0.75, mood: happy, hands: {r: [300, 270], l: [250, 390]}, feet: {l: [255, 466], r: [285, 466]}, scarf: red}
+  - {type: person, name: d, hip: [360, 380], face: front, scale: 0.75, mood: happy, dress: sky, hair: bun, hands: {r: [390, 270], l: [340, 390]}, feet: {l: [345, 466], r: [375, 466]}}
+  - {type: person, name: e, hip: [450, 380], face: front, scale: 0.75, mood: happy, beard: true, hands: {r: [480, 270], l: [430, 390]}, feet: {l: [435, 466], r: [465, 466]}}
+  - {type: paper, at: [122, 250], scale: 0.3, lines: 1}
+  - {type: paper, at: [212, 250], scale: 0.3, lines: 1}
+  - {type: paper, at: [302, 250], scale: 0.3, lines: 1}
+  - {type: paper, at: [392, 250], scale: 0.3, lines: 1}
+  - {type: paper, at: [482, 250], scale: 0.3, lines: 1}
+  - {type: line, pts: [[60, 200], [60, 180], [510, 180], [510, 200]], col: red, w: 5}
+  - {type: ballot, at: [300, 100], scale: 0.6}

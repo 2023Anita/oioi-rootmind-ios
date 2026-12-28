@@ -1,13 +1,13 @@
 id: specialist
 kind: word
 root: spect
-chain: 专看某一类的人 → 专家；专科医生
-idea: 医生拿放大镜专门检查病人的一只耳朵
+chain: 普通医生转给 → 只专看心脏的医生 → 专家；专科医生
+idea: 左边全科医生指路，红箭头到右边专科医生，他抱着一个大心脏模型、拿着放大镜
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: chair, at: [400, 420], scale: 1.0, flip: true}
-  - {type: person, name: b, hip: [394, 410], face: left, mood: calm, feet: {l: [336, 466], r: [320, 466]}, bend: {l_leg: -1, r_leg: -1}}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: think, lean: 10, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [320, 250]}, scarf: red}
-  - {type: magnifier, at: [340, 240], scale: 0.7, ang: -20}
-  - {type: ear, at: [430, 140], scale: 0.6}
-  - {type: dashes, pts: [[360, 230], [420, 160]], w: 3, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [110, 360], face: right, mood: calm, scale: 0.85, hands: {r: [180, 300], l: [80, 380]}, feet: {l: [95, 466], r: [130, 466]}}
+  - {type: person, name: pt, hip: [230, 380], face: right, mood: sad, scale: 0.75, hands: {r: [260, 360], l: [215, 340]}, feet: {l: [215, 466], r: [245, 466]}}
+  - {type: bold_arrow, pts: [[180, 200], [270, 170], [340, 200]], width: 16, col: red}
+  - {type: person, name: s, hip: [450, 350], face: left, mood: happy, hands: {l: [395, 290], r: [470, 290]}, feet: {l: [430, 466], r: [470, 466]}, scarf: red}
+  - {type: heart_organ, at: [430, 270], scale: 1.1}
+  - {type: magnifier, at: [500, 200], scale: 0.7}

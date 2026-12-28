@@ -1,10 +1,13 @@
 id: behalf
 kind: word
-chain: 站出来替大家说话 → 代表；利益
-idea: 一人站在前面开口发言，身后一群受灾的人，箭头从人群汇到他身上
+chain: 律师站出来替受灾的一家人说话 → 代表；为了…的利益
+idea: 律师站在法官席前替身后的一家人发言，一家人身后是被水淹的房子
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: crowd, at: [150, 430], scale: 1.4}
-  - {type: person, name: p, hip: [400, 360], face: right, mood: shout, hands: {r: [470, 260], l: [370, 380]}, feet: {l: [370, 466], r: [430, 466]}, scarf: red}
-  - {type: sound, at: [470, 230], ang: -20, span: 50, n: 3}
-  - {type: bold_arrow, pts: [[150, 300], [260, 220], [360, 240]], width: 14, col: red}
+  - {type: water, y: 430, x: [40, 200], rows: 2, gap: 14}
+  - {type: house, at: [110, 440], scale: 0.6, ang: 8}
+  - {type: crowd, at: [200, 450], n: 3, rows: 1, gap: 38, scale: 0.8}
+  - {type: person, name: l, hip: [330, 360], face: right, mood: shout, hands: {r: [410, 280], l: [300, 410]}, feet: {l: [310, 466], r: [355, 466]}, scarf: red}
+  - {type: sound, at: [420, 270], ang: -10, n: 3}
+  - {type: gavel, at: [500, 300], scale: 1.0, ang: 30}
+  - {type: dashes, pts: [[230, 390], [300, 330]], col: red, w: 4, head: true}

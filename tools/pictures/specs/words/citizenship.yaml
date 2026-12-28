@@ -1,11 +1,11 @@
 id: citizenship
 kind: word
 root: civ
-chain: 公民的身份 → 公民身份
-idea: 人举着一本盖了印的小本子，身后一面旗
+chain: 城里的人 → 举手宣誓、领到护照 → 公民身份
+idea: 国旗下，人举起右手宣誓，官员递给他一本护照
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: flag, at: [440, 250], scale: 1.2}
-  - {type: person, name: p, hip: [280, 358], face: right, mood: happy, hands: {r: [340, 280]}, feet: {l: [254, 466], r: [306, 466]}, scarf: red}
-  - {type: book, at: [360, 270], scale: 0.5}
-  - {type: ball, at: [372, 262], r: 8, col: red}
+  - {type: flag, at: [300, 150], scale: 1.0}
+  - {type: person, name: p, hip: [180, 356], face: right, mood: happy, hands: {l: [150, 220], r: [250, 300]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: person, name: o, hip: [430, 356], face: left, mood: calm, hat: ink, hands: {l: [330, 300]}, feet: {l: [405, 466], r: [455, 466]}}
+  - {type: b102_passport, at: [292, 296], scale: 0.8}

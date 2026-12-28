@@ -1,11 +1,16 @@
 id: object
 kind: word
 root: ject
-chain: 扔在面前的东西 → 看得见摸得着 → 物体；目标；反对
-idea: 一个箱子被扔到人面前落地，人低头看着它
+chain: 扔在面前的东西 → 一个冰冷的小天体 → 物体；目标；反对
+idea: 太阳系最外圈的轨道上，一颗小小的冰球被放大镜圈出来
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 45], [380, 45]]}
-  - {type: person, hip: [170, 360], face: right, mood: surprise, hands: {l: [140, 400], r: [200, 400]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red, look: 30}
-  - {type: box, at: [320, 390], size: [100, 80], depth: 18, faces: {front: gold, top: gold}}
-  - {type: dashes, pts: [[520, 120], [450, 200], [380, 360]], w: 3, head: 12}
-  - {type: effort, at: [370, 470], r: 40, angles: [-160, -20], len: 14}
+  - {type: sun, at: [120, 300], scale: 0.7}
+  - {type: orbit, at: [120, 300], rx: 140, ry: 90, a0: -80, a1: 80}
+  - {type: orbit, at: [120, 300], rx: 260, ry: 170, a0: -60, a1: 60}
+  - {type: orbit, at: [120, 300], rx: 380, ry: 240, a0: -50, a1: 50}
+  - {type: ball, at: [250, 250], r: 14, col: red}
+  - {type: ball, at: [370, 230], r: 18, col: gold}
+  - {type: ball, at: [490, 300], r: 16, col: sky}
+  - {type: ringshape, at: [490, 300], r: 34}
+  - {type: bold_arrow, pts: [[540, 420], [505, 340]], width: 12, col: red}
+  - {type: star, at: [530, 260], r: 8, sparkle: true}

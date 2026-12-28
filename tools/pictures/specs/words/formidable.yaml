@@ -1,23 +1,11 @@
 id: formidable
 kind: word
-chain: 黑压压一大片军队压过来 → 强大的；令人敬畏的
-idea: 一排排头盔和长矛整齐排开，前面的小人吓得往后仰
+chain: 巨人一般的对手压过来 → 强大的；令人敬畏的
+idea: 一个比人高两倍的持盾持矛巨大战士俯视着脚下一个吓得后退的小人
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: helmet, at: [220, 260], scale: 0.6}
-  - {type: helmet, at: [290, 260], scale: 0.6}
-  - {type: helmet, at: [360, 260], scale: 0.6}
-  - {type: helmet, at: [430, 260], scale: 0.6}
-  - {type: helmet, at: [250, 330], scale: 0.6}
-  - {type: helmet, at: [320, 330], scale: 0.6}
-  - {type: helmet, at: [390, 330], scale: 0.6}
-  - {type: helmet, at: [460, 330], scale: 0.6}
-  - {type: helmet, at: [220, 400], scale: 0.6}
-  - {type: helmet, at: [290, 400], scale: 0.6}
-  - {type: helmet, at: [360, 400], scale: 0.6}
-  - {type: helmet, at: [430, 400], scale: 0.6}
-  - {type: spear, at: [262, 190], ang: -75}
-  - {type: spear, at: [332, 190], ang: -75}
-  - {type: spear, at: [402, 190], ang: -75}
-  - {type: spear, at: [472, 190], ang: -75}
-  - {type: person, name: p, hip: [100, 392], face: right, mood: surprise, lean: -15, scale: 0.7, hands: {l: [70, 340], r: [140, 330]}, feet: {l: [84.6, 466], r: [115.4, 466]}, scarf: red}
+  - {type: person, name: g, hip: [380, 272], scale: 1.7, face: left, mood: angry, hands: {l: [290, 280], r: [470, 200]}, feet: {l: [320, 466], r: [430, 466]}, hat: ink}
+  - {type: b98_shield, at: [280, 280], scale: 1.1}
+  - {type: spear, at: [480, 200], scale: 1.6, ang: -90}
+  - {type: person, hip: [110, 410], scale: 0.55, lean: -15, face: right, mood: surprise, hands: {l: [80, 380], r: [140, 380]}, feet: {l: [100, 466], r: [130, 466]}, scarf: red}
+  - {type: effort, at: [110, 330], r: 26, angles: [220, 270, 320], len: 12}

@@ -1,11 +1,16 @@
 id: bargain
 kind: word
-chain: 买家摆手往下压价 → 讨价还价；便宜货
-idea: 卖家举着价签，买家用手往下压，红箭头向下
+chain: 买家压价、小贩加价，来回讨价 → 讨价还价；便宜货
+idea: 集市摊位前，买家指着价签往下压，小贩摆手，中间两个来回的红箭头
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [170, 360], face: right, mood: think, hands: {r: [250, 240], l: [200, 340]}, feet: {l: [148.0, 466], r: [192.0, 466]}, scarf: red}
-  - {type: person, name: q, hip: [430, 360], face: left, mood: surprise, hands: {l: [350, 250], r: [460, 340]}, feet: {l: [452.0, 466], r: [408.0, 466]}, scarf: gold}
-  - {type: tag, at: [330, 240]}
-  - {type: arrow, pts: [[300, 160], [300, 230]], col: red, w: 5}
-  - {type: arrow, pts: [[360, 160], [360, 230]], col: red, w: 5}
+  - {type: line, pts: [[330, 380], [540, 380]], w: 6}
+  - {type: line, pts: [[340, 380], [340, 466]], w: 5}
+  - {type: line, pts: [[530, 380], [530, 466]], w: 5}
+  - {type: pot, at: [400, 350], scale: 0.5}
+  - {type: tag, at: [300, 170], scale: 1.3}
+  - {type: person, hip: [150, 360], face: right, mood: think, hands: {r: [240, 230], l: [120, 410]}, feet: {l: [130, 466], r: [175, 466]}, scarf: red}
+  - {type: person, hip: [460, 300], face: left, mood: shout, hat: gold, hands: {l: [380, 230], r: [500, 340]}, feet: {l: [450, 376], r: [480, 376]}, scarf: false}
+  - {type: bold_arrow, pts: [[230, 280], [360, 280]], width: 12, col: red}
+  - {type: bold_arrow, pts: [[360, 310], [230, 310]], width: 12, col: red}
+  - {type: coin, at: [190, 420], scale: 0.5}

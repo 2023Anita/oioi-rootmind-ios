@@ -1,12 +1,18 @@
 id: antique
 kind: word
 root: antiqu
-chain: 古老的东西 → 有年头的老物件 → 古董
-idea: 人拿放大镜细看展台上一只带裂纹的老陶罐
+chain: 几百年前的老桌子摆在博物馆里 → 古董
+idea: 博物馆展台上一张雕花老木桌，四周拉着围绳，旁边沙漏和回溯箭头
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: box, at: [300, 390], size: [160, 80], depth: 20}
-  - {type: pot, at: [380, 320], scale: 1.2}
-  - {type: line, pts: [[360, 290], [375, 320], [365, 345]], w: 3}
-  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [260, 300]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
-  - {type: magnifier, at: [280, 290], scale: 0.7, ang: -20}
+  - {type: box, at: [180, 300], size: [240, 40], depth: 30, faces: {front: gold, top: gold}}
+  - {type: line, pts: [[200, 340], [200, 440]], w: 7}
+  - {type: line, pts: [[400, 340], [400, 440]], w: 7}
+  - {type: line, pts: [[230, 330], [230, 420]], w: 5}
+  - {type: line, pts: [[430, 320], [430, 410]], w: 5}
+  - {type: b96_crack, at: [300, 320], scale: 0.5}
+  - {type: pillar, at: [90, 380], scale: 0.6}
+  - {type: pillar, at: [510, 380], scale: 0.6}
+  - {type: rope, pts: [[90, 330], [300, 380], [510, 330]], thick: 4, col: red}
+  - {type: hourglass, at: [300, 150], scale: 0.9}
+  - {type: bold_arrow, pts: [[380, 150], [470, 120], [460, 200]], width: 12, col: red}

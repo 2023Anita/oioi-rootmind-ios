@@ -1,9 +1,10 @@
 id: mental
 kind: word
 root: ment
-chain: 心智的 → 脑子里的 → 精神的；智力的
-idea: 侧脸里一颗大脑在发光，周围一圈小星
+chain: 心智的 → 脑子里从阴转晴 → 精神的；心理的
+idea: 大侧脸的脑袋里，一团乌云正散开，一个太阳露出来
 items:
-  - {type: profile_head, at: [300, 330], scale: 1.8}
-  - {type: brain, at: [290, 250], scale: 0.9}
-  - {type: effort, at: [290, 250], r: 80, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: profile_head, at: [280, 320], scale: 2.4}
+  - {type: cloud, at: [220, 250], scale: 0.6, dark: true}
+  - {type: sun, at: [310, 230], scale: 0.5}
+  - {type: bold_arrow, pts: [[180, 320], [260, 320]], width: 12, col: red}

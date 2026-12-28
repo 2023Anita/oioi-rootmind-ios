@@ -1,11 +1,14 @@
 id: practically
 kind: word
 root: pract
-chain: 实际做下来 → 只差一步 → 几乎；实际上
-idea: 人爬楼梯已到倒数第二级，伸手就能够到顶上的旗子
+chain: 实际做下来 → 离终点只差一点 → 几乎；实际上
+idea: 跑步的人胸口离终点红线只差一丝，前倾冲刺，两者之间一个很小的空隙
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: stairs, at: [300, 366], scale: 1.6, n: 5, step: [50, 26]}
-  - {type: flag, at: [470, 196], scale: 0.7}
-  - {type: person, name: p, hip: [376, 198], face: right, mood: strain, lean: 10, feet: {l: [358.0, 300], r: [394.0, 300]}, hands: {r: [440, 200], l: [350, 260]}, scarf: red}
-  - {type: dashes, pts: [[300, 120], [420, 150]], w: 3, col: red, head: 14}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[330, 50]]}
+  - {type: line, pts: [[440, 200], [440, 466]], w: 6}
+  - {type: line, pts: [[440, 280], [520, 300]], w: 5, col: red}
+  - {type: line, pts: [[440, 280], [400, 290]], w: 5, col: red}
+  - {type: line, pts: [[520, 200], [520, 466]], w: 6}
+  - {type: person, name: p, hip: [340, 350], lean: 30, face: right, mood: strain, hands: {r: [420, 270], l: [280, 300]}, feet: {l: [270, 440], r: [380, 466]}, scarf: red}
+  - {type: motion, at: [230, 330], ang: 180, n: 4, len: 40, gap: 16}
+  - {type: effort, at: [432, 285], r: 18, angles: [-150, 150], len: 10, col: red}

@@ -1,10 +1,16 @@
 id: delicate
 kind: word
-chain: 蝴蝶翅膀薄得一碰就坏 → 精致的；脆弱的
-idea: 一只花纹精美的蝴蝶停在花上，一根手指小心翼翼地靠近，又停住
+chain: 薄薄的高脚杯 → 一碰就碎成几片 → 脆弱的；精致的
+idea: 一只细长的薄玻璃高脚杯立在桌上，旁边一只同样的杯子倒下碎成几片，手指小心翼翼地悬在完好的杯子旁
 items:
-  - {type: flower, at: [260, 400], scale: 1.6}
-  - {type: b97_butterfly, at: [270, 250], scale: 1.8}
-  - {type: hand, at: [480, 230], scale: 0.9, ang: -90, flip: true, curl: 0.5}
-  - {type: line, pts: [[380, 200], [400, 260]], w: 5, col: red}
-  - {type: line, pts: [[400, 200], [380, 260]], w: 5, col: red}
+  - {type: poly, pts: [[40, 430], [560, 430], [560, 450], [40, 450]], fill: gold}
+  - {type: b97_glass, at: [220, 300], scale: 1.8, level: 0.3}
+  - {type: line, pts: [[220, 370], [220, 420]], w: 4}
+  - {type: line, pts: [[190, 425], [250, 425]], w: 4}
+  - {type: poly, pts: [[360, 425], [390, 400], [400, 425]], fill: sky, opacity: 0.4}
+  - {type: poly, pts: [[410, 425], [430, 390], [450, 420]], fill: sky, opacity: 0.4}
+  - {type: poly, pts: [[460, 425], [490, 410], [500, 428]], fill: sky, opacity: 0.4}
+  - {type: b96_crack, at: [440, 380], scale: 0.5}
+  - {type: effort, at: [430, 400], r: 40, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: hand, at: [120, 200], scale: 0.9, ang: 70, curl: 0.3}
+  - {type: effort, at: [180, 210], r: 20, angles: [-30, 0, 30], len: 10, col: red}

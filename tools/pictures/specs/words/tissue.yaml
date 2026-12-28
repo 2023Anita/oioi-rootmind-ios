@@ -1,9 +1,15 @@
 id: tissue
 kind: word
 root: text
-chain: 细细编织成的 → 组织；纸巾
-idea: 放大镜下的肌肉像一根根丝线交织在一起
+chain: 放大看肌肉 → 一条条纤维织在一起 → 组织；纸巾
+idea: 人鼓起手臂肌肉，放大镜指着手臂，大圆里是一排排红色肌纤维细胞
 items:
-  - {type: weave, at: [220, 300], scale: 1.8, n: 6}
-  - {type: magnifier, at: [250, 290], scale: 2.6}
-  - {type: thread, pts: [[390, 160], [470, 200], [420, 260], [500, 300]], col: red}
+  - {type: ground, y: 470, x: [40, 330], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [130, 360], face: right, mood: strain, hands: {r: [190, 230], l: [100, 400]}, feet: {l: [110, 466], r: [150, 466]}, bend: {r_arm: -1}, scarf: red}
+  - {type: magnifier, at: [235, 280], scale: 0.7, ang: 20}
+  - {type: ringshape, at: [430, 220], r: 120, k: 1.4, fill: paper, scale: 1.0}
+  - {type: line, pts: [[340, 160], [520, 160]], col: red, w: 22}
+  - {type: line, pts: [[330, 200], [530, 200]], col: red, w: 22}
+  - {type: line, pts: [[330, 240], [530, 240]], col: red, w: 22}
+  - {type: line, pts: [[340, 280], [520, 280]], col: red, w: 22}
+  - {type: dashes, pts: [[260, 250], [320, 240]], w: 3}

@@ -1,11 +1,13 @@
 id: curator
 kind: word
 root: cura
-chain: 照管藏品的人 → 策展人；馆长
-idea: 人在展厅里扶正墙上的一幅画，旁边台子上放着古罐
+chain: 照料藏品的人 → 戴手套把古铜器放进展柜 → 策展人；馆长
+idea: 戴白手套的人小心翼翼地把一件古铜鼎放进玻璃展柜，墙上挂着展品
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: easel, at: [300, 330], scale: 1.6}
-  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [230, 260]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
-  - {type: box, at: [420, 380], size: [90, 90], depth: 20}
-  - {type: pot, at: [465, 330], scale: 0.6}
+  - {type: pot, at: [400, 300], scale: 0.9}
+  - {type: b98_gem_case, at: [400, 330], scale: 1.4}
+  - {type: person, name: c, hip: [180, 356], lean: 10, face: right, mood: calm, hands: {r: [330, 300], l: [320, 320]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: hand, at: [330, 300], scale: 0.4, ang: 90, curl: 0.5, sleeve: false}
+  - {type: b102_frame, at: [110, 140], size: [110, 80], fill: paper, opacity: 0.8}
+  - {type: mountain, at: [110, 150], scale: 0.3}

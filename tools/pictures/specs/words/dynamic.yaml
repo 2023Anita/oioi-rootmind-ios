@@ -1,11 +1,12 @@
 id: dynamic
 kind: word
 root: dyn
-chain: 充满力量 → 动态的；有活力的
-idea: 人蹬地起跑，身边闪着电光和速度线
+chain: 跳着转着停不下来 → 浑身是劲 → 有活力的；动态的
+idea: 人高高跃起、四肢张开，身后有几道速度线和旋转箭头，脚下的地面也在动
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 358], lean: 35, face: right, mood: happy, hands: {r: [390, 260], l: [220, 320]}, feet: {l: [220, 460], r: [350, 430]}, scarf: red, bend: {r_leg: 1}}
-  - {type: bolt, at: [450, 180], scale: 0.8}
-  - {type: motion, at: [180, 300], ang: 180, n: 4, len: 40, gap: 14}
-  - {type: star, at: [440, 300], r: 14, col: gold}
+  - {type: person, name: p, hip: [300, 260], lean: 15, face: right, mood: happy, hands: {l: [200, 160], r: [420, 150]}, feet: {l: [220, 330], r: [380, 330]}, bend: {l_leg: 1}, scarf: red}
+  - {type: motion, at: [190, 270], ang: 200, n: 4, len: 50, gap: 16}
+  - {type: bold_arrow, pts: [[180, 400], [300, 440], [420, 400]], width: 16, col: red}
+  - {type: effort, at: [300, 150], r: 90, angles: [-150, -90, -30], len: 20, col: gold}
+  - {type: dashes, pts: [[120, 466], [200, 380], [280, 340]], w: 3}

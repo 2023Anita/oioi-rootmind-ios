@@ -1,14 +1,16 @@
 id: disturbance
 kind: word
-chain: 有人吵吵闹闹 → 鸟被惊得飞走 → 干扰；骚乱
-idea: 人举着喇叭大喊，树上鸟窝里的鸟惊慌飞起，留下鸟蛋
+chain: 人凑近大声吵 → 鸟丢下蛋惊飞 → 干扰；骚乱
+idea: 两个人在鸟巢边大声喧哗，鸟扑着翅膀飞离巢，巢里的蛋孤零零留着
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: tree, at: [420, 260], scale: 2.0}
-  - {type: bowl, at: [420, 230], scale: 0.6}
-  - {type: egg, at: [410, 215], scale: 0.2}
-  - {type: bird, at: [480, 110], scale: 0.7}
-  - {type: bird, at: [540, 160], scale: 0.5}
-  - {type: person, name: p, hip: [140, 360], face: right, mood: shout, hands: {r: [210, 280], l: [200, 290]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
-  - {type: megaphone, at: [230, 270], scale: 0.6}
-  - {type: sound, at: [280, 260], ang: 0, span: 60, n: 3}
+  - {type: tree, at: [430, 310], scale: 1.1}
+  - {type: bowl, at: [420, 250], scale: 0.6}
+  - {type: egg, at: [410, 238], scale: 0.2}
+  - {type: egg, at: [430, 238], scale: 0.2}
+  - {type: bird, at: [500, 110], scale: 0.8}
+  - {type: motion, at: [460, 150], ang: 220, n: 3, len: 24, gap: 10}
+  - {type: person, name: a, hip: [130, 360], face: right, mood: shout, hands: {r: [200, 260], l: [100, 330]}, feet: {l: [100, 466], r: [160, 466]}, scarf: red}
+  - {type: person, name: b, hip: [230, 360], face: right, mood: shout, scale: 0.9, hands: {r: [290, 270], l: [210, 340]}, feet: {l: [210, 466], r: [250, 466]}}
+  - {type: sound, at: [300, 230], n: 4}
+  - {type: line, pts: [[330, 200], [350, 180], [345, 205], [365, 190]], col: red, w: 4}

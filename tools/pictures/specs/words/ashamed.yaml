@@ -1,9 +1,12 @@
 id: ashamed
 kind: word
-chain: 做错事低头捂脸 → 羞愧的
-idea: 人低头用手遮着发红的脸，旁边被吼过的朋友
+chain: 吼了朋友之后捂着脸、低下头 → 羞愧的
+idea: 红着脸的人低头用双手捂住脸，旁边被吼的朋友难过地背过身
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 360], face: right, mood: sad, lean: 10, hands: {l: [245, 250], r: [252, 240]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red, look: 25}
-  - {type: ball, at: [250, 248], r: 10, col: red}
-  - {type: person, name: a, hip: [430, 360], face: left, mood: sad, feet: {l: [452.0, 466], r: [408.0, 466]}, scarf: gold}
+  - {type: person, name: p, hip: [230, 360], lean: 8, look: 30, face: right, mood: sad, hands: {l: [248, 250], r: [262, 255]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: wash, pts: [[238, 248], [272, 244], [276, 264], [240, 268]], col: red, opacity: 0.6}
+  - {type: drops, pts: [[200, 200], [290, 190]], scale: 0.22}
+  - {type: person, hip: [430, 360], face: right, mood: sad, hands: {l: [410, 410], r: [460, 410]}, feet: {l: [410, 466], r: [455, 466]}, scarf: false}
+  - {type: bubble, at: [380, 160], rx: 46, ry: 30, kind: thought, tail: [420, 230]}
+  - {type: bolt, at: [380, 160], scale: 0.4, col: red}

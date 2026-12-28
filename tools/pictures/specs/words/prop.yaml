@@ -1,11 +1,14 @@
 id: prop
 kind: word
-chain: 台上的椅子台灯都是道具 → 道具；支撑
-idea: 小舞台上摆着椅子和一盏台灯，演员拿起台灯
+chain: 一根木杆顶住歪墙 → 支撑物；支撑
+idea: 一面歪斜的墙快要倒，一根粗木杆斜着把它顶住
 items:
-  - {type: poly, pts: [[60, 380], [540, 380], [540, 400], [60, 400]], fill: gold}
-  - {type: curtain, at: [120, 200], scale: 0.8}
-  - {type: chair, at: [260, 330], scale: 0.8}
-  - {type: line, pts: [[420, 380], [420, 290]], w: 4}
-  - {type: poly, pts: [[395, 290], [445, 290], [430, 260], [410, 260]], fill: gold}
-  - {type: person, name: p, hip: [340, 281], face: right, mood: happy, scale: 0.9, hands: {r: [410, 300]}, feet: {l: [320.2, 376], r: [359.8, 376]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[200, 466], [280, 466], [360, 160], [290, 150]], fill: gold, opacity: 0.6}
+  - {type: line, pts: [[200, 466], [290, 150], [360, 160], [280, 466]], w: 5}
+  - {type: line, pts: [[220, 400], [300, 405]], w: 2}
+  - {type: line, pts: [[240, 330], [320, 335]], w: 2}
+  - {type: line, pts: [[260, 260], [340, 265]], w: 2}
+  - {type: line, pts: [[340, 240], [500, 466]], w: 14, col: red}
+  - {type: effort, at: [345, 240], r: 30, angles: [-60, 0, 60], len: 12}
+  - {type: person, name: p, hip: [100, 360], face: right, mood: happy, hands: {r: [160, 330], l: [70, 370]}, feet: {l: [70, 466], r: [130, 466]}, scarf: red}

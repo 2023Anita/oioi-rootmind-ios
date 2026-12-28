@@ -1,13 +1,14 @@
 id: sensor
 kind: word
 root: sent
-chain: 能感觉的装置 → 传感器
-idea: 门上方的小盒子发出感应波，人一走近门就自动打开
+chain: 小装置感觉到有人 → 灯自己亮了 → 传感器
+idea: 墙上的小感应盒发出扇形感应区，人一走进来，天花板上的灯泡就亮了
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40]]}
-  - {type: door, at: [360, 170], size: [150, 300], open: 0.6}
-  - {type: box, at: [390, 120], size: [80, 40], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.35}}
-  - {type: bulb, at: [430, 120], scale: 0.3, 'on': true}
-  - {type: sound, at: [380, 150], ang: 160, span: 60, n: 3}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: calm, feet: {l: [162.0, 466], r: [198.0, 466]}, scarf: red}
-  - {type: bold_arrow, pts: [[230, 400], [320, 400]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[40, 60], [560, 60]], w: 4}
+  - {type: box, at: [70, 120], size: [40, 30], depth: 10, faces: {front: red}}
+  - {type: cone, from: [110, 140], to: [400, 330], spread: 26, opacity: 0.25}
+  - {type: sound, at: [115, 135], ang: 30, span: 40, n: 3, r0: 14, step: 12}
+  - {type: line, pts: [[400, 60], [400, 110]], w: 3}
+  - {type: bulb, at: [400, 140], scale: 0.9, true: true}
+  - {type: person, name: p, hip: [400, 360], lean: 8, face: left, mood: happy, hands: {l: [350, 380], r: [440, 380]}, feet: {l: [380, 466], r: [430, 466]}, scarf: red}

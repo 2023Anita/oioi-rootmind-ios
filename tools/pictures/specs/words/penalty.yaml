@@ -1,12 +1,15 @@
 id: penalty
 kind: word
 root: pun
-chain: 罚 → 交罚款 → 惩罚；罚款
-idea: 人低着头把钱币交到一只伸出的手里，旁边一个红叉
+chain: 罚 → 工厂乱排污被罚钱 → 惩罚；罚款
+idea: 工厂往河里排污，一把大法槌砸下来，工厂吐出一串硬币
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: sad, lean: 10, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [300, 330]}, scarf: red}
-  - {type: coin, at: [320, 316], scale: 0.5, stack: 2}
-  - {type: hand, at: [400, 330], ang: -90, flip: true}
-  - {type: line, pts: [[394, 144], [446, 196]], w: 9, col: red}
-  - {type: line, pts: [[446, 144], [394, 196]], w: 9, col: red}
+  - {type: ground, y: 420, x: [40, 560]}
+  - {type: factory, at: [170, 330], scale: 1.6}
+  - {type: water, y: 470, x: [40, 560], rows: 3}
+  - {type: gavel, at: [250, 170], scale: 1.6, ang: -30}
+  - {type: effort, at: [180, 260], r: 50, angles: [-160, -120, -60], len: 16, col: red}
+  - {type: coin, at: [330, 360], scale: 0.4}
+  - {type: coin, at: [390, 380], scale: 0.4}
+  - {type: coin, at: [450, 360], scale: 0.4}
+  - {type: arrow, pts: [[280, 350], [500, 350]], col: red, w: 5}

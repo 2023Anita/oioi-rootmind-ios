@@ -1,11 +1,12 @@
 id: moor
 kind: word
-chain: 风大树少的空旷荒地 → 荒野；停泊
-idea: 开阔起伏的荒原上只有矮草和几只羊，大风吹过
+chain: 船用绳子拴在岸边 → 停泊；荒野
+idea: 小船停在码头边，船上的绳子牢牢绑在岸上的桩子上，船锚垂下
 items:
-  - {type: poly, pts: [[40, 340], [200, 300], [380, 330], [560, 290], [560, 540], [40, 540]], fill: sage}
-  - {type: sheep, at: [200, 400], scale: 0.9}
-  - {type: sheep, at: [400, 420], scale: 0.7}
-  - {type: grass, at: [300, 470], n: 6, gap: 30}
-  - {type: motion, at: [520, 160], ang: 180, n: 4, len: 60, gap: 20}
-  - {type: cloud, at: [150, 120], scale: 0.8}
+  - {type: water, y: 400, x: [40, 560], rows: 4, gap: 18}
+  - {type: b98_pier, at: [140, 380], scale: 1.4}
+  - {type: boat, at: [380, 370], scale: 1.4, sail: true}
+  - {type: stake, at: [200, 330], scale: 0.8}
+  - {type: rope, pts: [[205, 320], [280, 350], [330, 360]], thick: 6}
+  - {type: anchor, at: [420, 480], scale: 0.6}
+  - {type: line, pts: [[420, 380], [420, 450]], w: 3}

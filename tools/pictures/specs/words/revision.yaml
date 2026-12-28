@@ -1,10 +1,15 @@
 id: revision
 kind: word
 root: vis
-chain: 回头再看一遍 → 修订
-idea: 人回头看一遍稿子，用红笔把一行划掉重写
+chain: 改一版再看一遍 → 书越修越完善 → 修订
+idea: 三本书排成一排，一本比一本厚，中间用红箭头连接，最新那本插着红书签、旁边一支笔
 items:
-  - {type: paper, at: [300, 300], scale: 2.0, lines: 5}
-  - {type: line, pts: [[230, 300], [370, 300]], w: 5, col: red}
-  - {type: pen, at: [410, 280], ang: 30}
-  - {type: bold_arrow, pts: [[140, 200], [100, 280], [140, 360]], width: 14, col: red}
+  - {type: ground, y: 450, x: [40, 560]}
+  - {type: box, at: [60, 380], size: [90, 66], depth: 14, faces: {front: gold}}
+  - {type: box, at: [220, 350], size: [90, 96], depth: 14, faces: {front: gold}}
+  - {type: box, at: [380, 310], size: [110, 136], depth: 16, faces: {front: red}}
+  - {type: arrow, pts: [[160, 330], [205, 320]], col: red, w: 5}
+  - {type: arrow, pts: [[320, 300], [370, 290]], col: red, w: 5}
+  - {type: pen, at: [530, 230], scale: 0.9, ang: 30}
+  - {type: eye_small, at: [300, 160], scale: 1.0}
+  - {type: bold_arrow, pts: [[200, 170], [300, 110], [400, 170]], width: 14, col: red}

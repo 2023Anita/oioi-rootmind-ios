@@ -1,14 +1,18 @@
 id: narrative
 kind: word
-chain: 一格格连起来讲的故事 → 叙述；叙事的
-idea: 三格连环画：种子、长成小苗、长成大树，箭头相连
+chain: 一幕接一幕串起来讲 → 叙述；叙事的
+idea: 一本打开的书里飘出三幅连在一起的小画：盖房子、种地、一家人，箭头串成故事
 items:
-  - {type: poly, pts: [[60, 200], [190, 200], [190, 400], [60, 400]], fill: paper}
-  - {type: poly, pts: [[235, 200], [365, 200], [365, 400], [235, 400]], fill: paper}
-  - {type: poly, pts: [[410, 200], [540, 200], [540, 400], [410, 400]], fill: paper}
-  - {type: sprout, at: [125, 340], scale: 0.6, stage: 0, seed: true}
-  - {type: sprout, at: [300, 330], scale: 0.7, stage: 2}
-  - {type: tree, at: [475, 320], scale: 0.6}
-  - {type: arrow, pts: [[195, 300], [230, 300]], col: red, w: 5}
-  - {type: arrow, pts: [[370, 300], [405, 300]], col: red, w: 5}
-  - {type: book, at: [300, 500], scale: 0.6}
+  - {type: book, at: [300, 450], scale: 1.6}
+  - {type: paper, at: [130, 230], scale: 0.9, lines: 0}
+  - {type: house, at: [130, 260], scale: 0.4}
+  - {type: paper, at: [300, 180], scale: 0.9, lines: 0}
+  - {type: sprout, at: [300, 210], scale: 0.5, stage: 2}
+  - {type: paper, at: [470, 230], scale: 0.9, lines: 0}
+  - {type: person, hip: [455, 240], face: front, scale: 0.35, feet: {l: [450, 278], r: [460, 278]}}
+  - {type: person, hip: [485, 250], face: front, scale: 0.25, feet: {l: [481, 278], r: [489, 278]}}
+  - {type: arrow, pts: [[180, 200], [245, 180]], col: red, w: 4}
+  - {type: arrow, pts: [[355, 180], [420, 200]], col: red, w: 4}
+  - {type: dashes, pts: [[260, 400], [180, 300]], w: 2}
+  - {type: dashes, pts: [[300, 400], [300, 260]], w: 2}
+  - {type: dashes, pts: [[340, 400], [430, 300]], w: 2}

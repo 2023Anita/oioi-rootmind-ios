@@ -1,11 +1,12 @@
 id: debtor
 kind: word
 root: deb
-chain: 欠钱的人 → 债务人
-idea: 红围巾的人翻出空口袋，对面的人伸手要钱
+chain: 欠债的人 → 背着沉沉一袋欠款 → 债务人
+idea: 一个人弯腰背着一个巨大的钱袋（欠的钱），脚上拴着链子，对面的人伸手讨债
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [200, 358], face: right, mood: sad, hands: {r: [250, 380], l: [150, 380]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
-  - {type: sack, at: [260, 400], scale: 0.3}
-  - {type: person, name: p, hip: [430, 358], face: left, mood: calm, hands: {l: [330, 300]}, feet: {l: [404, 466], r: [456, 466]}}
-  - {type: paper, at: [310, 290], scale: 0.5}
+  - {type: person, name: d, hip: [230, 380], lean: 35, face: right, mood: strain, hands: {l: [200, 260], r: [230, 260]}, feet: {l: [180, 466], r: [270, 466]}, scarf: red}
+  - {type: moneybag, at: [180, 230], scale: 1.4}
+  - {type: chain, a: [270, 466], b: [380, 466], n: 4}
+  - {type: person, name: c, hip: [470, 356], face: left, mood: angry, hat: ink, hands: {l: [400, 320]}, feet: {l: [445, 466], r: [495, 466]}}
+  - {type: hand, at: [395, 320], scale: 0.4, ang: -90, spread: 0.5}

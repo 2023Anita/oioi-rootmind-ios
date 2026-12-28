@@ -1,11 +1,15 @@
 id: speculate
 kind: word
 root: spect
-chain: 反复观望 → 推测；投机
-idea: 人举着望远镜左右来回张望，头上想法泡在打转
+chain: 盯着古石阵琢磨 → 猜它也许是日历 → 推测；投机
+idea: 人托着下巴望着一圈立石，头顶思考泡泡里是太阳和月亮
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
-  - {type: person, name: p, hip: [300, 364], face: right, mood: think, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {r: [340, 240], l: [330, 250]}, scarf: red}
-  - {type: telescope, at: [360, 240], scale: 0.5}
-  - {type: bold_arrow, pts: [[160, 140], [300, 100], [440, 140]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[440, 170], [300, 140], [160, 170]], width: 12, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pillar, at: [330, 400], scale: 0.7}
+  - {type: pillar, at: [410, 390], scale: 0.7}
+  - {type: pillar, at: [490, 400], scale: 0.7}
+  - {type: pillar, at: [450, 420], scale: 0.5}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: think, hands: {r: [195, 255], l: [130, 330]}, feet: {l: [130, 466], r: [170, 466]}, scarf: red}
+  - {type: bubble, at: [270, 140], rx: 100, ry: 64, kind: thought, tail: [190, 230], fill: paper}
+  - {type: sun, at: [230, 140], scale: 0.4}
+  - {type: moon, at: [310, 140], scale: 0.4}

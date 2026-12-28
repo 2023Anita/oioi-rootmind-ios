@@ -1,15 +1,14 @@
 id: actually
 kind: word
 root: act
-chain: 真动手去做 → 实际发生的 → 实际上
-idea: 别人以为赶不动，红围巾的人举杖真把羊群赶上了坡
+chain: 以为蝙蝠是瞎的 → 其实夜里看得很清 → 实际上
+idea: 左边想象气泡里蝙蝠蒙着眼打叉；右边月夜里真实的蝙蝠睁大眼睛飞，打对勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
-  - {type: person, name: p, hip: [150, 358], face: right, mood: calm, hands: {r: [214, 300], l: [120, 400]}, feet: {l: [124, 466], r: [176, 466]}, scarf: red}
-  - {type: line, pts: [[222, 244], [214, 300], [200, 468]], w: 5}
-  - {type: sheep, at: [330, 422], scale: 0.9}
-  - {type: sheep, at: [470, 418], scale: 0.9}
-  - {type: bold_arrow, pts: [[380, 300], [510, 290]], width: 18, col: red}
-  - {type: bubble, at: [470, 150], rx: 60, ry: 40, kind: thought, fill: sky, tail: [420, 190]}
-  - {type: line, pts: [[454, 134], [486, 166]], w: 5, col: red}
-  - {type: line, pts: [[486, 134], [454, 166]], w: 5, col: red}
+  - {type: wash, pts: [[300, 60], [560, 60], [560, 540], [300, 540]], col: ink, opacity: 0.18}
+  - {type: moon, at: [490, 120], scale: 0.9}
+  - {type: bubble, at: [160, 200], rx: 110, ry: 80, kind: thought, tail: [120, 360]}
+  - {type: b101_bat, at: [160, 200], scale: 1.1, eyes: false}
+  - {type: line, pts: [[130, 192], [190, 192]], w: 10}
+  - {type: b96_cross_x, at: [160, 330], scale: 0.9}
+  - {type: b101_bat, at: [430, 300], scale: 2.0}
+  - {type: b96_check, at: [430, 450], scale: 1.4}

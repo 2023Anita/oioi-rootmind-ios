@@ -1,12 +1,18 @@
 id: complication
 kind: word
 root: plic
-chain: 叠在一起的问题 → 并发症；复杂情况
-idea: 病床上的人缠着绷带，旁边又冒出几团乱线般的新麻烦
+chain: 叠在一起的问题 → 一种病又引出几处病 → 并发症
+idea: 病床上的病人，红箭头从他身上分出去指向眼睛、心脏、肾脏，每处都标红叉
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 100]]}
-  - {type: bed, at: [220, 412], scale: 1.5}
-  - {type: person, name: p, hip: [320, 352], face: right, mood: sad, lean: -90, feet: {l: [130, 372], r: [130, 362]}, scarf: red}
-  - {type: bandage, at: [300, 330], scale: 0.5}
-  - {type: rope, pts: [[400, 200], [470, 150], [440, 240], [520, 220]], thick: 3}
-  - {type: cloud, at: [420, 120], scale: 0.6, dark: true}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bed, at: [300, 430], scale: 1.1}
+  - {type: person, name: p, hip: [320, 380], lean: 90, face: right, mood: sad, feet: {l: [180, 390], r: [180, 380]}, hands: {r: [380, 380]}}
+  - {type: eye_small, at: [110, 140], scale: 0.9}
+  - {type: heart_organ, at: [300, 120], scale: 0.7}
+  - {type: b98_kidney, at: [490, 140], scale: 0.7}
+  - {type: arrow, pts: [[300, 330], [150, 190]], col: red, w: 5}
+  - {type: arrow, pts: [[310, 320], [300, 190]], col: red, w: 5}
+  - {type: arrow, pts: [[320, 330], [460, 200]], col: red, w: 5}
+  - {type: b96_cross_x, at: [160, 100], scale: 0.3}
+  - {type: b96_cross_x, at: [350, 80], scale: 0.3}
+  - {type: b96_cross_x, at: [540, 100], scale: 0.3}

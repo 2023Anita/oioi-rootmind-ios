@@ -1,11 +1,15 @@
 id: excite
 kind: word
 root: cite
-chain: 把心唤出来 → 使兴奋
-idea: 铃铛一摇，小狗一样的人蹦起来，眼睛发亮
+chain: 睡前一敲鼓 → 孩子在床上蹦得停不下来 → 使兴奋
+idea: 床上的孩子拿着小鼓高高蹦起，周围彩色闪线，门边的家长打着哈欠
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: bell, at: [150, 200]}
-  - {type: sound, at: [210, 200], ang: 0, span: 60, n: 3, r0: 20, step: 18}
-  - {type: person, name: p, hip: [380, 320], face: right, mood: happy, hands: {l: [330, 200], r: [430, 200]}, feet: {l: [340, 410], r: [420, 410]}, scarf: red}
-  - {type: star, at: [460, 140], r: 16, col: gold}
+  - {type: bed, at: [250, 430], scale: 1.3}
+  - {type: person, name: k, hip: [250, 280], face: front, mood: happy, scale: 0.7, hands: {l: [190, 220], r: [310, 220]}, feet: {l: [230, 360], r: [270, 360]}, scarf: red}
+  - {type: drum, at: [320, 210], scale: 0.4}
+  - {type: effort, at: [250, 230], r: 90, angles: [-160, -120, -60, -20], len: 18, col: red}
+  - {type: star, at: [140, 160], r: 14, col: gold}
+  - {type: star, at: [370, 140], r: 14, col: sky}
+  - {type: moon, at: [500, 90], scale: 0.4}
+  - {type: person, name: m, hip: [490, 360], face: left, mood: sleep, hands: {l: [450, 250], r: [510, 370]}, feet: {l: [470, 466], r: [510, 466]}}

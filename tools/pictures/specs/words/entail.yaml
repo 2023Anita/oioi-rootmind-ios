@@ -1,14 +1,16 @@
 id: entail
 kind: word
-chain: 想当医生就得连着啃这一串 → 需要；牵涉
-idea: 人想走进医院，身后一条链子连着厚厚一摞书和好几页月历
+chain: 想养一只狗 → 就得连带遛狗、喂食、清理 → 需要；牵涉
+idea: 人牵着一只狗，狗绳另一头还用链条依次拴着食盆、狗链、扫帚和水桶，一串拖在后面
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [480, 470], scale: 1.0}
-  - {type: poly, pts: [[468, 340], [492, 340], [492, 352], [504, 352], [504, 376], [492, 376], [492, 388], [468, 388], [468, 376], [456, 376], [456, 352], [468, 352]], fill: red}
-  - {type: person, name: p, hip: [340, 360], face: right, mood: strain, hands: {r: [400, 320], l: [300, 380]}, feet: {l: [310, 466], r: [370, 466]}, scarf: red}
-  - {type: chain, a: [300, 385], b: [180, 400], n: 5}
-  - {type: book, at: [120, 430], scale: 0.7}
-  - {type: book, at: [120, 400], scale: 0.7}
-  - {type: book, at: [120, 370], scale: 0.7}
-  - {type: b97_calendar, at: [130, 230], scale: 0.9, mark: [0, 5, 10]}
+  - {type: person, name: p, hip: [480, 360], face: left, mood: strain, hands: {l: [420, 380], r: [500, 370]}, feet: {l: [460, 466], r: [500, 466]}, scarf: red}
+  - {type: b98_dog, at: [360, 430], scale: 0.9, flip: true}
+  - {type: line, pts: [[420, 380], [380, 400]], w: 3}
+  - {type: chain, a: [300, 440], b: [240, 440], n: 3}
+  - {type: bowl, at: [210, 445], scale: 0.5, food: true}
+  - {type: chain, a: [180, 445], b: [140, 445], n: 2}
+  - {type: b97_bucket, at: [110, 435], scale: 0.5, level: 0.5}
+  - {type: chain, a: [85, 445], b: [60, 445], n: 1}
+  - {type: brush, at: [60, 410], scale: 0.4, ang: 20}
+  - {type: bold_arrow, pts: [[400, 260], [250, 240], [100, 300]], width: 14, col: red}

@@ -1,12 +1,16 @@
 id: lexical
 kind: word
 root: log
-chain: 一个个的词语 → 词汇的
-idea: 一本打开的书上飘起许多小对话泡，每个泡里一颗点，像一个个词
+chain: 一个个词语 → 孩子会的词卡越堆越多 → 词汇的
+idea: 孩子张嘴说话，嘴边飞出越来越多的小词卡，旁边一本厚词典
 items:
-  - {type: book, at: [300, 440], scale: 1.6}
-  - {type: bubble, at: [170, 200], rx: 50, ry: 34, kind: speech, tail: [220, 330], fill: gold, dots: [[170, 200]]}
-  - {type: bubble, at: [300, 150], rx: 56, ry: 36, kind: speech, tail: [300, 330], fill: gold, dots: [[285, 150], [315, 150]]}
-  - {type: bubble, at: [430, 210], rx: 50, ry: 34, kind: speech, tail: [380, 330], fill: gold, dots: [[430, 210]]}
-  - {type: bubble, at: [240, 290], rx: 40, ry: 28, kind: speech, tail: [270, 350], fill: gold}
-  - {type: bubble, at: [370, 290], rx: 40, ry: 28, kind: speech, tail: [340, 350], fill: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [140, 400], face: right, mood: happy, scale: 0.8, hands: {r: [200, 350]}, feet: {l: [124, 466], r: [156, 466]}, scarf: red}
+  - {type: paper, at: [250, 280], scale: 0.3, lines: 1}
+  - {type: paper, at: [310, 240], scale: 0.35, lines: 1}
+  - {type: paper, at: [380, 200], scale: 0.4, lines: 1}
+  - {type: paper, at: [330, 320], scale: 0.35, lines: 1}
+  - {type: paper, at: [420, 290], scale: 0.4, lines: 1}
+  - {type: paper, at: [470, 220], scale: 0.4, lines: 1}
+  - {type: book, at: [440, 420], scale: 1.0}
+  - {type: bold_arrow, pts: [[240, 140], [340, 110], [460, 110]], width: 16, col: red}

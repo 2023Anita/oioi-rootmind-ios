@@ -1,14 +1,13 @@
 id: stress
 kind: word
 root: strict
-chain: 勒得紧紧的 → 压力；强调；重音
-idea: 一根绳子在人身上勒了好几圈，两头被使劲往外拉
+chain: 担子越压越重 → 喘不过气 → 压力；强调
+idea: 一个人弯着腰背着一大摞箱子，膝盖发软，头边一团乱麻似的乌云和汗珠
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 40]]}
-  - {type: person, name: p, hip: [300, 364], face: front, mood: strain, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {l: [270, 330], r: [330, 330]}, scarf: red}
-  - {type: rope, pts: [[100, 300], [280, 300]], thick: 5}
-  - {type: rope, pts: [[320, 300], [500, 300]], thick: 5}
-  - {type: line, pts: [[270, 290], [330, 300]], w: 5, col: gold}
-  - {type: line, pts: [[270, 320], [330, 330]], w: 5, col: gold}
-  - {type: bold_arrow, pts: [[200, 220], [80, 220]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[400, 220], [520, 220]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [300, 380], lean: 30, face: right, mood: strain, hands: {l: [300, 260], r: [330, 265]}, feet: {l: [250, 466], r: [340, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: blocks, at: [220, 270], size: [80, 50], cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0.5, 2], [0.5, 3]], cols: [gold, ink]}
+  - {type: cloud, at: [460, 220], scale: 0.7, dark: true}
+  - {type: thread, pts: [[430, 220], [470, 200], [490, 230], [450, 240], [440, 210], [480, 215]], col: ink}
+  - {type: drops, pts: [[400, 300], [410, 330]], col: sky, scale: 0.3}
+  - {type: bold_arrow, pts: [[300, 20], [300, 50], [300, 70]], width: 18, col: red}

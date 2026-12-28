@@ -1,12 +1,12 @@
 id: organizer
 kind: word
 root: organ
-chain: 把大家组织起来的人 → 组织者
-idea: 红围巾的人把工具一件件挂到板上排好
+chain: 把大家组织起来的人 → 举旗指挥排好队 → 组织者
+idea: 红围巾的人举着小旗在前面指挥，后面一群人排成整齐的两排
 items:
-  - {type: board, at: [380, 260], scale: 1.5}
-  - {type: hammer, at: [320, 250], scale: 0.5}
-  - {type: scissors, at: [400, 230], scale: 0.5}
-  - {type: ruler, at: [450, 290], scale: 0.5, ang: 90}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[160, 40]]}
-  - {type: person, name: p, hip: [160, 364], face: right, mood: happy, hands: {r: [300, 260]}, feet: {l: [138, 466], r: [182, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40]]}
+  - {type: person, name: p, hip: [140, 350], face: right, mood: happy, hands: {l: [110, 230], r: [230, 330]}, feet: {l: [110, 466], r: [175, 466]}, scarf: red}
+  - {type: flag, at: [110, 200], scale: 0.7}
+  - {type: crowd, at: [400, 380], scale: 1.0, n: 4, rows: 1}
+  - {type: crowd, at: [400, 440], scale: 1.0, n: 4, rows: 1}
+  - {type: arrow, pts: [[240, 330], [290, 380]], col: red, w: 5}

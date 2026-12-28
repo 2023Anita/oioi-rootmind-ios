@@ -1,15 +1,15 @@
 id: coefficient
 kind: word
 root: fac
-chain: 一起起作用 → 乘在前面的那个数 → 系数
-idea: 一个木箱进了机器，出来变成一样的三个箱子
+chain: 一起起作用的数 → 冰面滑、砂面涩差多少 → 系数
+idea: 两个一样的斜坡：冰面上的箱子飞快滑下，粗砂面上的箱子不动；中间一个刻度表指针显示大小
 items:
-  - {type: ground, y: 460, x: [40, 560], shadows: []}
-  - {type: box, at: [60, 380], size: [60, 60], depth: 12, faces: {front: gold, top: gold}}
-  - {type: bold_arrow, pts: [[130, 410], [190, 410]], width: 14, col: red}
-  - {type: box, at: [200, 300], size: [130, 160], depth: 20, faces: {front: ink, top: ink}, opacity: {front: 0.25, top: 0.25}}
-  - {type: gear, at: [265, 370], scale: 0.8}
-  - {type: bold_arrow, pts: [[340, 410], [390, 410]], width: 14, col: red}
-  - {type: box, at: [400, 410], size: [40, 40], depth: 10, faces: {front: gold, top: gold}}
-  - {type: box, at: [460, 410], size: [40, 40], depth: 10, faces: {front: gold, top: gold}}
-  - {type: box, at: [430, 370], size: [40, 40], depth: 10, faces: {front: gold, top: gold}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[50, 470], [50, 300], [250, 470]], fill: sky}
+  - {type: box, at: [130, 340], size: [50, 40], depth: 10, dang: 40}
+  - {type: motion, at: [110, 330], ang: -140, n: 3, len: 30, gap: 12}
+  - {type: poly, pts: [[350, 470], [350, 300], [550, 470]], fill: gold}
+  - {type: pile, at: [450, 400], scale: 0.4, rows: 1, r: 8}
+  - {type: box, at: [380, 300], size: [50, 40], depth: 10, dang: 40}
+  - {type: b98_dial, at: [300, 150], scale: 1.0, val: 0.7}
+  - {type: b96_cross_x, at: [470, 260], scale: 0.4}

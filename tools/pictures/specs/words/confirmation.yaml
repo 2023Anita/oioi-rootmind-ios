@@ -1,11 +1,14 @@
 id: confirmation
 kind: word
 root: firm
-chain: 使坚定 → 回过来一句“对” → 确认；证实
-idea: 两个人握手，头上一个打勾的说话泡
+chain: 使坚定 → 化验单回来说“对” → 确认；证实
+idea: 化验室的试管旁飞来一张打红勾的化验单，医生接住，病人在一旁等着
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 45], [380, 45]]}
-  - {type: person, hip: [220, 360], face: right, mood: happy, hands: {r: [300, 330], l: [190, 400]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
-  - {type: person, hip: [380, 360], face: left, mood: happy, hands: {l: [300, 330], r: [410, 400]}, feet: {l: [350, 466], r: [410, 466]}}
-  - {type: bubble, at: [300, 150], rx: 60, ry: 44, kind: speech, fill: gold, tail: [300, 210]}
-  - {type: line, pts: [[276.0, 150], [293.6, 170.8], [328.8, 122.8]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_tube, at: [90, 260], scale: 1.0, level: 0.6}
+  - {type: b96_tube, at: [140, 270], scale: 0.9, level: 0.4}
+  - {type: dashes, pts: [[150, 180], [250, 130], [330, 200]], w: 3, head: 12, col: red}
+  - {type: paper, at: [350, 260], scale: 0.7, lines: 3}
+  - {type: b96_check, at: [356, 270], scale: 0.5}
+  - {type: person, name: d, hip: [420, 356], face: left, mood: happy, dress: paper, hands: {l: [370, 290]}, feet: {l: [395, 466], r: [445, 466]}, scarf: red}
+  - {type: person, name: p, hip: [520, 400], face: left, mood: calm, scale: 0.65, feet: {l: [505, 466], r: [535, 466]}}

@@ -1,10 +1,16 @@
 id: tribal
 kind: word
 root: tribut
-chain: 部落的 → 部落之间的
-idea: 几个部落首领围着一条河商量怎么分水
+chain: 几个部落首领围着火商量 → 部落的
+idea: 帐篷前三个头插羽毛的首领围着篝火坐，地上画着一条河，商量怎么分水分地
 items:
-  - {type: river, at: [0, 0], from: [300, 100], to: [300, 520], w0: 30, w1: 60, bend: 30}
-  - {type: person, name: a, hip: [150, 356], face: right, mood: think, feet: {l: [128, 466], r: [172, 466]}, scarf: red, hat: red}
-  - {type: person, name: b, hip: [450, 356], face: left, mood: think, feet: {l: [428, 466], r: [472, 466]}, hat: gold}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40], [450, 40]]}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 120]]}
+  - {type: tent, at: [110, 360], scale: 0.8}
+  - {type: tent, at: [500, 360], scale: 0.8}
+  - {type: fire, at: [300, 430], scale: 0.8, logs: true}
+  - {type: person, name: a, hip: [190, 420], face: right, mood: think, scale: 0.85, hands: {r: [240, 390], l: [170, 440]}, feet: {l: [250, 466], r: [260, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: b97_feather, at: [180, 300], scale: 0.6, col: red}
+  - {type: person, name: b, hip: [410, 420], face: left, mood: think, scale: 0.85, hands: {l: [360, 390], r: [430, 440]}, feet: {l: [350, 466], r: [340, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: b97_feather, at: [420, 300], scale: 0.6, col: gold}
+  - {type: person, name: c, hip: [300, 330], face: front, mood: calm, scale: 0.75, hands: {l: [270, 360], r: [330, 360]}, feet: {l: [285, 390], r: [315, 390]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: b97_feather, at: [300, 220], scale: 0.6, col: sage}

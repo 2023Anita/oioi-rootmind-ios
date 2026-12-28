@@ -1,12 +1,12 @@
 id: cult
 kind: word
 root: cult
-chain: 精心供奉 → 狂热崇拜 → 邪教；崇拜
-idea: 一群人围着柱子上的面具俯身膜拜
+chain: 精心供奉 → 一小群人对着太阳狂热跪拜 → 崇拜；邪教
+idea: 高台上立着一个大太阳像，台下一小群人五体投地地跪拜
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: pillar, at: [300, 380], scale: 1.2}
-  - {type: mask, at: [300, 210], scale: 0.8}
-  - {type: crowd, at: [140, 445], scale: 0.96, n: 2, rows: 1}
-  - {type: crowd, at: [460, 445], scale: 0.96, n: 2, rows: 1}
-  - {type: star_sky, pts: [[327, 96], [308, 149], [250, 102], [427, 140]], r: 8}
+  - {type: box, at: [230, 260], size: [140, 206], depth: 14}
+  - {type: sun, at: [300, 170], scale: 1.0}
+  - {type: person, name: a, hip: [120, 430], lean: 70, face: right, mood: calm, scale: 0.7, hands: {r: [200, 460], l: [196, 466]}, feet: {l: [60, 466], r: [80, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: person, name: b, hip: [470, 430], lean: -70, face: left, mood: calm, scale: 0.7, hands: {l: [400, 460], r: [404, 466]}, feet: {l: [520, 466], r: [540, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: effort, at: [300, 170], r: 110, angles: [-160, -120, -60, -20], len: 18}

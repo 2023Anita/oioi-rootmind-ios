@@ -1,13 +1,16 @@
 id: discourage
 kind: word
 root: cord
-chain: 把心气泄掉 → 使泄气；劝阻
-idea: 一只手伸出拦住，人垂头丧气，心形瘪了
+chain: 看到罚款牌 → 掉头打消念头 → 劝阻；使泄气
+idea: 人拎着垃圾袋走到树林边，看见画着钱袋和红叉的牌子，垂头转身往回走
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 358], lean: 20, face: right, mood: sad, hands: {r: [260, 400], l: [200, 400]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
-  - {type: hand, at: [380, 280], ang: -90, flip: true}
-  - {type: heart, at: [220, 140], r: 26}
-  - {type: bold_arrow, pts: [[300, 120], [300, 200]], width: 12, col: red}
-  - {type: line, pts: [[202, 122], [238, 158]], w: 5, col: red}
-  - {type: line, pts: [[238, 122], [202, 158]], w: 5, col: red}
+  - {type: b96_pine, at: [470, 300], scale: 1.0}
+  - {type: b96_pine, at: [540, 310], scale: 0.9}
+  - {type: line, pts: [[360, 470], [360, 300]], w: 6}
+  - {type: poly, pts: [[300, 180], [420, 180], [420, 300], [300, 300]], fill: paper}
+  - {type: moneybag, at: [360, 240], scale: 0.5}
+  - {type: b96_cross_x, at: [360, 240], scale: 0.6}
+  - {type: person, name: p, hip: [190, 360], face: left, mood: sad, look: 20, hands: {l: [140, 380], r: [230, 380]}, feet: {l: [160, 466], r: [220, 466]}, scarf: red}
+  - {type: sack, at: [240, 410], scale: 0.6}
+  - {type: bold_arrow, pts: [[250, 170], [160, 150], [80, 180]], width: 16, col: red}

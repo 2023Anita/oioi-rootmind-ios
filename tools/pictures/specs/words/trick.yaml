@@ -1,12 +1,15 @@
 id: trick
 kind: word
-chain: 杜鹃把蛋偷偷放进别人窝 → 诡计；把戏
-idea: 一个窝里三颗小蛋和一颗大蛋，旁边的鸟偷偷溜走
+chain: 杜鹃把蛋偷偷塞进别人窝 → 骗人替它养 → 诡计
+idea: 大鸟窝里几颗小白蛋混着一颗大红蛋，杜鹃鬼鬼祟祟飞走，窝主鸟飞回来没发现
 items:
-  - {type: bowl, at: [250, 380], scale: 2.0}
-  - {type: egg, at: [200, 340], scale: 0.5}
-  - {type: egg, at: [250, 345], scale: 0.5}
-  - {type: egg, at: [310, 330], scale: 0.9}
-  - {type: bird, at: [450, 180], scale: 1.6}
-  - {type: dashes, pts: [[330, 300], [430, 200]], w: 3, head: 12, col: red}
-  - {type: star, at: [310, 260], r: 12, col: red}
+  - {type: line, pts: [[60, 420], [560, 400]], w: 8}
+  - {type: bowl, at: [300, 390], scale: 2.6, food: false, col: gold}
+  - {type: egg, at: [230, 370], scale: 0.6, cracked: false}
+  - {type: egg, at: [280, 372], scale: 0.6, cracked: false}
+  - {type: egg, at: [370, 350], scale: 1.1, cracked: false, col: red}
+  - {type: wash, pts: [[350, 330], [395, 330], [400, 380], [345, 380]], col: red}
+  - {type: bird, at: [480, 130], scale: 1.6}
+  - {type: dashes, pts: [[380, 300], [430, 200], [460, 150]], w: 3, col: red, head: 14}
+  - {type: bird, at: [110, 180], scale: 1.2}
+  - {type: dashes, pts: [[130, 200], [190, 260], [220, 310]], w: 3, head: 14}

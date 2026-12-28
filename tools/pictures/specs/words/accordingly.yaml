@@ -1,11 +1,12 @@
 id: accordingly
 kind: word
 root: cord
-chain: 顺着情况去做 → 相应地；因此
-idea: 一下雨，人就随之撑开了伞
+chain: 路标一改，脚步跟着转弯 → 相应地
+idea: 路标的红箭头改成往右，人的脚印也跟着拐向右边
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: cloud, at: [300, 110], scale: 1.2, rain: true}
-  - {type: person, name: p, hip: [330, 358], face: right, mood: calm, hands: {r: [350, 290]}, feet: {l: [304, 466], r: [356, 466]}, scarf: red}
-  - {type: umbrella, at: [360, 220], scale: 1.3}
-  - {type: bold_arrow, pts: [[120, 300], [220, 300]], width: 14, col: red}
+  - {type: signpost, at: [300, 300], scale: 1.6}
+  - {type: bold_arrow, pts: [[320, 200], [440, 200]], width: 18, col: red}
+  - {type: footprints, pts: [[110, 460], [230, 460], [300, 450], [430, 430]], n: 7, scale: 0.6}
+  - {type: person, hip: [480, 355], face: right, mood: happy, feet: {l: [455, 466], r: [505, 466]}, scarf: red}
+  - {type: dashes, pts: [[90, 440], [240, 440], [330, 400], [430, 380]], col: red, w: 4, head: true}

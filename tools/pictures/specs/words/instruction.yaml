@@ -1,13 +1,13 @@
 id: instruction
 kind: word
 root: struct
-chain: 把知识建进脑子 → 教导 → 指示；教学
-idea: 老师指着黑板，一块块小砖顺着虚线飞进学生的脑袋
+chain: 把知识一块块建进脑子 → 老师教读和算 → 教学；指示
+idea: 老师站在画着书本和算盘的黑板前讲课，两个学生坐在课桌后举手
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40], [430, 40]]}
-  - {type: board, at: [130, 220]}
-  - {type: person, name: t, hip: [270, 356], face: left, mood: happy, hands: {l: [200, 230], r: [290, 370]}, feet: {l: [248, 466], r: [292, 466]}, scarf: red}
-  - {type: person, name: s, hip: [450, 379], face: left, mood: think, scale: 0.8, feet: {l: [432, 466], r: [468, 466]}}
-  - {type: blocks, at: [330, 200], size: [30, 22], cells: [[0, 0], [1, 0]], cols: [gold, red]}
-  - {type: dashes, pts: [[400, 210], [440, 260], [450, 290]], w: 3, head: 12}
-  - {type: arrow, pts: [[300, 150], [420, 200]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [180, 220], scale: 1.1}
+  - {type: book, at: [140, 200], scale: 0.4}
+  - {type: abacus, at: [230, 200], scale: 0.4}
+  - {type: person, hip: [330, 358], face: left, mood: happy, hands: {l: [260, 230], r: [350, 410]}, feet: {l: [300, 466], r: [360, 466]}, scarf: red}
+  - {type: person, hip: [460, 410], scale: 0.7, face: left, mood: happy, hands: {l: [440, 320], r: [470, 440]}, feet: {l: [440, 466], r: [480, 466]}}
+  - {type: person, hip: [540, 410], scale: 0.7, face: left, mood: happy, hands: {l: [520, 440], r: [550, 440]}, feet: {l: [520, 466], r: [556, 466]}}

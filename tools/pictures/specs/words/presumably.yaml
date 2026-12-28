@@ -1,14 +1,20 @@
 id: presumably
 kind: word
 root: sum
-chain: 事先拿来推想 → 大概；据推测
-idea: 人托腮想着，气泡里是缩短的白天，远处一群鸟正在飞走
+chain: 事先拿来推想 → 鸟南飞，大概冬天要来 → 大概
+idea: 人望着一队鸟往南飞，想法泡里是下雪的冬天
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 50]]}
-  - {type: person, name: p, hip: [170, 356], face: right, mood: think, hands: {r: [196, 250], l: [150, 380]}, feet: {l: [148, 466], r: [192, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: bubble, at: [320, 150], rx: 90, ry: 60, kind: thought, tail: [220, 230], fill: gold}
-  - {type: sun, at: [320, 150], scale: 0.5, half: true}
-  - {type: bird, at: [450, 300], scale: 0.7}
-  - {type: bird, at: [500, 260], scale: 0.6}
-  - {type: bird, at: [420, 250], scale: 0.5}
-  - {type: arrow, pts: [[400, 360], [530, 330]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
+  - {type: person, name: p, hip: [150, 360], face: right, mood: think, look: -20, hands: {r: [170, 250], l: [120, 370]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: bird, at: [380, 140], scale: 0.5}
+  - {type: bird, at: [440, 180], scale: 0.5}
+  - {type: bird, at: [500, 220], scale: 0.5}
+  - {type: bold_arrow, pts: [[330, 220], [420, 260], [500, 300]], width: 14, col: red}
+  - {type: bubble, at: [330, 390], rx: 120, ry: 80, kind: thought, tail: [200, 250]}
+  - {type: line, pts: [[230, 440], [430, 440]], w: 3}
+  - {type: ball, at: [330, 420], r: 22, col: paper}
+  - {type: ball, at: [330, 385], r: 15, col: paper}
+  - {type: star, at: [260, 350], r: 8, col: sky}
+  - {type: star, at: [390, 340], r: 8, col: sky}
+  - {type: star, at: [410, 400], r: 8, col: sky}
+  - {type: star, at: [270, 410], r: 8, col: sky}

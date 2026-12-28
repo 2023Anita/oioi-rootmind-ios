@@ -1,11 +1,15 @@
 id: inclined
 kind: word
 root: clin
-chain: 向某边倾斜 → 倾向于…的
-idea: 人身子不自觉地斜向桌上的面包那边
+chain: 身子往一边倾 → 心情好就想去帮人 → 倾向于…的
+idea: 阳光下一个笑着的人身体明显往前倾，伸手去帮一个掉了一地东西的陌生人，旁边一根斜柱作角标
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 358], lean: 25, face: right, mood: happy, hands: {r: [330, 360]}, feet: {l: [194, 466], r: [246, 466]}, scarf: red}
-  - {type: box, at: [330, 380], size: [150, 90], depth: 20}
-  - {type: bread, at: [400, 370], scale: 0.7}
-  - {type: bold_arrow, pts: [[140, 200], [330, 280]], width: 14, col: red}
+  - {type: sun, at: [100, 100], scale: 0.7}
+  - {type: person, hip: [220, 350], lean: 30, face: right, mood: happy, hands: {r: [360, 400], l: [340, 380]}, feet: {l: [160, 466], r: [240, 466]}, scarf: red}
+  - {type: person, hip: [450, 404], lean: -20, face: left, mood: sad, hands: {l: [390, 440], r: [420, 450]}, feet: {l: [420, 466], r: [490, 466]}, bend: {l_leg: -1, r_leg: -1}}
+  - {type: paper, at: [380, 455], scale: 0.4, ang: 20}
+  - {type: book, at: [340, 460], scale: 0.4}
+  - {type: heart, at: [280, 200], r: 16}
+  - {type: line, pts: [[530, 140], [560, 60]], w: 8, col: red}
+  - {type: dashes, pts: [[530, 140], [530, 60]], col: ink}

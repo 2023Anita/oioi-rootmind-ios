@@ -1,10 +1,12 @@
 id: taunt
 kind: word
-chain: 你来我往地挑衅 → 当面嘲笑刺激 → 嘲弄
-idea: 一个人拉着眼皮吐舌头冲着另一个人做鬼脸，对方气得冒烟
+chain: 指着人哈哈大笑 → 当面笑话他 → 嘲弄
+idea: 一个男孩站在泳池边发愁，另外两个男孩指着他张嘴大笑
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [180, 380], lean: -10, face: right, mood: happy, hands: {r: [220, 230], l: [200, 230]}, feet: {l: [150, 466], r: [210, 466]}}
-  - {type: person, hip: [430, 380], face: left, mood: angry, hands: {r: [400, 420], l: [460, 420]}, feet: {l: [410, 466], r: [450, 466]}}
-  - {type: sound, at: [260, 230], ang: 0, n: 3, r0: 16, step: 14, col: red}
-  - {type: cloud, at: [440, 150], scale: 0.5, dark: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40], [380, 40], [480, 40]]}
+  - {type: water, y: 476, x: [40, 260], rows: 3, gap: 16, col: sky}
+  - {type: person, name: v, hip: [150, 360], face: right, mood: sad, scale: 0.9, hands: {l: [130, 420], r: [170, 420]}, feet: {l: [140, 466], r: [170, 466]}, scarf: red}
+  - {type: person, name: a, hip: [380, 370], face: left, mood: shout, scale: 0.9, hands: {l: [290, 310], r: [400, 400]}, feet: {l: [360, 466], r: [400, 466]}}
+  - {type: person, name: b, hip: [490, 370], face: left, mood: shout, scale: 0.9, hands: {l: [420, 300], r: [510, 330]}, feet: {l: [470, 466], r: [510, 466]}}
+  - {type: sound, at: [330, 240], ang: 200, span: 50, n: 3, r0: 20, step: 14}
+  - {type: sound, at: [450, 220], ang: 200, span: 50, n: 3, r0: 20, step: 14}

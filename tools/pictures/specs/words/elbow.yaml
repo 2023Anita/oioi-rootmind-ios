@@ -1,10 +1,14 @@
 id: elbow
 kind: word
-chain: 手臂中间那个弯 → 肘
-idea: 一条弯起的手臂，上臂和前臂相接处用红圈标出肘部
+chain: 胳膊中间弯起来的那个关节 → 打球打到那里疼 → 肘
+idea: 一条大大的弯曲手臂，上臂和前臂之间的关节被红圈圈住、冒着疼痛闪线，手里握着网球拍
 items:
-  - {type: poly, pts: [[120, 470], [150, 430], [330, 300], [350, 340], [170, 480]], fill: gold}
-  - {type: poly, pts: [[322, 312], [350, 290], [450, 170], [478, 196], [360, 330]], fill: gold}
-  - {type: hand, at: [480, 150], scale: 0.9, ang: 40, curl: 0.5}
-  - {type: ringshape, at: [338, 316], r: 40, col: red}
-  - {type: effort, at: [338, 316], r: 52, angles: [-60, 0, 60, 200], len: 16, col: red}
+  - {type: poly, pts: [[66, 180], [256, 400], [304, 360], [114, 140]], fill: gold}
+  - {type: poly, pts: [[296, 398], [476, 238], [444, 202], [264, 362]], fill: gold}
+  - {type: ringshape, at: [280, 380], r: 28, k: 0.8, fill: gold, opacity: 0.6}
+  - {type: fist, at: [470, 210], scale: 0.7, ang: -40}
+  - {type: line, pts: [[480, 190], [520, 120]], w: 6}
+  - {type: ringshape, at: [535, 90], r: 34, k: 1.0, fill: sky, opacity: 0.3}
+  - {type: ringshape, at: [280, 385], r: 50, k: 1.2}
+  - {type: effort, at: [280, 385], r: 62, angles: [60, 100, 140, 180], len: 18, col: red}
+  - {type: ball, at: [150, 450], r: 16, col: gold}

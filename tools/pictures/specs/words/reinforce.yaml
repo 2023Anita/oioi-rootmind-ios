@@ -1,12 +1,12 @@
 id: reinforce
 kind: word
 root: fort
-chain: 再往里加力 → 再撑一根 → 加强；巩固
-idea: 一面歪斜的木墙，人再往里钉一根撑杆，红箭头向内
+chain: 墙快撑不住 → 再顶上一根梁 → 加强；巩固
+idea: 一堵砖墙，左边已有一根斜撑，右边又推进一根红色粗梁顶住墙，接触处有用力线
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: fence, at: [390, 400], scale: 1.8, n: 4, gap: 36}
-  - {type: line, pts: [[260, 466], [330, 330]], w: 8, col: red}
-  - {type: person, hip: [170, 360], face: right, mood: strain, hands: {r: [270, 400], l: [250, 420]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
-  - {type: bold_arrow, pts: [[440, 200], [360, 250], [320, 320]], width: 14, col: red}
-  - {type: hammer, at: [300, 380], scale: 0.7, ang: 45}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [220, 470], size: [56, 42], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [1, 2], [2, 2], [0, 3], [1, 3], [2, 3], [0, 4], [1, 4], [2, 4]], cols: [gold, ink]}
+  - {type: poly, pts: [[100, 466], [122, 466], [228, 300], [214, 292]], fill: gold}
+  - {type: poly, pts: [[520, 466], [496, 466], [390, 318], [408, 306]], fill: red}
+  - {type: effort, at: [394, 312], r: 26, angles: [-60, -10, 40], len: 14, col: red}
+  - {type: bold_arrow, pts: [[560, 380], [520, 340], [470, 300]], width: 18, col: red}

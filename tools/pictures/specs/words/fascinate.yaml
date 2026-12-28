@@ -1,14 +1,14 @@
 id: fascinate
 kind: word
 root: fascin
-chain: 施咒 → 被迷住移不开眼 → 使着迷
-idea: 一只手晃着挂坠，下面的人看得两眼发直，头边冒星星
+chain: 像被施了咒 → 盯着星空移不开眼 → 使着迷
+idea: 一个人仰头张嘴望着满天繁星，视线锥被星空牢牢吸住，脚边小角标：晃动的挂坠
 items:
-  - {type: hand, at: [330, 130], scale: 1.0, ang: 180}
-  - {type: line, pts: [[330, 170], [360, 230]], w: 3}
-  - {type: ball, at: [362, 240], r: 18, col: gold}
-  - {type: dashes, pts: [[300, 270], [360, 290], [420, 270]], w: 3}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 45]]}
-  - {type: person, hip: [250, 360], face: right, mood: surprise, hands: {l: [220, 400], r: [280, 400]}, feet: {l: [220, 466], r: [280, 466]}, scarf: red, look: -20}
-  - {type: star, at: [190, 200], r: 14, col: gold}
-  - {type: star, at: [300, 160], r: 10, col: gold}
+  - {type: wash, pts: [[40, 40], [560, 40], [560, 330], [40, 330]], col: sky, opacity: 0.25}
+  - {type: star_sky, pts: [[250, 80], [330, 130], [420, 70], [500, 150], [380, 200], [470, 250], [290, 220], [540, 90], [220, 150]], r: 10}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [180, 358], lean: -12, look: -30, face: right, mood: surprise, hands: {l: [150, 410], r: [220, 412]}, feet: {l: [150, 466], r: [214, 466]}, scarf: red}
+  - {type: sight, from: '@p.head', to: [400, 140], spread: 120, opacity: 0.25}
+  - {type: line, pts: [[470, 360], [500, 420]], w: 2.5}
+  - {type: ball, at: [502, 428], r: 9, col: gold}
+  - {type: dashes, pts: [[480, 440], [500, 448], [524, 440]], col: red}

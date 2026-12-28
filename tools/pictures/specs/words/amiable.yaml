@@ -1,11 +1,12 @@
 id: amiable
 kind: word
-chain: 友好的 → 笑眯眯好相处 → 和蔼可亲的
-idea: 店主笑着递给小孩一杯热饮，两人都在笑
+chain: 经理笑着端咖啡跟员工聊天 → 和蔼可亲的
+idea: 经理满脸笑容、递一杯热咖啡给员工，两人有说有笑
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, hip: [200, 370], face: right, mood: happy, hands: {r: [300, 340], l: [160, 420]}, feet: {l: [180, 466], r: [220, 466]}}
-  - {type: cup, at: [320, 330], scale: 0.6, steam: true}
-  - {type: person, hip: [420, 410], scale: 0.7, face: left, mood: happy, hands: {r: [350, 350], l: [440, 430]}, feet: {l: [408, 466], r: [432, 466]}}
-  - {type: sun, at: [480, 100], scale: 0.6}
-  - {type: heart, at: [310, 180], r: 18}
+  - {type: person, name: m, hip: [220, 360], face: right, mood: happy, look: 10, hands: {r: [290, 300], l: [190, 410]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
+  - {type: cup, at: '@m.hand_r+[14,-12]', scale: 0.5, steam: true}
+  - {type: person, hip: [400, 360], face: left, mood: happy, hands: {l: [330, 300], r: [430, 410]}, feet: {l: [380, 466], r: [425, 466]}, scarf: false}
+  - {type: bubble, at: [180, 150], rx: 50, ry: 34, tail: [210, 220], dots: [[170, 150], [190, 150]]}
+  - {type: bubble, at: [440, 150], rx: 50, ry: 34, tail: [410, 220], dots: [[430, 150], [450, 150]]}
+  - {type: sun, at: [310, 90], scale: 0.6}

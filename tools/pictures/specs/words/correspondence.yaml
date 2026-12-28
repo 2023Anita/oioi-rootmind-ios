@@ -1,12 +1,16 @@
 id: correspondence
 kind: word
 root: spond
-chain: 来来往往的信 → 通信；一致
-idea: 一大摞捆好的信件，旁边一支笔和一个打开的信封
+chain: 来来往往的回应 → 一封封书信往来 → 通信；一致
+idea: 书桌前的人一边写信一边收信，信封沿两条虚线在他和大海对面的房子之间来回飞
 items:
-  - {type: ground, y: 460, x: [40, 560], shadows: []}
-  - {type: blocks, at: [120, 460], size: [180, 40], cells: [[0, 0], [0, 1], [0, 2], [0, 3]], cols: [paper, gold]}
-  - {type: line, pts: [[210, 300], [210, 460]], w: 5, col: red}
-  - {type: envelope, at: [430, 400]}
-  - {type: paper, at: [430, 300], scale: 0.8, lines: 3}
-  - {type: pen, at: [520, 380], scale: 0.6, ang: 30}
+  - {type: ground, y: 470, x: [40, 300]}
+  - {type: box, at: [60, 360], size: [200, 26], depth: 12}
+  - {type: person, name: p, hip: [150, 330], face: right, mood: happy, hands: {r: [220, 350]}, feet: {l: [130, 466], r: [170, 466]}, scarf: red}
+  - {type: pile, at: [90, 350], scale: 0.4, rows: 2, r: 12}
+  - {type: water, y: 470, x: [300, 560], rows: 2, gap: 12}
+  - {type: house, at: [480, 420], scale: 0.7}
+  - {type: dashes, pts: [[220, 300], [350, 160], [470, 300]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[480, 250], [350, 90], [200, 240]], w: 3, head: 12}
+  - {type: envelope, at: [350, 160], scale: 0.4}
+  - {type: envelope, at: [340, 92], scale: 0.4}

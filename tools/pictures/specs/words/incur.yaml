@@ -1,11 +1,16 @@
 id: incur
 kind: word
 root: cur
-chain: 跑进去 → 自己招来 → 招致；承担
-idea: 人一头冲进雨云底下，被淋得湿透
+chain: 自己跑进去 → 捅了蜂窝挨叮 → 招致；承担
+idea: 一个人拿棍子捅了树上的蜂窝，蜂群追着他跑，他抱头逃
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: cloud, at: [400, 140], scale: 1.6, dark: true, rain: true}
-  - {type: person, name: p, hip: [380, 358], lean: 20, face: right, mood: surprise, hands: {r: [420, 260], l: [410, 250]}, feet: {l: [330, 466], r: [420, 460]}, scarf: red}
-  - {type: bold_arrow, pts: [[120, 300], [280, 300]], width: 16, col: red}
-  - {type: drops, at: [0, 0], pts: [[350, 260], [440, 300]], scale: 0.25}
+  - {type: tree, at: [460, 300], scale: 1.2}
+  - {type: poly, pts: [[400, 230], [430, 220], [440, 260], [420, 290], [400, 270]], fill: gold}
+  - {type: person, hip: [200, 350], lean: -15, face: left, mood: surprise, hands: {l: [180, 240], r: [220, 240]}, feet: {l: [140, 466], r: [260, 440]}, scarf: red}
+  - {type: line, pts: [[300, 400], [390, 300]], w: 6}
+  - {type: b97_bug, at: [300, 230], scale: 0.2, ang: -90}
+  - {type: b97_bug, at: [340, 200], scale: 0.2, ang: -90}
+  - {type: b97_bug, at: [280, 280], scale: 0.2, ang: -90}
+  - {type: dashes, pts: [[400, 240], [330, 200], [260, 240]], col: red, head: true}
+  - {type: motion, at: [270, 360], ang: 0, n: 3, len: 30, gap: 14}

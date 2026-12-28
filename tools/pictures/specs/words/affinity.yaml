@@ -1,12 +1,13 @@
 id: affinity
 kind: word
 root: fin
-chain: 边界挨着 → 靠得近合得来 → 亲近；相似
-idea: 两座一模一样的小房子挨在一起，中间一颗心
+chain: 植物都爱往河边长 → 亲近；喜好
+idea: 河流一侧的植物茂盛并朝河弯去，远离河的那侧只有一株小小的枯苗
 items:
-  - {type: ground, y: 460, x: [40, 560], shadows: []}
-  - {type: house, at: [200, 460], scale: 1.6}
-  - {type: house, at: [400, 460], scale: 1.6}
-  - {type: heart, at: [300, 170], r: 24}
-  - {type: bold_arrow, pts: [[120, 120], [200, 150]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[480, 120], [400, 150]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: river, from: [120, 120], to: [140, 470], w0: 30, w1: 60, bend: 20}
+  - {type: tree, at: [250, 330], scale: 0.9, ang: -12}
+  - {type: b98_shrub, at: [230, 440], scale: 1.0}
+  - {type: flower, at: [310, 430], scale: 0.8, ang: -15}
+  - {type: sprout, at: [500, 450], scale: 0.6, stage: 0}
+  - {type: bold_arrow, pts: [[340, 250], [230, 250]], width: 14, col: red}

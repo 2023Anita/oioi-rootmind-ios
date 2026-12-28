@@ -1,14 +1,13 @@
 id: ironic
 kind: word
-chain: 卖伞的人自己淋成落汤鸡 → 讽刺的
-idea: 大雨里摊子上摆满雨伞，卖伞的人却没撑伞，被淋湿
+chain: 卖伞的人自己淋成落汤鸡 → 结果正相反 → 讽刺的
+idea: 伞摊上挂满雨伞，摊主自己却站在雨里被淋得湿透
 items:
-  - {type: cloud, at: [300, 100], scale: 1.6, dark: true, rain: true}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[300, 360], [520, 360], [520, 380], [300, 380]], fill: gold}
-  - {type: line, pts: [[320, 380], [320, 466]], w: 5}
-  - {type: line, pts: [[500, 380], [500, 466]], w: 5}
-  - {type: umbrella, at: [360, 330], scale: 0.5, ang: 80}
-  - {type: umbrella, at: [440, 330], scale: 0.5, ang: 80}
-  - {type: person, name: p, hip: [180, 360], face: right, mood: sad, feet: {l: [158.0, 466], r: [202.0, 466]}, scarf: red}
-  - {type: drops, pts: [[150, 200], [210, 210], [180, 250], [240, 280]], scale: 0.25}
+  - {type: cloud, at: [330, 110], scale: 1.4, dark: true, rain: true}
+  - {type: poly, pts: [[60, 470], [60, 330], [250, 330], [250, 470]], fill: gold}
+  - {type: umbrella, at: [90, 300], scale: 0.6}
+  - {type: umbrella, at: [160, 290], scale: 0.6}
+  - {type: umbrella, at: [225, 300], scale: 0.6}
+  - {type: person, name: p, hip: [360, 370], face: front, mood: sad, hands: {l: [320, 420], r: [400, 420]}, feet: {l: [340, 466], r: [380, 466]}, scarf: red}
+  - {type: drops, pts: [[320, 230], [360, 220], [400, 236], [340, 290], [390, 280]], scale: 0.3}

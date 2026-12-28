@@ -1,10 +1,14 @@
 id: influence
 kind: word
 root: flu
-chain: 流进来 → 慢慢改变它 → 影响
-idea: 一条河流进池塘，池里的水被染成红色
+chain: 流进来 → 一幅画的浪流进另一幅画 → 影响
+idea: 墙上一幅画着巨浪的版画，彩色的水流从画里流出，流进旁边画家正在画的画布，新画也有一样的浪
 items:
-  - {type: river, at: [300, 300], scale: 1.0, from: [80, 80], to: [280, 300], w0: 30, w1: 50}
-  - {type: ringshape, at: [380, 380], r: 120, fill: sky, opacity: 0.4}
-  - {type: ringshape, at: [330, 340], r: 50, fill: red, opacity: 0.4}
-  - {type: bold_arrow, pts: [[150, 200], [240, 280]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[60, 90], [240, 90], [240, 250], [60, 250], [60, 90]], w: 6, smooth: false}
+  - {type: wave, at: [150, 180], scale: 0.7}
+  - {type: easel, at: [420, 320], scale: 1.1}
+  - {type: wave, at: [420, 270], scale: 0.5}
+  - {type: river, at: [300, 250], scale: 1.0, from: [240, 200], to: [380, 270], w0: 10, w1: 18}
+  - {type: bold_arrow, pts: [[250, 150], [330, 160], [370, 220]], width: 10, col: red}
+  - {type: person, hip: [530, 358], scale: 0.8, face: left, mood: think, hands: {l: [470, 280], r: [540, 410]}, feet: {l: [510, 466], r: [550, 466]}, scarf: red}

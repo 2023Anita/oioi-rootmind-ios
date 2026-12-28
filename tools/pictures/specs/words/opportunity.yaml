@@ -1,13 +1,13 @@
 id: opportunity
 kind: word
 root: port
-chain: 顺风进港的时机 → 机会
-idea: 一阵顺风吹着帆船驶进港口，太阳正好
+chain: 顺风进港的时机 → 门开了快冲过去 → 机会
+idea: 一扇门半开，金色阳光照出来，人迎着光向门冲去；角上一艘帆船顺风驶来
 items:
-  - {type: water, y: 400, x: [40, 560], rows: 3, col: sky}
-  - {type: boat, at: [230, 350], scale: 1.4}
-  - {type: pillar, at: [500, 350], scale: 0.8}
-  - {type: line, pts: [[440, 330], [560, 330]], w: 6}
-  - {type: arrow, pts: [[60, 200], [180, 220]], col: red, w: 5}
-  - {type: arrow, pts: [[60, 260], [160, 270]], col: red, w: 5}
-  - {type: sun, at: [470, 120], scale: 0.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: poly, pts: [[400, 190], [400, 466], [300, 466]], fill: gold, opacity: 0.3}
+  - {type: door, at: [400, 180], size: [130, 290], open: 0.65}
+  - {type: sun, at: [470, 110], scale: 0.6}
+  - {type: person, name: p, hip: [210, 360], lean: 25, face: right, mood: happy, hands: {r: [290, 290], l: [150, 330]}, feet: {l: [160, 466], r: [260, 440]}, scarf: red}
+  - {type: motion, at: [130, 350], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: boat, at: [110, 120], scale: 0.6}

@@ -1,11 +1,12 @@
 id: consult
 kind: word
-chain: 拿着药去问医生行不行 → 咨询；查阅
-idea: 病人拿着药瓶问医生，医生翻着厚书回答
+chain: 拿着药去问医生 → 咨询；查阅
+idea: 病人拿着一瓶药递给穿白大褂的医生，头上问号泡，医生翻开厚书查
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [180, 356], face: right, mood: think, hands: {r: [250, 290], l: [150, 400]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
-  - {type: bottle, at: [265, 270], scale: 0.5}
-  - {type: person, name: d, hip: [430, 356], face: left, mood: calm, hands: {l: [370, 300], r: [380, 310]}, feet: {l: [410, 466], r: [450, 466]}}
-  - {type: book, at: [360, 300], scale: 0.7}
-  - {type: bubble, at: [300, 140], rx: 40, ry: 30, kind: speech, tail: [240, 200], fill: gold, dots: [[290, 140], [310, 140]]}
+  - {type: person, name: p, hip: [160, 356], face: right, mood: think, hands: {r: [240, 300]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}
+  - {type: bottle, at: [250, 290], scale: 0.5}
+  - {type: bubble, at: [130, 140], rx: 50, ry: 34, kind: thought, tail: [160, 200], dots: [[110, 140], [130, 140], [150, 140]]}
+  - {type: person, name: d, hip: [430, 356], face: left, mood: calm, dress: paper, hands: {l: [360, 300], r: [400, 310]}, feet: {l: [405, 466], r: [455, 466]}}
+  - {type: book, at: [370, 296], scale: 0.7}
+  - {type: thermometer, at: [480, 270], scale: 0.4}

@@ -1,11 +1,13 @@
 id: arise
 kind: word
-chain: 从下面冒起来 → 出现；产生
-idea: 两拨人去同一口井打水，井上冒出一朵争吵的火花
+chain: 两群人抢同一口井 → 冲突冒了出来 → 出现；产生
+idea: 一口井两边各站一群人伸手去抢，井口上方冒出一道大红闪电和向上的箭头
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: well, at: [300, 380], scale: 1.2}
-  - {type: person, name: a, hip: [130, 356], face: right, mood: angry, hands: {r: [220, 330]}, feet: {l: [108, 466], r: [152, 466]}}
-  - {type: person, name: b, hip: [470, 356], face: left, mood: angry, hands: {l: [380, 330]}, feet: {l: [448, 466], r: [492, 466]}, scarf: red}
-  - {type: bolt, at: [300, 170], scale: 0.7}
-  - {type: bold_arrow, pts: [[300, 280], [300, 220]], width: 14, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: well, at: [300, 390], scale: 1.1}
+  - {type: person, hip: [150, 370], face: right, mood: angry, hands: {r: [240, 320], l: [120, 420]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: crowd, at: [70, 450], n: 2, rows: 1, gap: 40, scale: 0.7}
+  - {type: person, hip: [450, 370], face: left, mood: angry, hands: {l: [360, 320], r: [480, 420]}, feet: {l: [430, 466], r: [475, 466]}, scarf: false}
+  - {type: crowd, at: [530, 450], n: 2, rows: 1, gap: 40, scale: 0.7}
+  - {type: bolt, at: [300, 180], scale: 1.4, col: red}
+  - {type: bold_arrow, pts: [[300, 290], [300, 240]], width: 14, col: red}

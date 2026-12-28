@@ -1,11 +1,18 @@
 id: justification
 kind: word
 root: fac
-chain: 使成为正当 → 拿得出的理由 → 正当理由
-idea: 人举着一张证据纸，天平随之摆平
+chain: 使成为正当 → 拿出一条条理由 → 理由；正当理由
+idea: 人手里展开一张清单，三条理由都打了勾，面前的法官点头放下木槌
 items:
-  - {type: scale, at: [380, 170], arm: 110, tilt: 0, height: 280, left: {type: ball, r: 22, col: gold, 'off': [0, -18]}, right: {type: ball, r: 22, col: gold, 'off': [0, -18]}}
-  - {type: ground, y: 470, x: [40, 300], shadows: [[150, 45]]}
-  - {type: person, hip: [150, 360], face: right, mood: calm, hands: {l: [120, 400], r: [210, 230]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
-  - {type: paper, at: [230, 200], scale: 0.9, lines: 3}
-  - {type: bold_arrow, pts: [[260, 120], [320, 140]], width: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [140, 370], face: right, mood: calm, hands: {r: [230, 290], l: [210, 310]}, feet: {l: [120, 466], r: [160, 466]}, scarf: red}
+  - {type: paper, at: [270, 240], scale: 1.1, lines: 0}
+  - {type: b96_check, at: [250, 205], scale: 0.3}
+  - {type: b96_check, at: [250, 245], scale: 0.3}
+  - {type: b96_check, at: [250, 285], scale: 0.3}
+  - {type: line, pts: [[275, 205], [310, 205]], w: 3}
+  - {type: line, pts: [[275, 245], [310, 245]], w: 3}
+  - {type: line, pts: [[275, 285], [310, 285]], w: 3}
+  - {type: poly, pts: [[400, 470], [400, 360], [550, 360], [550, 470]], fill: gold}
+  - {type: person, hip: [480, 300], face: left, mood: happy, scale: 0.7, hands: {l: [440, 330]}, feet: {l: [470, 350], r: [490, 350]}, beard: true}
+  - {type: gavel, at: [440, 340], scale: 0.6}

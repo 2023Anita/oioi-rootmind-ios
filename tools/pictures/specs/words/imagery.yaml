@@ -1,11 +1,12 @@
 id: imagery
 kind: word
 root: imit
-chain: 像 → 文字里浮出的画面 → 意象；图像
-idea: 一本书打开，上面飘出月亮、小船和水波的画面
+chain: 文字像画 → 书页里浮出火与冰的画面 → 意象
+idea: 一本打开的诗集，书页上方左边浮出一团火焰、右边浮出一座冰山，中间一颗心
 items:
-  - {type: book, at: [300, 440], scale: 2.2}
-  - {type: moon, at: [200, 170], scale: 0.7}
-  - {type: boat, at: [360, 260], scale: 0.7}
-  - {type: line, pts: [[240, 310], [300, 290], [360, 310], [420, 290]], w: 4, col: sky}
-  - {type: dashes, pts: [[300, 400], [300, 340]], w: 3}
+  - {type: book, at: [300, 400], scale: 2.0}
+  - {type: fire, at: [180, 230], scale: 1.0}
+  - {type: b98_iceberg, at: [420, 240], scale: 0.9}
+  - {type: heart, at: [300, 200], r: 22}
+  - {type: dashes, pts: [[250, 340], [200, 290]], col: red}
+  - {type: dashes, pts: [[350, 340], [400, 300]], col: sky}

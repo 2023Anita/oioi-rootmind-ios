@@ -1,12 +1,14 @@
 id: official
 kind: word
-chain: 代表政府办事的人 → 官员；官方的
-idea: 戴帽子的官员举着盖了红章的告示，提醒大家别喝自来水
+chain: 戴徽章的政府官员 → 出来发布正式通知 → 官员；官方的
+idea: 戴帽别着徽章的官员站在挂旗讲台后，举着画了水龙头打叉的告示，居民在听
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50]]}
-  - {type: person, name: p, hip: [200, 356], face: right, mood: calm, hands: {r: [270, 260]}, feet: {l: [178, 466], r: [222, 466]}, scarf: red, hat: ink}
-  - {type: paper, at: [320, 250], lines: 3, seal: true}
-  - {type: line, pts: [[440, 470], [440, 340], [480, 340]], w: 6}
-  - {type: drops, pts: [[480, 370]], scale: 0.3}
-  - {type: line, pts: [[460, 390], [500, 430]], w: 8, col: red, smooth: false}
-  - {type: line, pts: [[500, 390], [460, 430]], w: 8, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flag, at: [110, 220], scale: 0.7, col: red}
+  - {type: poly, pts: [[150, 470], [170, 360], [290, 360], [310, 470]], fill: gold}
+  - {type: person, name: p, hip: [230, 300], face: right, mood: calm, scale: 0.9, hands: {r: [320, 210], l: [200, 330]}, feet: {l: [220, 360], r: [240, 360]}, hat: ink}
+  - {type: b97_medal, at: [218, 230], scale: 0.3}
+  - {type: paper, at: [370, 190], scale: 1.0, lines: 0}
+  - {type: b105_tap, at: [360, 190], scale: 0.5}
+  - {type: b96_cross_x, at: [380, 200], scale: 0.5}
+  - {type: crowd, at: [450, 450], scale: 0.6, n: 4}

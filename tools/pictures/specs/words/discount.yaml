@@ -1,11 +1,11 @@
 id: discount
 kind: word
 root: count
-chain: 少数一些 → 折扣；不考虑
-idea: 价签上的价钱被红线划掉，旁边一枚钱币被拿走
+chain: 价签一剪两半 → 只付一半钱 → 折扣
+idea: 一张大价签被剪刀从中间剪开，右半截掉下去，旁边的饼图只剩一半
 items:
-  - {type: tag, at: [260, 280], scale: 2.4}
-  - {type: line, pts: [[180, 280], [330, 280]], w: 8, col: red}
-  - {type: coin, at: [430, 420], scale: 0.8, stack: 3}
-  - {type: bold_arrow, pts: [[470, 330], [470, 220]], width: 12, col: red}
-  - {type: coin_face, at: [470, 180], scale: 0.3}
+  - {type: tag, at: [230, 260], scale: 2.4}
+  - {type: scissors, at: [260, 150], scale: 1.0, ang: 90}
+  - {type: dashes, pts: [[260, 200], [260, 330]], w: 3, col: red}
+  - {type: b96_pie, at: [450, 380], scale: 0.9, frac: 0.5}
+  - {type: bold_arrow, pts: [[330, 330], [370, 380]], width: 14, col: red}

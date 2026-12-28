@@ -1,11 +1,13 @@
 id: engage
 kind: word
-chain: 老师讲得有趣，学生凑上前 → 吸引；使参与
-idea: 老师指着画板，学生身体前倾、眼睛发亮地靠过来
+chain: 老师做个冒泡实验 → 学生全凑上来看 → 吸引；使参与
+idea: 老师举着冒泡冒烟的烧瓶，几个学生前倾围拢、睁大眼睛
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: board, at: [180, 230], scale: 1.6}
-  - {type: person, name: t, hip: [320, 356], face: left, mood: happy, hands: {l: [250, 250], r: [350, 340]}, feet: {l: [300, 466], r: [340, 466]}, scarf: red}
-  - {type: person, name: s, hip: [470, 380], lean: -22, face: left, mood: surprise, scale: 0.8, feet: {l: [470, 466], r: [510, 466]}}
-  - {type: star, at: [420, 200], r: 14, col: gold}
-  - {type: arrow, pts: [[540, 220], [470, 230]], col: red, w: 5}
+  - {type: person, name: t, hip: [180, 360], face: right, mood: happy, hands: {r: [260, 260], l: [150, 360]}, feet: {l: [150, 466], r: [210, 466]}, scarf: red}
+  - {type: b98_flask, at: [270, 240], scale: 0.8, bubbles: true}
+  - {type: b96_steam, at: [275, 150], scale: 0.6}
+  - {type: person, name: a, hip: [380, 390], lean: -20, face: left, mood: surprise, scale: 0.75, hands: {l: [340, 340], r: [400, 400]}, feet: {l: [370, 466], r: [400, 466]}}
+  - {type: person, name: b, hip: [460, 390], lean: -20, face: left, mood: surprise, scale: 0.75, hair: long, dress: sky, hands: {l: [420, 340], r: [480, 400]}, feet: {l: [450, 466], r: [480, 466]}}
+  - {type: person, name: c, hip: [530, 395], lean: -20, face: left, mood: happy, scale: 0.7, hands: {l: [500, 350], r: [550, 400]}, feet: {l: [520, 466], r: [545, 466]}}
+  - {type: bold_arrow, pts: [[520, 200], [420, 180], [320, 200]], width: 14, col: red}

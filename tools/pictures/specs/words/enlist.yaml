@@ -1,15 +1,15 @@
 id: enlist
 kind: word
-chain: 排队报名参军 → 征募；获得帮助
-idea: 桌后坐着军官，年轻人俯身签名，后面一排人等着
+chain: 走到征兵桌前签下名字 → 领到军帽入伍 → 征募；获得帮助
+idea: 插着旗的征兵桌后坐着军官，年轻人俯身在纸上签名，桌上放着一顶头盔
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[340, 360], [500, 360], [500, 376], [340, 376]], fill: gold}
-  - {type: line, pts: [[360, 376], [360, 466]], w: 5}
-  - {type: line, pts: [[480, 376], [480, 466]], w: 5}
-  - {type: person, name: o, hip: [470, 380], face: left, mood: calm, feet: {l: [420, 466], r: [440, 466]}, hat: sage, bend: {l_leg: -1, r_leg: -1}}
-  - {type: helmet, at: [400, 330], scale: 0.5}
-  - {type: paper, at: [370, 350], scale: 0.3}
-  - {type: person, name: p, hip: [300, 360], face: right, mood: happy, lean: 20, hands: {r: [365, 352]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
-  - {type: person, name: b, hip: [200, 376], face: right, mood: calm, scale: 0.85, feet: {l: [181.3, 466], r: [218.7, 466]}}
-  - {type: person, name: c, hip: [120, 381], face: right, mood: calm, scale: 0.8, feet: {l: [102.4, 466], r: [137.6, 466]}}
+  - {type: person, name: o, hip: [430, 350], face: left, mood: happy, hat: sage, hands: {l: [370, 350], r: [460, 340]}, feet: {l: [410, 460], r: [440, 460]}}
+  - {type: poly, pts: [[260, 360], [480, 360], [480, 376], [260, 376]], fill: gold}
+  - {type: line, pts: [[280, 376], [280, 466]]}
+  - {type: line, pts: [[460, 376], [460, 466]]}
+  - {type: flag, at: [520, 250], scale: 0.7}
+  - {type: helmet, at: [440, 345], scale: 0.4}
+  - {type: paper, at: [320, 352], scale: 0.4, lines: 2}
+  - {type: person, name: p, hip: [190, 360], lean: 25, face: right, mood: happy, hands: {r: [310, 350], l: [170, 370]}, feet: {l: [160, 466], r: [220, 466]}, scarf: red}
+  - {type: pen, at: [320, 320], scale: 0.4, ang: 20}

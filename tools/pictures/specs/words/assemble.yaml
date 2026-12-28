@@ -1,15 +1,17 @@
 id: assemble
 kind: word
 root: simil
-chain: 聚到一起 → 集合；组装
-idea: 几个人从四面八方走向中间插着旗的地方
+chain: 一块块六角镜片拼到一起 → 聚到一起 → 组装；集合
+idea: 一只手把最后一块六角形镜片放进由许多六角块拼成的大圆镜里
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: flag, at: [300, 380], scale: 0.8}
-  - {type: person, name: p, hip: [110, 385], face: right, mood: happy, scale: 0.8, feet: {l: [95.6, 466], r: [124.4, 466]}, scarf: red}
-  - {type: person, name: b, hip: [490, 385], face: left, mood: calm, scale: 0.8, feet: {l: [475.6, 466], r: [504.4, 466]}}
-  - {type: person, name: c, hip: [300, 367], face: right, mood: happy, scale: 0.5, feet: {l: [291.0, 416], r: [309.0, 416]}}
-  - {type: crowd, at: [300, 230], scale: 0.6, n: 3, rows: 1, gap: 50}
-  - {type: bold_arrow, pts: [[160, 340], [250, 360]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[440, 340], [350, 360]], width: 12, col: red}
-  - {type: bold_arrow, pts: [[300, 250], [300, 300]], width: 12, col: red}
+  - {type: poly, pts: [[300, 220], [335, 240], [335, 280], [300, 300], [265, 280], [265, 240]], fill: sky}
+  - {type: poly, pts: [[230, 260], [265, 280], [265, 320], [230, 340], [195, 320], [195, 280]], fill: sky}
+  - {type: poly, pts: [[370, 260], [405, 280], [405, 320], [370, 340], [335, 320], [335, 280]], fill: sky}
+  - {type: poly, pts: [[300, 300], [335, 320], [335, 360], [300, 380], [265, 360], [265, 320]], fill: sky}
+  - {type: poly, pts: [[230, 340], [265, 360], [265, 400], [230, 420], [195, 400], [195, 360]], fill: sky}
+  - {type: poly, pts: [[370, 340], [405, 360], [405, 400], [370, 420], [335, 400], [335, 360]], fill: sky}
+  - {type: poly, pts: [[300, 380], [335, 400], [335, 440], [300, 460], [265, 440], [265, 400]], fill: sky}
+  - {type: poly, pts: [[470, 140], [505, 160], [505, 200], [470, 220], [435, 200], [435, 160]], fill: gold}
+  - {type: hand, at: [510, 120], scale: 1.0, ang: -130, curl: 0.5, sleeve: true}
+  - {type: dashes, pts: [[450, 230], [395, 255]], col: red, w: 4, head: true}
+  - {type: dashes, pts: [[230, 260], [265, 240]], col: ink, w: 2}

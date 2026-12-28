@@ -1,10 +1,11 @@
 id: embryo
 kind: word
-chain: 蛋里正在长的小鸡 → 胚胎
-idea: 剖开的蛋里蜷着一只小小的鸡胚，连着黄色卵黄
+chain: 蛋里一个小红点 → 一天天长成小鸡的样子 → 胚胎
+idea: 三个剖开的蛋排成一行：小红点、弯成团带血管的胚胎、快成形的小鸡，红箭头连起来
 items:
-  - {type: ringshape, at: [300, 300], r: 160, fill: paper, opacity: 0.9}
-  - {type: ringshape, at: [340, 340], r: 60, fill: gold, opacity: 0.7}
-  - {type: wash, pts: [[220, 240], [280, 230], [300, 280], [270, 320], [230, 300]], col: red, opacity: 0.5}
-  - {type: eye, at: [270, 255], size: 8}
-  - {type: line, pts: [[280, 300], [320, 320]], w: 3, col: red}
+  - {type: b103_embryo_egg, at: [110, 300], scale: 1.2, stage: 0}
+  - {type: b103_embryo_egg, at: [300, 300], scale: 1.5, stage: 1}
+  - {type: b103_embryo_egg, at: [490, 300], scale: 1.2, stage: 2}
+  - {type: arrow, pts: [[175, 300], [215, 300]], col: red, w: 5}
+  - {type: arrow, pts: [[385, 300], [425, 300]], col: red, w: 5}
+  - {type: ringshape, at: [300, 300], r: 110, k: 0.6}

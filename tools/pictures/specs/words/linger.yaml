@@ -1,11 +1,11 @@
 id: linger
 kind: word
-chain: 拖得很长 → 舍不得走 → 逗留；徘徊
-idea: 夕阳下的人走到门口又回头，脚印在门前绕来绕去
+chain: 火灭了 → 烟还久久不肯散 → 逗留；徘徊
+idea: 屋里蜡烛已经熄灭，一缕缕烟还绕在房间里不散，墙上时钟走过好几圈
 items:
-  - {type: sun, at: [460, 400], scale: 1.2, half: true}
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: door, at: [90, 250], size: [100, 220], open: 0.5}
-  - {type: person, hip: [280, 380], face: left, look: 20, mood: sad, feet: {l: [260, 466], r: [300, 466]}}
-  - {type: dashes, pts: [[360, 450], [420, 430], [380, 400], [330, 430], [380, 460]], col: red}
-  - {type: clock, at: [300, 120], scale: 0.6}
+  - {type: cell_room, at: [300, 300], scale: 2.2}
+  - {type: candle, at: [220, 420], scale: 0.9}
+  - {type: line, pts: [[220, 370], [200, 320], [240, 270], [200, 220], [250, 170], [320, 190], [360, 250], [400, 210]], w: 4, col: sky}
+  - {type: line, pts: [[300, 330], [340, 290], [300, 250], [350, 230]], w: 3, col: sky}
+  - {type: clock, at: [440, 160], scale: 0.6, time: [3, 0]}
+  - {type: orbit, at: [440, 160], rx: 50, ry: 50, a0: -80, a1: 230}

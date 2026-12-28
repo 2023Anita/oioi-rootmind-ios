@@ -1,16 +1,13 @@
 id: confuse
 kind: word
 root: fus
-chain: 倒在一起 → 分不清了 → 使困惑；混淆
-idea: 两罐不同颜色的球倒进同一个碗里搅成一团，人挠头
+chain: 倒在一起 → 两样东西分不清 → 使困惑；混淆
+idea: 两把几乎一模一样的钥匙摆在面前，人挠着头，头顶一团乱线
 items:
-  - {type: jug, at: [150, 170], scale: 0.9, ang: -60, level: 0.4}
-  - {type: jug, at: [450, 170], scale: 0.9, ang: 60, level: 0.4}
-  - {type: bowl, at: [300, 350], scale: 1.6}
-  - {type: ball, at: [280, 320], r: 12, col: red}
-  - {type: ball, at: [310, 315], r: 12, col: gold}
-  - {type: ball, at: [330, 325], r: 12, col: red}
-  - {type: ball, at: [295, 300], r: 12, col: gold}
-  - {type: dashes, pts: [[200, 190], [260, 280]], w: 3, head: 12}
-  - {type: dashes, pts: [[400, 190], [340, 280]], w: 3, head: 12}
-  - {type: effort, at: [300, 330], r: 90, angles: [-160, -20], len: 16}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [160, 356], face: right, mood: think, hands: {l: [140, 200], r: [230, 330]}, feet: {l: [135, 466], r: [185, 466]}, scarf: red}
+  - {type: b102_curl, at: [170, 110], scale: 0.6, k: 1.2}
+  - {type: key, at: [380, 220], scale: 1.0}
+  - {type: key, at: [380, 340], scale: 1.0}
+  - {type: arrow, pts: [[470, 240], [470, 320]], col: red, w: 4}
+  - {type: arrow, pts: [[500, 320], [500, 240]], col: red, w: 4}

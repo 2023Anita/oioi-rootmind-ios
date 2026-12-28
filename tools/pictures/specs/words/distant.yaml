@@ -1,11 +1,13 @@
 id: distant
 kind: word
 root: sist
-chain: 分开站得很远 → 遥远的
-idea: 一条长长的路伸向天边，尽头的小房子小得像个点
+chain: 星系远到光要走几十亿年 → 遥远的
+idea: 左下角小人拿望远镜，一条极长的虚线一直伸到右上角一个小小的星系
 items:
-  - {type: path, near: [180, 420, 560], far: [300, 280]}
-  - {type: ground, y: 280, x: [40, 560], shadows: []}
-  - {type: house, at: [300, 280], scale: 0.3}
-  - {type: person, name: p, hip: [120, 425], face: right, mood: think, scale: 0.9, feet: {l: [103.8, 516], r: [136.2, 516]}, scarf: red}
-  - {type: dashes, pts: [[160, 330], [270, 290]], w: 3, col: red, head: 14}
+  - {type: ground, y: 500, x: [40, 300]}
+  - {type: person, name: p, hip: [100, 420], face: right, mood: think, scale: 0.7, hands: {r: [140, 370], l: [130, 380]}, feet: {l: [85, 496], r: [115, 496]}, scarf: red}
+  - {type: telescope, at: [160, 360], scale: 0.5, ang: -35}
+  - {type: dashes, pts: [[190, 340], [300, 260], [400, 180], [500, 100]], w: 3, col: red}
+  - {type: b96_galaxy, at: [520, 85], scale: 0.3}
+  - {type: star_sky, pts: [[300, 120], [420, 260], [220, 180], [480, 230]]}
+  - {type: clock, at: [380, 340], scale: 0.4}

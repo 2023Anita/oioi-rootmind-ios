@@ -1,9 +1,15 @@
 id: gallon
 kind: word
-chain: 一大桶水的量 → 加仑
-idea: 人双手提着两只装满水的大桶
+chain: 一大桶倒出来能装满好多杯 → 液体计量单位 → 加仑
+idea: 一个装满牛奶的大提桶，红色等号箭头指向旁边一排装满的杯子
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 360], face: front, mood: strain, hands: {l: [220, 360], r: [380, 360]}, feet: {l: [278.0, 466], r: [322.0, 466]}, scarf: red}
-  - {type: jug, at: [210, 420], scale: 0.8, level: 0.9}
-  - {type: jug, at: [390, 420], scale: 0.8, level: 0.9, flip: true}
+  - {type: b97_bucket, at: [150, 360], scale: 1.6, level: 0.85}
+  - {type: bold_arrow, pts: [[250, 360], [320, 360]], width: 14, col: red}
+  - {type: b97_glass, at: [360, 420], scale: 0.5}
+  - {type: b97_glass, at: [410, 420], scale: 0.5}
+  - {type: b97_glass, at: [460, 420], scale: 0.5}
+  - {type: b97_glass, at: [510, 420], scale: 0.5}
+  - {type: b97_glass, at: [385, 340], scale: 0.5}
+  - {type: b97_glass, at: [435, 340], scale: 0.5}
+  - {type: b97_glass, at: [485, 340], scale: 0.5}

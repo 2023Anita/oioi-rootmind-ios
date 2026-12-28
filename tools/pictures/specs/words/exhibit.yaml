@@ -1,12 +1,12 @@
 id: exhibit
 kind: word
 root: hab
-chain: 拿出来 → 摆出来给人看 → 展出；表现；展品
-idea: 一只手把一只花瓶从箱子里拿出来放到展台上，红箭头向外
+chain: 把宝物拿出来放进展柜 → 给人看 → 展出；展品
+idea: 灯光照着高台上的玻璃展柜，柜里一只古陶罐，两位参观者站在前面看
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: box, at: [80, 380], size: [140, 90], depth: 18, faces: {front: gold, top: gold}, opacity: {top: 0.3}}
-  - {type: box, at: [340, 330], size: [140, 140], depth: 18, faces: {front: gold, top: gold}}
-  - {type: pot, at: [410, 280], scale: 1.0, col: red}
-  - {type: bold_arrow, pts: [[150, 330], [230, 200], [350, 220]], width: 16, col: red}
-  - {type: star, at: [480, 200], r: 14, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: pot, at: [330, 290], scale: 1.0}
+  - {type: b98_gem_case, at: [330, 300], scale: 1.4}
+  - {type: b98_spotlight, at: [480, 70], to: [340, 260], spread: 90, scale: 0.6}
+  - {type: person, name: a, hip: [120, 360], face: right, mood: surprise, hands: {r: [160, 330], l: [100, 370]}, feet: {l: [100, 466], r: [140, 466]}, scarf: red}
+  - {type: person, name: b, hip: [200, 375], face: right, mood: happy, scale: 0.8, hair: long, dress: sky, hands: {r: [230, 360], l: [180, 380]}, feet: {l: [185, 466], r: [215, 466]}}

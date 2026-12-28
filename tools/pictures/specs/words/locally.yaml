@@ -1,13 +1,15 @@
 id: locally
 kind: word
 root: loc
-chain: 在本地 → 就在附近 → 在当地
-idea: 房子旁边就是菜园，人提着菜篮走几步就到家
+chain: 菜就种在家门口 → 不用远运 → 在当地
+idea: 房子旁就是菜园，短短一个箭头把菜送到家；远处一辆运菜卡车走长路被打叉
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: house, at: [430, 470], scale: 1.6}
-  - {type: sprout, at: [130, 440], scale: 0.6, stage: 2}
-  - {type: sprout, at: [200, 440], scale: 0.6, stage: 2}
-  - {type: person, hip: [290, 360], face: right, mood: happy, hands: {r: [330, 400], l: [260, 400]}, feet: {l: [260, 466], r: [320, 466]}, scarf: red}
-  - {type: bowl, at: [335, 410], scale: 0.5}
-  - {type: dashes, pts: [[250, 460], [340, 460]], w: 3, head: 12, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [130, 470], scale: 0.9}
+  - {type: sprout, at: [250, 466], scale: 0.6, stage: 2}
+  - {type: sprout, at: [300, 466], scale: 0.6, stage: 2}
+  - {type: b96_corn, at: [350, 430], scale: 0.6}
+  - {type: bold_arrow, pts: [[260, 380], [200, 380]], width: 14, col: red}
+  - {type: b97_car, at: [440, 150], scale: 0.8, kind: pickup}
+  - {type: dashes, pts: [[540, 230], [400, 240], [260, 220], [120, 240]], w: 3}
+  - {type: b96_cross_x, at: [440, 150], scale: 0.8}

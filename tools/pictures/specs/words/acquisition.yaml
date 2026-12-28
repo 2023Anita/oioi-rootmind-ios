@@ -1,11 +1,12 @@
 id: acquisition
 kind: word
 root: quest
-chain: 获得的东西 → 获得；习得
-idea: 人抱着一个新箱子走回家，脸上很开心
+chain: 把宝石收进自己的包里 → 获得
+idea: 人手里捧着一颗大宝石，正往打开的背包里放，红箭头指向背包
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 50]]}
-  - {type: house, at: [470, 470], scale: 1.1}
-  - {type: person, name: p, hip: [300, 364], face: right, mood: happy, feet: {l: [282.0, 466], r: [318.0, 466]}, hands: {r: [360, 320], l: [352, 330]}, scarf: red}
-  - {type: box, at: [340, 290], size: [70, 60], depth: 18, faces: {front: red, top: red}, opacity: {top: 0.35}}
-  - {type: bold_arrow, pts: [[120, 200], [260, 200]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_backpack, at: [400, 410], scale: 1.0}
+  - {type: person, name: p, hip: [230, 360], lean: 10, face: right, mood: happy, hands: {r: [340, 280], l: [325, 290]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: gem, at: [340, 255], scale: 1.1}
+  - {type: bold_arrow, pts: [[380, 210], [420, 260], [410, 330]], width: 16, col: red}
+  - {type: star, at: [300, 190], r: 10, col: gold}

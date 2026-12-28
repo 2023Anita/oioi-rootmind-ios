@@ -1,11 +1,13 @@
 id: mode
 kind: word
 root: mod
-chain: 做事的方式 → 方式；模式
-idea: 三条路三种走法：步行的人、轮子和小船，人在中间挑一种
+chain: 做事的方式 → 骑车开车坐船选一种 → 方式；模式
+idea: 路标下摆着三种出行方式：自行车、汽车、小船，自行车被红圈选中
 items:
-  - {type: signpost, at: [300, 330], scale: 1.2}
-  - {type: footprints, pts: [[90, 450], [180, 430]], n: 4, scale: 0.5}
-  - {type: wheel, at: [300, 450], scale: 0.6}
-  - {type: boat, at: [500, 440], scale: 0.6}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 30]]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: signpost, at: [300, 240], scale: 1.0}
+  - {type: b105_bike, at: [130, 420], scale: 1.0}
+  - {type: ringshape, at: [130, 420], r: 80}
+  - {type: b97_car, at: [320, 430], scale: 0.8}
+  - {type: boat, at: [480, 430], scale: 0.7}
+  - {type: person, hip: [160, 300], face: right, mood: happy, scale: 0.5, feet: {l: [150, 340], r: [170, 340]}, scarf: red}

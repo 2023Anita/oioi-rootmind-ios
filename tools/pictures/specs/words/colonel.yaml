@@ -1,11 +1,12 @@
 id: colonel
 kind: word
-chain: 戴帽军官领着队伍 → 上校
-idea: 戴军帽、胸前有星的军官举手指向前方，身后一排士兵
+chain: 肩扛金章、胸挂勋章 → 带兵的军官 → 上校
+idea: 肩上金色肩章、胸前勋章的军官敬礼，身后一排戴头盔的士兵
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 50]]}
-  - {type: crowd, at: [160, 430], scale: 1.4}
-  - {type: person, name: p, hip: [380, 360], face: right, mood: shout, hat: ink, hands: {r: [470, 240], l: [350, 380]}, feet: {l: [350, 466], r: [410, 466]}, scarf: red}
-  - {type: star, at: [385, 305], r: 10, col: gold}
-  - {type: star, at: [365, 305], r: 10, col: gold}
-  - {type: bold_arrow, pts: [[240, 160], [380, 150]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: s1, hip: [370, 400], face: left, scale: 0.6, hat: sage, feet: {l: [360, 466], r: [380, 466]}}
+  - {type: person, name: s2, hip: [430, 400], face: left, scale: 0.6, hat: sage, feet: {l: [420, 466], r: [440, 466]}}
+  - {type: person, name: s3, hip: [490, 400], face: left, scale: 0.6, hat: sage, feet: {l: [480, 466], r: [500, 466]}}
+  - {type: person, name: p, hip: [220, 356], face: right, mood: calm, hat: ink, hands: {r: [250, 420], l: [190, 420]}, feet: {l: [195, 466], r: [245, 466]}, scarf: red}
+  - {type: b102_epaulette, at: [234, 262], scale: 1.0}
+  - {type: b97_medal, at: [240, 310], scale: 0.5}

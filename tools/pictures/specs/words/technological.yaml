@@ -1,12 +1,12 @@
 id: technological
 kind: word
 root: techn
-chain: 科技带来的 → 技术上的 → 技术的
-idea: 冒着蒸汽的火车车厢由齿轮带动往前开
+chain: 蒸汽火车超过马车 → 技术进步 → 技术的
+idea: 冒烟的蒸汽火车在铁轨上飞驰，超过后面慢吞吞的马车，红箭头向前
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: cart_wagon, at: [300, 380], scale: 1.8}
-  - {type: cloud, at: [180, 220], scale: 0.8}
-  - {type: cloud, at: [120, 160], scale: 0.6}
-  - {type: gear, at: [430, 220], scale: 0.8}
-  - {type: motion, at: [110, 380], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[40, 450], [560, 450]], w: 4}
+  - {type: b108_train, at: [380, 410], scale: 1.4}
+  - {type: cart_wagon, at: [100, 410], scale: 0.7}
+  - {type: motion, at: [220, 360], ang: 180, n: 4, len: 40, gap: 16}
+  - {type: bold_arrow, pts: [[300, 120], [430, 110], [540, 120]], width: 20, col: red}

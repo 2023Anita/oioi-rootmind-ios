@@ -1,11 +1,15 @@
 id: fury
 kind: word
 root: fur
-chain: 狂怒 → 怒火像暴风雨
-idea: 人怒吼，头顶乌云打下闪电
+chain: 狂怒 → 暴风雨怒吼掀翻小船 → 狂怒
+idea: 漆黑的乌云劈下闪电，巨浪掀起，一条小船被抛到半空倾斜，狂风线横扫
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: cloud, at: [300, 90], scale: 1.6, dark: true}
-  - {type: bolt, at: [300, 160], scale: 0.8}
-  - {type: person, hip: [300, 360], face: front, mood: shout, hands: {l: [220, 240], r: [380, 240]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red, head_wash: red}
-  - {type: effort, at: [300, 240], r: 60, angles: [-170, -10], len: 16, col: red}
+  - {type: cloud, at: [200, 90], scale: 1.6, dark: true}
+  - {type: cloud, at: [420, 100], scale: 1.5, dark: true}
+  - {type: bolt, at: [300, 190], scale: 0.9}
+  - {type: bolt, at: [480, 200], scale: 0.7}
+  - {type: water, y: 470, x: [40, 560], rows: 3, gap: 14}
+  - {type: wave, at: [180, 380], scale: 1.6}
+  - {type: boat, at: [400, 330], scale: 1.1, ang: -35, sail: true}
+  - {type: motion, at: [120, 230], ang: 0, n: 4, len: 70, gap: 16}
+  - {type: effort, at: [400, 330], r: 70, angles: [200, 250, 300, 340], len: 18}

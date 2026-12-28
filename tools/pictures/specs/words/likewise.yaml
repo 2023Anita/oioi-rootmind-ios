@@ -1,13 +1,16 @@
 id: likewise
 kind: word
-chain: 这边这么做，那边也照样做 → 同样地
-idea: 左边两只狼一起围猎，右边两个人也一样合力抬起一根木头
+chain: 狼成群打猎 → 狮子也照样合作 → 同样地
+idea: 上排三只狼围着一头鹿，下排三只狮子以同样的队形围着一头牛，两条一样的箭头
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: wolf, at: [100, 410], scale: 0.8}
-  - {type: wolf, at: [210, 430], scale: 0.8}
-  - {type: dashes, pts: [[290, 120], [290, 470]], w: 3}
-  - {type: log, at: [440, 300], scale: 1.4}
-  - {type: person, name: a, hip: [380, 380], scale: 0.8, face: right, mood: strain, hands: {r: [390, 310], l: [380, 315]}, feet: {l: [360, 468], r: [400, 468]}}
-  - {type: person, name: b, hip: [500, 380], scale: 0.8, face: left, mood: strain, hands: {l: [490, 310], r: [500, 315]}, feet: {l: [480, 468], r: [520, 468]}, scarf: red}
-  - {type: arrow, pts: [[200, 200], [380, 200]], col: red, w: 5}
+  - {type: wolf, at: [100, 160], scale: 0.6}
+  - {type: wolf, at: [200, 130], scale: 0.6}
+  - {type: wolf, at: [200, 200], scale: 0.6}
+  - {type: b98_deer, at: [430, 160], scale: 0.8}
+  - {type: bold_arrow, pts: [[270, 160], [340, 160]], width: 14, col: red}
+  - {type: line, pts: [[60, 290], [540, 290]], w: 2}
+  - {type: b98_lion, at: [100, 400], scale: 0.6}
+  - {type: b98_lion, at: [200, 370], scale: 0.6}
+  - {type: b98_lion, at: [200, 440], scale: 0.6}
+  - {type: ox, at: [440, 410], scale: 0.7}
+  - {type: bold_arrow, pts: [[270, 400], [340, 400]], width: 14, col: red}

@@ -1,12 +1,16 @@
 id: documentary
 kind: word
 root: doc
-chain: 记录真事的 → 纪录片；文献的
-idea: 屏幕上放着真实的山林和飞鸟，观众在看
+chain: 镜头拍下真实发生的事 → 放给大家看 → 纪录片
+idea: 三脚架上的摄像机对着海滩上被塑料瓶缠住的海龟拍摄，右上电视里播着同一画面
 items:
-  - {type: poly, pts: [[140, 110], [460, 110], [460, 330], [140, 330]], fill: sky}
-  - {type: line, pts: [[140, 110], [460, 110], [460, 330], [140, 330], [140, 110]], w: 5}
-  - {type: mountain, at: [260, 290]}
-  - {type: tree, at: [380, 280], scale: 0.6}
-  - {type: bird, at: [330, 160], scale: 0.6}
-  - {type: crowd, at: [300, 460], scale: 1.12, n: 4, rows: 1}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_turtle, at: [380, 430], scale: 0.9}
+  - {type: b98_liqbottle, at: [450, 440], scale: 0.35, ang: 80}
+  - {type: b97_camera, at: [150, 300], scale: 0.9}
+  - {type: line, pts: [[150, 330], [110, 466]]}
+  - {type: line, pts: [[150, 330], [190, 466]]}
+  - {type: line, pts: [[150, 330], [150, 466]]}
+  - {type: sight, from: [190, 300], to: [380, 430], spread: 70, opacity: 0.2}
+  - {type: b98_tv, at: [440, 150], scale: 1.0}
+  - {type: b96_turtle, at: [440, 150], scale: 0.4}

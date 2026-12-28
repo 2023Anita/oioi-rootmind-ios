@@ -1,12 +1,15 @@
 id: testimony
 kind: word
 root: test
-chain: 见证人说出的话 → 证词 → 证明
-idea: 证人一手举起一手按书，旁边一份写满字的纸
+chain: 证人说出亲眼所见 → 证词；证明
+idea: 证人站在证人席举手说话，话泡里画着他看见的事（小偷翻窗），法官拿法槌听
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 45]]}
-  - {type: line, pts: [[340, 352], [340, 466]], w: 6}
-  - {type: line, pts: [[300, 466], [380, 466]], w: 6}
-  - {type: book, at: [340, 316], scale: 0.6}
-  - {type: person, name: p, hip: [200, 356], face: right, mood: calm, hands: {r: [226, 196], l: [312, 326]}, feet: {l: [178, 466], r: [222, 466]}, bend: {r_arm: 1}, scarf: red}
-  - {type: paper, at: [470, 280], lines: 6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 60], [470, 50]]}
+  - {type: box, at: [90, 380], size: [120, 86], depth: 18, dang: -30, faces: {front: gold}}
+  - {type: person, name: w, hip: [150, 320], face: right, mood: calm, scale: 0.9, hands: {r: [200, 250], l: [180, 380]}, feet: {l: [140, 386], r: [160, 386]}, scarf: red}
+  - {type: bubble, at: [330, 170], rx: 130, ry: 90, kind: speech, tail: [210, 260], fill: paper}
+  - {type: house, at: [290, 230], scale: 0.6}
+  - {type: person, name: t, hip: [380, 190], lean: 20, face: right, mood: calm, scale: 0.5, hands: {r: [410, 160], l: [360, 200]}, feet: {l: [360, 240], r: [400, 240]}}
+  - {type: sack, at: [420, 150], scale: 0.4}
+  - {type: person, name: j, hip: [490, 370], face: left, mood: think, hands: {l: [450, 330], r: [510, 400]}, feet: {l: [470, 466], r: [510, 466]}, beard: true}
+  - {type: gavel, at: [430, 320], scale: 0.7}

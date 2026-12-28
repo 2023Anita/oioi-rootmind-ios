@@ -1,9 +1,13 @@
 id: trauma
 kind: word
-chain: 受伤后头上总压着乌云 → 心身都留下伤 → 创伤
-idea: 人抱膝坐着，胳膊缠绷带，头顶一朵乌云在下雨
+chain: 伤口好了，心里还在打雷 → 心身都留下伤 → 创伤
+idea: 胳膊缠绷带的士兵抱膝坐着发抖，头顶的想法泡里是爆炸火光和闪电
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 420], face: right, mood: sad, hands: {l: [350, 380], r: [360, 390]}, feet: {l: [360, 466], r: [380, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: bandage, at: [330, 360], scale: 0.5, ang: 30}
-  - {type: cloud, at: [300, 170], scale: 1.4, dark: true, rain: true}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[260, 60]]}
+  - {type: person, name: p, hip: [250, 410], face: right, mood: sad, hands: {r: [310, 380], l: [300, 390]}, feet: {l: [320, 466], r: [340, 466]}, bend: {l_leg: 1, r_leg: 1}, hat: sage}
+  - {type: bandage, at: [275, 370], scale: 0.45, ang: 40}
+  - {type: effort, at: [250, 300], r: 50, angles: [-160, -20], len: 12, col: red}
+  - {type: bubble, at: [420, 150], rx: 120, ry: 85, kind: thought, tail: [300, 270], fill: paper}
+  - {type: fire, at: [400, 170], scale: 0.6}
+  - {type: bolt, at: [470, 140], scale: 0.6}
+  - {type: bolt, at: [350, 130], scale: 0.5}

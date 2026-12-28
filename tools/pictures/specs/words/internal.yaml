@@ -1,11 +1,10 @@
 id: internal
 kind: word
-chain: 放大镜看进身体里面 → 内部的
-idea: 一个人站着，放大镜罩在他胸口，镜片里露出心脏
+chain: 箱子外壳里面藏着齿轮 → 里面的 → 内部的
+idea: 一个半透明的箱子，看得见里面转着的齿轮，红箭头指向里面
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 356], face: front, mood: calm, scale: 1.1, feet: {l: [270, 466], r: [330, 466]}}
-  - {type: ringshape, at: [300, 290], r: 52, fill: paper, opacity: 0.9}
-  - {type: heart_organ, at: [300, 292], scale: 0.55}
-  - {type: magnifier, at: [330, 320], scale: 1.6}
-  - {type: arrow, pts: [[480, 200], [370, 270]], col: red, w: 5}
+  - {type: ground, y: 480, x: [40, 560], shadows: [[300, 160]]}
+  - {type: box, at: [170, 230], size: [240, 230], depth: 60, faces: {front: paper, top: gold, side: gold}, opacity: {front: 0.15}}
+  - {type: gear, at: [260, 330], scale: 1.1, teeth: 10, col: red}
+  - {type: gear, at: [350, 400], scale: 0.7, teeth: 8}
+  - {type: bold_arrow, pts: [[540, 140], [460, 220], [370, 300]], width: 20, col: red}

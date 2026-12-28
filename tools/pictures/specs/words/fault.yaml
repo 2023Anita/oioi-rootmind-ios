@@ -1,13 +1,13 @@
 id: fault
 kind: word
-chain: 岩层沿一道裂缝错开 → 断层；过错
-idea: 两块岩层沿斜裂缝上下错开，箭头一上一下
+chain: 打碎花瓶，手指着你 → 是你的错 → 过错（也作断层）
+idea: 地上碎了一个花瓶，一个人低头认错，一只大手指着他
 items:
-  - {type: poly, pts: [[60, 220], [280, 220], [340, 520], [60, 520]], fill: gold}
-  - {type: poly, pts: [[290, 280], [540, 280], [540, 560], [350, 560]], fill: gold, opacity: 0.8}
-  - {type: line, pts: [[60, 300], [300, 300]], w: 4}
-  - {type: line, pts: [[315, 360], [540, 360]], w: 4}
-  - {type: line, pts: [[60, 400], [320, 400]], w: 4}
-  - {type: line, pts: [[335, 460], [540, 460]], w: 4}
-  - {type: bold_arrow, pts: [[180, 200], [180, 110]], width: 16, col: red}
-  - {type: bold_arrow, pts: [[440, 180], [440, 260]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[340, 466], [360, 430], [380, 466]], fill: sky}
+  - {type: poly, pts: [[390, 466], [410, 420], [436, 440], [430, 466]], fill: sky}
+  - {type: poly, pts: [[445, 466], [460, 446], [480, 466]], fill: sky}
+  - {type: flower, at: [470, 420], scale: 0.4}
+  - {type: person, hip: [230, 364], lean: 10, look: 25, face: right, mood: sad, hands: {l: [210, 420], r: [250, 420]}, feet: {l: [204, 466], r: [258, 466]}, scarf: red}
+  - {type: hand, at: [470, 220], scale: 1.1, ang: -100, curl: 0.6}
+  - {type: arrow, pts: [[400, 230], [300, 250]], col: red}

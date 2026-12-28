@@ -1,11 +1,17 @@
 id: ideology
 kind: word
 root: log
-chain: 关于观念的学说 → 一群人信的那套想法 → 意识形态
-idea: 一面旗子上画着灯泡，一群人跟着旗子走
+chain: 一本学说里的观念装进众人脑中 → 意识形态
+idea: 一本打开的大书冒出一个观念符号，箭头分到下面一排人的头上，每人头顶都出现同样的符号
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: flag, at: [150, 200], scale: 1.6}
-  - {type: bulb, at: [190, 170], scale: 0.5, 'on': true}
-  - {type: crowd, at: [380, 430], scale: 2.0, n: 4, rows: 2}
-  - {type: bold_arrow, pts: [[320, 300], [220, 290]], width: 14, col: red}
+  - {type: book, at: [300, 120], scale: 1.4}
+  - {type: star, at: [300, 60], r: 18, col: red}
+  - {type: crowd, at: [300, 440], n: 5, rows: 1, gap: 90}
+  - {type: dashes, pts: [[260, 180], [120, 330]], col: red, head: true}
+  - {type: dashes, pts: [[300, 180], [300, 330]], col: red, head: true}
+  - {type: dashes, pts: [[340, 180], [480, 330]], col: red, head: true}
+  - {type: star, at: [120, 360], r: 10, col: red}
+  - {type: star, at: [210, 360], r: 10, col: red}
+  - {type: star, at: [300, 360], r: 10, col: red}
+  - {type: star, at: [390, 360], r: 10, col: red}
+  - {type: star, at: [480, 360], r: 10, col: red}

@@ -1,13 +1,22 @@
 id: exhaustive
 kind: word
 root: haust
-chain: 把井水汲干 → 一点不剩地找遍 → 详尽的；彻底的
-idea: 人把井里的水一桶桶全打了上来，井底露出了干泥
+chain: 每个抽屉都拉开翻遍 → 一格都不落下 → 详尽的；彻底的
+idea: 一排档案柜所有抽屉都被拉开，文件散出，旁边清单每一项都打满钩，人还在翻最后一格
 items:
-  - {type: ground, y: 440, x: [40, 560]}
-  - {type: well, at: [300, 380], scale: 1.6}
-  - {type: person, hip: [140, 350], lean: -10, face: right, mood: strain, hands: {r: [220, 300], l: [210, 310]}, feet: {l: [110, 436], r: [170, 436]}}
-  - {type: jug, at: [460, 410], scale: 0.6, level: 0.8}
-  - {type: jug, at: [520, 410], scale: 0.6, level: 0.8}
-  - {type: jug, at: [490, 350], scale: 0.6, level: 0.8}
-  - {type: drop, at: [300, 500], scale: 0.3, col: gold}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: box, at: [260, 140], size: [160, 330], depth: 20, faces: {front: sky}}
+  - {type: poly, pts: [[270, 160], [450, 160], [450, 220], [270, 220]], fill: paper}
+  - {type: poly, pts: [[270, 240], [450, 240], [450, 300], [270, 300]], fill: paper}
+  - {type: poly, pts: [[270, 320], [450, 320], [450, 380], [270, 380]], fill: paper}
+  - {type: poly, pts: [[270, 400], [450, 400], [450, 460], [270, 460]], fill: paper}
+  - {type: paper, at: [490, 450], scale: 0.4, lines: 2, ang: 20}
+  - {type: paper, at: [520, 420], scale: 0.4, lines: 2, ang: -30}
+  - {type: person, name: p, hip: [140, 360], face: right, mood: think, hands: {r: [270, 430], l: [120, 360]}, feet: {l: [110, 466], r: [170, 466]}, scarf: red}
+  - {type: poly, pts: [[60, 80], [180, 80], [180, 220], [60, 220]], fill: paper}
+  - {type: b96_check, at: [90, 110], scale: 0.25}
+  - {type: b96_check, at: [90, 150], scale: 0.25}
+  - {type: b96_check, at: [90, 190], scale: 0.25}
+  - {type: line, pts: [[115, 110], [165, 110]], w: 2}
+  - {type: line, pts: [[115, 150], [165, 150]], w: 2}
+  - {type: line, pts: [[115, 190], [165, 190]], w: 2}

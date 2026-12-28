@@ -1,10 +1,11 @@
 id: angel
 kind: word
-chain: 你跌倒时伸手扶起你的人 → 天使；好人
-idea: 一个人弯腰伸手把摔倒的人拉起来，头上一颗心
+chain: 背上长着翅膀，来扶起摔倒的人 → 天使；好人
+idea: 背后张开一对白色翅膀的人俯身把摔倒的人扶起来
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: f, hip: [200, 440], lean: -40, face: right, mood: sad, scale: 0.85, hands: {r: [300, 350]}, feet: {l: [100, 466], r: [140, 466]}}
-  - {type: person, name: h, hip: [370, 356], lean: -15, face: left, mood: happy, hands: {l: [305, 350], r: [400, 400]}, feet: {l: [350, 466], r: [400, 466]}, scarf: red}
-  - {type: heart, at: [370, 140], r: 28}
-  - {type: bold_arrow, pts: [[120, 300], [120, 200]], width: 14, col: red}
+  - {type: b96_wing, at: [352, 300], scale: 1.4, flip: true, ang: 15}
+  - {type: b96_wing, at: [348, 296], scale: 1.4, flip: true, ang: -15}
+  - {type: person, name: a, hip: [370, 360], lean: -25, face: left, mood: happy, hands: {l: [260, 360], r: [275, 350]}, feet: {l: [360, 466], r: [400, 466]}, scarf: red}
+  - {type: person, name: f, hip: [190, 430], lean: -40, face: right, mood: sad, hands: {r: [272, 352], l: [150, 470]}, feet: {l: [250, 466], r: [270, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: false}
+  - {type: cloud, at: [130, 110], scale: 0.6}

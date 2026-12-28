@@ -1,10 +1,15 @@
 id: homicide
 kind: word
 root: cis
-chain: 把人杀死 → 杀人；命案
-idea: 法槌敲响，旁边是一座墓碑和一枚放大镜
+chain: 把人杀死 → 地上留下人形轮廓 → 杀人；命案
+idea: 地上画着一个人形虚线轮廓，周围拉起警戒带，一名侦探拿放大镜蹲着查看
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: tombstone, at: [180, 380], scale: 1.4}
-  - {type: gavel, at: [420, 250], scale: 1.2}
-  - {type: magnifier, at: [420, 420], scale: 0.8}
+  - {type: dashes, pts: [[200, 440], [260, 420], [300, 430], [360, 420], [420, 440], [360, 450], [300, 446], [250, 456], [200, 440]], col: ink}
+  - {type: ringshape, at: [180, 436], r: 16, fill: false}
+  - {type: line, pts: [[100, 380], [520, 390]], w: 6, col: gold}
+  - {type: stake, at: [100, 420], scale: 0.4}
+  - {type: stake, at: [520, 430], scale: 0.4}
+  - {type: person, hip: [460, 404], lean: 25, face: left, mood: think, hat: ink, hands: {l: [380, 400], r: [480, 440]}, feet: {l: [420, 466], r: [500, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: magnifier, at: [360, 400], scale: 0.6, ang: 45}
+  - {type: axe, at: [100, 150], scale: 0.4}

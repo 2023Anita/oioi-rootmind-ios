@@ -1,13 +1,15 @@
 id: designate
 kind: word
 root: sign
-chain: 做标记指出来 → 指定；命名
-idea: 几块空地里，人把红旗插在其中一块上
+chain: 一片林子里 → 点名挑出这棵挂红牌 → 指定；命名
+idea: 一排树中一只手把红牌挂到其中一棵上，那棵被红圈圈出
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: dashes, pts: [[60, 440], [180, 440]], w: 3, col: ink}
-  - {type: dashes, pts: [[220, 440], [340, 440]], w: 3, col: ink}
-  - {type: dashes, pts: [[380, 440], [500, 440]], w: 3, col: ink}
-  - {type: flag, at: [300, 360], scale: 0.9}
-  - {type: person, name: p, hip: [200, 364], face: right, mood: calm, feet: {l: [182.0, 466], r: [218.0, 466]}, hands: {r: [276, 380]}, scarf: red}
-  - {type: arrow, pts: [[440, 300], [340, 340]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: tree, at: [100, 330], scale: 0.7}
+  - {type: tree, at: [210, 330], scale: 0.7}
+  - {type: tree, at: [320, 310], scale: 0.9}
+  - {type: tree, at: [430, 330], scale: 0.7}
+  - {type: tree, at: [530, 330], scale: 0.6}
+  - {type: tag, at: [340, 330], scale: 0.6, col: red}
+  - {type: hand, at: [400, 200], scale: 0.8, ang: -120, flip: true}
+  - {type: dashes, pts: [[250, 200], [320, 170], [400, 200], [410, 300], [320, 420], [240, 320], [250, 200]], w: 3, col: red}

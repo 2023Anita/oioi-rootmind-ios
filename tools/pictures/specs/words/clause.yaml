@@ -1,9 +1,10 @@
 id: clause
 kind: word
 root: clud
-chain: 关起来的一段 → 条款；从句
-idea: 一张文件上有一段被红色括号框了起来
+chain: 关起来的一段 → 合同里单独的一条 → 条款；从句
+idea: 一份长合同，其中一段被红框框住，手指着那一段，旁边放大镜
 items:
-  - {type: paper, at: [300, 300], scale: 3.2, lines: 7}
-  - {type: line, pts: [[180, 250], [165, 250], [165, 330], [180, 330]], w: 6, col: red}
-  - {type: line, pts: [[420, 250], [435, 250], [435, 330], [420, 330]], w: 6, col: red}
+  - {type: paper, at: [270, 290], scale: 2.6, lines: 8}
+  - {type: b102_frame, at: [270, 300], size: [200, 54], k: 1.4, line: red}
+  - {type: hand, at: [470, 330], scale: 0.9, ang: -90, spread: 0, curl: 0.5, sleeve: true}
+  - {type: magnifier, at: [480, 150], scale: 0.8}

@@ -1,10 +1,13 @@
 id: commit
 kind: word
 root: mit
-chain: 全部交出去 → 托付；承诺 → 犯（错）
-idea: 一只手把一整箱东西全推给另一只手，红箭头
+chain: 全部交出去 → 把整袋钱托付给新图书馆 → 承诺；托付
+idea: 人把一整袋钱交到正在搭建的图书馆工地上，脚手架上摞着书
 items:
-  - {type: hand, at: [130, 360], scale: 1.1, ang: 80}
-  - {type: box, at: [220, 300], size: [160, 110], depth: 40, faces: {front: red, top: gold}, opacity: {top: 0.3}}
-  - {type: hand, at: [470, 360], scale: 1.1, ang: -80, flip: true}
-  - {type: bold_arrow, pts: [[160, 200], [300, 180], [440, 200]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: blocks, at: [320, 470], size: [70, 46], cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0.5, 2]], cols: [gold, ink]}
+  - {type: book, at: [480, 300], scale: 0.7}
+  - {type: book, at: [400, 260], scale: 0.6}
+  - {type: person, name: p, hip: [150, 356], lean: 10, face: right, mood: happy, hands: {r: [260, 300], l: [250, 320]}, feet: {l: [125, 466], r: [175, 466]}, scarf: red}
+  - {type: moneybag, at: [270, 290], scale: 0.9}
+  - {type: bold_arrow, pts: [[280, 200], [340, 200], [380, 260]], width: 16, col: red}

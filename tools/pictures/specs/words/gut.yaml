@@ -1,13 +1,12 @@
 id: gut
 kind: word
-chain: 肚子里一阵不对劲 → 肠；直觉
-idea: 人看着递来的合同，肚子里盘着的肠子一紧，冒出红色警告线
+chain: 肚子里的肠子一紧，觉得不对劲 → 肠；直觉
+idea: 一个人面前递来一张合同，他肚子上画出盘绕的肠子并冒出红色警报线，他摆手拒绝
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 380], face: right, mood: think, hands: {r: [280, 330], l: [200, 350]}, feet: {l: [190, 466], r: [250, 466]}, scarf: red}
-  - {type: orbit, at: [222, 345], rx: 26, ry: 18, a0: 0, a1: 700, col: red}
-  - {type: effort, at: [222, 345], r: 36, angles: [-30, 0, 30], len: 14, col: red}
-  - {type: paper, at: [430, 300], scale: 0.9}
-  - {type: hand, at: [460, 380], scale: 0.7, ang: -60, flip: true}
-  - {type: line, pts: [[300, 200], [330, 230]], w: 5, col: red}
-  - {type: line, pts: [[330, 200], [300, 230]], w: 5, col: red}
+  - {type: person, hip: [240, 300], scale: 1.45, face: front, mood: think, hands: {l: [380, 200], r: [150, 280]}, feet: {l: [196, 466], r: [290, 466]}, scarf: red}
+  - {type: b104_intestine, at: [244, 240], scale: 0.9}
+  - {type: effort, at: [244, 240], r: 80, angles: [160, 200, 340, 20], len: 18}
+  - {type: paper, at: [470, 180], scale: 0.9, lines: 4}
+  - {type: hand, at: [400, 190], scale: 0.7, ang: 90}
+  - {type: b96_cross_x, at: [480, 300], scale: 0.5}

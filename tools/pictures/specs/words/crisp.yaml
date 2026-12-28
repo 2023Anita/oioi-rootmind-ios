@@ -1,9 +1,13 @@
 id: crisp
 kind: word
-chain: 一口咬下脆生生 → 脆的；清新的
-idea: 咬了一口的苹果，缺口旁蹦出咔嚓线，旁边飘着秋叶
+chain: 一咬下去咔嚓响 → 脆的；清新的
+idea: 一只手把一片薄脆饼干掰断，碎渣飞溅，咔嚓的声波四散
 items:
-  - {type: b98_fruit, at: [300, 320], scale: 3.6, kind: apple}
-  - {type: wash, pts: [[380, 250], [420, 280], [410, 330], [380, 340]], col: paper, opacity: 0.95}
-  - {type: effort, at: [420, 290], r: 50, angles: [-60, -20, 20, 60], len: 14, col: red}
-  - {type: b98_leaf, at: [130, 160], scale: 0.6, col: gold}
+  - {type: hand, at: [170, 330], scale: 1.1, ang: 60, curl: 0.6, sleeve: true}
+  - {type: hand, at: [430, 330], scale: 1.1, ang: -60, curl: 0.6, flip: true, sleeve: true, sleeve_col: red}
+  - {type: poly, pts: [[220, 250], [296, 240], [286, 270], [300, 300], [230, 310]], fill: gold}
+  - {type: poly, pts: [[310, 240], [380, 250], [372, 310], [314, 300], [304, 270]], fill: gold}
+  - {type: b96_crack, at: [300, 270], scale: 0.4, ang: 90}
+  - {type: effort, at: [300, 270], r: 60, angles: [-140, -100, -80, -40, 40, 80, 100, 140], len: 22}
+  - {type: pile, at: [300, 450], scale: 0.3, rows: 1, r: 8}
+  - {type: sound, at: [300, 170], ang: -90, span: 60, n: 3, r0: 20, step: 14}

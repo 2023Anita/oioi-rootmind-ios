@@ -1,13 +1,14 @@
 id: coincide
 kind: word
 root: cad
-chain: 一起落到同一处 → 同时发生；一致
-idea: 两棵树上的果子同时落下，正好落在同一个碗里
+chain: 一起落下 → 小鸟出壳正赶上虫子最多 → 同时发生
+idea: 日历上同一天被红圈住，一边蛋壳裂开小鸟出生，一边虫子成群飞来，两条虚线都落到这一天
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: tree, at: [110, 330], scale: 1.6, fruit: [[-24, -40], [20, -26]]}
-  - {type: tree, at: [490, 330], scale: 1.6, fruit: [[0, -30]], flip: true}
-  - {type: dashes, pts: [[170, 260], [250, 330], [290, 400]], w: 3, head: 12}
-  - {type: dashes, pts: [[430, 260], [350, 330], [310, 400]], w: 3, head: 12}
-  - {type: bowl, at: [300, 440], scale: 0.8}
-  - {type: star, at: [300, 360], r: 14, col: gold}
+  - {type: b97_calendar, at: [300, 300], scale: 1.6, mark: [12]}
+  - {type: egg, at: [100, 160], scale: 0.8, cracked: true}
+  - {type: bird, at: [100, 110], scale: 0.4}
+  - {type: b98_mosquito, at: [500, 140], scale: 0.4}
+  - {type: b97_bug, at: [470, 190], scale: 0.4}
+  - {type: b98_mosquito, at: [530, 200], scale: 0.4}
+  - {type: dashes, pts: [[130, 200], [240, 260], [300, 300]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[470, 220], [370, 260], [320, 300]], w: 3, head: 12, col: red}

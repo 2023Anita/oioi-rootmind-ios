@@ -1,9 +1,9 @@
 id: lick
 kind: word
-chain: 猫伸出舌头一下下舔毛 → 舔
-idea: 猫坐着低头，红舌头舔着前爪
+chain: 伸出舌头一下下舔 → 舔
+idea: 大大的侧脸伸出红舌头，正在舔一支冰淇淋
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: b98_cat, at: [300, 380], scale: 2.6}
-  - {type: poly, pts: [[352, 288], [374, 298], [360, 320]], fill: red}
-  - {type: effort, at: [330, 300], r: 50, angles: [-60, -20], len: 14}
+  - {type: profile_head, at: [220, 300], scale: 1.7}
+  - {type: b105_tongue, at: [334, 370], scale: 1.4}
+  - {type: b105_icecream, at: [450, 380], scale: 1.6, ang: -20}
+  - {type: effort, at: [400, 360], r: 50, angles: [-80, -40], len: 14}

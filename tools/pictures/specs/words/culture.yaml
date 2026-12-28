@@ -1,14 +1,19 @@
 id: culture
 kind: word
 root: cult
-chain: 耕种培育 → 一方人慢慢养成的 → 文化；培养
-idea: 田里长着庄稼，旁边有书、琴和面具，代表一地养成的风俗学问
+chain: 耕种培育 → 一方水土养出的饭菜习俗 → 文化；培养
+idea: 左边小图农民锄地种谷，红箭头指向右边一家人围坐圆桌吃传统饭菜
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: sprout, at: [80, 460], scale: 0.6, stage: 1}
-  - {type: sprout, at: [160, 460], scale: 0.6, stage: 1}
-  - {type: sprout, at: [240, 460], scale: 0.6, stage: 1}
-  - {type: book, at: [400, 160], scale: 0.8}
-  - {type: lyre, at: [360, 340], scale: 0.8}
-  - {type: mask, at: [480, 320], scale: 0.7}
-  - {type: bold_arrow, pts: [[280, 380], [320, 300]], width: 12, col: red}
+  - {type: person, name: f, hip: [90, 250], face: right, mood: strain, scale: 0.55, hands: {r: [130, 240]}, feet: {l: [80, 310], r: [100, 310]}}
+  - {type: hoe, at: [140, 270], scale: 0.4}
+  - {type: grass, at: [150, 320], scale: 0.5, n: 4, gap: 20, h: 26, ear: true}
+  - {type: line, pts: [[50, 320], [220, 320]], w: 3}
+  - {type: bold_arrow, pts: [[180, 200], [260, 200], [320, 260]], width: 16, col: red}
+  - {type: box, at: [260, 380], size: [240, 22], depth: 12}
+  - {type: line, pts: [[280, 402], [280, 466]], w: 4}
+  - {type: line, pts: [[480, 402], [480, 466]], w: 4}
+  - {type: bowl, at: [320, 370], scale: 0.5, food: true, steam: true}
+  - {type: bowl, at: [380, 370], scale: 0.5, food: true}
+  - {type: bowl, at: [440, 370], scale: 0.5, food: true}
+  - {type: crowd, at: [380, 340], n: 3, rows: 1, gap: 70}

@@ -1,11 +1,14 @@
 id: usage
 kind: word
 root: us
-chain: 使用的方式和量 → 用法；使用量
-idea: 一排水龙头下面的量杯，水量一杯比一杯多
+chain: 表上记着用掉多少 → 使用量；用法
+idea: 房子里三盏灯都亮着，电线连到一块大电表，指针转到很高
 items:
-  - {type: jug, at: [130, 380], scale: 0.9, level: 0.2}
-  - {type: jug, at: [300, 380], scale: 0.9, level: 0.5}
-  - {type: jug, at: [470, 380], scale: 0.9, level: 0.85}
-  - {type: arrow, pts: [[180, 200], [420, 200]], col: red, w: 5}
-  - {type: ground, y: 470, x: [60, 540], shadows: []}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: house, at: [170, 466], scale: 1.6}
+  - {type: bulb, at: [120, 200], scale: 0.5, true: true}
+  - {type: bulb, at: [170, 180], scale: 0.5, true: true}
+  - {type: bulb, at: [220, 200], scale: 0.5, true: true}
+  - {type: line, pts: [[270, 380], [360, 380], [380, 300]], w: 4}
+  - {type: b98_dial, at: [440, 260], scale: 1.6, val: 0.9}
+  - {type: bold_arrow, pts: [[540, 360], [540, 260], [520, 200]], width: 14, col: red}

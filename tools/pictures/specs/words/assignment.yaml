@@ -1,14 +1,15 @@
 id: assignment
 kind: word
 root: sign
-chain: 分给你的活 → 任务；作业
-idea: 书桌上摊着本子和笔，一张纸上插着红色小旗
+chain: 第一项作业：观察并画下校园里的植物 → 任务；作业
+idea: 学生蹲在校园草地上，对着一株植物在本子上画下来，旁边是老师给的任务单
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: line, pts: [[100, 380], [500, 380]], w: 7, col: ink}
-  - {type: line, pts: [[116, 382], [116, 468]], w: 5, col: ink}
-  - {type: line, pts: [[484, 382], [484, 468]], w: 5, col: ink}
-  - {type: book, at: [220, 350], scale: 0.9}
-  - {type: paper, at: [380, 340], scale: 0.8, lines: 4, ang: -80}
-  - {type: pen, at: [300, 340], scale: 0.6, ang: 40}
-  - {type: flag, at: [420, 300], scale: 0.5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: flower, at: [420, 420], scale: 1.2}
+  - {type: sprout, at: [500, 450], scale: 0.7, stage: 2}
+  - {type: person, name: s, hip: [260, 410], face: right, mood: think, hands: {r: [330, 380], l: [310, 390]}, feet: {l: [230, 466], r: [300, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: book, at: [330, 370], scale: 0.6}
+  - {type: paper, at: [120, 260], scale: 1.0, lines: 4}
+  - {type: b96_check, at: [110, 240], scale: 0.4}
+  - {type: flower, at: [130, 290], scale: 0.3}
+  - {type: sight, from: [285, 300], to: [420, 400], spread: 20, opacity: 0.18}

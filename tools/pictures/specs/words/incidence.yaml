@@ -1,12 +1,11 @@
 id: incidence
 kind: word
 root: cad
-chain: 落下来的次数 → 多常发生 → 发生率
-idea: 树下落了一地果子，旁边一排计数的竖线
+chain: 病落到多少人身上 → 每十人里病倒几个 → 发生率
+idea: 左边一排十个小人里有六个是红色病人，通上清水后右边十个小人只有一个红色
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 60]]}
-  - {type: tree, at: [180, 330], scale: 2.0, fruit: [[-24, -40], [20, -26], [-6, -56]]}
-  - {type: ball, at: [260, 455], r: 14, col: gold}
-  - {type: ball, at: [300, 458], r: 14, col: gold}
-  - {type: ball, at: [340, 455], r: 14, col: gold}
-  - {type: tally, at: [450, 300], scale: 1.2, n: 6}
+  - {type: crowd, at: [150, 210], n: 5, rows: 2, gap: 50, cols: [red, red, red, ink, red, red, red, ink, ink, ink]}
+  - {type: well, at: [300, 420], scale: 0.8}
+  - {type: bold_arrow, pts: [[260, 200], [340, 200]], width: 14, col: red}
+  - {type: crowd, at: [450, 210], n: 5, rows: 2, gap: 50, cols: [red, sage, sage, sage, sage, sage, sage, sage, sage, sage]}
+  - {type: drop, at: [300, 330], scale: 0.4, col: sky}

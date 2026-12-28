@@ -1,12 +1,15 @@
 id: impulse
 kind: word
 root: pel
-chain: 心里推一把 → 冲动
-idea: 人心里一个小火苗一推，他猛地扑向蛋糕
+chain: 心里猛推一把 → 一见糖就扑过去 → 冲动
+idea: 孩子一看见架子上的糖果罐就猛地扑过去伸手抓，身后大人伸手想拉住
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[240, 40]]}
-  - {type: person, name: p, hip: [240, 364], face: right, mood: surprise, lean: 35, hands: {l: [370, 300], r: [380, 320]}, feet: {l: [180, 460], r: [290, 450]}, scarf: red}
-  - {type: fire, at: [200, 280], scale: 0.4}
-  - {type: bread, at: [450, 330], scale: 0.8}
-  - {type: arrow, pts: [[150, 250], [220, 230]], col: red, w: 5}
-  - {type: motion, at: [130, 320], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[400, 300], [560, 300]], w: 6}
+  - {type: b98_jar, at: [480, 260], scale: 0.8}
+  - {type: ball, at: [470, 250], r: 8, col: red}
+  - {type: ball, at: [490, 266], r: 8, col: gold}
+  - {type: person, hip: [330, 380], scale: 0.8, lean: 40, face: right, mood: happy, hands: {r: [450, 270], l: [440, 290]}, feet: {l: [250, 466], r: [330, 440]}, scarf: red}
+  - {type: motion, at: [260, 330], ang: 200, n: 3, len: 40, gap: 14}
+  - {type: person, hip: [120, 358], face: right, mood: surprise, hands: {r: [230, 340], l: [100, 410]}, feet: {l: [90, 466], r: [150, 466]}}
+  - {type: star, at: [470, 190], r: 14, col: gold}

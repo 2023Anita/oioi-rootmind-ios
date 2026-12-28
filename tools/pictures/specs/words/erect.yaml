@@ -1,12 +1,15 @@
 id: erect
 kind: word
 root: reg
-chain: 向上直起来 → 立起柱子 → 建立；直立的
-idea: 两个人拉着绳子把一根柱子从斜躺拉成笔直
+chain: 几个人拉绳把巨石慢慢立起来 → 建立；直立的
+idea: 一块巨石斜着正被立起，几个人后仰拉绳，旁边已立好的巨石成圈，远处日出
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[150, 40]]}
-  - {type: pillar, at: [360, 330], scale: 1.4}
-  - {type: dashes, pts: [[360, 466], [470, 380]], w: 3, col: ink}
-  - {type: person, name: p, hip: [150, 364], face: right, mood: strain, lean: -20, feet: {l: [132.0, 466], r: [168.0, 466]}, hands: {r: [220, 300], l: [214, 310]}, scarf: red}
-  - {type: rope, pts: ['@p.hand_r', [356, 230]], thick: 5}
-  - {type: bold_arrow, pts: [[470, 360], [470, 160]], width: 18, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: sun, at: [520, 470], scale: 0.7, half: true}
+  - {type: poly, pts: [[420, 470], [420, 260], [470, 260], [470, 470]], fill: ink, opacity: 0.35}
+  - {type: poly, pts: [[490, 470], [490, 290], [530, 290], [530, 470]], fill: ink, opacity: 0.35}
+  - {type: poly, pts: [[300, 470], [250, 290], [300, 270], [350, 460]], fill: ink, opacity: 0.4}
+  - {type: person, name: a, hip: [130, 360], lean: -30, face: right, mood: strain, hands: {l: [190, 320], r: [205, 326]}, feet: {l: [90, 466], r: [170, 466]}, scarf: red}
+  - {type: person, name: b, hip: [60, 370], lean: -30, face: right, mood: strain, scale: 0.85, hands: {l: [110, 330], r: [125, 336]}, feet: {l: [40, 466], r: [95, 466]}}
+  - {type: rope, pts: ['@b.hand_r', '@a.hand_r', [275, 285]], thick: 6}
+  - {type: bold_arrow, pts: [[360, 300], [340, 200], [300, 150]], width: 16, col: red}

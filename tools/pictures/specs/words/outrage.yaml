@@ -1,13 +1,14 @@
 id: outrage
 kind: word
-chain: 唯一的医院被关，大家气炸了 → 愤怒；暴行
-idea: 门上贴着红叉的医院前，一群人举拳怒吼
+chain: 唯一的医院被关 → 大家气炸了 → 愤怒；暴行
+idea: 医院大门被钉上红叉，门前三个人怒吼着挥拳
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [420, 420], scale: 1.4}
-  - {type: line, pts: [[390, 350], [450, 410]], w: 6, col: red}
-  - {type: line, pts: [[450, 350], [390, 410]], w: 6, col: red}
-  - {type: crowd, at: [160, 430], scale: 1.4, n: 4, rows: 2, gap: 60}
-  - {type: fist, at: [120, 220], scale: 0.6, ang: -90}
-  - {type: fist, at: [220, 210], scale: 0.6, ang: -90}
-  - {type: effort, at: [170, 260], r: 80, angles: [-150, -90, -30], len: 14, col: red}
+  - {type: house, at: [430, 470], scale: 1.4}
+  - {type: poly, pts: [[415, 300], [445, 300], [445, 310], [415, 310]], fill: red, opacity: 0.9}
+  - {type: poly, pts: [[425, 290], [435, 290], [435, 320], [425, 320]], fill: red, opacity: 0.9}
+  - {type: b96_cross_x, at: [430, 420], scale: 1.4}
+  - {type: person, name: a, hip: [100, 370], face: right, mood: angry, hands: {r: [140, 240], l: [70, 380]}, feet: {l: [80, 466], r: [130, 466]}}
+  - {type: person, name: b, hip: [190, 360], face: right, mood: shout, hands: {r: [240, 230], l: [160, 370]}, feet: {l: [170, 466], r: [220, 466]}, scarf: red}
+  - {type: person, name: c, hip: [280, 370], face: right, mood: angry, hands: {r: [320, 240], l: [250, 380]}, feet: {l: [260, 466], r: [310, 466]}}
+  - {type: effort, at: [190, 200], r: 60, angles: [-150, -90, -30], len: 20, col: red}

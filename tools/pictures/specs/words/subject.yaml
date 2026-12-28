@@ -1,12 +1,14 @@
 id: subject
 kind: word
 root: ject
-chain: 扔到下面 → 被放在下面受观察 → 主题；受试者；易受…的
-idea: 一个人坐在光圈下面，上方一只大放大镜盯着他，红箭头向下
+chain: 坐在灯下被研究的人 → 受试者；主题
+idea: 受试者坐在椅子上，头顶聚光灯照着他，研究员拿放大镜和记录纸在旁观察
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 45]]}
-  - {type: sight, from: [300, 60], to: [300, 420], spread: 22, opacity: 0.25}
-  - {type: chair, at: [300, 410], scale: 1.0}
-  - {type: person, hip: [306, 380], face: right, mood: surprise, hands: {r: [340, 330], l: [330, 340]}, feet: {l: [360, 466], r: [372, 466]}, scarf: red, bend: {l_leg: 1, r_leg: 1}}
-  - {type: magnifier, at: [440, 140], scale: 1.4}
-  - {type: bold_arrow, pts: [[150, 120], [150, 260]], width: 16, col: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 60], [440, 40]]}
+  - {type: b98_spotlight, at: [220, 60], to: [220, 460], spread: 110}
+  - {type: chair, at: [200, 410], scale: 1.0}
+  - {type: person, name: s, hip: [206, 380], face: right, mood: think, hands: {r: [250, 360], l: [240, 368]}, feet: {l: [270, 466], r: [286, 466]}, bend: {l_leg: 1, r_leg: 1}}
+  - {type: bold_arrow, pts: [[120, 120], [130, 220], [150, 300]], width: 16, col: red}
+  - {type: person, name: r, hip: [450, 360], face: left, mood: calm, hands: {l: [380, 300], r: [470, 320]}, feet: {l: [420, 466], r: [480, 466]}, scarf: red}
+  - {type: magnifier, at: [355, 290], scale: 0.7, ang: -30}
+  - {type: paper, at: [490, 320], scale: 0.45, lines: 4}

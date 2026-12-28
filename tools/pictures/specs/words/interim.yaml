@@ -1,13 +1,13 @@
 id: interim
 kind: word
-chain: 正式的人来之前先顶一阵 → 临时的；过渡期
-idea: 一人暂坐在办公桌后，旁边沙漏在漏，门外正式的人还没到（虚线人形）
+chain: 新房盖好前先住帐篷 → 顶一阵 → 临时的；过渡期
+idea: 右边房子还搭着梯子没盖完，一家人先住在旁边的帐篷里，沙漏在流
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: chair, at: [180, 410], scale: 1.0}
-  - {type: person, name: p, hip: [186, 380], face: right, mood: calm, hands: {r: [250, 360], l: [240, 370]}, feet: {l: [250, 466], r: [266, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
-  - {type: line, pts: [[230, 380], [340, 380]], w: 5}
-  - {type: hourglass, at: [310, 330], scale: 0.6}
-  - {type: dashes, pts: [[470, 470], [470, 360], [440, 280], [470, 240], [500, 280], [470, 360]], w: 3}
-  - {type: dashes, pts: [[440, 300], [500, 300]], w: 3}
-  - {type: arrow, pts: [[540, 400], [520, 400]], col: red, w: 4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[170, 90]]}
+  - {type: blocks, at: [330, 470], size: [52, 40], cells: [[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [2, 1], [3, 1], [0, 2], [3, 2]], cols: [gold, gold]}
+  - {type: ladder, at: [540, 370], scale: 0.9, h: 200}
+  - {type: dashes, pts: [[320, 350], [434, 250], [548, 350]], w: 3}
+  - {type: tent, at: [170, 410], scale: 1.4}
+  - {type: person, hip: [270, 390], face: left, mood: calm, scale: 0.7, feet: {l: [256, 466], r: [284, 466]}, scarf: red}
+  - {type: hourglass, at: [180, 200], scale: 0.9}
+  - {type: bold_arrow, pts: [[240, 200], [330, 200], [400, 220]], width: 16, col: red}

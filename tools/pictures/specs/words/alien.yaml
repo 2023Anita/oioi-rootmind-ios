@@ -1,12 +1,15 @@
 id: alien
 kind: word
 root: alien
-chain: 别人家的 → 外来的、陌生的 → 外国的；外星人
-idea: 篱笆里的一家人，篱笆外站着一个从星星那边来的陌生人
+chain: 外来的红色怪草挤走本地小草 → 外来的；陌生的
+idea: 货船靠岸，卸下的红色带刺怪草迅速蔓延，把绿色本地小草挤到一边
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: fence, at: [180, 420], scale: 1.4}
-  - {type: crowd, at: [170, 400], scale: 0.96, n: 3, rows: 1}
-  - {type: star_sky, pts: [[504, 151], [499, 156], [406, 161], [423, 81], [451, 126]], r: 8}
-  - {type: person, name: p, hip: [440, 358], face: left, mood: surprise, feet: {l: [414, 466], r: [466, 466]}, scarf: red, hat: sky}
-  - {type: dashes, pts: [[520, 150], [470, 200]], w: 3, head: 12}
+  - {type: water, y: 420, x: [40, 200], rows: 3, gap: 16}
+  - {type: boat, at: [110, 400], scale: 0.9}
+  - {type: ground, y: 470, x: [200, 560]}
+  - {type: b98_coral, at: [290, 420], scale: 1.0, col: red}
+  - {type: b98_coral, at: [390, 410], scale: 1.3, col: red}
+  - {type: effort, at: [340, 400], r: 80, angles: [-160, -120, -60, -20], len: 18, col: red}
+  - {type: sprout, at: [490, 455], scale: 0.45, stage: 1}
+  - {type: sprout, at: [535, 455], scale: 0.4, stage: 1}
+  - {type: bold_arrow, pts: [[210, 280], [460, 280]], width: 16, col: red}

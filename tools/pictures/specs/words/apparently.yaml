@@ -1,10 +1,16 @@
 id: apparently
 kind: word
 root: par
-chain: 露在眼前地 → 显然；似乎
-idea: 帘子拉开一半，露出后面的人，前面的人睁大眼睛看
+chain: 饭还在桌上冒热气、门大开、人不见了 → 显然（匆忙离开）
+idea: 屋里桌上饭菜还冒着热气，椅子翻倒，门敞开，一串脚印匆匆跑出门
 items:
-  - {type: curtain, at: [350, 290], scale: 2.0, open: 0.5}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[420, 40], [150, 40]]}
-  - {type: person, name: q, hip: [430, 364], face: left, mood: happy, feet: {l: [408, 466], r: [452, 466]}}
-  - {type: person, name: p, hip: [150, 364], face: right, mood: surprise, feet: {l: [128, 466], r: [172, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[100, 380], [320, 380]], w: 6}
+  - {type: line, pts: [[120, 380], [120, 466]], w: 5}
+  - {type: line, pts: [[300, 380], [300, 466]], w: 5}
+  - {type: bowl, at: [170, 360], scale: 0.8, food: true, steam: true}
+  - {type: cup, at: [250, 360], scale: 0.6, steam: true}
+  - {type: chair, at: [360, 440], scale: 0.8, ang: 80}
+  - {type: door, at: [470, 300], size: [90, 166], open: 0.8}
+  - {type: footprints, pts: [[330, 460], [520, 460]], n: 5, scale: 0.5}
+  - {type: motion, at: [560, 400], ang: 0, n: 3, len: 20}

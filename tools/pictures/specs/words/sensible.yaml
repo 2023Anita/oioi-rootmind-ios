@@ -1,12 +1,14 @@
 id: sensible
 kind: word
 root: sent
-chain: 有感觉、懂道理 → 明智的；合理的
-idea: 下雨了，红围巾的人撑伞站得好好的，旁边的人淋成落汤鸡
+chain: 出门看天带上伞 → 不被淋湿 → 明智的；合理的
+idea: 雨中一人撑伞干爽、头顶金色对勾，另一人没带伞被淋湿打喷嚏、头顶红叉
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
-  - {type: cloud, at: [300, 110], scale: 1.4, dark: true, rain: true}
-  - {type: umbrella, at: [200, 220], scale: 0.9}
-  - {type: person, name: p, hip: [180, 364], face: right, mood: happy, feet: {l: [162.0, 466], r: [198.0, 466]}, hands: {r: [200, 280]}, scarf: red}
-  - {type: person, name: b, hip: [420, 364], face: left, mood: sad, feet: {l: [402.0, 466], r: [438.0, 466]}}
-  - {type: drops, at: [0, 0], pts: [[400, 210], [440, 230], [420, 260]], scale: 0.2}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cloud, at: [300, 90], scale: 1.6, dark: true, rain: true}
+  - {type: person, name: a, hip: [170, 360], face: right, mood: happy, hands: {r: [210, 230], l: [130, 380]}, feet: {l: [150, 466], r: [190, 466]}, scarf: red}
+  - {type: umbrella, at: [200, 230], scale: 1.0}
+  - {type: b96_check, at: [110, 220], scale: 0.7}
+  - {type: person, name: b, hip: [430, 360], face: left, mood: sad, hands: {l: [400, 300], r: [470, 380]}, feet: {l: [410, 466], r: [450, 466]}}
+  - {type: drops, pts: [[400, 230], [460, 240], [420, 300], [470, 310]], col: sky, scale: 0.35}
+  - {type: b96_cross_x, at: [500, 220], scale: 0.5}

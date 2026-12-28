@@ -1,11 +1,12 @@
 id: operational
 kind: word
 root: oper
-chain: 在工作中的 → 正在运转 → 运作的
-idea: 机器齿轮在转，烟囱冒烟，绿灯亮着
+chain: 在工作中的 → 卫星正常运转发信号 → 运作的
+idea: 太空里的卫星正向地面雷达发出一圈圈信号，旁边一个大对勾
 items:
-  - {type: factory, at: [300, 382], scale: 1.6}
-  - {type: gear, at: [180, 220], scale: 0.8}
-  - {type: orbit, at: [180, 220], rx: 60, ry: 60, a0: 200, a1: 320, col: red}
-  - {type: bulb, at: [430, 180], scale: 0.7, 'on': true}
-  - {type: cloud, at: [440, 300], scale: 0.5}
+  - {type: star_sky, pts: [[80, 80], [520, 120], [140, 200], [460, 60]]}
+  - {type: b96_satellite, at: [300, 170], scale: 2.4}
+  - {type: sound, at: [300, 250], ang: 90, span: 50, n: 4, r0: 30, step: 26, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_radar, at: [300, 420], scale: 1.6}
+  - {type: b96_check, at: [480, 380], scale: 1.6}

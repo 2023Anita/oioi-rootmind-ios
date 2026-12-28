@@ -1,11 +1,15 @@
 id: limitation
 kind: word
-chain: 太阳能板到了晚上就发不了电 → 限制；局限
-idea: 月亮下屋顶的太阳能板旁，灯泡熄灭，打了个红叉
+chain: 太阳能板白天发电，一到夜里就停 → 限制；局限
+idea: 左边白天太阳照着太阳能板，灯泡亮；右边夜里月亮下同一块板，灯泡熄灭打叉
 items:
-  - {type: moon, at: [140, 120], scale: 1.0}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: house, at: [300, 470], scale: 2.0}
-  - {type: poly, pts: [[180, 300], [290, 220], [330, 250], [220, 330]], fill: sky}
-  - {type: bulb, at: [460, 220], scale: 1.0, true: false}
-  - {type: b96_cross_x, at: [460, 220], scale: 1.0}
+  - {type: line, pts: [[300, 60], [300, 480]], w: 2}
+  - {type: sun, at: [90, 100], scale: 0.6}
+  - {type: b105_solar, at: [160, 330], scale: 1.0}
+  - {type: bulb, at: [240, 200], scale: 0.7, true: true}
+  - {type: wash, pts: [[310, 60], [560, 60], [560, 470], [310, 470]], col: ink, opacity: 0.2}
+  - {type: moon, at: [380, 100], scale: 0.6}
+  - {type: b105_solar, at: [440, 330], scale: 1.0}
+  - {type: bulb, at: [520, 200], scale: 0.7}
+  - {type: b96_cross_x, at: [520, 200], scale: 0.6}

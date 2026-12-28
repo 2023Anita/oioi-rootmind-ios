@@ -1,14 +1,18 @@
 id: invariably
 kind: word
 root: var
-chain: 一直不变地 → 总是 → 一贯地
-idea: 彗星每次靠近太阳，尾巴总是朝向背离太阳的一边
+chain: 一直不变 → 每天日出都一个样 → 总是；一贯地
+idea: 一排五张日历，每一张都画着同样的日出，下面每张都打勾
 items:
-  - {type: sun, at: [300, 300], scale: 1.2}
-  - {type: orbit, at: [300, 300], rx: 220, ry: 150, a0: 0, a1: 360}
-  - {type: ball, at: [520, 300], r: 12, col: sky}
-  - {type: line, pts: [[532, 300], [570, 300]], w: 6, col: sky}
-  - {type: ball, at: [300, 150], r: 12, col: sky}
-  - {type: line, pts: [[300, 138], [300, 90]], w: 6, col: sky}
-  - {type: ball, at: [80, 300], r: 12, col: sky}
-  - {type: line, pts: [[68, 300], [40, 300]], w: 6, col: sky}
+  - {type: b97_calendar, at: [100, 230], scale: 0.8}
+  - {type: b97_calendar, at: [200, 230], scale: 0.8}
+  - {type: b97_calendar, at: [300, 230], scale: 0.8}
+  - {type: b97_calendar, at: [400, 230], scale: 0.8}
+  - {type: b97_calendar, at: [500, 230], scale: 0.8}
+  - {type: sun, at: [100, 360], scale: 0.4, half: true}
+  - {type: sun, at: [200, 360], scale: 0.4, half: true}
+  - {type: sun, at: [300, 360], scale: 0.4, half: true}
+  - {type: sun, at: [400, 360], scale: 0.4, half: true}
+  - {type: sun, at: [500, 360], scale: 0.4, half: true}
+  - {type: line, pts: [[60, 362], [540, 362]], w: 4}
+  - {type: bold_arrow, pts: [[80, 460], [300, 450], [520, 460]], width: 16, col: red}

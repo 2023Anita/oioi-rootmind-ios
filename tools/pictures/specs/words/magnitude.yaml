@@ -1,11 +1,14 @@
 id: magnitude
 kind: word
 root: mag
-chain: 大的程度 → 有多大 → 量级；震级
-idea: 大地裂开晃动，一圈圈波纹由小到大扩散，小房子在晃
+chain: 有多大 → 地震波越大楼越晃 → 量级；震级
+idea: 地震仪画出巨大的锯齿波，旁边一排楼房摇晃开裂
 items:
-  - {type: ground, y: 440, x: [40, 560], shadows: [[300, 60]]}
-  - {type: house, at: [300, 440], scale: 0.8}
-  - {type: effort, at: [300, 380], r: 100, angles: [-170, -130, -50, -10], len: 18}
-  - {type: orbit, at: [300, 440], rx: 150, ry: 40, a0: 180, a1: 360, col: red}
-  - {type: orbit, at: [300, 440], rx: 230, ry: 60, a0: 180, a1: 360, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: paper, at: [150, 230], scale: 1.6, lines: 0}
+  - {type: line, pts: [[80, 230], [100, 225], [110, 160], [130, 300], [150, 120], [170, 330], [190, 170], [210, 240], [220, 230]], w: 4, col: red, smooth: false}
+  - {type: city, at: [430, 330], scale: 0.9, ang: 8}
+  - {type: b96_crack, at: [430, 330], scale: 0.7}
+  - {type: motion, at: [560, 300], ang: 0, n: 3, len: 20, gap: 14}
+  - {type: motion, at: [320, 300], ang: 180, n: 3, len: 20, gap: 14}
+  - {type: b96_crack, at: [400, 476], scale: 0.8}

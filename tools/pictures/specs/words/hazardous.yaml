@@ -1,14 +1,14 @@
 id: hazardous
 kind: word
 root: hazard
-chain: 有风险的 → 碰了会出事 → 危险的
-idea: 几只桶旁着火冒烟，前面立着红色三角警示牌
+chain: 有风险的 → 漏毒的化学桶，碰了会出事 → 危险的
+idea: 一只倒着的化学桶漏出绿色毒液，冒着毒气，一只手拦住要靠近的孩子；角落一颗骰子
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: []}
-  - {type: drum, at: [330, 420], scale: 0.9}
-  - {type: drum, at: [430, 420], scale: 0.9}
-  - {type: fire, at: [380, 330], scale: 0.8}
-  - {type: poly, pts: [[120, 400], [170, 300], [220, 400]], fill: red}
-  - {type: line, pts: [[170, 400], [170, 470]], w: 5}
-  - {type: line, pts: [[170, 330], [170, 370]], w: 6}
-  - {type: line, pts: [[170, 382], [170, 386]], w: 6}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b96_barrel, at: [380, 400], scale: 1.4, ang: 80}
+  - {type: wash, pts: [[300, 460], [520, 460], [560, 470], [260, 470]], col: sage, opacity: 0.8}
+  - {type: b96_steam, at: [400, 290], scale: 1.0}
+  - {type: person, hip: [110, 400], scale: 0.7, face: right, mood: surprise, hands: {l: [90, 440], r: [140, 430]}, feet: {l: [96, 466], r: [130, 466]}}
+  - {type: hand, at: [240, 330], scale: 0.8, ang: -90}
+  - {type: b96_noentry, at: [400, 160], scale: 0.7}
+  - {type: die, at: [520, 90], scale: 0.4}

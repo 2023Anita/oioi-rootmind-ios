@@ -1,10 +1,12 @@
 id: civic
 kind: word
 root: civ
-chain: 城市公民的 → 城市的；公民的
-idea: 市民们在市政楼前排队投票
+chain: 城市公民的 → 投票这类公民事务 → 城市的；公民的
+idea: 市政厅前市民排队，一个人把选票投进投票箱
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: temple, at: [380, 400], scale: 1.6}
-  - {type: ballot, at: [200, 400], scale: 0.8}
-  - {type: crowd, at: [150, 445], scale: 0.96, n: 3, rows: 1}
+  - {type: temple, at: [430, 250], scale: 1.0}
+  - {type: ballot, at: [260, 400], scale: 1.1}
+  - {type: person, name: p, hip: [170, 356], face: right, mood: happy, hands: {r: [250, 320]}, feet: {l: [145, 466], r: [195, 466]}, scarf: red}
+  - {type: paper, at: [255, 320], scale: 0.3, lines: 1}
+  - {type: crowd, at: [80, 440], n: 3, rows: 1, gap: 30}

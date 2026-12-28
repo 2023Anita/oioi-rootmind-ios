@@ -1,12 +1,13 @@
 id: midst
 kind: word
-chain: 四面都是风雨，人在正中 → 中间；当中
-idea: 一人撑着伞站在中央，四周风雨环绕
+chain: 四周一圈人围着 → 他站在正中 → 中间；当中
+idea: 一圈人团团围住，中间站着一个红围巾的人，红圆圈标出正中
 items:
-  - {type: cloud, at: [150, 100], scale: 1.0, rain: true, dark: true}
-  - {type: cloud, at: [450, 100], scale: 1.0, rain: true, dark: true}
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [300, 370], face: front, mood: calm, hands: {r: [330, 270], l: [260, 380]}, feet: {l: [270, 466], r: [330, 466]}, scarf: red}
-  - {type: umbrella, at: [330, 200], scale: 1.4}
-  - {type: motion, at: [100, 300], ang: 0, n: 3, len: 50, gap: 20}
-  - {type: motion, at: [500, 300], ang: 180, n: 3, len: 50, gap: 20}
+  - {type: crowd, at: [300, 250], scale: 0.7, n: 7, rows: 1, gap: 60}
+  - {type: person, name: p, hip: [300, 380], face: front, mood: surprise, scale: 0.9, hands: {l: [250, 340], r: [350, 340]}, feet: {l: [280, 466], r: [320, 466]}, scarf: red}
+  - {type: person, hip: [110, 400], face: right, scale: 0.75, feet: {l: [100, 466], r: [120, 466]}}
+  - {type: person, hip: [490, 400], face: left, scale: 0.75, feet: {l: [480, 466], r: [500, 466]}}
+  - {type: person, hip: [180, 430], face: right, scale: 0.6, feet: {l: [172, 476], r: [188, 476]}}
+  - {type: person, hip: [420, 430], face: left, scale: 0.6, feet: {l: [412, 476], r: [428, 476]}}
+  - {type: orbit, at: [300, 400], rx: 230, ry: 90, a0: 0, a1: 360}

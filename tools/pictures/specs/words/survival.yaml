@@ -1,10 +1,16 @@
 id: survival
 kind: word
 root: viv
-chain: 活下来 → 生存
-idea: 小羊裹着厚厚的毛缩在雪地里，心还暖暖地跳着
+chain: 靠厚毛熬过冰天雪地 → 生存
+idea: 暴风雪中一只白熊稳稳站着，风线和雪花扑来，熊毛厚厚
 items:
-  - {type: star_sky, pts: [[120, 120], [240, 90], [400, 140], [500, 100], [180, 220], [460, 230]], r: 8, col: sky}
-  - {type: sheep, at: [300, 380], scale: 1.6}
-  - {type: heart, at: [300, 380], r: 18}
-  - {type: line, pts: [[40, 450], [560, 450]], w: 3}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[300, 90]]}
+  - {type: b98_bear, at: [300, 380], scale: 2.4, col: sky}
+  - {type: cloud, at: [460, 100], scale: 1.2, dark: true}
+  - {type: motion, at: [520, 260], ang: 180, n: 4, len: 50, gap: 20}
+  - {type: star, at: [100, 150], r: 10, col: sky}
+  - {type: star, at: [180, 230], r: 8, col: sky}
+  - {type: star, at: [110, 330], r: 9, col: sky}
+  - {type: star, at: [520, 380], r: 8, col: sky}
+  - {type: star, at: [260, 140], r: 7, col: sky}
+  - {type: star, at: [400, 200], r: 8, col: sky}

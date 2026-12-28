@@ -1,10 +1,11 @@
 id: elementary
 kind: word
-chain: 小学生学写字和简单算术 → 初级的；基本的
-idea: 小孩踮脚在黑板上画简单的计数线，脚边是积木
+chain: 刚上学的小孩学写字和数数 → 最初的一级台阶 → 初级的；基本的
+idea: 小孩站在楼梯最下面一级，拿着算盘，旁边小黑板画着简单图形，上面的台阶还很高
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: board, at: [340, 210], scale: 1.3}
-  - {type: tally, at: [340, 200], scale: 0.7, n: 3}
-  - {type: person, name: c, hip: [180, 396], face: right, mood: happy, scale: 0.65, hands: {r: [270, 250], l: [160, 430]}, feet: {l: [165, 466], r: [195, 466]}, scarf: red}
-  - {type: blocks, at: [60, 470], size: [40, 40], cells: [[0, 0], [1, 0], [0.5, 1]], cols: [red, gold, sky]}
+  - {type: stairs, at: [300, 470], scale: 1.4, n: 5}
+  - {type: person, name: k, hip: [180, 400], face: right, mood: happy, scale: 0.65, hands: {r: [220, 380], l: [160, 390]}, feet: {l: [165, 466], r: [195, 466]}, scarf: red}
+  - {type: abacus, at: [230, 390], scale: 0.4}
+  - {type: board, at: [100, 220], scale: 0.6}
+  - {type: bold_arrow, pts: [[260, 430], [320, 430]], width: 12, col: red}

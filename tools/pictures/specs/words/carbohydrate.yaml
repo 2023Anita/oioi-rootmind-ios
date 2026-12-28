@@ -1,11 +1,14 @@
 id: carbohydrate
 kind: word
 root: carb
-chain: 炭加水 → 碳水化合物
-idea: 一小堆炭和一滴水，两支红箭头合进一块面包
+chain: 碳加水 → 米饭面包土豆 → 碳水化合物
+idea: 一碗米饭、面包和土豆，红箭头指向一个浑身是劲奔跑的人（能量闪电）
 items:
-  - {type: pile, at: [130, 230], rows: 2, r: 14, col: ink}
-  - {type: drop, at: [470, 200], scale: 0.8}
-  - {type: bold_arrow, pts: [[180, 270], [260, 340]], width: 14, col: red}
-  - {type: bold_arrow, pts: [[430, 260], [340, 340]], width: 14, col: red}
-  - {type: bread, at: [300, 420], scale: 1.6}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[440, 40]]}
+  - {type: bowl, at: [120, 300], scale: 1.2, food: true, steam: true}
+  - {type: bread, at: [130, 410], scale: 1.2}
+  - {type: pile, at: [250, 440], scale: 0.7, rows: 2, r: 16}
+  - {type: bold_arrow, pts: [[220, 300], [290, 290], [350, 290]], width: 22, col: red}
+  - {type: person, name: p, hip: [450, 350], lean: 18, face: right, mood: happy, hands: {r: [520, 300], l: [390, 330]}, feet: {l: [400, 466], r: [500, 450]}, bend: {r_leg: 1}, scarf: red}
+  - {type: bolt, at: [450, 160], scale: 0.9}
+  - {type: motion, at: [350, 380], ang: 180, n: 3, len: 34, gap: 14}

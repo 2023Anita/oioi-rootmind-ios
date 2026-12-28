@@ -1,11 +1,13 @@
 id: chef
 kind: word
 root: capit
-chain: 厨房的头儿 → 厨师
-idea: 戴高帽的人搅着冒热气的锅
+chain: 头儿 → 戴高帽管厨房的人 → 厨师
+idea: 头戴高高厨师帽的人在灶台前搅大锅，锅里冒热气，案板上有菜刀和蔬菜
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: box, at: [260, 400], size: [200, 70], depth: 20}
-  - {type: pot, at: [360, 340], steam: true}
-  - {type: person, name: p, hip: [180, 358], face: right, mood: calm, hands: {r: [340, 300]}, feet: {l: [154, 466], r: [206, 466]}, scarf: red, hat: paper}
-  - {type: line, pts: [[340, 280], [360, 330]], w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 40]]}
+  - {type: person, name: p, hip: [200, 356], face: right, mood: happy, hands: {r: [330, 260], l: [300, 300]}, feet: {l: [175, 466], r: [225, 466]}, scarf: red}
+  - {type: b102_chefhat, at: [200, 214], scale: 1.1}
+  - {type: bowl, at: [390, 350], scale: 1.6, steam: true}
+  - {type: line, pts: [[330, 260], [380, 320]], w: 5}
+  - {type: box, at: [300, 380], size: [200, 86], depth: 16}
+  - {type: knife, at: [520, 220], scale: 0.6, ang: 30}

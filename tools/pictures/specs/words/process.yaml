@@ -1,13 +1,15 @@
 id: process
 kind: word
 root: cede
-chain: 一步步向前走 → 事情的经过 → 过程；处理
-idea: 人踩着三块垫脚石往前走，脚印一路向前
+chain: 一步步向前走 → 木头经过一道道工序 → 过程；处理
+idea: 一根木头进机器，齿轮转着，出来变成一把椅子，箭头一步接一步
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: box, at: [60, 440], size: [90, 26], depth: 12}
-  - {type: box, at: [240, 440], size: [90, 26], depth: 12}
-  - {type: box, at: [420, 440], size: [90, 26], depth: 12}
-  - {type: footprints, pts: [[60, 500], [330, 500]], n: 6, scale: 0.6, gap: 8}
-  - {type: person, name: p, hip: [460, 328], face: right, mood: calm, hands: {r: [500, 400]}, feet: {l: [434, 436], r: [486, 436]}, scarf: red}
-  - {type: bold_arrow, pts: [[180, 220], [400, 220]], width: 16, col: red}
+  - {type: ground, y: 440, x: [40, 560]}
+  - {type: log, at: [100, 410], scale: 0.9}
+  - {type: arrow, pts: [[150, 400], [200, 400]], col: red, w: 5}
+  - {type: box, at: [220, 300], size: [130, 140], depth: 30}
+  - {type: gear, at: [270, 360], scale: 0.5}
+  - {type: gear, at: [320, 330], scale: 0.35}
+  - {type: arrow, pts: [[390, 400], [430, 400]], col: red, w: 5}
+  - {type: chair, at: [490, 380], scale: 1.0}
+  - {type: bold_arrow, pts: [[100, 200], [300, 170], [500, 200]], width: 18, col: red}

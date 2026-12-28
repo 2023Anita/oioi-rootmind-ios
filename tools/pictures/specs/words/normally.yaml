@@ -1,10 +1,13 @@
 id: normally
 kind: word
 root: norm
-chain: 合乎常规地 → 通常；正常地
-idea: 太阳每天从左升起、右边落下，虚线弧一天天重复
+chain: 照常规 → 每到冬天熊就去冬眠 → 通常；正常地
+idea: 雪花飘落的冬天，熊照常蜷在山洞里睡觉，旁边一个循环箭头和日历
 items:
-  - {type: ground, y: 440, x: [40, 560]}
-  - {type: sun, at: [300, 150], scale: 0.7}
-  - {type: dashes, pts: [[80, 440], [300, 120], [520, 440]], w: 3, head: 12}
-  - {type: house, at: [300, 440], scale: 0.8}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: mountain, at: [280, 470], scale: 1.8}
+  - {type: poly, pts: [[180, 470], [200, 380], [280, 340], [360, 380], [380, 470]], fill: ink}
+  - {type: b98_bear, at: [280, 430], scale: 0.9, sleep: true}
+  - {type: orbit, at: [480, 170], rx: 50, ry: 50, a0: -60, a1: 240}
+  - {type: b97_calendar, at: [480, 170], scale: 0.4}
+  - {type: drops, pts: [[80, 100], [150, 160], [100, 250], [520, 300], [420, 90]], scale: 0.2}

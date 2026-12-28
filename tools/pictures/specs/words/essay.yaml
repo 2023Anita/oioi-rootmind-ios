@@ -1,8 +1,16 @@
 id: essay
 kind: word
-chain: 围绕一个人写成的一篇短文 → 文章；短文
-idea: 一张写满字行的纸，上方画着一个人像，旁边一支笔
+chain: 心里想着敬佩的那个人 → 一段段写成一篇短文 → 文章；短文
+idea: 学生在桌前提笔写作，纸上有标题线和几段文字，想法泡里是他敬佩的白胡子老师
 items:
-  - {type: paper, at: [280, 320], scale: 2.6, lines: 7}
-  - {type: ringshape, at: [280, 160], r: 34, fill: gold}
-  - {type: pen, at: [470, 380], scale: 1.2, ang: 30}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[220, 380], [500, 380], [500, 394], [220, 394]], fill: gold}
+  - {type: line, pts: [[235, 394], [235, 466]]}
+  - {type: line, pts: [[485, 394], [485, 466]]}
+  - {type: chair, at: [130, 410], scale: 1.1}
+  - {type: person, name: p, hip: [136, 380], lean: 15, face: right, mood: think, hands: {r: [330, 370], l: [300, 375]}, feet: {l: [190, 466], r: [206, 466]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: paper, at: [370, 350], scale: 0.9, lines: 5}
+  - {type: line, pts: [[340, 310], [400, 310]], col: red, w: 4}
+  - {type: pen, at: [335, 340], scale: 0.4, ang: 20}
+  - {type: bubble, at: [380, 140], rx: 90, ry: 70, kind: thought, tail: [210, 230], fill: paper}
+  - {type: person, name: t, hip: [380, 170], face: front, mood: happy, beard: true, scale: 0.35, hands: {l: [365, 175], r: [395, 175]}, feet: {l: [372, 205], r: [388, 205]}}

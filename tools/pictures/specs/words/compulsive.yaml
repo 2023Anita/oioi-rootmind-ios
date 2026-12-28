@@ -1,12 +1,20 @@
 id: compulsive
 kind: word
 root: pel
-chain: 被一股力推着 → 忍不住一遍遍做 → 强迫性的；难以抗拒的
-idea: 一个人反复去拉门锁，身后有一只看不见的大手在推他
+chain: 被一股力推着 → 忍不住一买再买 → 强迫性的
+idea: 一个人双手已经挂满购物袋，眼睛打着转，还是忍不住伸手去够货架上的又一件
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: door, at: [420, 250], size: [110, 220], open: 0}
-  - {type: lock, at: [440, 360], scale: 0.5}
-  - {type: person, hip: [330, 380], lean: 10, face: right, mood: strain, hands: {r: [430, 360], l: [300, 410]}, feet: {l: [310, 466], r: [350, 466]}}
-  - {type: hand, at: [200, 330], scale: 1.0, ang: 90}
-  - {type: orbit, at: [380, 200], rx: 60, ry: 30, col: red}
+  - {type: box, at: [380, 140], size: [160, 326], depth: 14}
+  - {type: line, pts: [[380, 250], [540, 250]], w: 4}
+  - {type: line, pts: [[380, 350], [540, 350]], w: 4}
+  - {type: gift, at: [430, 220], scale: 0.4}
+  - {type: tag, at: [500, 320], scale: 0.5}
+  - {type: gift, at: [440, 420], scale: 0.4}
+  - {type: person, name: p, hip: [230, 356], lean: 12, face: right, mood: surprise, hands: {r: [400, 230], l: [170, 360]}, feet: {l: [205, 466], r: [255, 466]}, scarf: red}
+  - {type: sack, at: [160, 400], scale: 0.4}
+  - {type: sack, at: [190, 420], scale: 0.4}
+  - {type: sack, at: [270, 410], scale: 0.4}
+  - {type: sack, at: [130, 420], scale: 0.4}
+  - {type: bold_arrow, pts: [[100, 200], [180, 220], [250, 230]], width: 16, col: red}
+  - {type: orbit, at: [255, 150], rx: 30, ry: 10, a0: 0, a1: 340}

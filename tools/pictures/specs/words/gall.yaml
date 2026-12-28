@@ -1,14 +1,17 @@
 id: gall
 kind: word
-chain: 缺席三次会还伸手要加薪 → 厚颜无耻；胆汁
-idea: 一人伸手要钱袋，桌后老板瞪眼，墙上的钟和空椅子
+chain: 缺席三次会还伸手要加薪 → 厚颜无耻
+idea: 老板桌前，墙上日历上三天打了叉，员工却笑嘻嘻伸手去拿桌上的钱袋，老板气得冒烟
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: clock, at: [300, 110], scale: 0.7}
-  - {type: chair, at: [110, 420], scale: 0.8}
-  - {type: line, pts: [[92, 342], [128, 378]], w: 6, col: red}
-  - {type: line, pts: [[128, 342], [92, 378]], w: 6, col: red}
-  - {type: person, name: p, hip: [250, 360], face: right, mood: happy, hands: {r: [330, 300]}, feet: {l: [228.0, 466], r: [272.0, 466]}, scarf: red}
-  - {type: poly, pts: [[360, 360], [540, 360], [540, 376], [360, 376]], fill: gold}
-  - {type: person, name: a, hip: [460, 330], face: left, mood: surprise, feet: {l: [440, 466], r: [470, 466]}, scarf: gold}
-  - {type: moneybag, at: [410, 330], scale: 0.5}
+  - {type: b97_calendar, at: [300, 120], scale: 0.9}
+  - {type: b96_cross_x, at: [270, 135], scale: 0.25}
+  - {type: b96_cross_x, at: [300, 135], scale: 0.25}
+  - {type: b96_cross_x, at: [330, 135], scale: 0.25}
+  - {type: line, pts: [[230, 360], [470, 360]], w: 6}
+  - {type: line, pts: [[250, 360], [250, 468]], w: 5}
+  - {type: line, pts: [[450, 360], [450, 468]], w: 5}
+  - {type: moneybag, at: [340, 330], scale: 0.5}
+  - {type: person, hip: [130, 358], lean: 12, face: right, mood: happy, hands: {r: [320, 320], l: [110, 410]}, feet: {l: [100, 466], r: [170, 466]}, scarf: red}
+  - {type: person, hip: [520, 358], face: left, mood: angry, hands: {l: [480, 300], r: [550, 300]}, feet: {l: [500, 466], r: [546, 466]}}
+  - {type: effort, at: [520, 220], r: 30, angles: [230, 270, 310], len: 14}

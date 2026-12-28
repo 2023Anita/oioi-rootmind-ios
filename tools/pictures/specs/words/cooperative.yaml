@@ -1,10 +1,16 @@
 id: cooperative
 kind: word
 root: oper
-chain: 一起干活的 → 合作的；合作社
-idea: 几个农民一起把收的果子倒进同一个大筐里
+chain: 一起干活的 → 农户合伙收粮合伙卖 → 合作社；合作的
+idea: 三个农民从不同方向扛着粮袋送进同一座大仓房，一辆车满载粮袋开出去卖
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: pile, at: [300, 450], scale: 1.2}
-  - {type: person, name: a, hip: [140, 364], face: right, mood: happy, hands: {r: [230, 380]}, feet: {l: [118, 466], r: [162, 466]}}
-  - {type: person, name: b, hip: [460, 364], face: left, mood: happy, hands: {l: [370, 380]}, feet: {l: [438, 466], r: [482, 466]}}
+  - {type: house, at: [300, 468], scale: 1.7}
+  - {type: person, name: a, hip: [100, 380], face: right, mood: happy, scale: 0.75, hands: {r: [130, 300], l: [110, 300]}, feet: {l: [85, 466], r: [115, 466]}, scarf: red}
+  - {type: sack, at: [120, 290], scale: 0.4}
+  - {type: person, name: b, hip: [190, 400], face: right, mood: happy, scale: 0.6, hands: {r: [210, 340], l: [195, 340]}, feet: {l: [180, 466], r: [200, 466]}}
+  - {type: sack, at: [205, 332], scale: 0.32}
+  - {type: b97_car, at: [490, 430], scale: 0.7, kind: pickup}
+  - {type: sack, at: [470, 395], scale: 0.3}
+  - {type: arrow, pts: [[140, 200], [220, 250]], col: red, w: 4}
+  - {type: arrow, pts: [[420, 380], [520, 360]], col: red, w: 4}

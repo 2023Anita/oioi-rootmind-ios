@@ -1,16 +1,7 @@
 id: toe
 kind: word
-chain: 脚前端分出来的几个小趾头 → 脚趾
-idea: 一只光脚的正面，五个脚趾被红圈圈出，旁边鸟爪只有几个趾
+chain: 脚前端分出的小趾头 → 脚趾
+idea: 一只大大的光脚丫，五个脚趾，大脚趾涂红，红箭头指着
 items:
-  - {type: poly, pts: [[160, 460], [140, 300], [180, 240], [300, 230], [340, 260], [330, 460]], fill: gold, opacity: 0.6}
-  - {type: line, pts: [[160, 460], [140, 300], [180, 240], [300, 230], [340, 260], [330, 460]], w: 5}
-  - {type: ball, at: [180, 220], r: 20, col: gold}
-  - {type: ball, at: [225, 205], r: 16, col: gold}
-  - {type: ball, at: [265, 205], r: 15, col: gold}
-  - {type: ball, at: [300, 212], r: 13, col: gold}
-  - {type: ball, at: [330, 230], r: 11, col: gold}
-  - {type: orbit, at: [255, 215], rx: 110, ry: 40, a0: 0, a1: 360, col: red}
-  - {type: line, pts: [[460, 300], [460, 420]], w: 5}
-  - {type: line, pts: [[460, 420], [420, 460]], w: 5}
-  - {type: line, pts: [[460, 420], [500, 460]], w: 5}
+  - {type: b108_foot, at: [300, 330], scale: 2.2, mark: 0}
+  - {type: bold_arrow, pts: [[100, 100], [160, 120], [200, 150]], width: 16, col: red}

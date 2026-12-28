@@ -1,9 +1,11 @@
 id: tease
 kind: word
-chain: 大孩子抢走小孩的帽子逗他 → 戏弄；挑逗
-idea: 大孩子笑着把帽子举高，小孩子踮脚够不着
+chain: 大孩子举高帽子逗小孩 → 戏弄；挑逗
+idea: 大孩子把小孩的红帽子高高举过头，小孩踮脚跳着够不着
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: a, hip: [360, 360], face: left, mood: happy, hands: {l: [380, 170], r: [320, 320]}, feet: {l: [382.0, 466], r: [338.0, 466]}, scarf: gold}
-  - {type: poly, pts: [[360, 160], [400, 160], [395, 140], [365, 140]], fill: red}
-  - {type: person, name: p, hip: [220, 397], face: right, mood: sad, scale: 0.65, hands: {r: [270, 300], l: [260, 290]}, feet: {l: [205.7, 466], r: [234.3, 466]}, scarf: red}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[380, 50], [200, 30]]}
+  - {type: person, name: b, hip: [390, 350], face: left, mood: happy, hands: {l: [350, 160], r: [430, 390]}, feet: {l: [370, 466], r: [410, 466]}}
+  - {type: b108_cap, at: [340, 140], scale: 1.0}
+  - {type: person, name: k, hip: [220, 380], face: right, mood: angry, scale: 0.65, hands: {r: [270, 260], l: [250, 270]}, feet: {l: [210, 440], r: [230, 446]}, scarf: red}
+  - {type: motion, at: [220, 460], ang: 90, n: 3, len: 14, gap: 10}
+  - {type: dashes, pts: [[275, 250], [320, 170]], w: 3}

@@ -1,10 +1,11 @@
 id: attachment
 kind: word
 root: tach
-chain: 像被钉在一起 → 分不开 → 依恋；附件
-idea: 小孩紧紧抱住大人的腿，中间一颗红心
+chain: 孩子紧紧抱着每天照顾他的人的腿 → 依恋
+idea: 小孩双手紧紧抱住大人的腿不撒手，大人低头摸着孩子的头
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[280, 60]]}
-  - {type: person, name: a, hip: [300, 356], face: right, mood: happy, hands: {l: [250, 360], r: [330, 400]}, feet: {l: [278, 466], r: [322, 466]}, scarf: red}
-  - {type: person, name: c, hip: [250, 407], face: right, mood: happy, scale: 0.55, hands: {r: [295, 400], l: [290, 410]}, feet: {l: [238, 466], r: [262, 466]}}
-  - {type: heart, at: [300, 160], r: 26}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [320, 360], lean: -8, face: left, mood: happy, look: 20, hands: {l: [260, 340], r: [350, 410]}, feet: {l: [300, 466], r: [345, 466]}, scarf: red}
+  - {type: person, name: c, hip: [240, 420], lean: 12, face: right, scale: 0.55, mood: happy, hands: {r: [302, 420], l: [298, 430]}, feet: {l: [228, 466], r: [252, 466]}, scarf: false}
+  - {type: rope, pts: [[270, 400], [300, 395], [320, 410]], thick: 4, col: red}
+  - {type: effort, at: [295, 425], r: 30, angles: [-160, 160, 200], len: 12, col: red}

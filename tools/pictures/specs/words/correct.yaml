@@ -1,11 +1,15 @@
 id: correct
 kind: word
 root: reg
-chain: 弄得笔直 → 把弯的扳直 → 正确的；纠正
-idea: 两只手把一根弯掉的木棍扳得笔直，旁边一个红勾
+chain: 弄得笔直 → 用红笔把错的改对 → 纠正；正确的
+idea: 作业纸上一道错答被红笔划掉打叉，旁边写上新答案打勾，一只手握着红笔
 items:
-  - {type: hand, at: [140, 330], scale: 1.1, ang: 80}
-  - {type: hand, at: [460, 330], scale: 1.1, ang: -80, flip: true}
-  - {type: line, pts: [[190, 330], [410, 330]], w: 12, col: gold}
-  - {type: dashes, pts: [[200, 330], [300, 250], [400, 330]], w: 3, col: ink}
-  - {type: line, pts: [[260, 170], [290, 200], [350, 130]], w: 10, col: red}
+  - {type: paper, at: [260, 300], scale: 2.4, lines: 0}
+  - {type: line, pts: [[150, 200], [300, 200]], w: 4}
+  - {type: line, pts: [[140, 210], [310, 190]], w: 5, col: red}
+  - {type: b96_cross_x, at: [350, 200], scale: 0.3}
+  - {type: line, pts: [[150, 290], [300, 290]], w: 4}
+  - {type: b96_check, at: [350, 290], scale: 0.5}
+  - {type: line, pts: [[150, 380], [300, 380]], w: 4}
+  - {type: hand, at: [480, 360], scale: 0.9, ang: -30, curl: 0.6, sleeve: true, sleeve_col: red}
+  - {type: pen, at: [420, 330], scale: 0.9, ang: -40, col: red}

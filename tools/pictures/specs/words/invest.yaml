@@ -1,12 +1,16 @@
 id: invest
 kind: word
 root: vest
-chain: 给生意披上衣服 → 投入 → 投资
-idea: 人把硬币一枚枚放进一件挂起的大外衣口袋里，外衣长成房子
+chain: 把钱放进去 → 种下等它长大 → 投资；投入
+idea: 人把一枚硬币埋进土里，旁边长出一棵结满硬币的小树
 items:
-  - {type: line, pts: [[200, 110], [420, 110]], w: 5}
-  - {type: coat, at: [310, 290], scale: 1.8}
-  - {type: coin_face, at: [260, 400], scale: 0.4}
-  - {type: hand, at: [140, 380], scale: 0.8, ang: 80}
-  - {type: dashes, pts: [[170, 360], [250, 390]], w: 3, head: 10, col: red}
-  - {type: house, at: [480, 470], scale: 0.7}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[130, 40]]}
+  - {type: person, name: p, hip: [130, 390], lean: 30, face: right, mood: calm, hands: {r: [210, 420]}, feet: {l: [100, 466], r: [150, 466]}, scarf: red}
+  - {type: coin, at: [216, 440], scale: 0.5}
+  - {type: poly, pts: [[180, 470], [200, 456], [250, 456], [270, 470]], fill: gold}
+  - {type: tree, at: [430, 300], scale: 1.2}
+  - {type: coin, at: [390, 240], scale: 0.45}
+  - {type: coin, at: [460, 220], scale: 0.45}
+  - {type: coin, at: [430, 290], scale: 0.45}
+  - {type: coin, at: [490, 280], scale: 0.45}
+  - {type: bold_arrow, pts: [[250, 380], [310, 340], [350, 320]], width: 18, col: red}

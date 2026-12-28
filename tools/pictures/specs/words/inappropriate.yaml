@@ -1,10 +1,15 @@
 id: inappropriate
 kind: word
 root: propri
-chain: 不合适 → 钥匙对不上锁 → 不合适的
-idea: 一把大钥匙对着小锁孔怎么也插不进，画个红叉
+chain: 跟场合不相称 → 正式宴会上穿泳装 → 不合适的
+idea: 一群戴礼帽系领结的宾客中，一个人套着游泳圈、戴着潜水镜，别人都瞪着他
 items:
-  - {type: lock, at: [380, 320], scale: 1.6}
-  - {type: key, at: [160, 330], scale: 2.0}
-  - {type: line, pts: [[350, 130], [410, 190]], w: 9, col: red}
-  - {type: line, pts: [[410, 130], [350, 190]], w: 9, col: red}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, hip: [100, 358], face: right, mood: surprise, hat: ink, hands: {l: [80, 410], r: [130, 410]}, feet: {l: [76, 466], r: [126, 466]}}
+  - {type: b104_tie, at: [104, 275], scale: 0.5}
+  - {type: person, hip: [480, 358], face: left, mood: angry, hat: ink, hands: {l: [460, 410], r: [510, 410]}, feet: {l: [456, 466], r: [506, 466]}}
+  - {type: b104_tie, at: [482, 275], scale: 0.5}
+  - {type: person, name: p, hip: [300, 358], face: front, mood: happy, hands: {l: [370, 300], r: [230, 300]}, feet: {l: [270, 466], r: [330, 466]}}
+  - {type: ringshape, at: [300, 330], r: 52, fill: red, opacity: 0.6}
+  - {type: line, pts: [[278, 210], [322, 210]], w: 8, col: sky}
+  - {type: b96_cross_x, at: [300, 120], scale: 0.6}

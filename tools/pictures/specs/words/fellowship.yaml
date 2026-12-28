@@ -1,12 +1,14 @@
 id: fellowship
 kind: word
-chain: 一笔钱资助你去外校做研究 → 奖学金；研究员职位
-idea: 人接过装着钱的信封，远处飞机飞向一座大学楼
+chain: 拿到资助去外校做研究 → 奖学金；研究员职位
+idea: 一只手递出钱袋给一个人，他背着书包朝海对岸的大学建筑出发
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [160, 360], face: right, mood: happy, hands: {r: [240, 280]}, feet: {l: [138.0, 466], r: [182.0, 466]}, scarf: red}
-  - {type: envelope, at: [260, 270], scale: 0.6}
-  - {type: coin, at: [260, 230], scale: 0.4}
-  - {type: temple, at: [450, 420]}
-  - {type: paper_plane, at: [400, 160], scale: 0.8, ang: -10}
-  - {type: dashes, pts: [[300, 220], [380, 170]], w: 3, head: 0}
+  - {type: ground, y: 470, x: [40, 300]}
+  - {type: water, y: 470, x: [300, 560], rows: 2, gap: 14}
+  - {type: temple, at: [470, 300], scale: 0.9}
+  - {type: hand, at: [90, 240], scale: 0.9, ang: 100}
+  - {type: moneybag, at: [160, 250], scale: 0.5}
+  - {type: person, hip: [220, 358], face: right, mood: happy, hands: {l: [168, 262], r: [262, 400]}, feet: {l: [190, 466], r: [254, 466]}, scarf: red}
+  - {type: b98_backpack, at: [196, 290], scale: 0.4}
+  - {type: bold_arrow, pts: [[290, 230], [360, 210], [400, 230]], width: 14, col: red}
+  - {type: boat, at: [380, 452], scale: 0.5}

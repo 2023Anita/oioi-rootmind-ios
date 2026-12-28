@@ -1,11 +1,15 @@
 id: entitle
 kind: word
 root: titl
-chain: 给人挂上名分 → 使有权
-idea: 一张写着名字的标签挂到人身上，他就能走进门去
+chain: 凭工牌就有权领一张假期票 → 给予权利
+idea: 员工亮出胸前工牌，经理递给他一张门票，想法泡里是海滩、太阳和遮阳伞
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[220, 50]]}
-  - {type: person, name: p, hip: [220, 356], face: right, mood: happy, feet: {l: [198, 466], r: [242, 466]}, scarf: red}
-  - {type: tag, at: [250, 260], scale: 0.7, ang: 10}
-  - {type: door, at: [380, 190], size: [130, 280], open: 0.6}
-  - {type: arrow, pts: [[270, 400], [370, 400]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: w, hip: [170, 360], face: right, mood: happy, hands: {r: [250, 300], l: [190, 290]}, feet: {l: [140, 466], r: [200, 466]}, scarf: red}
+  - {type: tag, at: [200, 300], scale: 0.4, col: sky}
+  - {type: person, name: m, hip: [420, 360], face: left, mood: happy, hat: ink, hands: {l: [300, 300], r: [450, 370]}, feet: {l: [400, 466], r: [440, 466]}}
+  - {type: tag, at: [280, 290], scale: 0.5, col: gold}
+  - {type: bubble, at: [180, 120], rx: 100, ry: 60, kind: thought, tail: [170, 210], fill: paper}
+  - {type: sun, at: [140, 100], scale: 0.3}
+  - {type: umbrella, at: [210, 120], scale: 0.4}
+  - {type: water, y: 150, x: [100, 260], rows: 1, col: sky}

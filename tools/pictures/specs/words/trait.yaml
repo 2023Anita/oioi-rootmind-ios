@@ -1,11 +1,17 @@
 id: trait
 kind: word
 root: tract
-chain: 拉出来的一笔 → 一个人的特征 → 特点
-idea: 父亲和孩子长着一样的红色眼睛和一撮一样的头发
+chain: 孩子长着和爸妈一样的眼睛 → 特征；特点
+idea: 爸爸和孩子两张大脸并排，都长着一样的蓝眼睛和红色卷发，虚线箭头从爸爸指向孩子
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[200, 50], [400, 40]]}
-  - {type: person, name: a, hip: [200, 356], face: right, mood: happy, feet: {l: [178, 466], r: [222, 466]}, scarf: red, hair: bun, beard: true}
-  - {type: person, name: b, hip: [400, 396], face: right, mood: happy, scale: 0.65, feet: {l: [386, 466], r: [414, 466]}, hair: bun}
-  - {type: dashes, pts: [[230, 230], [380, 330]], w: 3, head: 12, col: red}
-  - {type: eye_small, at: [300, 160]}
+  - {type: ringshape, at: [180, 300], r: 110, k: 1.2, fill: gold, scale: 1.0}
+  - {type: ringshape, at: [440, 340], r: 75, k: 1.1, fill: gold, scale: 1.0}
+  - {type: eye, at: [140, 280], size: 34, iris: sky}
+  - {type: eye, at: [220, 280], size: 34, iris: sky}
+  - {type: eye, at: [413, 325], size: 24, iris: sky}
+  - {type: eye, at: [467, 325], size: 24, iris: sky}
+  - {type: b102_curl, at: [180, 190], scale: 1.2, col: red}
+  - {type: b102_curl, at: [440, 270], scale: 0.8, col: red}
+  - {type: line, pts: [[150, 350], [180, 362], [210, 350]], w: 4}
+  - {type: line, pts: [[420, 380], [440, 388], [460, 380]], w: 4}
+  - {type: dashes, pts: [[270, 160], [350, 150], [420, 230]], w: 3, col: red, head: 14}

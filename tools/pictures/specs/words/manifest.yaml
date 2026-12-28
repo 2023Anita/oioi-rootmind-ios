@@ -1,10 +1,14 @@
 id: manifest
 kind: word
 root: manu
-chain: 用手摸得到 → 明摆在眼前 → 显示；明显的
-idea: 一只手伸过去摸到一个大球，阳光照着它，看得清清楚楚
+chain: 用手一揭开 → 东西摆在眼前 → 显示；明显的
+idea: 一只手把盖着的布掀开，下面露出一颗闪光的宝石
 items:
-  - {type: sun, at: [460, 110], scale: 0.6}
-  - {type: cone, from: [440, 140], to: [330, 330], spread: 24, opacity: 0.15}
-  - {type: ball, at: [330, 340], r: 70, col: gold}
-  - {type: hand, at: [200, 340], scale: 1.2, ang: 80}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: poly, pts: [[220, 470], [220, 380], [400, 380], [400, 470]], fill: gold}
+  - {type: gem, at: [310, 330], scale: 1.0}
+  - {type: star, at: [250, 280], r: 10, sparkle: true}
+  - {type: star, at: [370, 270], r: 12, sparkle: true}
+  - {type: poly, pts: [[400, 120], [500, 150], [480, 300], [420, 320], [380, 200]], fill: red}
+  - {type: hand, at: [440, 120], scale: 0.9, ang: 200, sleeve: true}
+  - {type: bold_arrow, pts: [[340, 160], [400, 100]], width: 14, col: red}

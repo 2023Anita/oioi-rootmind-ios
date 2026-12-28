@@ -1,22 +1,21 @@
 id: evenly
 kind: word
-chain: 种子之间隔得一样远 → 均匀地；平均地
-idea: 一行行小苗间距完全相同，下面红箭头标出相等的间隔
+chain: 每两颗种子之间 → 隔得一样远 → 均匀地；平均地
+idea: 田垄上一排排种子间距完全相同，每两颗之间标着同样长的红色间距线，一只手正放下最后一颗
 items:
-  - {type: ground, y: 380, x: [40, 560]}
-  - {type: sprout, at: [100, 350], scale: 0.4, stage: 1}
-  - {type: sprout, at: [180, 350], scale: 0.4, stage: 1}
-  - {type: sprout, at: [260, 350], scale: 0.4, stage: 1}
-  - {type: sprout, at: [340, 350], scale: 0.4, stage: 1}
-  - {type: sprout, at: [420, 350], scale: 0.4, stage: 1}
-  - {type: sprout, at: [500, 350], scale: 0.4, stage: 1}
-  - {type: sprout, at: [140, 440], scale: 0.4, stage: 1}
-  - {type: sprout, at: [220, 440], scale: 0.4, stage: 1}
-  - {type: sprout, at: [300, 440], scale: 0.4, stage: 1}
-  - {type: sprout, at: [380, 440], scale: 0.4, stage: 1}
-  - {type: sprout, at: [460, 440], scale: 0.4, stage: 1}
-  - {type: arrow, pts: [[100, 500], [180, 500]], col: red, w: 4}
-  - {type: arrow, pts: [[180, 500], [260, 500]], col: red, w: 4}
-  - {type: arrow, pts: [[260, 500], [340, 500]], col: red, w: 4}
-  - {type: arrow, pts: [[340, 500], [420, 500]], col: red, w: 4}
-  - {type: arrow, pts: [[420, 500], [500, 500]], col: red, w: 4}
+  - {type: poly, pts: [[40, 300], [560, 300], [560, 500], [40, 500]], fill: gold, opacity: 0.4}
+  - {type: ball, at: [100, 350], r: 10, col: ink}
+  - {type: ball, at: [200, 350], r: 10, col: ink}
+  - {type: ball, at: [300, 350], r: 10, col: ink}
+  - {type: ball, at: [400, 350], r: 10, col: ink}
+  - {type: ball, at: [100, 450], r: 10, col: ink}
+  - {type: ball, at: [200, 450], r: 10, col: ink}
+  - {type: ball, at: [300, 450], r: 10, col: ink}
+  - {type: ball, at: [400, 450], r: 10, col: ink}
+  - {type: ball, at: [500, 450], r: 10, col: ink}
+  - {type: line, pts: [[115, 325], [185, 325]], col: red, w: 3}
+  - {type: line, pts: [[215, 325], [285, 325]], col: red, w: 3}
+  - {type: line, pts: [[315, 325], [385, 325]], col: red, w: 3}
+  - {type: line, pts: [[415, 325], [485, 325]], col: red, w: 3}
+  - {type: hand, at: [500, 250], scale: 0.9, ang: 180, curl: 0.5}
+  - {type: ball, at: [500, 320], r: 10, col: ink}

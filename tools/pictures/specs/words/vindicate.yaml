@@ -1,13 +1,15 @@
 id: vindicate
 kind: word
 root: dict
-chain: 用力宣称自己的权利 → 证据摆出来洗清 → 证明…正确；辩护
-idea: 法槌落下，原先头上画着红叉的人身上的叉被擦掉，换成一颗星
+chain: 新证据一出，图和黑板对上了 → 原来他是对的 → 证明…正确
+idea: 科学家黑板上画着带环的行星，旁边望远镜拍到的大圆里正是同样的环形行星，大红勾，科学家举手
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: gavel, at: [450, 230], scale: 1.2}
-  - {type: person, hip: [220, 380], face: right, mood: happy, hands: {r: [300, 260], l: [140, 260]}, feet: {l: [200, 466], r: [240, 466]}}
-  - {type: dashes, pts: [[160, 120], [220, 180]], col: red}
-  - {type: dashes, pts: [[220, 120], [160, 180]], col: red}
-  - {type: star, at: [290, 140], r: 26, col: gold}
-  - {type: arrow, pts: [[230, 150], [260, 145]], col: ink, w: 4}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[140, 40]]}
+  - {type: board, at: [170, 220], scale: 1.0}
+  - {type: orbit, at: [170, 200], scale: 0.6, rx: 60, ry: 16}
+  - {type: ringshape, at: [440, 200], r: 100, k: 1.3, fill: paper, scale: 1.0}
+  - {type: sphere, at: [440, 200], scale: 0.7}
+  - {type: orbit, at: [440, 200], scale: 1.0, rx: 70, ry: 18}
+  - {type: telescope, at: [460, 420], scale: 0.9, ang: -60}
+  - {type: person, name: p, hip: [300, 380], face: right, mood: happy, hands: {r: [340, 290], l: [260, 290]}, feet: {l: [280, 466], r: [320, 466]}, beard: true, scarf: red}
+  - {type: line, pts: [[270, 90], [300, 125], [350, 60]], col: red, w: 9}

@@ -1,11 +1,13 @@
 id: verb
 kind: word
 root: verb
-chain: 一个词 → 表示动作的词 → 动词
-idea: 一排词块中间是一块红色的，里面画着奔跑的小人
+chain: 一句话里表示“动作”的那一块 → 动词
+idea: 三张卡片排成一句话：一个人、红色大卡里的人正在踢、一个球，中间那张最大
 items:
-  - {type: poly, pts: [[60, 260], [190, 260], [190, 340], [60, 340]], fill: sky, opacity: 0.5}
-  - {type: poly, pts: [[220, 220], [380, 220], [380, 380], [220, 380]], fill: red, opacity: 0.35}
-  - {type: poly, pts: [[410, 260], [540, 260], [540, 340], [410, 340]], fill: sage, opacity: 0.5}
-  - {type: person, name: p, hip: [300, 307], lean: 20, face: right, mood: happy, scale: 0.55, feet: {l: [280, 366], r: [330, 350]}, scarf: red}
-  - {type: motion, at: [250, 300], ang: 180, n: 3, len: 20, gap: 14}
+  - {type: poly, pts: [[40, 230], [160, 230], [160, 370], [40, 370]], fill: paper}
+  - {type: person, name: a, hip: [100, 300], face: right, mood: calm, scale: 0.5, hands: {r: [120, 320], l: [80, 320]}, feet: {l: [90, 355], r: [110, 355]}}
+  - {type: poly, pts: [[190, 180], [410, 180], [410, 420], [190, 420]], fill: red}
+  - {type: person, name: b, hip: [290, 290], lean: -10, face: right, mood: strain, hands: {r: [340, 250], l: [250, 260]}, feet: {l: [270, 400], r: [370, 360]}}
+  - {type: motion, at: [390, 340], ang: 0, n: 3, len: 20, gap: 12}
+  - {type: poly, pts: [[440, 230], [560, 230], [560, 370], [440, 370]], fill: paper}
+  - {type: ball, at: [500, 300], r: 28, col: gold}

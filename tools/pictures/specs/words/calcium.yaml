@@ -1,9 +1,15 @@
 id: calcium
 kind: word
 root: calc
-chain: 石灰 → 骨头里的白色矿物 → 钙
-idea: 一根骨头旁边一块白石灰，红箭头把它送进骨头
+chain: 牛奶和绿叶菜里的钙，让骨头更结实 → 钙
+idea: 一头奶牛和一桶牛奶、一把绿叶菜，两条红箭头指向中间一根粗壮结实的骨头
 items:
-  - {type: bone, at: [360, 320], scale: 2.2}
-  - {type: stone, at: [130, 200], r: 50, col: gold}
-  - {type: bold_arrow, pts: [[170, 240], [280, 300]], width: 14, col: red}
+  - {type: ox, at: [120, 200], scale: 0.9}
+  - {type: b97_bucket, at: [120, 360], scale: 0.9, col: paper}
+  - {type: wash, pts: [[95, 340], [145, 340], [145, 352], [95, 352]], col: paper, opacity: 1.0}
+  - {type: b98_leaf, at: [480, 300], scale: 1.4, col: sage}
+  - {type: bone, at: [300, 300], scale: 1.6}
+  - {type: bold_arrow, pts: [[175, 330], [220, 310]], width: 14, col: red}
+  - {type: bold_arrow, pts: [[430, 300], [380, 300]], width: 14, col: red}
+  - {type: effort, at: [300, 300], r: 90, angles: [-150, -90, -30, 30, 90, 150], len: 16, col: gold}
+  - {type: b96_check, at: [300, 470], scale: 1.0}

@@ -1,11 +1,13 @@
 id: credible
 kind: word
 root: cred
-chain: 能让人相信 → 可信的
-idea: 人手按胸口郑重说话，听的人点头，旁边一个红勾
+chain: 能被相信的 → 有数据有证据 → 可信的
+idea: 左边一份带图表和放大镜的报告打红勾，右边一个只有嘴说的传言泡泡打红叉
 items:
-  - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [200, 358], face: right, mood: calm, hands: {r: [200, 290]}, feet: {l: [174, 466], r: [226, 466]}, scarf: red}
-  - {type: heart, at: [210, 280], r: 16}
-  - {type: person, name: p, hip: [430, 358], face: left, mood: happy, feet: {l: [404, 466], r: [456, 466]}}
-  - {type: line, pts: [[420, 140], [440, 160], [480, 110]], w: 6, col: red}
+  - {type: paper, at: [170, 290], scale: 1.6, lines: 2}
+  - {type: b96_graph, at: [170, 320], scale: 0.6, kind: up}
+  - {type: magnifier, at: [250, 200], scale: 0.6}
+  - {type: b96_check, at: [170, 110], scale: 1.0}
+  - {type: profile_head, at: [430, 380], scale: 0.7}
+  - {type: bubble, at: [450, 200], rx: 70, ry: 44, kind: speech, tail: [460, 290], dots: [[430, 200], [450, 200], [470, 200]]}
+  - {type: b96_cross_x, at: [450, 200], scale: 0.5}

@@ -1,11 +1,14 @@
 id: covenant
 kind: word
 root: ven
-chain: 大家走到一起立的约 → 盟约；契约
-idea: 两个部落的人在河边握手，中间放着一卷盟约
+chain: 走到一起立约 → 两族约定共分河水 → 盟约；契约
+idea: 河中间分出两道渠，左右两族首领隔河握手，中间一卷盖了红印的约书
 items:
-  - {type: river, at: [0, 0], from: [300, 60], to: [300, 530], w0: 20, w1: 40, bend: 20}
-  - {type: person, name: a, hip: [180, 356], face: right, mood: happy, hands: {r: [295, 320]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red, hat: red}
-  - {type: person, name: b, hip: [420, 356], face: left, mood: happy, hands: {l: [305, 320]}, feet: {l: [398, 466], r: [442, 466]}, hat: gold}
-  - {type: scroll, at: [300, 220], scale: 0.8, lines: 2}
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [420, 40]]}
+  - {type: river, from: [300, 40], to: [300, 110], w0: 16, w1: 22}
+  - {type: river, from: [300, 110], to: [70, 190], w0: 18, w1: 18, bend: 20}
+  - {type: river, from: [300, 110], to: [530, 190], w0: 18, w1: 18, bend: -20}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: a, hip: [180, 356], face: right, mood: happy, beard: true, hands: {r: [290, 320]}, feet: {l: [155, 466], r: [205, 466]}, scarf: red}
+  - {type: person, name: b, hip: [420, 356], face: left, mood: happy, beard: true, hands: {l: [310, 320]}, feet: {l: [395, 466], r: [445, 466]}, scarf: sage}
+  - {type: scroll, at: [300, 250], scale: 0.6, lines: 3}
+  - {type: stamp, at: [336, 276], scale: 0.25, print: true}

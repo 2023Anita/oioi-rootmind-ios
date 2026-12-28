@@ -1,10 +1,10 @@
 id: cling
 kind: word
 chain: 手脚紧紧抱住不放 → 紧贴；坚持
-idea: 一个小人手脚并用紧紧抱着大树干，风吹也不松开
+idea: 熊妈妈慢慢走，小熊四肢紧紧抱在妈妈背上
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[250, 470], [270, 160], [330, 160], [350, 470]], fill: gold}
-  - {type: tree, at: [300, 120], scale: 1.4}
-  - {type: person, name: p, hip: [240, 330], lean: 10, face: right, mood: strain, hands: {r: [300, 260], l: [290, 270]}, feet: {l: [280, 380], r: [270, 370]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
-  - {type: motion, at: [480, 260], ang: 180, n: 4, len: 60, gap: 20}
+  - {type: person, name: m, hip: [330, 330], face: right, mood: calm, scale: 1.1, hands: {r: [400, 300]}, feet: {l: [310, 466], r: [380, 466]}}
+  - {type: person, name: k, hip: [270, 410], lean: 20, face: right, mood: strain, scale: 0.7, hands: {l: [306, 390], r: [312, 376]}, feet: {l: [308, 446], r: [302, 430]}, bend: {l_leg: 1, r_leg: 1}, scarf: red}
+  - {type: effort, at: [300, 360], r: 40, angles: [-150, -120, -60], len: 12}
+  - {type: motion, at: [230, 420], ang: 180, n: 3, len: 30, gap: 12}

@@ -1,13 +1,13 @@
 id: revolution
 kind: word
 root: volv
-chain: 转一整圈回来 → 公转；天翻地覆 → 革命
-idea: 地球绕着太阳转一整圈，旁边一个人推倒旧王座
+chain: 锄头换成机器 → 天翻地覆的大转变 → 革命
+idea: 左边农人举着锄头，一个红色大圆圈箭头转过去，右边是冒烟的工厂和巨大的齿轮
 items:
-  - {type: sun, at: [230, 250], scale: 0.9}
-  - {type: orbit, at: [230, 250], rx: 170, ry: 90, a0: 0, a1: 340}
-  - {type: globe, at: [400, 250], scale: 0.3}
-  - {type: bold_arrow, pts: [[360, 140], [420, 170]], width: 12, col: red}
-  - {type: crown, at: [450, 430], scale: 0.8, ang: 70}
-  - {type: arrow, pts: [[450, 330], [450, 390]], col: red, w: 5}
-  - {type: ground, y: 470, x: [300, 560], shadows: []}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: person, name: p, hip: [110, 360], face: right, mood: strain, hands: {r: [160, 280], l: [140, 300]}, feet: {l: [90, 466], r: [130, 466]}}
+  - {type: hoe, at: [170, 330], scale: 1.0}
+  - {type: factory, at: [430, 400], scale: 1.6}
+  - {type: gear, at: [440, 200], scale: 1.1, teeth: 10}
+  - {type: b96_steam, at: [520, 230], scale: 0.7}
+  - {type: bold_arrow, pts: [[150, 200], [250, 110], [330, 170], [300, 260]], width: 22, col: red}

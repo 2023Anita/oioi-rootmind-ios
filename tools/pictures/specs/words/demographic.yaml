@@ -1,9 +1,19 @@
 id: demographic
 kind: word
 root: dem
-chain: 把人民写下来 → 人口统计的
-idea: 一群人旁边画着高低不同的人数柱子
+chain: 数一数全国的人 → 按年龄排成图 → 人口统计的
+idea: 柱状图每根柱顶站着一个小人：年轻一柱矮、老年一柱高（拄拐），旁边一人拿板记数
 items:
-  - {type: crowd, at: [180, 460], scale: 0.96, n: 4, rows: 1}
-  - {type: line, pts: [[340, 140], [340, 460], [540, 460]], w: 5}
-  - {type: blocks, at: [360, 460], size: [40, 40], cells: [[0, 0], [1.3, 0], [1.3, 1], [2.6, 0], [2.6, 1], [2.6, 2], [3.9, 0], [3.9, 1]], cols: [gold, red]}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: line, pts: [[210, 470], [210, 110]]}
+  - {type: poly, pts: [[240, 470], [290, 470], [290, 410], [240, 410]], fill: sky}
+  - {type: poly, pts: [[315, 470], [365, 470], [365, 360], [315, 360]], fill: sky}
+  - {type: poly, pts: [[390, 470], [440, 470], [440, 290], [390, 290]], fill: gold}
+  - {type: poly, pts: [[465, 470], [515, 470], [515, 220], [465, 220]], fill: red}
+  - {type: crowd, at: [265, 400], n: 1, gap: 40}
+  - {type: crowd, at: [340, 350], n: 1, gap: 40}
+  - {type: crowd, at: [415, 280], n: 1, gap: 40}
+  - {type: crowd, at: [490, 210], n: 1, gap: 40}
+  - {type: cane, at: [512, 150], to: [520, 210]}
+  - {type: person, name: p, hip: [100, 360], face: right, mood: think, hands: {r: [160, 300], l: [130, 320]}, feet: {l: [80, 466], r: [120, 466]}, scarf: red}
+  - {type: tally, at: [150, 260], scale: 0.4, n: 7}

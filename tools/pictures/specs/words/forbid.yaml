@@ -1,11 +1,11 @@
 id: forbid
 kind: word
-chain: 强硬下令 → 不准碰 → 禁止
-idea: 糖罐上挂着锁，一根手指在旁边左右摇
+chain: 门上画着禁行圈 → 不准进 → 禁止
+idea: 一扇门上贴着大大的红色禁止圈（圈里一只脚印），一只大手掌拦住想进门的人
 items:
-  - {type: ground, y: 470, x: [80, 520]}
-  - {type: jug, at: [220, 360], scale: 1.6, level: 0.7}
-  - {type: lock, at: [220, 330], scale: 0.7, col: red}
-  - {type: hand, at: [420, 260], scale: 1.2, ang: 10, curl: 0.7}
-  - {type: motion, at: [420, 170], ang: 180, n: 2, len: 20, gap: 10}
-  - {type: motion, at: [420, 170], ang: 0, n: 2, len: 20, gap: 10}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: door, at: [340, 150], size: [160, 320], open: 0}
+  - {type: footprints, pts: [[410, 260], [410, 280]], n: 1, scale: 0.6}
+  - {type: b96_noentry, at: [420, 270], scale: 0.9}
+  - {type: person, hip: [150, 358], face: right, mood: surprise, hands: {l: [130, 410], r: [210, 330]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: hand, at: [270, 300], scale: 1.0, ang: -90}

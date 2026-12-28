@@ -1,10 +1,11 @@
 id: humane
 kind: word
-chain: 有人情味的 → 心软放生 → 人道的；仁慈的
-idea: 人打开笼门，让小鸟飞回天空
+chain: 蹲下给口渴的小狗喂水 → 有人情味 → 人道的；仁慈的
+idea: 一个人蹲下，捧着一碗水给口渴的流浪小狗喝，小狗摇尾巴
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: cage, at: [220, 360], scale: 1.4, open: true}
-  - {type: person, hip: [400, 380], face: left, mood: happy, hands: {r: [290, 330], l: [430, 420]}, feet: {l: [380, 466], r: [420, 466]}}
-  - {type: bird, at: [300, 140], scale: 1.0}
-  - {type: heart, at: [460, 200], r: 20}
+  - {type: person, hip: [420, 410], lean: -20, face: left, mood: happy, hands: {l: [310, 430], r: [320, 436]}, feet: {l: [380, 466], r: [470, 466]}, bend: {l_leg: -1, r_leg: -1}, scarf: red}
+  - {type: bowl, at: [300, 440], scale: 0.6}
+  - {type: wash, pts: [[270, 430], [330, 430], [325, 440], [275, 440]], col: sky, opacity: 0.7}
+  - {type: b98_dog, at: [170, 420], scale: 1.0, nose_down: true}
+  - {type: heart, at: [320, 300], r: 18}

@@ -1,11 +1,12 @@
 id: confidence
 kind: word
 root: fid
-chain: 完全相信 → 底气十足 → 信心；信任
-idea: 人挺胸大步走在独木桥上，抬头微笑，一颗星在前方
+chain: 完全相信自己 → 第一个高高举手 → 信心；信任
+idea: 教室里只有他挺胸高高举手、面带笑容，其他同学都低着头缩着
 items:
-  - {type: line, pts: [[40, 400], [560, 400]], w: 5}
-  - {type: person, hip: [280, 294], face: right, mood: happy, hands: {l: [220, 300], r: [340, 300]}, feet: {l: [240, 400], r: [320, 400]}, scarf: red, lean: -5}
-  - {type: star, at: [470, 140], r: 22, col: gold}
-  - {type: line, pts: [[60, 400], [60, 560]], w: 4}
-  - {type: line, pts: [[540, 400], [540, 560]], w: 4}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: board, at: [300, 110], scale: 1.0}
+  - {type: person, name: p, hip: [300, 356], face: front, mood: happy, hands: {r: [340, 160], l: [260, 400]}, feet: {l: [275, 466], r: [325, 466]}, scarf: red}
+  - {type: effort, at: [340, 150], r: 30, angles: [-150, -90, -30], len: 12}
+  - {type: person, name: a, hip: [120, 400], lean: 20, face: right, mood: sad, scale: 0.7, feet: {l: [105, 466], r: [135, 466]}}
+  - {type: person, name: b, hip: [480, 400], lean: -20, face: left, mood: sad, scale: 0.7, feet: {l: [465, 466], r: [495, 466]}}

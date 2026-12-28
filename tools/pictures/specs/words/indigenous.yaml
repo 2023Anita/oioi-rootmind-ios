@@ -1,10 +1,17 @@
 id: indigenous
 kind: word
 root: gen
-chain: 生在本地的 → 本土的；土著的
-idea: 一株植物从自己的岛上长出来，根扎在原地
+chain: 生在本地 → 世世代代住在这片雨林 → 本土的；土著的
+idea: 茂密雨林里一间圆顶草屋，屋前老人和孩子站着，他们脚下画出扎进土里的根
 items:
-  - {type: water, y: 430, x: [40, 560], rows: 3, col: sky}
-  - {type: island, at: [300, 390], scale: 2.6}
-  - {type: tree, at: [300, 250], scale: 1.4, roots: true}
-  - {type: pin, at: [430, 260], scale: 0.6}
+  - {type: ground, y: 450, x: [40, 560]}
+  - {type: b96_palm, at: [90, 330], scale: 1.0}
+  - {type: b96_palm, at: [520, 320], scale: 1.1}
+  - {type: b96_bush, at: [460, 420], scale: 0.8}
+  - {type: b97_hut, at: [300, 450], scale: 1.3}
+  - {type: person, hip: [180, 340], scale: 0.9, face: right, mood: happy, beard: true, hands: {l: [160, 390], r: [200, 390]}, feet: {l: [160, 446], r: [200, 446]}}
+  - {type: person, hip: [420, 380], scale: 0.6, face: left, mood: happy, hands: {l: [400, 410], r: [440, 410]}, feet: {l: [410, 446], r: [432, 446]}}
+  - {type: line, pts: [[180, 450], [160, 500], [150, 530]], w: 3, col: sage}
+  - {type: line, pts: [[180, 450], [200, 500], [215, 530]], w: 3, col: sage}
+  - {type: line, pts: [[420, 450], [410, 500]], w: 3, col: sage}
+  - {type: line, pts: [[420, 450], [440, 500]], w: 3, col: sage}

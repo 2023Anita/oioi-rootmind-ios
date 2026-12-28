@@ -1,15 +1,10 @@
 id: cane
 kind: word
-chain: 老人拄的手杖；一节节甘蔗 → 手杖；茎
-idea: 弯腰老人拄着手杖，旁边立着几根一节节的甘蔗
+chain: 老人拄着手杖走路；甘蔗也是一根根的茎 → 手杖；（甘蔗）茎
+idea: 弯着腰的老人拄着一根弯头手杖慢慢走，身后是一排高高的甘蔗
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [220, 360], face: right, mood: calm, lean: 15, hands: {r: [290, 340]}, feet: {l: [198.0, 466], r: [242.0, 466]}, scarf: red, beard: true}
-  - {type: line, pts: [[290, 340], [300, 466]], w: 5}
-  - {type: line, pts: [[290, 340], [276, 330]], w: 5}
-  - {type: line, pts: [[430, 466], [420, 150]], w: 8, col: sage}
-  - {type: line, pts: [[470, 466], [480, 170]], w: 8, col: sage}
-  - {type: line, pts: [[414, 260], [436, 260]], w: 3}
-  - {type: line, pts: [[418, 360], [440, 360]], w: 3}
-  - {type: line, pts: [[466, 280], [490, 280]], w: 3}
-  - {type: line, pts: [[462, 380], [486, 380]], w: 3}
+  - {type: b101_cane_stalks, at: [480, 340], scale: 2.4}
+  - {type: person, name: o, hip: [200, 370], lean: 22, face: right, mood: calm, beard: true, hands: {r: [320, 340], l: [170, 410]}, feet: {l: [170, 466], r: [235, 466]}, scarf: red}
+  - {type: line, pts: [[300, 338], [312, 322], [326, 326], [330, 340], [345, 466]], w: 9, col: gold}
+  - {type: line, pts: [[300, 338], [312, 322], [326, 326], [330, 340], [345, 466]], w: 3}

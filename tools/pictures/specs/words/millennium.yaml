@@ -1,12 +1,12 @@
 id: millennium
 kind: word
 root: ann
-chain: 一千个年 → 千年
-idea: 古城堡旁一个大沙漏，绕着它转了很多很多圈
+chain: 一千个年头 → 从金字塔到高楼 → 千年
+idea: 左边古老金字塔，右边现代高楼，中间一条很长的时间箭头，上面密密的年轮刻度
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: castle, at: [170, 420], scale: 1.4}
-  - {type: hourglass, at: [430, 330], scale: 1.6}
-  - {type: orbit, at: [430, 330], rx: 110, ry: 40}
-  - {type: orbit, at: [430, 330], rx: 130, ry: 55}
-  - {type: orbit, at: [430, 330], rx: 150, ry: 70}
+  - {type: b98_pyramid, at: [110, 400], scale: 1.0}
+  - {type: city, at: [480, 360], scale: 0.7}
+  - {type: bold_arrow, pts: [[100, 220], [300, 210], [520, 220]], width: 18, col: red}
+  - {type: tally, at: [300, 150], scale: 1.0, n: 10}
+  - {type: hourglass, at: [300, 330], scale: 0.7}

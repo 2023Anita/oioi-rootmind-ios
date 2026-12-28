@@ -1,10 +1,12 @@
 id: physically
 kind: word
 root: phys
-chain: 在身体上 → 实际上 → 身体上；实际上
-idea: 红围巾的人飞快地跑过一段路，身体带出速度线
+chain: 在身体上 → 量身高称体重 → 身体上
+idea: 人站在体重秤上，旁边一把高尺子量身高，红线压在头顶
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: person, name: p, hip: [320, 364], face: right, mood: strain, lean: 25, hands: {l: [380, 300], r: [260, 330]}, feet: {l: [250, 460], r: [390, 445]}, scarf: red}
-  - {type: motion, at: [200, 330], ang: 180, n: 3, len: 30, gap: 14}
-  - {type: motion, at: [200, 400], ang: 180, n: 3, len: 30, gap: 14}
+  - {type: poly, pts: [[230, 450], [370, 450], [370, 470], [230, 470]], fill: sky, opacity: 0.7}
+  - {type: person, name: p, hip: [300, 340], face: front, mood: calm, hands: {l: [260, 360], r: [340, 360]}, feet: {l: [280, 448], r: [320, 448]}, scarf: red}
+  - {type: ruler, at: [420, 300], scale: 2.6, ang: 90}
+  - {type: line, pts: [[300, 196], [430, 196]], w: 4, col: red}
+  - {type: b96_check, at: [150, 200], scale: 1.4}

@@ -1,7 +1,12 @@
 id: dominant
 kind: word
 root: dom
-chain: 像主人一样占上风 → 占优势的
-idea: 跷跷板一头坐着大块头，把另一头的小个子高高翘起
+chain: 头狮先吃，其余只能在后面等 → 占优势的
+idea: 一头大狮子趴在肉旁先吃，后面几只小狮子低着头排队等
 items:
-  - {type: scale, at: [300, 170], arm: 150, tilt: -20, height: 290, left: {type: stone, r: 40, 'off': [0, -30]}, right: {type: ball, r: 14, col: gold, 'off': [0, -14]}}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b98_lion, at: [360, 380], scale: 1.6, roar: true}
+  - {type: b97_steak, at: [490, 440], scale: 0.8}
+  - {type: b98_lion, at: [150, 420], scale: 0.7}
+  - {type: b98_lion, at: [80, 430], scale: 0.6}
+  - {type: crown, at: [340, 220], scale: 0.4}

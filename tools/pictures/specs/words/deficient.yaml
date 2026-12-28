@@ -1,10 +1,11 @@
 id: deficient
 kind: word
 root: fac
-chain: 做得不够 → 离满还差一截 → 不足的；缺乏的
-idea: 壶里的水只到一小半，红虚线标出该到的位置
+chain: 电量只剩一格 → 远远不够用 → 不足的；缺乏的
+idea: 一块大电池只亮着一格红色，其余是虚线空格；旁边的人累得耷拉着
 items:
-  - {type: ground, y: 480, x: [100, 500]}
-  - {type: jug, at: [300, 340], scale: 2.4, level: 0.25}
-  - {type: dashes, pts: [[150, 250], [450, 250]], col: red, w: 4}
-  - {type: arrow, pts: [[480, 400], [480, 260]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560], shadows: [[460, 40]]}
+  - {type: b103_battery, at: [250, 250], scale: 2.6, level: 0.2}
+  - {type: person, name: p, hip: [460, 380], lean: 25, curve: 0.6, face: left, mood: sleep, hands: {l: [430, 440], r: [470, 446]}, feet: {l: [440, 466], r: [490, 466]}, scarf: red}
+  - {type: drops, pts: [[420, 260]], scale: 0.3}
+  - {type: bold_arrow, pts: [[330, 380], [200, 380]], width: 16, col: red}

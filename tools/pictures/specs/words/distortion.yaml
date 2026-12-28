@@ -1,12 +1,11 @@
 id: distortion
 kind: word
 root: tort
-chain: 被拧歪的样子 → 扭曲 → 失真
-idea: 直直的光线经过一团大星系时被拧弯了
+chain: 直筷子插进水里 → 看起来折弯了 → 扭曲；失真
+idea: 一杯水里斜插着一根筷子，水面以下那段明显错开歪折，红圈圈住折处
 items:
-  - {type: star_sky, pts: [[100, 100], [520, 120], [480, 480]], r: 8}
-  - {type: ball, at: [300, 300], r: 60, col: gold}
-  - {type: orbit, at: [300, 300], rx: 110, ry: 40, a0: 0, a1: 360}
-  - {type: line, pts: [[60, 150], [200, 180], [300, 200], [400, 180], [540, 150]], w: 4, col: red}
-  - {type: line, pts: [[60, 450], [200, 420], [300, 400], [400, 420], [540, 450]], w: 4, col: red}
-  - {type: eye_small, at: [520, 300], scale: 1.2}
+  - {type: b97_glass, at: [300, 320], scale: 2.6, level: 0.6}
+  - {type: line, pts: [[200, 80], [290, 260]], w: 8, col: gold}
+  - {type: line, pts: [[320, 262], [360, 450]], w: 8, col: gold}
+  - {type: ringshape, at: [305, 262], r: 40, k: 0.8}
+  - {type: dashes, pts: [[290, 260], [380, 440]], w: 2}

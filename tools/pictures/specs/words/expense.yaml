@@ -1,8 +1,15 @@
 id: expense
 kind: word
 root: pend
-chain: 称出去的钱 → 费用
-idea: 秤盘上的钱币被称走，换回一筐东西
+chain: 运一车货 → 就得数出一把硬币付钱 → 费用
+idea: 货主把一把硬币倒进车夫手里，车上堆着货箱，钱袋里的钱哗哗往外流
 items:
-  - {type: scale, at: [300, 160], arm: 150, tilt: 10, height: 300, left: {type: coin, scale: 0.6, stack: 3}, right: {type: sack, scale: 0.5}}
-  - {type: arrow, pts: [[200, 120], [400, 120]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: cart_wagon, at: [420, 400], scale: 1.4}
+  - {type: person, name: d, hip: [300, 360], face: left, mood: happy, hat: gold, hands: {l: [240, 320], r: [320, 370]}, feet: {l: [280, 466], r: [320, 466]}}
+  - {type: person, name: p, hip: [110, 360], face: right, mood: sad, hands: {r: [200, 290], l: [90, 370]}, feet: {l: [80, 466], r: [140, 466]}, scarf: red}
+  - {type: moneybag, at: [205, 270], scale: 0.5, ang: 120}
+  - {type: coin_face, at: [230, 305], scale: 0.18}
+  - {type: coin_face, at: [240, 325], scale: 0.18}
+  - {type: coin_face, at: [225, 340], scale: 0.18}
+  - {type: bold_arrow, pts: [[150, 180], [250, 160]], width: 12, col: red}

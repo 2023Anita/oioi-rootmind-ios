@@ -1,11 +1,15 @@
 id: nevertheless
 kind: word
-chain: 路很危险 → 但还是照样走 → 尽管如此
-idea: 山路边是悬崖还有落石，商人照样牵着牲口往前走
+chain: 山路险石头往下掉 → 商人照样往前走 → 尽管如此
+idea: 陡峭山路上碎石滚落，路边警告牌打叉，商人仍然牵着驮货的车坚定往前
 items:
-  - {type: poly, pts: [[40, 380], [560, 380], [560, 470], [40, 470]], fill: gold, opacity: 0.4}
-  - {type: stone, at: [300, 200], r: 20}
-  - {type: dashes, pts: [[300, 220], [300, 330]], w: 3, head: 10}
-  - {type: person, name: a, hip: [150, 300], face: right, mood: strain, scale: 0.7, feet: {l: [135, 376], r: [165, 376]}, scarf: red}
-  - {type: ox, at: [300, 340], scale: 0.8}
-  - {type: bold_arrow, pts: [[380, 300], [500, 300]], width: 16, col: red}
+  - {type: mountain, at: [400, 360], scale: 2.0}
+  - {type: line, pts: [[40, 470], [200, 430], [350, 380], [520, 330]], w: 5}
+  - {type: stone, at: [440, 180], r: 18}
+  - {type: stone, at: [400, 240], r: 14}
+  - {type: motion, at: [450, 150], ang: -60, n: 3, len: 20, gap: 10}
+  - {type: signpost, at: [130, 380], scale: 0.6}
+  - {type: b96_cross_x, at: [130, 330], scale: 0.4}
+  - {type: cart_wagon, at: [230, 400], scale: 0.7, ang: -15}
+  - {type: person, name: p, hip: [330, 300], lean: 15, face: right, mood: strain, hands: {r: [370, 270], l: [280, 340]}, feet: {l: [300, 386], r: [360, 370]}, scarf: red, hat: gold}
+  - {type: bold_arrow, pts: [[380, 220], [480, 170]], width: 16, col: red}

@@ -1,10 +1,11 @@
 id: dean
 kind: word
-chain: 学院里领头管事的人 → 院长；系主任
-idea: 穿长袍戴方帽的长者站在台前，张开手欢迎一群新学生
+chain: 学院里领头管事的人 → 在门口迎接新生 → 院长；系主任
+idea: 头戴方帽、身穿长袍的长者站在学院门口，和新生握手，后面新生排队
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: poly, pts: [[90, 300], [230, 300], [230, 470], [90, 470]], fill: gold}
-  - {type: person, name: p, hip: [160, 200], face: right, mood: happy, dress: ink, hat: ink, beard: true, hands: {r: [240, 150], l: [100, 160]}, feet: {l: [140, 298], r: [180, 298]}}
-  - {type: crowd, at: [420, 430], scale: 1.3, happy: true}
-  - {type: book, at: [110, 330], scale: 0.5}
+  - {type: temple, at: [440, 260], scale: 0.9}
+  - {type: person, name: d, hip: [300, 356], face: left, mood: happy, dress: ink, beard: true, hands: {l: [230, 320]}, feet: {l: [280, 466], r: [320, 466]}}
+  - {type: b102_mortarboard, at: [300, 200], scale: 0.8}
+  - {type: person, name: s, hip: [170, 380], face: right, mood: happy, scale: 0.8, hands: {r: [232, 324]}, feet: {l: [155, 466], r: [185, 466]}, scarf: red}
+  - {type: person, name: t, hip: [80, 390], face: right, mood: happy, scale: 0.7, feet: {l: [70, 466], r: [90, 466]}}

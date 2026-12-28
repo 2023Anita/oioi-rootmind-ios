@@ -1,12 +1,16 @@
 id: rental
 kind: word
 root: rend
-chain: 租来用的 → 出租的；租金
-idea: 岸边一排小船，一只船上挂着价签，人递钱租船
+chain: 按钟点付钱借来用 → 用完还回去 → 租用；租金
+idea: 人把一枚硬币交给船主，水边的小船挂着带钟的牌子，一个掉头虚线表示用完要还
 items:
-  - {type: ground, y: 400, x: [40, 300], shadows: [[160, 40]]}
-  - {type: water, y: 430, x: [300, 560], rows: 3, col: sky}
-  - {type: boat, at: [420, 390], scale: 0.7}
-  - {type: tag, at: [470, 290], scale: 0.6}
-  - {type: person, name: p, hip: [160, 294], face: right, mood: happy, feet: {l: [142.0, 396], r: [178.0, 396]}, hands: {r: [240, 270]}, scarf: red}
-  - {type: coin, at: [254, 266], scale: 0.4}
+  - {type: ground, y: 440, x: [40, 300]}
+  - {type: water, y: 440, x: [300, 560], rows: 3, col: sky}
+  - {type: person, name: a, hip: [110, 335], face: right, mood: happy, hands: {r: [180, 300], l: [70, 350]}, feet: {l: [90, 436], r: [130, 436]}, scarf: red}
+  - {type: coin, at: [195, 295], scale: 0.4}
+  - {type: person, name: b, hip: [250, 335], face: left, mood: calm, scale: 0.9, hands: {l: [205, 305], r: [290, 340]}, feet: {l: [235, 436], r: [270, 436]}}
+  - {type: boat, at: [430, 400], scale: 0.9}
+  - {type: tag, at: [500, 300], scale: 0.8}
+  - {type: clock, at: [430, 180], scale: 0.7}
+  - {type: dashes, pts: [[380, 250], [300, 220], [230, 240]], w: 3, head: 12, col: red}
+  - {type: dashes, pts: [[340, 300], [380, 340], [400, 370]], w: 3, head: 12}

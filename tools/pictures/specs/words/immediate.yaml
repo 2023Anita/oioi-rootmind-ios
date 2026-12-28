@@ -1,13 +1,12 @@
 id: immediate
 kind: word
 root: medi
-chain: 中间没隔着 → 直接挨着 → 立即的；直接的
-idea: 两只手直接相握，中间原本的空隙（虚线）被红叉划掉
+chain: 中间不隔一刻 → 一受伤马上送医 → 立即的；直接的
+idea: 一辆救护车拉着急速线飞驰，车旁的秒表指针刚走一格
 items:
-  - {type: dashes, pts: [[250, 180], [350, 180]], w: 3}
-  - {type: line, pts: [[282, 162], [318, 198]], w: 6, col: red}
-  - {type: line, pts: [[318, 162], [282, 198]], w: 6, col: red}
-  - {type: hand, at: [220, 320], scale: 1.2, ang: 80}
-  - {type: hand, at: [380, 320], scale: 1.2, ang: -80, flip: true}
-  - {type: arrow, pts: [[150, 440], [260, 440]], col: red, w: 5}
-  - {type: arrow, pts: [[450, 440], [340, 440]], col: red, w: 5}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: b97_car, at: [330, 390], scale: 2.4, kind: ambulance}
+  - {type: motion, at: [120, 360], ang: 180, n: 4, len: 60, gap: 18}
+  - {type: clock, at: [480, 140], scale: 0.8}
+  - {type: effort, at: [330, 250], r: 30, angles: [230, 270, 310], len: 16}
+  - {type: bold_arrow, pts: [[300, 160], [400, 160]], width: 14, col: red}

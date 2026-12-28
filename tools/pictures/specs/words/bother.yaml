@@ -1,10 +1,12 @@
 id: bother
 kind: word
-chain: 凑太近，惊扰到动物 → 打扰；麻烦
-idea: 人凑近一只正在睡觉的羊，羊被吓醒，头上冒出惊吓线
+chain: 凑太近去戳睡觉的动物，惹它烦躁 → 打扰；麻烦
+idea: 人凑过去用树枝戳一只正在睡觉的狗，狗被吵醒，头上冒出烦躁的锯齿线
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: sheep, at: [400, 410], scale: 1.4}
-  - {type: effort, at: [450, 350], r: 40, angles: [-120, -80, -40], len: 16, col: red}
-  - {type: person, name: p, hip: [210, 356], lean: 20, face: right, mood: happy, hands: {r: [330, 360], l: [300, 330]}, feet: {l: [185, 466], r: [235, 466]}, scarf: red}
-  - {type: b96_noentry, at: [130, 130], scale: 0.7}
+  - {type: b97_dog, at: [400, 400], scale: 1.6}
+  - {type: effort, at: [430, 330], r: 34, angles: [-150, -90, -30], len: 16, col: red}
+  - {type: bolt, at: [480, 260], scale: 0.5, col: red}
+  - {type: person, name: p, hip: [150, 360], lean: 15, face: right, mood: happy, hands: {r: [240, 340], l: [120, 410]}, feet: {l: [120, 466], r: [180, 466]}, scarf: red}
+  - {type: line, pts: ['@p.hand_r', [350, 380]], w: 5, col: gold}
+  - {type: b96_noentry, at: [280, 160], scale: 0.7}

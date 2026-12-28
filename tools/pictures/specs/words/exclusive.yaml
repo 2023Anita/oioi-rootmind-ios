@@ -1,13 +1,14 @@
 id: exclusive
 kind: word
 root: clud
-chain: 把别人关在外 → 只给自己 → 独有的；排外的
-idea: 绳栏围出一块地方，里面只有戴王冠的人，外面一群人进不来
+chain: 只有这片竹林里才有大熊猫 → 独有的；排外的
+idea: 一圈高篱笆围着竹林，里面坐着大熊猫，门上挂着锁，篱笆外的动物进不去
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: stake, at: [220, 420], scale: 0.8}
-  - {type: stake, at: [500, 420], scale: 0.8}
-  - {type: rope, pts: [[220, 390], [360, 410], [500, 390]], thick: 5}
-  - {type: person, name: p, hip: [360, 358], face: front, mood: happy, feet: {l: [334, 466], r: [386, 466]}, scarf: red}
-  - {type: crown, at: [360, 210], scale: 0.4}
-  - {type: crowd, at: [110, 445], scale: 0.96, n: 2, rows: 1}
+  - {type: fence, at: [120, 460], scale: 1.0, n: 9, gap: 45}
+  - {type: b96_corn, at: [180, 330], scale: 0.9, col: sage}
+  - {type: b96_corn, at: [430, 330], scale: 0.9, col: sage}
+  - {type: b97_panda, at: [300, 360], scale: 1.4}
+  - {type: lock, at: [520, 400], scale: 0.5}
+  - {type: b98_rabbit, at: [80, 450], scale: 0.5}
+  - {type: b96_cross_x, at: [80, 380], scale: 0.3}

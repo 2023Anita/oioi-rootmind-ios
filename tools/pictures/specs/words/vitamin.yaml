@@ -1,12 +1,12 @@
 id: vitamin
 kind: word
 root: viv
-chain: 生命必需的东西 → 维生素
-idea: 水手手里捧着一颗橙子，嘴边冒出红心
+chain: 水手吃橙子补维生素C → 维生素
+idea: 帆船上的水手捧着一个大橙子开心地吃，旁边一片切开的大橙片
 items:
-  - {type: wash, pts: [[66, 420], [534, 420], [534, 500], [66, 500]], col: sky, opacity: 0.35}
-  - {type: boat, at: [400, 380], scale: 1.4}
-  - {type: person, name: p, hip: [180, 356], face: right, mood: happy, hands: {r: [230, 260]}, feet: {l: [158, 466], r: [202, 466]}, bend: {r_arm: 1}, scarf: red, hat: sky}
-  - {type: ball, at: [240, 250], r: 22, col: gold}
-  - {type: heart, at: [180, 120], r: 20}
-  - {type: ground, y: 470, x: [40, 300], shadows: []}
+  - {type: water, y: 440, x: [40, 560], rows: 3, gap: 16, col: sky}
+  - {type: boat, at: [300, 420], scale: 2.0, sail: true}
+  - {type: person, name: p, hip: [230, 330], face: right, mood: happy, scale: 0.9, hands: {r: [290, 270], l: [280, 280]}, feet: {l: [210, 410], r: [250, 410]}, hat: sky, scarf: red}
+  - {type: b108_citrus, at: [310, 260], scale: 0.7}
+  - {type: b108_citrus, at: [480, 160], scale: 1.0, slice: true}
+  - {type: heart, at: [180, 200], r: 18}

@@ -1,12 +1,15 @@
 id: compulsory
 kind: word
 root: pel
-chain: 被一起推着 → 不得不做 → 义务的；强制的
-idea: 一只大手从背后推着几个人一起往前走
+chain: 被一起推着 → 不去不行 → 义务的；强制的
+idea: 想溜去玩球的孩子被红叉拦住，红箭头把他推回学校门口，孩子们排队进校
 items:
   - {type: ground, y: 470, x: [40, 560]}
-  - {type: hand, at: [110, 300], scale: 1.4, ang: 90}
-  - {type: person, name: p, hip: [250, 364], face: right, mood: sad, lean: 15, feet: {l: [228, 466], r: [272, 466]}, scarf: red}
-  - {type: person, name: a, hip: [370, 375], face: right, mood: sad, scale: 0.9, lean: 15, feet: {l: [350, 466], r: [390, 466]}}
-  - {type: person, name: b, hip: [480, 380], face: right, mood: sad, scale: 0.85, lean: 15, feet: {l: [461, 466], r: [499, 466]}}
-  - {type: arrow, pts: [[200, 180], [520, 180]], col: red, w: 5}
+  - {type: house, at: [440, 468], scale: 1.6}
+  - {type: bell, at: [440, 180], scale: 0.6}
+  - {type: person, name: a, hip: [360, 400], face: right, mood: calm, scale: 0.6, feet: {l: [350, 466], r: [370, 466]}}
+  - {type: person, name: b, hip: [300, 400], face: right, mood: calm, scale: 0.6, feet: {l: [290, 466], r: [310, 466]}}
+  - {type: person, name: c, hip: [170, 400], face: left, mood: sad, scale: 0.6, hands: {l: [130, 380]}, feet: {l: [160, 466], r: [180, 466]}, scarf: red}
+  - {type: ball, at: [70, 446], r: 20, col: red}
+  - {type: b96_cross_x, at: [90, 330], scale: 0.5}
+  - {type: bold_arrow, pts: [[120, 260], [200, 250], [270, 300]], width: 18, col: red}

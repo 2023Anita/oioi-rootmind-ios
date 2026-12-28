@@ -1,12 +1,16 @@
 id: abuse
 kind: word
 root: us
-chain: 用得偏离了正道 → 滥用 → 虐待
-idea: 人把钥匙硬往锁里乱撬，钥匙都弯了，打一个红叉
+chain: 药一把一把乱吃 → 用过了头 → 滥用
+idea: 药瓶倾倒，一大把药片堆满手心，旁边大脑裂开，打一个红叉
 items:
-  - {type: lock, at: [360, 300], scale: 2.0}
-  - {type: key, at: [260, 330], scale: 1.4, ang: 25}
-  - {type: effort, at: [320, 320], r: 40, angles: [-160, -120, 140], len: 16, col: red}
-  - {type: arrow, pts: [[140, 220], [180, 280]], col: red, w: 5}
-  - {type: line, pts: [[444, 124], [496, 176]], w: 8, col: red, smooth: false}
-  - {type: line, pts: [[496, 124], [444, 176]], w: 8, col: red, smooth: false}
+  - {type: bottle, at: [200, 190], scale: 1.6, ang: 130}
+  - {type: b96_pill, at: [250, 270], scale: 0.7, ang: 30}
+  - {type: b96_pill, at: [275, 300], scale: 0.7, ang: -20}
+  - {type: hand, at: [270, 410], scale: 1.6, ang: 0, curl: 0.2, sleeve: true}
+  - {type: b96_pill, at: [240, 360], scale: 0.7, ang: 10}
+  - {type: b96_pill, at: [280, 352], scale: 0.7, ang: -40}
+  - {type: b96_pill, at: [310, 362], scale: 0.7, ang: 70}
+  - {type: brain, at: [450, 300], scale: 1.4}
+  - {type: b96_crack, at: [450, 300], scale: 0.9, ang: 80}
+  - {type: b96_cross_x, at: [450, 140], scale: 1.4}

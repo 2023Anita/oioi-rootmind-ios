@@ -1,11 +1,14 @@
 id: assure
 kind: word
 root: sure
-chain: 向人说“没问题” → 让人确信 → 保证
-idea: 医生把手搭在担心的家长肩上，上方一个打勾的盾牌
+chain: 医生拍着家长的肩说“放心，很安全” → 向…保证
+idea: 医生竖起大拇指拍着担心的家长肩膀，病床上的孩子笑着，旁边一个绿对勾
 items:
-  - {type: ground, y: 470, x: [40, 560], shadows: [[180, 40], [380, 40]]}
-  - {type: person, name: d, hip: [180, 356], face: right, mood: happy, hands: {r: [340, 270], l: [150, 400]}, feet: {l: [158, 466], r: [202, 466]}, scarf: red}
-  - {type: person, name: m, hip: [390, 356], face: left, mood: sad, hands: {l: [370, 320], r: [400, 330]}, feet: {l: [368, 466], r: [412, 466]}, hair: long}
-  - {type: shield, at: [280, 130], scale: 0.9, col: gold}
-  - {type: line, pts: [[262, 130], [276, 148], [302, 112]], w: 6, col: red, smooth: false}
+  - {type: ground, y: 470, x: [40, 560]}
+  - {type: bed, at: [450, 430], scale: 1.0}
+  - {type: person, hip: [470, 410], lean: 70, face: left, scale: 0.6, mood: happy, feet: {l: [530, 410], r: [535, 410]}, scarf: false}
+  - {type: person, name: d, hip: [270, 360], face: left, mood: happy, hat: paper, hands: {l: [190, 290], r: [310, 260]}, feet: {l: [250, 466], r: [295, 466]}, scarf: false}
+  - {type: b97_thumbsup, at: [320, 240], scale: 0.6}
+  - {type: person, hip: [130, 360], face: right, mood: sad, hands: {r: [170, 300], l: [100, 410]}, feet: {l: [110, 466], r: [155, 466]}, scarf: red}
+  - {type: drops, pts: [[100, 220]], scale: 0.22}
+  - {type: b96_check, at: [440, 170], scale: 1.3}
