@@ -195,3 +195,10 @@ _Last updated: 2026-12-27 (1.0.3 (10) 一词一画 L1+L2 on TestFlight Internal;
 - IPA: auto-derived (CMUdict / Britfone / ECDICT) with hand corrections for the words flagged 英美不同; 117 UK
   transcriptions fall back to ECDICT notation (normalised) — spot-check pending.
 - Missed days (app not opened) are not counted in the 3-day completion rate.
+
+## b11 / 1.0.4 (11) 词图打磨（2026-12-29）
+- 盲猜审查 3,707 张词图，重画 947 张（batch101–108，pictures 76782e0），两轮后仍偏弱 42 张（work/toefl-app/audit-chunk*-result.json）。
+- WebP q60，词图 29.31 MB，最大单张 22.5 KB（mass q30）。
+- 分支 CI 52399730867 绿；main CI 52407445226 第 3 次绿（503 + UI 超时 + 慢 runner）；main d2956ee。
+- tag ios-v1.0.4-b11；TF run 52424807426；build d6962d50 processing VALID、Internal inGroup（status run 52426063453）。
+- 仅 Internal；未送审、未改 ASC 资料。
